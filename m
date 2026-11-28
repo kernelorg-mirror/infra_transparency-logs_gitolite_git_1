@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4359799033957427951=="
+Content-Type: multipart/mixed; boundary="===============0245395158055566364=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sat, 28 Nov 2026 21:03:08 -0000
-Message-Id: <179589978873.2501121.1544183816639673639@gitolite.kernel.org>
+Date: Sat, 28 Nov 2026 21:03:11 -0000
+Message-Id: <179589979169.2501211.14226284432658865079@gitolite.kernel.org>
 
---===============4359799033957427951==
+--===============0245395158055566364==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS
-    old: bf56a904a039274db8d7e8f08cfa73ef09e191e1
-    new: 195b1882ce9ed46038bb453d3001d54abe2a04cc
-    log: revlist-bf56a904a039-195b1882ce9e.txt
+  - ref: refs/heads/kernel-7.3/nfs-client-transport-percpu-with-nconnect
+    old: 916a2425aedc7963391d1f428209a4eff68ba0a4
+    new: fd1dc8cd5c410da4e0000406b17650bd48aadbbe
+    log: revlist-916a2425aedc-fd1dc8cd5c41.txt
 
---===============4359799033957427951==
+--===============0245395158055566364==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-bf56a904a039-195b1882ce9e.txt
+Content-Disposition: attachment; filename=revlist-916a2425aedc-fd1dc8cd5c41.txt
 
 446a64d54e3a307c7c98e8df8e867d68403b4f6a NFS: Set a new pgio header's flags without atomic operations
 d2dbab973c41a5c5c9c999d4a8ede939fc1d6fd9 NFSD_TCP_WRITE_ZEROCOPY: round 108, 4 KiB random READs on the drives
@@ -857,5 +857,10 @@ c4c599f93281a615ff63873c0987d1f82fbc3e25 NFSD_TCP_WRITE_ZEROCOPY: X10's question
 9566db44599155e24190bb1bf05577f5218cd612 NFSD_TCP_WRITE_ZEROCOPY: round 209, the PCIe controllers' steering table
 f007c31a9f3adf9c9f7419705959871c1f51c58d AGENTS.md: the client runs build 545, its stack from 0474c66d0e5fc
 195b1882ce9ed46038bb453d3001d54abe2a04cc NFSD_TCP_WRITE_ZEROCOPY: round 208, a READ's header init on the client
+bfeff8026cfdf30c3de1b098be8a4aa95b3b01ed SUNRPC: give each CPU its own transport under nconnect
+8dfc5e6b6f5dde52fcabdab8b3d7253e6bc27112 SUNRPC: home nconnect transports on their NIC's NUMA node
+15f3ddc162fca63aa931287546a0b1e58ff5b071 xprtrdma: interrupt a transport's completions on its home core
+db74edd55c45a63abf88caa5675c19c2fc0c0141 SUNRPC: home each switch's transports on distinct cores
+fd1dc8cd5c410da4e0000406b17650bd48aadbbe SUNRPC: Keep nconnect's balanced round-robin unless nconnect_percpu=Y
 
---===============4359799033957427951==--
+--===============0245395158055566364==--
