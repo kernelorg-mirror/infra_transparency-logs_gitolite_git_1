@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Sat, 28 Nov 2026 18:12:36 -0000
-Message-Id: <179588955665.2381304.10396415357741429052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Sat, 28 Nov 2026 18:17:46 -0000
+Message-Id: <179588986660.2385345.8541121741588388767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/kvm-arm64-sctlr2-read
-    old: 74f5eff5cbcd86a5f008af1fb643600149e5ee1a
-    new: 6325ea7afd10970427fe6a531a9df3da06500f4e
+  - ref: refs/heads/master
+    old: 5cbcc0c1828abb127a0a91fda036652c194c27a5
+    new: f67e5695f964758b23a8ca32b8ff916f54774cb3
     log: |
-         6325ea7afd10970427fe6a531a9df3da06500f4e KVM: arm64: Handle trapped reads of SCTLR2_EL2
+         f67e5695f964758b23a8ca32b8ff916f54774cb3 foo
          
