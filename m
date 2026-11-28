@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Sat, 28 Nov 2026 18:43:53 -0000
-Message-Id: <179589143304.2403821.5424522767184760189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 28 Nov 2026 18:45:39 -0000
+Message-Id: <179589153937.2406737.3700207184102887733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/jic23/iio
+user: jic23
 changes:
-  - ref: refs/heads/master
-    old: 9412f715ace738fc5a8a64560ac5f550484d6b1d
-    new: be4a9eb5415ad78074f3921863d67ec8e2b9511e
+  - ref: refs/heads/testing
+    old: 5ebd0bae9fbf9929c08280cf88aebaa41247c61a
+    new: c6b13953241c68f6412000fa4a5b81c6f7044477
     log: |
-         be4a9eb5415ad78074f3921863d67ec8e2b9511e foo
+         c6b13953241c68f6412000fa4a5b81c6f7044477 iio: magnetometer: rm3100: correct TMRC 0x9e sampling frequency
          
