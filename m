@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 28 Nov 2026 18:09:54 -0000
-Message-Id: <179588939427.2377880.9525857050110612737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Sat, 28 Nov 2026 18:12:36 -0000
+Message-Id: <179588955665.2381304.10396415357741429052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
-user: groeck
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 511180f0bae803d70f94603e79880e8d5774a61b
-    new: e6307c5841cde70fbd6589a19d14b35d7858dd0b
+  - ref: refs/heads/kvm-arm64-sctlr2-read
+    old: 74f5eff5cbcd86a5f008af1fb643600149e5ee1a
+    new: 6325ea7afd10970427fe6a531a9df3da06500f4e
     log: |
-         e6307c5841cde70fbd6589a19d14b35d7858dd0b MAINTAINERS: List branches associated with the watchdog subsystem
+         6325ea7afd10970427fe6a531a9df3da06500f4e KVM: arm64: Handle trapped reads of SCTLR2_EL2
          
