@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9075684912314898882=="
+Content-Type: multipart/mixed; boundary="===============0050596824330942004=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sat, 28 Nov 2026 23:44:58 -0000
-Message-Id: <179590949889.2618638.6140308383714947213@gitolite.kernel.org>
+Date: Sat, 28 Nov 2026 23:45:02 -0000
+Message-Id: <179590950287.2619486.9218917045662331001@gitolite.kernel.org>
 
---===============9075684912314898882==
+--===============0050596824330942004==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS
-    old: 195b1882ce9ed46038bb453d3001d54abe2a04cc
-    new: d78883d857025d796b9b468dbce0375883ef43bb
-    log: revlist-195b1882ce9e-d78883d85702.txt
+  - ref: refs/heads/kernel-7.3/nfs-client-transport-percpu-with-nconnect
+    old: fd1dc8cd5c410da4e0000406b17650bd48aadbbe
+    new: a67aea8eb941390ae69455efa25a083f37393d7e
+    log: revlist-fd1dc8cd5c41-a67aea8eb941.txt
 
---===============9075684912314898882==
+--===============0050596824330942004==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-195b1882ce9e-d78883d85702.txt
+Content-Disposition: attachment; filename=revlist-fd1dc8cd5c41-a67aea8eb941.txt
 
 e383a5a1737101c8df686ee11d5b1079a3c6bf07 NFS: Set a new pgio header's flags without atomic operations
 41f6053ce5105c494d28e0474ce2cf1b2bbc1795 NFS: Take the attribute generation from the monotonic clock
@@ -862,5 +862,10 @@ f4ac1167d1a69cb6936bf794fb2c142958f6e953 AGENTS.md: the client runs build 545, i
 512e9dc2c5b1b679d63029b24cbd6f812d3ae6c2 NFSD_TCP_WRITE_ZEROCOPY: round 210, where things stand after round 208
 bf9ce90a07d401ea0aedc429a7bd19e98104eccc NFSD_TCP_WRITE_ZEROCOPY: round 211, the client's locks and the clock
 d78883d857025d796b9b468dbce0375883ef43bb AGENTS.md: never type an email address into a Signed-off-by
+694bb9e19e7c9fb5bbfa4f8c5894d2bf56423da6 SUNRPC: give each CPU its own transport under nconnect
+e69043f2d593de446b8bad5b5c40a545c3dcdc40 SUNRPC: home nconnect transports on their NIC's NUMA node
+bcfb874dea64494046476f7e7d849a6ebc414ea2 xprtrdma: interrupt a transport's completions on its home core
+6bf3f6efb4cbf261ba1fe7a73d65138eb9ae5904 SUNRPC: home each switch's transports on distinct cores
+a67aea8eb941390ae69455efa25a083f37393d7e SUNRPC: Keep nconnect's balanced round-robin unless nconnect_percpu=Y
 
---===============9075684912314898882==--
+--===============0050596824330942004==--
