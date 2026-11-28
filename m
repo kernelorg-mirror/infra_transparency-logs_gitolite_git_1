@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Sat, 28 Nov 2026 14:34:23 -0000
-Message-Id: <179587646318.2224914.18224797070575922428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sat, 28 Nov 2026 14:50:56 -0000
+Message-Id: <179587745654.2237809.13141820804890955609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
+repo: pub/scm/linux/kernel/git/broonie/sound
 user: broonie
 changes:
-  - ref: refs/heads/kvm-arm64-sctlr2-read
-    old: ea7271d7860545e8f2352d362918db176ff154cc
-    new: 74f5eff5cbcd86a5f008af1fb643600149e5ee1a
+  - ref: refs/heads/for-7.5
+    old: fbf1f115ba411a5b60629bb8ba6ed6f8306e5d78
+    new: 0dc77105b79d9dd72c9c5283225aef802a94c2d9
     log: |
-         74f5eff5cbcd86a5f008af1fb643600149e5ee1a KVM: arm64: Handle trapped reads of SCTLR2_EL2
+         6534c2bedf46fd2e8bf05c2de9af91fafc5f0de0 firmware: cs_dsp: Resize members of cs_dsp_coeff_ctl to save bytes
+         3bbfb78a99fc1a9ffc6ef62116fbc22fdf3dc83d firmware: cs_dsp: Store control cache data in struct cs_dsp_coeff_ctl
+         0dc77105b79d9dd72c9c5283225aef802a94c2d9 firmware: cs_dsp: Remove some more wasted bytes per control
          
