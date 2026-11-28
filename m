@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Sat, 28 Nov 2026 10:40:14 -0000
-Message-Id: <179586241452.2062661.12370800275938039612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 28 Nov 2026 10:45:08 -0000
+Message-Id: <179586270874.2066533.16154314902832226942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: groeck
 changes:
-  - ref: refs/tags/mm-next-fixes-2026-11-28
-    old: 0000000000000000000000000000000000000000
-    new: 5a8949f62ac0f21d6d468a7b5c67228ca915074b
-  - ref: refs/tags/mm-next-2026-11-28
-    old: 0000000000000000000000000000000000000000
-    new: f713d91b491d8bbbc0e55ee01feab7ceab1a3cd7
-  - ref: refs/tags/mm-test-2026-11-28
-    old: 0000000000000000000000000000000000000000
-    new: 0f5b3194b30bf1bdec498031c34df086a5aedcee
+  - ref: refs/heads/watchdog
+    old: f93bd39d47d00a40dc2a18ced91900afc288dfd9
+    new: 4aa6ef16095644ecd8ece085384ea65543867dca
+    log: |
+         4aa6ef16095644ecd8ece085384ea65543867dca dt-bindings: watchdog: arm,sp805: reference the PrimeCell binding
+         
