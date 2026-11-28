@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7099419983082928268=="
+Content-Type: multipart/mixed; boundary="===============2607746166675667819=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/docs/linux
-Date: Sat, 28 Nov 2026 22:31:39 -0000
-Message-Id: <179590509924.2567049.2923376887245879461@gitolite.kernel.org>
+Date: Sat, 28 Nov 2026 22:31:40 -0000
+Message-Id: <179590510058.2567201.8366614655039948697@gitolite.kernel.org>
 
---===============7099419983082928268==
+--===============2607746166675667819==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/docs/linux
 user: corbet
 changes:
-  - ref: refs/heads/docs-mw
-    old: d3b70c91af11cdf08aebbfdb166b333ada0276be
-    new: 1e0a46b25454cfe0e5163e004b302d8395016d6f
-    log: revlist-d3b70c91af11-1e0a46b25454.txt
+  - ref: refs/heads/docs-next
+    old: 2719c2a1381aa590bf820d18a9dd9fdb03e3d139
+    new: 871ff5d535f84cd1c9796988537e5050798659a8
+    log: revlist-2719c2a1381a-871ff5d535f8.txt
 
---===============7099419983082928268==
+--===============2607746166675667819==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d3b70c91af11-1e0a46b25454.txt
+Content-Disposition: attachment; filename=revlist-2719c2a1381a-871ff5d535f8.txt
 
 5c243fcb7938e6e2dd36ce70159701350296c110 docs/zh_TW: process: remove maintainer contact information
 8b2575c26fcb1613ecd8d0159091a57ec2eb171f docs/zh_TW: admin-guide: remove maintainer contact information
@@ -56,5 +56,6 @@ f907bbc06d35c67a33b34521f10854a2ba2284c6 docs/zh_CN: update maintainer-pgp-guide
 5812dbe74d974e5a9eb3c2e178e8337c9cec8420 docs/zh_CN: sync maintainer/configure-git with upstream
 b25dfb30dde02eff911950646bd9d6060337bd98 docs/zh_CN: improve maintainer/pull-requests translation
 1e0a46b25454cfe0e5163e004b302d8395016d6f Merge tag 'Chinese-docs-7.5' of gitolite.kernel.org:pub/scm/linux/kernel/git/alexs/linux into tmp
+871ff5d535f84cd1c9796988537e5050798659a8 Merge branch 'docs-mw' into docs-next
 
---===============7099419983082928268==--
+--===============2607746166675667819==--
