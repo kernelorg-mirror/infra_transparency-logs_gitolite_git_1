@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7624850543452424919=="
+Content-Type: multipart/mixed; boundary="===============4013008978255038135=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sat, 28 Nov 2026 17:12:57 -0000
-Message-Id: <179588597742.2336571.14279049892352754027@gitolite.kernel.org>
+Date: Sat, 28 Nov 2026 17:12:58 -0000
+Message-Id: <179588597889.2336691.15128354080708398394@gitolite.kernel.org>
 
---===============7624850543452424919==
+--===============4013008978255038135==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 70f9be71bec0fead27e0eb34f7826acfa3f4a6c3
-    new: 23cd682622886800b912219e307cf46a99f69c10
-    log: revlist-70f9be71bec0-23cd68262288.txt
+  - ref: refs/heads/mm-unstable
+    old: ac6a52aad42728ef45e6972c403072fba5c524f4
+    new: c5941b1abeffba401f7f9cbc8c4f0c5da75dcba5
+    log: revlist-ac6a52aad427-c5941b1abeff.txt
 
---===============7624850543452424919==
+--===============4013008978255038135==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-70f9be71bec0-23cd68262288.txt
+Content-Disposition: attachment; filename=revlist-ac6a52aad427-c5941b1abeff.txt
 
 db432b10b242818feddf54d35a63fbf72f489743 mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
 68c04d1dcdf9086e778da7a13df4e2f355727d9a mm/damon/core: fix damos_walk() hang with zero watermarks interval
@@ -456,36 +456,5 @@ d9bb161f4a659c739f0065bfeb35cdd249bf6423 xen: convert xenstore interface mmap ho
 0c3eeea5fa662a2b27c20c6a7834438cacbf5057 ptp: vmclock: convert mmap hook to mmap_prepare
 ac3ff12d1011d5ce0e07e2f672b148322fd5ec11 vhost-vdpa: convert mmap hook to mmap_prepare
 c5941b1abeffba401f7f9cbc8c4f0c5da75dcba5 mm/vmalloc: avoid false sharing with drain_vmap_work
-3c5c07f61bdf2d5771b12672a590961a9f1195b3 userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings
-4fa9c47e2f383db52bc4fcef9112f1a5b930a154 userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD
-61e197210ba5a37c74c6617e51622f827b3662a6 fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect
-100a388817f43ffd3f07409868fb110ac904493f fs/proc/task_mmu: write-protect device-private THPs in PAGEMAP_SCAN
-ea3cabd2a2c55b82eb80bd0110d49391efd4e0cb mm/huge_memory: build the moved huge zero PMD from the destination VMA
-0435449ad9254266348394ee56e89f9c03c6a660 mm/mremap: resolve uffd state when the context is dropped, not during the move
-47f2ef0f9142b02a694ff3f87cbeefdbebd802b6 mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan
-0a4d98db2ecb983489497e938378dab7da35020e mm/vma: error out on invalid bounds in unmapped_area_topdown()
-f52ca019fca26ca40d016763c16f1b2c7dcc64f8 mm/vma: lock VMAs before taking mm_all_locks_mutex
-981499a27b4a140b08f68db188f784448c7556f6 mm/vma: fix uncharge after failed stack relocation
-5afdfd2576a4336f51b9d35557c7bddfc304fb9c mm/mremap: apply the mmap() offset limits on expansion
-31af197414f5d4642ac2a27ca5930c6feaf281c8 mm/mremap: respect guard gaps on in-place expansion
-d3d055433499a503d1ee39a108084c3d07d7cded mm/vma: make brk mappings non-executable under MDWE
-53cfacb9880fad13881fe8e4c94e7f1d689b09f1 selftests/mm: uffd-wp-mremap: skip unsupported shmem and hugetlb cases
-154f66f3cd4ca8d03ee8c946c2f571db3644da6b selftests/mm: uffd-unit-tests: filter required features per memory type
-00fed7ec01d746b933d4adc995d19f3ec7ff66fc percpu: skip sidelined slot in pcpu_balance_populated()
-08b85812e51e41326bf51f51d5dae8fac5971fdd Documentation/userfaultfd: document RWP behavior when the PTE is dropped
-81198eca3cef344beddff4078b7e26161f3d10ec tools/mm/page_owner_sort: fix slab allocator labelling
-da6b74cb0391f512ae285d95dfed5c4de20796ef fs/proc/task_mmu: reset walk_end before each pagemap walk
-c06b0502abda7fb10fa91fdd7b610c0ab5b1ac9c selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry
-580ac3ecc11b1844862ec852ab7e744e92e5abff mm/mlock: make a zero length request a no-op whatever the alignment
-adb673581571b6ab58beca34c105fa4c60e671d9 mm/mlock: reject ranges that cannot be represented
-b13204f5e5b99810c53df568105ba24f8cab1c9e selftests/mm: test mlock() and munlock() range normalisation
-9cf4c66a05ac155e489ff324b06db155c3bac737 mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()
-1d7a917cdb76711cf3e38bc0353ca232cb75fd71 tools/mm: page-types: flush pending idle bitmap bits after walking
-a7e4716929d5d6ac959df77a440bc436f2826796 zram: do not modify cont sysfs store buffers
-e58556dc64f213e1feb54d9a151a00d4889a19ed mm/page_owner: document shell usage of page_owner filters
-b360da67aad7309f492e6ceff84711e1237d416d mm/memcontrol: expose anon and file reclaim statistics in memory.stat
-5096f8d4f458ac7214d1b481557d28ee1cbbeb56 mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
-b11efb9d562dc4d6bcc1dea07bf5688743f4df42 mm/vmscan: scope freeze writeback skip to the reclaim target
-23cd682622886800b912219e307cf46a99f69c10 tmpfs: reset the memory policy on remount with mpol=default
 
---===============7624850543452424919==--
+--===============4013008978255038135==--
