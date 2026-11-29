@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5458373822213195468=="
+Content-Type: multipart/mixed; boundary="===============2418463682043157049=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 29 Nov 2026 09:36:49 -0000
-Message-Id: <179594500938.3038903.10233158822992836906@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 09:37:51 -0000
+Message-Id: <179594507160.3039436.2114921086684345816@gitolite.kernel.org>
 
---===============5458373822213195468==
+--===============2418463682043157049==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,48 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 379a89b3522d0c2c44b1ce7b53121da37edb3ad7
-    new: 5b9dffc84884bcd94f882cbef5e034eb92213f45
-    log: revlist-379a89b3522d-5b9dffc84884.txt
+    old: 5b9dffc84884bcd94f882cbef5e034eb92213f45
+    new: 6c6bfaa236c3741f4b2603de5a9009ed0fc8e8fa
+    log: revlist-5b9dffc84884-6c6bfaa236c3.txt
+  - ref: refs/heads/tip/urgent
+    old: 87848f527229d6f81df15fd3bcf6cd31b0eefa1a
+    new: 81b119dc43399b3fb8c1ac80dca51d5ea4b8ae3d
+    log: revlist-87848f527229-81b119dc4339.txt
 
---===============5458373822213195468==
+--===============2418463682043157049==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-379a89b3522d-5b9dffc84884.txt
+Content-Disposition: attachment; filename=revlist-5b9dffc84884-6c6bfaa236c3.txt
+
+e43a6e1a8e9638be4a071dc4af6b051c30d72a89 Merge branch into tip/master: 'locking/urgent'
+e61568962ee8f1823ee450ba7c008a4b8bd0cdd1 Merge branch into tip/master: 'perf/urgent'
+4da4bc7dc069c6e21ea9e20f36bd0d62f8fe8626 Merge branch into tip/master: 'sched/urgent'
+92f5934aa3dae137b7e7a5d3f85435daa6ef23d0 Merge branch into tip/master: 'x86/urgent'
+81b119dc43399b3fb8c1ac80dca51d5ea4b8ae3d Merge branch into tip/master: 'x86/mm'
+860d21d9225c5684835f1446ea620172b96be3ee Merge branch into tip/master: 'core/merge'
+1dabc8ad6c850c8c0a5b50823e0e5e7641940e9a Merge branch into tip/master: 'core/rseq'
+e51edc7a5c050bdde88e34cf6374273841ffe62f Merge branch into tip/master: 'irq/core'
+f2fbea245b57617942bb5003f03fe5cee1692922 Merge branch into tip/master: 'irq/drivers'
+b072572466495882df96f186c581e42515675db3 Merge branch into tip/master: 'irq/msi'
+b9b087dcc8e8c8887a5792d32d09b5c84654c180 Merge branch into tip/master: 'locking/core'
+2ca965bf18744f153b87b4c3b9ce06c6035ef960 Merge branch into tip/master: 'objtool/core'
+a87e7638ea8ba6b88d86d56f6f85c953bf557977 Merge branch into tip/master: 'perf/core'
+6799aba4ffb981783c630a39130464d998aedbc6 Merge branch into tip/master: 'sched/core'
+cd831ad3d7ab0a2ad73004f1b3e93c77ab9973a3 Merge branch into tip/master: 'timers/core'
+667077ff146229d0062ac6a20ef2ddc3204e46b1 Merge branch into tip/master: 'timers/nohz'
+ffb56525caa380696ef8a3cc6ababd3fabf27d6d Merge branch into tip/master: 'timers/vdso'
+44e00857d293a2444fbf3ba84d1fd10d3683390b Merge branch into tip/master: 'x86/apic'
+ab52a1a9978f5ed8c1a8b7621c46eb9f6bfeacb6 Merge branch into tip/master: 'x86/cleanups'
+b13c0c766c4e2197e2a0acdd055fd69347e98169 Merge branch into tip/master: 'x86/entry'
+3a4a020b73f6aa022f4cb9c11a60c5d180c3ee79 Merge branch into tip/master: 'x86/misc'
+6c6bfaa236c3741f4b2603de5a9009ed0fc8e8fa Merge branch into tip/master: 'x86/sev'
+
+--===============2418463682043157049==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-87848f527229-81b119dc4339.txt
 
 24934cb6b8cd925b7c86ad818929c272a360ec53 staging: vme_user: delete driver
 6036663be30a411b895d4ce9ba4625abbec5943b drm/msm: Fix GMEM_BASE on a8xx
@@ -455,6 +488,10 @@ f93eb7cfc4bfa5d46340f360873726e3e77f2365 Merge tag 'efi-fixes-for-v7.4-1' of git
 946d9ed1aa021d572467a1cdcdc2991f89b788a1 Merge tag 'spi-fix-v7.4-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/broonie/spi
 3dbdc13bd4b313b3d94c0f719378a4641a39db46 Merge tag 'block-7.4-20261127' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
 4f069ab1ec243e6b60dc438772905855c60774e8 Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
-5b9dffc84884bcd94f882cbef5e034eb92213f45 Merge branch 'linus'
+e43a6e1a8e9638be4a071dc4af6b051c30d72a89 Merge branch into tip/master: 'locking/urgent'
+e61568962ee8f1823ee450ba7c008a4b8bd0cdd1 Merge branch into tip/master: 'perf/urgent'
+4da4bc7dc069c6e21ea9e20f36bd0d62f8fe8626 Merge branch into tip/master: 'sched/urgent'
+92f5934aa3dae137b7e7a5d3f85435daa6ef23d0 Merge branch into tip/master: 'x86/urgent'
+81b119dc43399b3fb8c1ac80dca51d5ea4b8ae3d Merge branch into tip/master: 'x86/mm'
 
---===============5458373822213195468==--
+--===============2418463682043157049==--
