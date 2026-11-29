@@ -1,40 +1,41 @@
-Content-Type: multipart/mixed; boundary="===============7187517922045663910=="
+Content-Type: multipart/mixed; boundary="===============5288035454744119624=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 29 Nov 2026 01:35:20 -0000
-Message-Id: <179591612026.2699258.17137091371413852155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sun, 29 Nov 2026 01:40:04 -0000
+Message-Id: <179591640445.2702803.7173640113118745401@gitolite.kernel.org>
 
---===============7187517922045663910==
+--===============5288035454744119624==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jic23/iio
-user: jic23
+repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: ebiggers
 changes:
-  - ref: refs/heads/testing
-    old: ea273767ab08c5ba37ff49be8d2e0fee99edfbb0
-    new: 7083dbb93943f4a468d35bbdb4f1d523a3069f2b
-    log: revlist-ea273767ab08-7083dbb93943.txt
+  - ref: refs/heads/wip-aes-gcm
+    old: 31de9c8166cd8d6d7895f60778315aa38bb98621
+    new: 658d917af789d7e51578e61b76ff8d42600949c0
+    log: revlist-31de9c8166cd-658d917af789.txt
 
---===============7187517922045663910==
+--===============5288035454744119624==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ea273767ab08-7083dbb93943.txt
+Content-Disposition: attachment; filename=revlist-31de9c8166cd-658d917af789.txt
 
-d49a76a6d072ee37b5627098cb20b4e4726f2c75 lib: kstrtox: support E notation in kstrtoudec64() and kstrtodec64()
-d060cc4bae5cdf8417b4b964bedb0629bce50232 lib: kstrtox: round to nearest, ties to even in kstrto[u]dec64()
-be9ac5ebd43d68ab47c22a19c40ffb9f5591f946 lib: kstrtox: allow a negative scale in kstrto[u]dec64()
-80f4d28ed3ff2d4a8cedbe24fff273575cd6c799 lib: test-kstrtox: add E notation tests for kstrto[u]dec64()
-d107d9f83b9644b77daa25892784a448f157a3cc iio: test: rescale: compare scales against the precision of the output
-66b80a7ff8d457a412f345277ad2a1a172a4dc44 iio: core: use kstrtodec64() to parse fixed-point values
-656ec4112815246d39edfe2924b80ae75d52e159 iio: test: add kunit tests for channel info writes
-ca86ac56df731396d65c0591d567c1e0a414fb2d iio: proximity: sx9360: use an int array for the sampling frequency range
-98ac1411c47d896164ccb5a4d71116c878bd9783 tools: iio: iio_generic_buffer: return 0 on success
-7083dbb93943f4a468d35bbdb4f1d523a3069f2b tools: iio: iio_generic_buffer: return error if no channels can be enabled
+e4515c8c83983e58abb2d7530699c28b1443684d crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
+4b51aab89baf0b302135ae103c2753aeab5af943 lib/crypto: gf128hash: Link libgf128hash before libaes
+ea60724c5fab7a2474c535ae6396c6ad4d8ad278 lib/crypto: aes-gcm: Add one-shot AES-GCM arch hooks
+dc212b7cf853164a7bbf058a62f05121c846f552 crypto: aes - Add linear fast path for AES-GCM
+e33e14149af827c5cb5ab82f9b7e7a19854bbc13 lib/crypto: x86/gf128hash: Optimize GHASH and POLYVAL with PCLMULQDQ and AVX
+0fc167c898e9a9ced401aea6ecb1d3118efb37f3 lib/crypto: x86/gf128hash: Optimize GHASH and POLYVAL with VPCLMULQDQ and AVX2
+aef571195dcb323434c9420d709bfb45f09d3912 lib/crypto: x86/gf128hash: Optimize GHASH and POLYVAL with VPCLMULQDQ and AVX512
+a9b6a566ae9b3c7636606db8c993b8653034a0a3 lib/crypto: x86/aes-gcm: Migrate AES-NI optimized code into library
+986588b6b6db134d5b6ec3a89846f632464270dd lib/crypto: x86/aes-gcm: Migrate VAES+AVX2 optimized code into library
+9c223e6b8773b8bdd39fc1c40688c07e47800652 lib/crypto: x86/aes-gcm: Migrate VAES+AVX512 optimized code into library
+658d917af789d7e51578e61b76ff8d42600949c0 crypto: x86/aesni-intel - Remove empty module
 
---===============7187517922045663910==--
+--===============5288035454744119624==--
