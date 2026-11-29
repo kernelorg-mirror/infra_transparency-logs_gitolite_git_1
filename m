@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0867113562178021818=="
+Content-Type: multipart/mixed; boundary="===============4920017659974194473=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sun, 29 Nov 2026 19:32:13 -0000
-Message-Id: <179598073312.3471633.5826315438225078163@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 19:32:19 -0000
+Message-Id: <179598073921.3471850.14394513908372361536@gitolite.kernel.org>
 
---===============0867113562178021818==
+--===============4920017659974194473==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/tty-linus
     old: 4f069ab1ec243e6b60dc438772905855c60774e8
     new: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
     log: revlist-4f069ab1ec24-ca20d5a011d3.txt
 
---===============0867113562178021818==
+--===============4920017659974194473==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795980724 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795980738 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1795980723-673a53aef9e7d1a58628e21a7eb2108d5dd5ee34
+nonce 1795980737-dd730002dff721b315749ce74f2e4a49275d7bd5
 
-4f069ab1ec243e6b60dc438772905855c60774e8 ca20d5a011d35fc25e328fe31ac47f7aae557c5a refs/heads/main
+4f069ab1ec243e6b60dc438772905855c60774e8 ca20d5a011d35fc25e328fe31ac47f7aae557c5a refs/heads/tty-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMfbQbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ItAQAMOh7szxZCjtxF8ffC+B
-RC2EdbYhhnnOVp67YN0pZDL5lHMKQa3BH4Zep52eyG6AXskjFHEjoWTPVOxc8T3f
-kodsrvWEsiVoHctaQU9DG1MMKxmkkFOnRcwtNYBm0T5MQiKaZxZWcTWrDau8ytEh
-S7M6p+LSZIDXC6Mh9D2mv/KF7Al4fJ2Fj5T2eUdcJHJSlChCElN4EzwmFed4QPMr
-mxUHPVTE+Ad5vXCy3rG9/22dOBhEz0zRFIg+AVBLkXbF2/rHl+4oWGB2hI9gVsE+
-7Map2MDDVKnMmhwPdPV0Za6RCWDfjYnEUHU/mwQVuNNRwtDNAFjTaS8iRYm6k/Oc
-t2IO3cW99ggRLa0gncaUL3iyasDCSwPUdvMNef5V097844MdKR/TTewdgIvpfrtM
-jc3Rj55O3CMv4Hol5UWB1lY3IZJ3fgqTCoRDIF9nDSP/WuI29DF/DphLoMb0z0zn
-Y+QwNBmmJ6MVOauFmino8swGCIAcXAOgySABy+oPSmzZWR9bvprIJ6hP7GLDYtRv
-WLm8qfiLYRlq4NQqdLO/DdW0hKacCFocycccw+8TsV3UdvUyMLqZbtwsru6FjNHd
-HNDhYcLTBEd/s4GGu36/0qCRUekpV6/mdU92KBxoND/NI4mOlH/VkrPcoYaPWq8W
-7MzuKXtqOxE+UeRuIC/EZoS9
-=Mfxd
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMfcIbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+gsUP/jdBRhbKltxLVNC4tUa2
+Fy24ES532nB5XQB7lHn9PqMo+gSRMO62lhLyNakh/iTqEyNnSaKIaQrVAdrM8/qO
+I4qu1q6amGv50t4WxNzvbbhxz/I+qSLjwsJUZkqNCN3w61RXba8eyM11BaOsIiid
+gxh/Gq4k8dtP93pimzzDQ262oMmTLetWsmVYUJBnp5puINb5bLZXzlp1vWu7J2d1
+iEdFW9McT5svx84rLP6+HThNIeLKmF+YuTLgQO2i2XyRYZvtJd4KPJE3kNvPFuh/
+91rWCXzVN69jFMVmHmvzUwJZP3Rv++zp3zG2ZYPB4iwolHIwjrGoR9KeVIPNHBvP
+I4c8cdtKcYd0b7hHrtyVGRBGGCI/10IwvoQGoNQuoYAJoPxse/RqJpK2gHm71N70
+L6im5arZpbm33GpvjDdq8PwCRUXo63XzBGPjIoQbFQcAbINsg6fmzbXotmNnjLDH
+9+H2tHeTgC1D5zmk+3N58+LZD5DWRS3di6LoXTIcbJI5eqJcCYtj99HaSN3LItYc
+hJXx1IeFD0n0bzcFEVO0RXXCuDvTZloP5M/WyH/6KLzEdi4j5pcgr3p4yEa9qsfa
+p9C8U9LGRDmQEdU2rC8MzScsglhUcvp2gUdJen8+pjpUaCXZH1Vci9cvzNuwLzhn
+xuF7JWD1qvcndFxBDvnTjd5B
+=MUxi
 -----END PGP SIGNATURE-----
 
---===============0867113562178021818==
+--===============4920017659974194473==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -73,4 +73,4 @@ c653b1a50661d1e936952c64f2825dc79486bdad io_uring/poll: don't claim real exclusi
 96c2460c9ed4034f7ef18265a5a11844b0da849c Merge tag 'ksmbd-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb
 ca20d5a011d35fc25e328fe31ac47f7aae557c5a Merge tag 'ntfs-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs
 
---===============0867113562178021818==--
+--===============4920017659974194473==--
