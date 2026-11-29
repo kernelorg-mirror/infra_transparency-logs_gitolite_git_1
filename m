@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4013866172663686776=="
+Content-Type: multipart/mixed; boundary="===============8784433005071927459=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 29 Nov 2026 10:29:07 -0000
-Message-Id: <179594814724.3074202.3113449531831099002@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 10:30:10 -0000
+Message-Id: <179594821093.3076756.927976186175490416@gitolite.kernel.org>
 
---===============4013866172663686776==
+--===============8784433005071927459==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,41 +17,40 @@ user: krzk
 git_push_cert_status: Y
 changes:
   - ref: refs/heads/next/dt64
-    old: 9b6dfa36747ac14baf14136b2832084e6fbcc09f
-    new: 68c4a393036c37619420d77eb17888f68205e1e6
+    old: 68c4a393036c37619420d77eb17888f68205e1e6
+    new: 9fc107eb98607171cc06f6a0cc429c73ed285e33
     log: |
-         1102ea95e82f4ad17cf914d46f3f7e2bdaee1a68 arm64: dts: exynos850: add ADC node
-         68c4a393036c37619420d77eb17888f68205e1e6 arm64: dts: exynos850-e850-96: add soc thermistor node
+         9fc107eb98607171cc06f6a0cc429c73ed285e33 arm64: dts: exynos: gs101-pixel-common: add BC1.2 completion time
          
 
---===============4013866172663686776==
+--===============8784433005071927459==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher krzk@kernel.org 1795948145 +0100
+pusher krzk@kernel.org 1795948209 +0100
 pushee kernel.org:/pub/scm/linux/kernel/git/krzk/linux.git
-nonce 1795948144-acd76afe5b76e2bc6f3d8be2fe7deda0ec892d81
+nonce 1795948208-ddf977752af471a6d2b3c9b63a859a27de9cd084
 
-9b6dfa36747ac14baf14136b2832084e6fbcc09f 68c4a393036c37619420d77eb17888f68205e1e6 refs/heads/next/dt64
+68c4a393036c37619420d77eb17888f68205e1e6 9fc107eb98607171cc06f6a0cc429c73ed285e33 refs/heads/next/dt64
 -----BEGIN PGP SIGNATURE-----
 
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsL/nEQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD1wevD/4ruReBX9K+RBSVg7FqKeZySX70CYVDnXTQ
-Rhw1ae3lKfb2fAUISKFlNzUvi/92vAx5zLt4lfR+vGqD/a1JuOS43TeYBnqpr5Gm
-Qh1Iru7bpL+M6wKtmpsWGuA1mr2wKTVwHzyjxoLS0zwHP/++t8g5bcAn4HTmvqKK
-s9Om3dahfHV6Y2yNi461iPYYFfRG+dTGUy512dQb2ibqZ5ZhcCJuEUwUZrFjzQE8
-94nrr3EaEMyXm36uhsJIO7P8w3gbzgJmCsCh5gR2fq9ZNKymddRQhat41mmsXEE+
-ETQX1E8Eb6xjCpJSBQxCMEa9mc8aeg8xlDNOowrWRv9eAZ8W+fZSrLQL+I/nS3Sh
-TsFcbNnIwqGsdpXQGVMsn/5OlzNZOrCa+f+cwz2rYG5S5IRI35dGwmWppG8RnQtF
-ZYwhD4n5w2XOlEY1QfygqTVGEZvS6YFZnKL6CIHJB1tpYzBWCY5CEuoe6dzk5aKq
-evuAUr1quntW9CXPJ1lyot+1W20WOOv2/ynvnHQ6/x1m3u/D8mP8lUKj+HjMW8GZ
-YvR/lrxXor2IQWkoOPAN7pn/4VR3QrlmJwPCUGVK+IDkgEh+ITa0GxgJbD52BPZi
-glmD2BMmhNBnsk4ljauXOHoQi+QSrvpXiLGccpUuSqIGJfONH1clZLCwfrbDxV9T
-T797C+UZRQ==
-=l0Q9
+iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsL/rEQHGtyemtAa2Vy
+bmVsLm9yZwAKCRDBN2bmhouD14VFD/90ZlwjsWhqSqt/BrcNKgDuXwa/82hQbfz7
+vmr002N0MXwTFJYe8wMNnICWO1SwG+QyUMSGPDcxM7GdG7loYgjvpkqCXJzEwxQF
+qqvPVJNHS8aMlswzLxH6BmDKX8Y+5P3pVkKCLDuRz0dXa7/sdckqww/+FvyfY7ID
+fLGFucAgO5cO1JEQ3knjXs9cUysU2qqQKbQ2xszgTgdV3SWwD5r4maYVtmvgZ8G5
+keU3jjpfxyKHu70M5bOF81qUFVyWrVswlKpD6z9eBoi5i5vPTgOd5i8+hY7l4U0m
+D6D5wuBg+JApb62PeSAbnlWvZCQf1QvyCeyaOmsC9jxJrggsUEaMAvohoNgPN+w1
+ZyG62xN8/HKT7xZ9CgurRTp2+IdQrupGH3Blgv0GSzXNnGfRrTFe3YpyYFhU1qVz
+uVhaB+zDo22eGHxb7olmqtTNyGCUmc8OWSZm+MDuZ1T7H+mOy9sWzU8T6NxuKTry
+xbOPctXXXtCFtGevbtUh3J130RsjS0dc/zfQt/oLl11dyA32YWLpvoxkFoYL24LS
+V3bffeIrWViWg3Jq1OTlI0xLZZ2nfDIMdDcze6q7mR6DcSUk8slMlDlJZ5XJ5E+/
+KeruF5zJL8Zs0l2IgIS9+qMr538eeyi/PnVNDPeMg6ePkd9DJA4imFp0DYwR29QQ
+/NBRqWjUEA==
+=EC+6
 -----END PGP SIGNATURE-----
 
---===============4013866172663686776==--
+--===============8784433005071927459==--
