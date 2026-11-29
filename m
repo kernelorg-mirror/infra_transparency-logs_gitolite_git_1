@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============1478318311858267553=="
+Content-Type: multipart/mixed; boundary="===============0645102803097789256=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sun, 29 Nov 2026 00:52:54 -0000
-Message-Id: <179591357428.2668110.17388602949544303293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Sun, 29 Nov 2026 00:53:47 -0000
+Message-Id: <179591362718.2668613.2626811630730510197@gitolite.kernel.org>
 
---===============1478318311858267553==
+--===============0645102803097789256==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: 946d9ed1aa021d572467a1cdcdc2991f89b788a1
     log: revlist-bb13fcd7f438-946d9ed1aa02.txt
 
---===============1478318311858267553==
+--===============0645102803097789256==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -55,4 +55,4 @@ f93eb7cfc4bfa5d46340f360873726e3e77f2365 Merge tag 'efi-fixes-for-v7.4-1' of git
 088c27249716d8484acbd2fb2bc89f301e11cba4 Merge tag 'cifs-fixes-7.4-rc5' of https://git.manguebit.org/linux
 946d9ed1aa021d572467a1cdcdc2991f89b788a1 Merge tag 'spi-fix-v7.4-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/broonie/spi
 
---===============1478318311858267553==--
+--===============0645102803097789256==--
