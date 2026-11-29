@@ -1,26 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Sun, 29 Nov 2026 07:37:01 -0000
-Message-Id: <179593782116.2954959.9613157862485890158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Sun, 29 Nov 2026 07:40:13 -0000
+Message-Id: <179593801370.2957904.416462218801545260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tj/cgroup
-user: tj
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/for-7.5
-    old: db5a3d08c70b0c656f5455251fadb9b459e9374c
-    new: 3aeec6cbfda2c7e08ea465a346be28ee8d1fef58
+  - ref: refs/heads/master
+    old: 76865f2cabe30951bfc02a2549885b39a828e677
+    new: d4f127d49c8ef3e915e08b19c374bc167beb1a8f
     log: |
-         3aeec6cbfda2c7e08ea465a346be28ee8d1fef58 cgroup: fix the css parameter names in the descendant iterator docs
-         
-  - ref: refs/heads/for-next
-    old: 14dbe5fa6933de380a1e75dc5ad83c22eef70a0b
-    new: 7da6eb0e0177edff74d288f94511fa55155d8477
-    log: |
-         3aeec6cbfda2c7e08ea465a346be28ee8d1fef58 cgroup: fix the css parameter names in the descendant iterator docs
-         7da6eb0e0177edff74d288f94511fa55155d8477 Merge branch 'for-7.5' into for-next
+         d4f127d49c8ef3e915e08b19c374bc167beb1a8f foo
          
