@@ -1,61 +1,41 @@
-Content-Type: multipart/mixed; boundary="===============6452304465124645920=="
+Content-Type: multipart/mixed; boundary="===============5697252765611943188=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 29 Nov 2026 10:31:01 -0000
-Message-Id: <179594826189.3077488.11310709336530975315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Sun, 29 Nov 2026 10:56:47 -0000
+Message-Id: <179594980782.3094719.280886855614588722@gitolite.kernel.org>
 
---===============6452304465124645920==
+--===============5697252765611943188==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/krzk/linux
-user: krzk
-git_push_cert_status: Y
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/for-next
-    old: 9303eb1a375824bc4a5d4cca21a5c5954a871f3d
-    new: e8ea0df3106d95bc48a14a275e49946510351cba
-    log: |
-         d729084edffe8eaa4cbcb23f3e48ee1695f718c0 dt-bindings: arm: samsung: samsung-boards: Add Samsung a20e
-         9b6dfa36747ac14baf14136b2832084e6fbcc09f arm64: exynos: Add support for Samsung Galaxy A20e
-         1102ea95e82f4ad17cf914d46f3f7e2bdaee1a68 arm64: dts: exynos850: add ADC node
-         68c4a393036c37619420d77eb17888f68205e1e6 arm64: dts: exynos850-e850-96: add soc thermistor node
-         9fc107eb98607171cc06f6a0cc429c73ed285e33 arm64: dts: exynos: gs101-pixel-common: add BC1.2 completion time
-         e8ea0df3106d95bc48a14a275e49946510351cba Merge branch 'next/dt64' into for-next
-         
+  - ref: refs/heads/keyring_gc
+    old: 74eb40aca4cf7f46fff6ef42c0d2295a847a9769
+    new: 471fb03ff4e17b566110579d785de5c229364542
+    log: revlist-74eb40aca4cf-471fb03ff4e1.txt
 
---===============6452304465124645920==
+--===============5697252765611943188==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-74eb40aca4cf-471fb03ff4e1.txt
 
-certificate version 0.1
-pusher krzk@kernel.org 1795948260 +0100
-pushee kernel.org:/pub/scm/linux/kernel/git/krzk/linux.git
-nonce 1795948259-1543e83223cd38a0a2191a02689788e40d3d3cab
+6d98abff1f76af8df636ffb412cd07ccf3eed564 KEYS: Move key garbage collection to a dedicated workqueue
+17561f37ad3a215ccc9b0bf587308425e37b1970 KEYS: key_garbage_collector(): process in chunks
+646a03699b18f40612099577b7be5ccdd8ab726d KEYS: Add key_gc_flush() for draining RCU callbacks
+40702e2951ed151941d08d8e5aa738207bf6ddb5 dns_resolver: Move the key type into a separate module
+6c9a892f599399371d6d189fbc6c72ddb59f8419 NFSv4: Clear idmap keyring cache when the last client unloads
+040438b88c0604e5672ced70ddb9631191b8aeab smb: client: Clear idmap/SPNEGO caches when the last session is unloaded
+19e1e525c7a33e0357b5981ff282efbca38666a3 s390/cert_store: Start tracking subsystem keys
+21a31aae10016f54519a434cb91d993f68d80c55 rxrpc: Release conn->key when init_connection_security() fails
+69162a23a423396b661e288fecf078239470f961 rxrpc: Move key types to their own module
+9dfcd552fe64697fa4e6a99296c399567cfd617c KEYS: Pin the backing kernel module for a key type
+471fb03ff4e17b566110579d785de5c229364542 KEYS: Remove key_type_dead
 
-9303eb1a375824bc4a5d4cca21a5c5954a871f3d e8ea0df3106d95bc48a14a275e49946510351cba refs/heads/for-next
------BEGIN PGP SIGNATURE-----
-
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsL/uQQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD16AjEACGA1azwrcL14iVaeA8Ue8XQlvu7IuETmHh
-LXxEorJUImYmCGdNZuW2cGsgP/YEyLzTMuRnW+K7cslXxiiLven06GbAI9ryerys
-jOI/EZL2ajRwSEOPSSA3aUUC4S6qbNI3JXcvbFhLAavrX1hpisO6GFDkV8f0urK9
-iIIwMVWGTHOKp9xhmXKkXmWzKKonFp+3IaKPoznRtzEgCn/1cw6q2iuhBiJWPx+W
-slAbNt/tKlLgECtWkh+2I2eP6fSFVsB5Z662v/mXBEa12+W0QMxXeoKQlHNgZ2D7
-51qUrlP6XUWDAZBSoyGxzaX2GJhtq497vdSyxrK7qCJDX5C5rMehvb3K2SVsySis
-dnL94gYnpZOHLt+dXgls4/BYdH0bd1pa7QGe2g9CBkWTXeTdL8EbBJBnqlucU/Lt
-a1/8NLLdEPy+7LkmquAR3bXrUqdSVR8FNrXh0SEeFiixpveNL9F+mqtSX0vJBNqZ
-fhcZLPH93chmuJAex1Pjm/A4cLxXazhW3ZHNm7UjWnK6+o642EpMc4KLx1kt3ol+
-/FLl2Lf0Wp0dZJ6eey/auXD/pslTcfLXrGfgtD8pblLCO6otmdulZUwAyPkDOxkz
-Mh1r0Q8XZ8uKDiIQc498w1J+pBI3gHWbS+56YRBDgb4Ag3y13ImX2CgqWwbafPmd
-/WSpGt2RkQ==
-=I3++
------END PGP SIGNATURE-----
-
---===============6452304465124645920==--
+--===============5697252765611943188==--
