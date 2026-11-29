@@ -1,75 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============0577946047452605116=="
+Content-Type: multipart/mixed; boundary="===============4710516199391829977=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/liveupdate/linux
-Date: Sun, 29 Nov 2026 17:08:06 -0000
-Message-Id: <179597208652.3364969.9410745292692710439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Sun, 29 Nov 2026 17:26:37 -0000
+Message-Id: <179597319739.3378512.2515660816054651216@gitolite.kernel.org>
 
---===============0577946047452605116==
+--===============4710516199391829977==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/liveupdate/linux
-user: rppt
+repo: pub/scm/linux/security/vulns
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/kexec-next
-    old: 2b299d959a9f2efde0b82cc12aace8af161e9a32
-    new: 3e512cfe30c138df4745ed7d8696a2db9a7a25b2
+  - ref: refs/heads/master
+    old: 2758f7e84581095b3331ed6feeb8e62b784a6d07
+    new: 9315724b1c238248d8cf0a7f8f4c710ee24b2c50
     log: |
-         3b820d9ea123889498bce35524f48ac56a4de180 Merge branch 'kexec-fixes' into kexec-next
-         3e512cfe30c138df4745ed7d8696a2db9a7a25b2 Merge branch 'kexec-7.5' into kexec-next
+         9315724b1c238248d8cf0a7f8f4c710ee24b2c50 finish 7.3.4 review from greg
          
-  - ref: refs/heads/liveupdate-7.5
-    old: 42d8a0391fc6240de514a3a73306e1766475a61b
-    new: 89b624f9d2f0344500bbea673ca15f3fc3d7ec61
-    log: revlist-42d8a0391fc6-89b624f9d2f0.txt
-  - ref: refs/heads/next
-    old: 7db2cef8a4d4c4d5f6af2bac3e0dab0dc15581bd
-    new: d337bf7fc9576e2c27714a440acc1508d79264e5
-    log: revlist-7db2cef8a4d4-d337bf7fc957.txt
 
---===============0577946047452605116==
+--===============4710516199391829977==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-42d8a0391fc6-89b624f9d2f0.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-4b76114cacf0a8ead6ea7e3ab277802f20941c1d Merge patch series "riscv: Enable kexec handover and live update"
-db8da4fd667e1b4db5408886e88267108957ff98 mm/memfd_luo: don't use memfd_pin_folios()
-a3b09ed0fac53d4a345f5bc6dd2c2a9bcb219601 liveupdate: luo_file: allow keeping private_data from retrieve until finish
-e20123f01c22017935369cb56b0b551082a906e8 mm/memfd_luo: keep memfd frozen until finish
-0e4b7767619b5933d445a50744afe87f97b08452 liveupdate: drop redundant lower-bound check in luo_session_ioctl
-48fa451f3134c3f5990d3836142109f8ae90da96 Merge patch series "memfd_luo: keep memfd frozen until finish"
-6a435c7baf74d274ff9d6629b8d3b0298129eccb Merge branch 'lu-pci-preservation' into liveupdate-7.5
-3c7a9caf484ed44c71101eb27b63147bb2d0fb74 kho: build KHO objects into a single kho.o
-50ae3858fa14e2e2f9886d77bd3bb9239e802043 kho: use acronym for KHO .c files
-419644f1b6e4c660bf27c7afc6e166347ba73458 kho: move kho_{block,radix_tree}.h into include/linux/kho/
-a671e49e2b950ec9ba054ebe53fb9ec372ad3cfa kho: use unsigned long for kho_preserve_pages() and co when KHO=n
-89b624f9d2f0344500bbea673ca15f3fc3d7ec61 kho: fix kernel-doc return for kho_alloc_preserve()
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795973192 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
+nonce 1795973192-9ea57adc3c25749cb895c73574154e2f6a901ca4
 
---===============0577946047452605116==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7db2cef8a4d4-d337bf7fc957.txt
+2758f7e84581095b3331ed6feeb8e62b784a6d07 9315724b1c238248d8cf0a7f8f4c710ee24b2c50 refs/heads/master
+-----BEGIN PGP SIGNATURE-----
 
-4b76114cacf0a8ead6ea7e3ab277802f20941c1d Merge patch series "riscv: Enable kexec handover and live update"
-db8da4fd667e1b4db5408886e88267108957ff98 mm/memfd_luo: don't use memfd_pin_folios()
-a3b09ed0fac53d4a345f5bc6dd2c2a9bcb219601 liveupdate: luo_file: allow keeping private_data from retrieve until finish
-e20123f01c22017935369cb56b0b551082a906e8 mm/memfd_luo: keep memfd frozen until finish
-0e4b7767619b5933d445a50744afe87f97b08452 liveupdate: drop redundant lower-bound check in luo_session_ioctl
-48fa451f3134c3f5990d3836142109f8ae90da96 Merge patch series "memfd_luo: keep memfd frozen until finish"
-6a435c7baf74d274ff9d6629b8d3b0298129eccb Merge branch 'lu-pci-preservation' into liveupdate-7.5
-3c7a9caf484ed44c71101eb27b63147bb2d0fb74 kho: build KHO objects into a single kho.o
-50ae3858fa14e2e2f9886d77bd3bb9239e802043 kho: use acronym for KHO .c files
-419644f1b6e4c660bf27c7afc6e166347ba73458 kho: move kho_{block,radix_tree}.h into include/linux/kho/
-a671e49e2b950ec9ba054ebe53fb9ec372ad3cfa kho: use unsigned long for kho_preserve_pages() and co when KHO=n
-89b624f9d2f0344500bbea673ca15f3fc3d7ec61 kho: fix kernel-doc return for kho_alloc_preserve()
-58580b3f200fee68eee17425aa78ee87250161e3 Merge branch 'fixes' into next
-8c9acef61175b61de6110baf7802f528a04465e1 Merge branch 'liveupdate-7.5' into next
-d337bf7fc9576e2c27714a440acc1508d79264e5 Merge branch 'luo-internal-api' into next
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMYEgbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+e38QAJPSE3Je27yNEnHR2jGl
+JBsvVcUpLyD/jfSm5MWBpLmSnNM9Xy9OIaL66uOMMc0iuQzBgNTGokc9l2fBjVEX
+xUACI3MPbn6GS3MxfRZAYy1XyOmwSVCd3jbjRfLxL4j+I5DPtVBUlD8f/h9JvlS1
+g1GBIqxEwrsH5fnJHXqZLdkWROoKDF/gZaWBkhlNxg2+psuRDfd5TGFJw3n0C3Wp
+VCiryAoZ28SzC3xYo4bbnUWx4Q/rdS/aA0M1A+HozSTCozE+yzFMa7JV656RF4eC
+OLzghGlEBIDSJ+el0g9LPo9EcXaJBjqYsdv1fhXc6bkTet8IK2ijjrF+0/FP4htz
+dEoJ9nAqoVzKvLTWfei5YQrUF1ZCPTZHn04betT7UTVkFfT0wUg6TyVmuLYZrlqa
+WvHPZ+Spf8LIPJp6r3GssF+3H008dXLhxcu+204Wgt09m2txS5me6WM5rW438EAi
++C7Qcn4OiLSarE5iGAD1vlgEcryPaWNPjdCngdnhjgGoostGgzTd9LSAuMNDIbnX
+c4kQ78ReelFWIbevoimYX/0V/wrYsl0Tqw0l4bBeK0UssKnGIfcXSQm1XTQXXc+u
+g8oUsbAN3VDrcf0tSHO3HgrrPPWdsHtJVVYOyTybpByYW7aN6z6EcQUQlrKtYtWS
+ddvmqQD1EM2MatYzdrsn0M5V
+=QXLZ
+-----END PGP SIGNATURE-----
 
---===============0577946047452605116==--
+--===============4710516199391829977==--
