@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4893014388402425253=="
+Content-Type: multipart/mixed; boundary="===============9068420634142247860=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 29 Nov 2026 19:31:54 -0000
-Message-Id: <179598071488.3471116.10399910148015082759@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 19:31:58 -0000
+Message-Id: <179598071880.3471304.766019902416886384@gitolite.kernel.org>
 
---===============4893014388402425253==
+--===============9068420634142247860==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/staging
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/staging-linus
     old: 4f069ab1ec243e6b60dc438772905855c60774e8
     new: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
     log: revlist-4f069ab1ec24-ca20d5a011d3.txt
 
---===============4893014388402425253==
+--===============9068420634142247860==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795980708 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795980718 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1795980707-b044216aff11678bb4e4f2144c6727bd51567acd
+nonce 1795980717-ed4a9c59d3d46235d2088bfd7583efede89c493f
 
-4f069ab1ec243e6b60dc438772905855c60774e8 ca20d5a011d35fc25e328fe31ac47f7aae557c5a refs/heads/main
+4f069ab1ec243e6b60dc438772905855c60774e8 ca20d5a011d35fc25e328fe31ac47f7aae557c5a refs/heads/staging-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMfaQbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+YjAQALeF0Q5IHQaXPPPc2is5
-3edgkVklEURXPdPvGF/T7L5v2duLTnejgg51M1ozMcpDATyT50zCvGp3R4YRvLxz
-CcotdZ9JOlol70ZNUMatz1hz1h3GWDuSq9pikbph9pFbu70QEe1B3u7KdXfJPW3+
-PEf0dx4EGBC72wY5CETW0r0PqGtKk4+bMedy+IeAor5+7r70agi4hVr++bqrQxor
-hAcAbwlP06ANrcTA/16sOsZiaf47fMpQfH+D3OpGkWbn+NucemXiysIYczTxKlEK
-vzyj20Ec69+N+OjrgB5IKiXlj/sXNE9mNNxZ8EepGgivta8pVJFp29rJAcjtB1Ea
-ktKNTceNjmtYvIcHI7M4YbcTgs1pm40cPR7/jHBrZipmpcoPGfeY5kb0eUCXLqJe
-/qSF/DppVYDgwKN1GpDAjn/9yDefbj/Sf//ACT6kQGoX+cVJWuquOpxPhhOPB8zc
-hE/YGGmm1C4w0EHIL7VT7JPA3CFmbna1E41QoaFRhYhIFRPwprs7mBCdaRRw43Y8
-N58SgTxMozYYnDGgNoC7OMA5Jzh3B+2ZHu5pPMeycdWVb1CX3EKPuLI053BQ4YOv
-2CcD/UzPjKW57KWEdNLsnPNjfYNCIMvH9Jde3uq2jgyVL9X5n7GEVgnthyfE71tw
-JGi9c2EBa4NxzcuDpgBvhY7E
-=OZbZ
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMfa4bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+5DcP/1gUJPUOwnnB44pTbxlX
+SkZIxudFIf9FKKIxN40sks9oy9O5JDhyutefMfkFPZw3xrAeKQJ13kNu6PLHDqb5
+UMLxoxbQpiInoPTi8VZBqLr296jH3IyX9UI6AKCGvkO+0yB+4sQuo9Apl5CN9dNg
+xJdtwOjIkRpIdm4PinS7QJeRCEJcml4s7IIG89uBFo1K7q2daS77KE8EC/j2vHAY
+GH02K/sYzDRiOHWGfBM0QaVY2N+V/PZWPwZeUAJEWbMR/7p4naBIwUzaMplFU56X
+dNcF8o01i+pJ1iyE5aL5dW0Z0wMTsIm72qfoHKEjULXNBoYxLUKShlRA6+rdKeoT
+q5vxM3p4abt7f7K7tjQZGFnqTkaOFPa2pBppxSA3+YbWjmSm6Qcf2OcaGEl4jvIG
+VN37ENuVpt5I7DjynjPQJEnPV7bLiMHlbSMFo6li2gGCFEWhG2rNv5w7uCwCGSws
+Qe1euLW+KphKjQRpebk4bBufryYNC0LuUeIxq2Bzi36m061RVznauRbKL85ZkC1Q
+4g+9z/1292Dt29dch63Ux0WUMOF7Q+Lre8pkniOTz/joCRP5vKzvudm5hUvQkr8M
+AjbWAKkrYYOQZRjPYO8mD+qBXePKlrox1F9tJKnoEFzJ5JM07N67gMLW5SQl9g04
+81lFQ32hzBgCpnk/7rmhhkVZ
+=Ro9j
 -----END PGP SIGNATURE-----
 
---===============4893014388402425253==
+--===============9068420634142247860==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -73,4 +73,4 @@ c653b1a50661d1e936952c64f2825dc79486bdad io_uring/poll: don't claim real exclusi
 96c2460c9ed4034f7ef18265a5a11844b0da849c Merge tag 'ksmbd-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb
 ca20d5a011d35fc25e328fe31ac47f7aae557c5a Merge tag 'ntfs-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs
 
---===============4893014388402425253==--
+--===============9068420634142247860==--
