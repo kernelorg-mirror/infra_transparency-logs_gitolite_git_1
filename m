@@ -1,27 +1,48 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/alexs/linux
-Date: Sun, 29 Nov 2026 13:01:36 -0000
-Message-Id: <179595729663.3183624.4985259573553328310@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============5471984955981411106=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sun, 29 Nov 2026 13:11:25 -0000
+Message-Id: <179595788559.3190951.685373756544700067@gitolite.kernel.org>
+
+--===============5471984955981411106==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/alexs/linux
-user: alexs
+repo: pub/scm/linux/kernel/git/jejb/scsi
+user: jejb
 changes:
-  - ref: refs/heads/docs-next
-    old: b25dfb30dde02eff911950646bd9d6060337bd98
-    new: c04b7ba304490538fbe21f4ca0a2d22556c6519a
-    log: |
-         8ac5aaa117f39d6b786069e47fe716ef6f779ca1 docs/zh_CN: update admin-guide/index.rst translation
-         320d67add5b821eaa27b3ca3e86231022ef1d3f2 docs/zh_CN: update admin-guide/README.rst translation
-         a11799b1d49b6f9db5aabe74ce9d66b5bc870434 docs/zh_CN: add media administrator guide translations
-         99f160a7a6408e9c8c9eebe3a722ce408e31bdb4 docs/zh_CN: reorganize process debugging guides
-         8333a06c7e7fc1cad05072cbacc4c33f7dc79e3b docs/zh_CN: update magic-number to match upstream
-         139d2ecde2cc40d34dc2449109e908ac970642c7 docs/zh_CN: reorganize media driver API translations
-         13ce52b4d0513681bfbf9eeaa742d2c406005a02 docs/zh_CN: move GFS2 translations into filesystems/gfs2
-         2f24a043f1bb379a0f3abca808db9259bbb5b0e2 docs/zh_CN: update networking/xfrm/xfrm_proc.rst translation
-         c04b7ba304490538fbe21f4ca0a2d22556c6519a docs/zh_CN: remove stale Original fields from SCSI and IPE translations
-         
+  - ref: refs/heads/fixes-base
+    old: e550f2b2b4aab4c5f12db89d04d8978ce4ed7b4e
+    new: efd68f17acca65f581b9f2fa9ba50c8643ab544d
+    log: revlist-e550f2b2b4aa-efd68f17acca.txt
+
+--===============5471984955981411106==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-e550f2b2b4aa-efd68f17acca.txt
+
+e0696bf65006d888c713ff54269c7fd32bbe62a7 scsi: rpmb: core: Guard frame requests and teardown with mutex
+7bc9b854cd68ed2d06949540ca18a44368569c64 scsi: ufs: rpmb: Decouple device lifecycle from devres to avoid UAF
+b1de2bd5a4d64d190156aa442c5295ce635f9992 scsi: ufs: rpmb: Drop the unregistered ufs_rpmb bus
+040d27029306f59a78c3af32f665693590244043 scsi: scsi_ioctl: Require write access for the depopulation commands
+cbd9818ebed38fd8ddd6af7335d60908aceb93f4 scsi: libfc: Fix rport kref leak in fc_rport_enter_ready()
+947d8e9a4d1ea6cc71427e7f701e5c2cf35391c9 scsi: ufs: ufs-pci: Check hba->vops in system PM callbacks
+7470a1f2a84d68d177560b78388e640771b6b94a scsi: lpfc: Fix race conditions in ELS retry handling
+a410375a249c4f9e1eb3d7f2c864d3f4ef4b8365 scsi: scsi_dh_alua: Set handler_data before alua_initialize()
+dd6ff53a2706628cdd08edb202e36153de22fec9 scsi: mpt3sas: Fix off-by-one in NVMe PRP list transfer size limit
+9f9e0b1e5399045982788a954d3461de894e40c7 scsi: ch: Remove the minor from ch_index_idr after device_destroy()
+3ad578b22f7a34a2391ca8910dfc931b01cc94f6 scsi: pm8001: Offset hardware queue index for MSI-X pre-vector
+14bc5d239dddb3ce1264de74b8460c0a61745563 scsi: mpt3sas: Fix out-of-bounds cpu_msix_table read on CPU hotplug
+b30d7199af282be0a0db7f92fd8916a8ffa3d3aa scsi: target: iscsi: Run the Time2Retain handler in process context
+6b745a4ae88a38871421eef2fd995cd308abce0a scsi: target: core: Disable protection processing for zero-block transfers
+fb8fd1da808feef6af8686986fedcfe45c693dc8 scsi: target: core: Compare all six ISID bytes when identifying a nexus
+def1745a6a8bc44b39e8670c737c27fd38b3595c scsi: ufs-mediatek: Use devm_regulator_get() for the va09 regulator
+71b5da0b45fb83b590f1ec3df5361c7754b0e113 scsi: ufs-mediatek: Restore the M-PHY power state when va09 disable fails
+efd68f17acca65f581b9f2fa9ba50c8643ab544d scsi: mpt3sas: Validate data_out size before SMP link-reset check
+
+--===============5471984955981411106==--
