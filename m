@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8819852669383764273=="
+Content-Type: multipart/mixed; boundary="===============6940530265418368788=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 29 Nov 2026 13:34:01 -0000
-Message-Id: <179595924117.3207051.9689957651080019937@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 13:34:07 -0000
+Message-Id: <179595924783.3207362.8676472453591914415@gitolite.kernel.org>
 
---===============8819852669383764273==
+--===============6940530265418368788==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/staging
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/staging-linus
     old: 7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046
     new: 4f069ab1ec243e6b60dc438772905855c60774e8
     log: revlist-7cd8495c0f16-4f069ab1ec24.txt
 
---===============8819852669383764273==
+--===============6940530265418368788==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795959231 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795959247 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1795959230-938a389323b0202daa5a192e5305dcc52284acdc
+nonce 1795959246-539419239a84b8cce00199f5503d093059167923
 
-7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046 4f069ab1ec243e6b60dc438772905855c60774e8 refs/heads/main
+7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046 4f069ab1ec243e6b60dc438772905855c60774e8 refs/heads/staging-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMKb8bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+4ksP/1wy+oaW21jKCnYwF80U
-jZomD1SwXQaZ3OqJh4u7aGqjLmI4s2Xf1W48kmH9ckxWsEQBy6tVw5OMMa054XMB
-d1vZXXFt9FIqvXvp30K3pBe5lc5pjmITG+/9P4n59vb0wysMYpj87GLjmCe9ACDZ
-ARFamKisG+rYyKh4lJScgLS8UAekUUfxm6BLbL1ObmZrDWj9sf71Ty20DUxloIHl
-gcdqVlb6T+Zmw7JQTknXU6yPZ5s9m/Rf1lIN+QXAID20bypudtZQP4ICYDhWLNTl
-oV7EcJwVZcUXydYTXvMgznm1sKZqtRgmqko/bhGEtNTSsRjGMfYEX7pIuLvKZvjJ
-k/w6mVXf2FCx7oz7T9sAwW1BWh0rcNP+Ap3NNID/LohSXsHodM3t/tdIbrrqFrBw
-gWKXFz0bpk55m3zgHDzl5yxQTRZPBVJDKVZV2sUnlyOL7iiKg+mqZNP7xAOXy1+4
-uV6WrZwF0GgIUFTD0JLzqyy7zOM1o6CYh8+wkVvnMn5cAiwZo8HwRORtB7QZYQZp
-ClgZvISaoPIkuzNp+oEdu/F/JnXzt1i7jeqEtLMtgsl5kS6mqujqXM/9SyUCthsG
-EZY6ITAHHpjOMGZFBo7KsDbFaMUkBVcxdhGq0a1m0P7HAu7FVTISgQ0lNHz+YPos
-0iP4jiYvLeGtvs1GF02oV3Z0
-=xKEe
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMKc8bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+Q/oP/11VEStPY8KWgvsqy+2D
+x3vR44wejXXnze+q+8WH2b1/wsBIz6/0pPidXY9q5iDfHFR/wQYIgnBYJiRCuHsr
+TvymJtrupOxvcLlfLcTO91mbn205ae44ZtQONMPJ/4Q1JrjuJnvm4SAhAPYF/9eu
+e5XybGZ1kZSndcajTj8iooHJESpmbtL87lM2L/V1+ccHMWEsBvCnfLr6thPZtdnc
+iZ2YQ9cLdjNtwjL3B+s5AqjbU6yCwd53aTySwIa6M3t5KQy96kRtGlgwwW0SoyDq
+QNgopD8z6Aco99PfxjO+/NzgQk4oMM0fHLvDhJE0X+GJAU/t3wmcfTbQ7J00Nf+U
+ZCJKbhJuUBk42blObG3Jf2dRof8ZZmh2z32HCyRDenBy+CCC/oap8PKpcLyTYHM+
+4Kpc7bN22ecwhvO8uVyAKdfvzSYeEWOdh+mP2VsBXeD6d7Ibx1F+JF7BveNQBp9M
+l4S4Wfu6c+K5vug2A4PSSMEsRrq1CHWBtgEszuhSGBNY8FiWA32jfM5RIGi6/laD
+4dDZMPeJnl3ySL/HYe0rlgG30hMNXCt1MOZ5tqBwb00ngXjhL09e7WPndWbU549h
+j8a/73cx6FrSOjcspUHCI5+k1cML791W5RLMNNTWQNWGBVW9IprBT5x5Ho8Ev7kx
+Tijfae/61IIsnHjccrUnLdzI
+=H5UU
 -----END PGP SIGNATURE-----
 
---===============8819852669383764273==
+--===============6940530265418368788==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -135,4 +135,4 @@ f93eb7cfc4bfa5d46340f360873726e3e77f2365 Merge tag 'efi-fixes-for-v7.4-1' of git
 3dbdc13bd4b313b3d94c0f719378a4641a39db46 Merge tag 'block-7.4-20261127' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
 4f069ab1ec243e6b60dc438772905855c60774e8 Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
 
---===============8819852669383764273==--
+--===============6940530265418368788==--
