@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1659116558676293548=="
+Content-Type: multipart/mixed; boundary="===============6751396583604300894=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sun, 29 Nov 2026 19:31:25 -0000
-Message-Id: <179598068589.3470582.17958192336531973490@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 19:31:31 -0000
+Message-Id: <179598069126.3470796.18078174004651307661@gitolite.kernel.org>
 
---===============1659116558676293548==
+--===============6751396583604300894==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/usb-linus
     old: 4f069ab1ec243e6b60dc438772905855c60774e8
     new: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
     log: revlist-4f069ab1ec24-ca20d5a011d3.txt
 
---===============1659116558676293548==
+--===============6751396583604300894==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795980678 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795980690 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1795980677-78016a475bea80a95239e4a1ae50ec6044e50b0b
+nonce 1795980689-c932f30f9ea82acfa5fccd2d29023196012e3673
 
-4f069ab1ec243e6b60dc438772905855c60774e8 ca20d5a011d35fc25e328fe31ac47f7aae557c5a refs/heads/main
+4f069ab1ec243e6b60dc438772905855c60774e8 ca20d5a011d35fc25e328fe31ac47f7aae557c5a refs/heads/usb-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMfYYbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+MV0QALpVcB2d4xfJXx487uVN
-4EtvviP73vHeujKNlvwCnAvYzlV577hG6uDFYayfdk/uz19BwRNM40x6f3xcrnyQ
-+k/nUcgwxWRQi6EcNDIVnZStEOvpyR6C2qiPi8/M4yI8T4AyenoLHTcBFrRVaMCH
-FVAphYoE7ZTv4dACZ9OjauDpgkrqnJ7fagrhatMWJJVHwFkm8kzXUYp2qHlnLtUY
-4TuyX5Ibn5qLA66cBsek+9gJ7h3chQRgWz9i3nbf7n/pqvDN3BQirJ1FZf4pLadp
-4IhP7SxE3EXOiEnqXXGS/VuTO9kFEAEU7o4XChuDX5WKJZ2o7bvy6NUhzAinNzSF
-F3QGxxaMl20cHFBjVJUt629TLZzfSolNUkoHPQNCmiAFfqIzxpvS8FERyrYt7Nty
-xOjq9eF4D/kRpNVQxqs/pb8txekXLuL6fgITUDgkgbQTFR/fJPcqyUo9EorCxTmH
-QOu2TsmIqWxT7Fx8IIGk/EwC4Cdr/t6VxSs6Yl9yYGwjyJPsFLPiwu153l3cRo2x
-sqfQ0c6Gnq+eLYnUJsDM0ldGWOVBzQZELeOxJOdFtPgjIVDfmpdLnxa6bbbAW41O
-Ff4DNx11pvTqVlnH4KloUGVnfgso4E5OjUroWYuoKm1/cN0eEP2vARdVgEcOWoAZ
-YnWgsUcHVP7wks1S9jE1ukNP
-=X6gb
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMfZIbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+WuEQAJd+Wjz5MEw2sxTg84RB
+QkS6xzY02pguNN69c2YIBKc9ObYeSKZ1wJhIXvu0I0hBHU6Mu7ac9eWlXFt5114m
+ChnPr2zNRF82WVZt1TDbUFr3qg5HAjoAf8QUlf2/YeuDPoMgpcME8cUd8wKHpFLN
+bpfIAux/Pl5bDFfEFCPfoErTPP1YIj8PhUTmWeiBw3HXVdxMytGFfhHfFUu/2c9D
+z9cKwbXrlQ84UJrNRA9mw76Q4v4N5VdDMGpXia0IZWfsNjbANdDvMoI2jlWLe5in
+wrsWIrwOEK12HoL+xyvCGURCOmX1OVJbodOIwHOd6RCZfGVcEe3IavrMDb0j9CX8
+Iy5mbAadIK5tRuYjnk+GsS8/gna+IpR+J6k/Rj4Gb7lQgfsd2CL+wprpWcBXNkzQ
+vF90KYTEETwPOdqF0aJxHM/aR+n1zsXgrcQ09lfCh/QP6or9BdQL1m5mC7OK5rWs
+VT6oDf3SOdBj5AZCm1xd8W1XebqvQ6nkPI1i0wpJ1dhwuBfRduoDDIO1LaaAOWvq
+3A0rc3/bHyVXCGD2UdgIGDe8UbQ2sD8qOF04PCe7x1n5pnkGRLMao6kiGLKPz3vm
+4vdXhMku6JO3G8s8YhLnk62dH+Anskcu5soVTwzf7pKfH7f0lCWNNdLYEz+UMCsv
+jjjKPUU1ExBAHBQVVAgqLiMq
+=Q1wP
 -----END PGP SIGNATURE-----
 
---===============1659116558676293548==
+--===============6751396583604300894==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -73,4 +73,4 @@ c653b1a50661d1e936952c64f2825dc79486bdad io_uring/poll: don't claim real exclusi
 96c2460c9ed4034f7ef18265a5a11844b0da849c Merge tag 'ksmbd-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb
 ca20d5a011d35fc25e328fe31ac47f7aae557c5a Merge tag 'ntfs-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs
 
---===============1659116558676293548==--
+--===============6751396583604300894==--
