@@ -1,57 +1,57 @@
-Content-Type: multipart/mixed; boundary="===============6940530265418368788=="
+Content-Type: multipart/mixed; boundary="===============2765786093098578103=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 29 Nov 2026 13:34:07 -0000
-Message-Id: <179595924783.3207362.8676472453591914415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 29 Nov 2026 13:34:28 -0000
+Message-Id: <179595926819.3207633.17951093903134743420@gitolite.kernel.org>
 
---===============6940530265418368788==
+--===============2765786093098578103==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/staging
+repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging-linus
+  - ref: refs/heads/usb-linus
     old: 7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046
     new: 4f069ab1ec243e6b60dc438772905855c60774e8
     log: revlist-7cd8495c0f16-4f069ab1ec24.txt
 
---===============6940530265418368788==
+--===============2765786093098578103==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795959247 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1795959246-539419239a84b8cce00199f5503d093059167923
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795959258 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
+nonce 1795959257-b7f6627ac8e97eec9093eecc6a3b33a647a57cb0
 
-7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046 4f069ab1ec243e6b60dc438772905855c60774e8 refs/heads/staging-linus
+7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046 4f069ab1ec243e6b60dc438772905855c60774e8 refs/heads/usb-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMKc8bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+Q/oP/11VEStPY8KWgvsqy+2D
-x3vR44wejXXnze+q+8WH2b1/wsBIz6/0pPidXY9q5iDfHFR/wQYIgnBYJiRCuHsr
-TvymJtrupOxvcLlfLcTO91mbn205ae44ZtQONMPJ/4Q1JrjuJnvm4SAhAPYF/9eu
-e5XybGZ1kZSndcajTj8iooHJESpmbtL87lM2L/V1+ccHMWEsBvCnfLr6thPZtdnc
-iZ2YQ9cLdjNtwjL3B+s5AqjbU6yCwd53aTySwIa6M3t5KQy96kRtGlgwwW0SoyDq
-QNgopD8z6Aco99PfxjO+/NzgQk4oMM0fHLvDhJE0X+GJAU/t3wmcfTbQ7J00Nf+U
-ZCJKbhJuUBk42blObG3Jf2dRof8ZZmh2z32HCyRDenBy+CCC/oap8PKpcLyTYHM+
-4Kpc7bN22ecwhvO8uVyAKdfvzSYeEWOdh+mP2VsBXeD6d7Ibx1F+JF7BveNQBp9M
-l4S4Wfu6c+K5vug2A4PSSMEsRrq1CHWBtgEszuhSGBNY8FiWA32jfM5RIGi6/laD
-4dDZMPeJnl3ySL/HYe0rlgG30hMNXCt1MOZ5tqBwb00ngXjhL09e7WPndWbU549h
-j8a/73cx6FrSOjcspUHCI5+k1cML791W5RLMNNTWQNWGBVW9IprBT5x5Ho8Ev7kx
-Tijfae/61IIsnHjccrUnLdzI
-=H5UU
+iQJOBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMKdobHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+8ZsP9RnlGMfkxc/FpCn/kGng
+yAITFiXwYHI5DpcW2eeNy7vyAy0Qq4bbpM9+wBKMkmGs2GLu9nx27NqwIqX8xTTP
+gUWxt1LCheoBp8/ZgMl24lLQ/Vkvs1KcLAZLqVOWvc7Q/f+HH8KkAkJRkTAuparX
+5uh9O7Z53RKmAK3A3Tv9feCrKpHowy2nSfBZ9aH+uu0Uw3wk++DrDjSWWODkQpN4
+z9g0vthaqyCQo0r9rmo9V9E7/JFPfiEpuGIn6Vd6XvwkW8k1xq8gpT/rEyjQB+XT
+39Jg5Za4p6JrigEKsEb9hXN68W7i0D2Ow3OPO3Nso/EYC8TrUOiqY36QUQPpRU9P
+gY25vvHymjy1fjuyUHQFX1WYpeYMYgXuamxgyUeOr9F3Ge0Ddq7uHogWpoKHsKLV
+fqZny49MESK3GnboeLQr0r+6Ae1OyPVfCKx1P6FxrPKvs1Bq6Wvj1/PxQLJFiC2S
+Qi3R4YgGOVUfJFmerH5XCv3Y4oCwBPw/hMPMeUmG9uVKDQVL5/nx4cNCNKXBieXo
+M0T5NnVu5//UZiVdsh0BQDuFz0+RZOmh58nYqWRRYfekktRGaFgbvMdIHmKUok7M
+hySff0ZGY72xejltkrG7yfJcdGsZHfdeV2WbsS/XduiBZ+F30Pr57NTYhS4yTCmf
+ywRLXNCapmI4MPgwK8EhKzs=
+=vON2
 -----END PGP SIGNATURE-----
 
---===============6940530265418368788==
+--===============2765786093098578103==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -135,4 +135,4 @@ f93eb7cfc4bfa5d46340f360873726e3e77f2365 Merge tag 'efi-fixes-for-v7.4-1' of git
 3dbdc13bd4b313b3d94c0f719378a4641a39db46 Merge tag 'block-7.4-20261127' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
 4f069ab1ec243e6b60dc438772905855c60774e8 Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
 
---===============6940530265418368788==--
+--===============2765786093098578103==--
