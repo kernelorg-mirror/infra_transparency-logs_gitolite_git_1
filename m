@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4280140632012592328=="
+Content-Type: multipart/mixed; boundary="===============7525349944531692139=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sun, 29 Nov 2026 18:34:30 -0000
-Message-Id: <179597727071.3426909.4468062591660109080@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 18:34:32 -0000
+Message-Id: <179597727217.3427035.13192683848942029036@gitolite.kernel.org>
 
---===============4280140632012592328==
+--===============7525349944531692139==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 23cd682622886800b912219e307cf46a99f69c10
-    new: b7ee96f81dbca196a4aed69e280a444e8369dac2
-    log: revlist-23cd68262288-b7ee96f81dbc.txt
+  - ref: refs/heads/mm-unstable
+    old: c5941b1abeffba401f7f9cbc8c4f0c5da75dcba5
+    new: 890dc639d8a33e674caa7ea9993dbd2416660447
+    log: revlist-c5941b1abeff-890dc639d8a3.txt
 
---===============4280140632012592328==
+--===============7525349944531692139==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-23cd68262288-b7ee96f81dbc.txt
+Content-Disposition: attachment; filename=revlist-c5941b1abeff-890dc639d8a3.txt
 
 ffce12f081a75e434ad16ce413bfd602356bbb8a mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
 8db1daf1bb7c6b9fa696e2b2b96e8d37fcf4a9af mm/damon/core: fix damos_walk() hang with zero watermarks interval
@@ -484,18 +484,5 @@ b9c9c8f705fb5a98e93d4e163cb32b7ae67dda50 mm/mlock: make a zero length request a 
 38a75cd96d40e5d38490f3c7724dbf7bc74dbf06 mm/mlock: reject ranges that cannot be represented
 15da11594fdab7416ab412c8f628b7569fe4fc1d selftests/mm: test mlock() and munlock() range normalisation
 890dc639d8a33e674caa7ea9993dbd2416660447 mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()
-2e6bd0babd7987fc35bd6c46b98f587c7f97376c tools/mm: page-types: flush pending idle bitmap bits after walking
-89eac6610b8222fee2e33aa82b2698da0bc7fb2c zram: do not modify cont sysfs store buffers
-d9027af81dc033a941a62dba0229313c57629449 mm/page_owner: document shell usage of page_owner filters
-c6d14fa321368bdea864a4cfa63d35583dd0e568 mm/memcontrol: expose anon and file reclaim statistics in memory.stat
-5d30de2d6fe4a7ba5efde17fbe7f1cc1b8784c40 mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
-f319299a772bbb5263c5d365bce9587008ef5ffd mm/vmscan: scope freeze writeback skip to the reclaim target
-b8bc65c1f49ad2df412901bfd83360b380b0cdcb mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix
-6d147514a35fa120f9d4aeb8aab00d7c7352dd51 tmpfs: reset the memory policy on remount with mpol=default
-cabd365895d62ddc4ffac61f416ea7ca6e2011c0 uprobes: skip mappings not managed by core mm
-b0a577bafa0cbfc5dd455aaf7616a8a0c87eb582 mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset
-a97ad73103084e17013792199061e6972c1c0758 mm/readahead: read folio order limits under the invalidate lock
-3de466ad25507ba4745e6df0a0dba8cf119985f4 mm/mglru: pass a seq range to lru_gen_add_folio()
-b7ee96f81dbca196a4aed69e280a444e8369dac2 mm/mglru: deactivate anon folios into the oldest generation
 
---===============4280140632012592328==--
+--===============7525349944531692139==--
