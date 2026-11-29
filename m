@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 29 Nov 2026 13:54:55 -0000
-Message-Id: <179596049500.3224065.5772719503990903972@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 13:55:24 -0000
+Message-Id: <179596052461.3226388.5659839940198811701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,10 +11,9 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
-  - ref: refs/heads/master
-    old: 6c6bfaa236c3741f4b2603de5a9009ed0fc8e8fa
-    new: d5a379b2d03965e2f87e021518b831cd5aa11fab
+  - ref: refs/heads/sched/urgent
+    old: 029fd68a263364583b6f9b34d22761acf0a3940c
+    new: edf8ee40167473828c1ae20ab9c6442f2e66dded
     log: |
          edf8ee40167473828c1ae20ab9c6442f2e66dded sched/core: Rank DL server picks as deadline in the core-wide pick
-         d5a379b2d03965e2f87e021518b831cd5aa11fab Merge branch into tip/master: 'sched/urgent'
          
