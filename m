@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5825568212874575267=="
+Content-Type: multipart/mixed; boundary="===============7617180973464893940=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
-Date: Sun, 29 Nov 2026 22:22:24 -0000
-Message-Id: <179599094408.3651418.15666937222849690328@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 22:23:44 -0000
+Message-Id: <179599102421.3652096.7505545053784003430@gitolite.kernel.org>
 
---===============5825568212874575267==
+--===============7617180973464893940==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,70 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/linkinjeon/smb
 user: linkinjeon
 changes:
-  - ref: refs/heads/master
-    old: 23c62304dde29abe92013d85910d03a77dada35d
-    new: a30be8b2de97d6430a91246d7d72e36a3696c2fd
-    log: revlist-23c62304dde2-a30be8b2de97.txt
+  - ref: refs/heads/ksmbd-for-next
+    old: 4543a3349127baa8395397b7f4aa930d9a4f8dd5
+    new: 2f4a906351a0fc7fd2e69cd47856bf30ca9b8233
+    log: revlist-4543a3349127-2f4a906351a0.txt
 
---===============5825568212874575267==
+--===============7617180973464893940==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-23c62304dde2-a30be8b2de97.txt
+Content-Disposition: attachment; filename=revlist-4543a3349127-2f4a906351a0.txt
 
-fcfc52fcf89a3076c3a9afbbc70c0fecd2b5fc8d net: stmmac: honour Rx checksum errors in the AF_XDP zero-copy path
-596c9408682feba536d7f39de97959807eb3ba1c net: stmmac: dwmac1000: don't discard frames with only a checksum error
-2dd48c4615a67ebb1762c2b0d79801be1949fcfb net: stmmac: dwmac1000: stop hardware from dropping checksum-error packets
-a8aeac0b1883206cf72461258e6bfd991589049e Merge branch 'net-stmmac-deliver-frames-with-rx-checksum-errors-to-the-stack'
-050f2adb60434a2b4dee2cf3350269379a32cf72 ipv6: gro: limit the number of extension headers
-425b1fe50b71628299d33faff28057e7fa4c60c7 ipv6: mcast: use skb_set_transport_header_careful() in ipv6_mc_check_exthdrs()
-b9b77e2430032c21cc82b7da3a0bc0d8e74e6c26 net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr()
-13391f1a8c584e7c1addaea3fd47105d92cc724c sctp: use skb_set_transport_header_careful() in sctp_v6_err()
-02f578b736f1524ed73ef879fb1cf1ba4a875aa4 udp: use skb_set_transport_header_careful() in __udp6_lib_err_encap()
-12fc46d87016ab1721b27addcc0b0a4a2d1f8978 Merge branch 'net-avoid-truncated-transport-header-offsets'
-029266e696205a85ec0de3ed823ada03055d0f99 ALSA: hda/realtek: Add LED fixup for HP ZBook Ultra G1a Laptops
-abccf171fa8e97954e74934bde811d76a5410cbd net: make room for the tunnel header in skb_segment_list()
-9a4a81718b057eb8768ea87aceacafdfaf3a8b38 ALSA: memalloc: Fix DMA allocation retry cleanup
-3271e518ed7f786ee7fe8dcc97bc51493127b79d MAINTAINERS: Move armada DRM under drm-misc
-cc2b377111c158d8559498102fc81ebe74c184b6 MAINTAINERS: Move Keem Bay DRM under drm-misc
-7ee2d18acb3f5a770b6bc96d45cd18a1dfccecf0 MAINTAINERS: Move Tegra DRM under drm-misc
-bbc18d8620a6ad7011a43bebf9e48037393177e2 MAINTAINERS: Remove Jonas Karlman from bridge reviewers
-6d62f036a554c60131d7872914fa752e08e9b527 MAINTAINERS: Remove Andrzej Hajda from bridge maintainers
-7620e93a9d5a5c36636bd97c1fc734bbb27132f6 MAINTAINERS: Remove myself for VC4 DRM driver
-8f4557137542a343ce12ea5ca02b63e36f933cac MAINTAINERS: Add Dmitry Baryshkov as bridge maintainer
-11cb7e479a15b631cbe5f9038a28de0a1966853b phy: Revert "phy: freescale: fsl-samsung-hdmi: initialize default rate"
-a10ec8dba77799a0460a4b3dfcac040ac452a325 smb: client: fix busy dentry and inode on unmount from late oplock break
-1fbbd14add401c70c178f0fa13016a3a53ef0de5 drm/vc4: Fix off-by-one in the shader record BO handle check
-15da41dff1f66a389d238db60a1c19fa83582d07 drm/vc4: Check for a validated shader before reading its thread mode
-c0e1ed41ad86cf5230d64dc5f2c6d2e3aeb59937 drm/vc4: Start shader code at varying offsets in its BO
-af1cf92e8617a7f7aa24b415596cbf64b76a12e7 drm/vc4: Clear the slice caches before resetting a stalled GPU
-340ca61e9d31c31403013dc9190550d615844828 smb: client: fix busy dentry on unmount from persistent handle reopen
-f834c81f108f8bdb0e3aa8375a536fb6dda56c70 smb: client: do not let the server grow a write subrequest
-7c2a2268bd3ddf3b2c674ebb7557ae24c22309d7 phy: rockchip: snps-pcie3: Raise the SRAM init timeout
-5d2a5ad0367725f2833bbfcec25aae1e69d71ba1 tcp: don't let __tcp_set_rto() return 0
-fa472d53d9b7aaff384d25f4ca86540d63815113 tcp: clamp RTT samples in tcp_rtt_estimator()
-1b91d9c09aa703d19995412ad41f23b8886bc608 tcp: reject RTT samples from TSecr above 120 s
-f22d5042faa6b03df9586074e0322db60973933b tcp: clamp the samples in tcp_rcv_rtt_update()
-314b35c8173cb5726ae4c3dd401d982e16de9482 tcp: bound the rto_min of a route in tcp_rto_min()
-a1671b708d2c063d036f6e4c997e63539c2c2f3e Merge branch 'tcp-avoid-integer-wraps-in-the-rtt-estimator-and-the-rto'
-0bd345a04dc4e74fdd610464506706df0a46ff8a ASoC: meson: gx-formatter: change stream lock from mutex to spinlock
-e38a2455245348c3b6a92dc6c029287748ce88b3 ASoC: meson: gx-formatter: add lockdep_assert_held check
-91ad9522cca792bce350b6be5800fb0f82432dbf ASoC: meson: gx-formatter: change stream lock from mutex to spinlock
-b10c986f1769287270de248548476f6dc2275d59 net: prevent receive header offset overflow during decapsulation
-cfdd650c5dabbd2f59a0e916aa8ef3f1965a3b4b Bluetooth: mgmt: Fix read_index_list() buffer overflow
-6a296a4658124490d7dddd2b751e5f9ae5c5aec7 Bluetooth: hci_core: Take req_sync lock in hci_power_on()
-8984b72f9508b2d03c58a82d73881b5e1e5f5bc4 Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
-c592dfe9637c65eeaff4c9f6fd869f39ad7ae472 Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
-e428ab70fb3398e835e5d70ba4839e7c06583b83 Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
-e8764a6946341e9ee809393386e7b815179c5f5f Bluetooth: SMP: Check smp_data before using SMP_DEV()
-8a119ba64f33dd9ab265d3b978f7811a80b7fe8a Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
-ad7c1f067df2772d73a3a34218a8f5db57ceb41c Bluetooth: hci_event: Validate sent command length in LE Set Ext Adv Enable
-a1a0ef3ba8e802060bfc2b0ebf131a2cf98c3b71 smb: client: don't use read data that failed signature verification
-35d159b4b4465bba19e3e5e385f4c261709cb7d3 Merge tag 'iwlwifi-fixes-2026-11-16' of https://git.kernel.org/pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-2452c00ddebe5c67365a0567b810a82008b95ee3 Merge tag 'ath-current-20261116' of git://git.kernel.org/pub/scm/linux/kernel/git/ath/ath
-47f80fcddd09b68b2b0a619bcd5a0048ccc11714 Merge tag 'rtw-2026-11-19' of https://github.com/pkshih/rtw
-b2a9f2d43bbdf6dcf178e300c815816a4fe4447d clang-format: Fix formatting of guard()
-f1715c0c04606ebbe832cc760abf49dfd6f2ae1f Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
 1e575bda30acc0bf01f799cee798d4a1c100d538 Merge tag 'net-7.4-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
 008b903f55eb4bdb1af77070bb93e6e1dfa9145d s390/cert_store: Hold keyring->sem while reading the keyring
 1be070c4dc6edbfb015e72156fadb49fbaef47b9 s390/cert_store: Fix return code handling in invalidate_keyring_keys()
@@ -1050,5 +997,58 @@ c653b1a50661d1e936952c64f2825dc79486bdad io_uring/poll: don't claim real exclusi
 ca20d5a011d35fc25e328fe31ac47f7aae557c5a Merge tag 'ntfs-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs
 d89b56aeb013309b75f18c505f989fd966eda80f Merge tag 'fixes-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/docs/linux
+e27d4ede6a256b0185ecf0dfb80c6e17d5c63efe ksmbd: verify the signature of session binding requests
+dd4e8a3647485f0be3a27a810d58b62f17131805 ksmbd: sign with the negotiated SMB 3.1.1 signing algorithm
+8f9230b41cf37d3a48a46653d3f0c97002487e93 ksmbd: use the channel signing key for session setup on a bound channel
+173751d630895fe13af1627708a63e680cd3e911 ksmbd: refuse a binding request on a connection that is already a channel
+f90aec0b1833a085a8d3e6bc29cf7e1bc234da1d ksmbd: check a request before signing STATUS_NETWORK_SESSION_EXPIRED
+c0d2e606103dba0994adef62429f5f19c61a2b86 ksmbd: use the current command's header for signing in a compound
+452e7dc0cdff39504aa2c4cb1e128301a959bfda ksmbd: consume the sequence number of a request on a failed session
+726a0c6edc4cee9731c1db6542f97bdd73232b8e ksmbd: account for the credits of a request on a failed session
+656503ec11b7a77d7ce58999b5aae2b752ea2e5b ksmbd: fix use-after-free of parent dentry in lease break notification
+fdf3b45115313dc08fd5db892fbfa5a6f1be8ae5 ksmbd: protect SET_INFO metadata updates against filesystem freezing
+990071af358bf95b09f1dca44aa3a99bed3a10e6 ksmbd: protect CREATE metadata updates against filesystem freezing
+7775ec063c0fefb5f4baef106c005e793e90fc62 ksmbd: refuse EA names that contain a NUL byte
+f4c0ed119c2912ea0e8ecafda357041d426daa9d ksmbd: fix smb2_cancel() use-after-free during request decompression
+3688e951a90113bdbdc67cbdaa76fad6219dac5e ksmbd: decode and honor DOS attribute validity flags
+6d555a3f35878723288ff98a418ae1937fc23f60 ksmbd: decode version 3 fields in ndr_decode_dos_attr()
+2653570c6f6241574d7cdc994078c8c3e30fce82 ksmbd: fix DOS attribute NDR union alignment
+de10d699ee1d4098c76875fe01bffa404b9c581b ksmbd: remove unreachable input length check in FSCTL_SET_SPARSE
+17b7e21882ffa0247777cc271db5f12734459bc9 ksmbd: read create context data at its DataOffset
+f0cb871db3ff5f9b23cb0b0a697687710670f82d ksmbd: do not treat an unreadable security descriptor as none
+29916d970a473b5f0ed5bca940ebdf5f00f3bccb ksmbd: pin parent dentry in maximal access check
+248514540a2193785d0bf62d97bd385e87528789 ksmbd: pin parent dentry in rename share check
+f7b1276aefbf32cf7b263ebb7e806ac0b57a8930 ksmbd: drop the get_write argument that every caller sets
+95bc39ffb340b47853a03244f56f371a5999b343 ksmbd: store the security descriptor from a copy
+9c61cba8d5bc73749bb84b357caac27040572c84 ksmbd: do not log a stale security descriptor as an error
+bff624a1430f2e15c86e6191c608ec826fc845ee ksmbd: allocate the security descriptor reply at its padded size
+3a61de6544c6e5d5f81e3c562d0221331ef1fca9 ksmbd: rate limit the log for a failed security descriptor store
+b2d4a9e7078c2de617f5bc447deb1b93b96d5699 ksmbd: omit the DACL flags when the query omits the DACL
+24d6c6c75f51f9fbc49dcfeec12fbe064c95b766 ksmbd: fail SET_INFO when the security descriptor cannot be stored
+68e803ea9f76bc827f9b793a246e206bd22a21b6 ksmbd: build an inherited security descriptor with its own offsets
+beed8ce90540a8391008b6760d1c217327c7f276 ksmbd: compare the whole SID when adding POSIX ACL entries to a DACL
+f73a84cd16a065e5229e7a1748466ddebb0b3c62 ksmbd: count the ACL header when bounding the DACL size
+872ca011d8f55369f4bc75f2f4452c5c5d0ac775 ksmbd: check the ACEs after an NFS mode ACE in a DACL
+aac9da478d421dcac12635877d2272949de41d05 ksmbd: validate startup configuration strings
+068c7a64d19035a8ee06e3992825d4b68e4b9990 ksmbd: bound NTLMSSP session setup challenge blobs
+cdaad8b64b93bf08ed3c06c6f96f0fca49ae84c2 ksmbd: reject a security descriptor with OffsetDacl but no DACL_PRESENT
+7d658c9ccf7592caade333ad8f34235f074c335d ksmbd: return only the control flags of the parts in a query reply
+9b9feb2bd28bc3422a63e3c6149ff85c033cfffb smb/server: fix little-endian values in diagnostic messages
+2c33bd00fa69009652fdf0484c1c468e66573166 smb/server: fix file name conversion on big-endian systems
+1e5671463358a9273cc09a343b52e04ade22b5b6 ksmbd: send READ payloads with MSG_SPLICE_PAGES
+81d347b43c0b3a261da6579072cb83154c1ad831 ksmbd: retain unsent READ pages on the TCP send queue
+c1ace366d5b1aaf69732b141ea481714c18661de ksmbd: add a security descriptor decoder and encoder
+5dca09480eacb2185ac1ec56fdd2eacc05e6e27a ksmbd: use the security descriptor codec in callers
+dad9aa5928881d6d625f509cc8b2635a12f5a8f4 ksmbd: match SIDs exactly when a DACL is mapped to POSIX
+faf26cf2fb62ec5702da1d05a65afc81f6fed186 ksmbd: replace only the CREATOR SIDs in inheritance
+689284fc54e7caf39a358c62f013c6eb0510d360 ksmbd: skip SIDs with no sub-authority in the access check
+18fcb08d33dcfedfadc854ecc38e3d3bf4f23a2b ksmbd: build the SD from the inode if an inherited SD is not stored
+fe097ee758f09bf14f6ed8ed74959167b2facac0 ksmbd: return success for absent DACL
+89ba72c0e4a3051559b246a63a2045efcb3a01a3 ksmbd: fail a non-directory delete-on-close open of a directory
+08c2594e0f12b89a645512bf34af219f28e0bdfc smb: server: use a counter for the nonce of encrypted responses
+da626ab912ee9e8d9c8c001b079d33e53ab5d237 smb: server: don't leak the smbdirect listener socket on errors
+a3df4796dc006ae329ef7da5f0f45ec3139e5460 ksmbd: don't take an existing file's attributes from an open request
+dda5afed43155b9295f4c32e65c6c9477f407c26 ksmbd: don't create a missing stream for FILE_OVERWRITE
+2f4a906351a0fc7fd2e69cd47856bf30ca9b8233 ksmbd: fail an open whose stream cannot be created
 
---===============5825568212874575267==--
+--===============7617180973464893940==--
