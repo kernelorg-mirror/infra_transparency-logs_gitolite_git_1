@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Sun, 29 Nov 2026 01:56:38 -0000
-Message-Id: <179591739857.2716616.9295894461738020298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Sun, 29 Nov 2026 02:00:36 -0000
+Message-Id: <179591763684.2719719.981248803886463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/tags/block-7.4-20261127
-    old: 0000000000000000000000000000000000000000
-    new: cfda58a11e7f05df364662f7d796116e8206ae73
+  - ref: refs/heads/master
+    old: 396664f87280fa3318b1b723ed2ed36434a43bf3
+    new: 12f56c59c4701018b5e55d4e6092a2cc0aa059d1
+    log: |
+         12f56c59c4701018b5e55d4e6092a2cc0aa059d1 foo
+         
