@@ -1,21 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
-Date: Sun, 29 Nov 2026 02:31:50 -0000
-Message-Id: <179591951072.2741583.5450115259245634085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 29 Nov 2026 02:58:16 -0000
+Message-Id: <179592109624.2759222.11418866801473792234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/damon-hack
-user: sj
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
   - ref: refs/heads/master
-    old: 5dd189e59aa121b698068a6537e90a3f217f44f4
-    new: e19cb6e84bd3d681b94b90da566093524ac1a8aa
+    old: 946d9ed1aa021d572467a1cdcdc2991f89b788a1
+    new: 3dbdc13bd4b313b3d94c0f719378a4641a39db46
     log: |
-         91f827aa34fdc5959f5f3a0a5fcd8fa61293e426 patches/next: sysfs state input handling cleanup: collec R-b: from Enze Li and fixup commit messages
-         8d9d7892f4fc04f112d7f9ea09b84f5b7f90700c patches/next: add selftest patch from Enze
-         e19cb6e84bd3d681b94b90da566093524ac1a8aa patches/next: move selftest patch from Enze Li to the head of the queue
+         f6ce3d09d6480b56e357336ac080952f9525eab0 block: fix discard alignment for non-power-of-two granularities
+         d9667b1a6a3387ef934667b9a2e6c099eee0e4f1 selftests/ublk: use the configured kernel UAPI headers
+         aea1c2ec03b399434ff1bafbb2f0d5076f74ce03 block: fix BLKSECDISCARD zero-length range causing page cache invalidation
+         348d25516523c3edfec477d56abde2b2491dbf9d block: bounce user PI when writes may remap reference tags
+         3dbdc13bd4b313b3d94c0f719378a4641a39db46 Merge tag 'block-7.4-20261127' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
          
