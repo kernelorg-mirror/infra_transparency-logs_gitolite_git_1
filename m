@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1770024715768076542=="
+Content-Type: multipart/mixed; boundary="===============3690855511562946431=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sun, 29 Nov 2026 13:35:33 -0000
-Message-Id: <179595933313.3210595.1955208659884840987@gitolite.kernel.org>
+Date: Sun, 29 Nov 2026 13:35:37 -0000
+Message-Id: <179595933754.3210784.15537990261532367756@gitolite.kernel.org>
 
---===============1770024715768076542==
+--===============3690855511562946431==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-next
+  - ref: refs/heads/tty-testing
     old: b6793a9e2a3c280bb7c6c7d39be271e2f57aa2bb
     new: 4f069ab1ec243e6b60dc438772905855c60774e8
     log: revlist-b6793a9e2a3c-4f069ab1ec24.txt
 
---===============1770024715768076542==
+--===============3690855511562946431==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795959332 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1795959336 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1795959331-fa62285e5f01043d9d7ae36e4f91d858c816875e
+nonce 1795959335-8bd2ede5a6442be96d9320ee25dba60997092b56
 
-b6793a9e2a3c280bb7c6c7d39be271e2f57aa2bb 4f069ab1ec243e6b60dc438772905855c60774e8 refs/heads/tty-next
+b6793a9e2a3c280bb7c6c7d39be271e2f57aa2bb 4f069ab1ec243e6b60dc438772905855c60774e8 refs/heads/tty-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMKiQbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+hwcQAMtb5P21a80HWe11fdQm
-Bfdz4eilbIaebht+Byo9eYgrGO78VPoy8r2KIYagTXx08xnTVYBpuXAXTJRz1do+
-pnPau7Q6a82go6D/96qMtDaVTvlo6qfDtq2AMRRyBMt2mIs+5GLoAbqNPmsVrr14
-MvbqLB6hvOIhe71lWh47xxGpCYuinJJ+xJt0VIZVpbJ2IymhSbb4jQ/ohrVB1AOZ
-sdln5wIG1ldj84Uo2s8PY+4ZNnb+01+EH1qaJTqXqA/9XrdkxXaQxi4/Z40mMmXc
-1Xujoj1aRxR0nz1YRZu9a9iKNDE2qXWkjELX+6LUReQXDyfwyO184CDKAdM5kjXl
-oGJFNizaq662qlIBo+p1R0PvV7L4FQ3ZyQl24zez40186NgvHP4bmJPaqLl+wjGA
-SVyq2xAQCpXwXYEbDdqXM3p57jIf4UWRi8ZKFouBxr+5ZPAez459gW3jgxHPHDOb
-zuAojoPrJh/VKiXVsVXUAXGjJpLelHD+PdCk0GxOTi4dRzmu7tPf1DrYvFHvRPhV
-hR8lnlk0VAe/w/QYzS9aZOL1KimrULEAvnCZPn/0kszescZDN0LE6k2xpL0gr5SO
-1XME0QGmOIwc0yS23ik5KEP/EDUOGpxAAaEEnXhB3TtUWLh0UKdkK+03mtfFka4D
-QWu2nw6kXiJOOUxRxj4QdkVm
-=abb4
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsMKigbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+zAgQALstwr50Jox/Xigxt7sg
+Og1Wf8/PoS8zzEOU4qLZK3AoTUuI94+Zm0nOgp1RXcynbXQNr20nLu24C5LWxKHK
+I8DT8ikLlPoF5mCRqDMxDfaI7baKXvOCupUFUwqG1ftut1BNi5whRSpIaehuJ7dy
+rTjRVj0dlCiElZuJtgSu47TGyI2ATHoEYNsm4Z8Mhkglz/K+aa8nk6TcoweWvLBb
+roonCimBxdQzhSFBFRaQpwSaGx7UVxG93JT0rC7uLHN7W7KoZMWMf86MbuZMJdqB
+ey9rEnOZH2pqvw8nWlGKoCkqFTLbc1s/ME3oMjS/OyCafSah/cioP8biwsOckrD6
+n/3ga/h8UEkKyys+N+qgx7wSIdRMSwnb/7EIzUSCeyAG2ewDYEt4VgoSFIfXWaAX
+YgWx1mMh+etmm0iKPaQ0+IBubzgiOnvTyx97B5dHVShuXKEyNEdSJlhhgB9EH7kG
+jwaXyp87YwXeY3cElJosxmPBBacQpXIjO8xf6w7WuhgkCHJ0I+4RbHpNdlIVIJHB
+v2IyUCN5UzG79DeptSM3WEEGSXj8rvet3yOzRfZqEnwBzyDxGWKWmo8Px4lXSf6U
+XA6v8SVptSf+7VGayiVbO5D0bl+iWJMboLVvzWl8eM2kx2FrdW9i4RtZZVvR7KIW
+gPZVfS7tIRkslUYX8crCf5U8
+=bzv7
 -----END PGP SIGNATURE-----
 
---===============1770024715768076542==
+--===============3690855511562946431==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1082,4 +1082,4 @@ f93eb7cfc4bfa5d46340f360873726e3e77f2365 Merge tag 'efi-fixes-for-v7.4-1' of git
 3dbdc13bd4b313b3d94c0f719378a4641a39db46 Merge tag 'block-7.4-20261127' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
 4f069ab1ec243e6b60dc438772905855c60774e8 Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
 
---===============1770024715768076542==--
+--===============3690855511562946431==--
