@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-Date: Sun, 29 Nov 2026 22:43:25 -0000
-Message-Id: <179599220548.3667230.5363198552641783814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Sun, 29 Nov 2026 22:43:48 -0000
+Message-Id: <179599222843.3667545.15974955954658052287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-user: jarkko
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: linkinjeon
 changes:
-  - ref: refs/heads/main
-    old: 6710aa5f1d5c33986adb2f545116a0845cce5287
-    new: 618c11c249531ac708e7dcdab3ee6d423cc6029c
+  - ref: refs/heads/dev
+    old: 36edb65f309977762fc001c17dcab748bad4b7c1
+    new: 833f6b288993f9b8f8df7f45dbb001f2e12166ee
     log: |
-         fcc89ac1a4266e3002b00b8d1050d2edb1f8844f buildroot: prepare packages and selftests for userland overrides
-         618c11c249531ac708e7dcdab3ee6d423cc6029c br2-external: enable userland container tools and test script
+         38d77243480b650c62ae1264d9d154394c2f84c2 exfat: free directory cluster when zeroing fails
+         833f6b288993f9b8f8df7f45dbb001f2e12166ee exfat: reject cluster counts above the exFAT maximum
          
