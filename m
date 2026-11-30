@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Mon, 30 Nov 2026 11:31:02 -0000
-Message-Id: <179603826285.101405.16198951500085383375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Mon, 30 Nov 2026 11:36:58 -0000
+Message-Id: <179603861816.105361.17181856969210312943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/heads/next
-    old: b964a4d606f9ae603aa193ab6a5da6196ffbe391
-    new: 23e59e8f21bdfb0320e55476b3de3b16496655a8
+  - ref: refs/heads/ntfs-next
+    old: 1975aab5bdb0bb3b94a37c7b2c49683e073ad561
+    new: ac01f005d35065780800caffe493f89754227907
     log: |
-         23e59e8f21bdfb0320e55476b3de3b16496655a8 tests: Skip bpftool checks when it cannot parse the BTF
+         ac01f005d35065780800caffe493f89754227907 ntfs: avoid lock inversion when stream base is the containing directory
          
