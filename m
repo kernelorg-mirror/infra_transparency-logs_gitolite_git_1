@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4923394576065216800=="
+Content-Type: multipart/mixed; boundary="===============6570405409404880291=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ojeda/linux
-Date: Mon, 30 Nov 2026 11:27:48 -0000
-Message-Id: <179603806834.97655.15275907309139987202@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 11:27:56 -0000
+Message-Id: <179603807608.97851.9848057246599241370@gitolite.kernel.org>
 
---===============4923394576065216800==
+--===============6570405409404880291==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ojeda/linux
 user: ojeda
 changes:
-  - ref: refs/heads/rust-next
+  - ref: refs/heads/rust-fixes
     old: b6a9fa34ce4187cb69d3c588a4bbffc31ce5db8f
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-b6a9fa34ce41-fe6ff8d5d675.txt
 
---===============4923394576065216800==
+--===============6570405409404880291==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============4923394576065216800==--
+--===============6570405409404880291==--
