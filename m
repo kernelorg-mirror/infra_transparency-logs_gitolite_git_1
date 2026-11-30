@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Mon, 30 Nov 2026 17:35:18 -0000
-Message-Id: <179606011820.571438.2162761670429993303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Mon, 30 Nov 2026 17:43:26 -0000
+Message-Id: <179606060619.576171.7529749079424650402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
-user: vudentz
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: pabeni
 changes:
-  - ref: refs/tags/for-net-2026-11-30
-    old: 0000000000000000000000000000000000000000
-    new: c05d8152927816946fd97a830bc5047e4218bcf2
+  - ref: refs/heads/main
+    old: 16f67342f6192f04fec94fa0c7a3ba03e7a24578
+    new: df3ce1c37b941741f49bb6048847dea6283ecf78
+    log: |
+         df3ce1c37b941741f49bb6048847dea6283ecf78 selftests: net: py: close the wait pipe after reaping a command
+         
