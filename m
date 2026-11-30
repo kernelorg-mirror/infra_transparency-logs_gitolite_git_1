@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8418245930256261519=="
+Content-Type: multipart/mixed; boundary="===============0290131700531608155=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:14 -0000
-Message-Id: <179607991432.831095.7975540438840557112@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:17 -0000
+Message-Id: <179607991788.831287.9976865730811959902@gitolite.kernel.org>
 
---===============8418245930256261519==
+--===============0290131700531608155==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: 626132993bf287cfdbd2410ccc9e8f937d841d1d
-    new: e028c595bcb6994e01336857ac33f956ecafaf76
-    log: revlist-626132993bf2-e028c595bcb6.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 7196b9515d3973a114ab6af818209e33b3c49494
+    new: 6ea2071967a2b6ff1b2a1e289d3cb85525250213
+    log: revlist-7196b9515d39-6ea2071967a2.txt
 
---===============8418245930256261519==
+--===============0290131700531608155==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-626132993bf2-e028c595bcb6.txt
+Content-Disposition: attachment; filename=revlist-7196b9515d39-6ea2071967a2.txt
 
-ae46556995d2c14397927e05310f9cbecdbaf9bf drm/xe/guc: Protect timeout handling from device unplug
-9e50a0b90c3e9aa78226b66e3e3387133be704aa drm/xe/gt: Disable GT reset worker before engine teardown
-140f7e0303053873bb6a0bdcc2226dff045357e4 drm/xe/pcode: match argument naming with PCODE_DATAx
-244327b803db27b60383daaabe98c6e2d3c80f33 drm/xe/pcode: Increase default pcode mailbox timeout to 10ms
-4da52c66c318f9aafcf85a4036b4c763cee5a4de drm/xe/hwmon: Use shared pcode default timeout for power limit write
-8c289c73ddde8b20d0fd81c78b6933ff9d1e7953 drm/xe/hwmon: Fix pcode power limit handling
-9a3d2724852281f254574e48c7da6329ab6505e3 drm/xe/hwmon: Decode mailbox temperature as sign-magnitude
 c9b9665b5a5d08cb866ac7e42ecad8c12c20d5f2 drm/xe/hwmon: Fix thermal sensor data handling
 54953be189c4300eeb899075b4292b0f0d00f1d0 drm/xe/hwmon: Add helpers to validate thermal sensor readings
 8a1baa1ebfdb6435c7104649726db61c23de4f3c drm/xe/hwmon: Handle unavailable memory controller sensors
@@ -1050,5 +1043,12 @@ e27de9b4b6b4e35033303d05b8a092303262f46e NFSD: Document per-export read_io= and 
 5a3806d95add196b476ad7958ff03d3eb5a236e9 NFSD: Count the storage reads of each export's READs
 5971f8c71d9f92a924d4447181149101d6903d7b NFSD: Document how to choose an IO mode
 e028c595bcb6994e01336857ac33f956ecafaf76 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
+164e4dfee5ea4fd1d5264ea016aebb2c19296fa2 mm: move clearing the dropbehind flag of a found folio into a helper
+2e78f5c7ef654eda096e03b63fde7fb70c7e1a1b mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+a822c69ba9206379f6afe9bf941a5b5648372fcd mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+e9dfbb031a3c29d0520a5c7f1f2422287a30359f mm: add folio_mark_dropbehind() to mark a folio dropbehind and account it
+72fc3f725d702f70c5cc69ea96182510cf2facc3 mm, iomap: keep a partially covered page until a DONTCACHE write completes it
+10419be81beabb866d31a5e50623d2e823ac41e7 mm, iomap: let a DONTCACHE writer complete its shared pages itself
+6ea2071967a2b6ff1b2a1e289d3cb85525250213 NFSD: drop a shared boundary page only once both WRITEs have written it
 
---===============8418245930256261519==--
+--===============0290131700531608155==--
