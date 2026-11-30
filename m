@@ -1,23 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 30 Nov 2026 23:10:41 -0000
-Message-Id: <179608024164.837267.15396678624257510614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 30 Nov 2026 23:17:52 -0000
+Message-Id: <179608067245.841829.13557553752210265940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
-user: groeck
+repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: dinguyen
 changes:
-  - ref: refs/heads/watchdog
-    old: ad3ba870704b545a5093f147fdd6fdcb40b92a43
-    new: c4aea9ca29621f1bb1b364f40f3042579439f729
+  - ref: refs/heads/socfpga_dts_for_v7.5
+    old: f2a57c320a7ab9aa18fea30de1d03fe800c1d25d
+    new: a9cf6778d8641a145228770fc0e158aac9d47099
     log: |
-         8cc8b1b3b062ad9031f1cb444763666f349c9eaf watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops
-         c3332083a343cbc76cf9c2a68bf13771fdcedc72 watchdog: bd96801_wdt: Set .owner = THIS_MODULE in watchdog_ops
-         25ffe7bb53f391680e8e6cb1d34d1cf55e9ddd45 watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
-         a336b97f38269c6ea9000a3a49b790ec40f3f79d watchdog: max77620: Set .owner = THIS_MODULE in watchdog_ops
-         c4aea9ca29621f1bb1b364f40f3042579439f729 watchdog: meson_gxbb_wdt: Set .owner = THIS_MODULE in watchdog_ops
+         fb8856f971c6fe9c32a2963417621de529af88ee arm64: dts: socfpga: agilex5: add the service layer interrupt
+         63a24cde6b70da49253c16ab84418a831cf39299 dt-bindings: arm: altera: add Terasic DE25-Nano
+         a9cf6778d8641a145228770fc0e158aac9d47099 arm64: dts: socfpga: agilex5: add support for Terasic DE25-Nano
          
