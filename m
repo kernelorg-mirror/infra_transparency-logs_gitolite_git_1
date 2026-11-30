@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3986367089768657538=="
+Content-Type: multipart/mixed; boundary="===============5549493278685191385=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/gregkh
-Date: Mon, 30 Nov 2026 07:34:30 -0000
-Message-Id: <179602407038.4117435.1418297118620728598@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 07:35:25 -0000
+Message-Id: <179602412587.4119869.12288820490310204865@gitolite.kernel.org>
 
---===============3986367089768657538==
+--===============5549493278685191385==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,47 +16,56 @@ repo: pub/scm/linux/kernel/git/gregkh/gregkh
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/b4/tty-llm
-    old: 6a401ba92ed232dec18299fe7749a458d86394e0
-    new: 17d26bd4bcce0dafc04fd7526d714304989f3136
-    log: revlist-6a401ba92ed2-17d26bd4bcce.txt
+  - ref: refs/heads/b4/llm-char-misc-iio
+    old: d74de064d4bf59aa481e8a52b7b97e20ab6ed4f5
+    new: e1ab04db23ab1b3e0fbc438d1bc4a7d6a782f2ee
+    log: revlist-d74de064d4bf-e1ab04db23ab.txt
 
---===============3986367089768657538==
+--===============5549493278685191385==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796024051 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796024106 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/gregkh.git
-nonce 1796024050-c6c44a4dddcb264d4cae03a63d0fc418f7961cc2
+nonce 1796024106-79f81707a79fb2b8452abb6edcf9b70f592e2906
 
-6a401ba92ed232dec18299fe7749a458d86394e0 17d26bd4bcce0dafc04fd7526d714304989f3136 refs/heads/b4/tty-llm
+d74de064d4bf59aa481e8a52b7b97e20ab6ed4f5 e1ab04db23ab1b3e0fbc438d1bc4a7d6a782f2ee refs/heads/b4/llm-char-misc-iio
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNJvMbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+wwwP/jRfWSYUjVankTU8fWnU
-1UK5ZBX9JY9DVJLVou4bxRX+oYUGcls58BciMHkxXvNyFeKmLDRaCoTSgGu8+UhI
-WfBg3bfpDyqL05Y9ck+ps0mj8FwxMgZoeD6kumcs+O4onDMVe7aoyamxuHs0NucP
-xm4RFdUib97vIXPTuKoTZh5Ijc8VRrZjC2G2A79OxGLWjIB5sD2dl+HO2JUnDMmk
-fyMU0WVA9i+pD51NhKUj1vV/SwjGwImsGn6iMRAAncuXD+dqdpV6UAFqPU7nz4NS
-Z5MeJLp/+eNcaeMUpC0bmy+YoFMPRsE4p5Nse67GLWNJRXVFsX8/AtPj/9Au1thg
-oZy7i+EvLBUi9VXjtFhD1kvEgZJoTtCzKF0d1Lx1wCBgcnqX8F6cW3MJrMQITS1C
-DuOkMMeQ5zumWmgM2tna9+X9rNj1D687/v/DIyI63v6i4KK5i28JY4Un1Mp+xokm
-w7z9bJHHNOKoenA3jpFe1u2aSdqFBkZu1jj0EC3lr4GDNk3UmbEy6fA/OnfFtVS1
-ZGa4d6dPJtmnomKzpeoz1UKLDsEc5MeSPPJEXnNLCZKVipsbKJ96iZpw7kCU171A
-/STXcr83FrJV0IOkgete15aRpC8YWUYv/QAMKEa1f9S57fiuqm0PckVw06f3jvWn
-XXkO+/25Vo9HEvxKWP/Aj/xV
-=xRBg
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNJyobHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+DucP/32BHK7BDifhgYRyq75d
+KwSYpgt9Zy0xzoVnB88ueKD6Lnwou7mhF+wFNUIES8YjPBumvJvvLnkXgg0mkKPk
+To4E7OPsN4T1x2Fx6PHXLqIaX1lnhXZ36agzgLHe+AhAha0mPK99wOaHdlMYfDyB
+1BLjh4G+Nqxo9WpaiuJY6Pc1Si8vtVbTGgeWerBpbBXHs1tXWoF8/mIlfUzChxf4
+Wh7PUTdgNVaYsTg8WVmw2Zkk7cJ3Hd8MNDzg8Gf/ouSVwrujH4OwBLoD6eMz5IcS
+G/07aQlrPf+mmHh+WpfA5C3fyXEVySgwyMYV0IdW9hsGfzA615VmrAYZ+WBsqup7
+FKaID5KKihlW/rbCGkrWWLYbG+RPoGOCablYaTGJzOvtbqQuzUc5ZPgTPs1r/u/q
+SE5XQeazMeRb07CuwgYhj5+fTA6nr+xun/+9RFtvh8LMgqHvTznFG9FT+lvEocQS
+eWo3NUg1ZeFa7qHwbv1pbh3XE6Wfqw6q4hNZyK/rrhFR85i0Q2t9Z/5wGVx7uMAU
+fSj3/EquY+t93fVBXewTnaQOADeGpDEKSMgyiMSRSHtMHbqU1VN7EnTL2Oo898Mt
+uP48sMaVykGXBSndDZWCRGP5bVG+5YRhblnkqBpL9PWxswcY3fuo0sKK1ZG1+TQV
+4dsxD4c9Hmp8DbUyfDivruDU
+=QTDp
 -----END PGP SIGNATURE-----
 
---===============3986367089768657538==
+--===============5549493278685191385==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6a401ba92ed2-17d26bd4bcce.txt
+Content-Disposition: attachment; filename=revlist-d74de064d4bf-e1ab04db23ab.txt
 
+b3b44f7508c7f01273ba773595b7787883ceb4e0 drm/msm/gem: Disallow nr_bos for VM_BIND contexts
+31708945d3647ad29f91def9d40dafa149ac66f1 drm/msm/gem: Decrement loop idx if handle lookup fails
+b22f5d783eadbebe90481db0c48cecf719e71dad drm/msm/gem: Clear nr_ops in lookup_ops() failure path
+6e0bbda7b97bc8fa60ec2a3b43732f4033142109 drm/msm/a8xx: Fix 1/2b alpha filtering precision
+1e59855738454b14021b64115f0090eafc7526ae drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
+7c739fe81758c076b298776357b88735d788901f KVM: s390: arm64: Turn vcpu->arch.pause into a counter
+53c389953a747f590f83abaf1278f2d584ab49c3 KVM: s390: arm64: Declare enum vcpu_sysreg
+674feba7a0d39eb93e78f9e84bd5ec0c0072baa2 KVM: s390: arm64: Fix kvm_arm64 module naming consistency
+62aef2c04e0e69a9b88affa74ff699ce5c4e8652 selftests: drivers/s390x: Select uvdevice tests using the target architecture
 4d8996081dd19c177c44a83e74715ddf220e3452 kbuild: move gcc's -Wconstant-logical-operand to W=2
 ff662d60374cd8858d1209f678f5f01b1b0be7c1 KVM: s390: arm64: Tolerate unused functions in extracted source
 2520694e60489136300df56d157fb5e04051eea5 KVM: Reject user accesses to guest memory if current->mm != kvm->mm
@@ -1065,21 +1074,12 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
-014c836f73c13674e7c157ebec2f240a48d5b713 tty/serial: a bunch of llm-found fixes
-2ed8646a182aad2289bbe4b963a98d93581b800f serial: 8250: don't wait for the em485 timers locked
-0ef5f05c85efdd28d557e23cb3f0704836c92607 serial: 8250: don't report a wakeup to a closed tty
-8e65193d67f1749c6907f624847bcfaf9c37865d serial: 8250: clear subdriver state on port unregister
-b988841b46333fb1c356a1c4970f8c7b48814ae2 serial: 8250: add bounds check for line array in setup_serial()
-f3e62e34bc6df8bb33e24ddc4da420469a49b16b serial: 8250: hold hash_mutex across irq_info lookup and linking
-9d5c19eb0f734d97ab828aaa7defd494525af07d serial: 8250: cancel overrun backoff work on port shutdown and unregister
-4c8a73707cfb6ce47dddf3ec18babd607b842aa1 serial: 8250: 8250_bcm7271: fix DMA address truncation to 32 bits
-a7ceeaaafb2c353f5808a2bda59fe1aee11e7b32 serial: 8250: pericom: validate port offset against BAR length
-0ca1d05b52f24a417d80b3fab5148712f7a7b116 serial: 8250: cap OxSemi Tornado UART count against BAR size
-dc67a0c23249ce43c32d438700c11d39d067ad64 serial: 8250: dfl: add bounds check for device-provided regshift
-af10723e2a9dd77d2b4acb1dea2c93219353089e serial: 8250: dfl: validate MMIO resource size and regshift
-5dd0809b1cf10c8c0fd4de3efe470496f497f9dc serial: 8250: ioc3: store registered line number in driver data
-9462dcd3ca52977224dc28b43dd861949069a235 serial: 8250: omap: acquire rx_dma_lock in DMA completion callback
-db5868eb2415855bfa6015229eeee9391f475468 serial: st-asc: don't report a wakeup to a closed tty
-17d26bd4bcce0dafc04fd7526d714304989f3136 serial: stm32: don't report a wakeup to a closed tty
+5730b4159da05754e5b355aa39d766fca3280e5e IIO: a bunch of llm-found fixes
+b5a73c32f8748d53fd2301fe5fceaf8cc6c8c8d7 iio: buffer: let the block keep its DMA fence
+dab3d7421ce034b63797334739eebc2667c39a11 iio: accel: adxl367: don't stay in standby on -EINVAL
+02873dd24727c2b96c86a76f99f03805cce1b7ef iio: light: apds9306: push events to the IIO device
+36b3b5f50629a2de92b58ea1a2c7c26bf816a3cf iio: light: tsl2591: don't divide by zero in the dark
+185be1327bb77ce8ce01ad416d3a129ba2fa620c iio: imu: inv_mpu6050: don't disable the IRQ under lock
+e1ab04db23ab1b3e0fbc438d1bc4a7d6a782f2ee iio: proximity: sx9500: hand on probe deferral of GPIOs
 
---===============3986367089768657538==--
+--===============5549493278685191385==--
