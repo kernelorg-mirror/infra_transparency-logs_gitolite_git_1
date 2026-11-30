@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Mon, 30 Nov 2026 16:46:55 -0000
-Message-Id: <179605721560.528612.12126796087441706128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/remoteproc/linux
+Date: Mon, 30 Nov 2026 16:48:01 -0000
+Message-Id: <179605728172.529265.8771694216832512344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/remoteproc/linux
+user: mjp
 changes:
-  - ref: refs/heads/main
-    old: 2b63c96c723cad8a69dc01a40789166199c98275
-    new: 76fca30e8d34eb151fcf4f363b51c21b7e8c4709
+  - ref: refs/heads/rproc-next
+    old: 162d7ef7fb3f9244213b406a41c0c821958807f7
+    new: 3d8552cabee7b9f965b2b4be87bc117b74c67eb2
     log: |
-         76fca30e8d34eb151fcf4f363b51c21b7e8c4709 MAINTAINERS: don't CC netdev on netfilter patches
+         c532b910e94e1013fe2fa1b49c8e9b1d1b2fda3e remoteproc: virtio: Drop rvdevs list and associated functions
+         3d8552cabee7b9f965b2b4be87bc117b74c67eb2 remoteproc: virtio: Stop de-referencing pdev from its children
          
