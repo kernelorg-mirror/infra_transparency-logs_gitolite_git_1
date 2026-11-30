@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ukleinek/linux
-Date: Mon, 30 Nov 2026 17:02:36 -0000
-Message-Id: <179605815647.543104.11589384473352461504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 30 Nov 2026 17:03:03 -0000
+Message-Id: <179605818336.543375.14886061850569071152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ukleinek/linux
-user: ukleinek
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/pwm/for-next
-    old: 36a5828cae45f8a0fbfc6c879547d7f539acc2e7
-    new: 70d7fa9f83d9e2c58c81cc998ab1190690a7b209
+  - ref: refs/heads/asoc-7.5
+    old: bc34e9913b7e78ec0d5310102b1048943008a6e0
+    new: e6c245ad55241411e6237eeba7b92c7d99acc374
     log: |
-         70d7fa9f83d9e2c58c81cc998ab1190690a7b209 pwm: sti: select REGMAP_MMIO
-         
-  - ref: refs/heads/pwm/for-nexxt
-    old: 36a5828cae45f8a0fbfc6c879547d7f539acc2e7
-    new: 70d7fa9f83d9e2c58c81cc998ab1190690a7b209
-    log: |
-         70d7fa9f83d9e2c58c81cc998ab1190690a7b209 pwm: sti: select REGMAP_MMIO
+         e6c245ad55241411e6237eeba7b92c7d99acc374 ASoC: stm32: i2s: Use devm helpers and drop remove callback
          
