@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============1836513086011517916=="
+Content-Type: multipart/mixed; boundary="===============8352309949403617509=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jgg/iommufd
-Date: Mon, 30 Nov 2026 16:01:09 -0000
-Message-Id: <179605446900.486892.15381227677777768143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fwctl/fwctl
+Date: Mon, 30 Nov 2026 16:01:10 -0000
+Message-Id: <179605447072.487070.15890076831916117811@gitolite.kernel.org>
 
---===============1836513086011517916==
+--===============8352309949403617509==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jgg/iommufd
+repo: pub/scm/linux/kernel/git/fwctl/fwctl
 user: jgg
 changes:
   - ref: refs/heads/linus
@@ -20,7 +20,7 @@ changes:
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-8d7fe9885c62-fe6ff8d5d675.txt
 
---===============1836513086011517916==
+--===============8352309949403617509==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -986,4 +986,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============1836513086011517916==--
+--===============8352309949403617509==--
