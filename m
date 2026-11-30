@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6633334327854769842=="
+Content-Type: multipart/mixed; boundary="===============4128699463214489542=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:32 -0000
-Message-Id: <179607993264.831835.13595862202867291570@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:36 -0000
+Message-Id: <179607993649.832136.1569823011794749195@gitolite.kernel.org>
 
---===============6633334327854769842==
+--===============4128699463214489542==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,26 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
-    old: acc5fc9cfc305b5d33647e800e18d5f9caced0d2
-    new: 6bae78e284e66f4a48ea6176f90151509d989cbf
-    log: revlist-acc5fc9cfc30-6bae78e284e6.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
+    old: 0920749afcb090b195484b85f8ecd9d9f3e53504
+    new: 49b4c7cb5629ca649ff3a29ececa983be282128f
+    log: revlist-0920749afcb0-49b4c7cb5629.txt
 
---===============6633334327854769842==
+--===============4128699463214489542==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-acc5fc9cfc30-6bae78e284e6.txt
+Content-Disposition: attachment; filename=revlist-0920749afcb0-49b4c7cb5629.txt
 
+5245678057666f51be8c5fdeaee6d37d0f695625 wifi: nxpwifi: read the 11AX_CFG extension ID at the right offset
+be44e671393848ef95c720e553e7698c738f5117 wifi: nxpwifi: bound the TLV lengths in the 11AX_CFG response
+4ae9aecbe6fe121a5d731b0c167eb45fb51833d9 drm/i915/vrr: Fix intel_vrr_dcb_vmin_vblank_start()
+d3d8e7e445634f324c6597908075ca98bf0af033 mctp i3c: Fix locking in an error path
+c221d089e0cee4d5f6413c215ddff387beb2bc61 ksmbd: require NUL-terminated EA names
+5accdcc5fc3098e80f5175819c1a1d8771008302 soreuseport: annotate data-races around reuse->socks[] and num_socks
+c4e6a85413f76a2152679567c59aef5168ea9d09 vhost-scsi: do not count PI bytes in the data length
+0a6ee97ea602e4983229ba3295c088163136b8d3 xfrm: iptfs: fix skb leak on error in __input_process_payload()
+fce55a4307e4261a3f0cf790be5d5bc3532429a5 power: sequencing: qcom-wcn: increase WCN7850 power-up delay
 1b5fe4af3f29146eec764f5c40175056d69f8bbd vhost-scsi: validate event queue descriptor direction
 015e69a1d74eefffdb9badbed7c922cb57cd9592 virtio_ring: use shadow flags when detaching split descriptors
 db9af3f03bafcb1bdcc28a79600d2a32692c4d63 vhost-scsi: reject delayed virtqueue setup
@@ -1016,14 +1025,6 @@ e6f957e9ff2e5b8daf12469128a0f2340a4888a5 SUNRPC: add request-scoped disconnects 
 1d75e939ad551ee28ceda99ed8dadbcfa58dfdc1 NFS/localio: don't run the release of a failed COMMIT in the submitter
 60ed3b42f46d1172b263c7f52e81f427e14fe36a SUNRPC: Make rpciod and xprtiod visible in sysfs
 9de62f623d8d4f4517b6503a1475190843058d00 SUNRPC: Splice a request's pages into the TCP socket
-5b6be73c0f75c9606ff117ac6c7f7651df8dd724 nfs/localio: remove the localio_O_DIRECT_semantics documentation
-d8964bb468e2cd783d7cf9403a7d4fd5569338d1 NFS: invalidate LOCALIO direct-write post-op attributes at completion
-8eaa40e9634e0f9dc9201b47fefeb206d9c3ca7f nfs_common: share direct I/O write split and boundary-page helpers
-0b0847704972314f714fa5db51e1e63827aae394 nfs_common: share the rule for persisting a split direct write once
-ff52e461449a5cfa3f24087b41751de630198208 NFS/localio: split direct writes using NFSD provided nfs_common code
-0a23c000836c1625c85b7d77fbe9182129583ed0 NFS/localio: persist a synchronous direct write once, after all its segments
-1251d2968a44b1de42c05201c4428bedcd6278b3 nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
-f84f845634a83fcec343adcf2564155602109e0a NFS/localio: complete a direct write that shares a page before it returns
 23a48284bad4376b8cbfa98c451593dfb26a9e62 NFSv4/pnfs: Give the data server cache its own reference
 baa56cc508dcb9ef19a12c3d957a1a4c40ed71f8 NFSv4/pnfs: Let unused data server connections linger
 3d4f504ac65074714d39835020ba84e14a00049f nfs4.2: add UNCACHEABLE_DIRENT_METADATA attribute support
@@ -1049,6 +1050,5 @@ dd0600a8c8b5a9a7986ae0eae9722c73f462d803 NFS: skip inode->i_lock for WRITE repli
 ce676e949eee99ac2b8b1c335d0b2d06b7e6fbfc NFS: skip inode->i_lock when a delegated timestamp is already current
 c6db2c3fc1a605169ad3e6bfa42c6a3f12ea5d9f pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 49b4c7cb5629ca649ff3a29ececa983be282128f pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-6bae78e284e66f4a48ea6176f90151509d989cbf Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 
---===============6633334327854769842==--
+--===============4128699463214489542==--
