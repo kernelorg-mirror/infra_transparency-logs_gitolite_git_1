@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4128699463214489542=="
+Content-Type: multipart/mixed; boundary="===============7306902093019649062=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:36 -0000
-Message-Id: <179607993649.832136.1569823011794749195@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:40 -0000
+Message-Id: <179607994042.832508.2101795692889106893@gitolite.kernel.org>
 
---===============4128699463214489542==
+--===============7306902093019649062==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
-    old: 0920749afcb090b195484b85f8ecd9d9f3e53504
-    new: 49b4c7cb5629ca649ff3a29ececa983be282128f
-    log: revlist-0920749afcb0-49b4c7cb5629.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
+    old: 1bceadd8f77698f71963169d30e1110760d73f08
+    new: f3a5be0f35e0620d27f861f303fe84507847feea
+    log: revlist-1bceadd8f776-f3a5be0f35e0.txt
 
---===============4128699463214489542==
+--===============7306902093019649062==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0920749afcb0-49b4c7cb5629.txt
+Content-Disposition: attachment; filename=revlist-1bceadd8f776-f3a5be0f35e0.txt
 
-5245678057666f51be8c5fdeaee6d37d0f695625 wifi: nxpwifi: read the 11AX_CFG extension ID at the right offset
-be44e671393848ef95c720e553e7698c738f5117 wifi: nxpwifi: bound the TLV lengths in the 11AX_CFG response
-4ae9aecbe6fe121a5d731b0c167eb45fb51833d9 drm/i915/vrr: Fix intel_vrr_dcb_vmin_vblank_start()
-d3d8e7e445634f324c6597908075ca98bf0af033 mctp i3c: Fix locking in an error path
-c221d089e0cee4d5f6413c215ddff387beb2bc61 ksmbd: require NUL-terminated EA names
-5accdcc5fc3098e80f5175819c1a1d8771008302 soreuseport: annotate data-races around reuse->socks[] and num_socks
-c4e6a85413f76a2152679567c59aef5168ea9d09 vhost-scsi: do not count PI bytes in the data length
 0a6ee97ea602e4983229ba3295c088163136b8d3 xfrm: iptfs: fix skb leak on error in __input_process_payload()
 fce55a4307e4261a3f0cf790be5d5bc3532429a5 power: sequencing: qcom-wcn: increase WCN7850 power-up delay
 1b5fe4af3f29146eec764f5c40175056d69f8bbd vhost-scsi: validate event queue descriptor direction
@@ -1050,5 +1043,12 @@ dd0600a8c8b5a9a7986ae0eae9722c73f462d803 NFS: skip inode->i_lock for WRITE repli
 ce676e949eee99ac2b8b1c335d0b2d06b7e6fbfc NFS: skip inode->i_lock when a delegated timestamp is already current
 c6db2c3fc1a605169ad3e6bfa42c6a3f12ea5d9f pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 49b4c7cb5629ca649ff3a29ececa983be282128f pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+08db378461fbd63baf2dba5dd6ea2c39b547296a pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+4a9624b02c0a3f852acf8b095d44858d0f3c0422 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+8246c119e20324c5213ff2bb25cf542d40815d49 NFS: finish stable O_DIRECT writes without the nfsiod round trip
+0782e75008dad3895619cebf6d698875a39327e7 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+8b0af61bc42eae59faa33d198949288388f70553 pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+acfe00cb83d68dafaa6c58e33a53983d537dcf77 pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
+f3a5be0f35e0620d27f861f303fe84507847feea pNFS: hand the page I/O descriptor's layout segment reference to the header
 
---===============4128699463214489542==--
+--===============7306902093019649062==--
