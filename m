@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2972921309176834431=="
+Content-Type: multipart/mixed; boundary="===============4986480033406912043=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:05 -0000
-Message-Id: <179607990597.830668.14485042989440221351@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:09 -0000
+Message-Id: <179607990959.830857.16834693827575978839@gitolite.kernel.org>
 
---===============2972921309176834431==
+--===============4986480033406912043==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,21 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-next
-    old: c53d279762ed4a18addb26a33c23a69cc33c5864
-    new: 50e7be9249f41fc7a3f38ffe5f49b08e7ecf641f
-    log: revlist-c53d279762ed-50e7be9249f4.txt
+  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
+    old: cd49772f916abd57eaa9d0f93ee5dd0b70922e91
+    new: 6134a2c5ff59ed78f8a14c7d630bb67ce4f26738
+    log: revlist-cd49772f916a-6134a2c5ff59.txt
 
---===============2972921309176834431==
+--===============4986480033406912043==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c53d279762ed-50e7be9249f4.txt
+Content-Disposition: attachment; filename=revlist-cd49772f916a-6134a2c5ff59.txt
 
-d3f1770da47a631f11490fdf31fe1fe52565feb3 net/mlx5e: Add missing Ethernet multicast octets to vport_rx_bytes sum
-36d5a01be1059c6038c8e0e177d94028ada9ae6a calipso: do not charge request socket options to the listener
-49bd10deaa055068caba14b21bebe2ca7fdc06b5 ipv6: Check the Home Address option again before its address is used
-ba7efde104e129f1071c26eac7ecac33e5dc0f56 ata: libata-scsi: fix MODE SELECT handling of data after the mode page
 55bfce89afecd5df086b963c51f435fd0759fcc0 ata: libata-scsi: do not accept subpage code FFh in MODE SELECT
 91a4a56c512719fe33d55b304afb56282c8fb790 ata: libata-scsi: reject MODE SELECT mode pages with a wrong SPF bit
 37f2f4688a9ab7b5a057ceef9255513c291ee5c7 ata: libata-scsi: fix MODE SELECT field pointer for unsupported subpages
@@ -1050,5 +1046,9 @@ e51cbe1917437fcb22f6dbf52ff5753b025bfb17 NFSD: Take a file unhashed during const
 a645c275cba842aee3cc466d58e37223e92303d9 nfsd: do not allocate blocks for an RW layout with a minlength of zero
 da0acf2705ecdf58ff6b04eadb6fea6bb5304b62 nfsd: pin source client while using COPY_NOTIFY stateid
 50e7be9249f41fc7a3f38ffe5f49b08e7ecf641f NFSD: Report a first-batch readdir error in the reply status
+1710526bdfe70911e631fe971ce9fcac17053f38 ksmbd: fix named stream write and EOF handling
+cacf8809a5e525aaf34e5dfc70ab87e872ee80c1 ksmbd: use the existing xattr name for a named stream
+f5eccc46f8bb097bf38ca566c2b4eccdf6e810d9 ksmbd: look up stream size by exact xattr name
+6134a2c5ff59ed78f8a14c7d630bb67ce4f26738 ksmbd: return complete and aligned stream information
 
---===============2972921309176834431==--
+--===============4986480033406912043==--
