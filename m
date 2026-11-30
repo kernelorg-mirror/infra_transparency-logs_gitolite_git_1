@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
-Date: Mon, 30 Nov 2026 11:03:56 -0000
-Message-Id: <179603663646.79061.12161650976007960884@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 11:04:07 -0000
+Message-Id: <179603664774.79344.10208193434631148117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/libata/linux
 user: cassel
 changes:
-  - ref: refs/heads/for-7.5
+  - ref: refs/heads/for-next
     old: 3391ac405dca60fb78c1ae129240848b631b11eb
     new: d8f7cc53ae072fb64f98d95e1acb7221a5fd6eae
     log: |
