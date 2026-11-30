@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5549493278685191385=="
+Content-Type: multipart/mixed; boundary="===============1290072953093546360=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/gregkh
-Date: Mon, 30 Nov 2026 07:35:25 -0000
-Message-Id: <179602412587.4119869.12288820490310204865@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 07:36:15 -0000
+Message-Id: <179602417529.4120525.16820447981255015685@gitolite.kernel.org>
 
---===============5549493278685191385==
+--===============1290072953093546360==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,48 +16,47 @@ repo: pub/scm/linux/kernel/git/gregkh/gregkh
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/b4/llm-char-misc-iio
-    old: d74de064d4bf59aa481e8a52b7b97e20ab6ed4f5
-    new: e1ab04db23ab1b3e0fbc438d1bc4a7d6a782f2ee
-    log: revlist-d74de064d4bf-e1ab04db23ab.txt
+  - ref: refs/heads/b4/llm-usb
+    old: 0ceecdb071da8d1283c8aac309e35291ac20df07
+    new: 09f6571b38111902561c9801a91889bc22fd11be
+    log: revlist-0ceecdb071da-09f6571b3811.txt
 
---===============5549493278685191385==
+--===============1290072953093546360==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796024106 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796024156 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/gregkh.git
-nonce 1796024106-79f81707a79fb2b8452abb6edcf9b70f592e2906
+nonce 1796024155-91597fcd20e8802b2b203779bd091940e2264230
 
-d74de064d4bf59aa481e8a52b7b97e20ab6ed4f5 e1ab04db23ab1b3e0fbc438d1bc4a7d6a782f2ee refs/heads/b4/llm-char-misc-iio
+0ceecdb071da8d1283c8aac309e35291ac20df07 09f6571b38111902561c9801a91889bc22fd11be refs/heads/b4/llm-usb
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNJyobHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+DucP/32BHK7BDifhgYRyq75d
-KwSYpgt9Zy0xzoVnB88ueKD6Lnwou7mhF+wFNUIES8YjPBumvJvvLnkXgg0mkKPk
-To4E7OPsN4T1x2Fx6PHXLqIaX1lnhXZ36agzgLHe+AhAha0mPK99wOaHdlMYfDyB
-1BLjh4G+Nqxo9WpaiuJY6Pc1Si8vtVbTGgeWerBpbBXHs1tXWoF8/mIlfUzChxf4
-Wh7PUTdgNVaYsTg8WVmw2Zkk7cJ3Hd8MNDzg8Gf/ouSVwrujH4OwBLoD6eMz5IcS
-G/07aQlrPf+mmHh+WpfA5C3fyXEVySgwyMYV0IdW9hsGfzA615VmrAYZ+WBsqup7
-FKaID5KKihlW/rbCGkrWWLYbG+RPoGOCablYaTGJzOvtbqQuzUc5ZPgTPs1r/u/q
-SE5XQeazMeRb07CuwgYhj5+fTA6nr+xun/+9RFtvh8LMgqHvTznFG9FT+lvEocQS
-eWo3NUg1ZeFa7qHwbv1pbh3XE6Wfqw6q4hNZyK/rrhFR85i0Q2t9Z/5wGVx7uMAU
-fSj3/EquY+t93fVBXewTnaQOADeGpDEKSMgyiMSRSHtMHbqU1VN7EnTL2Oo898Mt
-uP48sMaVykGXBSndDZWCRGP5bVG+5YRhblnkqBpL9PWxswcY3fuo0sKK1ZG1+TQV
-4dsxD4c9Hmp8DbUyfDivruDU
-=QTDp
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNJ1wbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+LQ4P/iHjR2zRCFVHaKHH5gUT
+tC0vWp/hVfuGwMeteSuZpUx1diq5zwe8D+yxTeHe/osH891tX7Z/286WtWPvOTv+
+IjFfx2j4pBIdup0dR6q6n1J9YLWCxIh9jXeXv1X0REXuLggaUWwyyYHMuhZ/Tari
+brgZp5re8d6y2Fa0PJo2+/VPeys6kIArUJdIqhV2isk9gXJknHPzNu8/FR9yLqVi
+eGlheRZjzNhwNPz3JQuJf4ikXnM3nk56MHKO9Ph353t5IZKjkSiixOdbDKXZae6F
+rCbp3lke83gvijJzeHBptQ+su1QNeIzhA3ggY0erUnzg73XDpwQvsre18ud1JuDG
+yZ4J1AO/xeVTSQBVXPRw6OckKn+RqoBuMqOvWS5NJoCjk+glLZatVKzQWXPTPrFv
+52ogJx0XgyhxB10FJiP3r+EvTiQeDmHb7Dz0ad/eA+fG+4OmsL9PDC2/J21AEKgF
+9hSsWZ2VwYYLrLOeDw6nZRBze8QOquj15rNXbBOREVqyK7fTdHIqfC/leqvG4zA5
+eFhr3QMjZtjvT2TeTZgOWN7OF59NQyXWJ3u+F8fmmvog12RkEoZiUjZSgWFXJ6ks
+uO6uHp6CRUbCW9BsC8/Dp6JaPVpxPgFWaxCgA2CDEtYbGJlY98zPcnaNllD486f4
++Ux5Y1X7nystxq3py7yxPEG9
+=vgai
 -----END PGP SIGNATURE-----
 
---===============5549493278685191385==
+--===============1290072953093546360==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d74de064d4bf-e1ab04db23ab.txt
+Content-Disposition: attachment; filename=revlist-0ceecdb071da-09f6571b3811.txt
 
-b3b44f7508c7f01273ba773595b7787883ceb4e0 drm/msm/gem: Disallow nr_bos for VM_BIND contexts
 31708945d3647ad29f91def9d40dafa149ac66f1 drm/msm/gem: Decrement loop idx if handle lookup fails
 b22f5d783eadbebe90481db0c48cecf719e71dad drm/msm/gem: Clear nr_ops in lookup_ops() failure path
 6e0bbda7b97bc8fa60ec2a3b43732f4033142109 drm/msm/a8xx: Fix 1/2b alpha filtering precision
@@ -1074,12 +1073,13 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
-5730b4159da05754e5b355aa39d766fca3280e5e IIO: a bunch of llm-found fixes
-b5a73c32f8748d53fd2301fe5fceaf8cc6c8c8d7 iio: buffer: let the block keep its DMA fence
-dab3d7421ce034b63797334739eebc2667c39a11 iio: accel: adxl367: don't stay in standby on -EINVAL
-02873dd24727c2b96c86a76f99f03805cce1b7ef iio: light: apds9306: push events to the IIO device
-36b3b5f50629a2de92b58ea1a2c7c26bf816a3cf iio: light: tsl2591: don't divide by zero in the dark
-185be1327bb77ce8ce01ad416d3a129ba2fa620c iio: imu: inv_mpu6050: don't disable the IRQ under lock
-e1ab04db23ab1b3e0fbc438d1bc4a7d6a782f2ee iio: proximity: sx9500: hand on probe deferral of GPIOs
+c33deb657f8c489ffabbecd474ba0ccc90ee1daa USB: a bunch of llm-found fixes
+af6e7369d00b2412a7178d18000c14bb4ad57c93 usb: core: sysfs: take the port lock to read the BOS
+5c3a58beffc0c40f244cd4eb105fddc8b669dbfe USB: core: signal the end of an sg request last
+3e158395612e36c81803df201d05f4d04f95a853 usb: cdns3: switch the role unlocked on resume
+b5fb0fb316f6bf3780a80939db4b9c113e7532ac usb: gadget: uvc: fix oops on a premature STREAMON
+00f64c62ce7b8e41d20c81383fe545bea6015f74 usb: typec: tcpci: don't act on unread alerts
+feb457fac9ad1c57ac0c73a68255ab958a99fb4a usb: typec: mux: it5205: fix oops on accessory modes
+09f6571b38111902561c9801a91889bc22fd11be usb: renesas_usbhs: unlink the URB if it is not queued
 
---===============5549493278685191385==--
+--===============1290072953093546360==--
