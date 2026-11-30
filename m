@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5377007084153132183=="
+Content-Type: multipart/mixed; boundary="===============8829605926433328363=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 30 Nov 2026 21:11:49 -0000
-Message-Id: <179607310979.744314.13893694919787225384@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 21:11:56 -0000
+Message-Id: <179607311612.744506.11556543077561132300@gitolite.kernel.org>
 
---===============5377007084153132183==
+--===============8829605926433328363==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 user: mikulas
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/dm-7.5
     old: 5feb56b402e9827d599b4076da9ad71c374b9ef5
     new: 2ee78e96ca1894cbfe00eff1e4ff24a93215337f
     log: revlist-5feb56b402e9-2ee78e96ca18.txt
 
---===============5377007084153132183==
+--===============8829605926433328363==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -46,4 +46,4 @@ faf16055cb63f5c10f9261c8088e425dabef3916 dm zoned: fix invalid free when reading
 a189779c2e65bb2c6f800e4ba86a8a7eb09d66d6 dm zoned: check the metadata zones before recovering a metadata set
 2ee78e96ca1894cbfe00eff1e4ff24a93215337f dm zoned: fix the search for the secondary superblock
 
---===============5377007084153132183==--
+--===============8829605926433328363==--
