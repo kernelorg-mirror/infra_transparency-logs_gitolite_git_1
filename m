@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7628462838823819170=="
+Content-Type: multipart/mixed; boundary="===============3986367089768657538=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/gregkh
-Date: Mon, 30 Nov 2026 07:33:51 -0000
-Message-Id: <179602403115.4117063.12237892837260140066@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 07:34:30 -0000
+Message-Id: <179602407038.4117435.1418297118620728598@gitolite.kernel.org>
 
---===============7628462838823819170==
+--===============3986367089768657538==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,60 +16,47 @@ repo: pub/scm/linux/kernel/git/gregkh/gregkh
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/b4/module_ver_remove
-    old: faee77d7969f2f8e31662cd2b7646cfa5878803b
-    new: 21a3236d9a15479a3e252889d1bce448331051ba
-    log: revlist-faee77d7969f-21a3236d9a15.txt
+  - ref: refs/heads/b4/tty-llm
+    old: 6a401ba92ed232dec18299fe7749a458d86394e0
+    new: 17d26bd4bcce0dafc04fd7526d714304989f3136
+    log: revlist-6a401ba92ed2-17d26bd4bcce.txt
 
---===============7628462838823819170==
+--===============3986367089768657538==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796024011 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796024051 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/gregkh.git
-nonce 1796024010-4391728e85a924a2cbf9b714fb7462d4fc5d66d9
+nonce 1796024050-c6c44a4dddcb264d4cae03a63d0fc418f7961cc2
 
-faee77d7969f2f8e31662cd2b7646cfa5878803b 21a3236d9a15479a3e252889d1bce448331051ba refs/heads/b4/module_ver_remove
+6a401ba92ed232dec18299fe7749a458d86394e0 17d26bd4bcce0dafc04fd7526d714304989f3136 refs/heads/b4/tty-llm
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNJssbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ocwP+wWtLsN2sKI09GK6TzL1
-XkFj6cTcKCjXW9s7YFUBqKjhBZoD6gt71LHnVNyqyT72+S8DxxEwrzGNfPOwkGaz
-gfSK7/lDJyrkR3t6MfnT7u6NddH9+PqNQWAusJI648ymf8gAk728xrs/gXh0zjvu
-dHYLd/+0WNAHSCjtb+hd3Lg1xgiZFSInp3N6IqxMnDl6fM4ZlwY1B//D0LIYpnNi
-qTxMsHcsvj5EapiZJ76gIaX3B+uRTchuNE+Prs5dy5zHr2/9F2WF0v9Z63sdILQ3
-L1e46T/q+ynLG/hSmGbeeWJ9Y6DQvIxkD00mzZeqrJV7C9ge1wU2V9sOClvDp2zH
-6mk4jlKwLNIQzhdLmeDqLFpZAiX3inuOiyc0PEQ9ieJXzcHx7QbKN81m2zdb/jef
-6hcJz6UDCvsa0j+EsHgpBKntsJrzNf8DFfAamFEPT/qC7F6dPwa9lOvOiURfI54o
-r2QQMcZ+efzsNx2K9DD6ZLXs7mfV+QQZg6SaJvuBF4U1gv8+8xbvLJi+lSqEzuz3
-/EZETwjYAYgqLIYUDW4CSjqVIMD4TQnhQRHhq8tLrlLbnvJEc1+n2MU1XdQePtsO
-i+o958xmdFJL1kJXq5RyBegHN8Zw1AOe8USIiPKeRapkRT6Z6yDdPNASKBcRvrdU
-Csmb0FWHarNRBHbvuMfOU9K0
-=mWM8
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNJvMbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+wwwP/jRfWSYUjVankTU8fWnU
+1UK5ZBX9JY9DVJLVou4bxRX+oYUGcls58BciMHkxXvNyFeKmLDRaCoTSgGu8+UhI
+WfBg3bfpDyqL05Y9ck+ps0mj8FwxMgZoeD6kumcs+O4onDMVe7aoyamxuHs0NucP
+xm4RFdUib97vIXPTuKoTZh5Ijc8VRrZjC2G2A79OxGLWjIB5sD2dl+HO2JUnDMmk
+fyMU0WVA9i+pD51NhKUj1vV/SwjGwImsGn6iMRAAncuXD+dqdpV6UAFqPU7nz4NS
+Z5MeJLp/+eNcaeMUpC0bmy+YoFMPRsE4p5Nse67GLWNJRXVFsX8/AtPj/9Au1thg
+oZy7i+EvLBUi9VXjtFhD1kvEgZJoTtCzKF0d1Lx1wCBgcnqX8F6cW3MJrMQITS1C
+DuOkMMeQ5zumWmgM2tna9+X9rNj1D687/v/DIyI63v6i4KK5i28JY4Un1Mp+xokm
+w7z9bJHHNOKoenA3jpFe1u2aSdqFBkZu1jj0EC3lr4GDNk3UmbEy6fA/OnfFtVS1
+ZGa4d6dPJtmnomKzpeoz1UKLDsEc5MeSPPJEXnNLCZKVipsbKJ96iZpw7kCU171A
+/STXcr83FrJV0IOkgete15aRpC8YWUYv/QAMKEa1f9S57fiuqm0PckVw06f3jvWn
+XXkO+/25Vo9HEvxKWP/Aj/xV
+=xRBg
 -----END PGP SIGNATURE-----
 
---===============7628462838823819170==
+--===============3986367089768657538==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-faee77d7969f-21a3236d9a15.txt
+Content-Disposition: attachment; filename=revlist-6a401ba92ed2-17d26bd4bcce.txt
 
-1c3ce33b3d3449f0a05816c636136a91b32a3ee2 drm/msm/a6xx: Request CLX enable from secure world
-487ba4c521ae900961e5daf4f43c325877b4b195 drm/msm/a8xx: Add AQE firmware to Adreno X2-90 GPU
-11d0f2eb20e7b39e2b6670b8af236e9aea5e6c4f drm/msm/adreno: Soften no-firmware message
-4f0af27c3aef5a9480712cbac4bee14f7509ae5f drm/msm/gem: Fix VM_BIND range check
-b3b44f7508c7f01273ba773595b7787883ceb4e0 drm/msm/gem: Disallow nr_bos for VM_BIND contexts
-31708945d3647ad29f91def9d40dafa149ac66f1 drm/msm/gem: Decrement loop idx if handle lookup fails
-b22f5d783eadbebe90481db0c48cecf719e71dad drm/msm/gem: Clear nr_ops in lookup_ops() failure path
-6e0bbda7b97bc8fa60ec2a3b43732f4033142109 drm/msm/a8xx: Fix 1/2b alpha filtering precision
-1e59855738454b14021b64115f0090eafc7526ae drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
-7c739fe81758c076b298776357b88735d788901f KVM: s390: arm64: Turn vcpu->arch.pause into a counter
-53c389953a747f590f83abaf1278f2d584ab49c3 KVM: s390: arm64: Declare enum vcpu_sysreg
-674feba7a0d39eb93e78f9e84bd5ec0c0072baa2 KVM: s390: arm64: Fix kvm_arm64 module naming consistency
-62aef2c04e0e69a9b88affa74ff699ce5c4e8652 selftests: drivers/s390x: Select uvdevice tests using the target architecture
 4d8996081dd19c177c44a83e74715ddf220e3452 kbuild: move gcc's -Wconstant-logical-operand to W=2
 ff662d60374cd8858d1209f678f5f01b1b0be7c1 KVM: s390: arm64: Tolerate unused functions in extracted source
 2520694e60489136300df56d157fb5e04051eea5 KVM: Reject user accesses to guest memory if current->mm != kvm->mm
@@ -1078,8 +1065,21 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
-a7abc25fbe08fbb951d4710bda0c30ae4b10c54d module: remove MODULE_VERSION() and srcversion
-a8ec991598c5a2bc60b5b25c4ab6300debdeefb5 module: remove MODULE_VERSION()
-21a3236d9a15479a3e252889d1bce448331051ba module: remove srcversion module attribute
+014c836f73c13674e7c157ebec2f240a48d5b713 tty/serial: a bunch of llm-found fixes
+2ed8646a182aad2289bbe4b963a98d93581b800f serial: 8250: don't wait for the em485 timers locked
+0ef5f05c85efdd28d557e23cb3f0704836c92607 serial: 8250: don't report a wakeup to a closed tty
+8e65193d67f1749c6907f624847bcfaf9c37865d serial: 8250: clear subdriver state on port unregister
+b988841b46333fb1c356a1c4970f8c7b48814ae2 serial: 8250: add bounds check for line array in setup_serial()
+f3e62e34bc6df8bb33e24ddc4da420469a49b16b serial: 8250: hold hash_mutex across irq_info lookup and linking
+9d5c19eb0f734d97ab828aaa7defd494525af07d serial: 8250: cancel overrun backoff work on port shutdown and unregister
+4c8a73707cfb6ce47dddf3ec18babd607b842aa1 serial: 8250: 8250_bcm7271: fix DMA address truncation to 32 bits
+a7ceeaaafb2c353f5808a2bda59fe1aee11e7b32 serial: 8250: pericom: validate port offset against BAR length
+0ca1d05b52f24a417d80b3fab5148712f7a7b116 serial: 8250: cap OxSemi Tornado UART count against BAR size
+dc67a0c23249ce43c32d438700c11d39d067ad64 serial: 8250: dfl: add bounds check for device-provided regshift
+af10723e2a9dd77d2b4acb1dea2c93219353089e serial: 8250: dfl: validate MMIO resource size and regshift
+5dd0809b1cf10c8c0fd4de3efe470496f497f9dc serial: 8250: ioc3: store registered line number in driver data
+9462dcd3ca52977224dc28b43dd861949069a235 serial: 8250: omap: acquire rx_dma_lock in DMA completion callback
+db5868eb2415855bfa6015229eeee9391f475468 serial: st-asc: don't report a wakeup to a closed tty
+17d26bd4bcce0dafc04fd7526d714304989f3136 serial: stm32: don't report a wakeup to a closed tty
 
---===============7628462838823819170==--
+--===============3986367089768657538==--
