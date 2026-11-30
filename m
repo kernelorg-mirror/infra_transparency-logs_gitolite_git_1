@@ -1,20 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Mon, 30 Nov 2026 08:41:07 -0000
-Message-Id: <179602806744.4168989.5895967611705723777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ukleinek/linux
+Date: Mon, 30 Nov 2026 08:52:51 -0000
+Message-Id: <179602877199.4176524.17386472497277273446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/ukleinek/linux
+user: ukleinek
 changes:
-  - ref: refs/heads/ntfs-next
-    old: 8b42a85768e989a516cce90996a58da35afc0e79
-    new: 1975aab5bdb0bb3b94a37c7b2c49683e073ad561
+  - ref: refs/heads/pwm/for-next
+    old: 8c35f759bca417ab337f3c383be2d0a001a5ab25
+    new: ed17ca6b91b8258eb5fe023992875cbb54d04614
     log: |
-         be723daf44db61b710bd503e1f0c8dd527dae90d ntfs: guard the final LZNT1 sub-block header read
-         1975aab5bdb0bb3b94a37c7b2c49683e073ad561 ntfs: avoid re-locking the parent for stream timestamps
+         ed17ca6b91b8258eb5fe023992875cbb54d04614 pwm: meson: use bulk API for per-channel clocks
+         
+  - ref: refs/heads/pwm/for-nexxt
+    old: 8c35f759bca417ab337f3c383be2d0a001a5ab25
+    new: ed17ca6b91b8258eb5fe023992875cbb54d04614
+    log: |
+         ed17ca6b91b8258eb5fe023992875cbb54d04614 pwm: meson: use bulk API for per-channel clocks
          
