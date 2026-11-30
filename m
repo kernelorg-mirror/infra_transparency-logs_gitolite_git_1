@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Mon, 30 Nov 2026 15:13:21 -0000
-Message-Id: <179605160199.445658.13197220636507231252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 30 Nov 2026 15:13:57 -0000
+Message-Id: <179605163742.445946.6942336130739436369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: b964a4d606f9ae603aa193ab6a5da6196ffbe391
-    new: 23e59e8f21bdfb0320e55476b3de3b16496655a8
+  - ref: refs/heads/spi-7.5
+    old: 5bbcf53fbf6e9928c840d87baafff682ad76040a
+    new: 20b16e641e21869f40f804defdfe56843e596d6e
     log: |
-         23e59e8f21bdfb0320e55476b3de3b16496655a8 tests: Skip bpftool checks when it cannot parse the BTF
+         20b16e641e21869f40f804defdfe56843e596d6e spi: stm32-ospi: Fix runtime PM leak on resume error
          
