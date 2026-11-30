@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 30 Nov 2026 19:20:41 -0000
-Message-Id: <179606644154.656734.5858388492021219932@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 19:20:49 -0000
+Message-Id: <179606644964.656946.8211385737664966613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/regmap-7.5
-    old: b65165787330d13228a0d89e211971f65607ca92
-    new: b56386b4c09affecce17d8b5a3a14ee656bddec3
+  - ref: refs/heads/spi-7.4
+    old: a8e3a6453f2a83790fa29b462cd8079667912a18
+    new: 4a55c15e6024d245281efe1f36590c477c83330e
     log: |
-         b56386b4c09affecce17d8b5a3a14ee656bddec3 regmap: Make reg_field's definition always visible
+         4a55c15e6024d245281efe1f36590c477c83330e spi: virtio: fix mode bits propagation from device to driver
          
