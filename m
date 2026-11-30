@@ -1,19 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/modules/linux
-Date: Mon, 30 Nov 2026 10:32:40 -0000
-Message-Id: <179603476072.56023.16215174315610522428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Mon, 30 Nov 2026 10:37:27 -0000
+Message-Id: <179603504736.59745.17406149787000731349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/modules/linux
-user: ppavlu
+repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: klassert
 changes:
-  - ref: refs/heads/modules-next
-    old: a288d5426d1a713b348d3558ec540838a5e00f9b
-    new: 0174b161068efc8aca835a27d48bf1eb42a52ba3
+  - ref: refs/heads/testing
+    old: 1213df0bc5993e479706c5eba5830243d778f164
+    new: bb65a0da99bf4861dce01149ba64e875e47ae5a3
     log: |
-         0174b161068efc8aca835a27d48bf1eb42a52ba3 module/decompress: fix kunmap_local() address in gzip path
+         ae12bd0175b218deb33f013587d56e17dcd7d2bb xfrm: Give GC list nodes their own storage
+         fee0b300b693f5dcfdc5dd9170a4990558d16640 xfrm: Serialize device state teardown
+         d4a171f1bcd67668f107ecf7ae169749c6155a29 xfrm: Wait for an RCU grace period before freeing device state
+         38c7f3b1f51b5d7926be0caf674ad724779390be Revert "xfrm: serialize state GC with device state flush"
+         bb65a0da99bf4861dce01149ba64e875e47ae5a3 xfrm: Serialize offload stats updates with x->lock
          
