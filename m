@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 30 Nov 2026 14:35:06 -0000
-Message-Id: <179604930689.416820.8684579560125411382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mic/linux
+Date: Mon, 30 Nov 2026 14:39:25 -0000
+Message-Id: <179604956587.418491.12471774728709607025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/b4/b4
-user: mricon
+repo: pub/scm/linux/kernel/git/mic/linux
+user: mic
 changes:
-  - ref: refs/heads/master
-    old: d2b709896b97d2e44d62b566c55b55924e9294c4
-    new: 9eca30055f9a633ffc9233c95e598e75b6fd447a
+  - ref: refs/heads/next
+    old: bb872036147b78498276986ac54634fbc609efa3
+    new: e39d4badb631f2b1fe6dafd4e988cd2da81a6b9b
     log: |
-         9eca30055f9a633ffc9233c95e598e75b6fd447a Resolve template paths against the repository
+         e39d4badb631f2b1fe6dafd4e988cd2da81a6b9b landlock: Do not hold exec_update_lock across the TSYNC wait
          
