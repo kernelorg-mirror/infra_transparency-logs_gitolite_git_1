@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4303286682297092960=="
+Content-Type: multipart/mixed; boundary="===============0301843970557474284=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:04:57 -0000
-Message-Id: <179607989771.828335.5650035356146289543@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:01 -0000
+Message-Id: <179607990175.828531.6595348064706540479@gitolite.kernel.org>
 
---===============4303286682297092960==
+--===============0301843970557474284==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
-    old: e140b9e0e64a1b370fe3c2607f4ac94929172775
-    new: 628355cb2ce4ee748342a6bc2a6a81daa0276f5e
-    log: revlist-e140b9e0e64a-628355cb2ce4.txt
+  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
+    old: e682fd023f433188224e3f09fc927cdbd9e25346
+    new: 5379b0f52be2a920d30538fca62b723cf7e1e4f4
+    log: revlist-e682fd023f43-5379b0f52be2.txt
 
---===============4303286682297092960==
+--===============0301843970557474284==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e140b9e0e64a-628355cb2ce4.txt
+Content-Disposition: attachment; filename=revlist-e682fd023f43-5379b0f52be2.txt
 
-2396429ea7c1f9c0a6c2d2c5adb19f66d025eff9 net: 8139cp: keep Rx masked while NAPI is scheduled
-3d1890c1879ca9802015bf52d7b3e18afd6774b8 bonding: 3ad: don't set BOND_LINK_FAIL on a slave that is not up
-f9ca379fec83686acc41e97ee714c99544abbc16 ip6mr: Serialize multicast router socket ownership
 9852b6b0e681277c47dfd18ed0dc65c1ccb7d0db bonding: fix missing down path on speed/duplex failure after FAIL->UP
 fbf142bfadbaf68092f77847aaafab62ad26fca8 net: stmmac: set XDP metadata length on the page_pool RX path
 df3390c2f9ef17a5916905df2abe9a1f236e483f net: bridge: disable MRP ports before the FDB flush in del_nbp()
@@ -1050,5 +1047,8 @@ b7b6ce47656b827b4d95fbb8762070b094e0a598 fs: port vfs_*() helpers to const mnt_i
 9e239d92b7598431247bc9cdfaf04611a596d8c8 fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
 004c63934c691c3da36ed4634359ae6bc505c1df fs: make nop_mnt_idmap and invalid_mnt_idmap const
 628355cb2ce4ee748342a6bc2a6a81daa0276f5e splice: emit a single fsnotify access event per NFSD READ
+fb8d4e92398ab9d7b5a59622c719005e7a177a91 net: add sk_set_nospace() and sk_clear_nospace()
+ab531a66ed4c0dbd5dcbf1ccf07eae22f417128a sunrpc: use sk_set_nospace() and sk_clear_nospace()
+5379b0f52be2a920d30538fca62b723cf7e1e4f4 umh, treewide: Explicitly include linux/umh.h where needed
 
---===============4303286682297092960==--
+--===============0301843970557474284==--
