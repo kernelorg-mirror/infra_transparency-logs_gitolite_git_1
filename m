@@ -1,46 +1,56 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/liveupdate/linux
-Date: Mon, 30 Nov 2026 07:47:53 -0000
-Message-Id: <179602487307.4129207.2491837010107256428@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============6275562937381072488=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Mon, 30 Nov 2026 07:52:51 -0000
+Message-Id: <179602517182.4133010.10054540781346743613@gitolite.kernel.org>
+
+--===============6275562937381072488==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/liveupdate/linux
-user: rppt
+repo: pub/scm/linux/security/vulns
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/kexec-7.5
-    old: 7314c31e47fc8719a690c73c4a8284deb59783e0
-    new: 1d33d7e3c7866646436cb493311b5ddfd6477121
+  - ref: refs/heads/master
+    old: 6ae925237b3f3ef37a89ae64c6a380ae123be5eb
+    new: 020e017b0ab280186f45555eb282bab38b8db6ed
     log: |
-         1d33d7e3c7866646436cb493311b5ddfd6477121 kexec: use phys_addr_t in generic crash_free_reserved_phys_range()
+         020e017b0ab280186f45555eb282bab38b8db6ed assign some cve ids on request
          
-  - ref: refs/heads/kexec-next
-    old: 3e5b51ea692da601d9c48c6192f0394683e9e34f
-    new: cf44f92ac3a146bec4636303301c63f2b091e703
-    log: |
-         1d33d7e3c7866646436cb493311b5ddfd6477121 kexec: use phys_addr_t in generic crash_free_reserved_phys_range()
-         04fbf041a1469af8f32e499c78d905edb204c50b Merge branch 'kexec-fixes' into kexec-next
-         cf44f92ac3a146bec4636303301c63f2b091e703 Merge branch 'kexec-7.5' into kexec-next
-         
-  - ref: refs/heads/liveupdate-7.5
-    old: 89b624f9d2f0344500bbea673ca15f3fc3d7ec61
-    new: 0be0171910ee51ed16e57dab3f9d4de7be80ecd3
-    log: |
-         87e70b5804ca0a315fd9f1539eff7f3d09a02674 kho: count bootmem in zoneinfo's cma after a KHO kexec
-         0ec4b690e8cd27e58764892d8889f0046fdb3bd1 kho: count bootmem in CmaTotal
-         0be0171910ee51ed16e57dab3f9d4de7be80ecd3 Merge patch series "mm, kho: count KHO bootmem in CmaTotal and in zoneinfo's cma"
-         
-  - ref: refs/heads/next
-    old: 0f80f5e2823eed06bd38315ca5077701e739017a
-    new: 175f2dcb87f9363656ec6a4246d6acd9f936a57f
-    log: |
-         87e70b5804ca0a315fd9f1539eff7f3d09a02674 kho: count bootmem in zoneinfo's cma after a KHO kexec
-         0ec4b690e8cd27e58764892d8889f0046fdb3bd1 kho: count bootmem in CmaTotal
-         0be0171910ee51ed16e57dab3f9d4de7be80ecd3 Merge patch series "mm, kho: count KHO bootmem in CmaTotal and in zoneinfo's cma"
-         84d72423c28fd8d373d48db55902dcd3e6fbb80b Merge branch 'fixes' into next
-         275be1a44d90299a2fc07804dce15324a5876529 Merge branch 'liveupdate-7.5' into next
-         175f2dcb87f9363656ec6a4246d6acd9f936a57f Merge branch 'luo-internal-api' into next
-         
+
+--===============6275562937381072488==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796025167 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
+nonce 1796025167-7af9444468a308529e84638a2fcddfdfc14ad904
+
+6ae925237b3f3ef37a89ae64c6a380ae123be5eb 020e017b0ab280186f45555eb282bab38b8db6ed refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNK08bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+YS4QAKKBci7eS+xZloQosAwD
+rGhnZJ4HRhnflZNThjCQ1nhuxZx8OAkVbqOW+QLrgf2Quv+smfg9EW4A+m6/QTdR
+yaXyhx/djBmw09wgwwXgGyAwcFALYJ0fq5b/9HjHlxSg1wEMVcd997FtGyJKKGLf
+goLDyit2bCApcVfRcyBnp7AUvLLz6h5iUE8oKWoqZiDHwF/KpIgCo131hdmvuLhz
+nxELCHfr0xZujGPPiaQBWsj4u+KbJLcBM9GfxvDv/otXx75JX/ICj+i1X4bOTES2
+27OoICG8wspigtiUHIQP3ZU9lJnQ8Eoi/B+yZYsfPvsQrOv9jh/polbyvtlvAwrr
+3XsJd79bHoMNYjOZXywhVe/+CS85am1kMk341WM7hMSQ1YV/LdgdVvZFxhsK/jJ2
+gf7Y2Lg9HH0lXpxXyrPCbNidrd0haHE34Ag/RI3x8XWNtUwSolQ78SjFE1zXIYOv
+XiFKdwLxzCIJJvZaMb4YzxCLlJNV2oX0smaBneK3KEIbxXsTv/Up2TkYmx3v4+8X
+hLtAEFFvitie4G0cWVUO3fMubLuGUMkvXdQHa69RAbnzEuOgNsRQXl9X6qsa96/Z
+0kQJ7PWlnR9/thdh3wb7nQxeYxvH1hwmiK0+oONHOZToyiSFxqFZEpz5Oj4Unokj
+ccx4/MvRZFt4NZPcWmb+vrQ1
+=bLYe
+-----END PGP SIGNATURE-----
+
+--===============6275562937381072488==--
