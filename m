@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5387064819436410768=="
+Content-Type: multipart/mixed; boundary="===============4505311351608257219=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 30 Nov 2026 09:51:35 -0000
-Message-Id: <179603229545.26242.2620518019709854597@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 09:51:50 -0000
+Message-Id: <179603231038.26447.18246213891892813345@gitolite.kernel.org>
 
---===============5387064819436410768==
+--===============4505311351608257219==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/geert/linux-m68k
 user: geert
 changes:
-  - ref: refs/heads/master
-    old: f1fb947de237fb817617e6f3210c7288956d906d
-    new: 853e988946183180d7f9a363cf4f36ec9c4d85c3
-    log: revlist-f1fb947de237-853e98894618.txt
+  - ref: refs/heads/m68k-queue
+    old: 38603e74651699c82cd909547568d3c3a40524bd
+    new: b7b404ca1432e5728356f526c0fe1ed18e4807b2
+    log: revlist-38603e746516-b7b404ca1432.txt
 
---===============5387064819436410768==
+--===============4505311351608257219==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f1fb947de237-853e98894618.txt
+Content-Disposition: attachment; filename=revlist-38603e746516-b7b404ca1432.txt
 
-3c3050df314ad790baa5aa719f2c266434bd4dce drm/msm: Fix sched_prio inversion within a ring
-034b2e10481fa8900668eacea00bdb2efe2bc125 drm/msm/a6xx: Reset preemption records across suspend
 1c3ce33b3d3449f0a05816c636136a91b32a3ee2 drm/msm/a6xx: Request CLX enable from secure world
 487ba4c521ae900961e5daf4f43c325877b4b195 drm/msm/a8xx: Add AQE firmware to Adreno X2-90 GPU
 11d0f2eb20e7b39e2b6670b8af236e9aea5e6c4f drm/msm/adreno: Soften no-firmware message
@@ -1049,6 +1047,8 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
-853e988946183180d7f9a363cf4f36ec9c4d85c3 Merge tag 'v7.4-rc5'
+6a5a81c5845ffb102acb348d82fb3a3e7a98d314 m68k: atari: usb: Add ISP1160 USB host controller support
+7a06e01fccf1ef5eb73fd85c5eb66399ae3b21ae m68k: atari: Update Kconfig.bus help text
+b7b404ca1432e5728356f526c0fe1ed18e4807b2 m68k: defconfig: Enable Atari EtherNAT and NetUSBee USB support
 
---===============5387064819436410768==--
+--===============4505311351608257219==--
