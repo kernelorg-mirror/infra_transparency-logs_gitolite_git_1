@@ -1,28 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Mon, 30 Nov 2026 14:50:37 -0000
-Message-Id: <179605023754.429966.2804683158017099866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 30 Nov 2026 15:08:58 -0000
+Message-Id: <179605133804.441360.15428209110332527793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/tip/tip
+user: tglx
 changes:
-  - ref: refs/heads/userland
-    old: bf345c40bc1a2c2ea3d0f1df9086465107591ebe
-    new: 33baf3e6abde7479687217ede536ea8b1a3cde91
+  - ref: refs/heads/timers/core
+    old: 0359ecff58853a491dd0f09792fea8e87235ae06
+    new: f21571ed8908094d4d1c15271487475e02864496
     log: |
-         951adb7f574910cb4722d299ae9b4e6c5d5780a8 fs: Support FSCONFIG_SET_USERLAND in fsconfig()
-         ac842942d2995d6e91cd58b3155c49e03ce22d4a proc: Implement ->set_userland() fs_context operation
-         823a082191d3f3d77e47990ffe62475a05e9a8f4 ipc/mqueue: Implement ->set_userland() fs_context operation
-         461f813cba51639021e60d3d7b25e9a71643cc28 security: Add userland LSM hooks
-         1f2cdfddda054792fc3a259e542a988e7cfd0ca6 landlock: Enforce namespace use restrictions on userland
-         ce032141c3f2392d42487e7bd4cfaa8afb4bdc74 bpf: Register userland LSM hooks
-         5ccfd0e31e31d31ec6628addb7c0b334f41f8b2e arch: Wire up userland_open() system call
-         e08e0ad81c11cd2b4118d3ac6c21889b2b3f7482 docs: Document userland uAPI
-         40a41af99ff43b339bdd8bff281a282b7783b86c selftests/userland: Add userland test suite
-         33baf3e6abde7479687217ede536ea8b1a3cde91 MAINTAINERS: Add entry for USERLAND
+         cef1829ad349333a2fe847f6fba9d9b3aa8f33da alarmtimer: Initialize the device wakeup after the RTC device was chosen
+         fd53edfed1fe74298d47a958de6635389c4e79ff timers/migration: Read jiffies only when the migrator walk needs it
+         a4c1fbf82cefbae4db543755f93785d97b364375 clocksource: Use the clocksource under test for the skew check timeout
+         8db547d3ecd3a1ca528839c43a37371330835eea posix-clock: Initialize cdev state before publishing
+         655d3e730e1bc36c5214214a883fd98dafa97aee time: Avoid 64-bit by 64-bit division in time64_to_tm()
+         ca365417bd492e605e21820730b63bc77dc8c7dc time: test: Avoid unnecessary divisions in time64_to_tm() test
+         affaf41953d377c969e70cb35f48a18ec3e2e2a6 rtc: lib: Implement rtc_time64_to_tm() in terms of time64_to_tm()
+         f21571ed8908094d4d1c15271487475e02864496 rtc: test: Remove test_rtc_lib.c
          
