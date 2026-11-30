@@ -1,31 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 30 Nov 2026 19:00:28 -0000
-Message-Id: <179606522821.640976.12270639907398680967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/trace/linux-trace
+Date: Mon, 30 Nov 2026 19:05:51 -0000
+Message-Id: <179606555168.644738.2571658625730964449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/trace/linux-trace
+user: rostedt
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: c292fb07f795c191f240e7faed8144f81f880d40
-    new: c3409cbf70ac824510c011f1874fe13ef11c71d2
+  - ref: refs/heads/for-next
+    old: 553cc14cb1ccfdad12d68b7de912fc354babacb7
+    new: 4a9f9ea0fd5f3bd2d1617455b8c582956515d2dc
     log: |
-         c3409cbf70ac824510c011f1874fe13ef11c71d2 ASoC: qcom: audioreach: support multichannel PCM formats
-         
-  - ref: refs/heads/regulator-7.5
-    old: 011b0d03ca96444459a6d1a2e1d4a0cd76cc37d5
-    new: 4d32d493d6fb4edfb8fe1673e855d3ee408ba695
-    log: |
-         4d32d493d6fb4edfb8fe1673e855d3ee408ba695 regulator: qcom-refgen: select the MMIO regmap backend
-         
-  - ref: refs/heads/spi-7.5
-    old: 226a245ec5f6578e8232a7468245374b1153465b
-    new: af42f464b8b99c898ae2ba2fa3dc1f2e89ae8cac
-    log: |
-         af42f464b8b99c898ae2ba2fa3dc1f2e89ae8cac spi: amlogic-spisg: select REGMAP_MMIO
+         2f7a031c03373f6ec3ec6ff7e5908a28da67606f tracing/user_events: Handle ioctls from 32-bit tasks
+         14333f1cf40aa52a19f25ca05984cbb02597d0d1 selftests/user_events: Fix pointer casts for 32-bit builds
+         f4544cc67adafaeb4406b8a1270932b2243bebac tracing/user_events: Serialize duplicate enabler lookup with event removal
+         5ebd3a34760aa7dd8382e123c33445b0273ef819 tracing/user_events: Share event state with existing threads
+         05013ed26d926b7950fd44d06d1e0431891069e5 selftests/user_events: Test registration from existing threads
+         dd29195e52fd467181fd1a6fe6d486d2ba2ae1ed Merge ftrace/for-next
+         61e5f7b46d169979a2bf9178f69fc97c3af90a25 Merge trace/for-next
+         4a9f9ea0fd5f3bd2d1617455b8c582956515d2dc Merge user-events/for-next
          
