@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2191854085863472227=="
+Content-Type: multipart/mixed; boundary="===============5749875652763758182=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:52 -0000
-Message-Id: <179607995206.833037.8892252604585183397@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:55 -0000
+Message-Id: <179607995518.833204.8144286244982691187@gitolite.kernel.org>
 
---===============2191854085863472227==
+--===============5749875652763758182==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,26 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/changelog
-    old: 61b26713c029755b4fdab783b50e2f2b50ee17d7
-    new: dce6d8f6248dba2a1a8ebe1db58c406434263b56
-    log: revlist-61b26713c029-dce6d8f6248d.txt
+  - ref: refs/heads/kernel-7.3/baseline
+    old: 7cd0222e181bdd0c69b9ad0aaa5de4ca13605c1b
+    new: 8e9113b2348b34c244cadc0b0232aed7fc7cc101
+    log: revlist-7cd0222e181b-8e9113b2348b.txt
 
---===============2191854085863472227==
+--===============5749875652763758182==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-61b26713c029-dce6d8f6248d.txt
+Content-Disposition: attachment; filename=revlist-7cd0222e181b-8e9113b2348b.txt
 
+f322a19ee54ff22dcd941041b4ce297bb686b31d kernfs: avoid READ_ONCE() on a kgid_t in kernfs_new_node()
+16d490eedb6d2776df36533a47b4d5987cd86f14 rust: bindings: derive Zeroable for bindgen's opaque array wrappers
+47deb17569e2a74e8283378fb651fec69c683475 zloop: fix block size query
+dc8fd2f836c0174e37e65796c9cc51a76575e084 nvmet-auth: reject incomplete DHCHAP messages
+4ccbada6bff88a7395fc9c472d79d1c4a65328b6 PM: runtime: Only queue an idle check for RPM-linked suppliers (part 2)
+5145cf75e362a32b46ee1cae254170aa50a0cfbf drm/panfrost: Fix race when restoring reset state in perfcnt
+0683a0908174a527e540ab8d566170f31db230ea Bluetooth: L2CAP: avoid maybe-return-locked in l2cap_get_chan_by_scid/dcid
+1989a5a1ccb9405bce7baa352675a8f44d96bcba Bluetooth: L2CAP: add locking annotations for l2cap_chan_lock/unlock
+8d17ace61a306733f72ca0115b82b3bb0b0d883f Bluetooth: L2CAP: take chan->lock for l2cap_chan_add/ready/del
 5d038717af81b2eb79cc09bbf492b19a872d45d0 Bluetooth: L2CAP: add l2cap_chan_close_unlocked() and locking helpers
 6dbe2ac00eb330be99898cd390be883221d6d156 Bluetooth: L2CAP: fix race condition in l2cap_sock_shutdown()
 b47753eebca84904173dc4e6b6aa45c87d7a7cf3 Bluetooth: 6lowpan: use l2cap_chan_close_unlocked()
@@ -1041,14 +1050,5 @@ eb44639f749887c59434c9cfd5d09e0b882d1fa1 drm: xe: select configfs
 c75c928bb4af01748aa107d9fb254e7ac79c49a9 Linux 7.3.7
 de45828651c685a9715e163d01fdf71c6605a7bc Merge tag 'v7.3.7' into kernel-7.3/baseline
 8e9113b2348b34c244cadc0b0232aed7fc7cc101 kernel-7.3.7-0
-5a7784b29170632c4a15da68b81f9d6c0ee321d1 backfill redhat/kernel.changelog-9.99 updates from previous kernels
-9d6c0b1f9ea36a647135c9060a43f5809fd06748 backfill changelog updates from previous 7.0.10 kernels
-fe00ff58fb5abf806a307fc00fd05411657137c5 backfill changelog updates from previous 7.1.5 kernels
-819c18817823fefdad9beaedba715f352083b517 backfill changelog updates from previous 7.1.8 kernels
-94f0cc09fc5254b1f02f148eb93fd2438844ab8e redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-437e20f6d0a19edea871add4268e7dea8b189ef4 backfill changelog updates from previous 7.1.13 kernels
-a6483b037acd5a7608636fdc376bf9d83b18c8c8 backfill changelog updates from previous 7.3 kernels
-ff99131e5a0f3edf4e73cac24459f39f021d890d backfill changelog updates from previous 7.3.3 kernels
-dce6d8f6248dba2a1a8ebe1db58c406434263b56 kernel-7.3.7-17
 
---===============2191854085863472227==--
+--===============5749875652763758182==--
