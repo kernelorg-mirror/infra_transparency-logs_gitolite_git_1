@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0698899525121917926=="
+Content-Type: multipart/mixed; boundary="===============6222323735619966871=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 30 Nov 2026 00:32:59 -0000
-Message-Id: <179599877916.3746170.7378849717396853806@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 00:33:03 -0000
+Message-Id: <179599878366.3746402.11568916303625793386@gitolite.kernel.org>
 
---===============0698899525121917926==
+--===============6222323735619966871==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c
-    old: 18487be95ee45198ebfdbd50a3b91e00e80dfb00
-    new: a1d35deea05c14843371ab9aa6dd5ad1ad77111b
-    log: revlist-18487be95ee4-a1d35deea05c.txt
+  - ref: refs/heads/i2c/i2c-next
+    old: 575d06ec7bdcacaa4a782ef3604843074ca15248
+    new: 52ef84e575b0a2c6a51fd34039518ef0edfe2a54
+    log: revlist-575d06ec7bdc-52ef84e575b0.txt
 
---===============0698899525121917926==
+--===============6222323735619966871==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-18487be95ee4-a1d35deea05c.txt
+Content-Disposition: attachment; filename=revlist-575d06ec7bdc-52ef84e575b0.txt
 
 5b751cfc9aa352d0aaf7e6f15213f25a9c180bf5 i2c: use dmaengine_desc_set_callback()
 1659dde2b5a04daff1d85be02ccabd412b518650 dt-bindings: i2c: renesas,riic: Drop clock-frequency from required
@@ -51,5 +51,6 @@ a29612f3d8a79e73b2ccc75ed704f152eeeff683 i2c: dev: fix blocked adapter deregistr
 58db4461db36021ccb2ed52b0c78eccbd877c9c1 i2c: dev: drop unnecessary sysfs device lookup
 e9b207e83347eaa99491a6ee6c2623019d506bbc i2c: dev: clean up registration
 a1d35deea05c14843371ab9aa6dd5ad1ad77111b Merge tag 'i2c-andi-for-7.5-part1' into i2c/i2c
+52ef84e575b0a2c6a51fd34039518ef0edfe2a54 Merge branch 'i2c/i2c' into i2c/i2c-next
 
---===============0698899525121917926==--
+--===============6222323735619966871==--
