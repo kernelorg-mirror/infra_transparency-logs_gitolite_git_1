@@ -1,43 +1,21 @@
-Content-Type: multipart/mixed; boundary="===============6993421125801133114=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
-Date: Mon, 30 Nov 2026 16:26:18 -0000
-Message-Id: <179605597889.509833.7804081646221417812@gitolite.kernel.org>
-
---===============6993421125801133114==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Mon, 30 Nov 2026 16:30:10 -0000
+Message-Id: <179605621094.512979.5376533208370250363@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vfs/vfs
-user: brauner
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/work.xattr.at_fdcwd.misc
-    old: 0000000000000000000000000000000000000000
-    new: f3d615a03240dbc4657eda71ac6b0ab25a2e720a
-
---===============6993421125801133114==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher 0x91C61BC06578DCA2! 1796055974 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
-nonce 1796055973-a5a230d799b8886718c4a938b8e33e873a06b685
-
-0000000000000000000000000000000000000000 f3d615a03240dbc4657eda71ac6b0ab25a2e720a refs/heads/work.xattr.at_fdcwd.misc
------BEGIN PGP SIGNATURE-----
-
-iHUEABYKAB0WIQRAhzRXHqcMeLMyaSiRxhvAZXjcogUCaw2jpgAKCRCRxhvAZXjc
-onOPAQC9KRtOabzqY9LoR/84H+Y5RJ80ziLPfDWBiAVVD044ZAD/ThQgjAL4zuHu
-KKB6gA+j8OCDbk5Tcn4/vk5JyUoclwI=
-=hlEn
------END PGP SIGNATURE-----
-
---===============6993421125801133114==--
+  - ref: refs/heads/main
+    old: 45a6ea8a2bf17b5e02fb13c5e0e4ba975e21f5da
+    new: 3c804b10fbda6f0f103cc9007cd7c6a6e5be4c0e
+    log: |
+         1719b915d60b122a97aaf0ceb3f3386eafc96c53 ath12k: QCC2072 hw1.0: update board-2.bin
+         13c0f7407dba912d9f29acd230e825977f28a0d6 ath12k: WCN7850 hw2.0: update board-2.bin
+         3c804b10fbda6f0f103cc9007cd7c6a6e5be4c0e Merge branch 'ath-20261130' into 'main'
+         
