@@ -1,35 +1,34 @@
-Content-Type: multipart/mixed; boundary="===============7164900459569978275=="
+Content-Type: multipart/mixed; boundary="===============1618022327271491975=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/phy/linux-phy
-Date: Mon, 30 Nov 2026 04:13:36 -0000
-Message-Id: <179601201633.3912453.11420688966009383779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Mon, 30 Nov 2026 04:15:17 -0000
+Message-Id: <179601211707.3914971.7160472451412232831@gitolite.kernel.org>
 
---===============7164900459569978275==
+--===============1618022327271491975==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/phy/linux-phy
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 user: vkoul
 changes:
   - ref: refs/heads/fixes
-    old: e7d2f93a4426ea6b33dbca1ce585a9876e3a7344
+    old: 6c067677192f054bbfa815caf04f536bb8dcdee2
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
-    log: revlist-e7d2f93a4426-fe6ff8d5d675.txt
+    log: revlist-6c067677192f-fe6ff8d5d675.txt
   - ref: refs/tags/v7.4-rc5
     old: 0000000000000000000000000000000000000000
     new: c8cbaa094f4f7cc4e4d5a1e3ea7be5dfb362dcbb
 
---===============7164900459569978275==
+--===============1618022327271491975==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e7d2f93a4426-fe6ff8d5d675.txt
+Content-Disposition: attachment; filename=revlist-6c067677192f-fe6ff8d5d675.txt
 
-a1671b708d2c063d036f6e4c997e63539c2c2f3e Merge branch 'tcp-avoid-integer-wraps-in-the-rtt-estimator-and-the-rto'
 0bd345a04dc4e74fdd610464506706df0a46ff8a ASoC: meson: gx-formatter: change stream lock from mutex to spinlock
 e38a2455245348c3b6a92dc6c029287748ce88b3 ASoC: meson: gx-formatter: add lockdep_assert_held check
 91ad9522cca792bce350b6be5800fb0f82432dbf ASoC: meson: gx-formatter: change stream lock from mutex to spinlock
@@ -521,6 +520,7 @@ d4dc896fa2bdfd7d1a78911598a0fa3e3c831d92 chardev: GPIO common access methods: re
 e30058ddec9949cda0b6975f1500ed1af6003901 ASoC: tegra: ADMAIF: Add Tegra268 support
 57accdaa50285b6cf185a74e821cc813a72009e7 ASoC: tegra: Add Tegra268 ADMAIF support
 a233b32f1a124a0b878071aa75f3f85a6f1bccde net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
+e7d2f93a4426ea6b33dbca1ce585a9876e3a7344 phy: rockchip: inno-hdmi: Fix potential stale clock provider
 dd206ec7ed36be3883d08def9eca8faab7a38ee5 net: dsa: mv88e6xxx: do not override PHYIDs on external MDIO
 bda3c8381653343f1b94d26853f531f30b3ddfc9 gve: fix checksum state and gso_segs of HW-GRO packets
 5677cf0e039b3cabf79d5aa10facbdb54aea93c6 tun: flush uc and mc addresses in TUNSETLINK
@@ -1054,4 +1054,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============7164900459569978275==--
+--===============1618022327271491975==--
