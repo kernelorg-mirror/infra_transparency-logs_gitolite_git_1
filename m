@@ -1,52 +1,55 @@
-Content-Type: multipart/mixed; boundary="===============3006441737421977153=="
+Content-Type: multipart/mixed; boundary="===============0317941367552516652=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools-next
-Date: Mon, 30 Nov 2026 21:44:26 -0000
-Message-Id: <179607506639.771136.13843813788329043489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 30 Nov 2026 21:51:15 -0000
+Message-Id: <179607547550.777531.12826591850724462548@gitolite.kernel.org>
 
---===============3006441737421977153==
+--===============0317941367552516652==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/perf/perf-tools-next
-user: namhyung
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/tmp.perf-tools-next
-    old: 4a7008f739a30ee4c22d9f21af362a5128f2628d
-    new: 419442c00c667d33e27db4fef9733fa966e6a149
-    log: revlist-4a7008f739a3-419442c00c66.txt
+  - ref: refs/heads/master
+    old: fe6ff8d5d675c01793b9f051d16055dd4aa75244
+    new: 19cc08c1a6a650f8e54c0461ff198be6448f425d
+    log: revlist-fe6ff8d5d675-19cc08c1a6a6.txt
 
---===============3006441737421977153==
+--===============0317941367552516652==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4a7008f739a3-419442c00c66.txt
+Content-Disposition: attachment; filename=revlist-fe6ff8d5d675-19cc08c1a6a6.txt
 
-4db7613da8f669a46ada12503a76ba234630a5a2 perf cs-etm: Fix nVHE per-thread decoding
-ea674bdc2352edbfc33a35c1305f8e2f7bd4820c perf cs-etm: Warn for invalid timestamp option
-729dfb265a2de5675c125fecaea8522ad907a163 perf cs-etm: Turn on context packet timestamps in per-thread mode
-7132969625a8626baea819718de174c054a0ada1 perf cs-etm: Use per-CPU queues for per-thread mode
-74445b973ef43f8381007381a8ddf5fb0cf58c43 perf test: cs-etm: Increase window size in disassembly test
-5621af5adb4e6e9c968ca0dc5c4f905e07088ac9 perf cs-etm: Don't drop previous target for kernel samples
-71b2888b74b5ff60ea80677263d0bedd3eb94aa2 perf python: Expose sample instruction length
-5d5587a01abb467c76967e1bac2f7f6913392694 perf cs-etm: Use instruction length in disassembly script
-84b1e4ad24f0f6f2cc3e80f36f83aed3cfd16d03 perf cs-etm: Increase default timestamp generation period
-11d7f918c7a293895e7330f5cb7be4db1c3612bd perf auxtrace: Turn Intel BTS snapshot search into a generic one
-c18b71c009e6da6b3facb1b9fd0753bded3aebbf perf arm-spe: Use generic snapshot search
-6de19d61c31a7f45c3ef8578e36e29909790f38f perf auxtrace: intel-pt: Use common snapshot pointer fixup
-d5c7be392f3d6b7b2c35300461c2e3489c4a3409 perf cs-etm: Queue partial AUX records
-bea9a3513a7767909fa1609696c61c2c58370910 perf cs-etm: Don't print missing buffers in snapshot mode
-4a95400347060d79ff1b65b6e9ee73830e147ad3 perf auxtrace: cs-etm: Capture wrapped snapshots
-0ef32e8e82dba8a54eb95fd1bb8831c5ae0fe6fc perf test: Allow infinite named_thread loops
-da5bae81eeac95c9ceb03d09a1f09c21bbd5ad3b perf test: cs-etm: Add test for per-thread mode
-5dd61b9b623c12fbd9195f94bcbd50553aeaa2a4 perf test: cs-etm: Test multiple per-thread threads
-ab0529d28c646991a8523f119383f457437ae3ca perf test: cs-etm: Increase snapshot size
-a3a7201aa5f1998de264b9df77d5a66bef5755c8 perf bpf_counter: Fix the 32-bit build
-03489c8b34d6127fb0145a1bbe20bc12f179ed4b perf kvm: Don't pass an ERR_PTR to perf_session__delete()
-419442c00c667d33e27db4fef9733fa966e6a149 perf kvm: Don't create an empty perf.data in live mode
+e7fbde7216d28b3638120457ab830d22f7b83156 clk: samsung: exynos-audss: Propagate -EPROBE_DEFER from input clocks
+73cb3b59548acce1d9fcf6d5a8c3468391dc4580 clk: samsung: exynos5-subcmu: Use pm_runtime_get_sync() during probe
+5fbe2d229bd3738ed63c7c9177466ad6bc130f18 clk: samsung: exynos5-subcmu: Defer probe until power domains are available
+39477c344da4ecc63229d9d7518857ff37f7fa96 clk: qcom: gcc-glymur: Use PWRSTS_RET_ON flag for USB GDSCs
+60521e4ff9e7f1b41758f387842d73667a7f0410 clk: qcom: gcc-glymur: use collapse-voting for PCIe GDSCs
+570d70bc0764d7d8c5e195bd00a1d519377a2048 Merge tag 'samsung-clk-fixes-7.4' into clk-fixes
+d2fd2fa64ed41fd752973fed1013e26e3d196f34 virtio-mem: only mark the device ready in kdump mode with vmcore support
+c099643a5d7cf83927b95333fa591fa96232e504 vdpa/mlx5: Don't free QP buffers if destroying the QP fails
+f20d30ff369de1f995546d11888d2b70b089afa4 vhost: Run TIF_NOTIFY_RESUME work in the vhost_task loop
+442558423b67707eb0338262bd74d4e254032652 vhost-scsi: use FOLL_PIN for DMA page pinning
+2d1f56e5868d5d7c9cb804fa54eef4b580024599 tools/virtio/virtio-trace: fix swapped read/write label in path error
+8f5c79a95d007c7577201e1b6066f58770fe8f9a tools/virtio/virtio_test: advance next_reset by reset_n, not completed
+1dc13e623eadcc10ce836bdad40c1a7eaa558de6 virtio_ring: return an error pointer from vring_create_virtqueue()
+bf04ebd04ece76f4d1f52ea45b518e0da9fde1aa virtio_console: defer HVC polling out of the virtqueue callback
+f92b9970303096810744aa4b59f14a98339a09fd virtio_balloon: drain update works on probe error paths
+9a818e74462a28ebfe698584d5211aab5cdd3887 virtio-pci: Drop inclusion of <linux/mod_devicetable.h>
+2449b912a6d200ec09c25dc597ec42d22d2eea56 virtio_ring: reject a split ring size that is not a power of two again
+11b75af5134b92756e6deb0559889ea894876730 tools/virtio: vringh_test: check that a split ring must be a power of two
+d52fc0d4830d8d81d9cf12630a1cdd307dfc2823 vhost: set dirty log bits without pinning pages on x86
+c74d1bd01a6a624ab2f5796926059852b713c929 tools/virtio: add a vhost dirty log test
+803b45f83129f5140c84b4fa5d8614f4a36ce6b3 vhost: synchronize worker freeing on vhost-net teardown
+b31ad78b6fc87209556621f615020fc02390f005 virtio: Release the OF node when unregistering the device
+65cf6d500df204cd5bb487773b26c9221d73a247 Merge tag 'qcom-clk-fixes-for-7.4' into clk-fixes
+95c201c4d3b78d2a1f273f40b13106a566de6272 Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
+19cc08c1a6a650f8e54c0461ff198be6448f425d Merge tag 'clk-fixes-for-linus-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/clk/linux
 
---===============3006441737421977153==--
+--===============0317941367552516652==--
