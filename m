@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3955250205041293101=="
+Content-Type: multipart/mixed; boundary="===============2847463939622872057=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:04:34 -0000
-Message-Id: <179607987480.827576.9632529753195766860@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:04:39 -0000
+Message-Id: <179607987994.827667.12759524316830615920@gitolite.kernel.org>
 
---===============3955250205041293101==
+--===============2847463939622872057==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,85 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/baseline-reverts
-    old: 6cb44b55cddaeb0678144eb93ff02ea8cf8c7fb4
-    new: 91ca618588f6938d4332248c1ef9105b987d15bc
-    log: revlist-6cb44b55cdda-91ca618588f6.txt
+  - ref: refs/heads/kernel-7.3/nfs-for-7.4-1
+    old: 4799a980528c07622de18f04be2a1da671e388dc
+    new: 2fecf28dae801aa8cffb303b426e7cea53aff020
+    log: revlist-4799a980528c-2fecf28dae80.txt
 
---===============3955250205041293101==
+--===============2847463939622872057==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6cb44b55cdda-91ca618588f6.txt
+Content-Disposition: attachment; filename=revlist-4799a980528c-2fecf28dae80.txt
 
-de55924b1ed4225331131ace2ece42da8a58ff34 netfilter: nft_reject: prevent unbounded recursion in output hooks
-bd2851eba74cf1919de4fcf95609670b12492b1b ASoC: codecs: lpass-rx-macro: fix PM ref leak in swclk_gate_enable
-66b2255211e67e4c7a4fc625566f90763fb6b966 bpf, x86: Fix bpf_throw() in a prog with a private stack
-4f27739c460f05f1e15e2f4d20002830d7cfb818 spi: pic32-sqi: fail transfer when the BD ring is exhausted
-f9045c09e95923b91d99916f0c821a4efbff4be4 bpf: Clamp the trace length in __bpf_get_stack() again
-f624585522f6fe93823a3feea28ce3b4ace9e77a bpf: Clamp the trace length before the skip test in stackid_init()
-488cd5e323dad3809df40a9fa46b3db995e1e0d2 bpf: Refuse to map an arena at address 0
-49153a811e95ccaf45b0c0e516f6e20783de8ef1 bpf: Don't let bpf_arena_free_pages() see a half-set user range
-09aab6f1064f35f75a0e84308198e00fc91f3ea1 bpf: Refuse an arena mmap() longer than max_entries pages
-3ca487cf23d7d99ec5091247cf62a8c10ff97804 bpf: Remove the WARN from arena_get_unmapped_area()
-655b2a6215815fdbf164f4fdb09e8b7619e6c505 bpf: Require prog fd or capability for cgroup detach
-3b2a42af183a7da44ae7d64bede143f31130c9e9 bpf, cgroup: Keep the skb network offset signed
-e4384414432b98e93e6413856064b7c165be1a56 bpf: Don't let bpf_skb_adjust_room() raise gso_size to GSO_BY_FRAGS
-d7106132b69e6916762bbbfd95fbcb60be4b8d9b bpf: Reject non-IPv6 packets in BPF_LWT_ENCAP_SEG6
-add5f647f128182fcce2a515de25724031ea5cf4 bpf: Set a dst for test runs of lwt_in progs
-82801c1505b10c5d282ac9ab79b8507081a32e5c bpf: Limit the SRH length in bpf_lwt_seg6_adjust_srh()
-77593d4d83780deae9a3cc788ca88404f2949e12 bpf: Don't look for the SRH again in the End.BPF helpers
-cd03b01e40a650d61f5fbadd48927d82037a5050 bpf: Move the MAC header in bpf_lwt_seg6_adjust_srh()
-aab77b4aaf0e2e03ed034a8dcc4126d6544cef2d bpf: Don't leave a stale MAC header in bpf_lwt_push_ip_encap()
-f1d695ec88d088ce107a3a0b588631e3c02c4184 bpf: Reset skb->cb after an lwt prog pushes an IP header
-3e08bbd4772e503bb7f7fe6f9cab95ad414dee16 bpf: Require BPF_LWT_REROUTE when an lwt_in prog changes the protocol
-ef5073375e48ae95b00788e7b32edfb92204f66a bpf: Don't let lwt_in progs call into IPv6 when it is disabled
-e5d26cdbbce358235f3cd12f6c0112dc6937bcca bpf: Move the transport header with the moved headers
-70f8dcb65299393ab599a495d3a8e3c84f39a607 bpf: Use the inner transport header after a decap
-280c120c9dac35f7a22589303cc90b8a00e6fde8 bpf: Check the offset in bpf_skb_generic_{push,pop}()
-3166808970ee27326ae73340f44685704a36e3b9 ASoC: tas2770: Configure transmit clock edge when setting DAI format
-a5aea968530ebbd31b5c96cfbc164e28ef232343 spi: Fix ACPI SPI resources using relative path
-7285a65314f9ad68928d7f1938f2ace0be98e140 spi: acpi: only look up the IRQ of confirmed SPI devices
-d5e5bded9a03c4cca477913b08bc7d1f565ca061 firmware: coreboot: Don't skip CBMEM entries outside of known memory
-eeb76b21f13aea28d9123feaeaf03cde7db681c0 bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
-c2e8dc2ecb8cc6d03108f304fbbf74eebcfc00c9 drm/i915/display: Limit NVL TRANS_VTOTAL.Vtotal skip to A-step
-f2924da5a444b36a0d50b4d7c9c8644c30abe1e3 drm/i915/cmtg: Disable CMTG after encoder disable in hsw_crtc_disable()
-b02eb2580484d027f34d4c8ec060d9c6d922de0c net/mlx5: macsec: free struct mlx5_fs_id after an RCU grace period
-4f79d94b938a4765a5b2f8e99981f4af385ed860 bnxt_en: Don't keep MSI-X vectors added before FW reserves them
-56fe4c279e335488e7404391123e156ded074cd9 gpio: shared-proxy: Fix race between concurrent first users
-8ff1f54370d6367d787113fc5c03d08ee473f4c0 gpio: shared-proxy: Drop the vote of a released proxy on write failure
-8b12a5fffcec29ff0e40edd6624554fae5973aee gpio: shared-proxy: Drive the default value when no votes are cast
-defc4b45be03b4ddd2b48cd24c2a6caecb77dfb1 gpio: shared-proxy: Drop the vote when switching to input
-d901082ed3a244ab087a2a2829dd89e3cbb595a4 ipv6: fix fib6 walker UAF on NLM_F_REPLACE
-22418c15c09362f66294bb97a59b78546d46c052 tcp: do not let tcp_collapse() drive sk_forward_alloc negative
-e8e461b783f29128013a531d430b6baf01318d3a ata: libata-sata: allow re-enabling NCQ with the same queue_depth
-84691bd1f10ba5bacb0751cbef765ea0364a7776 ata: libata-eh: Retry non-NCQ commands when their sense data asks for it
-e0abe47f4db994354d5b8d54fc20540cdd13258c net: stmmac: take ownership of saved RX state at poll entry
-9c9f4840f79ac076199347197cf75f0736f20a39 net: stmmac: drop split frames on AF_XDP zero-copy RX
-10f01285eb9db4a92ecb927273dd332e217265ac net: stmmac: drop multi-buffer frames in XDP mode
-e04314bb574107b98d0eae6617e8a5af2ff4b453 net: stmmac: copy XDP metadata in AF_XDP zero-copy RX
-bd007ea5aeda66d5c3033bea99cc3864c3f37102 net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
-7cc35170975c30596dd52a97db0d3c1db21403e6 net: stmmac: fix XDP RX buffer DMA sync length
-4b6631bd4a43cfe3c4ae500927fc8704df152f62 ata: libata-core: Check device support before querying power state
-137d068cc7d8a95270d96b90addba9ff0f938dfe net: lan966x: don't free XDP buffers in fdma tx clear with budget 0
-7eae9defb3cc8726cff48c3c1f87741a0f239087 erofs: apply the stacked fs check to extra file-backed devices
-0eda19601797ab7352776516d54631cfb791722a drm/panel: visionox-r66451: Send the brightness value MSB first
-3090f256cd949420a874ff3d7cee430b741eed12 drm/panel: visionox-r66451: Wait longer after the panel reset
-f7545f38a529914a047830c2c28d7d7d27fa20b6 ntfs: don't allow resident values to overlap the attribute header
-aa50fb7ef857d4eb05f1b8789fb141d318f74fe6 sfc: ptp: drop the stale frequency reset in efx_ptp_start()
-28d50d6de488718bc3c935bd6a43eda0058d980a sfc: ptp: serialize host and MC synchronization transactions
-23214889418d3269d355fb799c76b41a50d37b44 sfc: ptp: avoid racing PPS timestamp updates
-aefce0726d5668749e0776b0c2cc7ff40ff84b51 virtio-spi: Fix virtio_spi_config kernel-doc
-848351773b705947be7cafbc8642975a7c05421e virtio_ring: reset IN_ORDER state in virtqueue_init()
-1f2cc552643f5b5d20e506b6651c8a552bf09f4c vdpa_sim: serialize IOTLB updates with dataplane access
-f4ef474a111791116534703e1def811841aa8d88 vdpa: invalidate DMA mappings before releasing memory
-f10967c81d74e76021d5b6876f1118283f1c949a vhost-scsi: preserve event ordering
-890a41575b8f51096ca096f495f3273002b9b309 vhost-scsi: do not relock event vq mutex on send_evt fallback
-5bdb6364085ca00854439fa75ff44204bd7bb537 vhost: fix dirty logging for in-order used ring entries
-030184a353ab2cf6129b1b543fc56478f06f9e65 virtio_pci: add missing newline to the pmcsr error message
-64607e57eb66ec37ffa69d28ec3463e5ab4a0050 vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
-746f654a560e6bc059aab2ce9aea4369bae6fe43 vhost: reject invalid IOTLB update permissions
-3cb11ec94e2476feee0ce108091b44954da74ace vhost-vdpa: drop the parent's vq callback before the call fd is released
 ca954b2729038abbd679a5a9af96e791502aeb73 virtio-blk: clamp max_segments to virtqueue ring size
 9a323a3ef0bcbae72bf2593058c029ba09dccbba vduse: avoid infinite loop when no affinity CPU is online
 fc9fa365deac82a40fbc44863e62366f25af5f96 virtio_blk: Reset device on probe error paths after DRIVER_OK
@@ -1050,5 +982,73 @@ edd2895e78b8c8c78a51dff3f89adda844abd36f Revert "ksmbd: fix named stream write a
 d94f964cb699a96d10165e08f0a9dd0c255abe50 Revert "ksmbd: use the existing xattr name for a named stream"
 386c7c14a3f8ca017aff3549d2c74114fe141bb2 Revert "NFS: Fix stale negative cache on failed nfs_mkdir()"
 91ca618588f6938d4332248c1ef9105b987d15bc Revert "NFSv4/flexfiles: fail I/O to the data server once a lock is lost"
+1b11484fcdf8d91fa869ae04d4b2c22f9ea66469 nfs: make nfs_page pin-aware
+4a0d8e9d2d18e858c79bdf46f1c04fddcb47a5fa nfs: track number of pinned pages in nfs_page
+68710f7708347389fa3b216a60879bcb193af12c nfs: introduce nfs_release_request_list helper
+3a2aecee1df5df76b6ccab2e076945d133d98fbb nfs: migrate direct I/O to iov_iter_extract_pages
+0fcbe680d074d5a8bcbe71db6a387e878c7b00da nfs: introduce nfs_direct_extract_pages helper
+a6928ac9883f5c62ce39378f8ee398f6e2019c2c SUNRPC: reject a client-side TLS alert record that is not two octets
+8021d167430c537fef3f0e29a2497f6377130dc3 SUNRPC: treat every client-side TLS error alert as fatal
+637cda8256c4eda0a16e4efa853e86abe6565868 SUNRPC: fold xs_sock_process_cmsg() into its only caller
+46504a8f4d9949ad7a7bc5490766a285db05df9f NFSv4.1/pnfs: suspend pNFS on NFS4ERR_TOOSMALL from LAYOUTGET
+43cc8112491094c64087046203fac2bbf5c3cd43 NFSv4.1/pnfs: derive loga_maxcount from the LAYOUTGET reply buffer
+fe220093349287d1087ed15b965fed6a6166313d NFSv4.1/pnfs: retry LAYOUTGET with a larger reply buffer on NFS4ERR_TOOSMALL
+b20e9e0d8b4a153bcb786adb90ea1a109db735a0 NFSv4.1/pnfs: treat an oversized LAYOUTGET reply as -EMSGSIZE
+12fec688f61f3bb7c92b4728afb6b1cd14552a62 NFSv4.1/pnfs: remember when a server needs a larger LAYOUTGET reply buffer
+a0bb732e2601cd9695342728f52cee1f6e5b1851 NFSv4/flexfiles: allocate the per-mirror stripe array with kvzalloc_objs
+2c94632b19ec8321b13cf60f831afbbce2631110 NFSv4/pnfs: Free the netid when draining a data-server address list
+94ea83d4e51b299b67e719c18dfbc1404e818917 NFSv4/flexfiles: Use the full 64-bit stripe_unit
+fa19b0f0a5a70af3adc36c905e6f53f515f1c077 NFSv4/pnfs: bound the CB_NOTIFY_DEVICEID array count before allocating
+46ced404c40c545df1ed1e660997a6b970b3909c pNFS: Fix CB_NOTIFY_DEVICEID CHANGE to consume ndc_immediate
+9ff5dda82cf6784e1495bbc0a8c4deefe4b87778 NFSv4/flexfiles: Use the full 64-bit offset for read DS selection
+efc76cfeb29e378aa77d3bc0715407e05dadb3fc NFSv4/flexfiles: Bound page coalescing on the absolute stripe offset
+333d4630bd02d3722e0ee6dc42500dd9ca281f73 NFSv4/filelayout: Anchor page coalescing on pattern_offset
+168eade3e23a8af62a445e08d39d06ac529d6943 NFSv4/flexfiles: Reference the device node across DS setup
+cfbabefabdc2a5dea911123d9e9b51b2c7dd09a6 NFSv4/flexfiles: Carry the device node reference across each I/O
+bc737b5bf3eed73bf52e64644d5368bc74f23219 NFSv4/flexfiles: Hold a device node reference for layoutstats encoding
+829c71f252e7619c81769644780a51a8090e4324 NFSv4/flexfiles: Make the pinned device node pointer RCU-managed
+0d938b0d0e43a5e6ba0201672176b9eb78aa099a pNFS: Add a reresolve_deviceid layout driver hook
+2f39dafc73703e377991033958c82fa4274f269e NFSv4/flexfiles: Implement in-place device re-resolve on CHANGE
+1d3c323b8873034aeb6675b141dd24f5304132af NFSv4: Dispatch CB_NOTIFY_DEVICEID CHANGE to an in-place refresh
+9d3aa3a25db629042deb95af87d6c155f65f8f88 NFSv4/flexfiles: Honor ndc_immediate on CB_NOTIFY_DEVICEID CHANGE
+c0d9c093f5795011fa76b7375812e808c7e459df pNFS: Discard a GETDEVICEINFO reply that raced a CHANGE notification
+28bf0a3fd29b12424be24b9af7b105f86cae161a pNFS: Add deviceid reference query and collection walkers
+9f4f857892434822e475534562c679fe9e60db6e NFSv4/pnfs: Recover revoked layouts on a deleted deviceID
+44299eb928868ec00010ec2bb3d4d1b27f6fd04d NFSv4/pnfs: Confirm a deviceID delete via GETDEVICEINFO
+e8e31b14ad90d73fdc9c533bb16a5978b8e1aeb1 NFSv4/pnfs: Dispatch CB_NOTIFY_DEVICEID DELETE to race recovery
+be9abf2a486a299d157bb3ad633dd53f80cc51e4 NFSv4/pnfs: Grow the deviceid cache hash table
+f3212fd9da901ab4af8c01601539e745b0dbd904 NFSv4/pnfs: Re-home the data-server cache onto hash buckets
+537946b0149b9d30af789fefda068458f07b397b NFSv4/pnfs: Key the data-server cache by its address set and version
+a75030d16796d3a7693e6167e7858d179f665282 NFSv4/flexfiles: Add a dataserver_nconnect cap
+dc80a852733556c2d70b5ee385b25ee8c6237de5 NFSv4/flexfiles: report the intended opnum when DS connection setup fails
+b27af91e68ef8378e74783f25eb78990d8402b51 pNFS: allow layout drivers to cancel I/O to a single device
+7db6a4c7ba20b6c50eb8b118f6f85e4814fb4977 NFSv4/flexfiles: only cancel I/O to a failed mirror instance
+8eaabc5c63a067a0f8438b563e8733e86ed3e75b NFS: filelayout: calculate dense stripe width in 64 bits
+b0fcb33e2dffb83644eaea5f12ccc0b5ace59c49 nfs: split up block layout and SCSI layout support
+7a0a2c36f0e638bc7a9d4ddfef6f045abef10814 nfs/flexfile: fix doc of nfs4_ff_layout_prepare_ds function
+97d84bae08f3308fdabfad79260d5d02ab3cfeb9 NFS/localio: fix nfs_local_dio_misaligned tracepoint
+6ca7015570a24e4eb7e35a6ca9a69f6b82a1b900 NFS/localio: detect a short read or write before the iterator has moved
+f71ba7b24d1659b57aba0b4894f51504b8d2ddf1 NFS/localio: report the stability a DIO WRITE actually has
+27e797cee1a710c4c4d6212d77b455c74092cb34 pNFS/flexfiles: honor FF_FLAGS_NO_IO_THRU_MDS over the mdsthreshold hint
+cc0b2bb1dd12aaa0b7a7106b8fe380f7f1d330c1 pNFS/flexfiles: don't read through MDS when previous layout forbid it
+3fea75dec193d478719054399c9918365c2360d7 pNFS/flexfiles: don't reset to MDS for v4 error when previous layout forbid it
+9f40409ded2be2047c9bfc59e59816083e5751fa NFS: return DENIED in decode_lock_denied if we cannot decode owner
+a0464de063b19854b1cc63aa76957df695864fd8 NFS: name the init_nfs_fs() error labels
+9161b61fb7665bea0331c2faa1fb5d41242c5e09 NFS: allocate the .nfs keyring per network namespace
+65822630ddee697205b0d0a84e0affb23dd21e74 SUNRPC: pass a keyring serial number to the TLS handshake
+bb281beda4616238986715045f855fc3903f3215 NFS: name the namespace .nfs keyring in the x509 handshake
+2de3e2d04b6d721d22aa52b4d355f057012cd488 NFS: add a key type that reveals the namespace .nfs keyring serial number
+0b4074a926ab86d34ffb91376dbac675fae3b9c3 xprtrdma: prevent disconnect feedback during endpoint teardown
+56cf2a4cce4aa8d5639353febeeb650cfd7f779a nfs: set gencount on protocol-specific remove
+4c9f4ddf2a3cdf935bf4183af041fc7d01649ffd xprtrdma: trim head iovec when the payload arrives via a Write chunk
+9a63ee27d5eaa69c568d017c9664161dd6b3269e nfsv4/pnfs: use the MDS authflavor for data server connections
+197a27213fb0ac6917260d09967afb1d8ee3d0f9 pNFS/flexfiles: make pg_init retry loops killable
+15f73785b1e6c3b56d72c289503d8482c5f86247 pNFS/flexfiles: don't report an interrupted DS connect as a DS error
+9f28185446fb7a56f567b45efe1da67bbbea87ac NFSv4/flexfiles: fail I/O to the data server once a lock is lost
+a471eff992311fa17ccc5ed8ba9eeca8c8c96329 nfs/localio: pin UUIDs during global invalidation
+14df2edc2ddc6e08688f581fd8916f85b187e65b NFSv4: Fix a regression in the handling of CB_RECALL_ANY
+cbdba06b6dfe382d2d5745134b3aaebbce835ee9 xprtrdma: Fix Write chunk payload corruption on a short reply header
+103b601acf06cfcbcdfdea5a4584660b0a567e78 NFS: use TCP for MOUNT when xprtsec= selects TLS
+2fecf28dae801aa8cffb303b426e7cea53aff020 NFS: Fix stale negative cache on failed nfs_mkdir()
 
---===============3955250205041293101==--
+--===============2847463939622872057==--
