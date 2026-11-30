@@ -1,57 +1,47 @@
-Content-Type: multipart/mixed; boundary="===============2111534087991066590=="
+Content-Type: multipart/mixed; boundary="===============4838187959737037135=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Mon, 30 Nov 2026 13:41:44 -0000
-Message-Id: <179604610420.372223.18378854085196583314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 30 Nov 2026 13:43:18 -0000
+Message-Id: <179604619877.373012.11905368334072673263@gitolite.kernel.org>
 
---===============2111534087991066590==
+--===============4838187959737037135==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: a6265413cdf540a66ddb873f95ea38518d66b037
-    new: d677d29d2669354e03e0195e266d5291cc3bab62
-    log: |
-         fa31c0be1759e1a3d0ff8e965a2a0ba1aae943d6 assign some 7.3.6 cve ids
-         d677d29d2669354e03e0195e266d5291cc3bab62 strip the new mbox files
-         
+  - ref: refs/heads/arm64-gcs
+    old: 42b56996d7f984ba7435b9a9ce6e2e7ea46c71fa
+    new: d6c1886ad28ff07df2946ae58e6f53d976b71fff
+    log: revlist-42b56996d7f9-d6c1886ad28f.txt
 
---===============2111534087991066590==
+--===============4838187959737037135==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-42b56996d7f9-d6c1886ad28f.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796046099 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1796046099-28bfbbec7a41e38fe750f7544e824cbc3821f2dc
+a2d574311bcae4d4a5460fb09115616069b52821 KVM: arm64: Provide guest support for GCS
+d83b579a1075449935f3e4458b69fb80965b71a8 arm64/gcs: Ensure FGTs for EL1 GCS instructions are disabled
+ffdbea4976be1fc55dbc8a09f746b773ed8d547d KVM: arm64: Drop the SPSR_EL1 and ELR_EL1 trap accessors
+309f2709be9146c63ad3eed5a328e5ada368bea7 KVM: arm64: Manage GCS access and registers for guests
+45817acd645df773282906fd8236561f69736bb4 KVM: arm64: Ensure GCS memory effects are visible
+e9385b2ab7bcad85d656a180dcffdc711b986e80 KVM: arm64: Set PSTATE.EXLOCK when entering an exception
+66e1c800b53a51a201cbdd9e0398ad6797a2be84 KVM: arm64: Validate GCS exception lock when emulating ERET
+c5f96a55065fcec3a99ae946a4439954f51ff8b7 KVM: arm64: Forward GCS exceptions to nested guests
+3d833e28674d5ccfebb0642bdd3387377ac9cab5 KVM: arm64: Preserve ISS2.GCS when injecting a Data Abort
+3bc591fba17366df51ece19ade0e964cada92aba KVM: arm64: Fully implement GCS in the stage-1 walker
+e08377ee3a5fdad1451a011eac1fcd025bf82b07 KVM: arm64: Allow GCS to be enabled for guests
+3144c038cc6ab2c9aef817bad77a6d4a638591c4 KVM: selftests: arm64: Check invalid feature combination handling
+fea92037471c539cb223849be63fbe207c710b00 KVM: selftests: arm64: Add GCS registers to get-reg-list
+4e28d92182977395d67670ad97755ca335011bef KVM: selftests: arm64: Add GCS to set_id_regs
+ee618d3cc915bb96ef15f6a167f038a0d2d88e06 KVM: selftests: arm64: Only restore SPSR_EL1 and ELR_EL1 if they change
+3b650abf748d4cde825085a38f216642745462de tools: Synchronise the kernel esr.h
+d6c1886ad28ff07df2946ae58e6f53d976b71fff KVM: selftests: arm64: Add GCS EXLOCK exception emulation test
 
-a6265413cdf540a66ddb873f95ea38518d66b037 d677d29d2669354e03e0195e266d5291cc3bab62 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNfRMbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+k44P/0dzlVk/tE2uW316Kojh
-jTVKu7VLth/OF2f2wrzhnGvute1wuyEuIizbEzRvXeNLOOqFafiIjqrKz48hGXMA
-RbBhp5i2EjsogNLa12qxFwcVJGEaifA1FSqNVxtWM2NIDtXFwyROfnZ+u116Qytx
-9IIvy+4ceyhOIuYCsKJsA57tM+x2tzGs/c6vXMU5jvPreB+OkVRT+WrOLO6fw31J
-0FO0FMYxQ67YDOEVS4dtWdEyPH8T4n9QRAfmePfgLj0YuaeJv8uKaT6GCwZmVu4j
-SR/i/EW3hxJMx5axPdgZ5DiN/5QR+PqQvxRQPd54PNPOfDBJb1wltW6nWBI5tgCT
-NrFV0IQpeLLLC0GkRshdeR5EVSYkJXHAJAYo5tN8ID0smyDmOIr1eoyaD7twYpyL
-uEn+0YmB7anAWD7EBQ3B70f6Vd6Tc/imu3r/+RMdfIsGu8gq4SNKnyeEFyKbTEEC
-N0eFDp+p/osXMc87KKK5zMomPtlJGP2aZGwZwLMQmaqIrfsQYQZkVzeINIE9+a4t
-oO02hk1YSm9fpU5tZiNROra/rx3IItkL/+sYR2lt5lT9EVfGKsSKRnze9CJGttOW
-0NCnvG4OygrgHq/s6ggTNhmyqmAHhTBl1AnaXdnt1zCrl+TvRWd2wvMWQ29+Fh+6
-jlNJ54SjjFABf0ljylFcHW+7
-=Sqr5
------END PGP SIGNATURE-----
-
---===============2111534087991066590==--
+--===============4838187959737037135==--
