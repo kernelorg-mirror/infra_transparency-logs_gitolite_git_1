@@ -1,26 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============9105527876529526605=="
+Content-Type: multipart/mixed; boundary="===============7538236491076160206=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hkrogeru/usb
-Date: Mon, 30 Nov 2026 13:18:56 -0000
-Message-Id: <179604473633.352621.3488724496994949815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 30 Nov 2026 13:19:45 -0000
+Message-Id: <179604478573.352987.12615422721034192308@gitolite.kernel.org>
 
---===============9105527876529526605==
+--===============7538236491076160206==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hkrogeru/usb
-user: hkrogeru
+repo: pub/scm/linux/kernel/git/s390/linux
+user: agordeev
 changes:
   - ref: refs/heads/master
     old: b6a9fa34ce4187cb69d3c588a4bbffc31ce5db8f
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-b6a9fa34ce41-fe6ff8d5d675.txt
 
---===============9105527876529526605==
+--===============7538236491076160206==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============9105527876529526605==--
+--===============7538236491076160206==--
