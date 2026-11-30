@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1275029603785971839=="
+Content-Type: multipart/mixed; boundary="===============5915414147330101095=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 30 Nov 2026 05:50:04 -0000
-Message-Id: <179601780406.3980774.14759562089870676581@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 05:50:06 -0000
+Message-Id: <179601780697.3981270.478142877048610356@gitolite.kernel.org>
 
---===============1275029603785971839==
+--===============5915414147330101095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/tty-linus
     old: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-ca20d5a011d3-fe6ff8d5d675.txt
 
---===============1275029603785971839==
+--===============5915414147330101095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796017802 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796017805 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1796017802-faf6e963cc972092d71159cb372daa60c0e57441
+nonce 1796017805-89f9d1da112b7c54d4f544b5b48f483d3c31d60e
 
-ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/main
+ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/tty-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNDoobHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+9pMQAM++bNbpgqsP6tdbiNZT
-NExJJd3XjELEydivWdsc8i2HQ36wzYFedQt/uhh7HyRtXa2cz9h/NhVyrY8hfVfE
-fluWILJd+7HPX4rSH6JiRuUnz3cYPDNLDFua1/T8PPg27L/HUjZCZwp5Wq9mOgwK
-J1pkpb1zyVDZCfCgULNsfB0dl+TXaEdTG+coaZQpiU3dOgH3wTjtLaYe7A371rH8
-UuW1kAK7LbqRBKkyv4j6Sqq48S2CQ262Ko6lwMzCoQPEzboF0LNrlb56t1bo6GcM
-4tBcG2GAyod9JWtz++kObhcWVeHF8+X2n2b02vVquqBWk3aHWVKtHUE75P0JHPPj
-lNk2NPY5lV739pCLkkBG2HIQBm8CX8uZ4K+GgGlTABa+xywhUIPgULqNjnRLs6PG
-EKYNFalkd+SM+0kFBDRySU0Z9ANmJ26ln3EvVBq2jTTCeOuLG+L/bLYuOTexP+Q2
-P7IaOI0rYTrTNw+m8fmOYOVM89sa+/wR3S8QJEYz2WRwoMn/gHQcRK9yuUdmfrCN
-jjQwcR32aFpurmj1g4vLZOaunoDV4SuTGI2QIcQH2JXdH7U67+eaB5OoJJUdykle
-OF28zIcQ2ZycFtf/agWuDOpy3l3+kEtJkyT4gMebelN3i9v2EhrJvvTF90jPTUqi
-ECNk2Rh8Ems3R4YdUzdbIz8g
-=MDyT
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNDo0bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pWAP+wYTZMcQjUNzQysWK+l3
+pGWXlqYqJqLOgM5mYx8DqOJRMD0q335fIhHTN32PBM3j0KA/gRnZtQlthbHbWARh
+HISR7AvQD0opy/9aelnBaRK+EJKLssG+UOw0FaNDIec2Jop0QOiX054ylvqH+Cx+
+QaQ7tob+e8aJPMY11DwCITPrOmk/soRWgmWnw/rBi9JZUwMbjqVenz7yKho9q2L8
+odJaXw9Jy8nPAL/Kc6GPe5sNXBk69WLvlHcOwRD/6VOlYyaQZ6qkem64JXQfOicY
+2hZiavS6jCYawpwsE8NprwxthrcD2czdzcQQdY4QvuTr6Pe2WVaZQ9PXJRF2K1O9
+is2Onj0gpN2gHgvKBPEKrxcFTSksFvoVbuRdsJ96neCO9amidfAOMBLUluUpKjLV
+lS6aevNsXi9TBHLxVuloUQrTbWEgCk2+9WJiIKuufsYgO5vI+yKYzk/wsg0CnLdd
+V/0fq3xToI1BjXveWXMVbZGJbpIoamoC+Z281vMXAYEmQiInzhGRsNVxrHxdCCAH
+BxbKl3Gc5Mm3blfGziuzYEZbBJ8raviGEyRpcHlljOXxZAX2ccW8WoIsol66ylJc
+oZC2rsb4P8uJe4Bx8HQopwnZQ2ElEEXgs++KW0UdA84Ixm4U/eZDUyy0mY1bxc2U
+YVh101NGoAoG0fKyeppOoXvQ
+=FIw0
 -----END PGP SIGNATURE-----
 
---===============1275029603785971839==
+--===============5915414147330101095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -110,4 +110,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============1275029603785971839==--
+--===============5915414147330101095==--
