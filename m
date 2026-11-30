@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 30 Nov 2026 18:11:44 -0000
-Message-Id: <179606230410.599367.8502480229846185513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vdubeyko/nilfs2
+Date: Mon, 30 Nov 2026 18:14:44 -0000
+Message-Id: <179606248455.600295.3091082542067996394@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/vdubeyko/nilfs2
+user: vdubeyko
 changes:
-  - ref: refs/heads/spi-7.5
-    old: d8b28518ad28a541d8658d4774c0cf33c1415242
-    new: ae279d4e6fdc7a1fca38d77aa6302e9cfa077969
+  - ref: refs/heads/for-next
+    old: 4a88fad89f09ec470d42a7006ed8c020116759f7
+    new: 0a99f20855eaa2528c380608c8265723601586c7
     log: |
-         4409f6869f114c585140170b11397d22a7c441d0 spi: amlogic: spifc-a4: fix typo in a constant name
-         ae279d4e6fdc7a1fca38d77aa6302e9cfa077969 spi: sun6i: Release TX DMA channel when RX is unavailable
+         0a99f20855eaa2528c380608c8265723601586c7 nilfs2: report mapping errors from fsync()
          
