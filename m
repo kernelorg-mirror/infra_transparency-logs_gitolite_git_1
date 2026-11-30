@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rcu/linux
-Date: Mon, 30 Nov 2026 17:23:59 -0000
-Message-Id: <179605943935.561310.4620295649568842044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 30 Nov 2026 17:24:11 -0000
+Message-Id: <179605945102.561529.4642458977769284869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rcu/linux
-user: jfern
+repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: andy
 changes:
-  - ref: refs/heads/next
-    old: 2348d158c7fcc2c9557b2fb550ee841c62942fbd
-    new: e989b4d3a2494f6436d0398206fddddbedb8452b
+  - ref: refs/heads/for-next
+    old: a6f0cc84449028495f2cc6c8d46bfbed3dade348
+    new: 7ae74b6dd171e321f901a2dd506c7dcf9eedbc60
     log: |
-         e989b4d3a2494f6436d0398206fddddbedb8452b rcu: Mark rcu_read_unlock_special() notrace
+         08a42342d1eeb5feef1b4e1762e3c773cf43b488 pinctrl: tigerlake: add ish_uart0 groups and functions for INTC1055
+         7ae74b6dd171e321f901a2dd506c7dcf9eedbc60 pinctrl: meteorlake: add some groups and functions for INTC105E
          
