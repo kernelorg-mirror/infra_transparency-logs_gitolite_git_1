@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 30 Nov 2026 17:58:00 -0000
-Message-Id: <179606148011.586975.725299659821904482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 30 Nov 2026 18:01:40 -0000
+Message-Id: <179606170028.590577.10298994762938312955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
-user: sudeep.holla
+repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mbroz
 changes:
-  - ref: refs/tags/arm-fw-updates-7.5
-    old: 0000000000000000000000000000000000000000
-    new: b31807b5be959bfb7a0c1efd9659983a714e17bf
+  - ref: refs/heads/wip-luks2
+    old: 78cbe4153a416e0e46138d2f623a10cdb1258b45
+    new: 1b3b8c7d3b9802e9fbce87a15f1e20a6a52e0324
+    log: |
+         1b3b8c7d3b9802e9fbce87a15f1e20a6a52e0324 tests: Wait for TCRYPT partition udev processing
+         
