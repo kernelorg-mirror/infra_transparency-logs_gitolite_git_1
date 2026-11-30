@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7544996213596634296=="
+Content-Type: multipart/mixed; boundary="===============6672110575841006389=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 30 Nov 2026 16:05:09 -0000
-Message-Id: <179605470994.491037.15449967410729846696@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 16:05:11 -0000
+Message-Id: <179605471132.491129.997816950361012639@gitolite.kernel.org>
 
---===============7544996213596634296==
+--===============6672110575841006389==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: b7ee96f81dbca196a4aed69e280a444e8369dac2
-    new: 0bbbdf85abf48b019cb8dd7a6e87f0a8995fdcd2
-    log: revlist-b7ee96f81dbc-0bbbdf85abf4.txt
+  - ref: refs/heads/mm-unstable
+    old: 890dc639d8a33e674caa7ea9993dbd2416660447
+    new: cee8d70a6bb516f19764111023e7227b3a41f015
+    log: revlist-890dc639d8a3-cee8d70a6bb5.txt
 
---===============7544996213596634296==
+--===============6672110575841006389==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b7ee96f81dbc-0bbbdf85abf4.txt
+Content-Disposition: attachment; filename=revlist-890dc639d8a3-cee8d70a6bb5.txt
 
 6d3ecf3fac626d9f42b1f9addc312e3d61735d9c mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
 927c23258d21072ee70194b369782edfd5702349 mm/damon/core: fix damos_walk() hang with zero watermarks interval
@@ -499,46 +499,5 @@ e84fd0c4c78ee5b538bb214b1c2ccdc073e9a314 mm/mlock: make a zero length request a 
 571f705143f8b7db552bd5d542da5619fe11ac50 mm/mlock: reject ranges that cannot be represented
 8b57e1f363ddd83c53725cb865d04fb89d8d3651 selftests/mm: test mlock() and munlock() range normalisation
 cee8d70a6bb516f19764111023e7227b3a41f015 mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()
-a2c2e9c5453de153e566b17d46e99976e3e5eafa tools/mm: page-types: flush pending idle bitmap bits after walking
-8f7792aa3f13c4d1ec94e679dbe36e2d1374314d zram: do not modify cont sysfs store buffers
-68701bbd80a1de35489e0d718cea288d155548f9 mm/page_owner: document shell usage of page_owner filters
-893f6c00a5bb489d80ca673c61c9f72bd535d5d2 mm/memcontrol: expose anon and file reclaim statistics in memory.stat
-b8b04cb7177b1e9a99e34450b3dd985d36358278 mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
-66c5b2739b27eeca26c43881a90fc138866de9f7 mm/vmscan: scope freeze writeback skip to the reclaim target
-881981759fef40856fac740590cedcd680460624 mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix
-52774c8cbf74e8c41f652bd6a2b9454da0c90f8b uprobes: skip mappings not managed by core mm
-489a7bae39ba66c4ad4680e68d86b4d5b8ff53af mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset
-2c8d818209bca86a6a992dbca3ab1dfae68bba40 mm/readahead: read folio order limits under the invalidate lock
-beb59ca53ca0ef2b8baebfd4dd4201489692b0da mm/mglru: pass a seq range to lru_gen_add_folio()
-2e0bfbc82664cdc51c97607dcc3fb9b87eada86b mm/mglru: deactivate anon folios into the oldest generation
-8ba9e957c3c97f5cad1aa72fdcf7fee3cac13639 mm/hmm: refuse secretmem VMAs in hmm_range_fault()
-b9981f5f063a276bdeaaa8b33fb75bd74e567ceb mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix
-21aa4a9904135fbd03392933c5c7a6d8ed5c30e3 mm/mglru: count all generations as evictable
-38f49e1033afbf45b29a699ef8378303d4df86f7 mm/mglru: test PG_lru before taking a folio reference
-154c754ce21cd412326772e3c1addf33ce5fab0e mm/mglru: report root reclaim to memory.pressure_level
-5f1c50ab5d7d91c571a6867d4fd50d796f4ec8f5 kfence: use a nofault store to zero the guard page
-9f703e7d86bf2dd40adbd16feb9dd0aa54ab9168 mm/hugetlb: fix truncated copy result in UFFDIO_COPY
-11f06fa9956c7d93956ab9ff3c417a0fb61b979c mm/hugetlb: always mark new page cache folios migratable
-e77ce1debee6c0986b8605246074ff35b0049e97 mm/memfd: mark new hugetlb folios migratable
-1befd672dd0f9e53918805eb50b49c01e44add77 mm/hugetlb: free surplus folios of other nodes on free
-1c7006505de17558349ec2c40fac2b288aea0480 hugetlbfs: fix deadlock between hole punching and memory failure
-cc3f0a6daee5b61596ddfe64f30024de35c4febf hugetlbfs: don't zero poisoned pages in a hole punch
-6f876862610a727a4fb7eb68d387acc362d1a355 hugetlbfs: recheck the vma range after the lock wait
-7ff36fc808b3b2658d1026a2765507c591a820aa mm/hugetlb: don't zap non-present entries when unmapping a folio
-9c61aea9c47ebbd2757d06176da5919b747c718c mm/hugetlb: only check PMD table sharing for PMD-sized folios
-069f950dda41284beadd8ef0af32e04ccb7f6374 mm/migrate: check hugetlb PMD sharing in move_pages()
-89aea246031c7fee18099ca24a9bd63c3a325f31 mm/hugetlb: don't share page tables of a VMA during mprotect()
-0c4196944bac82babe8344b3e12abae08398565b mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails
-93a0232e024a912d9922b6c3ea3d4c0e82abf287 mm/hugetlb: count migration entries at fork and unmap
-4da9bb54ebca566c651ca58a27008b7e136ee7bf mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared
-49c2c1f37813b688fb0a46f38b078f48b06085c8 mm/hugetlb_cgroup: track in-use folios per cgroup
-c0964f02e01ae48cdec17d44e4c2d16b8f9f935a hugetlbfs: seal SHM_HUGETLB files against growth
-3f19f7a7572ca6798ffb86ff2c1db9ea704581a7 fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs
-dfaac3b3f1d5483a51d258190436ff9eaf9e009e mm/hugetlb: use the VMA lock to stabilize flags for PMD sharing
-0c49cdf481873ab973f6768ba26c5bcebe031e7d mm/hugetlb: resolve protnone faults without a uffd bit
-cb142c0bd509da9249190598703c5a5214595876 RFC: mm/hugetlb_cgroup: charge faults to mm->owner
-b9767df92a296f2b0bbb6ea6628c44d4b1e17c1c fs/proc/task_mmu: read the PMD once in smaps_pmd_entry()
-513cc7195fe048711c66f9e794ade36aebb99468 fs/proc/task_mmu: don't read young/dirty from a non-present PMD in smaps
-0bbbdf85abf48b019cb8dd7a6e87f0a8995fdcd2 fs/proc/task_mmu: account device-private PMDs as present in smaps
 
---===============7544996213596634296==--
+--===============6672110575841006389==--
