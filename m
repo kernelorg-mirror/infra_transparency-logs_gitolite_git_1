@@ -1,43 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============2848934352479310365=="
+Content-Type: multipart/mixed; boundary="===============3532540754345732176=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 30 Nov 2026 13:08:21 -0000
-Message-Id: <179604410156.343537.14619058543886760756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 30 Nov 2026 13:09:05 -0000
+Message-Id: <179604414508.343863.6789647545876260353@gitolite.kernel.org>
 
---===============2848934352479310365==
+--===============3532540754345732176==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jlayton/linux
-user: jlayton
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/sas-abba
-    old: 085f28f6a377c77c47aa03216d8459a2902ac809
-    new: ce5521746367a6ebd8f90f7b21e64f5394586dd5
-    log: revlist-085f28f6a377-ce5521746367.txt
+  - ref: refs/heads/master
+    old: b6fb2e9bf07a8562fd5780f5dbeab28a6e4a129b
+    new: 6b430eb8da9658882fa7f1409a0958bc61eeaec7
+    log: |
+         6b430eb8da9658882fa7f1409a0958bc61eeaec7 merge staging into queue: 6.1 6.6
+         
 
---===============2848934352479310365==
+--===============3532540754345732176==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-085f28f6a377-ce5521746367.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-b28c4cc54139829db39722e90cf9062449d03b50 scsi: mpt3sas: Fix delayed not-responding block deadlock and related bugs
-3374c33804cb67d427f615eb5328f0c87581a3f9 scsi: mpt3sas: Don't leave requeued firmware events pending at teardown
-037d396514229f5d6ade4d76a098a3563c683db6 scsi: mpt3sas: Disarm a requeued event's timer when it leaves the event list
-6fa75af57653c059c3e433943df82317e5321864 scsi: mpt3sas: Hold event references while cleaning up the event queue
-4cfb42d5e94b295a70e46857131dc3cf1d23f024 scsi: mpt3sas: Requeue topology events only for busy devices
-28cb7caf11b6ef6be1bd177896e9b20b3150cc42 scsi: mpt3sas: Fix pcie_device leak in _scsih_ublock_io_device_wait()
-ea3026a5f31144b4d1f4201ce5a55227ba6901f9 scsi: mpt3sas: Restore unblock retry in _scsih_ublock_io_device_wait()
-23294e7d2b233c2c2283e0f3ef2d39fce1db94fd scsi: mpt3sas: Stop polling devices when the unresponding scan is cancelled
-5ee94a765d77fbeb569cbc10b68d56102c2dc6f4 scsi: mpt3sas: Reset the TUR retry count for each device
-f62ded1823c98a51735ef38379155641cb7e6b69 scsi: mpt3sas: Cache the missing delays the IOC actually uses
-ca209b3e69653434d850719f9b760ac1ede0e757 scsi: mpt3sas: Serialize interrupt-time sdev block with hostdata teardown
-1d54706df5a89f5bc06b61fe155098b18c5a22c9 scsi: mpt3sas: Don't use freed hostdata while polling devices
-ce5521746367a6ebd8f90f7b21e64f5394586dd5 scsi: mpt3sas: Time out delayed not-responding device blocks
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796044140 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1796044140-eb401f1ea513704e9714060e8b045cd6972f1a5d
 
---===============2848934352479310365==--
+b6fb2e9bf07a8562fd5780f5dbeab28a6e4a129b 6b430eb8da9658882fa7f1409a0958bc61eeaec7 refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNdWwbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+AiQP/iL4nqJEGxDRo1P/owA+
+A04DU9ulylQNMnVBTCiN4vkloS+xe2uVpd3QMU5MX5qQlXdRK+ot9QHraYZtRAQ1
+DAXIn1EpS+i4f8rjtgLX7HAwdKomoL82PNYn3yrC0OiksjuIEQPf0EpZ56cEbhU9
+iZKPBVFP1rcgAWN9Ot3OckJB5wUXAe2wavGXmBDZlm+EEeLMh05rUdzHwo5syRrf
+xmYGpCT16syOtDgOfV4HF9fqjvm6UjwTk3MI6UiKiQ2CzPCD8c+riIvuSB/Hzz3E
+8NSZ6ZIX8sZPvaNxWG/qVQ0YN59li1zssUYPwJFr20LelfSU/NcGd5noaOTO7lGV
+ZLg6oXRHmnHAC3gStBBBZF/GgvbaUvryWVI4qDpT/BqxJudhGCWPSaXg/lS0FtNT
+eGn7wojwN1DdcPtofW1qoxXVy+wucyh/fh+0iE0/1Sojr8P0CE7RD17tZpC8+g0u
+4i3nu0N2h3sO8QGJULZp0FQv/nGXG2lD6f8YZnD36bNow69OjovQJk7Jzyml4idN
+/IBtxiX9KnJkMI5I51wzjtyY5av7yzuZrVukRGX5/8jAdmPKFCAuyzYAd3720Uax
+9W967tzqy9ZO3WBI6xN8/XP4bVjh/QXDMd5mIWZM06ZjAXZ7FTKLHvwBfKjVQ51j
+TZFbzu6rA0Y6rGwITqz3h6Dd
+=qJyg
+-----END PGP SIGNATURE-----
+
+--===============3532540754345732176==--
