@@ -1,24 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/remoteproc/linux
-Date: Mon, 30 Nov 2026 16:50:20 -0000
-Message-Id: <179605742009.532654.7671612841413399199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/sched_ext
+Date: Mon, 30 Nov 2026 16:55:16 -0000
+Message-Id: <179605771641.536493.17761041044440564986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/remoteproc/linux
-user: mjp
+repo: pub/scm/linux/kernel/git/tj/sched_ext
+user: tj
 changes:
-  - ref: refs/heads/for-next
-    old: 7d4ceaec58ffbc1d301811cc29d32edb0d87b50b
-    new: 7147eb7efb170fc52632ce310d2f463b0855c06f
+  - ref: refs/heads/for-7.4-fixes
+    old: d43078a237230fd8fb6bf082ff285c93d0ccd763
+    new: 62d3c1bdb8c93af2de1978bfaf3ed80cd553ccb0
     log: |
-         f0cc67f735ea6449a70dc3640eb3f3a9a016d386 remoteproc: omap: Fix cleanup after timer start failure
-         9abc9d917c6e513cf02eeafa086af435fc654b08 remoteproc: virtio: Decouple vdev from the parent pdev
-         1e0c57cf5dcd8aa2a7b92026af2afa9dc911b25c remoteproc: virtio: Rework memory release
-         c532b910e94e1013fe2fa1b49c8e9b1d1b2fda3e remoteproc: virtio: Drop rvdevs list and associated functions
-         3d8552cabee7b9f965b2b4be87bc117b74c67eb2 remoteproc: virtio: Stop de-referencing pdev from its children
-         7147eb7efb170fc52632ce310d2f463b0855c06f Merge branches 'rpmsg-next' and 'rproc-next' into for-next
+         62d3c1bdb8c93af2de1978bfaf3ed80cd553ccb0 sched_ext: Reject rq-lock-sensitive kfuncs from ops.sub_caps_updated()
+         
+  - ref: refs/heads/for-next
+    old: 6d9becd96865bf50e50b8833c5d8b531df970498
+    new: c5fa45c93e373b8a411ca8bf2f68fc0c83a391ea
+    log: |
+         62d3c1bdb8c93af2de1978bfaf3ed80cd553ccb0 sched_ext: Reject rq-lock-sensitive kfuncs from ops.sub_caps_updated()
+         c5fa45c93e373b8a411ca8bf2f68fc0c83a391ea Merge branch 'for-7.4-fixes' into for-next
          
