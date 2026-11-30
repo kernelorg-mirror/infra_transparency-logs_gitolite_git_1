@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7449675780658123318=="
+Content-Type: multipart/mixed; boundary="===============7048775342067472434=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 30 Nov 2026 10:04:38 -0000
-Message-Id: <179603307813.35473.10237845088567767914@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 10:05:00 -0000
+Message-Id: <179603310031.35842.16829568500542522187@gitolite.kernel.org>
 
---===============7449675780658123318==
+--===============7048775342067472434==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,47 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 12ea737eeb1446635b5dd63fcb549a556d924186
-    new: f4b5d713e7e277526006bb814b9a6c6fc43ec3fd
-    log: revlist-12ea737eeb14-f4b5d713e7e2.txt
+    old: f4b5d713e7e277526006bb814b9a6c6fc43ec3fd
+    new: d2e6979c87c3acfa37e09c4c969c107db74a785e
+    log: revlist-f4b5d713e7e2-d2e6979c87c3.txt
+  - ref: refs/heads/tip/urgent
+    old: 011c99509c3a8caeea51aa008c4df804915d372c
+    new: b02679131481313959b040a62289c907146fed1a
+    log: revlist-011c99509c3a-b02679131481.txt
+  - ref: refs/tags/v7.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: c8cbaa094f4f7cc4e4d5a1e3ea7be5dfb362dcbb
 
---===============7449675780658123318==
+--===============7048775342067472434==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-12ea737eeb14-f4b5d713e7e2.txt
+Content-Disposition: attachment; filename=revlist-f4b5d713e7e2-d2e6979c87c3.txt
+
+b02679131481313959b040a62289c907146fed1a Merge branch into tip/master: 'x86/mm'
+a3560b938e4b094632e90c3c47bb2c0c43982c01 Merge branch into tip/master: 'core/merge'
+97f0604dee9c6588eaf46bb9745b9ea081dfe7af Merge branch into tip/master: 'core/rseq'
+a0f57a2d6904b72c9c29859c1fc9bf05688dc6e1 Merge branch into tip/master: 'irq/core'
+9277d525ff1dcf1137b0380132945f1c91586e2f Merge branch into tip/master: 'irq/drivers'
+bf9d70575af55f35aaecbddd06a1d2047fceb213 Merge branch into tip/master: 'irq/msi'
+a068d4267ce68cc51726838e7113979fa03375ee Merge branch into tip/master: 'locking/core'
+455a3c1876b5b7dc4b9f09713f573b4c846fbb89 Merge branch into tip/master: 'objtool/core'
+0060b1a2f20ecc486e6a9614a8e60d43751119c6 Merge branch into tip/master: 'perf/core'
+f3744dd460a528835cae9dc2258bb7d2af0e0330 Merge branch into tip/master: 'sched/core'
+c0a5ca298b71b5bab18471379b158de41a1f65b4 Merge branch into tip/master: 'timers/core'
+57b1edb43cf71b264619a209390f86ba9db967d2 Merge branch into tip/master: 'timers/nohz'
+33484374e83fd4c22f9ae5b77f5375c718dc7f14 Merge branch into tip/master: 'timers/vdso'
+db3cade7b98bd0a8e504526d01ebfbc93f9ca23c Merge branch into tip/master: 'x86/apic'
+2ae9ac8a80145e36186ab1313ebc42567b1da40e Merge branch into tip/master: 'x86/cleanups'
+9e2b58b11137d516ad736a0621637415430def10 Merge branch into tip/master: 'x86/entry'
+9f9cf149b4443c164d47452bce2b9ea7be2b3474 Merge branch into tip/master: 'x86/misc'
+d2e6979c87c3acfa37e09c4c969c107db74a785e Merge branch into tip/master: 'x86/sev'
+
+--===============7048775342067472434==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-011c99509c3a-b02679131481.txt
 
 953e4f5a168238731a1ccf7c7631c83e19dbd7fd ksmbd: set create_time to btime in ksmbd_vfs_fill_dentry_attrs()
 e803eb371559d64f337d3078d5e7749716b39160 ksmbd: fix timestamp corruption on special values
@@ -67,6 +99,6 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
-f4b5d713e7e277526006bb814b9a6c6fc43ec3fd Merge branch 'linus'
+b02679131481313959b040a62289c907146fed1a Merge branch into tip/master: 'x86/mm'
 
---===============7449675780658123318==--
+--===============7048775342067472434==--
