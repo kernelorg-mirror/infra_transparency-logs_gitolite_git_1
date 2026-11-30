@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0997296932524601018=="
+Content-Type: multipart/mixed; boundary="===============7209074478101241760=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 30 Nov 2026 07:09:58 -0000
-Message-Id: <179602259821.4096708.3856456034635029451@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 07:10:00 -0000
+Message-Id: <179602260099.4096894.14835764486309937062@gitolite.kernel.org>
 
---===============0997296932524601018==
+--===============7209074478101241760==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/usb-linus
     old: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-ca20d5a011d3-fe6ff8d5d675.txt
 
---===============0997296932524601018==
+--===============7209074478101241760==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796022597 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796022600 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1796022597-70c579c33c1c58eb4f609c593429f979bed7ddbc
+nonce 1796022600-d4b10d686b60c6cff262612d682c84f00d47c601
 
-ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/main
+ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/usb-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNIUUbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ilQQANfysXZQpQQLBYGDkpip
-FkPHKNISdNaHYUK/mtQDN1ukFTGHpxycBpIETw8P3x6ryRS5lCFEBCbvWvzNwabL
-FqzkgQUnAfrOZeCYOdeUQikemx0iPj2Pw7uInuQTNfWLCacpip7NTBBbgNkGk+Wg
-coegtvP6JtV2tP7ncKD2lceB05ub0GRGkWzWJVdBRRtWpglrfnwkk5FlBs3LZjUZ
-zYXzNwQ1ZmyfptBDXSBZaamQ+mtUmiH4gsgesuoVYBblfFRDieLjNCfBmMMbYQXG
-CK4At6ItCMK34pg7lj+7AzG4MQ2y20n0AwxV5N915BtNUcvTWIjVu2/DPrPp1vQM
-xp23/XWpv8OHP2lQFfgulnsDqtGzpI3OWnPPxG3DhFyYWtBsJZEiSqr5LP7fWBl2
-WbHxJZOZkPwa+6JhOH/dx429zS7fIXy3qnbq7PpXdhPpT1RoV3jLvBaUMxjohj3X
-Zi8OcYExaYhFK5ewcJ9kXC3kOHIdwoKEllLaOFEjhiP+IVgyjXH+0riYdpHHiUGZ
-GTSL8s1XfIIfoSiyZUePE49ZPybJw0MRjRfbmlQHzSSFibmJKaObORPOyY7MDbFY
-7SdonrISdAM1/3i4Dyf0XiQxfzhyNIq29lyTJFNhflrgVvx3zcC3tZIPCVWxXEvs
-fV5UmNxYg9QPMImxt4ZRjcyw
-=IVkh
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNIUgbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+rhoP/3SMCrF+RGgTRd12F8Yn
+m6EMBWkqiYnmoXAkI1E7CmN1UJnwnSPvrpv8UafGI3bzduUVbycsNS+bjzGQE2XO
+ikkAsEfkScONIspoejtkCWDb1GD35rnGEF1+6PA0FPMn+wE5vU+R729fTRR8QWe1
+bmpehyVj0V4Xf3cPYp51mXjx2pYD4PBmntkfljX6hNYYUxWLWZz2ljd29LIYmEyw
+ba1FMlGnfXvRI8L1TxvvRyetV8dbHYBryllwWsfVpPQX2pxMDeekXsPc9ksrxP6X
+6CZiyNgE6ee5qlqKDX9yHXv1MDFTIlMGSiFcS+EWuBDm9pFySeAUSQ/P3I9xYTjW
+shT7ynT90b8wF1oq85d07Q6+uruwYHrrU8WS9y4VGgt/8VVgTqFHIS0bdgr7kmRb
+Zhbp7luvx6VHONLLcHozZfO3tZhfrxrXIytQi/zVVtCPtOp5fCZQnNFSNWjHxnfF
+8Z3q53BgDPThCkjV2JpXnxsuxuQ+eDIA57gC/bajrLrVV10vkJG9j5gQhwchJ1mB
+WBQTvgFuBPO1UQqX3vvRPV26kQi+4/NTd8V+WgSEr14EhGVnfB2hXIyrdfv2etAg
+qd+1JGGeC+YpRNUQ3nBMZiEvbEmc+bJY3UvNlWNMt5Bwv0KvidIvoemHGbrquhXf
+fvzBtZnsjwTnj0CGJeV0nlaf
+=8B8I
 -----END PGP SIGNATURE-----
 
---===============0997296932524601018==
+--===============7209074478101241760==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -110,4 +110,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============0997296932524601018==--
+--===============7209074478101241760==--
