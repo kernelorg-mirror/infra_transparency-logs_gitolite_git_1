@@ -1,65 +1,113 @@
-Content-Type: multipart/mixed; boundary="===============2118521885281580779=="
+Content-Type: multipart/mixed; boundary="===============2827089623456322491=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 30 Nov 2026 07:10:29 -0000
-Message-Id: <179602262906.4099501.7463542645823569957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/gregkh
+Date: Mon, 30 Nov 2026 07:13:01 -0000
+Message-Id: <179602278133.4100762.1585466545987307723@gitolite.kernel.org>
 
---===============2118521885281580779==
+--===============2827089623456322491==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
+repo: pub/scm/linux/kernel/git/gregkh/gregkh
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/v7.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: fd9230005e85472b81c1c7c16afe93dd878996b1
-  - ref: refs/tags/v7.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 19d1b4de6d37bccecc3ad9144d279f1baa405eb1
-  - ref: refs/tags/v7.4-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a4d7daea71be591034445c17d4d81132a1785a12
-  - ref: refs/tags/v7.4-rc5
-    old: 0000000000000000000000000000000000000000
-    new: c8cbaa094f4f7cc4e4d5a1e3ea7be5dfb362dcbb
+  - ref: refs/heads/main
+    old: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
+    new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
+    log: revlist-ca20d5a011d3-fe6ff8d5d675.txt
 
---===============2118521885281580779==
+--===============2827089623456322491==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796022623 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1796022623-1221f1b2c95253d26fc06d59aa67056d0cf28d71
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796022780 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/gregkh.git
+nonce 1796022779-1f9770506980aae31a7318cce87a370622246e10
 
-0000000000000000000000000000000000000000 fd9230005e85472b81c1c7c16afe93dd878996b1 refs/tags/v7.4-rc2
-0000000000000000000000000000000000000000 19d1b4de6d37bccecc3ad9144d279f1baa405eb1 refs/tags/v7.4-rc3
-0000000000000000000000000000000000000000 a4d7daea71be591034445c17d4d81132a1785a12 refs/tags/v7.4-rc4
-0000000000000000000000000000000000000000 c8cbaa094f4f7cc4e4d5a1e3ea7be5dfb362dcbb refs/tags/v7.4-rc5
+ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/main
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNIV8bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ANQQAKvloBX3w8eSaUkfb0DF
-4KqSZ+0j4vOFWYE/zbP+wpSxCtEfadom+RxDhUB48dJDVx+BP/H4JG83HKt94Fcw
-8ibXndB9uUi9mWnuMy3RH9iAafGgYtDP45B6+1cfq6kdlmLvdp7rxiABlrQY1++6
-oQ0Dnmlqt6oF5KBLuUIVdCNh7jyM1r1jhEtiHm6dAJViVg2SValkrCg0eIx59kPR
-Xe1zEm0WGT+rLXHAQm0RZheiV54LJhMh2HeRpoVMhJw9iics0PeAif5IjuDAP9eT
-BHS0nPO2Z3WJoK3gHotTWpjsqzKO54cZR1T74bvE7I14RqIcVNyK5C+n/qsQYy5u
-M+J5hlZcpbcC3VfjKcwPPd8TWf71KmO53v3d2t67DYtITzTyVo6e129ZMriwOkz6
-pan6/bWvn5MZBfzCAkbWPlZ3ltGArkLR3ganTZR3TPZAwB2rLs3WQSfEPeE1hIpg
-TODQoARd9We9/Kcuh2U4gRfUhW7CUePva/7lhpZQa5Rcvgbi+zcSzOWd0oo9HNHr
-D8vQKAft9MAOioKhK9bJX2SjR1Gysba6hDQ959sE2alaauPUJItP3oQGxSMFaD1+
-uPEhjTpB+8XEmYO+H81DTlttVP82jY7yrD6iw8uziOdLC0FA5XJw7vZWJkZ9NJd2
-SZHPn71pFTe+pAVOHG2tu3Eu
-=imbJ
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNIfwbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+oRcQAKLPe2yDqs+WQ4DwYHXk
+PB5fDMwJqGYFuwK25Pd9e/NdrAMx+rf0bmp0FazTpFLkfFfhUNfXtjRrcvnaJQtx
+9K4FfuijkupxSHgKmRUNXEiquwo5fgTM7TCkMxbxshAxuy6pdacSQr6Yn5K1BGL/
+zliPN6/Lb9bMjsXsaZm28aH+m2mOrnSPXEgXJX6PTKZAfZJjvI/5SnV1aggfjij7
+yfaM9niHL6EzqOkharCPJCjbmBi4CEqtb8CU0OwVvZjpZqfZpXflhr/YwCHm+k86
+nkfqnA+S5wn4Ukl1A4zB4yRIs0SWMH849LpYvksHGBt5cgTuK22tVYs2VDPQqhj/
+DKq+4XcPjh4v5IzcK38PQc/r6tQHbxLru82C9UOF8mDxqhg2INTkxtms+5NH3OvU
+44B6S0CIp8LDyXHTLR1x1KBHAIp4c75loIDvefu5wd9gtA3vfAKOd4xBWTTxcRyz
+pNmZo15OYcvJvjeWwGFUihrlm07YWsHKbUlQE4J0lNauTB2VRVqxJUYgDFYO82+b
+ghl4XyekWxBuoV9s7QR+RDPwkekCWewTdXm8I0n7gZELOawRjJJtPCAl9Mdeu3mG
+Peng6gIsTUxGWMQEinxODwzNo00uz6kL0WIb3EQ/O7QUkSK5USyZP72cvfCy5jdn
+0gBPWOdK25VJpUsLdvYfeqx5
+=3Ygi
 -----END PGP SIGNATURE-----
 
---===============2118521885281580779==--
+--===============2827089623456322491==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-ca20d5a011d3-fe6ff8d5d675.txt
+
+fa1c0f103fd68558613d3df76e222463c6e4fc37 kho: do not expose incoming sub-blob contents in debugfs
+86d477c009ed7f3a24b420b7f4aa314fabe36be3 x86/entry: Make SafeRET robust also against NMIs
+35fbc5a85891b2550425c7365ee3e011b505760b perf/core: Cancel hrtimer on perf_pmu_unregister()
+dd1e556d9a5aef3e731fbe31ae43d9b4eaf05c1b perf/core: Fix perf_pmu_register() sysfs race
+4aa81df6bb45e9cf693c86849fe90d4e3dd85bbc perf/core: Fix UAF from remove_on_exec with perf_event_open()
+b57e800b6e70a0957642ab2bf1db3e176ac229b5 perf/core: Fix perf_sample_data reuse across software events
+c9ef606bc68a7bbbaa5fc9cef968a5226c12a283 perf/core: Don't let BPF programs read an uninitialized sample address
+d2583cb031135d3e2f6eeec9049fc2066fd3655c sched/deadline: Clear stale rq->dl_server when core-sched replaces a pick
+f4626e1c3c14306453e89bfc7799bd295f38b402 sched/deadline: Don't charge core-sched forced idle to the DL servers
+6d6fca38f51f414b75201d07b9ad4003f714551e selftests/sched: Add a core-sched forced-idle DL server test
+b704f052aa943903be7140fa8bd805b1de9d5afb sched/core: Clear a stale rq->core_pick after dequeue
+029c90c449bfe0e200cdeb24c5b1a775764c0006 sched/core: Don't take the idle fast path while the core is forced idle
+f4eb2ace3efdd8b6e3b0946bbd316166edb1a51e sched/core: Fix a TOCTOU bug in sched_non_preferred_cpu_push_stop()
+af1a4ab4bf3bcb969ad5ee9e7fca1d23703adf32 bit_spinlock: Fix the __bitlock() macro definition
+da198fa75403535626b91cfddff7c2189b5f894f cleanup: Disable context analysis for __free() helpers
+e2652119b5944e7732ff856ba8057afaa28f5ac8 srcu: Make the srcu_dereference_check() reader lock check conditional
+d734667216e3fe13f0d81231f0e5691816ec42f4 x86/mce/amd: Fix bank lookup in amd_mce_usable_address()
+d34d54bb9bbe57c648f68819dd520995618eb196 EDAC/versalnet: Fix device_register() error handling in init_one_mc()
+348730838f0f742ad496d1165eb011b7ecaab031 EDAC/versalnet: Use designated initializer for rpmsg_channel_info
+a95cfe28d0d96b68826498aab90e494b9f6bd22c EDAC/versalnet: Fix use-after-free in remove_one_mc()
+4c2abd86d10720ce4a2330c2ca01cca39bd727ab x86/CPU: Fix FPDSS on Hygon
+e4c5112f01816b0ac6d74724545eca1195788c38 perf: Prevent duplicate sigtrap task work enqueue
+38606d2911f7f2fe80388315da0c4a7fc98af0f8 perf: Fix sigtrap for software events
+34dc983cc1628dea5054baa8687477cbb8683e28 perf: Fix sigtrap vs fast-switch
+40fddc398878c2cf661b7f16d783bfc5b0000642 sched/topology: Don't claim sched_domain_shared twice on the same domain
+029fd68a263364583b6f9b34d22761acf0a3940c sched/fair: Fix h_nr_runnable leak in dequeue_hierarchy()
+d430c96a291a9c2e7f9a279e8bf9ec252d18c4a9 x86/cpu/hygon: Work around XSAVES Erratum 1386
+d630454310b39d33be6757d7784418cf44ab0601 perf/x86/intel: Don't allow extended register sampling for BTS events
+67b34211a9eb103aba474bc179fab3dd2912f07e perf/core: Use the elapsed period for frequency-mode period adjustment
+872a2dc476c335bf9c6da7632a2ed4aa73753001 docs: security-bugs: reorganize the document without changing its contents
+cfedbbbf1315a2a2a57d3e824e838d80e7807deb docs: security-bugs: clarify when to Cc the security team
+0ae4224d9c1afb2c0b1486cb6e26f40ddf5b0ef9 docs: security-bugs: never publish reproducers of bugs with a security impact
+8a61aa662b23a86935f6c6e5ba45d0d4d6f77831 docs: threat-model: clarify the case of automatically mounted file systems
+9c0b499f3770d30ae8c474326853358f1ef1166b docs: security-bugs: explain how to send a fix that can be applied
+67afc96560bb2626b9fe269bee7b620702045913 docs: security-bugs: do not send archives or binary attachments
+87f25898fe00822b6525d0d21dd668084fd4832e docs: security-bugs: first-time reporters must send a single report first
+6f06a15a2858a9b47bdeb47505dac30f39a5b428 docs: security-bugs: explain what to do when a report gets no response
+045cbca41342f42bef7f9e81a2430f9d4fb5af53 docs: security-bugs: reports left unanswered for 7 days will be dropped
+c543e2c33325db09cae3a109eeedaebaea5297ff docs: security-bugs: add a section for maintainers receiving reports
+be3051f2c54600d44ebc8194f7343bca54e2d138 docs: security-bugs: explain why directly sent reports add extra work
+7223b970e1c7e9cdabb1e3156fe35c6f89a89a8a docs: security-bugs: explain why AI-found bugs are handled publicly
+dd655d40262631f7b7ae138fc760b6d568aa1859 docs: submitting-patches: defer to security-bugs.rst for security fixes
+9fb6d9a19e51b413ef88f257e09f331febd0ee75 docs: netdev: drop references to the securit list in the doc
+edf8ee40167473828c1ae20ab9c6442f2e66dded sched/core: Rank DL server picks as deadline in the core-wide pick
+d89b56aeb013309b75f18c505f989fd966eda80f Merge tag 'fixes-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
+a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/docs/linux
+0aa17b8efc7e1647f1fdb897eb319476958c6364 Merge tag 'locking-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+2328801b31400659a9bb87d9762a213715ac1d00 Merge tag 'perf-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+945795c627313ecb805efe6d7cfce35ecfd65787 Merge tag 'sched-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
+fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
+
+--===============2827089623456322491==--
