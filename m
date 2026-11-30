@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6135020274355549472=="
+Content-Type: multipart/mixed; boundary="===============4303286682297092960=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:04:53 -0000
-Message-Id: <179607989323.828112.10530791881105798471@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:04:57 -0000
+Message-Id: <179607989771.828335.5650035356146289543@gitolite.kernel.org>
 
---===============6135020274355549472==
+--===============4303286682297092960==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,45 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4
-    old: 288368a2f00667e07282aace954e9b925898244e
-    new: 550a834790a660dd659345efdc729f3cde667cab
-    log: revlist-288368a2f006-550a834790a6.txt
+  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
+    old: e140b9e0e64a1b370fe3c2607f4ac94929172775
+    new: 628355cb2ce4ee748342a6bc2a6a81daa0276f5e
+    log: revlist-e140b9e0e64a-628355cb2ce4.txt
 
---===============6135020274355549472==
+--===============4303286682297092960==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-288368a2f006-550a834790a6.txt
+Content-Disposition: attachment; filename=revlist-e140b9e0e64a-628355cb2ce4.txt
 
-20c6a7d4a4c9fe019f065d546d01b8d6c72df000 ipv6: Flush rt->from in rt6_uncached_list_flush_dev().
-5103f07ded158f10f85b61f144a78314a7a51994 ipv4: Call rt_add_uncached_list() if !do_cache in ip_route_input_slow().
-e417824c090f3e6aaa9379092b92a79830218166 tcp: ipv6: do not read ireq->pktopts from tcp_v6_send_synack()
-4d3f5ef6746c108d399c13de3b4c5cbb147a3e80 drm/amd/pm: track BACO state in the SMU v11 ArmD3 sequence
-1ba64f85c106b823cf936799ba6e10a92eebed38 PM: runtime: Misc improvements to runtime_pm.rst
-3e1f3e39c1ab4ff41363de5257508373071c1fe2 PM: runtime: Add "Section" hyperlinks
-d0bce38f5698fd7189a7ec3cbb73a6339d7c1d88 PM: runtime: Clarify ->runtime_idle() callback return value handling
-efe38fc803cff40800637b93e299f171e336a956 PM: runtime: Update runtime_pm.rst for non-fatal resume errors
-ea5b9ec37ad52c358a7c8ebfcd04e8fdd8a2a365 firmware: cs_dsp: Fix memory leak on cs_dsp_power_up() error path
-10baa8180bd4e553f2826cb73a703d4040350a1f ACPI: scan: Print the offline failure message in acpi_bus_offline()
-3fc7374e642ec4c06cf403a38e0c837ee8f351f9 ACPI: scan: Do not hold physical_node_lock across device_offline() and device_online()
-5e4d5f691dc7d4e6272f4756323aa7cb30eb7f21 ASoC: wm_adsp: Prevent negative string length in wm_adsp_control_add()
-5e20d7e8ee59d0d59e63cc84f410264bc73eebc7 Bluetooth: hci_conn: Fix SCO/eSCO Transport_Unit_Size for HCI data path
-2b050a1a00737e83f50893be0b33b9062c942626 Bluetooth: L2CAP: Clear request identifiers on incoming LE connections
-021c7ebf29fe17674f221b7bdf2d3c2e006439d1 Bluetooth: qca: Disable SoC debug logging for WCN3950
-68c680f0faab3e82123b9ad7793c8585273a8bb7 net: ethernet: bgmac: preserve forced 2.5 Gbps link speed
-f53963bca469ac95114e5527ea1f84d3605ec33b net: dsa: b53: restore the NSP IMP port 2 Gbps mode
-2dbe65d9c6b73ae8cbe9de5e9ce9f56fe2a2cc45 Bluetooth: Fix not updating of hdev->commands[] after reset
-6fdf8476f50e75e0f09830725a6f138960e1ea61 spi: cadence-quadspi: Fix race between DMA completion and transfer start
-d3fe4821f01787ebfb20006a95f1088b5eb4bdd3 drm/nouveau/fifo: map Kepler video engine contexts non-privileged
-bf9bfea87df7119ef5966d928645df42798dab83 drm/nouveau: Fix CE channel creation on pre-Kepler GPUs
-e38307bbcbdcd0eaa796c2ee8f6bbd11dc8cd69f ALSA: hda/realtek: Fix mute and mic-mute LEDs for HP OmniBook 7
-547288341f5e2e5b4e4a1fa2a35e93f82177b615 ALSA: firewire: fix inverted streaming speed between tx and rx streams
-062b20cbc22ccd56eed5aace72179259124cf155 ALSA: hda/core: Stop capability walk on empty capability header
-a07decca9b75effa50c4ff49f4427da7f11735c5 ALSA: hda: cs35l56: Fix mixed cleanup and goto in cs35l56_hda_fw_load()
-b6bcf4f7fe004f160b7ea5782493cfa2139e5fdc ALSA: hda: cs35l56: Stop cs_dsp before calling cs_dsp_power_down()
-00d9a7f1232eb1928c5dc82753ce3e88665c0691 ALSA: hda/realtek: Use inverted mute LED quirk for HP ZBook 8 G2a
-9787a6b21c4ec704ce1f0ddc8e1fdebb875b4b59 gpiolib: reset lookup flags for each hogged line
 2396429ea7c1f9c0a6c2d2c5adb19f66d025eff9 net: 8139cp: keep Rx masked while NAPI is scheduled
 3d1890c1879ca9802015bf52d7b3e18afd6774b8 bonding: 3ad: don't set BOND_LINK_FAIL on a slave that is not up
 f9ca379fec83686acc41e97ee714c99544abbc16 ip6mr: Serialize multicast router socket ownership
@@ -1050,5 +1022,33 @@ da3a73c09ad71c596aa6b8a3e0ea35bb8d8e551a NFSD: Refactor NFSv2 directory cookie e
 e82e15986a23e898257309312a16c64936fe94c0 NFSD: Use xdrgen XDR functions for NFSv2 READDIR results
 ed8a0590e5b5303a7b5831f242d8b635aedf3704 nfsd: Fix id-to-name cache entry leak in idtoname_parse()
 550a834790a660dd659345efdc729f3cde667cab SUNRPC: use assign_bit() where applicable
+1eb6fadd26e5adcb83d734a717c8fcd50f42123d userns: pass const uid_gid_map in lookup helpers
+4bc48be63825534df999240304680f3f391e9c6e fs: port mnt_idmap_{get,put}() to const mnt_idmap
+193630dec90d99f605ef6dd7994dfc0a1c051d15 fs: port vfs{g,u}id helpers to const mnt_idmap
+242ee8bbb026d0b914a752f5b68f4f45d535c6e8 fs: port fs{g,u}id helpers to const mnt_idmap
+5f1d61ee7d6bba615ad2978cf785be5aee357102 fs: port i_{g,u}id_into_vfs{g,u}id() to const mnt_idmap
+13df7c307042133a64225f262a43d801a3964d22 fs: port i_{g,u}id_{needs_}update() to const mnt_idmap
+61dfcf33a98edd96b504621afcaf80bdf351ec80 quota: port to const mnt_idmap
+6be5653fa0bf5277ff65308d92d56bbe3c195110 fs: port privilege checking helpers to const mnt_idmap
+01758caa3ab224205d99609cf120c92c6459b40a fs: port inode_owner_or_capable() to const mnt_idmap
+6ef4ef300ca60730221a643aa83e4bf0e12095cc fs: port inode_init_owner() to const mnt_idmap
+94447ed89cb2027b308d814aa3d162a8c143b58d fs: port acl to const mnt_idmap
+a197d9323544be00d1e8c7c9a43a7846597fdcfd fs: port ->permission() to pass const mnt_idmap
+40a54e72f76ffb7e8e4acb7527e56a7eb1983e63 fs: port xattr to const mnt_idmap
+aad19cb12f581b1bf56f0ccfd34120f868f54f31 fs: port ->fileattr_set() to pass const mnt_idmap
+df2e4cdbafca35c403d528f6b00c02080c33301b fs: port ->set_acl() to pass const mnt_idmap
+ce27156681f8947ae578662f75971be91387bc95 fs: port ->get_acl() to pass const mnt_idmap
+b9f1625e009453f6290b79de89bf92afc1afb142 fs: port ->tmpfile() to pass const mnt_idmap
+ebbcf3e817d913e1ee90c4cfc962a31ab158d73d fs: port ->mknod() to pass const mnt_idmap
+7695ec386211d2b374b783b87b8639df424ea27d fs: port ->rename() to pass const mnt_idmap
+81a19a3bc6ce19b24b3e86cff44a2e4852902954 fs: port ->mkdir() to pass const mnt_idmap
+a395458f3aa824c53c9c4ae80212badc1142f3c1 fs: port ->symlink() to pass const mnt_idmap
+fd34c5930db23ee31267742b9c62dfe7dee265c4 fs: port ->create() to pass const mnt_idmap
+5bf84bcc7ba6f7f338f0e9e4c97c3f7d0d1e96d0 fs: port ->getattr() to pass const mnt_idmap
+46a9606887fcdb1c3c07a36935f6b6458c27f345 fs: port ->setattr() to pass const mnt_idmap
+b7b6ce47656b827b4d95fbb8762070b094e0a598 fs: port vfs_*() helpers to const mnt_idmap
+9e239d92b7598431247bc9cdfaf04611a596d8c8 fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
+004c63934c691c3da36ed4634359ae6bc505c1df fs: make nop_mnt_idmap and invalid_mnt_idmap const
+628355cb2ce4ee748342a6bc2a6a81daa0276f5e splice: emit a single fsnotify access event per NFSD READ
 
---===============6135020274355549472==--
+--===============4303286682297092960==--
