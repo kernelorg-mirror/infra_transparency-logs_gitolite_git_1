@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6968907720610758776=="
+Content-Type: multipart/mixed; boundary="===============8541934729223107005=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 30 Nov 2026 06:22:14 -0000
-Message-Id: <179601973497.4063219.14314493522529471933@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 06:22:17 -0000
+Message-Id: <179601973777.4063416.6413659461737265061@gitolite.kernel.org>
 
---===============6968907720610758776==
+--===============8541934729223107005==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/staging
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging-next
+  - ref: refs/heads/staging-testing
     old: 9241f99aa365df2b37a87800ab3e86a7e3079e62
     new: 4f6f0ad4a3322d445ac6cc8bba32cc35b4372a4a
     log: revlist-9241f99aa365-4f6f0ad4a332.txt
 
---===============6968907720610758776==
+--===============8541934729223107005==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796019729 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796019737 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1796019728-2d6ec2681c732923c2ac83671696107a0c36c3db
+nonce 1796019736-09804593bc5fef591304d6fa51eaa7b6bd40d272
 
-9241f99aa365df2b37a87800ab3e86a7e3079e62 4f6f0ad4a3322d445ac6cc8bba32cc35b4372a4a refs/heads/staging-next
+9241f99aa365df2b37a87800ab3e86a7e3079e62 4f6f0ad4a3322d445ac6cc8bba32cc35b4372a4a refs/heads/staging-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNFhEbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+1d8P/RiU0Imd0qnbESGL41iF
-1TxYjRgMNL/Jr7cKl6V/qdwsry8mp41MmqHgEVS+wFp/UikuglKaLORS3t2tNpfm
-USmFDpmsPqW2tfjBWRKgN84eHuVMMzqqZIWFXrVsJG5U+EVaPzfPAD4ucPg6qW7B
-n1ndulhXznjDGrsS+CteRle3W9Ya4iYtKdS/d/zjTxQ4/XFo/jWKOhEr/mD1yBkC
-O8F9HKQrE7lgHDuq9l44ZhIJ8/o8vSbepfzugupHFcqNUNi4aywiG3wc7rnLO9HV
-zXYc1OgSl3+q3kJt1sX/PMHJ64dtQDu4rALha8WGmzfvcddcbaG7gAZpTimHaUiE
-W+R5YtWOfEFjxfVNAqbpkt0fK4qPY5AdgYPCP+GzyF4S9lmvCpmd2fIca3nHHgYn
-b+LjCT3VoMiJ+BfsQLPxGYcfDS8s5fazQ7yJq7Aw1HI/ANXrdrYDXcukkp/8SXVM
-Xp0O259Ds5lA884TCLYpGZBMx7NwISbKO6guizGhWVvJpj85BemL/reDIeyqU335
-NF2EmRHq1ISZt7vcWEJqzDjSic3gbFEVqehuHs99nruSZj9T3c3vlc7HPTkn3hOz
-noHUU9jb2iC6sUADLPOSjczwAyr358zktxCbM5P5GcerB8f5oAx/Iah878mVmQ0x
-a7VzOhfkpkiKQmxsIthCjB5/
-=oWyI
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNFhkbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+kDoQAI2u3AmG8mWD6zq+1Ftv
+cWXy1SVQt84fpnazhu4jX3sixEAkeqx5GMKvrqSjqOYdKVKwmMz/mwYd6niWk7AI
+uKmXlEKaAe6L6/8Ga4Ulu8RB5oR4kctaUD6FIqQL7vQrm5Nrs+QLfvpQzXv11Q5p
+mbLTb/I6c4i0oc+Ra5/qUYCmxSL0YE64GnfTJ5IQuclKvgNDxvojwbZdq5oHI3Xm
+cpOIC/rrSubd7ACnOvbHqw0YAX0jUgdsk+MQtjTcuHM2gis47mEScOJ3rKES581v
+u17gNTufj9SvQJE8OarBrEByv14ulBJ5sXS7GQMlw2MYNOH4C8IFPxKshL19yJ/i
+ukFQatm0rkkJ65ZZTLManmoFfI0CnzwYvF2f5byxjfkwoVh55/NNrzrAr99zcVKp
+O2PbaWGnEV4V+PjyGgh2jggXsG2BoruDePrWYfPIlAPgRYgEOe0ckUEBL8KsH7hv
+jMZ6rcmfJCs1xpBg/gWuOhX4Oq0GRz9q9ht/60oIKPS4c5p7StD9R51VO9JxOuOA
+L20Z3JsNieFCwoZFeg0EEdIo3pfYdRKA+jLoQGqDCYS/MsNCW990JBdSw/PWGfm5
+zxPEkYW7pbJATfInYjhg07UaSh1ioSLrRvFfG0dN0TddEcCmK3QKc8weesvtXUMn
+GHDbWAqWVC9N2kdF+BfxeNhU
+=o4Hq
 -----END PGP SIGNATURE-----
 
---===============6968907720610758776==
+--===============8541934729223107005==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1082,4 +1082,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 4f6f0ad4a3322d445ac6cc8bba32cc35b4372a4a Merge tag 'v7.4-rc5' into staging-next
 
---===============6968907720610758776==--
+--===============8541934729223107005==--
