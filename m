@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7492164553205083313=="
+Content-Type: multipart/mixed; boundary="===============2997445522073589874=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:04:24 -0000
-Message-Id: <179607986405.827247.5317521495538681790@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:04:29 -0000
+Message-Id: <179607986934.827466.6511337993294207074@gitolite.kernel.org>
 
---===============7492164553205083313==
+--===============2997445522073589874==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,40 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/configs
-    old: cf7322c783d0764fccb20cfb5b184d93a8e796f3
-    new: 7e075bb3bbe7450b8ee0937251415f3230062929
-    log: revlist-cf7322c783d0-7e075bb3bbe7.txt
+  - ref: refs/heads/kernel-7.3/block-DIO-alignment-fixes
+    old: a3b8b76fe5cfe2f27f8c6cc6f157b30609ad7b25
+    new: 1ac740823f307a9f03061425ddc9eedd3b2cd171
+    log: revlist-a3b8b76fe5cf-1ac740823f30.txt
 
---===============7492164553205083313==
+--===============2997445522073589874==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-cf7322c783d0-7e075bb3bbe7.txt
+Content-Disposition: attachment; filename=revlist-a3b8b76fe5cf-1ac740823f30.txt
 
+4ccbada6bff88a7395fc9c472d79d1c4a65328b6 PM: runtime: Only queue an idle check for RPM-linked suppliers (part 2)
+5145cf75e362a32b46ee1cae254170aa50a0cfbf drm/panfrost: Fix race when restoring reset state in perfcnt
+0683a0908174a527e540ab8d566170f31db230ea Bluetooth: L2CAP: avoid maybe-return-locked in l2cap_get_chan_by_scid/dcid
+1989a5a1ccb9405bce7baa352675a8f44d96bcba Bluetooth: L2CAP: add locking annotations for l2cap_chan_lock/unlock
+8d17ace61a306733f72ca0115b82b3bb0b0d883f Bluetooth: L2CAP: take chan->lock for l2cap_chan_add/ready/del
+5d038717af81b2eb79cc09bbf492b19a872d45d0 Bluetooth: L2CAP: add l2cap_chan_close_unlocked() and locking helpers
+6dbe2ac00eb330be99898cd390be883221d6d156 Bluetooth: L2CAP: fix race condition in l2cap_sock_shutdown()
+b47753eebca84904173dc4e6b6aa45c87d7a7cf3 Bluetooth: 6lowpan: use l2cap_chan_close_unlocked()
+64a6dc07805edd07e01916a2b6942488858e9f5f Bluetooth: 6lowpan: avoid concurrent peer_del() in bt_6lowpan_disconnect
+878dd63b28288fb36acc187e27b7d4f86ffdaac7 Bluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer
+f9b393b166296deac27e48e02cf0125a81d2704c mm/hugetlb: disable PMD sharing for UFFD missing mode
+68b9d50f12d6749d8070b8917919d76a69c85761 arm_mpam: On saving mbwu state read the monitors before clearing CFG_MBWU_CTL
+1d1bcc50465e24d999bfecc539753d0820ddfcc2 ocfs2: reject inconsistent local xattr entries
+1a0388846138eda9f6eb4258ff227a223afc2f52 Linux 7.3.6
+0130142ed2e3423fd671f0b8df94eae8d9f21a3c tun: clear stale skb->protocol of NAPI frags skbs
+c1771e1bacae3a727408ad01d8fcf40474e19565 net: virtio: validate outer protocol of UDP tunnel GSO packets
+1ffd37058fd5865ad277901114936c4fe1d9b0cc soundwire: dmi-quirks: add Lenovo Yoga Slim 7i 14IPH11
+3bbbc5a12a74fee3b3421a17e33ad8faea20fc77 soundwire: dmi-quirks: Disable ghost Realtek on Lenovo Pro 9
+1e9052f7793894650f012cabdbbd996abc3a5d54 soundwire: dmi-quirks: drop the ghost RT1320 on the Surface Pro 11 (Intel)
+65b64795bbc158097906ea55131c731a565a3b07 mm/slub: refill prefilled sheaves from the barn
+80aa2e639742a1d8e4d1e6b48eed9c807e1da106 ACPI: PM: Add quirk for Acer Swift 3 SF314-56G (MX250)
+005f9871dfca72975562d7fb6b7314872256f17b ACPI: PM: Add unused power resource quirk for Casper Excalibur G900
+4d31f5ec513f0aa803687f0ef98bff9b28503eff ACPI: PM: Add Acer Aspire A515-53G to dmi_leave_unused_power_resources_on[]
 7925102ff113c8b52b92abb11780c58e420cdca0 ALSA: hda/tas2781: Prevent throwing away custom calibration addresses
 a1d50a6bff4a593977478202119f2f544e8e2eae virtio_net: check RX buffer length before DMA sync
 003b27b62bc4169b656d976f813013b83f1a527f Revert "drm/nouveau/devinit/gf100-: try to avoid double-running vbios scripts"
@@ -1023,32 +1046,9 @@ eb44639f749887c59434c9cfd5d09e0b882d1fa1 drm: xe: select configfs
 c75c928bb4af01748aa107d9fb254e7ac79c49a9 Linux 7.3.7
 de45828651c685a9715e163d01fdf71c6605a7bc Merge tag 'v7.3.7' into kernel-7.3/baseline
 8e9113b2348b34c244cadc0b0232aed7fc7cc101 kernel-7.3.7-0
-551804323cf7e2b0d333d66bdaff8d7d8b15abc0 redhat: various "fixes" to allow building ARK kernel on EL8 buildhost
-a6a74742a954df690295ff911d6354743cf2b057 redhat: reenable 'with_tools' now that tools compilation is fixed for el8
-8268b964c54b1d4323d513c17e5f10571239619a redhat: fix EL8 build so that it generates symvers.gz
-c5920577905f5c2d9f2d9e4176efcdb3e0ab5dba redhat: add tools-tracing-rtla-fix-el8-compiler-errors.patch
-7b4135dbb36450040b4f70bea5463f2afc03c35c redhat: various hacks to get kernel.spec.template compatible with EL8
-f44da3cda25d864e90cd05ced2a64e284b2e9084 redhat/kernel.spec: fix kernel_meta_package
-3d49f303260df111e756307e9127abd5755ece6f redhat/kernel.spec: for .el8 verify that gettid() is missing
-2d44835dd186e8efc75cbbb0583a0217936ea204 redhat/configs: enable CONFIG_MLX4 for x86_64 only
-78d72424b34a965a680abab02ddc0f72940ba1bf redhat/configs: turn off CONFIG_PSI_DEFAULT_DISABLED
-0f0a1991cf44921278a8e650e5cfb6554bbd0eb7 redhat/configs: enable CONFIG_LATENCYTOP
-5bc36fd399946161c7bd4c56dcdb69115e6f35bb redhat/configs: switch THP default from always to madvise
-8457f63c7ab9102f30deb40941bea2ff3e18c8e2 redhat/configs: disable CONFIG_NFS_FSCACHE
-d8682de30994713e7076bba172d27159a2793db6 redhat/configs: disable CONFIG_NFS_V4_0
-d8b4404b9ff1ed2af77ba545ebf158f6466bc907 redhat/configs: disable CONFIG_NFSD_V4_POSIX_ACLS
-177c9fadc9b95c04fc34088a275f4f9bebad3d4e tools: fix libcpupower Python bindings build to use python3-config
-a3f145257dbdcdd6d6835e35155929628212f734 redhat: disable building rt-64k on arm; re-enable building debug kernels
-76288ce326deb7b1958b046ab3f7ba8aeb13f0de redhat/configs: disable rxrpc and AFS which depends on it
-8cc0b3bc962fbde9ab806d8134a53b02271bbc28 Revert "[redhat] configs: Compress UEFI/PE kernels with zstd"
-3a243dafe723fe2db1cc4f1be002ab662e642159 redhat/configs: sign modules with RSA, not ML-DSA-87
-3eee15dcd5542727bd267d17b45f10f7663defb9 redhat/configs: remove all s390 config infra
-b8ce6ff4ce41410daf51048d5f7593a0c00869d0 kernel.spec: remove all s390 files and enablement
-611a882bb461a8657b674b16b7846481d05af894 kernel.spec: relax --with tools BuildRequires for libtraceevent-devel
-162e27058e95d2ab8fea357fa0147540fe03d3b8 redhat: build the aarch64 rhel config with 16K pages too
-e9c2e2d6da002b16944eab1a4b51656880e351a5 redhat/configs: enable PNFS_BLOCK_LAYOUT and PNFS_SCSI_LAYOUT
-e5d0f658f73913c48273a332321104075e7fd7b5 redhat/configs: remove all riscv config infra
-d4c466356c9ef1aaa97fc0c44c721f1cd493e43c kernel.spec: remove all riscv files and enablement
-7e075bb3bbe7450b8ee0937251415f3230062929 Add new config items needed for 7.3.7
+46c683047bc3ff7707b071589cbe97c6afd0bf7a brd: iterate the bio by byte position, not bi_sector
+f7c556aa7a07d8c49878a1d671105e7b7b2e111a zram: handle sub-page bvec segments without corrupting data
+7818cd995e755c4bb8973f4e243a7beec5d6f400 null_blk: keep each memory-backed copy within one block
+1ac740823f307a9f03061425ddc9eedd3b2cd171 dm-delay: do not round a short delay up to the next timer tick
 
---===============7492164553205083313==--
+--===============2997445522073589874==--
