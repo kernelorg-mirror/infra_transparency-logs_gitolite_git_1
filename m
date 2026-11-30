@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5915414147330101095=="
+Content-Type: multipart/mixed; boundary="===============6762681567350169993=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 30 Nov 2026 05:50:06 -0000
-Message-Id: <179601780697.3981270.478142877048610356@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 05:50:09 -0000
+Message-Id: <179601780982.3981457.13245267615720194620@gitolite.kernel.org>
 
---===============5915414147330101095==
+--===============6762681567350169993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-linus
+  - ref: refs/heads/tty-next
     old: ca20d5a011d35fc25e328fe31ac47f7aae557c5a
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-ca20d5a011d3-fe6ff8d5d675.txt
 
---===============5915414147330101095==
+--===============6762681567350169993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796017805 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796017808 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1796017805-89f9d1da112b7c54d4f544b5b48f483d3c31d60e
+nonce 1796017808-69ff7a9ccd352364123801f2662c6292a4b0ed59
 
-ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/tty-linus
+ca20d5a011d35fc25e328fe31ac47f7aae557c5a fe6ff8d5d675c01793b9f051d16055dd4aa75244 refs/heads/tty-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNDo0bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pWAP+wYTZMcQjUNzQysWK+l3
-pGWXlqYqJqLOgM5mYx8DqOJRMD0q335fIhHTN32PBM3j0KA/gRnZtQlthbHbWARh
-HISR7AvQD0opy/9aelnBaRK+EJKLssG+UOw0FaNDIec2Jop0QOiX054ylvqH+Cx+
-QaQ7tob+e8aJPMY11DwCITPrOmk/soRWgmWnw/rBi9JZUwMbjqVenz7yKho9q2L8
-odJaXw9Jy8nPAL/Kc6GPe5sNXBk69WLvlHcOwRD/6VOlYyaQZ6qkem64JXQfOicY
-2hZiavS6jCYawpwsE8NprwxthrcD2czdzcQQdY4QvuTr6Pe2WVaZQ9PXJRF2K1O9
-is2Onj0gpN2gHgvKBPEKrxcFTSksFvoVbuRdsJ96neCO9amidfAOMBLUluUpKjLV
-lS6aevNsXi9TBHLxVuloUQrTbWEgCk2+9WJiIKuufsYgO5vI+yKYzk/wsg0CnLdd
-V/0fq3xToI1BjXveWXMVbZGJbpIoamoC+Z281vMXAYEmQiInzhGRsNVxrHxdCCAH
-BxbKl3Gc5Mm3blfGziuzYEZbBJ8raviGEyRpcHlljOXxZAX2ccW8WoIsol66ylJc
-oZC2rsb4P8uJe4Bx8HQopwnZQ2ElEEXgs++KW0UdA84Ixm4U/eZDUyy0mY1bxc2U
-YVh101NGoAoG0fKyeppOoXvQ
-=FIw0
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsNDpAbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+gKEP/RZYKkCR78mLQpWT1hB+
+fNwbsMhaxIr1y/BR2owmR2DGVDChB2veHuX17ccVXb4/sh00eBRzODAYQvzupPcn
+raCc/d2jJI0QSJNWqe4mJnuVrEhiVYFF/CFlA0vCERKkXjXayTUmzxjP3tfimN+c
+Vn2clXHTmyKKbzTbmz6OPWjG0+11gRoFCJ6fm2DAxkLGMuxoHJ+C9BiYKJauMeuw
+m2TkQzfEOgrBpRTTFRmMn9PvSQIjglazFZj6fcznt0gjk/R9I79TWxA6sBoKwIJG
+dVhpXi+iVjvEMUuNWoTMN0d1+Sw5DGsY8t0AnWlN5X+WgJLAGcrIWuCni5QJQExA
+xu3GTuup7WoyFrJHVdPYSGVCKjlvAQzsG7pyrPJQWqjP0rlwz+K0c4+YGrHlnn8n
+PpDPb1enD7Xum7GTeY76ldIhzCmAWd+RsDfvWYx6gdurxn1dmjPLmRWyOg0pylUX
+OvgAZrx/lfUHlfE3Yd4jPwtldIlH7v6DGVTbfZ9WXvxvzZZQSPCcRQAyzp1J/6I1
+Qli10vT0myq9YJ34u9I9EsDST6aVurQ5ghvpJe8d1orZv+aqgkVD+08AF9D11vsp
+bWl0+nyDEL5Qf8qErSUuld8dEMYUIS7vf+j4WFlb5fOMVLdEksLzcXT6j0pwmIQP
+3mmjHLH79IwNWr1WC8f8UvAg
+=VnM3
 -----END PGP SIGNATURE-----
 
---===============5915414147330101095==
+--===============6762681567350169993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -110,4 +110,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============5915414147330101095==--
+--===============6762681567350169993==--
