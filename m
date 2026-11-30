@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4986480033406912043=="
+Content-Type: multipart/mixed; boundary="===============8418245930256261519=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:09 -0000
-Message-Id: <179607990959.830857.16834693827575978839@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:14 -0000
+Message-Id: <179607991432.831095.7975540438840557112@gitolite.kernel.org>
 
---===============4986480033406912043==
+--===============8418245930256261519==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,29 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
-    old: cd49772f916abd57eaa9d0f93ee5dd0b70922e91
-    new: 6134a2c5ff59ed78f8a14c7d630bb67ce4f26738
-    log: revlist-cd49772f916a-6134a2c5ff59.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing
+    old: 626132993bf287cfdbd2410ccc9e8f937d841d1d
+    new: e028c595bcb6994e01336857ac33f956ecafaf76
+    log: revlist-626132993bf2-e028c595bcb6.txt
 
---===============4986480033406912043==
+--===============8418245930256261519==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-cd49772f916a-6134a2c5ff59.txt
+Content-Disposition: attachment; filename=revlist-626132993bf2-e028c595bcb6.txt
 
-55bfce89afecd5df086b963c51f435fd0759fcc0 ata: libata-scsi: do not accept subpage code FFh in MODE SELECT
-91a4a56c512719fe33d55b304afb56282c8fb790 ata: libata-scsi: reject MODE SELECT mode pages with a wrong SPF bit
-37f2f4688a9ab7b5a057ceef9255513c291ee5c7 ata: libata-scsi: fix MODE SELECT field pointer for unsupported subpages
-96c13a64e95feae05e031571ccb67201f3780808 ata: libata-scsi: fix MODE SELECT field pointer for block descriptor length
-85b655df500cb70de9b2ec231467efbe387f3398 ata: libata-scsi: pass the whole mode page to the MODE SELECT handlers
-789c6b701fb7eff9c170f72c662f4a6def1a2dc7 ata: libata-scsi: set the field pointer when rejecting CDL
-864eed53e970e9a46c4f315d7924bf1f987caba8 tracing/probes: bound symstr stores to reserved length
-174f2251875bd179bdef4f80f47638bb759d74b5 kho: check fdt_phys in is_kho_boot()
-cdc73f6f00876ad96acb59826a014ce8bbee6f29 drm/xe/cri: Expose device UID through sysfs
-8010178f7ae6264fb71c9cd036e39666b452f460 drm/xe/gsc: Define GSC for NVL-S
-ebf5399d75dbb4d32f638c8a01f7b3b319d5e36b drm/xe/pat: Return error from xe_pat_init_early() on unknown platform
-44ec37a307ba1ae2505a239d5766daa95e58a7bf drm/xe: Prevent VF memory IRQ from accessing a torn-down engine
 ae46556995d2c14397927e05310f9cbecdbaf9bf drm/xe/guc: Protect timeout handling from device unplug
 9e50a0b90c3e9aa78226b66e3e3387133be704aa drm/xe/gt: Disable GT reset worker before engine teardown
 140f7e0303053873bb6a0bdcc2226dff045357e4 drm/xe/pcode: match argument naming with PCODE_DATAx
@@ -1046,9 +1034,21 @@ e51cbe1917437fcb22f6dbf52ff5753b025bfb17 NFSD: Take a file unhashed during const
 a645c275cba842aee3cc466d58e37223e92303d9 nfsd: do not allocate blocks for an RW layout with a minlength of zero
 da0acf2705ecdf58ff6b04eadb6fea6bb5304b62 nfsd: pin source client while using COPY_NOTIFY stateid
 50e7be9249f41fc7a3f38ffe5f49b08e7ecf641f NFSD: Report a first-batch readdir error in the reply status
-1710526bdfe70911e631fe971ce9fcac17053f38 ksmbd: fix named stream write and EOF handling
-cacf8809a5e525aaf34e5dfc70ab87e872ee80c1 ksmbd: use the existing xattr name for a named stream
-f5eccc46f8bb097bf38ca566c2b4eccdf6e810d9 ksmbd: look up stream size by exact xattr name
-6134a2c5ff59ed78f8a14c7d630bb67ce4f26738 ksmbd: return complete and aligned stream information
+2ebd5d77deed9cbf61fcef0fa037b006d497db2e NFSD: Use direct I/O only for the last operation in a COMPOUND
+0674487b4acd6640333dc93abc4fdd1eea035261 NFSD: cut a misaligned direct-mode WRITE at folio boundaries
+9160edd10c65b5ef0490f5d9d5a30840905cf0d6 NFSD: mark the direct middle of a split WRITE IOCB_DONTCACHE as well
+db1a3bf73dcdb13fc89761fa29aed14ac77d5157 NFSD: only split a direct-mode WRITE for a worthwhile direct middle
+afe7cd73d0ffa9293c1342c7ceedb0ce441c695b NFSD: add direct_misaligned_dontcache debugfs knob
+dcdae2ec78ead529b61d7dcd5576de906e59fd1a NFSD: do not use direct I/O for a READ smaller than its alignment
+596f86dbe755c5822fc70393c7b6485a14022766 NFSD: persist a synchronous direct-mode WRITE once, after all of its segments
+45034445a4f1f11388341cfb76812cbdcf82b620 NFSD: add tracing for how direct-mode READ and WRITE are serviced
+2a7b3e756b6b6aaf6953a0cce44cd8ca811e12df nfsd: add NFSD_CMD_FILEHANDLE_GET for root filehandle lookup
+b5c6672de0d950f5c9a070bfdbfbccbff37bfa8c NFSD: Add per-export read/write I/O mode settings
+d1156efe743c652438d9ac4801c20154c9b0ed3c NFSD: Apply per-export I/O modes to READ and WRITE
+e27de9b4b6b4e35033303d05b8a092303262f46e NFSD: Document per-export read_io= and write_io= options
+6bdbc0c823161bf74d770c509799a85fdb1b6140 NFSD: Keep per-export statistics across export cache updates
+5a3806d95add196b476ad7958ff03d3eb5a236e9 NFSD: Count the storage reads of each export's READs
+5971f8c71d9f92a924d4447181149101d6903d7b NFSD: Document how to choose an IO mode
+e028c595bcb6994e01336857ac33f956ecafaf76 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 
---===============4986480033406912043==--
+--===============8418245930256261519==--
