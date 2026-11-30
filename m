@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7306902093019649062=="
+Content-Type: multipart/mixed; boundary="===============5828859038606608163=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Nov 2026 23:05:40 -0000
-Message-Id: <179607994042.832508.2101795692889106893@gitolite.kernel.org>
+Date: Mon, 30 Nov 2026 23:05:44 -0000
+Message-Id: <179607994434.832690.14272788222623529772@gitolite.kernel.org>
 
---===============7306902093019649062==
+--===============5828859038606608163==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,28 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
-    old: 1bceadd8f77698f71963169d30e1110760d73f08
-    new: f3a5be0f35e0620d27f861f303fe84507847feea
-    log: revlist-1bceadd8f776-f3a5be0f35e0.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-rdma
+    old: a5d34e6948677ce6559b78a23e839092a05d274d
+    new: 4b244e4952281decf222ce5cde47f84973a2d67b
+    log: revlist-a5d34e694867-4b244e495228.txt
 
---===============7306902093019649062==
+--===============5828859038606608163==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1bceadd8f776-f3a5be0f35e0.txt
+Content-Disposition: attachment; filename=revlist-a5d34e694867-4b244e495228.txt
 
+4373cf52166e170c8e4f24919240fbc6d8d346ab bpf: Emit timed may_goto for JITed progs only
+6648daa69c802b096a22922c87cbd6dca4bb766f bpf: Propagate scalar precision through stack arguments
+2f993b0a555d1c76d548989b64a1da8a0682cd1d selftests/mm: merge: keep the far mremap() targets in the carveout
+e848bb63d24d5ef03d90b1f1de07a91d1fd40cfb wifi: nxpwifi: guard the 11ax response handlers against a detached command buffer
+5245678057666f51be8c5fdeaee6d37d0f695625 wifi: nxpwifi: read the 11AX_CFG extension ID at the right offset
+be44e671393848ef95c720e553e7698c738f5117 wifi: nxpwifi: bound the TLV lengths in the 11AX_CFG response
+4ae9aecbe6fe121a5d731b0c167eb45fb51833d9 drm/i915/vrr: Fix intel_vrr_dcb_vmin_vblank_start()
+d3d8e7e445634f324c6597908075ca98bf0af033 mctp i3c: Fix locking in an error path
+c221d089e0cee4d5f6413c215ddff387beb2bc61 ksmbd: require NUL-terminated EA names
+5accdcc5fc3098e80f5175819c1a1d8771008302 soreuseport: annotate data-races around reuse->socks[] and num_socks
+c4e6a85413f76a2152679567c59aef5168ea9d09 vhost-scsi: do not count PI bytes in the data length
 0a6ee97ea602e4983229ba3295c088163136b8d3 xfrm: iptfs: fix skb leak on error in __input_process_payload()
 fce55a4307e4261a3f0cf790be5d5bc3532429a5 power: sequencing: qcom-wcn: increase WCN7850 power-up delay
 1b5fe4af3f29146eec764f5c40175056d69f8bbd vhost-scsi: validate event queue descriptor direction
@@ -1035,20 +1046,9 @@ ea69d92bba69c117b9e5c4eccbf10760cffdbee0 NFSv4/flexfiles: drop NFS4_FF_MIRROR_ST
 db2df2f0520143b438897845853c61316945a891 NFSv4/flexfiles: rotate LAYOUTSTATS reporting across a mirror's stripes
 2f6c01f3ead198519bcdcecb29afb1ee47dabd6c NFSv4/flexfiles: take the report decision out of the critical section
 a51f2774999de30a9cde580d588b8d3e3ff440a0 NFSv4/flexfiles: share one helper for the start of a read and a write
-247238f8ef173ec85e4b3ceb00d777e78b28187a NFS: don't take inode->i_lock twice per direct I/O for the opening owner
-aab3237d7482db059b0cbedc1b1dce88f2db7c8b NFS: take inode->i_lock in O_DIRECT write completion only when needed
-dd0600a8c8b5a9a7986ae0eae9722c73f462d803 NFS: skip inode->i_lock for WRITE replies that cannot change the inode
-1dd0555ececeb6c7d1d6b8a8ff9e4f6658e75d4c NFS: don't take inode->i_lock to re-mark a stale atime
-22b0ef41b5cd6ee462987ac0df010e543e26eb7c NFS: check for a delegated atime before taking inode->i_lock
-ce676e949eee99ac2b8b1c335d0b2d06b7e6fbfc NFS: skip inode->i_lock when a delegated timestamp is already current
-c6db2c3fc1a605169ad3e6bfa42c6a3f12ea5d9f pNFS/flexfiles: don't take inode->i_lock to release empty commit info
-49b4c7cb5629ca649ff3a29ececa983be282128f pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-08db378461fbd63baf2dba5dd6ea2c39b547296a pNFS/flexfiles: don't dirty the layout segment on every data server RPC
-4a9624b02c0a3f852acf8b095d44858d0f3c0422 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
-8246c119e20324c5213ff2bb25cf542d40815d49 NFS: finish stable O_DIRECT writes without the nfsiod round trip
-0782e75008dad3895619cebf6d698875a39327e7 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
-8b0af61bc42eae59faa33d198949288388f70553 pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
-acfe00cb83d68dafaa6c58e33a53983d537dcf77 pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
-f3a5be0f35e0620d27f861f303fe84507847feea pNFS: hand the page I/O descriptor's layout segment reference to the header
+ac7cead724516f3b7d25d855dbfc4ab42941adcb xprtrdma: Allow reclaim when allocating a transport's initial requests
+a92167126b6c28bc25581225c1a64e3c39ee3a07 SUNRPC: Do not abandon the remaining nconnect transports after one fails
+f330e1bbeff9ccc70f7af23e61c90ae603f35867 pNFS: Report a data server left on a non-preferred transport
+4b244e4952281decf222ce5cde47f84973a2d67b xprtrdma: do not clamp the FRWR depth below one chunk
 
---===============7306902093019649062==--
+--===============5828859038606608163==--
