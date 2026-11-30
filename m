@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============6304657934996168043=="
+Content-Type: multipart/mixed; boundary="===============6973457814863829505=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 30 Nov 2026 00:52:08 -0000
-Message-Id: <179599992827.3761156.4562489003639355872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Mon, 30 Nov 2026 00:53:16 -0000
+Message-Id: <179599999617.3761808.5784523051441171732@gitolite.kernel.org>
 
---===============6304657934996168043==
+--===============6973457814863829505==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: fe6ff8d5d675c01793b9f051d16055dd4aa75244
     log: revlist-ca20d5a011d3-fe6ff8d5d675.txt
 
---===============6304657934996168043==
+--===============6973457814863829505==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -79,4 +79,4 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 
---===============6304657934996168043==--
+--===============6973457814863829505==--
