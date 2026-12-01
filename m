@@ -1,19 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 01 Dec 2026 16:21:28 -0000
-Message-Id: <179614208849.1800663.1427431355847506471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 01 Dec 2026 16:25:58 -0000
+Message-Id: <179614235863.1804513.8076927280346467551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/clk/linux
-user: masneyb
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: mszeredi
 changes:
-  - ref: refs/heads/clk-pile
-    old: 57ea10cca3394ba5e3b14e9d8b05f0a8f564f7e0
-    new: 536104a3ba8cae659daa734ccecf6c65707e1442
+  - ref: refs/heads/for-next
+    old: 813ee1602100a7877dd261e1b44a405abb1986d6
+    new: 06bfeee3ac87b53e0a81dc06e62ef08695384f3a
     log: |
-         536104a3ba8cae659daa734ccecf6c65707e1442 clk: en7523: drop PHY_MODE_USB_DEVICE_SS from serdes mux guards
+         903df61c0a4cc71a358094080d8ab9af51c83d2a virtiofs: fix DAX range leak on unmount
+         6d5f286fcac538393b5ddf86a8b849dd86ee6cf2 virtiofs: don't abort DAX removemapping on allocation failure
+         08be92fba7ad7034d2ec8752e4de6a70b422f0e2 virtiofs: retry request submission from the worker on -ENOMEM
+         03b8cb8dffb953a28ce8bee44e3214542749d981 fuse: don't take a lookup count on the root inode
+         06bfeee3ac87b53e0a81dc06e62ef08695384f3a virtiofs: fix forget leak on submount unmount
          
