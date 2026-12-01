@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3701570108569843360=="
+Content-Type: multipart/mixed; boundary="===============8181898507392248075=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:01:01 -0000
-Message-Id: <179608686191.925227.14635818272820067571@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:01:04 -0000
+Message-Id: <179608686482.925632.7030555150346452335@gitolite.kernel.org>
 
---===============3701570108569843360==
+--===============8181898507392248075==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
-    old: 628355cb2ce4ee748342a6bc2a6a81daa0276f5e
-    new: 8c22c600db010ee43870af5a91b50eea6a1f38aa
-    log: revlist-628355cb2ce4-8c22c600db01.txt
+  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
+    old: 5379b0f52be2a920d30538fca62b723cf7e1e4f4
+    new: b7ed12803e8944c88d42673e310976df2cbe1d2c
+    log: revlist-5379b0f52be2-b7ed12803e89.txt
 
---===============3701570108569843360==
+--===============8181898507392248075==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-628355cb2ce4-8c22c600db01.txt
+Content-Disposition: attachment; filename=revlist-5379b0f52be2-b7ed12803e89.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 de3c94febf637146e8be9f8f9193104e14b872b3 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
@@ -239,5 +239,8 @@ aa6d66475570e8eb47ad92602f526aba94a659ac fs: port ->setattr() to pass const mnt_
 da4f024adee4ff01669cdc293b4fa83885c1579f fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
 19f044c5af584ef5954349b48478125840a242b2 fs: make nop_mnt_idmap and invalid_mnt_idmap const
 8c22c600db010ee43870af5a91b50eea6a1f38aa splice: emit a single fsnotify access event per NFSD READ
+9e890f21a8237e45c8609491eab280a458957254 net: add sk_set_nospace() and sk_clear_nospace()
+017b30bbb34b658945ec3cf145439054299267ed sunrpc: use sk_set_nospace() and sk_clear_nospace()
+b7ed12803e8944c88d42673e310976df2cbe1d2c umh, treewide: Explicitly include linux/umh.h where needed
 
---===============3701570108569843360==--
+--===============8181898507392248075==--
