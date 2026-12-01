@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0830016258762802894=="
+Content-Type: multipart/mixed; boundary="===============9213824511518066337=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:28:09 -0000
-Message-Id: <179609208931.1001664.14197419390453027114@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:28:12 -0000
+Message-Id: <179609209229.1001866.12776015666735417333@gitolite.kernel.org>
 
---===============0830016258762802894==
+--===============9213824511518066337==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 5e607f0cf2be6c6cb142f5af17118dc3f614736d
-    new: 5cb3415c0444c779cb2145a9b5c032067f24f29c
-    log: revlist-5e607f0cf2be-5cb3415c0444.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: b7a6623fed75f3037e500a2daba837c700646788
+    new: d4158a46a8e284d78e0abfde6c990d4458b1480b
+    log: revlist-b7a6623fed75-d4158a46a8e2.txt
 
---===============0830016258762802894==
+--===============9213824511518066337==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5e607f0cf2be-5cb3415c0444.txt
+Content-Disposition: attachment; filename=revlist-b7a6623fed75-d4158a46a8e2.txt
 
 a5663b1789e4ba6c73828c02609b0fb65c02df71 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 931876f67722fe6907c05b3a57993ad268c9a0dc pNFS/flexfiles: look up the cached layout segment without inode->i_lock
@@ -981,5 +981,12 @@ ec00b27dae4e7ebabf170aef34f2524a0d3b8510 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 8fb416c38e44279b53d4bddf6d02b7c0870bbe6a NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 341ef21a076f68d3a899771f4ed1ea4ba9820f9b AGENTS.md: the series regrouped and on v7.3-11
 5cb3415c0444c779cb2145a9b5c032067f24f29c NFS/localio: cache the segment boundary for NOWAIT direct I/O
+91499ced082ac78aba9ce4a5b959235465a05625 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+32b889faa057c4018d858aa47e7b118dd640cf8b NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+68d359beb78ae9654d65054aaccb168b9c8a19a6 NFS: allow nconnect up to 128
+6e0395195b2915cc96a8c2774ccd529a1fe4d895 SUNRPC: hand a sent task from sending to pending without a requeue
+78eaad1ce789334be1885d2766a3087e63bd8c72 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+e6c0df0e5e72d391ea9512dcbe9f8a06a6345a86 SUNRPC: make rpciod a per-CPU workqueue
+d4158a46a8e284d78e0abfde6c990d4458b1480b nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============0830016258762802894==--
+--===============9213824511518066337==--
