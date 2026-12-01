@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8181898507392248075=="
+Content-Type: multipart/mixed; boundary="===============5625029678406369659=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:01:04 -0000
-Message-Id: <179608686482.925632.7030555150346452335@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:01:08 -0000
+Message-Id: <179608686829.926063.6487681137166523971@gitolite.kernel.org>
 
---===============8181898507392248075==
+--===============5625029678406369659==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
-    old: 5379b0f52be2a920d30538fca62b723cf7e1e4f4
-    new: b7ed12803e8944c88d42673e310976df2cbe1d2c
-    log: revlist-5379b0f52be2-b7ed12803e89.txt
+  - ref: refs/heads/kernel-7.3/nfsd-next
+    old: fb7c32333b6fbfb311300100757100c559a3b113
+    new: bb3e209f2c2e91b423d673fc53fbda7069fad5cf
+    log: revlist-fb7c32333b6f-bb3e209f2c2e.txt
 
---===============8181898507392248075==
+--===============5625029678406369659==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5379b0f52be2-b7ed12803e89.txt
+Content-Disposition: attachment; filename=revlist-fb7c32333b6f-bb3e209f2c2e.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 de3c94febf637146e8be9f8f9193104e14b872b3 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
@@ -242,5 +242,168 @@ da4f024adee4ff01669cdc293b4fa83885c1579f fs: port mnt_idmap() and file_mnt_idmap
 9e890f21a8237e45c8609491eab280a458957254 net: add sk_set_nospace() and sk_clear_nospace()
 017b30bbb34b658945ec3cf145439054299267ed sunrpc: use sk_set_nospace() and sk_clear_nospace()
 b7ed12803e8944c88d42673e310976df2cbe1d2c umh, treewide: Explicitly include linux/umh.h where needed
+4db4156d1a74918ecbd30c66f425fdcb9cf45760 nfsd: unlock the locked parent after crossing a mount in CREATE
+7102f02baf9dbcf3803e5e2c9fc55aa96e695e35 SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
+bcb3b8a494360c4a3bf420ee5e2f8ed211b13265 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
+4f5369f2db1c4eeee69ccad7a45839bbbd95f92a svcrdma: fix a page leak in backchannel sends
+9813679bb17a4913076b0f0358a1eb6df72b5302 svcrdma: release a send context stranded by a partial post
+24fac13e14aea49a722148427144ccd97b17a0d0 svcrdma: release a receive context stranded by a partial Read post
+acc34673cdd0e5cd215afbacbcd3802c41b7aef7 NFSD: Don't start nfsd threads from a pool_threads write
+d4a3ca5cfdb75aa2c29f314e334a39b0db9aaef2 nfsd: clear NFSD_NET_UP before dropping the generic resource reference
+c3b9a4cf7084cc737c2fd86068f27652c9651213 nfsd: make max_blksize a per-namespace setting
+1f207d6450bd3e1bb86be58b3b0786d4d5e98663 nfsd: move the control plane to a per-namespace mutex
+519757cc8efe9a00a72dd46ed445b7efcb51b744 nfsd: rename nfsd_mutex to nfsd_global_mutex
+aa78947610dd021ce3101235c89480d3536817d6 nfsd: give the open file cache its own mutex
+66296d263e475ce7b56a14f2d9026aa1aea26d2a selftests/nfsd: factor the netlink plumbing into a shared header
+fbd9f36e13ed2710dcac4c0161accef988b579af selftests/nfsd: add cross-namespace isolation tests
+7c0a072e30bdca63df921f411406aa5ee168f4bb selftests/nfsd: add a cross-namespace control-plane soak
+619e6ac80987c33b38b7e7410e1bf03614455021 SUNRPC: in svcauth_gss_wrap_integ() resync rq_next_page after the GSS wrap
+052b7f7cef9ac6cb7df9229d709f789380f78f3a NFSD: read max_blksize under nfsd_mutex in write_maxblksize()
+1d9eb8ed1ce4e89434e61df15b179b36be284977 lockd: allow SERVER_SET without a gracetime attribute
+6a85fa56e3e15542522c1f16babd34d4907b83c0 selftests/nfsd: add lockd netlink configuration tests
+aa7fdf5d54e55263e7f7f960594e32f987004b32 nfsd: remove the nfsdcltrack usermodehelper tracking backend
+d6b981bd64d6fd5826951e7fd4f971a7e1aa6996 nfsd: remove CONFIG_NFSD_LEGACY_CLIENT_TRACKING
+e3eba2d3998d62ea13e87a62ad720d35fa59644c nfs_common: Do not encode an ACL with fewer than three entries
+006038652c31aa05e063f078fad53fe815bbbd13 nfs_common: Do not stream-encode an ACL with fewer than three entries
+398b72fd1ff8d0f75d5dc7c78a77c15ac464421f sunrpc: reject AUTH_TLS on backchannel to prevent NULL-deref in svcauth_tls_accept
+0532622b53008af2de003d4742e0b97b623be4ef SUNRPC: offer RPC-with-TLS only on services that implement it
+06263c63db55dff48ca9576dce7968011fcf3ae9 nfsd: Fix out-of-bounds read in clientstr_hashval()
+a50f590d518831adf843b51ad91b7e1a15223fd0 nfsd: hold client reference while reaping async copies
+5bf2e707ebc71829e763482dd613e14f6306dd35 nfsd: avoid dereferencing callback connection after unlocking
+7dac18c2107e61d489d1fe0ac49f1d2d855563c7 nfsd: drain pNFS fence work during state teardown
+e44740b4ba472a58da9d53e48b4a2e5798380c89 nfsd: fix READ payload landing one page ahead of the XDR accounting
+f6d4f2b2026e3718a42c9325c848dba69a295523 nfsd: pin OPEN stateid referenced by LOCK stateid
+07068b8cd7a2377319f09beeade703667cb7e04a nfs/localio: hold auth domain while opening a local filehandle
+fddbb530fbca86dbb7ba7bddad0dd9f300cee869 nfsd: bounds-check opnum before testing spo_must_allow
+7e99974755a90cfbd17f498d46551f34af2e8587 nfsd: update existing connection flags under client lock
+9f4409fa393971f56756e262dda56a1ba7a27382 SUNRPC: preserve RQ_SECURE across request deferral
+4c75b1a2b43fc5de9189fe06790147287d5b36e9 nfsd: account for page_base when advancing rq_next_page
+196fd5042eb16fc8a15454c9e294e9c627c599b9 nfsd: locate the READ sink page from the reply buffer
+3750331c825a9ef196e02104489fc2c410a8de95 nfsd: keep spliced pages below rq_next_page when a READ fails
+45a90336d7ca4fce7a2ad815d4ea58af11c97638 nfsd: remove unreachable cancel of the layout fence work
+79f299a0997b27d1fad256bfd55770b17610f8fc sunrpc: preserve rq_daddrlen across request deferral
+4515985f270a55dbbfe6a4fa81b30b45935a06f8 sunrpc: assign RQ_LOCAL from the transport on every receive
+95e55c57c5af759f97c054648ec89da679646a63 SUNRPC: wake a thread after re-queueing transports in svc_clean_up_xprts()
+46044fc92a34913d0b5fa38e78c47efcb876ff40 lockd: make the nlm_file reference count atomic
+b3c6b3031a6e1f7f1043e3253cbb59546df7ed1f NFSD: Release the replay owner when an OPEN replay fails
+e17d6ca2f86b652eedc298abfba5759ae582c9b0 NFSD: Save the stateowner reply when a seqid-mutating operation fails
+41fe432dadc532497068ecbb6b0ec8f825353de8 nfsd: do not return overlapping extents in a block layout
+a4cbab6a9e86d98ab951f60e45e6973538466ff7 SUNRPC: reset the svc decode stream after unwrapping a privacy request
+4ad00e6cd044becf79bef3c29bd4a000d7e3f0d5 NFSD: Report WND4_CANCELLED for an OPEN with WANT_CANCEL
+ed391aab83a270d509dfe987b5fd5925db248dfd NFSD: Report the correct value in an OPEN response's ond_why field
+52574b43d662940b61f4cc74e75a2545f86daa41 NFSD: Report WND4_CONTENTION for a recently recalled file
+f54ba2690bf81b282a0f121dbb205d452be134b1 NFSD: Report unsupported delegation upgrade and downgrade
+08135b022003ecd942359d0acb49047bcfca7c10 NFSD: Honor OPEN4_SHARE_ACCESS_WANT_READ_DELEG on a read-write OPEN
+9f5dc6b77f00c2887e58a268618ff7738f40a4b8 NFSD: Take a file unhashed during construction back off the LRU
+df65c87503c7ceb976defe061deac77e7a4770ed nfsd: do not allocate blocks for an RW layout with a minlength of zero
+87afd45144460ba6d360e753910df1874fc4ace7 nfsd: pin source client while using COPY_NOTIFY stateid
+29a7b372bfbef5d71e0f4dce36f119657ab311e1 NFSD: Report a first-batch readdir error in the reply status
+8fde5ebb22093d2fc3d3212f8a4a302db8ee208a Documentation: Add the RPC language description of NFSv3
+16995349b420f13e8f806dcd5c90f643b18fc622 NFSD: Add infrastructure for generating NFSv3 XDR encoders and decoders
+32e30183a24e77f8045e439e2e69bfa1fe16e47a NFSD: Replace nfs3.h with nfs3xdr_gen.h
+513917b0b21b8aa10f2399f783855a6f41b996a0 NFSD: Replace the nfsd3_createres macro
+bddee7b9fb93edefba8eee873dc0bfbf18755337 NFSD: Relocate the NFSv3 XDR storage union into nfs3proc.c
+fed5ff75d8aaec99c4cb2665d42b130bdcd3f325 NFSD: Use xdrgen XDR functions for the NFSv3 NULL procedure
+3b1d5b335c1d43a1375ebdf1df4a6e6cdc40f8ef NFSD: Use xdrgen XDR functions for NFSv3 GETATTR procedure
+23c022cb43f1d66e1d1b31a3b1f34fb93e94e2b9 NFSD: Use xdrgen XDR functions for NFSv3 SETATTR procedure
+6e57689bbf0a432eba38af956d10c06422e4b261 NFSD: Use xdrgen XDR functions for the NFSv3 LOOKUP procedure
+9d4e3713d57757057ed8597ba687f34599600442 NFSD: Use xdrgen XDR functions for NFSv3 ACCESS procedure
+e62184b62c877192dce75bf7f0ee5d1922bc8f37 NFSD: Use xdrgen XDR functions for NFSv3 READLINK procedure
+8f96d86e4c26efb11d76359f6e7ca70bf9f9ece2 NFSD: Use xdrgen XDR functions for NFSv3 READ procedure
+924a734850df499c06773f5c62288a468556d7e5 NFSD: Use xdrgen XDR functions for NFSv3 WRITE procedure
+f73e2fdf826559974753d77dbc35716b41484a62 NFSD: Use xdrgen XDR functions for NFSv3 CREATE procedure
+f6213c4252a983b938eeb54b8b14eab6dd139374 NFSD: Use xdrgen XDR functions for NFSv3 MKDIR procedure
+faf92c83070435d9913eef56b65a59296e5d28ad NFSD: Use xdrgen XDR functions for NFSv3 SYMLINK procedure
+a993ff645df302065e7a2e21a7805e6e7ca69782 NFSD: Use xdrgen XDR functions for NFSv3 MKNOD procedure
+887ef61397a1e79bb1c66746e2ccb1452d4657e1 NFSD: Use xdrgen XDR functions for the NFSv3 REMOVE procedure
+ad9e0b6b362880f4e924ec9757144a7dec6ab0d2 NFSD: Use xdrgen XDR functions for the NFSv3 RMDIR procedure
+655b2f39bf90ee5083bab9db77fad6dcc93aa684 NFSD: Use xdrgen XDR functions for the NFSv3 RENAME procedure
+0b167d5a3447364ec273313f0338466de6fa31f3 NFSD: Use xdrgen XDR functions for the NFSv3 LINK procedure
+d44127aaa1e22e96dbc7d00d220cf392e30e8b02 NFSD: Use xdrgen XDR functions for the NFSv3 FSSTAT procedure
+b132538d1a36dbd8cf1dc512472b83743e0f4586 NFSD: Use xdrgen XDR functions for the NFSv3 FSINFO procedure
+877c0743f608f59f83dd9c13a4dd929ab4b4bca4 NFSD: Use xdrgen XDR functions for the NFSv3 PATHCONF procedure
+5dd146d217c885d0c6a578f346e9f58718657db2 NFSD: Use xdrgen XDR functions for the NFSv3 COMMIT procedure
+a036f87d6f362faeaf7975460b770871106a798e NFSD: Use xdrgen XDR functions for NFSv3 READDIR arguments
+46bfeaf9bc41c08740e352f3ff0e496ff9090d45 NFSD: Use xdrgen XDR functions for NFSv3 READDIRPLUS arguments
+7624b9aff7261c56488e3916718b89c971a500fa NFSD: Refactor NFSv3 directory cookie encoding
+829a051ad66ebb0dc21efb717bc7266d497502d3 NFSD: Refactor NFSv3 directory entry encoding
+59ecf23858f905e0d19cc4af871016bd63ca48b0 NFSD: Split struct nfsd3_readdirres
+6665be000b72edcc92e0e83acbeef83f55615743 NFSD: Use xdrgen XDR functions for NFSv3 READDIR results
+a411fad3561bc8966b27cc3a1b4b5f7774337610 NFSD: Use xdrgen XDR functions for NFSv3 READDIRPLUS results
+360eb9c65897949fa1bb3e25bda507fffab0c726 SUNRPC: Remove svc_fill_symlink_pathname()
+e442f5b12fd39d8e72759fb09b8b3ea4a48b99bd nfsd: prevent a double put of revoked layout stateids
+92a0bbdc27005a1b34ded978295c78f1fe8c8e2f nfsd: fail a LAYOUTGET in progress when the layout lease is broken
+770b97e8511c0830f90d791d0c8765592a168f11 nfsd: answer NFS4ERR_DELAY instead of waiting for a layout recall
+57d1802f2017dbc823b112fa1cb5dad8f1c48af9 nfsd: make the time limit of a layout recall work
+71af9ae3c258dbdd3b3feac273fc8e1c26886528 nfsd: run the fence script when a block layout lease break times out
+7bc781a839ad3005bd2a28f9d10d886ac2ac58f4 nfsd: end a layout recall once a lease break has fenced the client
+93d61db9c3596495ab88eca4ff26eba0b7dca620 nfsd: keep polling a layout recall answered with NFS4ERR_OLD_STATEID
+b7d4788e5abfd7ff142f621deb7027cec8a2af7f nfsd: do not fence a client for a layout recall with no layouts left
+fa7d796e1d77d3cecb8f84f84127bf6f8518953e svcrdma: account for inline bytes in Read chunk page budget
+7112ae9ee66fb1fdbd636be9e7c2d1750cf3d6c0 NFSD: Use direct I/O only for the last operation in a COMPOUND
+e8e57f733305d97bc9368177740047bd70e21f64 NFSD: cut a misaligned direct-mode WRITE at folio boundaries
+178c99fffa3fadd5235c630a96c5c916e92c0cde NFSD: mark the direct middle of a split WRITE IOCB_DONTCACHE as well
+946dc907a4a70465e38b6cab58d76ce1c6b43d8a NFSD: only split a direct-mode WRITE for a worthwhile direct middle
+c6e53570c2c04285f90de936c9906935afa45689 NFSD: add direct_misaligned_dontcache debugfs knob
+1f850dd449cb00a1ded415ece058ca151df58d8c NFSD: do not use direct I/O for a READ smaller than its alignment
+052747959b83f105d05228724634ef75c60c11d9 NFSD: persist a synchronous direct-mode WRITE once, after all of its segments
+79306eaded6e188b1d01515551f592ce25c675f1 NFSD: add tracing for how direct-mode READ and WRITE are serviced
+2283eddcbe83ad99daed14e8d497918c89d83ef3 nfsd: truncate LISTXATTRS replies on error
+fa8f4908cfe0b05cbce68800e010408fcce393ff nfsd: add NFSD_CMD_FILEHANDLE_GET for root filehandle lookup
+bb7c019aa90d3cdcb00411ba2795e01b2156c4d9 nfsd: store net in svc_serv instead of deriving it from sv_permsocks
+9cb3194ec8c9d1770b4a9d98e593d5377f31b2ac svcrdma: silently discard undersized messages
+47adac2cf5a5333f7219e5efaa02d378ede61479 xdrgen: Reject out-of-range unsigned short values on decode
+0a7bb31f6418f4ca2fd4688f5e375d3bd5d57242 xdrgen: Reject out-of-range short values on decode
+a027bcf41249a588be2a7ec98db3cd695c00d887 nfs_common: Export posix_acl_from_nfsacl for server ACL codecs
+e3873359ae62daff1e8cd3764e053ba802d6b777 NFSD: Remove the unused NFSACL_MAXWORDS macro
+de733fdbd500f59aeb972a38f8e2d3b0e3b26d80 NFSD: Move the definition of NFS_ACL_MAX_ENTRIES
+d6eedb79979858285672f43675f0e6079baea4f8 Documentation: Add the RPC language description of NFS_ACLv2
+903de49988cf44187c734a9468bf3a884aef4c19 NFSD: Add infrastructure for generating NFS_ACLv2 XDR encoders and decoders
+fa672cf1f183cc35b6f704804abb3d0137f9562d NFSD: Remove '#include "xdr3.h"' from nfs2acl.c
+ec4c9ff5f421ff7d4b7f24daeb5f6e8b4e310e45 NFSD: Remove '#include "xdr.h"' from nfs2acl.c
+3feba2b8cc2bb45dac51a540169820d5e402ae4b NFSD: Switch to using the NFS_ACLv2 status codes
+694f117422c83d0589423535cb061bd52863acad NFSD: Use xdrgen XDR functions for the NFS-ACL v2 NULL procedure
+2f9c79052c39bea4a5bee51d72d9b19a8f7672ca NFSD: Implement NFS-ACL v2 ACL encoding and decoding with xdrgen
+93c6784c375f26bc08f9c75faa725153b54704ac NFSD: Use xdrgen XDR functions for the NFS-ACL v2 GETACL procedure
+1417767c140f3fd7c79858c8377a378cc18725c8 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 SETACL procedure
+26aa42703a07f76335d7c9b40ff1051e934b2e31 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 GETATTR procedure
+b127fed6ea9be31f3b64e4dce12efd59d4e4be58 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 ACCESS procedure
+4d239b00141cdaca0a3f294a8ce3a9b8a4f5d1a6 NFSD: Map every NFS_ACLv2 reply status into aclstat2
+3e713c9773cbb59155061579bfc0871515d37d64 NFSD: Accept an empty access ACL in NFS_ACL v2 SETACL
+d244cf9e47cb0c8ed8a39b77b908c8029576a5cd SUNRPC: Fix use-after-free in svc_age_temp_xprts_now()
+50c0a8c493c780cadb434913e9c9d9edb6456e21 SUNRPC: fix delayed cache cleanup in write_flush
+fee6d44758f587bfba68580c2ed8c9946dcf2dea xdrgen: Handle a union whose arms are all void
+52a50700f84b0f6aecee6c4eed71bc33fbd8c3f8 xdrgen: Key the width tables by type name only
+e948be06caa3ae667c3d62fd7ec36e25bf22c12f xdrgen: Register optional-data names only for typedefs
+caf39bf0132c14ce2c6cd770936866a44a9c20e3 xdrgen: Take a union's numeric discriminant width from the declaration
+97bf4d57777d7d31ec076311e382a6a7b8e4c2d1 Documentation: Add the RPC language description of NFS_ACLv3
+7baa3b73b17480116053b713d577937e291c946e NFSD: Add infrastructure for generating NFS_ACLv3 XDR encoders and decoders
+985cfdcdfd612fbab16da65c97176a5811730526 NFSD: Remove '#include "xdr3.h"' from nfs3acl.c
+617db9403c88c8c7b6b60c127ebe7d4e9d066b33 NFSD: New NFS_ACLv3 status codes
+681afec67c95971e41f4ca864b9949eb0349fff1 NFSD: Use xdrgen XDR functions for the NFS-ACL v3 NULL procedure
+923e58a771c66e427ad375881a0c66b56300f317 NFSD: Implement NFS-ACL v3 ACL encoding and decoding with xdrgen
+5aca1bf74f9d3dd747b9d72a0d4b63221e874692 NFSD: Use xdrgen XDR functions for the NFS-ACL v3 GETACL procedure
+25ccd1415eed25e8b541fd78e7cc5379b94d57fe NFSD: Use xdrgen XDR functions for the NFS-ACL v3 SETACL procedure
+f7b5d46b78b660688a902fdc407a9a28df6dba27 NFSD: Map every NFS_ACLv3 reply status into aclstat3
+69b0a5c2469808fbe312e3f44352ee76dbe65141 NFSD: Remove the hand-coded XDR helpers for the NFS_ACLv3 procedures
+7f8acb75045d250b09a612b4b613259554a4ce5c NFS: Move NFSACL_MAXPAGES into fs/nfs/nfs3_fs.h
+b7956e440e88dcb8f6278e6f0320a55bb5da1da2 NFSD: Share the attribute conversion helpers with the NFS_ACL procs
+427e8c162c8c2fddfe700c2ffe10150590ba81b7 nfs_common: Remove the unused NFS ACL stream codecs
+e1661c80b6cb35356f74e9d7d54dcd135ad3400f NFSD: Accept an empty access ACL in NFS_ACL v3 SETACL
+bbc010906c30f46160111aae620890d0b439d472 NFSD: Map NFS_ACLv2 entry IDs through the request's user namespace
+d9b04191fcf99aaca1fa1cb10779add09dab7c83 NFSD: Map NFS_ACLv3 entry IDs through the request's user namespace
+a710e6574ad9ad8ae67c9d42a03adfa38e6886ea NFSD: Don't dereference cp_clp in async COPY tracepoints
+b08f176305357a00bdcebd7c9ed8b8ade1e0a573 NFSD: Add per-export read/write I/O mode settings
+567388931f48842d3c1cb0baee5856d059a3fddf NFSD: Apply per-export I/O modes to READ and WRITE
+12829c91995d09831a6d60c93360e6568b145eda NFSD: Document per-export read_io= and write_io= options
+3e212613fe05876b73675b30d98bc58a9fc5b8d3 NFSD: Keep per-export statistics across export cache updates
+2de1883579a62dfb843bc652171eaeb67043497f NFSD: Count the storage reads of each export's READs
+b12be14b30cb491cad94687ef9c78a26c02ada65 NFSD: Document how to choose an IO mode
+726ebc00db6516ac8f2796de66411a30da6ac359 nfsd: pin the module while a server exists
+d77a5c16daae28fc65e130d5dc4a6e0cc2b785e6 nfsd: fix XDR tail bounds after spliced READ
+91991f117dcd04f3a5fee7ddef95280c207d7cde nfsd: don't access freed memory when cannot grant a write delegation
+5024b845ec638d912f1d71cb199959483f634837 NFSD: Do not regrow a slot in the SEQUENCE that retired it
+f0f42873335e6f95da0ca0ac9bb9bbad4f2f1097 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
+bb3e209f2c2e91b423d673fc53fbda7069fad5cf NFSD: Check export security on the COPY and CLONE source
 
---===============8181898507392248075==--
+--===============5625029678406369659==--
