@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8728087185922224467=="
+Content-Type: multipart/mixed; boundary="===============4781345503244234778=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:01:14 -0000
-Message-Id: <179608687447.926668.64768871850201071@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:01:17 -0000
+Message-Id: <179608687742.926838.15670907006448940633@gitolite.kernel.org>
 
---===============8728087185922224467==
+--===============4781345503244234778==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
-    old: 02974f2898127317d46e1e76ff16aa221a183835
-    new: b0eddb9b1e849a0513599a8d324cb71f369240b5
-    log: revlist-02974f289812-b0eddb9b1e84.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing
+    old: 5d0b5b74d7119b1c6211a45efee35980af4e938d
+    new: c4ca55882f971bdac188420ac5d57d43d3e4fcba
+    log: revlist-5d0b5b74d711-c4ca55882f97.txt
 
---===============8728087185922224467==
+--===============4781345503244234778==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-02974f289812-b0eddb9b1e84.txt
+Content-Disposition: attachment; filename=revlist-5d0b5b74d711-c4ca55882f97.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 de3c94febf637146e8be9f8f9193104e14b872b3 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
@@ -405,10 +405,6 @@ d77a5c16daae28fc65e130d5dc4a6e0cc2b785e6 nfsd: fix XDR tail bounds after spliced
 5024b845ec638d912f1d71cb199959483f634837 NFSD: Do not regrow a slot in the SEQUENCE that retired it
 f0f42873335e6f95da0ca0ac9bb9bbad4f2f1097 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 bb3e209f2c2e91b423d673fc53fbda7069fad5cf NFSD: Check export security on the COPY and CLONE source
-1d8172330b59828a3512d1c8f21629cccaae66b7 ksmbd: fix named stream write and EOF handling
-cbd0199417e64e266c2165b9c14839f24d4e6ea8 ksmbd: use the existing xattr name for a named stream
-233c745df4e1e79aa97c078a69b78e1254eace2f ksmbd: look up stream size by exact xattr name
-0565755f0a28c7985e0f9fe5652ef5cb1060ec12 ksmbd: return complete and aligned stream information
-b0eddb9b1e849a0513599a8d324cb71f369240b5 mm/shmem: honour F_SEAL_EXEC when an ACL is set
+c4ca55882f971bdac188420ac5d57d43d3e4fcba NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 
---===============8728087185922224467==--
+--===============4781345503244234778==--
