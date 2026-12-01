@@ -1,21 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 01 Dec 2026 11:59:49 -0000
-Message-Id: <179612638995.1558296.3124032223189745433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 01 Dec 2026 12:01:09 -0000
+Message-Id: <179612646919.1561077.2611917112138606364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/hid/hid
+user: jikos
 changes:
-  - ref: refs/heads/for-7.4
-    old: 874d50f9be871d1ded0452d3807b04484e7745a6
-    new: 6112677a4669683646ec0a73d8e4919573490e86
+  - ref: refs/heads/for-7.4/upstream-fixes
+    old: f60c9408f246fcf84ca5b3624c7da5c09e498a33
+    new: 8a7028de356e984ea0f4ad5ef54dc919e212c498
     log: |
-         bace70c91d6c6015036c574841bc569a13861fcc ASoC: dt-bindings: qcom,sm8250: add arduino,monza-sndcard compatible
-         9ad29504a610161bc226382e88cc89792bba7627 ASoC: qcom: sc8280xp: move Arduino Monza config out of qcs8275_priv_data
-         6112677a4669683646ec0a73d8e4919573490e86 ASoC: amd: yc: Add DMI quirk for MSI Crosshair A16 HX D8WGKG
+         8a7028de356e984ea0f4ad5ef54dc919e212c498 HID: picolcd: validate debug report lengths
+         
+  - ref: refs/heads/for-next
+    old: fcea0ce71006dff22c98d5ee3598a6722bc72863
+    new: 7387bac8768d4f2d45a755d726c0f66a07bc38aa
+    log: |
+         8a7028de356e984ea0f4ad5ef54dc919e212c498 HID: picolcd: validate debug report lengths
+         7387bac8768d4f2d45a755d726c0f66a07bc38aa Merge branch 'for-7.4/upstream-fixes' into for-next
          
