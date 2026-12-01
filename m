@@ -1,20 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 01 Dec 2026 16:05:10 -0000
-Message-Id: <179614111006.1784541.8245137255704309295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 01 Dec 2026 16:06:36 -0000
+Message-Id: <179614119623.1785406.14656584592278602885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: e7e6642b0abf8c1d9f0aae95f54d0f544ac2a48d
-    new: 337381d930f70b805080ac14a11e4d5de8473563
+  - ref: refs/heads/for-7.5
+    old: 7c07a86b469338f2a1d081d999e853c15d966152
+    new: 05d72bdc909935582dee2c86cd31a9f82ddbb6dd
     log: |
-         4cd12df0116763d9f852451202c7f4623c0937b9 arm: mali-vpu: add H.264 decoder firmware
-         337381d930f70b805080ac14a11e4d5de8473563 Merge branch 'robot/patch-22-1796139904' into 'main'
+         1bed11068213e4f40351d827fe8e28d91f85539a ASoC: dt-bindings: qcom,sm8250: add Shikra sound card compatibles
+         6d2524f0d360b68dacfd0f137b3ed0caa3a563fa ASoC: qcom: sc8280xp: add backend handling for Shikra sound cards
+         37b79af6e915f3885bad504d4ee1c1ee4aceddd6 ASoC: qcom: sc8280xp: Add shikra-cqm-evk compatible support
+         16d980fa3d849172deb2155d0efa70ade54eddc9 ASoC: qcom: sc8280xp: Add shikra-cqs-evk compatible support
+         899f8d4437cf75ace3e395590973798ee0c8e4c8 ASoC: qcom: sc8280xp: Add shikra-iqs-evk compatible support
+         05d72bdc909935582dee2c86cd31a9f82ddbb6dd ASoC: qcom: Shikra machine driver and DT binding support
          
