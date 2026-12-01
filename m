@@ -1,26 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 01 Dec 2026 16:09:41 -0000
-Message-Id: <179614138127.1786815.13213705726457823880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 01 Dec 2026 16:15:09 -0000
+Message-Id: <179614170981.1794241.15137802712314898901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/for-next
-    old: 85a134d7a2eb9502f36ebf076bae6b70dc0ff7a9
-    new: 9f163574d9263698b2b21216fdcc3ca9f07ce40e
+  - ref: refs/heads/main
+    old: 337381d930f70b805080ac14a11e4d5de8473563
+    new: 139d861f488ee40fdcdf812927dca8463fdee5af
     log: |
-         1bed11068213e4f40351d827fe8e28d91f85539a ASoC: dt-bindings: qcom,sm8250: add Shikra sound card compatibles
-         6d2524f0d360b68dacfd0f137b3ed0caa3a563fa ASoC: qcom: sc8280xp: add backend handling for Shikra sound cards
-         37b79af6e915f3885bad504d4ee1c1ee4aceddd6 ASoC: qcom: sc8280xp: Add shikra-cqm-evk compatible support
-         16d980fa3d849172deb2155d0efa70ade54eddc9 ASoC: qcom: sc8280xp: Add shikra-cqs-evk compatible support
-         899f8d4437cf75ace3e395590973798ee0c8e4c8 ASoC: qcom: sc8280xp: Add shikra-iqs-evk compatible support
-         05d72bdc909935582dee2c86cd31a9f82ddbb6dd ASoC: qcom: Shikra machine driver and DT binding support
-         60b14a34c7577e01494904da65b7371c16141f68 Merge asoc-linus into asoc-next
-         9f163574d9263698b2b21216fdcc3ca9f07ce40e Merge asoc/for-7.5 into asoc-next
+         9a4b898c9fc2234445fe8620669aa6c09c4fda54 mediatek MT7925: update bluetooth firmware to 20261126113256
+         139d861f488ee40fdcdf812927dca8463fdee5af Merge branch 'robot/patch-18-1796139901' into 'main'
          
