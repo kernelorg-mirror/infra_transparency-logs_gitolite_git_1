@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5464837095981724169=="
+Content-Type: multipart/mixed; boundary="===============2527906009797747987=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:00:44 -0000
-Message-Id: <179608684466.922559.7141003032939617134@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:00:47 -0000
+Message-Id: <179608684781.923259.3454800758812369120@gitolite.kernel.org>
 
---===============5464837095981724169==
+--===============2527906009797747987==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-for-7.4-1
-    old: 2fecf28dae801aa8cffb303b426e7cea53aff020
-    new: 2062f6f0aba5f15cda1a99f02e0746645b2dc62f
-    log: revlist-2fecf28dae80-2062f6f0aba5.txt
+  - ref: refs/heads/kernel-7.3/nfs-for-7.4-2
+    old: 78b8cadb6c2d1a8e0a29e2e80902a7a8507cb31c
+    new: 96ab4a75d5d341e317d4320e7e323758cf4ab9c7
+    log: revlist-78b8cadb6c2d-96ab4a75d5d3.txt
 
---===============5464837095981724169==
+--===============2527906009797747987==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2fecf28dae80-2062f6f0aba5.txt
+Content-Disposition: attachment; filename=revlist-78b8cadb6c2d-96ab4a75d5d3.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 b09cf30d81c384d4cfc17c302c60e98d0f9a3bff nfs: make nfs_page pin-aware
@@ -95,5 +95,32 @@ df67c45a86636d0a3a9a89e61d9a8a039f2842fd nfs/localio: pin UUIDs during global in
 b5bb0c0f21712b37970a56475955096f6e92ce63 xprtrdma: Fix Write chunk payload corruption on a short reply header
 693e00daa68e744b99143c37b729ab3f3122aaab NFS: use TCP for MOUNT when xprtsec= selects TLS
 2062f6f0aba5f15cda1a99f02e0746645b2dc62f NFS: Fix stale negative cache on failed nfs_mkdir()
+baeae0d02bd65099d32593cce2f9a584b6a94508 xprtrdma: fix up the nfs/nfs-anna merge of the Write chunk head trim
+6a2fc9e62b4aca6bb34af75b30a5a958c754c3e3 NFSv4.1: retain MDS I/O until both thresholds are met
+785ecd1cec1231c37248003e035889101defbf72 NFS: honor UTIME_NOW atime with explicit mtime
+3a9fde8367f3c3f2acc10684c8add0591e3d8308 NFS: update ctime for atime-only UTIME_NOW requests
+08b014669d687aedd7b556e295ce679cf164af31 NFS: Fix inverted cross-directory rename check
+6551a8033455dabf39db764958ecf03c7f2fbc72 NFS: restore directory index when resuming readdir
+3c4a143f34f016748ef6d975a988cc6ab67350ba SUNRPC: wake poll waiters when an empty pipe is unlinked
+099a7919bf3cf4ddc821605d2caf4c2e6b2be947 sunrpc: instantiate rpc_pipefs dentry before publishing it
+2ddbbc15e91ff7d86171386a3dc371ac39528e61 SUNRPC: preserve fatal network errors during RPC binding
+94796804f626c1a4049b411296403220ea8b974c SUNRPC: preserve timeout policy when cloning clients
+1b442b329ded2660c98f8d7ff0e493ddf6c75879 SUNRPC: preserve transport security policy when cloning clients
+74789bad9b85c2621198871b09e36c48ce34d4d4 SUNRPC: Fix TCP-with-TLS transport class identification
+94683b1c031b3f065b32e1856c3192fda81bdf81 SUNRPC: Balance switch queue length on transport removal
+c19140e589f7bc67d68c1133b136087b686fcd93 SUNRPC: Balance queue accounting when relocating a task
+4ad6e38e182ef35b06b2acb4f47f1400609030c0 NFS/localio: hold the client across an asynchronous LOCALIO probe
+e7cf80a20296d47d324ce25c504cfcf8aa6ae553 NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
+4c4e0d2c5df4a95e213c180f4b95f65c3a6dbf16 NFS/localio: give the LOCALIO probe a short timeout of its own
+743b586538ec7dc602eb840f7480864a9a6d742e NFS: don't let delegated c/mtime stamps go backward
+c5c794443f995211006f3dfa46329ea0b9274ca4 NFS: stamp after the server's ctime when truncating under delegated times
+2fa366148616ce539f7d8091d9566b02c6504438 NFS: stamp after the server's ctime following a CLONE
+116248000c3581b43f5cc5ae0b961df4b82c34cd NFSv4: wake blocking lock waiters when a delegated lock is released
+564b1a1490317eae597fb650fa5be9cb7e50f876 NFSv4: remember that the server may send CB_NOTIFY_LOCK
+860830f8f7d2a4433f326fc347bc5b6ba72aa09c xprtrdma: serialize unmap_sync with xprt_disconnect
+ba0811542a1706ce868b61b474968d844d5e86c0 pNFS: avoid repeatedly cancelling I/O for the same lseg
+86c81ac89801a1c078463a4efce8ac7cc8753a83 SUNRPC: add request-scoped disconnects when cancelling tasks
+e3299047466e9aa832b7bb4ac91ae95f1f55a1b1 NFSv4/flexfiles: limit transport disconnects when cancelling I/O
+96ab4a75d5d341e317d4320e7e323758cf4ab9c7 NFSv4: Prevent indefinite waits for out-of-order OPEN stateids
 
---===============5464837095981724169==--
+--===============2527906009797747987==--
