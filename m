@@ -1,41 +1,46 @@
-Content-Type: multipart/mixed; boundary="===============6495845038791523774=="
+Content-Type: multipart/mixed; boundary="===============7503583001304053140=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 01 Dec 2026 22:01:39 -0000
-Message-Id: <179616249934.2082936.6080164213148704454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frank.li/linux
+Date: Tue, 01 Dec 2026 22:04:42 -0000
+Message-Id: <179616268245.2083884.6957819987279669236@gitolite.kernel.org>
 
---===============6495845038791523774==
+--===============7503583001304053140==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/frank.li/linux
+user: frank.li
 changes:
-  - ref: refs/heads/main
-    old: c712df600d056cc35ef7621e43c8e12513bae886
-    new: 565ba321d9ef7b00acfcab145d774458ef9bebe0
-    log: revlist-c712df600d05-565ba321d9ef.txt
+  - ref: refs/heads/for-next
+    old: 392d1e37e8d2fdf60455670352846d78dc92bc4b
+    new: ef563c662ac227bbaa9c511ca5a608fd67c2323b
+    log: revlist-392d1e37e8d2-ef563c662ac2.txt
 
---===============6495845038791523774==
+--===============7503583001304053140==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c712df600d05-565ba321d9ef.txt
+Content-Disposition: attachment; filename=revlist-392d1e37e8d2-ef563c662ac2.txt
 
-9efdefb098e568d077a0a6223b1de27aab44dcd1 netfilter: conntrack: prevent helper extension relocation
-9f841ee30156dbfa9c3f4430be49c0ec4a5da6b0 netfilter: xt_IDLETIMER: restrict to init_net
-62d0ccd038ec03544d10da71ce8115a252ca9d88 netfilter: synproxy: prevent unbounded recursion in transmit path
-46a9489976c3f23338e140608c0eb2db877d7df7 netfilter: conntrack: wait for RCU readers before freeing the hash
-b3d348de3e99733c0791740914ad387e25145243 netfilter: nft_synproxy: only handle pure SYN and ACK packets
-fe32ee624fcc48f85bd798e37929ad110216ca71 netfilter: conntrack: limit master chain depth
-09ef4f3696ff1ef50ff5fcf521ac33a7d4317246 netfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack
-75dc1bad7897766e722e1552e5408e2497d6be36 netfilter: bridge: detach conntrack template on invalid IP frames
-3b09b4aa5f5464748d1e6ff354cfe4c8296c223b netfilter: synproxy: fix double tsoff application in server ACK TSecr
-ee5c04c7d9d5cefd08ca7eb6e9bf434fecf44f92 netfilter: nf_tables: only disable tables on a dormant transition
-565ba321d9ef7b00acfcab145d774458ef9bebe0 Merge tag 'nf-26-11-30' of git://git.kernel.org/pub/scm/linux/kernel/git/netfilter/nf
+996410351659da0d2ca7e9e5ce3b4c51a46917cb dt-bindings: vendor-prefixes: Add ADLINK
+f1d9d09fee4652dad41d3e3a81923713c54fd1de dt-bindings: arm: fsl: Add ADLINK LEC-iMX95
+e66118592efa5477cbef51f9397b6e4c52591964 arm64: dts: imx95: Add ADLINK LEC-iMX95 board support
+47a763860dba74f7681dd8b5858564b1daad05ae dt-bindings: clock: nxp,imx95-blk-ctl: Add LDB bridge child node
+459415838ddff05f360a07c33353e1a14ea367e8 arm64: dts: imx94: Add display pipeline nodes
+3109dc36cb90dffe2a530bed8bf698dde3b5ee74 arm64: dts: imx943-evk: Add display support using IT6263
+0373a9ce02687562269d6a8f0434c639d151bbea arm64: dts: imx8ulp: add HiFi4 DSP node
+18f516f5371994251eaceb6d2edd17adbaff05cb arm64: dts: imx8ulp-evk: Enable HiFi4 DSP
+9302bd768e0fe298c01358afffa2894dd1e7f0f6 arm64: dts: ls1046a: describe the DCFG_DCSR space in the guts DT node
+b6ac32bdec09e88bd8c9f076d6d74404e1759143 arm64: dts: ls1088a: describe the DCFG_DCSR space in the guts DT node
+bd7988d339bb6f92805d6cf665f4ac9d1ff9aabe arm64: dts: ls208xa: describe the DCFG_DCSR space in the guts DT node
+e5548abba85c15d4bba4e692af80103055c27896 arm64: dts: ls1043a: describe the DCFG_DCSR space in the guts DT node
+06ee26e4ad9395600f64293b5079a4c7c53d88b6 dt-bindings: arm: fsl: add i.MX937 FRDM board
+69d1f962d7393c09de88f2d2aefe6335b23274bc arm64: dts: imx952-frdm: model CAN/GPIO selector as gpio-mux
+3492dafd09c444461205628602ceed56cb2b6018 arm64: dts: freescale: add i.MX937 FRDM board support
+ef563c662ac227bbaa9c511ca5a608fd67c2323b Merge branch 'imx/dt64' into for-next
 
---===============6495845038791523774==--
+--===============7503583001304053140==--
