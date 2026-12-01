@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 01 Dec 2026 16:02:38 -0000
-Message-Id: <179614095825.1780077.3664894966111776993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 01 Dec 2026 16:05:10 -0000
+Message-Id: <179614111006.1784541.8245137255704309295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pinctrl/intel
-user: andy
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/review-andy
-    old: 7ae74b6dd171e321f901a2dd506c7dcf9eedbc60
-    new: 375cce803d53b110786fd2b33946bb02a61bc64c
+  - ref: refs/heads/main
+    old: e7e6642b0abf8c1d9f0aae95f54d0f544ac2a48d
+    new: 337381d930f70b805080ac14a11e4d5de8473563
     log: |
-         375cce803d53b110786fd2b33946bb02a61bc64c pinctrl: alderlake: add some groups and functions for INTC1057
+         4cd12df0116763d9f852451202c7f4623c0937b9 arm: mali-vpu: add H.264 decoder firmware
+         337381d930f70b805080ac14a11e4d5de8473563 Merge branch 'robot/patch-22-1796139904' into 'main'
          
