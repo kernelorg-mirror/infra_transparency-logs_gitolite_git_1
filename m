@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 01 Dec 2026 19:01:56 -0000
-Message-Id: <179615171670.1946256.16391034479111083002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 01 Dec 2026 19:02:07 -0000
+Message-Id: <179615172746.1946540.9127924043433404434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: vudentz
 changes:
-  - ref: refs/heads/wip/leon-for-next
-    old: 3eb2068fa351e23d7a2dc62c0926238b75fa79c8
-    new: 3a1a51eef8397139b0d8fc597feb1d36f5545b7e
+  - ref: refs/heads/master
+    old: e0e943a9dbcd7675652e2900d09e8595f28f724e
+    new: 300bc8c397b1df07b4079345a4e343d6d45bbab3
     log: |
-         3a1a51eef8397139b0d8fc597feb1d36f5545b7e RDMA/cxgb4: Use dealloc_driver op to fix ioremap leak on alloc failure
+         300bc8c397b1df07b4079345a4e343d6d45bbab3 Bluetooth: btintel_pcie: Add support for paging over DRAM
          
