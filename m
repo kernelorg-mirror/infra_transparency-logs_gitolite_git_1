@@ -1,23 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Tue, 01 Dec 2026 16:25:58 -0000
-Message-Id: <179614235863.1804513.8076927280346467551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 01 Dec 2026 16:27:03 -0000
+Message-Id: <179614242347.1805124.13954812698892983902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
-user: mszeredi
+repo: pub/scm/bluetooth/bluez
+user: vudentz
 changes:
-  - ref: refs/heads/for-next
-    old: 813ee1602100a7877dd261e1b44a405abb1986d6
-    new: 06bfeee3ac87b53e0a81dc06e62ef08695384f3a
+  - ref: refs/heads/master
+    old: 82e9f0dac1feb2023d4703975afb04d48b87b372
+    new: eecfd959cf5ae9a24ee007975439747779804be1
     log: |
-         903df61c0a4cc71a358094080d8ab9af51c83d2a virtiofs: fix DAX range leak on unmount
-         6d5f286fcac538393b5ddf86a8b849dd86ee6cf2 virtiofs: don't abort DAX removemapping on allocation failure
-         08be92fba7ad7034d2ec8752e4de6a70b422f0e2 virtiofs: retry request submission from the worker on -ENOMEM
-         03b8cb8dffb953a28ce8bee44e3214542749d981 fuse: don't take a lookup count on the root inode
-         06bfeee3ac87b53e0a81dc06e62ef08695384f3a virtiofs: fix forget leak on submount unmount
+         e7570aec8daeb4f885c6335f775351717abe355a shared/asha: Unregister set members by object
+         acd01e5d5e620f000411fbbed1e743ad9afb137f asha: Add connection interval STATUS helper
+         353011d828a7822ef05e5d9939da56a142cb0f61 asha: Notify observed connection intervals
+         89e681f5a223a4d4a1ce1718005da31aa39c8340 unit: Test ASHA connection interval notifications
+         2048cc6a2737e08996ffba8b2f1d8b0bfc6ecce9 avrcp: Defer init until service discovery completes
+         44c327d5e62696dd47d245ee1e413fe733ff15b3 avrcp: Check what the remote uses instead of its AVRCP version
+         eecfd959cf5ae9a24ee007975439747779804be1 a2dp: Don't suspend a sink stream on our own
          
