@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Tue, 01 Dec 2026 09:06:08 -0000
-Message-Id: <179611596868.1419516.4773855297236720944@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 09:10:10 -0000
+Message-Id: <179611621046.1422849.14329993367933722528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,9 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net-next
 user: pabeni
 changes:
   - ref: refs/heads/main
-    old: d7f7fac1c3220a430559c6d43904e27917ae1eb0
-    new: 2164c096a98e67db6b9de3ca43e181f4e4eed690
+    old: 2164c096a98e67db6b9de3ca43e181f4e4eed690
+    new: 34d30f9e1f2d8cb25c12ae48572143411a6d278b
     log: |
-         82ad65aa0a661bc9f41828744e5a1ee56f8f366c dt-bindings: net: dsa: nxp,sja1105: Properly apply ports up to 11th port
-         2164c096a98e67db6b9de3ca43e181f4e4eed690 dt-bindings: net: dsa: Flag unexpected ethernet ports
+         34d30f9e1f2d8cb25c12ae48572143411a6d278b net/smc: fix sock reference leak on abort_work cancel
          
