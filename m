@@ -1,20 +1,33 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Tue, 01 Dec 2026 20:00:01 -0000
-Message-Id: <179615520102.1990533.10739296169586455443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 01 Dec 2026 20:01:58 -0000
+Message-Id: <179615531836.1993434.3584319371553149450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
-user: xiang
+repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: horms
 changes:
-  - ref: refs/heads/experimental
-    old: 7a9ed96e18d6b4d97ca6a2f855ce3872b67a1140
-    new: 5f61b0fd301c7e7cf7db11b9ddf800a4b1810565
+  - ref: refs/heads/main
+    old: 0fd0d8e9ea975696fdc05ad267a65f3efd415612
+    new: 12469cc6e39de77bb31e1dadfbd10c5d0282d45b
     log: |
-         e205611f408a05903d76d946be0f0c2ad115cb5f erofs-utils: fix Libtool command length detection on Darwin
-         5f61b0fd301c7e7cf7db11b9ddf800a4b1810565 erofs-utils: lib: disallow incremental builds with existing fragments
+         a315e6248d5f2cee650d1cd7f432bf8b681e8b85 uImage: use goto for unwind in uImage_gz_load
+         ea20da8a3db8d4486bb3dc9a6854699d872757b2 uImage: add bounds checks when parsing gzip headers in uImage_gz_load()
+         0052381b29f3079b50aebb7764405d8f4060cb04 pe-zboot: fix integer overflow in payload bounds check in pez_prepare()
+         57fc3341e3e0ba7a4d57f09720bdd222fb6ff752 Fix buffer overflow in dump_dmesg_structured and dump_record
+         12469cc6e39de77bb31e1dadfbd10c5d0282d45b kexec: fix kexec_file_load fallback error handling
+         
+  - ref: refs/heads/master
+    old: 0fd0d8e9ea975696fdc05ad267a65f3efd415612
+    new: 12469cc6e39de77bb31e1dadfbd10c5d0282d45b
+    log: |
+         a315e6248d5f2cee650d1cd7f432bf8b681e8b85 uImage: use goto for unwind in uImage_gz_load
+         ea20da8a3db8d4486bb3dc9a6854699d872757b2 uImage: add bounds checks when parsing gzip headers in uImage_gz_load()
+         0052381b29f3079b50aebb7764405d8f4060cb04 pe-zboot: fix integer overflow in payload bounds check in pez_prepare()
+         57fc3341e3e0ba7a4d57f09720bdd222fb6ff752 Fix buffer overflow in dump_dmesg_structured and dump_record
+         12469cc6e39de77bb31e1dadfbd10c5d0282d45b kexec: fix kexec_file_load fallback error handling
          
