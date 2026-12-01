@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4781345503244234778=="
+Content-Type: multipart/mixed; boundary="===============2989170792446071291=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:01:17 -0000
-Message-Id: <179608687742.926838.15670907006448940633@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:01:20 -0000
+Message-Id: <179608688040.927017.18059252642209546899@gitolite.kernel.org>
 
---===============4781345503244234778==
+--===============2989170792446071291==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: 5d0b5b74d7119b1c6211a45efee35980af4e938d
-    new: c4ca55882f971bdac188420ac5d57d43d3e4fcba
-    log: revlist-5d0b5b74d711-c4ca55882f97.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 4b28e803cec33dd8ca2f1a78714563fe279f6250
+    new: b55ac43d8ad28e5128204ac335433c5cd5347864
+    log: revlist-4b28e803cec3-b55ac43d8ad2.txt
 
---===============4781345503244234778==
+--===============2989170792446071291==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5d0b5b74d711-c4ca55882f97.txt
+Content-Disposition: attachment; filename=revlist-4b28e803cec3-b55ac43d8ad2.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 de3c94febf637146e8be9f8f9193104e14b872b3 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
@@ -406,5 +406,12 @@ d77a5c16daae28fc65e130d5dc4a6e0cc2b785e6 nfsd: fix XDR tail bounds after spliced
 f0f42873335e6f95da0ca0ac9bb9bbad4f2f1097 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 bb3e209f2c2e91b423d673fc53fbda7069fad5cf NFSD: Check export security on the COPY and CLONE source
 c4ca55882f971bdac188420ac5d57d43d3e4fcba NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
+47783d1e91f9a2b834445dc275cb9ea509a2b666 mm: move clearing the dropbehind flag of a found folio into a helper
+4eaffe583d05b8facdb2653e23027c74ff83ef18 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+8fca4906e7fb123147f35fc9a8416c565135ff01 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+fc5d88b752795b736e45977d534ce3e88b12be31 mm: add folio_mark_dropbehind() to mark a folio dropbehind and account it
+4da7dadc9af68814206fda7b6077c259418e4630 mm, iomap: keep a partially covered page until a DONTCACHE write completes it
+74b607d12d450967dca620de5e3dac2c5bdd01ec mm, iomap: let a DONTCACHE writer complete its shared pages itself
+b55ac43d8ad28e5128204ac335433c5cd5347864 NFSD: drop a shared boundary page only once both WRITEs have written it
 
---===============4781345503244234778==--
+--===============2989170792446071291==--
