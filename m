@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8887834590062064855=="
+Content-Type: multipart/mixed; boundary="===============1070995314037950136=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Tue, 01 Dec 2026 14:38:58 -0000
-Message-Id: <179613593841.1708943.9319617249562931319@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 14:39:07 -0000
+Message-Id: <179613594798.1709207.2442464199200115202@gitolite.kernel.org>
 
---===============8887834590062064855==
+--===============1070995314037950136==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,47 @@ repo: pub/scm/linux/kernel/git/mkl/linux-can
 user: mkl
 git_push_cert_status: E
 changes:
-  - ref: refs/heads/main
-    old: aa40afa831ebfe45e40a23721711059f2ac584d4
-    new: c712df600d056cc35ef7621e43c8e12513bae886
-    log: revlist-aa40afa831eb-c712df600d05.txt
-  - ref: refs/heads/master
-    old: aa40afa831ebfe45e40a23721711059f2ac584d4
-    new: c712df600d056cc35ef7621e43c8e12513bae886
-    log: revlist-aa40afa831eb-c712df600d05.txt
+  - ref: refs/heads/testing
+    old: 48bcad36a131fa67a29a5ac430aceedf2d6f3d0f
+    new: 4840da2019ad262ce30a050f7679cfbc48d5039d
+    log: revlist-48bcad36a131-4840da2019ad.txt
 
---===============8887834590062064855==
+--===============1070995314037950136==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Marc Kleine-Budde <mkl@pengutronix.de> 1796135932 +0100
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1796135944 +0100
 pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can.git
-nonce 1796135931-c46de169a4d40ec73dd559db0b03cb51b9e04d4e
+nonce 1796135944-9dd902c495efc7d331e974e2ca2072ac85d44fb0
 
-aa40afa831ebfe45e40a23721711059f2ac584d4 c712df600d056cc35ef7621e43c8e12513bae886 refs/heads/main
-aa40afa831ebfe45e40a23721711059f2ac584d4 c712df600d056cc35ef7621e43c8e12513bae886 refs/heads/master
+48bcad36a131fa67a29a5ac430aceedf2d6f3d0f 4840da2019ad262ce30a050f7679cfbc48d5039d refs/heads/testing
 -----BEGIN PGP SIGNATURE-----
 
-iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaw7b/BMcbWtsQHBlbmd1
-dHJvbml4LmRlAAoJEMw6ZPquma3SYPIA/jHkwdbME0IMeXSoJFHPI2W9vO4RpmxM
-VDedKp53TKwmAQD5EMkccXTx+D72LpHiVi12OzPX+/m2fr2Ib19Udr31AA==
-=f3Mx
+iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaw7cCBMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3SQQoBAK+2Arg9CQLW4LYoKNQxtPPyWWbxd/c5
+xI//OuWREJx1AQDMlk7xw9ttZCsoPnMO/MODWiyBMhGFYCfMJ/1FjocrCA==
+=w31b
 -----END PGP SIGNATURE-----
 
---===============8887834590062064855==
+--===============1070995314037950136==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-aa40afa831eb-c712df600d05.txt
+Content-Disposition: attachment; filename=revlist-48bcad36a131-4840da2019ad.txt
 
+3b6942b132033cbc3f6566f698709d9038daf7b2 xfs: test for reflink after the dio write checks
+7b2438af4d91dcb8fe3de99e55beb06f3c168309 xfs: refuse writes to files racing with realtime inode flag changes
+bdc3ee45df55d8aa478d8a5d6a7e9b1186f511ba xfs: test for always COW after the dio write checks
+f01f70e00770c6d21b468f80b488e6407a6947dc xfs: refuse fallocate racing with realtime flag changes
+230565493938cc0284116ff3795eb5343781eb97 xfs: take the MMAPLOCK in xfs_fileattr_set()
+03cbbd80a3e7070e8ab63996a94a7815722c2578 xfs: restart faults racing with realtime flag changes
+44e555acd77a839110f3b1e02a75f9165baaaeec xfs: don't enable DAX on zoned inodes
+855abf2cf8cd69a248362ca4b518de9387dd6bf5 xfs: test for realtime and reflink under the pNFS locks
+3e68810e7c109ae4cc23541f36a1a9fc8ed65700 Merge tag 'v7.4-rc3' of git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux into gpio/for-current
+b4d01c788bfa50dc65ffb5fbc9db4135004c0e01 drm/tilcdc: Fix suspend/resume drvdata
 8794e2454799701bfe658de5bf16936275d68468 ALSA: compress: Set metadata_set only after successful callback
 e7732ec135b501e87ab060d992b3b5f2ec4396c9 RDMA/mlx5: Skip vport context query on FW without ib_virt support
 b3e67ee8398f6071525068a194df7feb2cd9d3aa ALSA: hda/realtek: Add mute LED support for HP Pavillion Aero 13-be1xxx
@@ -1062,19 +1067,9 @@ c4c0e59c6b75b620af0bbfd09417c4b314cf658f net: skbuff: limit folio refcount when 
 7cdb6670b716c39b1fdb7e033d2f0f2b5d602ba2 net: skbuff: limit folio refcount when splicing pages into skbs
 ee511454c59ba3d8a5a8e4118dcc659204db81ba net: skbuff: limit folio refcount when splicing from sockets
 656683f2e292a8ab28b1863a9a8aa0f9417b58a5 Merge branch 'net-skbuff-limit-pagecache-folio-refcount'
-90fecf4749729166fc823ffe101d27e595cb5fde tcp: drain the queues of a listen() that fails
-767e6df884410553d22b576302e9b79487978645 mptcp: drain the queues of a listen() that fails
-0eee4a53c8b27955b640bc424187ae13922e92aa mptcp: clear inet_opt in the child of an IPv6 listener
-308bf0d44e1d9e3d28c668f30f81f985c30612ee mptcp: fix use-after-free of the subflow context on the delegated list
-7f1c51dce304a19ea03580f4ddcb5c2b3c0229bc mptcp: leave an orphan's DATA_FIN to the worker
-78289c2e39ef95cccdf24873f92258830a4c95de mptcp: don't leak an orphan when the PM closes its last subflow
-fc9aa6e5c0fa57edd281f9e892e300d5c25c5b28 net: add __sk_net_refcnt_upgrade() with a GFP mask
-724ee40d2dda521f5d558e8905d2a5d503042602 mptcp: pm: don't let listeners pin their netns
-ff3a60db8ee81cae9e4282b54c0ab979f5624153 mptcp: initialize drop_req in subflow_init_req()
-84050f6a68923399b51c67bfb2275f6740fd3ddf tcp: do not pass a BPF reqsk to an MPTCP listener
-d73525e6950b982fb67c74a1a64163529305a003 Merge branch 'mptcp-misc-fixes-for-v7-4-rc5'
-98a283a1f3d66342eea6d766a836eaf23694e0a0 xen-netfront: unregister the XDP rxq before destroying its page_pool
-7903980261cb4e87fdbb8b523a06d98fc0571783 net/mlx5: HWS, fix action STE double free on rule update
-c712df600d056cc35ef7621e43c8e12513bae886 net: hinic: Don't fail probe when firmware lacks rx-vlan-filter
+32ef7b4de77b3462b1d784efecd2fcfd79ac9884 can: j1939: avoid address-claim timer deadlock
+0495e9b28d47d73bc8db82f646eb1b4c4ce1f890 can: j1939: do not pass a NULL skb to the socket layer
+f8308e0e371505b0fee91e114aa4b6d2cf3481c6 can: j1939: return 0 instead of user value in j1939_sk_setsockopt_flag()
+4840da2019ad262ce30a050f7679cfbc48d5039d Merge patch series "can: j1939: fixes for net"
 
---===============8887834590062064855==--
+--===============1070995314037950136==--
