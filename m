@@ -1,22 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vbabka/linux
-Date: Tue, 01 Dec 2026 15:42:22 -0000
-Message-Id: <179613974275.1761830.3335570334690415247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/sched_ext
+Date: Tue, 01 Dec 2026 15:45:15 -0000
+Message-Id: <179613991511.1764893.1458985656531649174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vbabka/linux
-user: vbabka
+repo: pub/scm/linux/kernel/git/tj/sched_ext
+user: tj
 changes:
-  - ref: refs/heads/b4/slab-ai-fixes
-    old: 4196eb11f63d56ad00c84692113890c6bf144975
-    new: 49b016abfb5bf2d2e7c3e944e2350306ad54ab9c
+  - ref: refs/heads/for-7.5
+    old: 8242489fcf892896c910b912563eaed38deb22b2
+    new: 18a5b2b1cd4492ee2d96f0fa0a137c947cd356f1
     log: |
-         d3e98f60336287d7fde42447f256262027ce6882 mm/slab: drop __GFP_NOFAIL when refilling sheaves
-         daa31e293aadbf473d3ae7e387a752a170b021a2 mm/slab: handle __GFP_NOFAIL better with prefilled sheaves
-         c1f095b8a1371514e7f875143f56f54feb4dec4c mm/slab: keep caches that drop debug flags unmergeable
-         49b016abfb5bf2d2e7c3e944e2350306ad54ab9c mm/slab: clear stale layout values in calculate_sizes()
+         18a5b2b1cd4492ee2d96f0fa0a137c947cd356f1 sched_ext/idle: Skip nodes without CPUs
+         
+  - ref: refs/heads/for-next
+    old: 7c9543b954aa8a8cfeff8196985a98b66b3914d7
+    new: 05fb9c3599fafa37ff5d02519afec32d45c4a295
+    log: |
+         18a5b2b1cd4492ee2d96f0fa0a137c947cd356f1 sched_ext/idle: Skip nodes without CPUs
+         05fb9c3599fafa37ff5d02519afec32d45c4a295 Merge branch 'for-7.5' into for-next
          
