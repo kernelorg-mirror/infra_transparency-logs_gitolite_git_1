@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0674167031576662185=="
+Content-Type: multipart/mixed; boundary="===============7290992259488191418=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 00:28:50 -0000
-Message-Id: <179608493044.893370.9590603664314532086@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 00:28:53 -0000
+Message-Id: <179608493385.893516.17953987407626908408@gitolite.kernel.org>
 
---===============0674167031576662185==
+--===============7290992259488191418==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: e028c595bcb6994e01336857ac33f956ecafaf76
-    new: 5d0b5b74d7119b1c6211a45efee35980af4e938d
-    log: revlist-e028c595bcb6-5d0b5b74d711.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 6ea2071967a2b6ff1b2a1e289d3cb85525250213
+    new: 4b28e803cec33dd8ca2f1a78714563fe279f6250
+    log: revlist-6ea2071967a2-4b28e803cec3.txt
 
---===============0674167031576662185==
+--===============7290992259488191418==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e028c595bcb6-5d0b5b74d711.txt
+Content-Disposition: attachment; filename=revlist-6ea2071967a2-4b28e803cec3.txt
 
 929e9ac0562b7e1e8d393a935d49c31289a54338 nfsd: unlock the locked parent after crossing a mount in CREATE
 18ac68864db81cea3872943e8ff47da1556538cb SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
@@ -190,5 +190,12 @@ b23d3821251ee91121599f0588ab4caecf918d74 NFSD: Do not regrow a slot in the SEQUE
 a6b66bb76e26b6391207e524d16e5fb75f8cc3f4 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 fb7c32333b6fbfb311300100757100c559a3b113 NFSD: Check export security on the COPY and CLONE source
 5d0b5b74d7119b1c6211a45efee35980af4e938d NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
+d5cae542deb565330ef4b14f57621f8c04d6ae51 mm: move clearing the dropbehind flag of a found folio into a helper
+5878760be63f94a96d7069ab7ca6ea1e50c19123 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+80276b99d7a993b2f12d3178373d5b2c1dd8d998 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+a72e8aab3f648160b47b5d79b02a9bfc188968f1 mm: add folio_mark_dropbehind() to mark a folio dropbehind and account it
+a4d8737af63aeaf2b09079aa58273fb7d2f4820e mm, iomap: keep a partially covered page until a DONTCACHE write completes it
+96c666eaddabfdb67111aa2a168ec1be40a6d7e3 mm, iomap: let a DONTCACHE writer complete its shared pages itself
+4b28e803cec33dd8ca2f1a78714563fe279f6250 NFSD: drop a shared boundary page only once both WRITEs have written it
 
---===============0674167031576662185==--
+--===============7290992259488191418==--
