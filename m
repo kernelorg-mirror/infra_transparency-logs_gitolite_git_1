@@ -1,41 +1,58 @@
-Content-Type: multipart/mixed; boundary="===============8107842470789931088=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ojeda/linux
-Date: Tue, 01 Dec 2026 11:31:10 -0000
-Message-Id: <179612467080.1533315.1557681494576581151@gitolite.kernel.org>
-
---===============8107842470789931088==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/liveupdate/linux
+Date: Tue, 01 Dec 2026 11:33:53 -0000
+Message-Id: <179612483382.1534263.10384021291897106108@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ojeda/linux
-user: ojeda
+repo: pub/scm/linux/kernel/git/liveupdate/linux
+user: rppt
 changes:
-  - ref: refs/heads/rust-next
-    old: fe6ff8d5d675c01793b9f051d16055dd4aa75244
-    new: 82d8023ec40420ed61d7a96a173ef862741f1753
-    log: revlist-fe6ff8d5d675-82d8023ec404.txt
-
---===============8107842470789931088==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fe6ff8d5d675-82d8023ec404.txt
-
-1f8236da8de581bf21a63784aac2a04e01051f7f rust: str: add an example for Formatter::new
-43f2b8800999754ec8a7872973f3f6798e20aaa1 rust: macros: drop underscores from `#[optional]` methods
-9d17efc469aa01a7a399c178860458109735e026 kbuild: rust: drop the obsolete libclang stack-init probe
-e0a154ff8032167389175a15075102bcfd7a2787 rust: kbuild: generate a symbol version for rust_build_error
-65af93bc13f82a31a0b12383da9663a335a89f15 rust: math: add div64_u64() and div64_u64_round_up()
-94ea5be98f13713831326080d06964c4d66be7bd pwm: th1520: Fix 32-bit build with COMPILE_TEST
-28897062f3fcab7bfbd8659f80f2be3fb6cbd176 kbuild: rust: Pass $(modkern_cflags) when compiling inline-helper bitcode
-844093a37e9d21b5fcec3990dff70f7279d03e2f compiler_types: drop the Rust bindgen workaround for BTF_TYPE_TAG()
-b34220a599aabe09415eb5c17a9f9cda71fae235 rust: bitfield: add conversions to Bounded of matching width
-58d5490db473f19f3145dc59e3ea1096ce375e96 rust: workqueue: take a Delta<Jiffy> for the enqueue delay
-82d8023ec40420ed61d7a96a173ef862741f1753 MAINTAINERS: add rust-for-linux list to binder
-
---===============8107842470789931088==--
+  - ref: refs/heads/kexec-7.5
+    old: 1d33d7e3c7866646436cb493311b5ddfd6477121
+    new: 168b27299270eb5d1666712ffb35a6dbb105dbbe
+    log: |
+         a25fb4f7aa1c68baa42a78c93459bc9b618f60c9 MAINTAINERS: Add missing files to KDUMP subsystem
+         168b27299270eb5d1666712ffb35a6dbb105dbbe kexec: use phys_addr_t in generic crash_free_reserved_phys_range()
+         
+  - ref: refs/heads/kexec-next
+    old: cf44f92ac3a146bec4636303301c63f2b091e703
+    new: 294debb81e0c4da5c4ea1ceb9e18316323b9d17a
+    log: |
+         a25fb4f7aa1c68baa42a78c93459bc9b618f60c9 MAINTAINERS: Add missing files to KDUMP subsystem
+         168b27299270eb5d1666712ffb35a6dbb105dbbe kexec: use phys_addr_t in generic crash_free_reserved_phys_range()
+         e9c9ddb84ea999b74e908fc261214aa4c85aff66 Merge branch 'kexec-fixes' into kexec-next
+         294debb81e0c4da5c4ea1ceb9e18316323b9d17a Merge branch 'kexec-7.5' into kexec-next
+         
+  - ref: refs/heads/liveupdate-7.5
+    old: 0be0171910ee51ed16e57dab3f9d4de7be80ecd3
+    new: 13bc8f5913b1359f251c0a207aa59411e26a9453
+    log: |
+         082f9457f596d72badd1d9e59de9a32895216682 MAINTAINERS: Add missing files to KEXEC and KHO subsystems
+         57350246324a9e98e3e0312798a86e600e865797 kho: build KHO objects into a single kho.o
+         19640f652acd3194d2f63bb57c3e70944d4469fb kho: use acronym for KHO .c files
+         a3f348253628d5cfecafe3eddfad166cc656faed kho: move kho_{block,radix_tree}.h into include/linux/kho/
+         9e491f5d84e8040eb3c50c330d75ae16059a0f55 kho: use unsigned long for kho_preserve_pages() and co when KHO=n
+         c7385a6d96ee01f611d23ed869e8e85edaa5bfcf kho: fix kernel-doc return for kho_alloc_preserve()
+         d5c7c18635fcc7e41e72f9090d787bb1be2687b4 kho: count bootmem in zoneinfo's cma after a KHO kexec
+         13bc8f5913b1359f251c0a207aa59411e26a9453 kho: count bootmem in CmaTotal
+         
+  - ref: refs/heads/next
+    old: 175f2dcb87f9363656ec6a4246d6acd9f936a57f
+    new: ec459d99ed222228b3d601818fd1e24822a450d6
+    log: |
+         082f9457f596d72badd1d9e59de9a32895216682 MAINTAINERS: Add missing files to KEXEC and KHO subsystems
+         57350246324a9e98e3e0312798a86e600e865797 kho: build KHO objects into a single kho.o
+         19640f652acd3194d2f63bb57c3e70944d4469fb kho: use acronym for KHO .c files
+         a3f348253628d5cfecafe3eddfad166cc656faed kho: move kho_{block,radix_tree}.h into include/linux/kho/
+         9e491f5d84e8040eb3c50c330d75ae16059a0f55 kho: use unsigned long for kho_preserve_pages() and co when KHO=n
+         c7385a6d96ee01f611d23ed869e8e85edaa5bfcf kho: fix kernel-doc return for kho_alloc_preserve()
+         d5c7c18635fcc7e41e72f9090d787bb1be2687b4 kho: count bootmem in zoneinfo's cma after a KHO kexec
+         13bc8f5913b1359f251c0a207aa59411e26a9453 kho: count bootmem in CmaTotal
+         e4321db66e5e725a7e4e5b088a7c67343b290044 Merge branch 'fixes' into next
+         747f5ea3f8e26aad64bb6e8d20b0467d3404fdee Merge branch 'liveupdate-7.5' into next
+         ec459d99ed222228b3d601818fd1e24822a450d6 Merge branch 'luo-internal-api' into next
+         
