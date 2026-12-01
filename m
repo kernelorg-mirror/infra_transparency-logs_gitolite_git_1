@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7503583001304053140=="
+Content-Type: multipart/mixed; boundary="===============1553056501697255322=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/frank.li/linux
-Date: Tue, 01 Dec 2026 22:04:42 -0000
-Message-Id: <179616268245.2083884.6957819987279669236@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 22:04:46 -0000
+Message-Id: <179616268652.2084233.15245704356782576735@gitolite.kernel.org>
 
---===============7503583001304053140==
+--===============1553056501697255322==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/frank.li/linux
 user: frank.li
 changes:
-  - ref: refs/heads/for-next
-    old: 392d1e37e8d2fdf60455670352846d78dc92bc4b
-    new: ef563c662ac227bbaa9c511ca5a608fd67c2323b
-    log: revlist-392d1e37e8d2-ef563c662ac2.txt
+  - ref: refs/heads/imx/dt64
+    old: 4fd36177c1281252290436f27a034d4473aa2744
+    new: 3492dafd09c444461205628602ceed56cb2b6018
+    log: revlist-4fd36177c128-3492dafd09c4.txt
 
---===============7503583001304053140==
+--===============1553056501697255322==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-392d1e37e8d2-ef563c662ac2.txt
+Content-Disposition: attachment; filename=revlist-4fd36177c128-3492dafd09c4.txt
 
 996410351659da0d2ca7e9e5ce3b4c51a46917cb dt-bindings: vendor-prefixes: Add ADLINK
 f1d9d09fee4652dad41d3e3a81923713c54fd1de dt-bindings: arm: fsl: Add ADLINK LEC-iMX95
@@ -41,6 +41,5 @@ e5548abba85c15d4bba4e692af80103055c27896 arm64: dts: ls1043a: describe the DCFG_
 06ee26e4ad9395600f64293b5079a4c7c53d88b6 dt-bindings: arm: fsl: add i.MX937 FRDM board
 69d1f962d7393c09de88f2d2aefe6335b23274bc arm64: dts: imx952-frdm: model CAN/GPIO selector as gpio-mux
 3492dafd09c444461205628602ceed56cb2b6018 arm64: dts: freescale: add i.MX937 FRDM board support
-ef563c662ac227bbaa9c511ca5a608fd67c2323b Merge branch 'imx/dt64' into for-next
 
---===============7503583001304053140==--
+--===============1553056501697255322==--
