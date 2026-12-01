@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1147210256606120561=="
+Content-Type: multipart/mixed; boundary="===============8728087185922224467=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:01:11 -0000
-Message-Id: <179608687149.926451.11603488857280396741@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:01:14 -0000
+Message-Id: <179608687447.926668.64768871850201071@gitolite.kernel.org>
 
---===============1147210256606120561==
+--===============8728087185922224467==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
-    old: 2c5bb09133331d1ccc450ea6887efb5911edfd1d
-    new: 8dae06f916e5452948d3e07bb5d35afb43662b49
-    log: revlist-2c5bb0913333-8dae06f916e5.txt
+  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
+    old: 02974f2898127317d46e1e76ff16aa221a183835
+    new: b0eddb9b1e849a0513599a8d324cb71f369240b5
+    log: revlist-02974f289812-b0eddb9b1e84.txt
 
---===============1147210256606120561==
+--===============8728087185922224467==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2c5bb0913333-8dae06f916e5.txt
+Content-Disposition: attachment; filename=revlist-02974f289812-b0eddb9b1e84.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 de3c94febf637146e8be9f8f9193104e14b872b3 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
@@ -405,6 +405,10 @@ d77a5c16daae28fc65e130d5dc4a6e0cc2b785e6 nfsd: fix XDR tail bounds after spliced
 5024b845ec638d912f1d71cb199959483f634837 NFSD: Do not regrow a slot in the SEQUENCE that retired it
 f0f42873335e6f95da0ca0ac9bb9bbad4f2f1097 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 bb3e209f2c2e91b423d673fc53fbda7069fad5cf NFSD: Check export security on the COPY and CLONE source
-8dae06f916e5452948d3e07bb5d35afb43662b49 SUNRPC: Bound a backchannel reply by its buffer length
+1d8172330b59828a3512d1c8f21629cccaae66b7 ksmbd: fix named stream write and EOF handling
+cbd0199417e64e266c2165b9c14839f24d4e6ea8 ksmbd: use the existing xattr name for a named stream
+233c745df4e1e79aa97c078a69b78e1254eace2f ksmbd: look up stream size by exact xattr name
+0565755f0a28c7985e0f9fe5652ef5cb1060ec12 ksmbd: return complete and aligned stream information
+b0eddb9b1e849a0513599a8d324cb71f369240b5 mm/shmem: honour F_SEAL_EXEC when an ACL is set
 
---===============1147210256606120561==--
+--===============8728087185922224467==--
