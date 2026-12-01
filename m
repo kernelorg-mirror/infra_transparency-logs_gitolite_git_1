@@ -1,21 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 01 Dec 2026 19:23:09 -0000
-Message-Id: <179615298940.1961622.3165129761043218180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/oupton/linux
+Date: Tue, 01 Dec 2026 19:24:00 -0000
+Message-Id: <179615304070.1961954.2147969362027936070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/oupton/linux
+user: oupton
 changes:
-  - ref: refs/heads/wip/leon-for-next
-    old: 7255edf93670144c51c104b5bf6675a540de22cb
-    new: bd3cf336bedb1f3d31abfcb49c4e40034672a3ee
+  - ref: refs/heads/kvm-arm64/pmuv3-asahi-fixes
+    old: c1d3b27e9afb842e7bf8555c098b751e6a433012
+    new: c076ba1c451cbe1205426bdc8f7d052913549841
     log: |
-         fd94c97b8495c73836d4e1ea6dacc09ca01bf722 RDMA/uverbs: Permit dma-buf export to work with pinned importers
-         a460c35a999e004539bdd0b00370e77254e3a39e RDMA/mlx5: Move dma-buf MR init out of ODP-only compilation
-         bd3cf336bedb1f3d31abfcb49c4e40034672a3ee RDMA/mlx5: Try pinned revocable dmabuf import by default
+         f836e6b61f989242fd260814c47ba7860ad09924 KVM: arm64: Track IRQ and FIQ exceptions separately
+         33ca15b12a1bb8ebc78b349c930b88e59ef71b0e perf kvm stat: Add new 'ARM_EXCEPTION_FIQ' exception type
+         8eb8c76862699e2ddf29edcc6e8bdc8f783cdd36 KVM: arm64: Let the irqchip provide a fixup for FIQs taken to EL2
+         c076ba1c451cbe1205426bdc8f7d052913549841 irqchip/apple-aic: Work around FIQ storms upon vPMU counter overflow
          
