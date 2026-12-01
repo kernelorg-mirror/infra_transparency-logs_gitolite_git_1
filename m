@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5625029678406369659=="
+Content-Type: multipart/mixed; boundary="===============1147210256606120561=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 01:01:08 -0000
-Message-Id: <179608686829.926063.6487681137166523971@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 01:01:11 -0000
+Message-Id: <179608687149.926451.11603488857280396741@gitolite.kernel.org>
 
---===============5625029678406369659==
+--===============1147210256606120561==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-next
-    old: fb7c32333b6fbfb311300100757100c559a3b113
-    new: bb3e209f2c2e91b423d673fc53fbda7069fad5cf
-    log: revlist-fb7c32333b6f-bb3e209f2c2e.txt
+  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
+    old: 2c5bb09133331d1ccc450ea6887efb5911edfd1d
+    new: 8dae06f916e5452948d3e07bb5d35afb43662b49
+    log: revlist-2c5bb0913333-8dae06f916e5.txt
 
---===============5625029678406369659==
+--===============1147210256606120561==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fb7c32333b6f-bb3e209f2c2e.txt
+Content-Disposition: attachment; filename=revlist-2c5bb0913333-8dae06f916e5.txt
 
 f728fa4e957a8a7e7eb8cb39ac280abee4f95e6d Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
 de3c94febf637146e8be9f8f9193104e14b872b3 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
@@ -405,5 +405,6 @@ d77a5c16daae28fc65e130d5dc4a6e0cc2b785e6 nfsd: fix XDR tail bounds after spliced
 5024b845ec638d912f1d71cb199959483f634837 NFSD: Do not regrow a slot in the SEQUENCE that retired it
 f0f42873335e6f95da0ca0ac9bb9bbad4f2f1097 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 bb3e209f2c2e91b423d673fc53fbda7069fad5cf NFSD: Check export security on the COPY and CLONE source
+8dae06f916e5452948d3e07bb5d35afb43662b49 SUNRPC: Bound a backchannel reply by its buffer length
 
---===============5625029678406369659==--
+--===============1147210256606120561==--
