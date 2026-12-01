@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6132808329649579714=="
+Content-Type: multipart/mixed; boundary="===============0493365640644968476=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:13:33 -0000
-Message-Id: <179609121398.987056.17060915715898979672@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:13:37 -0000
+Message-Id: <179609121705.987262.17682792484363475770@gitolite.kernel.org>
 
---===============6132808329649579714==
+--===============0493365640644968476==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: f49804fcf59e7f3e9fd956a0ba2f2d93b51fa1e1
-    new: 5e607f0cf2be6c6cb142f5af17118dc3f614736d
-    log: revlist-f49804fcf59e-5e607f0cf2be.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: 39b425b6f5f5affb237a1488f3978eb15cedfe45
+    new: b7a6623fed75f3037e500a2daba837c700646788
+    log: revlist-39b425b6f5f5-b7a6623fed75.txt
 
---===============6132808329649579714==
+--===============0493365640644968476==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f49804fcf59e-5e607f0cf2be.txt
+Content-Disposition: attachment; filename=revlist-39b425b6f5f5-b7a6623fed75.txt
 
-d9b04191fcf99aaca1fa1cb10779add09dab7c83 NFSD: Map NFS_ACLv3 entry IDs through the request's user namespace
-a710e6574ad9ad8ae67c9d42a03adfa38e6886ea NFSD: Don't dereference cp_clp in async COPY tracepoints
-b08f176305357a00bdcebd7c9ed8b8ade1e0a573 NFSD: Add per-export read/write I/O mode settings
-567388931f48842d3c1cb0baee5856d059a3fddf NFSD: Apply per-export I/O modes to READ and WRITE
-12829c91995d09831a6d60c93360e6568b145eda NFSD: Document per-export read_io= and write_io= options
-3e212613fe05876b73675b30d98bc58a9fc5b8d3 NFSD: Keep per-export statistics across export cache updates
-2de1883579a62dfb843bc652171eaeb67043497f NFSD: Count the storage reads of each export's READs
 b12be14b30cb491cad94687ef9c78a26c02ada65 NFSD: Document how to choose an IO mode
 726ebc00db6516ac8f2796de66411a30da6ac359 nfsd: pin the module while a server exists
 d77a5c16daae28fc65e130d5dc4a6e0cc2b785e6 nfsd: fix XDR tail bounds after spliced READ
@@ -1050,5 +1043,12 @@ f1d0ca850c97e9f33fec6813a8d82eb4e69c74be NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 f67a60336f508e64c5621194f960d726f65165fb NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 940af4810d06b17bcd9497ab272276aea205cde3 AGENTS.md: the series regrouped and on v7.3-11
 5e607f0cf2be6c6cb142f5af17118dc3f614736d NFS/localio: cache the segment boundary for NOWAIT direct I/O
+e3d8fdaba69742310753b0f18e594dcf845bb104 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+b6de650b3cd7bc2e6bfd6ec0eeb54b956147b1d7 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+bff3e017ab93fb8829bb2ab7581f481feb78a3dc NFS: allow nconnect up to 128
+8c438c955b02aeff42ecbeddad7f499e10cd8f8a SUNRPC: hand a sent task from sending to pending without a requeue
+699af97ecab9afce82f9e7484775b377413c25b3 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+71332e4ac66e0ee37aea50cd13226aa019a4d154 SUNRPC: make rpciod a per-CPU workqueue
+b7a6623fed75f3037e500a2daba837c700646788 nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============6132808329649579714==--
+--===============0493365640644968476==--
