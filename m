@@ -1,41 +1,107 @@
-Content-Type: multipart/mixed; boundary="===============7738312654165093688=="
+Content-Type: multipart/mixed; boundary="===============1229280149345488323=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 01 Dec 2026 09:18:01 -0000
-Message-Id: <179611668142.1428423.5482109218449081773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Tue, 01 Dec 2026 09:32:21 -0000
+Message-Id: <179611754197.1438706.17536543460743476022@gitolite.kernel.org>
 
---===============7738312654165093688==
+--===============1229280149345488323==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: geert
 changes:
-  - ref: refs/heads/main
-    old: 656683f2e292a8ab28b1863a9a8aa0f9417b58a5
-    new: d73525e6950b982fb67c74a1a64163529305a003
-    log: revlist-656683f2e292-d73525e6950b.txt
+  - ref: refs/heads/master
+    old: 12eac56dc248647fa9ef220af55856e01073075e
+    new: 95abf8293d6f18409f852847a7b5a164cc97ef5b
+    log: revlist-12eac56dc248-95abf8293d6f.txt
+  - ref: refs/heads/next
+    old: ead9f988c617c152ebfbfa1512cda7440329465a
+    new: e6eed936fd267fc165cda0194c1eab55d1f20bc1
+    log: revlist-ead9f988c617-e6eed936fd26.txt
+  - ref: refs/heads/renesas-dts-for-v7.5
+    old: 0751f6ef07c6dcb65bb49a932bf015fbb8b53572
+    new: a171874fc6bdc941dcdc16d539e7fbbbd3209461
+    log: revlist-0751f6ef07c6-a171874fc6bd.txt
+  - ref: refs/heads/topic/renesas-defconfig
+    old: 146be35f52c79eb1cba79a3d23e9f646521d4b8c
+    new: 98ecff9d072209cf67b27b4271f64c4c4d6271f1
+    log: |
+         98ecff9d072209cf67b27b4271f64c4c4d6271f1 arm64: renesas: defconfig: Enable MICROSEMI PHY config
+         
+  - ref: refs/tags/renesas-devel-2026-12-01-v7.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 2939f561f1e1592e827689e237a0df414ebfb76c
+  - ref: refs/tags/renesas-next-2026-12-01-v7.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: e76481d9999e3a0545e72f216b8ca4b10da9e4c6
 
---===============7738312654165093688==
+--===============1229280149345488323==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-656683f2e292-d73525e6950b.txt
+Content-Disposition: attachment; filename=revlist-12eac56dc248-95abf8293d6f.txt
 
-90fecf4749729166fc823ffe101d27e595cb5fde tcp: drain the queues of a listen() that fails
-767e6df884410553d22b576302e9b79487978645 mptcp: drain the queues of a listen() that fails
-0eee4a53c8b27955b640bc424187ae13922e92aa mptcp: clear inet_opt in the child of an IPv6 listener
-308bf0d44e1d9e3d28c668f30f81f985c30612ee mptcp: fix use-after-free of the subflow context on the delegated list
-7f1c51dce304a19ea03580f4ddcb5c2b3c0229bc mptcp: leave an orphan's DATA_FIN to the worker
-78289c2e39ef95cccdf24873f92258830a4c95de mptcp: don't leak an orphan when the PM closes its last subflow
-fc9aa6e5c0fa57edd281f9e892e300d5c25c5b28 net: add __sk_net_refcnt_upgrade() with a GFP mask
-724ee40d2dda521f5d558e8905d2a5d503042602 mptcp: pm: don't let listeners pin their netns
-ff3a60db8ee81cae9e4282b54c0ab979f5624153 mptcp: initialize drop_req in subflow_init_req()
-84050f6a68923399b51c67bfb2275f6740fd3ddf tcp: do not pass a BPF reqsk to an MPTCP listener
-d73525e6950b982fb67c74a1a64163529305a003 Merge branch 'mptcp-misc-fixes-for-v7-4-rc5'
+98ecff9d072209cf67b27b4271f64c4c4d6271f1 arm64: renesas: defconfig: Enable MICROSEMI PHY config
+9985f7af0531648f26a352bbc26e1087e41565cb arm64: dts: renesas: r9a09g057: Add IVC and ISP nodes
+a713aa798b24860b6587cdd6ecbedd22518b7237 arm64: dts: renesas: r9a09g057h44-rzv2h-evk: Add ISP and IVC nodes
+50d677033a438167e143fdd0c60bc0b90610da7f arm64: dts: renesas: r9a09g057h48-kakip: Enable ISP and IVC nodes
+712ad5841eb835948f54e27b0c4be5227a6c2870 arm64: dts: renesas: r9a08g046: Enable TSU
+710c657e6db1de04cbb295bf84e79df48d923a00 arm64: dts: renesas: r9a08g046: Add USB2.0 host/phy device nodes
+fcafcb1deb3ba61d4c2a6a7a445a87dfe697e911 arm64: dts: renesas: r9a08g046: Add USB2.0 function device nodes
+a0672fe906ab4de4edaeb9c91241d039c299c8a0 arm64: dts: renesas: r9a08g046l48-smarc: Enable USB2.0 support
+0b49a4fc2a43833de6216b8fab363dacafdee29c arm64: dts: renesas: r9a09g047: Drop GBETH filter properties
+799580df9e0b4c250f63a338a0ee17cb3e334567 arm64: dts: renesas: r9a08g046: Drop GBETH filter properties
+2a90cb7c16ecf69ffa171ec24eed1f8c4e8eabe7 arm64: dts: renesas: r9a09g056: Drop GBETH filter properties
+119ea32138370d99d9a17beaa22aadd6accd0814 arm64: dts: renesas: r9a09g057: Drop GBETH filter properties
+cd898ebcfadf07c019414d104bf52f237bc87158 arm64: dts: renesas: r9a09g077: Drop GBETH filter properties
+a171874fc6bdc941dcdc16d539e7fbbbd3209461 arm64: dts: renesas: r9a09g087: Drop GBETH filter properties
+e6eed936fd267fc165cda0194c1eab55d1f20bc1 Merge branch 'renesas-dts-for-v7.5' into renesas-next
+95abf8293d6f18409f852847a7b5a164cc97ef5b Merge branches 'renesas-next' and 'topic/renesas-defconfig' into renesas-devel
 
---===============7738312654165093688==--
+--===============1229280149345488323==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-ead9f988c617-e6eed936fd26.txt
+
+9985f7af0531648f26a352bbc26e1087e41565cb arm64: dts: renesas: r9a09g057: Add IVC and ISP nodes
+a713aa798b24860b6587cdd6ecbedd22518b7237 arm64: dts: renesas: r9a09g057h44-rzv2h-evk: Add ISP and IVC nodes
+50d677033a438167e143fdd0c60bc0b90610da7f arm64: dts: renesas: r9a09g057h48-kakip: Enable ISP and IVC nodes
+712ad5841eb835948f54e27b0c4be5227a6c2870 arm64: dts: renesas: r9a08g046: Enable TSU
+710c657e6db1de04cbb295bf84e79df48d923a00 arm64: dts: renesas: r9a08g046: Add USB2.0 host/phy device nodes
+fcafcb1deb3ba61d4c2a6a7a445a87dfe697e911 arm64: dts: renesas: r9a08g046: Add USB2.0 function device nodes
+a0672fe906ab4de4edaeb9c91241d039c299c8a0 arm64: dts: renesas: r9a08g046l48-smarc: Enable USB2.0 support
+0b49a4fc2a43833de6216b8fab363dacafdee29c arm64: dts: renesas: r9a09g047: Drop GBETH filter properties
+799580df9e0b4c250f63a338a0ee17cb3e334567 arm64: dts: renesas: r9a08g046: Drop GBETH filter properties
+2a90cb7c16ecf69ffa171ec24eed1f8c4e8eabe7 arm64: dts: renesas: r9a09g056: Drop GBETH filter properties
+119ea32138370d99d9a17beaa22aadd6accd0814 arm64: dts: renesas: r9a09g057: Drop GBETH filter properties
+cd898ebcfadf07c019414d104bf52f237bc87158 arm64: dts: renesas: r9a09g077: Drop GBETH filter properties
+a171874fc6bdc941dcdc16d539e7fbbbd3209461 arm64: dts: renesas: r9a09g087: Drop GBETH filter properties
+e6eed936fd267fc165cda0194c1eab55d1f20bc1 Merge branch 'renesas-dts-for-v7.5' into renesas-next
+
+--===============1229280149345488323==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-0751f6ef07c6-a171874fc6bd.txt
+
+9985f7af0531648f26a352bbc26e1087e41565cb arm64: dts: renesas: r9a09g057: Add IVC and ISP nodes
+a713aa798b24860b6587cdd6ecbedd22518b7237 arm64: dts: renesas: r9a09g057h44-rzv2h-evk: Add ISP and IVC nodes
+50d677033a438167e143fdd0c60bc0b90610da7f arm64: dts: renesas: r9a09g057h48-kakip: Enable ISP and IVC nodes
+712ad5841eb835948f54e27b0c4be5227a6c2870 arm64: dts: renesas: r9a08g046: Enable TSU
+710c657e6db1de04cbb295bf84e79df48d923a00 arm64: dts: renesas: r9a08g046: Add USB2.0 host/phy device nodes
+fcafcb1deb3ba61d4c2a6a7a445a87dfe697e911 arm64: dts: renesas: r9a08g046: Add USB2.0 function device nodes
+a0672fe906ab4de4edaeb9c91241d039c299c8a0 arm64: dts: renesas: r9a08g046l48-smarc: Enable USB2.0 support
+0b49a4fc2a43833de6216b8fab363dacafdee29c arm64: dts: renesas: r9a09g047: Drop GBETH filter properties
+799580df9e0b4c250f63a338a0ee17cb3e334567 arm64: dts: renesas: r9a08g046: Drop GBETH filter properties
+2a90cb7c16ecf69ffa171ec24eed1f8c4e8eabe7 arm64: dts: renesas: r9a09g056: Drop GBETH filter properties
+119ea32138370d99d9a17beaa22aadd6accd0814 arm64: dts: renesas: r9a09g057: Drop GBETH filter properties
+cd898ebcfadf07c019414d104bf52f237bc87158 arm64: dts: renesas: r9a09g077: Drop GBETH filter properties
+a171874fc6bdc941dcdc16d539e7fbbbd3209461 arm64: dts: renesas: r9a09g087: Drop GBETH filter properties
+
+--===============1229280149345488323==--
