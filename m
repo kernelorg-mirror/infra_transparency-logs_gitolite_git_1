@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Mon, 30 Nov 2026 23:48:27 -0000
-Message-Id: <179608250786.864205.6072906271327362971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 01 Dec 2026 00:19:18 -0000
+Message-Id: <179608435886.885080.11232117205890944903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulmck
 changes:
-  - ref: refs/heads/pending
-    old: eb7f2f7da2daf6801ea309b0ed879011802ad914
-    new: 1e4dbc707c4f0f727509f1428bae31b5a370dd7d
-    log: |
-         1e4dbc707c4f0f727509f1428bae31b5a370dd7d wifi: ath12k: add hash table for peer lookup in struct ath12k_dp_hw
-         
+  - ref: refs/tags/v7.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a4d7daea71be591034445c17d4d81132a1785a12
+  - ref: refs/tags/v7.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: c8cbaa094f4f7cc4e4d5a1e3ea7be5dfb362dcbb
