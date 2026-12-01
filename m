@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1964832294940412601=="
+Content-Type: multipart/mixed; boundary="===============8506621619115351733=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Tue, 01 Dec 2026 05:00:20 -0000
-Message-Id: <179610122015.1118976.3507810369886992519@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 05:00:53 -0000
+Message-Id: <179610125357.1119261.9715223600797765374@gitolite.kernel.org>
 
---===============1964832294940412601==
+--===============8506621619115351733==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,41 +16,41 @@ repo: pub/scm/linux/kernel/git/pinctrl/samsung
 user: krzk
 git_push_cert_status: Y
 changes:
-  - ref: refs/heads/pinctrl-next
+  - ref: refs/heads/for-next
     old: a47853cef90c0553457e690df693a6cc806a3849
     new: d795f062a8d693600b8bda45ad820ac39ef2b9e9
     log: |
          d795f062a8d693600b8bda45ad820ac39ef2b9e9 pinctrl: samsung: keep bus clock enabled
          
 
---===============1964832294940412601==
+--===============8506621619115351733==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher krzk@kernel.org 1796101218 +0100
+pusher krzk@kernel.org 1796101252 +0100
 pushee kernel.org:/pub/scm/linux/kernel/git/pinctrl/samsung.git
-nonce 1796101217-64e04d21988856b2ccd02b4f8a9ee3ee7a5fed70
+nonce 1796101251-e815a716ec15c85cdd49d3d0af6fd2562815aef1
 
-a47853cef90c0553457e690df693a6cc806a3849 d795f062a8d693600b8bda45ad820ac39ef2b9e9 refs/heads/pinctrl-next
+a47853cef90c0553457e690df693a6cc806a3849 d795f062a8d693600b8bda45ad820ac39ef2b9e9 refs/heads/for-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsOVGIQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD18RXD/9WhX/6u6KHTLZvUm7x2AurHwsw/f3KhCml
-0hsL1WoCQ7xonaWBGpLcyEJlBFA6b9bpYbt7nSuWzDiNate2I8iKDJQ/HWNy8hJ5
-QsgKL9vk9F58cAG7h51KjBx5v82a2P5qYtSxj4A8s9T2Gz7lrMFKlCwCJYzyjhl2
-BtT2W1aFyRSpp9s15sGp8euwSNRP5rDubiaGp6owjNgz8MWzIUUcssbOsGXXAanh
-DHa/JD4fEsOI+/OXegMVYYdw9g8QzR6eL6tLycFfHRwLLBAfaE++5dCiiZ14+NNZ
-csNnbRo62cFXWM8C7sCkEMraVB2+HmsXUST9XTUIZyjcNm0vTY9wyE/V3pcUXBnX
-PXa+WKHHeNFrZjEtmjdWXa4a02DZrQudNNe0yHhpkwmgBDS+3lmTkgmS4ZFuE5Vy
-/vp4cIHwmRka2lkbVpBf4AbuHSQdOMEnDiKNf0yHX2i2qn/kZpFWp6VctTHk950T
-jKeggCEt4nC8KQ4dw1/h55K0U+A95JMXr4PnM1vTqbP1bLuv0qwPjrB/Yo5HEs4N
-ecKJXqISg3ao6tiGzlETvGImovb4VEOLdY2TZz0qQAir4sBXsmUUZ1pRDBgWLgCr
-IrQ64WtI+O1x6We2HtHzJGEsETdUKLXbQGCUyQlfWyENLxHIjUQjISTBoMVt4RRn
-x600EeYR7Q==
-=L5Yz
+iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsOVIQQHGtyemtAa2Vy
+bmVsLm9yZwAKCRDBN2bmhouD1xg+D/92piU839mfSED5v5BjHTq56PCsqv6H/jDK
+jwxIScBJwK3W7dkkPkEwtQ5R6yjTnMAeGlX59YZzekISc4lmgK3BTgiZJ69pFpjw
+/nB7XTKTKV567xZZd63t2kAZd4PSHzwuWlFhtrNkMN8ULjTL9qpTR+SyUFlIBx2/
+nQcaKG3lnoZ4tcBBMW66kp3vH0/hsx83NXFZp/KFZSu5YGaTqndaKWYEBtFG9zyA
+LbTD4r+OBU87MgX4e6u+pk1zKRxNmW+W/nu8rr8xmNurEXtwr1fGNjvqXH6vEkns
+DPpwW3Q2OAMr7S2mdplWhB7TiSeNdsjRH8KfnDXfUaOWQHw7QcuG93A7SLU/n8+N
+jxlDb1x2oEAX9BwDsk4Nmxsq5qnkO1LtapTgMSl7OAMNG1Qtbc9mNla8mU5x1DuJ
+BhPncjUybYmpuJf9hQkgAeATdW533BQSpzU88+2Eb28ygAr2qA+7Svtop41FL9J8
+IVmDrU//4mEylWkDkYFZA3T07kEbdCq+kZprqV9YRoaHTJr+/SYVpEEp/3psC62r
+4cU55X08lgS/jlm+3osVa2fru8ECwJGsmX1cU9BXEo7H+eO5WHC50FcBXIgYrg+z
+t+1TwtGrZix0V0okXXGWd4kyFApIV3UZVJ+ajY11M8sd4uUSdaoPZJ4JSEu1weH2
+4SwzbmnDuA==
+=z6Ab
 -----END PGP SIGNATURE-----
 
---===============1964832294940412601==--
+--===============8506621619115351733==--
