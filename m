@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7282234254157646247=="
+Content-Type: multipart/mixed; boundary="===============8921183703069008073=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:24:23 -0000
-Message-Id: <179609186393.998080.9486690005703254655@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:27:53 -0000
+Message-Id: <179609207335.1001292.8254775618283432804@gitolite.kernel.org>
 
---===============7282234254157646247==
+--===============8921183703069008073==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/tags/v7.3.7-18
-    old: ed4e9d29927fc487b9e2c1a082cab3465fd68133
-    new: 9e9be9076d3c8145c88b667f3477e3847023c6d6
-    log: revlist-ed4e9d29927f-9e9be9076d3c.txt
+  - ref: refs/heads/kernel-7.3/nfs-localio-performance-canary
+    old: da37372de85f89caf2e8265727dd0670fd95b8bb
+    new: b6b5f29c5ec80272392177324dd69eda981b4481
+    log: revlist-da37372de85f-b6b5f29c5ec8.txt
 
---===============7282234254157646247==
+--===============8921183703069008073==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ed4e9d29927f-9e9be9076d3c.txt
+Content-Disposition: attachment; filename=revlist-da37372de85f-b6b5f29c5ec8.txt
 
 a5663b1789e4ba6c73828c02609b0fb65c02df71 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 931876f67722fe6907c05b3a57993ad268c9a0dc pNFS/flexfiles: look up the cached layout segment without inode->i_lock
@@ -56,5 +56,19 @@ a0931d1bf33299a42e413d3735eba583259a2532 Merge branch 'kernel-7.3/fixes-from-sta
 07ad6163e120a8bb9ba621c85ca21b446a87c4d1 Merge branch 'kernel-7.3/nfs-testing-canary-rdma' into kernel-7.3/main
 4028feb67a8ce99312953df4a7b87d8ea04b2953 Merge branch 'kernel-7.3/nfs-testing-canary-nfs4_acl-passthru' into kernel-7.3/main
 9e9be9076d3c8145c88b667f3477e3847023c6d6 Merge branch 'kernel-7.3/changelog' into kernel-7.3/main
+94b0396ccf230d7ae47f635db395d3257f223607 Merge branch 'kernel-7.3/nfsd-testing-canary-nfs_common-XFS-IOLOCK-and-async-DIO-middle' into kernel-7.3/canary
+eb06a5cb6c3e5bc0e2d6145ace2c11d21ba2270f NFS: wait for direct I/O before fsync
+aae479be5c5f2bc2886844421a7e830d6f184b7d nfs/localio: direct-write durability policy, default dsync
+8f85c5946813bbd2a2c9c84dd067aba35d2c0566 NFS/localio: restore task flags with memalloc_flags_restore() in workers
+6e0601641c28ddc7f51e11179efc28a0e3cc2deb NFSv3: cache only a nonzero READ reply header size
+7aa7aa3c66b0439d1a04eb94302786e3a123d001 NFS/localio: admit each I/O through a per-CPU reference, not shared locks
+80c3578faa8b104384e43c0f3e020199514ea6fc NFS: io_uring NOWAIT admission for NFSv3 O_DIRECT I/O
+81d420949010413076a6663b4fc4ed0128c49291 NFS/localio: hold freeze protection until an async write completes
+2810127f96c94a806ab9bf1484baa13abd7249bc NFS/localio: default-off O_DIRECT request batching
+c454b2a4a29cd5be163e5df6f47714a8b82f148a task_work: export task_work_add and task_work_run for NFS LOCALIO
+145e9d9c855ad526db383428c266a54f074d88c1 NFS/localio: complete LOCALIO I/O without the nfsiod hop
+633647f11660b4db2d77a72f8fc520b77a581935 NFS/localio: KUnit tests for the completion CPU choice
+b834bf9ad2c9c901610e26602f5f5298bb035231 NFS/localio: re-issue a short read or write from the workqueue
+b6b5f29c5ec80272392177324dd69eda981b4481 NFS: nowait_writable defaults to N
 
---===============7282234254157646247==--
+--===============8921183703069008073==--
