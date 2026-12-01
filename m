@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8900207259296017835=="
+Content-Type: multipart/mixed; boundary="===============5711670712944869137=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:28:45 -0000
-Message-Id: <179609212503.1003323.11669164544409513040@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:28:48 -0000
+Message-Id: <179609212876.1003513.1410498761602358988@gitolite.kernel.org>
 
---===============8900207259296017835==
+--===============5711670712944869137==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,51 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-client-transport-percpu-with-nconnect
-    old: 65943b56f185ca08f5ba1abd55e792b0b8f5b8ae
-    new: 5660be83701ceb48932eebb78546ce47e6525bdb
-    log: revlist-65943b56f185-5660be83701c.txt
+  - ref: refs/heads/kernel-7.3/canary
+    old: 1bdec89670031703cfe69739b389e3c9ee8c5ed6
+    new: 4477d5d9f567210f3b463fb79c18bca711dfa3a2
+    log: revlist-1bdec8967003-4477d5d9f567.txt
 
---===============8900207259296017835==
+--===============5711670712944869137==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-65943b56f185-5660be83701c.txt
+Content-Disposition: attachment; filename=revlist-1bdec8967003-4477d5d9f567.txt
 
-4b54b57835719504cd54318c2da6d5d6ddeaf6f8 NFSD_TCP_WRITE_ZEROCOPY: round 105, the next boot
-5d5f57f709a1e0242be945504bd8af94308b0a4f NFSD_TCP_WRITE_ZEROCOPY: point AGENTS.md at the next boot handoff
-60c9be8bfffc7e33245d942333f4decec99e9778 NFSD_TCP_WRITE_ZEROCOPY: round 105, the client cleared
-7b3e4bf22c5d2a590171578d8be040b4a1a70034 NFSD_TCP_WRITE_ZEROCOPY: round 105, the A/B again with the second fix
-2533f7c02147829c1070b63ca067b15ca6da9a9b NFSD_TCP_WRITE_ZEROCOPY: round 105, the WRITE pass with the second fix
-778e3028ef458ad1bf1ab868f451dafebbf137a0 NFSD_TCP_WRITE_ZEROCOPY: keep the read check's files, and t2-r830
-d6cf644ed2ef20b667f75c359308cd27c39f6733 NFSD_TCP_WRITE_ZEROCOPY: round 105, the send bound A/B, second fix
-1521bf7172abeb7c5268290dac2d0b88fa668d85 NFSD_TCP_WRITE_ZEROCOPY: round 105, where the hold-back churn comes from
-59263855bc75e5a3935426a39ca13fd8c6059ff4 SUNRPC: Let the send bound decide a connection's write space
-641424487d8daa9e919e8258fa104c421984cb20 NFSD_TCP_WRITE_ZEROCOPY: round 105, the write-space fix built for 534
-f97d52f0b21ec0faa8417eabb970f5ac91cdccdd NFSD_TCP_WRITE_ZEROCOPY: round 105, the write-space fix to run
-b82216f928cce8382a7be6d5ea44c2df74718c75 NFSD_TCP_WRITE_ZEROCOPY: round 105, the A/B with the write-space fix
-110456c074d6e39fd0757c394dfddf8c021b2afc NFSD_TCP_WRITE_ZEROCOPY: round 105, the write-space fix in updates/
-907dc2a61086049de9355fa51c1a904e89a1159f NFSD_TCP_WRITE_ZEROCOPY: settle the send bound at 512 KiB on tardis2
-957b56771f5de6f0b54abdd27747f2f5ac3a062c NFSD_TCP_WRITE_ZEROCOPY: round 105, the bound settled, its passes to run
-62e791cec2df4e179af4d2f8d0619274940c4a82 NFSD_TCP_WRITE_ZEROCOPY: round 105, the passes at the settled bound
-780f6064eabc613df2282ecd324b3f73d955ad4e NFSD_TCP_WRITE_ZEROCOPY: round 106, the pending base to profile
-f63dfa4991ffb1b15ce0bfb5358336a5005b53d7 NFSD_TCP_WRITE_ZEROCOPY: round 106, the pending setting audited
-d2cb400ed81c75ed30b9f2ef1bbae518a22b24a3 NFSD_TCP_WRITE_ZEROCOPY: round 105, below TCP in the last A/B table
-0adac95544c07e3209ea09803def562c37be3e51 NFSD_TCP_WRITE_ZEROCOPY: frame READ figures against fio and iperf3
-38733414e0271bc2a41599f0d289f8e381267b0f NFSD_TCP_WRITE_ZEROCOPY: round 106, the pending base held by memory
-86284c670140d40c295f422d6c209bb9e9998026 NFSD_TCP_WRITE_ZEROCOPY: round 106, the A/B of what the server holds
-216dabda10b95d424e5ee23f969ef549918a36d9 NFSD_TCP_WRITE_ZEROCOPY: round 106, what the whole server holds
-bfc50f49148351b9afece164d7439664e95c27e8 NFSD_TCP_WRITE_ZEROCOPY: round 106, what waits for the NIC
-5a659b9dfb8eaaa272ad99a725a2185a6b6dd4b3 NFSD_TCP_WRITE_ZEROCOPY: round 106, the profiled settled run is no match
-17f3f45fd3604a215168efbf31bab083d2860eef NFSD_TCP_WRITE_ZEROCOPY: round 106, ab.sh runs the settled row too
-81e5735bcd87a87f379e45a8cebf180380ee12f6 NFSD_TCP_WRITE_ZEROCOPY: round 106, the settled row unprofiled
-3a558081e2174bcecccdeb3b4192b5071e9aca28 SUNRPC: Count a parked call's reply against the send bound
-aeb1b44bfbd74a299795737559b1a2edfbc7a684 NFSD_TCP_WRITE_ZEROCOPY: round 106, the promised count built for 534
-c40996386ff2ade91cd8a5f85a23771d9e775aa6 NFSD_TCP_WRITE_ZEROCOPY: round 106, the promised count to run
-80ddfb93484573638588cf96a5574e74e308baf6 NFSD_TCP_WRITE_ZEROCOPY: round 106, room made for the passes
-d9895c0f462a02816813482df786f9e261a2eb1b NFSD_TCP_WRITE_ZEROCOPY: round 106, the promised count reads 75 GB/s
-2fc6f9be4a68bf1217c2c1e05a4d7ef569972175 NFSD_TCP_WRITE_ZEROCOPY: let a write run keep the files it overwrites
-5b0f9cbc75734ad90d6f69f2f2cd8c4d5711501b NFSD_TCP_WRITE_ZEROCOPY: round 106, the sweep above 1 MiB to run
 1db935ff267ef5d69e73408d565117353fa7ae5b NFSD_TCP_WRITE_ZEROCOPY: round 106, 1.5 MiB reads 79 GB/s
 2a1315c506e213cd2857deedd3812df4750cd5c3 NFSD_TCP_WRITE_ZEROCOPY: round 106, 1.5 MiB repeats at 78.88 GB/s
 8be4dc94d4f5ac8d8260b5b234fbb9bcc6941280 NFSD_TCP_WRITE_ZEROCOPY: round 106, the passes at 1.5 MiB to run
@@ -1050,5 +1016,39 @@ e3981852aa357ceea61065d1ac27dd165da5cbb4 SUNRPC: give each CPU its own transport
 d179338ee0d6d1b8f4f871ad90b15038e22bb145 xprtrdma: interrupt a transport's completions on its home core
 d523709edf760dee3fb8d73e64359056bacc6f5b SUNRPC: home each switch's transports on distinct cores
 5660be83701ceb48932eebb78546ce47e6525bdb SUNRPC: Keep nconnect's balanced round-robin unless nconnect_percpu=Y
+c6e72ea04d66456f6a0069da8197c0a175d30d5c Merge branch 'kernel-7.3/block-DIO-alignment-fixes' into kernel-7.3/main
+e7391de149df27b5de5be27848b2aa71cb569047 Merge branch 'kernel-7.3/baseline-reverts' into kernel-7.3/main
+8f917fa1de3773a1d671e43ee9c1486906f034e0 Merge branch 'kernel-7.3/nfs-for-7.4-1' into kernel-7.3/main
+592be990998cf547c56181300944eaf566829d9c Merge branch 'kernel-7.3/nfs-for-7.4-2' into kernel-7.3/main
+8be009b093d83ed6a4157dc992536026cc3b5a2e Merge branch 'kernel-7.3/trond-nfs-next' into kernel-7.3/main
+c9b4472b437a37f920c0d28f879ef3e4ba638a95 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/main
+83b21832c61712f59280ee6e1d2ce5c15307e241 Merge branch 'kernel-7.3/nfsd-7.4' into kernel-7.3/main
+888317ecfdea345e075b6d3bea15cb48ad8ee3d9 Merge branch 'kernel-7.3/vfs-7.4-rc1.idmap-and-misc' into kernel-7.3/main
+c81fdeda5c26c2e8d203d261f7ca9d328e5f3c59 Merge branch 'kernel-7.3/net-7.4-rc1.misc' into kernel-7.3/main
+215754a616ecdf6621079e2b597679761994a34e Merge branch 'kernel-7.3/nfsd-next' into kernel-7.3/main
+6f21486c2f23cb88a6d6c4a1b13323b2574d749f Merge branch 'kernel-7.3/trond-nfs-next-svc' into kernel-7.3/main
+a0931d1bf33299a42e413d3735eba583259a2532 Merge branch 'kernel-7.3/fixes-from-stable-baseline' into kernel-7.3/main
+96121bdbc587b3c94d2c5874f248952fb7099847 Merge branch 'kernel-7.3/nfsd-testing' into kernel-7.3/main
+42c8d2ffaf55a2be79f4174bf1ef05c1bab61a9c Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache' into kernel-7.3/main
+1b2a39626bfc4e7dacfee668c164be3a7fe21c6e Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/main
+9ed8594818b10d2f3daa8d53c0ecbdbd4df1da8e Merge branch 'kernel-7.3/nfs-testing-canary' into kernel-7.3/main
+6e2f1036d6728b7b64e0218537556fd502b38618 Merge branch 'kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO' into kernel-7.3/main
+0aa2aedcde8760b6eb1aeeffb22919af1b12ae91 Merge branch 'kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention' into kernel-7.3/main
+07ad6163e120a8bb9ba621c85ca21b446a87c4d1 Merge branch 'kernel-7.3/nfs-testing-canary-rdma' into kernel-7.3/main
+4028feb67a8ce99312953df4a7b87d8ea04b2953 Merge branch 'kernel-7.3/nfs-testing-canary-nfs4_acl-passthru' into kernel-7.3/main
+9e9be9076d3c8145c88b667f3477e3847023c6d6 Merge branch 'kernel-7.3/changelog' into kernel-7.3/main
+dd7ba68b028ebaf8abbaab2496626d43985e246e Merge branch 'kernel-7.3/nfsd-testing-canary-nfs_common-XFS-IOLOCK-and-async-DIO-middle' into kernel-7.3/canary
+a32ac1adf98aad656e3757e264257ce00538c080 Merge branch 'kernel-7.3/nfs-localio-performance-canary' into kernel-7.3/canary
+e79df7e453dc0316e53d16a36447cedc9b5a7c3b Merge branch 'kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary' into kernel-7.3/canary
+9ec321dfc33403fec0708de79323746ca7bb4924 Merge branch 'kernel-7.3/nfs-and-nfsd-performance-canary-client' into kernel-7.3/canary
+4e955ed4eafc9b6b1c3b39f1338151b1ff1e6686 Merge branch 'kernel-7.3/nfs-and-nfsd-performance-canary' into kernel-7.3/canary
+d78a5fcb15d8df7dc8a2dc754876da54e1e4c14a Merge branch 'kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part2' into kernel-7.3/canary
+9dcc070642426e47a2889411df755557cf59623c Merge branch 'kernel-7.3/jflynn-io500-canary-client' into kernel-7.3/canary
+b75edd35d279fe89a4acb9b3f3dd0ac49454b9b5 Merge branch 'kernel-7.3/jflynn-io500-canary' into kernel-7.3/canary
+35733fdd2e1863db751d21f9a1855cb26a464706 Merge branch 'kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part3' into kernel-7.3/canary
+77f6ec0a2017297bc2af9b5ce962cffe50c88626 Merge branch 'kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS-client' into kernel-7.3/canary
+3b9e9c1f653b5d57a508256b3b9a00a461cc7414 Merge branch 'kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS' into kernel-7.3/canary
+a054d4a12da062bb5b97ce0fa96fe1988b867257 Merge branch 'kernel-7.3/nfs-client-transport-percpu-with-nconnect' into kernel-7.3/canary
+4477d5d9f567210f3b463fb79c18bca711dfa3a2 Merge branch 'kernel-7.3/changelog-canary' into kernel-7.3/canary
 
---===============8900207259296017835==--
+--===============5711670712944869137==--
