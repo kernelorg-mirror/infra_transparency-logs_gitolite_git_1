@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 01 Dec 2026 14:20:33 -0000
-Message-Id: <179613483385.1694726.1919093985363574090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 01 Dec 2026 14:26:00 -0000
+Message-Id: <179613516059.1698604.2986670539944569492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
-user: sre
+repo: pub/scm/linux/kernel/git/hid/hid
+user: bentiss
 changes:
-  - ref: refs/heads/for-next
-    old: 9a045d3274da8a3206c35bd0fb5c959c08115397
-    new: 6745996126a3e0c1f91601a5c038a466451f098d
+  - ref: refs/heads/for-7.5/logitech
+    old: e6f8b1a9237af72e04625b1f07d2f40da8bf7820
+    new: 9224fec32ad62281a0d8f0ce43b13f1c9d86be82
     log: |
-         a1141a47165e4e361b77b775058a46038b56d1da power: supply: ab8500_btemp: cancel the periodic work on unbind
-         97986b54a01bff87c104269b20569089fbea0f41 power: supply: ab8500_chargalg: clear the workqueue pointer on unbind
-         2369ee4940af1484e19b07ae2a4d9636c5287478 power: supply: bd99954: select REGMAP_I2C
-         6745996126a3e0c1f91601a5c038a466451f098d power: supply: chagall: select REGMAP_I2C
+         9224fec32ad62281a0d8f0ce43b13f1c9d86be82 HID: logitech-hidpp: connect Bluetooth devices before HID++ handshake
          
