@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 01 Dec 2026 09:11:23 -0000
-Message-Id: <179611628349.1424074.2047183728516842984@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 09:13:49 -0000
+Message-Id: <179611642950.1424823.10846868141530820058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,18 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tiwai/sound
 user: tiwai
 changes:
-  - ref: refs/heads/for-linus
-    old: 88b81036cdd3f0920fcc9e4317b854abfe2fc6a2
-    new: 0d5c191586820816616028040f7facb21c2ecef9
-    log: |
-         0d5c191586820816616028040f7facb21c2ecef9 ALSA: ctxfi: wait for a running system-timer callback in the free path
-         
   - ref: refs/heads/for-next
-    old: d6ebd8296ae2cc6dc244ecf72e6086a3e1041067
-    new: 0dadd356778dc05c46d20cc92723330fe6f5eeda
+    old: 0dadd356778dc05c46d20cc92723330fe6f5eeda
+    new: 250eb16dcd515b1f03601828c316bda9e1dd5f8e
     log: |
-         0dadd356778dc05c46d20cc92723330fe6f5eeda ALSA: vmaster: Retry follower initialization on failure
+         c8af212af73c5fb9989de54747b2cb2b563ad663 ALSA: usb-audio: Use ALC4080 mixer map for ASRock X870E Taichi
+         250eb16dcd515b1f03601828c316bda9e1dd5f8e ALSA: usb-audio: Add ES9219 speaker volume for ASRock X870E Taichi
          
   - ref: refs/heads/master
-    old: 54bdb1cb396a6af829859913319b39a00c50a14f
-    new: b2d5f15f26abcccfa106797effc572977efd2395
+    old: b2d5f15f26abcccfa106797effc572977efd2395
+    new: 8ded7dc0d5112a9ce5478a651cdc3e860987dedd
     log: |
-         0dadd356778dc05c46d20cc92723330fe6f5eeda ALSA: vmaster: Retry follower initialization on failure
-         fbb34c8abfb084c4c6815ba8a73a4d2365a5a3ea Merge branch 'for-next'
-         0d5c191586820816616028040f7facb21c2ecef9 ALSA: ctxfi: wait for a running system-timer callback in the free path
-         b2d5f15f26abcccfa106797effc572977efd2395 Merge branch 'for-linus'
+         c8af212af73c5fb9989de54747b2cb2b563ad663 ALSA: usb-audio: Use ALC4080 mixer map for ASRock X870E Taichi
+         250eb16dcd515b1f03601828c316bda9e1dd5f8e ALSA: usb-audio: Add ES9219 speaker volume for ASRock X870E Taichi
+         8ded7dc0d5112a9ce5478a651cdc3e860987dedd Merge branch 'for-next'
          
