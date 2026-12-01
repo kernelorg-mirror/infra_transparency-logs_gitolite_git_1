@@ -1,103 +1,55 @@
-Content-Type: multipart/mixed; boundary="===============5786417192728965096=="
+Content-Type: multipart/mixed; boundary="===============2543706493687343764=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Tue, 01 Dec 2026 12:58:57 -0000
-Message-Id: <179612993784.1633443.8419530899665081278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
+Date: Tue, 01 Dec 2026 12:59:11 -0000
+Message-Id: <179612995144.1633700.1110991365497339907@gitolite.kernel.org>
 
---===============5786417192728965096==
+--===============2543706493687343764==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mkl/linux-can
-user: mkl
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/mm/linux
+user: david
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.15-20171206
-    old: 525c5f7c578721e867280e491c755bf477956b63
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-4.2-20150701
-    old: 1bf14be4c2c2c729c7c45a984548578ea5f97a68
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-4.2-20150824
-    old: 875b01fee19e83066d97d7d7f2707b5e87e1e3c4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-4.21-20190104
-    old: 9c12ecd9eec76bbb8c1df005636fe1927b720dce
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-6.0-20220920
-    old: 4dcf0223ea7178b647cae550e7d90cadb7554c20
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-6.11-20240829
-    old: cd8951efbc98671193fe36c4fa0061038c23ec62
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-6.17-20250909
-    old: 37a92c35061eeedfc4a4dc7acbec1d1e20fe9fbb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-6.17-20250922
-    old: edd91acbfcc59dbc79430c6135b371ceacd4042f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-6.18-20251012
-    old: 46c8b232f557ac6fd8352eb2f0a263592b0e868b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-6.19-20260114
-    old: a469b9230795410a2c06bab298203415dcc10775
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-7.1-20260507
-    old: 6831d532719399274e77b3866efc0aab36ad3acf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-7.3-20260826
-    old: c8b13462eca4fd3d2b7759c81e5579cc914bd329
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-7.3-20260928
-    old: 3e028bf7313774a43163c09e6edb18d9f2a874bf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-7.3-20260929
-    old: d6060f1833fa759b9b475e53baccabb1624ea90e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-7.4-20261115
-    old: 1ef97742ce6dc8c5f495cfa2acfda304ae2a2840
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/linux-can-fixes-for-7.4-20261117
-    old: 4a0dfc39c9c86f0a7136aa47852e3e82f4db7309
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: fe6ff8d5d675c01793b9f051d16055dd4aa75244
+    new: 19cc08c1a6a650f8e54c0461ff198be6448f425d
+    log: revlist-fe6ff8d5d675-19cc08c1a6a6.txt
 
---===============5786417192728965096==
+--===============2543706493687343764==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-fe6ff8d5d675-19cc08c1a6a6.txt
 
-certificate version 0.1
-pusher Marc Kleine-Budde <mkl@pengutronix.de> 1796129932 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can.git
-nonce 1796129932-976ad6e60e9179a7e26605363d2f5f99c3198674
+e7fbde7216d28b3638120457ab830d22f7b83156 clk: samsung: exynos-audss: Propagate -EPROBE_DEFER from input clocks
+73cb3b59548acce1d9fcf6d5a8c3468391dc4580 clk: samsung: exynos5-subcmu: Use pm_runtime_get_sync() during probe
+5fbe2d229bd3738ed63c7c9177466ad6bc130f18 clk: samsung: exynos5-subcmu: Defer probe until power domains are available
+39477c344da4ecc63229d9d7518857ff37f7fa96 clk: qcom: gcc-glymur: Use PWRSTS_RET_ON flag for USB GDSCs
+60521e4ff9e7f1b41758f387842d73667a7f0410 clk: qcom: gcc-glymur: use collapse-voting for PCIe GDSCs
+570d70bc0764d7d8c5e195bd00a1d519377a2048 Merge tag 'samsung-clk-fixes-7.4' into clk-fixes
+d2fd2fa64ed41fd752973fed1013e26e3d196f34 virtio-mem: only mark the device ready in kdump mode with vmcore support
+c099643a5d7cf83927b95333fa591fa96232e504 vdpa/mlx5: Don't free QP buffers if destroying the QP fails
+f20d30ff369de1f995546d11888d2b70b089afa4 vhost: Run TIF_NOTIFY_RESUME work in the vhost_task loop
+442558423b67707eb0338262bd74d4e254032652 vhost-scsi: use FOLL_PIN for DMA page pinning
+2d1f56e5868d5d7c9cb804fa54eef4b580024599 tools/virtio/virtio-trace: fix swapped read/write label in path error
+8f5c79a95d007c7577201e1b6066f58770fe8f9a tools/virtio/virtio_test: advance next_reset by reset_n, not completed
+1dc13e623eadcc10ce836bdad40c1a7eaa558de6 virtio_ring: return an error pointer from vring_create_virtqueue()
+bf04ebd04ece76f4d1f52ea45b518e0da9fde1aa virtio_console: defer HVC polling out of the virtqueue callback
+f92b9970303096810744aa4b59f14a98339a09fd virtio_balloon: drain update works on probe error paths
+9a818e74462a28ebfe698584d5211aab5cdd3887 virtio-pci: Drop inclusion of <linux/mod_devicetable.h>
+2449b912a6d200ec09c25dc597ec42d22d2eea56 virtio_ring: reject a split ring size that is not a power of two again
+11b75af5134b92756e6deb0559889ea894876730 tools/virtio: vringh_test: check that a split ring must be a power of two
+d52fc0d4830d8d81d9cf12630a1cdd307dfc2823 vhost: set dirty log bits without pinning pages on x86
+c74d1bd01a6a624ab2f5796926059852b713c929 tools/virtio: add a vhost dirty log test
+803b45f83129f5140c84b4fa5d8614f4a36ce6b3 vhost: synchronize worker freeing on vhost-net teardown
+b31ad78b6fc87209556621f615020fc02390f005 virtio: Release the OF node when unregistering the device
+65cf6d500df204cd5bb487773b26c9221d73a247 Merge tag 'qcom-clk-fixes-for-7.4' into clk-fixes
+95c201c4d3b78d2a1f273f40b13106a566de6272 Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
+19cc08c1a6a650f8e54c0461ff198be6448f425d Merge tag 'clk-fixes-for-linus-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/clk/linux
 
-525c5f7c578721e867280e491c755bf477956b63 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.15-20171206
-1bf14be4c2c2c729c7c45a984548578ea5f97a68 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.2-20150701
-875b01fee19e83066d97d7d7f2707b5e87e1e3c4 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.2-20150824
-9c12ecd9eec76bbb8c1df005636fe1927b720dce 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.21-20190104
-4dcf0223ea7178b647cae550e7d90cadb7554c20 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.0-20220920
-cd8951efbc98671193fe36c4fa0061038c23ec62 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.11-20240829
-37a92c35061eeedfc4a4dc7acbec1d1e20fe9fbb 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.17-20250909
-edd91acbfcc59dbc79430c6135b371ceacd4042f 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.17-20250922
-46c8b232f557ac6fd8352eb2f0a263592b0e868b 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.18-20251012
-a469b9230795410a2c06bab298203415dcc10775 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.19-20260114
-6831d532719399274e77b3866efc0aab36ad3acf 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.1-20260507
-c8b13462eca4fd3d2b7759c81e5579cc914bd329 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.3-20260826
-3e028bf7313774a43163c09e6edb18d9f2a874bf 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.3-20260928
-d6060f1833fa759b9b475e53baccabb1624ea90e 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.3-20260929
-1ef97742ce6dc8c5f495cfa2acfda304ae2a2840 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.4-20261115
-4a0dfc39c9c86f0a7136aa47852e3e82f4db7309 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.4-20261117
------BEGIN PGP SIGNATURE-----
-
-iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaw7EjBMcbWtsQHBlbmd1
-dHJvbml4LmRlAAoJEMw6ZPquma3ST+UA/07Bb121bG+sZdLSzecmfDrmG+/25LsW
-4nMDglq7dhf5AP9WVNbUCkX1nLq4osmuXwpStzJ7lc7s9m+Y6TQArVszAw==
-=Miip
------END PGP SIGNATURE-----
-
---===============5786417192728965096==--
+--===============2543706493687343764==--
