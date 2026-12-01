@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 01 Dec 2026 18:10:14 -0000
-Message-Id: <179614861451.1885405.12154880543522278408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Tue, 01 Dec 2026 18:13:44 -0000
+Message-Id: <179614882421.1886654.4196014303138559947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: sashal
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/master
-    old: 8e2e74e954e3255576458127f7737b98fc7088de
-    new: c5768049d7881f905e263e460e7d32421f9dd8cc
+  - ref: refs/heads/pending
+    old: caa1dcd6f133581f6c700fc46c2d9ff9261c77ce
+    new: 86a490d73d8d299be3aece112eeade894d1d7914
     log: |
-         c5768049d7881f905e263e460e7d32421f9dd8cc Fixes for all trees
+         86a490d73d8d299be3aece112eeade894d1d7914 wifi: ath10k: reset TXBF before taking the vdev down on disassoc
          
