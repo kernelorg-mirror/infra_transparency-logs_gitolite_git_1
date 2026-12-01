@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1059988383456307264=="
+Content-Type: multipart/mixed; boundary="===============6348268623357882606=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rcu/linux
-Date: Tue, 01 Dec 2026 19:40:18 -0000
-Message-Id: <179615401812.1976213.6846247838581942927@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 19:42:29 -0000
+Message-Id: <179615414992.1978211.4105224313846875763@gitolite.kernel.org>
 
---===============1059988383456307264==
+--===============6348268623357882606==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,63 +16,64 @@ repo: pub/scm/linux/kernel/git/rcu/linux
 user: jfern
 changes:
   - ref: refs/heads/next
-    old: 70d586f542837fc3bcd2d3d98864da948fcaf87a
-    new: 7e460bd7f8345a38a8969a4079c88ba64f2ed52b
-    log: revlist-70d586f54283-7e460bd7f834.txt
+    old: 7e460bd7f8345a38a8969a4079c88ba64f2ed52b
+    new: afc5f6f59500c5ea4983135413ca6f4c5bd38170
+    log: revlist-7e460bd7f834-afc5f6f59500.txt
 
---===============1059988383456307264==
+--===============6348268623357882606==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-70d586f54283-7e460bd7f834.txt
+Content-Disposition: attachment; filename=revlist-7e460bd7f834-afc5f6f59500.txt
 
-6ca23ea06f3a900fc4b6a105046e42d8ac55f840 srcu: Select IRQ_WORK for Tiny SRCU
-4e5741aaf3c2f87b57d588b1964f84ddb9b91ab3 rcu-tasks: Avoid alloc_percpu() failure in rcu_tasks_rude_wait_gp()
-6a7c7a2dfcc2e5ff641235c4f6dbafe470dcd667 rcu: assert static storage for RCU sync and SRCU definitions
-0aab28b5c714436a11be42ad1952ded56b2b7f6e rcu-tasks: Use pr_debug() for callback contend/collapse messages
-7fa175041c0d2329f411722e342dd7502f3b494f cpuhp: Expedite RCU when toggling system-wide SMT mode
-def7e4ed1495b580567b5649f3c887884f2f6583 rcu: Mark rcu_read_unlock_special() notrace
-ded62d950ed49a23e64cee2087817b023a066b29 rcu/nocb: Keep lazy timer intact on second lazy callback
-13cc766b1ae7729898d61694b204aa6c4170b1ef rcu: Print CPU that preempted stalled reader wants to run on
-7711cf5a6234ed2cd990898df57c2e5d62718d7b srcu: Record callback registration stack for KASAN
-2a87227f45f89d33ae3cd82186dad7045376ec39 srcutiny: Record callback registration stack for KASAN
-89a5c84a996a2be3e7505b309ab4d478b1c4ede6 rcu: Record callback registration stack for Tiny RCU
-46ad992fd5083e5f0b333e21b056f0b389a436a0 srcu: Validate callback arguments
-8531b36caa67e4d96acfb67a13c89e95469d4cbe rcu: Validate callback arguments in Tiny RCU
-761000c75bd117f9819f667b5037601334c98928 rcu-tasks: Validate callback arguments
-75a964af1c86d3ac6f5c59934b135d50539186aa srcu: Detect duplicate callback enqueue at registration
-8cf6f53f13928645ab715b93fba831c0b2407b48 srcutiny: Detect duplicate callback enqueue
-71a2abd02e023d2c2fb9fbbfdff77f4608918d88 rcu-tasks: Detect duplicate callback enqueue
-aa45f35ceaee54cd0e8aa37326c1a7491b53698f rcu: Improve duplicate callback diagnostics
-3a05ce956a3f36a60e0c46280589fcb119eccb7e doc: Update recent SRCU API additions to whatisRCU.rst
-4935e0c20f388dd06fd43e86fc50e2263841eb06 tools/rcu: Add new APIs to rcu-updaters.sh
-5bca9a46a3ee6ac49f990c5decbdf1fa67e62e64 doc: Document atomic SRCU in Design/Requirements/Requirements.rst
-c89848add0fdcb5ce41c805e5ac981c4406c8ee1 doc: Fix stale RCU_GP_WAIT_FQS value in stallwarn.rst
-5a05cc66e0da915c8005c161e19863f2780ff40c doc: Document additional RCU task-stall dump information
-c2dfcf8a55226f5b0cc5fca3cffc1d4a40465044 doc: Document rcutorture.test_boost_reader_ms
-d4a4aabc5d8b001f54465c705d8d1512f8b83686 Documentation/litmus-tests: Add SRCU fastpath anchor-before-scan test
-57fdd087de58ecf31fcaf721db6cad792548524b Documentation/litmus-tests: Add SRCU fastpath scan-before-anchor test
-e524ad8cfb19ffecfe016ac81f8d2d588716ed37 kasan: Avoid an unrelated RCU warning in the callback test
-e35b3d65653bc289112f08d5121969ac7ed74972 rcutorture: Fix busted_srcud crash on module unload
-013261768d3b1d62765868273677fe2383367dde rcutorture: Fix suspicious rcu_dereference_check() usage for trivial-preempt
-13bf5fc716a47b878e758ade80c46ef073ec3216 rcutorture: Make tasks-tracing support duplicate call testing
-fa6f00076a4301a7585d246c5008da553ee0988d rcutorture: Avoid create fwd_prog_tasks for tasks-rude and srcu-atomic
-f2251d55c1020978ba366c968d7ea014bb479e09 rcuscale: Consolidate per-writer arrays into struct writer_state
-213e47334bfe42439b8de28192ab16eaa9fd85d6 rcuscale: Add srcua scale type
-c5221363f32024b9e34b703f66b6116d2f47f1b6 scftorture: Reject empty workloads before starting helpers
-e894e118a8eb7ab1fdaa1c68435d5668e201c5cd scftorture: Protect the initial affinity check from hotplug
-44c5006085859007486eff4eae8dd54d1345a292 MAINTAINERS: Add scftorture to TORTURE-TEST MODULES
-16c40135c2f706be230db5f171e66452d98e0df0 rcutorture: Enable RCU_BOOST where supported
-358972b7dd66dd883da3675478382b9483a75ff6 rcutorture: Disable RCU priority boost testing on non-TREE03 scenarios
-330ccf4010396c1f380de360c8596543668a5956 torture: Forgive SMT-control failures in CPU-hotplug testing
-a262040a01ef8dfee971ffc458d60196d1e568cf torture: Avoid duplicate identify_qemu_vcpus calls in torture.sh
-fcaa07789482346b674b11aa8ef01d6716367109 torture: Make kvm.sh ignore empty-string arguments
-0b5494c792d5d10e697df916f4df42cfb853a652 torture: Use ${:+} to save a few lines in torture.sh's torture_one()
-ae672c55e4da33882a2a84be7a0949e3e594ccdd rcutorture: Rewrite RCU priority-boost test around a CPU-hungry reader
-60fc30e1b9171f0eb837a66714d989b8785a3ba2 rcutorture: Don't try to disable to RT throttling.
-2c27b64335e41d0e3f8ee063d521b907ae82cbab rcutorture: Remove unused check_boost_failed hook
-67881f9c39a7e7859534d26347d8c9ee586f0230 rcutorture: Add boost_disable to disable RCU priority boosting
-3fa72fb10b9003ad397fbfaeaf3e0e4742871888 rcutorture: Make BUSTED-BOOST disable RCU priority boosting
-7e460bd7f8345a38a8969a4079c88ba64f2ed52b MAINTAINERS: Add Puranjay Mohan and RCU reviewer
+17b6795aedb0a94279d94ac4aaabe8b308a46c52 srcu: Select IRQ_WORK for Tiny SRCU
+47b705184034f16125b2f61ad5a9d902ac920a33 rcu-tasks: Avoid alloc_percpu() failure in rcu_tasks_rude_wait_gp()
+590cdf397a9ea9cfeed88b7baae33fce077e38aa rcu: assert static storage for RCU sync and SRCU definitions
+97f43ce0492b0f4ae0234a7977c30685f6f3cee1 rcu-tasks: Use pr_debug() for callback contend/collapse messages
+8f84a5baafe2b21dfa0713c8d644958d59d73b63 cpuhp: Expedite RCU when toggling system-wide SMT mode
+a66dc46b7d48295f57df30e59cc3afbda1063843 rcu: Mark rcu_read_unlock_special() notrace
+8d6902373fdc3d48de46178d6bd3defe33f8de6e rcu/nocb: Keep lazy timer intact on second lazy callback
+6cc273e4bed8f286c471c5448efc805f4a5be64c rcu-tasks-trace: Let TASKS_TRACE_RCU_NO_MB default on without RCU_EXPERT
+45769d62824d019a6d3523570026f93a7eb17e61 rcu: Print CPU that preempted stalled reader wants to run on
+c0fec48464fd5f50172c4f6598d76b6f59314cba srcu: Record callback registration stack for KASAN
+dd50defe0734e9b917716fdfd9accd48b4cb7c2d srcutiny: Record callback registration stack for KASAN
+adcf4c13da843f5f1097f54b4ade334f484877d2 rcu: Record callback registration stack for Tiny RCU
+2ccd86f88aa6962cb2d071c7d607eeb4c9a3414d srcu: Validate callback arguments
+0410c2d525a3479f087292cec7c0aab5e1d97bc3 rcu: Validate callback arguments in Tiny RCU
+e00c8b5d505a59d21590ffcc9c11f7ac7cef8877 rcu-tasks: Validate callback arguments
+7f7a6706353da437230c7fff70c61d8a52df205b srcu: Detect duplicate callback enqueue at registration
+ea59d1c8222833c8d003ddbdf06053ea423833d7 srcutiny: Detect duplicate callback enqueue
+077dec26626607ad6915d1803748901c2779b816 rcu-tasks: Detect duplicate callback enqueue
+18cd7fa6b5dbb410c2e13778f11893b2cdcdb337 rcu: Improve duplicate callback diagnostics
+87af47de646bdddeb9067c8b524573390773a1b1 doc: Update recent SRCU API additions to whatisRCU.rst
+4394db292811a7bf00db6a5da9bb73be92b10dc9 tools/rcu: Add new APIs to rcu-updaters.sh
+95b288b8ae98d6474f6a7024d6f36c82969e6268 doc: Document atomic SRCU in Design/Requirements/Requirements.rst
+1dcb8342f921f4956ee53a0f6404db87e6fc7ede doc: Fix stale RCU_GP_WAIT_FQS value in stallwarn.rst
+87e1ad0e0fcf9d0d6a9e5781716db9cd20d7bd2b doc: Document additional RCU task-stall dump information
+c295f1bba3ad56b933cfe903f05b84a1ad2d709b doc: Document rcutorture.test_boost_reader_ms
+ad452ed59757d2b2e3fc2b76bd9c383178636f4c Documentation/litmus-tests: Add SRCU fastpath anchor-before-scan test
+1b563efa28fdd5827c226850150fcd0d1e0e48f6 Documentation/litmus-tests: Add SRCU fastpath scan-before-anchor test
+07a0a39e5b66d8388a0bf34502147a363991d4d3 kasan: Avoid an unrelated RCU warning in the callback test
+a96ee50d27b483d4134b02904f99770ac50d7570 rcutorture: Fix busted_srcud crash on module unload
+698483b5ebc7260dc4b3319047d9eb4f8067ff18 rcutorture: Fix suspicious rcu_dereference_check() usage for trivial-preempt
+899ded0f8724093b6d244dc3299f12d1a69eb3e6 rcutorture: Make tasks-tracing support duplicate call testing
+b67095ab5ff473813d9bef2edc03d49606eecf87 rcutorture: Avoid create fwd_prog_tasks for tasks-rude and srcu-atomic
+3c5d20001eff6d9fb5f0a2cd7e980d8e5985f6a3 rcuscale: Consolidate per-writer arrays into struct writer_state
+49721d21ee2086c97d628a85f475489157ead6fc rcuscale: Add srcua scale type
+ab447b2506c6b8fdf53c008d2928a50c8f394e44 scftorture: Reject empty workloads before starting helpers
+ded62761b4c4846f358db2d56cafb2bdaa44b979 scftorture: Protect the initial affinity check from hotplug
+3c73b5843c63336c97da89b83e215ed73f33a2d6 MAINTAINERS: Add scftorture to TORTURE-TEST MODULES
+003a5eb196480c4949b8451b5a00061eff87fdca rcutorture: Enable RCU_BOOST where supported
+e74f98102921d24181adc355e8ee9577a2c4f68c rcutorture: Disable RCU priority boost testing on non-TREE03 scenarios
+1b080c583b5f8156e818b1c7efa773cb15bff118 torture: Forgive SMT-control failures in CPU-hotplug testing
+adc2acf99f8b53e83a9ca3ccf78303d22718065c torture: Avoid duplicate identify_qemu_vcpus calls in torture.sh
+4b68b930df6f7b6df9061e57507fa43c3b709428 torture: Make kvm.sh ignore empty-string arguments
+6d363a9e3339d3b3ae5545b02d40f4d633983db4 torture: Use ${:+} to save a few lines in torture.sh's torture_one()
+3b8365209cc8d6b5051038be2c6e667dccbe0109 rcutorture: Rewrite RCU priority-boost test around a CPU-hungry reader
+b2b018cf3bdf903978c2fda3b060f833ef23c2b1 rcutorture: Don't try to disable to RT throttling.
+d842e5b77bf3ad6878766886edf83ec540ba4c67 rcutorture: Remove unused check_boost_failed hook
+d18c1525af43231e0c953788291eb5fd271f455b rcutorture: Add boost_disable to disable RCU priority boosting
+958878179e0daa7fd9c7bbe6d50e9b2e68bec850 rcutorture: Make BUSTED-BOOST disable RCU priority boosting
+afc5f6f59500c5ea4983135413ca6f4c5bd38170 MAINTAINERS: Add Puranjay Mohan and RCU reviewer
 
---===============1059988383456307264==--
+--===============6348268623357882606==--
