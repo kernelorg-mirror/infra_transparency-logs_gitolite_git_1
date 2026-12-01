@@ -1,32 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 01 Dec 2026 01:24:45 -0000
-Message-Id: <179608828551.946552.13252950532830983522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Tue, 01 Dec 2026 01:25:28 -0000
+Message-Id: <179608832844.948922.15549755298124379765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tj/cgroup
-user: tj
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/for-7.5
-    old: 3aeec6cbfda2c7e08ea465a346be28ee8d1fef58
-    new: d2184674694f407e88b378f1f99b88d20e01d9da
+  - ref: refs/heads/ath-next
+    old: 25fac35a5c4c6a11347fd318194d630da79999fe
+    new: 92adc530e9b0c1f680a3b78326e069b55ccf2029
     log: |
-         90280f97ae7df180baf3c635a259397a6ff08d68 cgroup/cpuset: Skip the sched domain attribute allocation on v2
-         b3b311200e564afb8ed0fb37e0f276e580e874bc cgroup/cpuset: Check v2 partition overlap in a single pass
-         5f71972fe875664b88f7aeb2935ca3bc7a200184 cgroup/cpuset: Drop cpusets_overlap()
-         d2184674694f407e88b378f1f99b88d20e01d9da cgroup/cpuset: Skip sibling checks for v2 members without exclusive CPUs
-         
-  - ref: refs/heads/for-next
-    old: 7da6eb0e0177edff74d288f94511fa55155d8477
-    new: 7e16ab5a117a40032257a6bdd8e47e9cdacf4dca
-    log: |
-         90280f97ae7df180baf3c635a259397a6ff08d68 cgroup/cpuset: Skip the sched domain attribute allocation on v2
-         b3b311200e564afb8ed0fb37e0f276e580e874bc cgroup/cpuset: Check v2 partition overlap in a single pass
-         5f71972fe875664b88f7aeb2935ca3bc7a200184 cgroup/cpuset: Drop cpusets_overlap()
-         d2184674694f407e88b378f1f99b88d20e01d9da cgroup/cpuset: Skip sibling checks for v2 members without exclusive CPUs
-         7e16ab5a117a40032257a6bdd8e47e9cdacf4dca Merge branch 'for-7.5' into for-next
+         92adc530e9b0c1f680a3b78326e069b55ccf2029 wifi: ath12k: Use bare functions for ath12k_hw_params::wmi_init
          
