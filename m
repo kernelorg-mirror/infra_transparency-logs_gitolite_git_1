@@ -1,16 +1,103 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 01 Dec 2026 12:57:58 -0000
-Message-Id: <179612987893.1632965.6404746518287009095@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============5786417192728965096=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 01 Dec 2026 12:58:57 -0000
+Message-Id: <179612993784.1633443.8419530899665081278@gitolite.kernel.org>
+
+--===============5786417192728965096==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wsa/linux
-user: wsa
+repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: mkl
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/renesas/x5h/swdt-experimental
-    old: 0000000000000000000000000000000000000000
-    new: 6fecd4ee950c0af684f1631851a42719c4f824dd
+  - ref: refs/tags/linux-can-fixes-for-4.15-20171206
+    old: 525c5f7c578721e867280e491c755bf477956b63
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-4.2-20150701
+    old: 1bf14be4c2c2c729c7c45a984548578ea5f97a68
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-4.2-20150824
+    old: 875b01fee19e83066d97d7d7f2707b5e87e1e3c4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-4.21-20190104
+    old: 9c12ecd9eec76bbb8c1df005636fe1927b720dce
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-6.0-20220920
+    old: 4dcf0223ea7178b647cae550e7d90cadb7554c20
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-6.11-20240829
+    old: cd8951efbc98671193fe36c4fa0061038c23ec62
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-6.17-20250909
+    old: 37a92c35061eeedfc4a4dc7acbec1d1e20fe9fbb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-6.17-20250922
+    old: edd91acbfcc59dbc79430c6135b371ceacd4042f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-6.18-20251012
+    old: 46c8b232f557ac6fd8352eb2f0a263592b0e868b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-6.19-20260114
+    old: a469b9230795410a2c06bab298203415dcc10775
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-7.1-20260507
+    old: 6831d532719399274e77b3866efc0aab36ad3acf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-7.3-20260826
+    old: c8b13462eca4fd3d2b7759c81e5579cc914bd329
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-7.3-20260928
+    old: 3e028bf7313774a43163c09e6edb18d9f2a874bf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-7.3-20260929
+    old: d6060f1833fa759b9b475e53baccabb1624ea90e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-7.4-20261115
+    old: 1ef97742ce6dc8c5f495cfa2acfda304ae2a2840
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-fixes-for-7.4-20261117
+    old: 4a0dfc39c9c86f0a7136aa47852e3e82f4db7309
+    new: 0000000000000000000000000000000000000000
+
+--===============5786417192728965096==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1796129932 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can.git
+nonce 1796129932-976ad6e60e9179a7e26605363d2f5f99c3198674
+
+525c5f7c578721e867280e491c755bf477956b63 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.15-20171206
+1bf14be4c2c2c729c7c45a984548578ea5f97a68 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.2-20150701
+875b01fee19e83066d97d7d7f2707b5e87e1e3c4 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.2-20150824
+9c12ecd9eec76bbb8c1df005636fe1927b720dce 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-4.21-20190104
+4dcf0223ea7178b647cae550e7d90cadb7554c20 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.0-20220920
+cd8951efbc98671193fe36c4fa0061038c23ec62 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.11-20240829
+37a92c35061eeedfc4a4dc7acbec1d1e20fe9fbb 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.17-20250909
+edd91acbfcc59dbc79430c6135b371ceacd4042f 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.17-20250922
+46c8b232f557ac6fd8352eb2f0a263592b0e868b 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.18-20251012
+a469b9230795410a2c06bab298203415dcc10775 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-6.19-20260114
+6831d532719399274e77b3866efc0aab36ad3acf 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.1-20260507
+c8b13462eca4fd3d2b7759c81e5579cc914bd329 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.3-20260826
+3e028bf7313774a43163c09e6edb18d9f2a874bf 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.3-20260928
+d6060f1833fa759b9b475e53baccabb1624ea90e 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.3-20260929
+1ef97742ce6dc8c5f495cfa2acfda304ae2a2840 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.4-20261115
+4a0dfc39c9c86f0a7136aa47852e3e82f4db7309 0000000000000000000000000000000000000000 refs/tags/linux-can-fixes-for-7.4-20261117
+-----BEGIN PGP SIGNATURE-----
+
+iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaw7EjBMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3ST+UA/07Bb121bG+sZdLSzecmfDrmG+/25LsW
+4nMDglq7dhf5AP9WVNbUCkX1nLq4osmuXwpStzJ7lc7s9m+Y6TQArVszAw==
+=Miip
+-----END PGP SIGNATURE-----
+
+--===============5786417192728965096==--
