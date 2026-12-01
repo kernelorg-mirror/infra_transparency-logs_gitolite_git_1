@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Tue, 01 Dec 2026 18:06:21 -0000
-Message-Id: <179614838179.1881756.950923505343717372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vdubeyko/nilfs2
+Date: Tue, 01 Dec 2026 18:08:31 -0000
+Message-Id: <179614851110.1882478.7589473932487891658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/linux/kernel/git/vdubeyko/nilfs2
+user: vdubeyko
 changes:
-  - ref: refs/heads/pending
-    old: e9a23e827ffeaa9e0d4224a01ab1bfab35981a82
-    new: caa1dcd6f133581f6c700fc46c2d9ff9261c77ce
+  - ref: refs/heads/for-next
+    old: 0a99f20855eaa2528c380608c8265723601586c7
+    new: 499a46e4a0f0ff642d5fe2a53bb04a0de64cfe74
     log: |
-         caa1dcd6f133581f6c700fc46c2d9ff9261c77ce wifi: ath10k: reset TXBF before taking the vdev down on disassoc
+         499a46e4a0f0ff642d5fe2a53bb04a0de64cfe74 nilfs2: prevent stale B-tree node pages from lingering in page cache
          
