@@ -1,26 +1,27 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/sched_ext
-Date: Tue, 01 Dec 2026 01:31:04 -0000
-Message-Id: <179608866411.953420.4387546200909002175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Tue, 01 Dec 2026 01:33:26 -0000
+Message-Id: <179608880678.954265.5927807224991538570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tj/sched_ext
-user: tj
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/for-7.4-fixes
-    old: 2f6b5acb51e3a49a32f5b8cc066a871031837d4b
-    new: b2b011d3d9cd7e01308ba8fa5775dcd1f2f11f70
+  - ref: refs/heads/main
+    old: 41944051bdddc0c643e0ed847fef03379705e28c
+    new: 851c0117ee50b0e5c417cb9f85f14b43c369fb70
     log: |
-         b2b011d3d9cd7e01308ba8fa5775dcd1f2f11f70 sched_ext: Fix unbounded format string reads in the bstr kfuncs
+         92adc530e9b0c1f680a3b78326e069b55ccf2029 wifi: ath12k: Use bare functions for ath12k_hw_params::wmi_init
+         767ffdc0f58f2dcd681eeaae8003b35535e7c126 Merge remote-tracking branch 'wireless/main'
+         8440146d816bc0337e3b4ab2c4b5822b2afa8997 Merge remote-tracking branch 'wireless-next/main'
+         06c5e44dc5022de0ae6044eea48541320a7ff258 Merge branch 'ath-next'
+         709151179f7fe11aac6fcc58032dbf00d45ad87c Add localversion-wireless-testing-ath
+         851c0117ee50b0e5c417cb9f85f14b43c369fb70 drm/amd/display: use include guards instead of #pragma once in Core 2 headers
          
-  - ref: refs/heads/for-next
-    old: bac7287d52cb80228fb4fe1befaa08f16b8974e9
-    new: 7c9543b954aa8a8cfeff8196985a98b66b3914d7
-    log: |
-         b2b011d3d9cd7e01308ba8fa5775dcd1f2f11f70 sched_ext: Fix unbounded format string reads in the bstr kfuncs
-         7c9543b954aa8a8cfeff8196985a98b66b3914d7 Merge branch 'for-7.4-fixes' into for-next
-         
+  - ref: refs/tags/ath-202612010125
+    old: 0000000000000000000000000000000000000000
+    new: 851c0117ee50b0e5c417cb9f85f14b43c369fb70
