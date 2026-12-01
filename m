@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Tue, 01 Dec 2026 07:40:10 -0000
-Message-Id: <179611081059.1356757.16293103834756047616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Tue, 01 Dec 2026 07:49:23 -0000
+Message-Id: <179611136363.1361879.4777460780804353002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vireshk/pm
-user: vireshk
+repo: pub/scm/linux/kernel/git/efi/efi
+user: ardb
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: 79ec5dc533d96b2bb56688e518dd2be520448d28
-    new: 071cb953a639e61b0e906eee199f845d608d5e35
+  - ref: refs/heads/next
+    old: 9bb15b6bedd5f4b368f397de9f72627243fa1c68
+    new: f47501fa22a6045700f27574874d0109b3b98543
     log: |
-         071cb953a639e61b0e906eee199f845d608d5e35 rust: cpufreq: mark Policy::data() as unsafe
+         f47501fa22a6045700f27574874d0109b3b98543 efi/zboot: Expose in-memory payload size in header
          
