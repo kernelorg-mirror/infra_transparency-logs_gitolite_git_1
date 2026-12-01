@@ -1,26 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 01 Dec 2026 16:08:58 -0000
-Message-Id: <179614133812.1786094.506807673093639523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 01 Dec 2026 16:09:37 -0000
+Message-Id: <179614137772.1786570.15009027905019078696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/clk/linux
-user: masneyb
+repo: pub/scm/bluetooth/bluez
+user: vudentz
 changes:
-  - ref: refs/heads/clk-pile
-    old: 7c2e093783c5d51905dd45b39f770ac161e3dc73
-    new: 57ea10cca3394ba5e3b14e9d8b05f0a8f564f7e0
+  - ref: refs/heads/master
+    old: 79162c1089110c896cb48118c3f7eb0db1fa0f2b
+    new: 82e9f0dac1feb2023d4703975afb04d48b87b372
     log: |
-         36c8a4a41e9419c895615df95ec07b6817922a38 dt-bindings: clock: airoha: Document support for AN7583 clock
-         be847df3ce3ef8f912a2f76649e25e27b8c8f325 clk: en7523: use devm variant for clk_hw_register and fixed clock
-         eec81142537b0d31747e9437ae7d5fa42e540c15 clk: en7523: don't call PCI clk OPs for early unprepare
-         786f917543c4fd6cc4e68e80bbbf31b83cd127f1 clk: en7523: protect concurrent access to reset and PCI register
-         c19d882f1f409d17f9b7164489f64bfb9e47c691 clk: en7523: convert to full clk_hw implementation for en7581
-         5411cfbdcd66b1ea451d2b38cfcb66682f33fdae clk: en7523: add support for .set_rate for en7581
-         46a1fa11210670ca15ad56b65b96c054a9855374 clk: en7523: generalize register clocks function
-         57ea10cca3394ba5e3b14e9d8b05f0a8f564f7e0 clk: en7523: add support for Airoha AN7583 clock
+         622bd0805ee8adbca66d064d29b446a2b6fa4a27 adapter: Load defaults before probing drivers
+         e9873adcb1180ed8d3758d182d32ad1605b9cfb8 obexd/map: Populate new messages with event data
+         ca8a00a9d40a56fe9310074bf07f4970a0cf7885 obexd: Request the bus name after initialisation
+         35f60ce28d2d16e4ff243d17805c045371f3c254 device: Add btd_device_get_disconnect_reason
+         82e9f0dac1feb2023d4703975afb04d48b87b372 input/device: Only auto-reconnect on link loss
          
