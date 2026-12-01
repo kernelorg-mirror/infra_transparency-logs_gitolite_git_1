@@ -1,23 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 01 Dec 2026 12:24:39 -0000
-Message-Id: <179612787919.1581897.11695964411187592618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 01 Dec 2026 12:24:48 -0000
+Message-Id: <179612788866.1582152.16033843838512489695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hid/hid
-user: jikos
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/for-next
-    old: 0ee63303809e8f1cddf878e5ec867f26180ac17c
-    new: 64c5a40301c12cf6d630ef181d2ed5eba5eaa4cf
+  - ref: refs/heads/for-7.5
+    old: edf7d974a5ce36dc50d240d66c16ef3ec504574b
+    new: 7c07a86b469338f2a1d081d999e853c15d966152
     log: |
-         36c784fd449b9b96a1c88dacaf748ae317321564 HID: playstation: notify power supply core of battery changes
-         64c5a40301c12cf6d630ef181d2ed5eba5eaa4cf Merge branch 'for-7.5/playstation' into for-next
+         1306d7b3c9e57d1587b70e32a5817c53941650e2 ASoC: loongson: Check sysclk in hw_params
+         16ff7b03696f0a5a5fc26e6b2d557b864eec9f17 ASoC: fsl_mqs: Remove unnecessary semicolons
+         4c09bd928bfadbb68e0ab621c17f9add2573f400 ASoC: fsl_mqs: Disable runtime PM on probe failure
+         7c07a86b469338f2a1d081d999e853c15d966152 ASoC: fsl_mqs: Minor driver cleanups
          
-  - ref: refs/heads/for-7.5/playstation
-    old: 0000000000000000000000000000000000000000
-    new: 36c784fd449b9b96a1c88dacaf748ae317321564
