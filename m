@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6784045147624147709=="
+Content-Type: multipart/mixed; boundary="===============6438153571191498435=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:28:19 -0000
-Message-Id: <179609209901.1002277.14838020545412729576@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:28:22 -0000
+Message-Id: <179609210224.1002424.595152500015148602@gitolite.kernel.org>
 
---===============6784045147624147709==
+--===============6438153571191498435==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,65 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part2
-    old: 6922c168d9e4966e01a9f6b4078a9a5328466e4c
-    new: 2e766a736fb22765f4e6c3ae88c59ebc0c8813f2
-    log: revlist-6922c168d9e4-2e766a736fb2.txt
+  - ref: refs/heads/kernel-7.3/jflynn-io500-canary-client
+    old: cbc34a0a137ffc6d3885333b6a9558bd2031ccd5
+    new: a8703453cdbae73396f35da2a72685bb2bcc9736
+    log: revlist-cbc34a0a137f-a8703453cdba.txt
 
---===============6784045147624147709==
+--===============6438153571191498435==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6922c168d9e4-2e766a736fb2.txt
+Content-Disposition: attachment; filename=revlist-cbc34a0a137f-a8703453cdba.txt
 
-b6b5f29c5ec80272392177324dd69eda981b4481 NFS: nowait_writable defaults to N
-3e848fb55a0f7471ae60fc0d923deef95d369812 loop: take the backing device's virtual boundary for direct I/O
-ac70d174f36bb521524afa5dc749c99ed9d2f1c3 NFSD: Save the LAYOUTRETURN body when it is decoded into scratch
-f7cc14e797f0d9172c6f2665a8230cead9d86e00 block: let a stacking device inherit its members' DMA alignment
-ecbbbd3e74dbe559446dc48d5ef16e34f24e47b6 block: add bdev_dio_seg_boundary()
-9d7a5d3e3bc6c34a8c530e902e098498ff21952e fs: add STATX_DIO_SEG_BOUNDARY
-7e4743b233e24bb03a7c63f3e276faafb08a794a block: report STATX_DIO_SEG_BOUNDARY for block devices
-6e694435944494e1794641e5a243f9c867a7c7bb xfs: report the direct I/O segment boundary
-4298df625bce78bde6089cbff8d98a6847264f67 loop: take the direct I/O segment boundary from the backing file
-fd752795d2bc33cf80a546df77908899260f7029 tcp: let a kernel socket cap its receive window
-0b3f2c50faeb8ea030d489b90581f32787797c8b page_pool: add a fixed receive-buffer region for network devices
-6504ad926f64f53da9a3f2f6a90d7a5a16725604 page_pool: add page_pool_page_in_rx_region()
-7c571f1ffec77ed99d2fde61c2d7f24e44dd1ca2 page_pool: export page_pool_rx_region_size()
-42df7e4d130147a0e6149c4c1f81618ecb425241 page_pool: recycle a region-bound pool's pages last in, first out
-158cef72e0ccb710f59f6289dad0d8f137326061 page_pool: test the fixed receive region only while it exists
-6af69fed5d83a1d935fab36326a3cefa79b56715 page_pool: Let a pool bound to the receive region keep more pages
-89c5118fdfeee33948c65d6cb2d3b0509ae9f9c7 SUNRPC: Add a bvec-backed page mode to struct xdr_buf
-794ca004c509dc3e393b62b7146b7166f7f59520 SUNRPC: Decode XDR from a bvec-backed xdr_buf
-d3fdb66415276ed034887140e8da113076f957da SUNRPC: Let a procedure accept a request described by bvecs
-ba04a58431580c78117f8815930dd6426cf7f8d1 SUNRPC: Lend TCP receive pages to eligible RPC calls
-38dade2784610a683313941eedac0346033f8bd3 SUNRPC: Copy small RPC records instead of loaning a receive page
-514ffd6492a80ab36eab741b8d7580cbd8e7a1e5 SUNRPC: Merge a locked skb head's copy into a whole-page receive bvec
-34b4ef5d6eb072975fd2b8b14e02b4f96605d084 SUNRPC: Hold a loaned page-pool page by a page-pool reference
-b8f4272e5587341bfc317e6a438be29ca66d1079 SUNRPC: Bound TCP receive loans with a region page budget
-c02d37e8344402654e5099fdd30d664c3ce9e8bd SUNRPC: Let an upper layer return a request's loaned payload early
-48e6e9e9274e6202bc1321aedcde5e9057c0da97 SUNRPC: Swap pages with the socket when a partial record changes hands
-7279026e6ae1c6d8641d0bc9acd19db825d68393 SUNRPC: Return a loaned record's page-pool pages in bulk
-b9607f344a70708603cefd7bb7556f37ef133620 SUNRPC: Learn the region costs of loans and held receive buffers
-4897d4cbaeee9b17aed00ba304ac5504e5d495f6 SUNRPC: look for region pages in an skb only while the region exists
-9fc375f18b5442197ce5affef3f9727118646cf9 SUNRPC: Wake an idle service thread only once
-127282a04ac68b172776c7c1dffc17949e785c3f SUNRPC: Read XPT_DATA before setting it in svc_data_ready()
-ae44ceedd1a1967a25b321c457d0c04d97046f94 SUNRPC: Stamp enqueue and wake times only while they are traced
-57cbd136bc5412af3f7bb13ba0264c0eb848f5db SUNRPC: Wake no thread for less than a loaned TCP record lacks
-2e1c4805d792ad40e991ca6426332faf3679ee80 SUNRPC: Prefetch a loaned skb's struct pages for writing
-0a6ece929705628a59798deb5faf8208149201cc SUNRPC: Read on when a loaned TCP record's rest arrives during a read
-fed61d7b26944f660111a09393024eb685eea474 nfs_common: check each bvec's covered length in nfs_dio_iter_aligned()
-e91cc5f7411486f017e7a196a9657b50970ecc27 nfs_common: require interior payload gaps to be logical-block aligned
-8bfe355c9963cba20dd71b3680ea2d25fa6f27cd nfs_common: test direct I/O payload gaps against the segment boundary
-3f72b382be51cfbd55396d177af4abca7ccf0a05 NFSD: Checksum a cached call's header through the XDR reader
-831bd43dbc0db8d27868b7a225fe803f947aba5a NFSD: Accept receive bvecs for NFSv3 WRITE
-9cd892c9f12d95279a03fe5aaca27167b56feb56 NFSD: Copy a saved argument that was decoded from a mapped page
-f83511b4aa0fa85e53d9d24ed0cc335feeffbd52 NFSD: Accept receive bvecs for NFSv4 COMPOUND
-c0ad4b5981641cd252ade8ee3c2263ac3bc1c311 NFSD: Split direct writes by the device's segment boundary
-f14e2ae865aa6d38ea6cfdb0617a44403a22861c NFSD: Release a WRITE's receive loan once the data is in the page cache
-782f866f653d5ae97a8cb0efc8ffb7f980408fdc NFSD: Let the size of the duplicate reply cache be set
-192dd26c4c57d5b81092708b89bbf8db324ab91f NFSD: Install a thread's last credentials again rather than build them
-5c918706cec99e63c88a4ec30f151a07c7826574 SUNRPC/nfsd: expose the receive internals for the KUnit suites
-d6c7711decb28e0066b7c40ad8fa6d7f4ce2c565 configs: enable the NFSD_TCP_WRITE_ZEROCOPY Kunit tests
 6e9622ad8ea0112d5a91b66c094dfc53f1eacce1 nfsd: exhaustively test receive bvec consumers
 5820c0d1e543f7832c270989084862298c282bf7 SUNRPC: test authoritative XDR bvec reads
 e628e934e468abf8c608659d69a0d16f000b88c4 SUNRPC: exhaustively test authoritative XDR bvecs
@@ -1050,5 +1002,53 @@ c901239d0f1e71a091e69dbd6de4e7a12eaee1ec NFSD_TCP_WRITE_ZEROCOPY: KUnit on build
 cfa9aa16ab66ceb2260e2dab831a0406eea4afef NFSD_TCP_WRITE_ZEROCOPY: the rig scripts on David's region sizing and per-CPU pools
 ba39efd1460a8c34c628cf1ec819a9adf7f3bc92 NFSD_TCP_WRITE_ZEROCOPY: build 512's runtime baselines in the tardis2 canary handoff
 2e766a736fb22765f4e6c3ae88c59ebc0c8813f2 NFSD_TCP_WRITE_ZEROCOPY: build 512's per-CPU pools without the hop in the tardis2 canary handoff
+4339920cac1f08a5aa5390777b095a5d54611f68 fs: avoid spurious dentry ref/unref cycle on open
+43cc42dc5deba68e8bf5ba5deea7eb874a1a75ab VFS: fix various typos in documentation for start_creating start_removing etc
+e03d60035a7f1ac48752f57c6d3b89500851eeae VFS: enhance d_splice_alias() to handle hashed dentries
+81c78e3c782aa8ced3f97ce9ec89ff00d0a571a6 VFS: introduce d_alloc_trylock()
+635374672355b50daa3db90e3f64bef44e7eadf4 VFS: add d_duplicate()
+3dca9199ebf426e299211678e987bd7774d15969 VFS: Add LOOKUP_SHARED flag.
+8cc7c9815adace327e0ebfc13a3a6e8186aa5dd7 VFS: add lockdep monitoring of DCACHE_PAR_LOOKUP lock.
+d776c1909bf5136fcc4a4f08e305a88d5fd52cd0 VFS: reserve a d_flags bit for fs-specific usage
+88de66fec0d143610c23c653123f98486fa51378 VFS: per-fs-type lockdep key for dentry in-lookup locking
+c2528d38e33f51a332d9b15cee7fe4931b8bc83e VFS: rename lookup_map to dep_map
+73f185fb3db5298f16f5982c080c9dab843c1632 ovl: provide private lockdep class for dentry->dep_map
+c7d8b0322b6f44c58f79b6f19f54e37c6c309171 VFS: d_duplicate: repair comments to avoid kernel-doc warnings
+e3120812a15693fa442cabca4d477012f285208e fs/dcache: annotate the lockless d_unhashed() check in retain_dentry()
+df120fc6632c5cedcc8f2829bdcc05516de0b4e9 nfs: fix open-blocking with d_fsdata
+ccfba5fd2a739df94d097f556af14db8d9198a0b nfs: fix nfs_call_unlink()
+67c2c3cfc9994d1ed3ac1cdb20eca4740ea7f0eb nfs: remove d_drop()/d_alloc_parallel() from nfs_atomic_open()
+154afc4e9b96957e58e9a44e3126ecc4997f9a2d nfs: temporarily restore nfs_link()'s unbraced S_ISREG arm
+08a4cb16cee8bfae57d0f2df38e10d4c226fb2cb nfs: use d_splice_alias() in nfs_link()
+2ad693f87d67b8371198a1b714fc5f443b283142 nfs: reinstate the O_DIRECT drain in nfs_link()
+84a0d8e2d4ab9c78c0f96902c9a5526394f17fc3 nfs: don't d_drop() before d_splice_alias()
+a5cae2dd0bde95fc8b3648ed4d2ea9bd8c125286 nfs: don't d_drop() before d_splice_alias() in atomic_create.
+1255e2847f371b7f813b5d035df4d514df6639c2 nfs: Use d_alloc_trylock() in nfs_prime_dcache()
+6e13fe7cbbf6b4eeb6bab1d99125024492589a5a nfs: use d_alloc_trylock() in silly-rename
+895f7ff0a897de491f55271a09042e08db694de9 nfs: use d_duplicate()
+ce78d38cc8532599ef85c3d9a95c2ebed60bb67e nfs: do not transfer a sillydelete onto a blocked dentry
+c4ee6d8e1bb895e5ba4bac4248b2f30b09d80f8b nfs: answer a handed-off silly-delete on a removal target with -EBUSY
+e8dcbbebe6db60a575d7ba2d247a03be07a61b04 nfs: take rmdir_sem for a silly-delete only when its REMOVE is sent
+c441ea82e2b2c229c56e3c7092fa28ea79ccd77a NFSv4.1: honour nconnect on session-trunked server addresses
+0f52d579a84b48f12d301693557173c6f3af263a pNFS/flexfiles: make dataserver_nconnect an override, not a cap
+ed03a3c050f9d1416d2cd790d2ab10dd496b0532 nfs: update a server's capabilities in one step
+09f1d39dacf5279d4757558e263d02123d56ede3 vfs: allow the parent lock to be shared for O_CREAT
+30fe49296ec641af56b9b5aa79e479cbe723fd89 nfs: tell the VFS when two names can be one entry on the server
+2d4d22bf71a39c0ac35b7e9bb5cdc61eaf3789b4 nfs: concurrent O_CREAT in one NFSv4 directory
+ff27a8e3bb6df3637f78cf6f479251967dabff6c vfs: factor file removal into a helper, no functional change
+114e2fd4136aaa327eb6eff34c961245b9d24d72 vfs: let a filesystem remove files with the parent directory locked shared
+27866dcc98cb832f64618bec7bfc84dfa903c59a nfs: add a second mark for a removal made with the parent locked shared
+19e0ae338091f0d5262ad8b06f5527257233ce04 nfs: keep the dentry of a shared-parent removal hashed
+c5eedb11138b3603491f344729ce6b8526f3ae82 nfs: do not cache a name from a listing that a removal overlapped
+c7fe418790e1f62cd40941614c83edddc45a7311 nfs: add the removal method for a parent directory locked shared
+f9646c1d16af0090de34b10257649d987a88e1e8 nfs: look a name up again once its removal has unhashed it
+e6528174bc04c8735771dbcc1619f30ba2c9df78 nfs: remove files with the parent directory locked shared on NFSv4
+bd2e6fdf8a1454fc624dc2e4c51d0d2c42f873fa LAB ONLY: make the O_CREAT shared-lock opt-in settable at run time
+59fc226ebe1ab2f6f63a8b43126c6b7adb60810a LAB ONLY: nfs: add a runtime knob for shared-parent unlink
+5958d4eaf4259ce5039ae9c729eced72857ad3ea SUNRPC: Shard the rpc_clnt task list to remove cl_lock contention
+15dd06d406053e9b911d5489d93a2fd546c015a3 NFS: Do not revert the iov_iter of a queued async O_DIRECT request
+98560740e92dc0043e6da1abb9c7e7018d1d3971 NFS: Add trace events for O_DIRECT read completion
+bef2bbf88f340c464e1a1d106fab476b38651912 NFSv4/pnfs: send the last close's LAYOUTCOMMIT in the CLOSE compound
+a8703453cdbae73396f35da2a72685bb2bcc9736 LAB ONLY: make the CLOSE-compound LAYOUTCOMMIT settable at run time
 
---===============6784045147624147709==--
+--===============6438153571191498435==--
