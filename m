@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Tue, 01 Dec 2026 00:49:26 -0000
-Message-Id: <179608616693.909397.14306384908721654697@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 00:49:28 -0000
+Message-Id: <179608616808.909532.10312527012542535067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,8 +11,8 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ath/ath
 user: jjohnson
 changes:
-  - ref: refs/heads/ath-next
-    old: 1e4dbc707c4f0f727509f1428bae31b5a370dd7d
+  - ref: refs/heads/pending
+    old: 749ec4d004d0b341255c8e9272cf2654dbcf548c
     new: 25fac35a5c4c6a11347fd318194d630da79999fe
     log: |
          8547acef14c6630e1e229e6efb9b7ff0328dfa7f .mailmap: add entries for Nihal Kumar Gupta
