@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8993017925591466282=="
+Content-Type: multipart/mixed; boundary="===============8900207259296017835=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:28:41 -0000
-Message-Id: <179609212199.1003125.11077115236035137203@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:28:45 -0000
+Message-Id: <179609212503.1003323.11669164544409513040@gitolite.kernel.org>
 
---===============8993017925591466282==
+--===============8900207259296017835==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS
-    old: d4af229c3bf016153143f59877a86ec04fb31303
-    new: 4be807b614ade6d43c3662b10d1a3b0c0c8aa0e3
-    log: revlist-d4af229c3bf0-4be807b614ad.txt
+  - ref: refs/heads/kernel-7.3/nfs-client-transport-percpu-with-nconnect
+    old: 65943b56f185ca08f5ba1abd55e792b0b8f5b8ae
+    new: 5660be83701ceb48932eebb78546ce47e6525bdb
+    log: revlist-65943b56f185-5660be83701c.txt
 
---===============8993017925591466282==
+--===============8900207259296017835==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d4af229c3bf0-4be807b614ad.txt
+Content-Disposition: attachment; filename=revlist-65943b56f185-5660be83701c.txt
 
-b46f80bb9dfa42be892bdfd40376f1d078f04c60 NFSD_TCP_WRITE_ZEROCOPY: round 105, the hold-back KUnit case
-fb672f5167fb3a5703022115cb84d3a4487f8d61 NFSD_TCP_WRITE_ZEROCOPY: round 105, the boot after the hang and the suite
-a5f5f8e880490f0480fa0ffbee9ff718c83d277a NFSD_TCP_WRITE_ZEROCOPY: round 105, the suite took tardis2 down
-402fa4388e5b3bc244cbf4402ce52d411777f399 SUNRPC: Release a held-back transport after the pass's sends
-fb63a45d7f5ff159982e98f59378ecc01f528f53 NFSD_TCP_WRITE_ZEROCOPY: round 105, the hold-back released last
 4b54b57835719504cd54318c2da6d5d6ddeaf6f8 NFSD_TCP_WRITE_ZEROCOPY: round 105, the next boot
 5d5f57f709a1e0242be945504bd8af94308b0a4f NFSD_TCP_WRITE_ZEROCOPY: point AGENTS.md at the next boot handoff
 60c9be8bfffc7e33245d942333f4decec99e9778 NFSD_TCP_WRITE_ZEROCOPY: round 105, the client cleared
@@ -1050,5 +1045,10 @@ f7730b12ca21e10231e273b9846aa7e2613b003c NFSD_TCP_WRITE_ZEROCOPY: round 230, the
 b1b39dd0c3f4219693d4714192d2d63d7c4e5372 NFSD_TCP_WRITE_ZEROCOPY: round 230 README, stopped
 1e553c3969f4401a0562ee0f16279edc2446679d NFSD_TCP_WRITE_ZEROCOPY: round 230 README, the WRITE pass after it
 4be807b614ade6d43c3662b10d1a3b0c0c8aa0e3 NFSD_TCP_WRITE_ZEROCOPY: round 230 README, the IOPS run after it
+e3981852aa357ceea61065d1ac27dd165da5cbb4 SUNRPC: give each CPU its own transport under nconnect
+3deff5b217e2dea936ef5f520871fbe0012863ef SUNRPC: home nconnect transports on their NIC's NUMA node
+d179338ee0d6d1b8f4f871ad90b15038e22bb145 xprtrdma: interrupt a transport's completions on its home core
+d523709edf760dee3fb8d73e64359056bacc6f5b SUNRPC: home each switch's transports on distinct cores
+5660be83701ceb48932eebb78546ce47e6525bdb SUNRPC: Keep nconnect's balanced round-robin unless nconnect_percpu=Y
 
---===============8993017925591466282==--
+--===============8900207259296017835==--
