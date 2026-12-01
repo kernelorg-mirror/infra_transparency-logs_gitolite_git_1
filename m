@@ -1,22 +1,103 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 01 Dec 2026 12:56:28 -0000
-Message-Id: <179612978822.1632140.3966069491928525241@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============0214544369470384042=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 01 Dec 2026 12:57:17 -0000
+Message-Id: <179612983741.1632600.11003622255943279056@gitolite.kernel.org>
+
+--===============0214544369470384042==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/spi
-user: broonie
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: mkl
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-7.5
-    old: af42f464b8b99c898ae2ba2fa3dc1f2e89ae8cac
-    new: 54e7c4d96475194293a42bde1573744c03911529
-    log: |
-         90604af82e4c1422e4d5c5f39e6bd2179cb5be87 spi: spi-pci1xxxx: Fix out-of-bounds spi_int[] access in PIO ISR
-         2866a2f91175f795b3b7aa7d6c23e4047bc306a5 spi: rzv2m-csi: Handle reset deassertion failure in probe
-         fc8e49a1e6d1758a1a470da7dbc716b809b5201f spi: cadence: Fail probe when reset deassertion fails
-         54e7c4d96475194293a42bde1573744c03911529 spi: cadence-quadspi: Fail probe on reference reset deassertion error
-         
+  - ref: refs/tags/linux-can-next-for-3.16-20140523
+    old: 06704d630fc40950f3c528cccff1f01317df0bbd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-6.12-20240904
+    old: 73aac16c08d6ccb2a55baedbd8979b1d04212849
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-6.18-20250923
+    old: 179bdfe2e85539818c5af01222089298a7095ebe
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-6.19-20251112
+    old: 79eabdf4a88d660dab5ca2ff484ef2d6eb69befa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-6.2-20221031
+    old: 0125b9fa890196d655225c89dc3b9c97dafe2a37
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-6.4-20230404
+    old: d4a32d8e01e4505907148136d729c118d9b8213e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-6.6-20230717
+    old: aab5b94c67b249003004f00715f4224266ed44a0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20260929
+    old: 75caa9870619b98689b7367b71522b34c6ad79a8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20261009
+    old: 04ac9ee468e0a58d83be24018de0d42cc8e2d4c3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20261015
+    old: 0b046db1facbd157b16feb449d2bf051893eafce
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20261018
+    old: 76dd0398dc0518c194789825273ea479f7cdca15
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20261019
+    old: b5f6092bb6a249721bd478c21e45cf3bfad563fb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20261021
+    old: b69f53ad45f4f8ea142bb0f22c286935a890a73a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.4-20261022
+    old: 8b0877c6e93d7fbc9e52e7af08bcb94d6acd732e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/linux-can-next-for-7.5-20261118
+    old: b56c8421cbfc4dcde7675848dd085cdef4015f1e
+    new: 0000000000000000000000000000000000000000
+
+--===============0214544369470384042==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1796129831 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can-next.git
+nonce 1796129831-78ef8d5453b48187f6802609fb81e16e3de2b36c
+
+06704d630fc40950f3c528cccff1f01317df0bbd 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-3.16-20140523
+73aac16c08d6ccb2a55baedbd8979b1d04212849 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.12-20240904
+179bdfe2e85539818c5af01222089298a7095ebe 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.18-20250923
+79eabdf4a88d660dab5ca2ff484ef2d6eb69befa 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.19-20251112
+0125b9fa890196d655225c89dc3b9c97dafe2a37 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.2-20221031
+d4a32d8e01e4505907148136d729c118d9b8213e 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.4-20230404
+aab5b94c67b249003004f00715f4224266ed44a0 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.6-20230717
+75caa9870619b98689b7367b71522b34c6ad79a8 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20260929
+04ac9ee468e0a58d83be24018de0d42cc8e2d4c3 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20261009
+0b046db1facbd157b16feb449d2bf051893eafce 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20261015
+76dd0398dc0518c194789825273ea479f7cdca15 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20261018
+b5f6092bb6a249721bd478c21e45cf3bfad563fb 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20261019
+b69f53ad45f4f8ea142bb0f22c286935a890a73a 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20261021
+8b0877c6e93d7fbc9e52e7af08bcb94d6acd732e 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.4-20261022
+b56c8421cbfc4dcde7675848dd085cdef4015f1e 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.5-20261118
+0000000000000000000000000000000000000000 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.5-20261130
+0000000000000000000000000000000000000000 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-6.5-20230621
+0000000000000000000000000000000000000000 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-5.18-20220222
+0000000000000000000000000000000000000000 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-5.12-20210113
+-----BEGIN PGP SIGNATURE-----
+
+iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaw7EJxMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3SuuUBAKTh6rRzfXMdVtKNPEXGRla0yBXKbDJi
+PBeQRO7tV/O+AP9+PGnPB3PEtIUU4l1AH17cGWIMj6K3YDRGKzGzDVACAA==
+=Z06m
+-----END PGP SIGNATURE-----
+
+--===============0214544369470384042==--
