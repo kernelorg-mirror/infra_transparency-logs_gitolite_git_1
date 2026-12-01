@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3269083399230162128=="
+Content-Type: multipart/mixed; boundary="===============2255921907565361416=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 01 Dec 2026 02:14:05 -0000
-Message-Id: <179609124518.988280.5098746853397599554@gitolite.kernel.org>
+Date: Tue, 01 Dec 2026 02:14:08 -0000
+Message-Id: <179609124812.988477.17848303741792694354@gitolite.kernel.org>
 
---===============3269083399230162128==
+--===============2255921907565361416==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,27 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part3
-    old: 8112bb40a3b89ba8494e87fed4bf6f5a5d8480c8
-    new: a0dd39c50617e1e4a984c5262f1540f90e44fe0d
-    log: revlist-8112bb40a3b8-a0dd39c50617.txt
+  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS-client
+    old: 41f6053ce5105c494d28e0474ce2cf1b2bbc1795
+    new: a2a7bc876dd23a2138332ba1ad2d17243a103b51
+    log: revlist-41f6053ce510-a2a7bc876dd2.txt
 
---===============3269083399230162128==
+--===============2255921907565361416==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8112bb40a3b8-a0dd39c50617.txt
+Content-Disposition: attachment; filename=revlist-41f6053ce510-a2a7bc876dd2.txt
 
-a56d412b177d3d806a3c1296a71561cabe00f557 NFSD_TCP_WRITE_ZEROCOPY: settled.sh EXP_XEU_<parameter>
-19b96c5363b96b5b282c00fc164b14ac48793cf6 NFSD_TCP_WRITE_ZEROCOPY: give the client 30 s to answer ssh
-1d1c0ba6e722d73a35b9021cbc066e11e23945fa NFSD_TCP_WRITE_ZEROCOPY: end an ssh to the client whose connection died
-974c2c4350bf3c9e767344a6786667467eb8a675 NFSD_TCP_WRITE_ZEROCOPY: X5 and X6 on build 491; X3 waiting on tardis2
-307ed11102ddd84aae91b1193425cfafb0694c36 NFSD_TCP_WRITE_ZEROCOPY: X7, the draft of the second note to Xsight
-7748b40e8566946de3959c5e88f925d0ab300db4 NFSD_TCP_WRITE_ZEROCOPY: build 491, the first v7.3-7 kernel, written up
-36fb8bed83485b373789e5c782a1a6a8c5ec2dfb NFSD_TCP_WRITE_ZEROCOPY: X3 on build 491; the reply to Xsight complete
-75d2b426472c6a681f048e50b5f4c4ffaf38702a NFSD_TCP_WRITE_ZEROCOPY: a handover for the Xsight meeting's summary
-1ca4edddcda57a8b1ec5385d2f3fc220a4e77534 NFSD_TCP_WRITE_ZEROCOPY: tardis2's eight data drives
-71d17ba0dfc4deff71c481377e816c82440353f6 NFSD_TCP_WRITE_ZEROCOPY: tardis2's four DPRP5s, loan against copy at 40 GB/s
 476f75f82e163247105fbfed1d09d3c38a4b65f2 NFSD_TCP_WRITE_ZEROCOPY: tardis2's receive buffer, 750 KiB against 1 MiB
 aabce6ff96b948f4e1c30ce4717e93e32a087003 NFSD_TCP_WRITE_ZEROCOPY: keep and the linger again, at 750 KiB
 e2db0e9fc988f0adf5a2df79faa2faa1f7e9bc7c NFSD_TCP_WRITE_ZEROCOPY: a handover for tardis1's reboot
@@ -1050,5 +1040,15 @@ a5d7d29572cad541332c47ddb81627013825dd9e NFSD_TCP_WRITE_ZEROCOPY: round 107, io_
 b9d8ba7056dc53a51d2c74c096cd4879bbc0c34f NFSD_TCP_WRITE_ZEROCOPY: round 107, the WRITE engine A/B to run
 4599261dcfe43e9023b0b9b99dff84524fcc6ef3 NFSD_TCP_WRITE_ZEROCOPY: round 107, the drives hold WRITEs, not the engine
 a0dd39c50617e1e4a984c5262f1540f90e44fe0d SUNRPC: Declare the rx target hook outside the KUnit block
+7eda07f17c8024f791ff1a30c78660790968a846 SUNRPC: Count client calls per CPU, as plain increments lose counts
+f908df8dda6228bb8e69af6b3aaa35136f165bcb NFS: Count the client's calls per CPU
+18425d89e4fdb2fd37830209a9eaf1bf36d874f1 SUNRPC: Let rpciod run unbound again with rpciod_per_cpu=N
+0a76e68d8fdcb1b794238453b4f039604624f1fb SUNRPC: Do not rewrite AUTH_UNIX's reply sizes on every reply
+64c0af60248d2c63a14d778893d3dafd08751ad0 NFS: Keep the attribute generation counter on a cache line of its own
+0b6fdcb893f29dbf09d8d2720280f057ea55292a SUNRPC: Find the round-robin cursor's place without walking the list
+76d83f340bed9a6387b86e7b2de13f78090fefa0 SUNRPC: Stop a transport's idle timer only when it is pending
+c296109808eda0aa95f1c3a5b0eb1dd4492ff127 SUNRPC: Find a request awaiting its reply by its XID's low bits
+28b2041819aec59c0fa28b0719a3cb3d47bb2229 NFS: Set a new pgio header's flags without atomic operations
+a2a7bc876dd23a2138332ba1ad2d17243a103b51 NFS: Take the attribute generation from the monotonic clock
 
---===============3269083399230162128==--
+--===============2255921907565361416==--
