@@ -1,44 +1,52 @@
-Content-Type: multipart/mixed; boundary="===============4895597483598201219=="
+Content-Type: multipart/mixed; boundary="===============4106657630695495016=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Tue, 01 Dec 2026 17:42:30 -0000
-Message-Id: <179614695040.1863687.3989771331674904991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools-next
+Date: Tue, 01 Dec 2026 17:47:51 -0000
+Message-Id: <179614727148.1867631.1442074157546409194@gitolite.kernel.org>
 
---===============4895597483598201219==
+--===============4106657630695495016==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/linux/kernel/git/perf/perf-tools-next
+user: namhyung
 changes:
-  - ref: refs/heads/pending
-    old: 92adc530e9b0c1f680a3b78326e069b55ccf2029
-    new: e9a23e827ffeaa9e0d4224a01ab1bfab35981a82
-    log: revlist-92adc530e9b0-e9a23e827ffe.txt
+  - ref: refs/heads/perf-tools-next
+    old: 4a7008f739a30ee4c22d9f21af362a5128f2628d
+    new: 419442c00c667d33e27db4fef9733fa966e6a149
+    log: revlist-4a7008f739a3-419442c00c66.txt
 
---===============4895597483598201219==
+--===============4106657630695495016==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-92adc530e9b0-e9a23e827ffe.txt
+Content-Disposition: attachment; filename=revlist-4a7008f739a3-419442c00c66.txt
 
-7469624c95ced3c4ae1840720d9485d369b69d5a wifi: ath12k: refactor PCI window selection to per-device layout
-30856019f4fa0772cd2870bf4f9a89d7816f5608 wifi: ath12k: add extended QMI WLAN cfg for CE and service pipes
-ccd341976b39339fdc96404a30c4c485362dd465 wifi: ath12k: add QMI support for extended firmware binary download
-3093de7dd765bb23512aab93eb77082fa73f16ce wifi: ath12k: add Wi-Fi 8 directory and base module scaffolding
-f19dc09dd72ecf2fd88f77fb81a4fc1df649e599 wifi: ath12k: add initial Wi-Fi 8 hw params and init helper for QCN9575
-a0f5dc6c5e9c1aeb8b58c98fabd43d1bf27c324e wifi: ath12k: add Wi-Fi 8 HAL register table and hal init hook for QCN9575
-bf398b327c9c0bb48531ceb36dc42205160a00ba wifi: ath12k: add Wi-Fi 8 HAL ops and descriptor definitions for QCN9575
-c1e53441f59c305d58f512b2f0d27bbffafbbff2 wifi: ath12k: add unified firmware image support for QCN9575
-9f891e060fd8098cffe9064913705e7fc87bb523 wifi: ath12k: add Wi-Fi 8 MHI config for QCN9575
-af0265671bf5c6b54686f6d8bc68c9059aaefbb4 wifi: ath12k: add Wi-Fi 8 CE config and service pipe map for QCN9575
-7c009a8d1af5ffc014a958f4c447a9123158436a wifi: ath12k: add Wi-Fi 8 WMI init for QCN9575
-090fb045c25a25f98cbc2d216c1cb1947f7570e6 wifi: ath12k: add Wi-Fi 8 hw ops for QCN9575
-caf3f7479b0862a6dc0c1434de78c92cb3ca68d3 wifi: ath12k: add and hook Wi-Fi 8 mac80211 ops skeleton for QCN9575
-e9a23e827ffeaa9e0d4224a01ab1bfab35981a82 wifi: ath12k: add Wi-Fi 8 PCI driver scaffolding for QCN9575
+4db7613da8f669a46ada12503a76ba234630a5a2 perf cs-etm: Fix nVHE per-thread decoding
+ea674bdc2352edbfc33a35c1305f8e2f7bd4820c perf cs-etm: Warn for invalid timestamp option
+729dfb265a2de5675c125fecaea8522ad907a163 perf cs-etm: Turn on context packet timestamps in per-thread mode
+7132969625a8626baea819718de174c054a0ada1 perf cs-etm: Use per-CPU queues for per-thread mode
+74445b973ef43f8381007381a8ddf5fb0cf58c43 perf test: cs-etm: Increase window size in disassembly test
+5621af5adb4e6e9c968ca0dc5c4f905e07088ac9 perf cs-etm: Don't drop previous target for kernel samples
+71b2888b74b5ff60ea80677263d0bedd3eb94aa2 perf python: Expose sample instruction length
+5d5587a01abb467c76967e1bac2f7f6913392694 perf cs-etm: Use instruction length in disassembly script
+84b1e4ad24f0f6f2cc3e80f36f83aed3cfd16d03 perf cs-etm: Increase default timestamp generation period
+11d7f918c7a293895e7330f5cb7be4db1c3612bd perf auxtrace: Turn Intel BTS snapshot search into a generic one
+c18b71c009e6da6b3facb1b9fd0753bded3aebbf perf arm-spe: Use generic snapshot search
+6de19d61c31a7f45c3ef8578e36e29909790f38f perf auxtrace: intel-pt: Use common snapshot pointer fixup
+d5c7be392f3d6b7b2c35300461c2e3489c4a3409 perf cs-etm: Queue partial AUX records
+bea9a3513a7767909fa1609696c61c2c58370910 perf cs-etm: Don't print missing buffers in snapshot mode
+4a95400347060d79ff1b65b6e9ee73830e147ad3 perf auxtrace: cs-etm: Capture wrapped snapshots
+0ef32e8e82dba8a54eb95fd1bb8831c5ae0fe6fc perf test: Allow infinite named_thread loops
+da5bae81eeac95c9ceb03d09a1f09c21bbd5ad3b perf test: cs-etm: Add test for per-thread mode
+5dd61b9b623c12fbd9195f94bcbd50553aeaa2a4 perf test: cs-etm: Test multiple per-thread threads
+ab0529d28c646991a8523f119383f457437ae3ca perf test: cs-etm: Increase snapshot size
+a3a7201aa5f1998de264b9df77d5a66bef5755c8 perf bpf_counter: Fix the 32-bit build
+03489c8b34d6127fb0145a1bbe20bc12f179ed4b perf kvm: Don't pass an ERR_PTR to perf_session__delete()
+419442c00c667d33e27db4fef9733fa966e6a149 perf kvm: Don't create an empty perf.data in live mode
 
---===============4895597483598201219==--
+--===============4106657630695495016==--
