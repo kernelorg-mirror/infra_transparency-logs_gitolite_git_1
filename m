@@ -1,23 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 01 Dec 2026 20:58:33 -0000
-Message-Id: <179615871354.2036474.1532654812319459313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cxl/cxl
+Date: Tue, 01 Dec 2026 20:59:18 -0000
+Message-Id: <179615875873.2036939.8403505484660476707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
-user: ast
+repo: pub/scm/linux/kernel/git/cxl/cxl
+user: djiang
 changes:
-  - ref: refs/heads/for-next
-    old: 595782f6799a3eeed50b3dd1fb954cc8ce3689ac
-    new: bea4f29fd205fb15296973757b21a3beb392e21d
+  - ref: refs/heads/next
+    old: 767500222fc2877f7688f8cfc17fbe8260df0efc
+    new: 5ee57f66c2cc4565b35967ef64a02de2df1fe0ab
     log: |
-         466ae6570ce8140e45765f705cc98aa532749e24 bpf: Support struct_ops with object BTF
-         9fb39c4ba9ccfc8004ed29e27daff1507c5c2bed libbpf: Support struct_ops in light skeleton loader
-         788d674512f4c68595019d1e8a1419c643f0b5ae bpftool: Generate attach and detach for struct_ops in light skeletons
-         beefc3ad909351983bf9e50b41a05746bee8a063 selftests/bpf: Add light skeleton struct_ops tests
-         bea4f29fd205fb15296973757b21a3beb392e21d Merge branch 'bpf-support-struct_ops-in-light-skeletons'
+         a63fa62e4b512e5da1ca1cda4538e860e28fd363 cxl/hdm: Account for locked decoders regardless of commit state
+         5ee57f66c2cc4565b35967ef64a02de2df1fe0ab Merge branch 'for-7.5/cxl-fixes' into cxl-for-next
          
