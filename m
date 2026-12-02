@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Wed, 02 Dec 2026 17:30:43 -0000
-Message-Id: <179623264365.3022732.10560078804402464302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Wed, 02 Dec 2026 17:35:55 -0000
+Message-Id: <179623295519.3027343.7410264361796617881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/b4/b4
-user: mricon
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/master
-    old: ed84fd46ffff21ce442603b4df00beed67ae66dc
-    new: 4acc68a09fe3d0aeb6e1ea234986383290f32f7f
+  - ref: refs/heads/ath-next
+    old: 92adc530e9b0c1f680a3b78326e069b55ccf2029
+    new: 0517d60096eef290c65fa60a71bbdabd0fdc4e1c
     log: |
-         4acc68a09fe3d0aeb6e1ea234986383290f32f7f CONTRIBUTING: stop requiring Assisted-by trailers
+         0517d60096eef290c65fa60a71bbdabd0fdc4e1c wifi: ath10k: reset TXBF before taking the vdev down on disassoc
          
