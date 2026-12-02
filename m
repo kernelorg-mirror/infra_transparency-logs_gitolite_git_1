@@ -1,61 +1,46 @@
-Content-Type: multipart/mixed; boundary="===============7173876502004453501=="
+Content-Type: multipart/mixed; boundary="===============2016639854444320661=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 02 Dec 2026 16:27:27 -0000
-Message-Id: <179622884738.2968475.2253085058521293513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 02 Dec 2026 16:27:44 -0000
+Message-Id: <179622886469.2968872.8606626634541928108@gitolite.kernel.org>
 
---===============7173876502004453501==
+--===============2016639854444320661==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: pabeni
 changes:
-  - ref: refs/heads/master
-    old: 11d2ebf9cfd670fe160f0b1b88b4bd29b38510d8
-    new: d2157f910cac6a39601e6330f673e097906edfd5
-    log: |
-         34244a293634288c193c43f757a8368483bb3614 7.3-stable patches
-         926789c65cbe92d8484147b03ccdac85023240c1 6.18-stable patches
-         e32e943c13a09c6dad9a1b7aa2f2637e85f37596 6.1-stable patches
-         edc4985a896cd71dc327c025737638a73a9186cc 6.6-stable patches
-         aa9a40f445e9092f441beadcbcb273fac1675aa9 6.12-stable patches
-         d2157f910cac6a39601e6330f673e097906edfd5 Merge branch 'master' of gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue
-         
+  - ref: refs/heads/main
+    old: 020b1fd8f186b98173cdef657a2f0fb798ffd244
+    new: 89875da92b7f9cd682d8005a049bf6236696121a
+    log: revlist-020b1fd8f186-89875da92b7f.txt
 
---===============7173876502004453501==
+--===============2016639854444320661==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-020b1fd8f186-89875da92b7f.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796228841 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796228840-b37b1c8efcd3910da6aa9d05981132f2d25cbdb0
+07b98ba7d5de3e313419182dc5856506489dd91c batman-adv: document refcount of returned objects
+40852b3a0a7d13fbcb043f5a24a85073ad048d3f batman-adv: mcast: use mla_lock also during mcast_free
+142c790745e324f3360b3ee84c9d2e1694f60ca1 batman-adv: mark functions inheriting critical sections
+0994dfc159dae6adcb621a44fbd4a8e41f098799 batman-adv: bla: register own backbone gw when claiming for local node
+32fea7fd51418d4685cd6382469b4184f787e13f batman-adv: tt: unhash local entries with hlist_del_init_rcu()
+881e9e9ff306699770e23bc4d1d56017cf845a21 batman-adv: tt: refresh local entry in single flags_lock section
+f4d8a1464ac3b37e040b6c736f2a3976aa5690b2 batman-adv: tt: don't remove unhashed local entries
+bd1773ed71f823d25919fdb7a45976e522b5a062 batman-adv: tt: don't queue local events for unhashed entries
+f6a800719724483b71950b89e9912ed249c46e81 batman-adv: tt: remove unannounced local entries via pending state
+1e4f22cca7e472f00d699f4264df8d76e6d22ff4 batman-adv: tt: keep local entry unchanged when ADD can't be queued
+1d9194a89aa052cc859720be1c42a159942c91e1 batman-adv: tt: requeue DEL of pending local entry after failed allocation
+be46d02c41a9e12284b12485a4a4f3bc68787d9b batman-adv: tt: extract removal of pending local entry
+37df5c237a09e2f15d464639a08b2ef5dbccb2bc batman-adv: tt: commit only the announced local changes
+ec928f5e049a9152be9e9d71938966c9a04ec7e4 batman-adv: tt: avoid list_lock for unchanged local clients
+a859ae9d28de739ad791a5f83482808665d706f9 batman-adv: tt: drop ADD+DEL events of never announced clients
+89875da92b7f9cd682d8005a049bf6236696121a Merge tag 'batadv-next-pullrequest-20261123' of https://git.open-mesh.org/batadv
 
-11d2ebf9cfd670fe160f0b1b88b4bd29b38510d8 d2157f910cac6a39601e6330f673e097906edfd5 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsQRukbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+nLwP/30uGyvlWZ6F3IDUJG66
-Of1NMZtPDTpTg+YWCLXuca5RKbtzN9zJukY3lV1Rdi7bSSE7lCFzRyW5Q4lpVUYe
-W8EhWhI4LGE10tQWJc/t5m9I1Yx1Vr6H7jxoqOuc1ENK6cSajznKtv4T0SlUzquK
-rQYJhyuD0IpcGnVnmHfLDQh291Pb9zcAz18/QFcf2EfhrhyQnqiBVDToR6f0fFV3
-e3aUanr3jOg5J+TG3iczhJVIu1FaUHE63wHLf7ryst5nSSPMznNC6HG2BXg5QjFT
-rNQkXeI/Mg6s0GhvRBbSqA/RNbadhTwHonrjdtI/LFrCl+DYnc66qJgrwwrYToZN
-hjgUyTHXYbuMiHFK5r5wkPkPkSEDec4MMAhZGye9u904VLKplOUC9QzDwT0ab0Ur
-qSyY2/oklECfS4lF7FHqM7SWGUxs05JdyfAbtmlAWntLcsr1svnk5HSVhVAwIt2r
-ajJfvaIE1jtwoIq4y2MXpa27ADJlgKmfAecPz7f5294zIIFaqXHLTkoHXHD+w9G1
-LIkGIaligXltP7IcKXIJ1MQYojJxh/aw0qAVI6kvGjgnvUhzy1eq2LoarVPaelTN
-mYy8hlyU6bheKEfxcP4UIw4Rl7+nYrg/nsxOzO+c6VaN7ZazB5Kxhuy5qCcgOnQY
-Ea5x6qON6pHTc2dh/Q8OJibl
-=3wMM
------END PGP SIGNATURE-----
-
---===============7173876502004453501==--
+--===============2016639854444320661==--
