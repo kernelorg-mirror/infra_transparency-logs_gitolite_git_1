@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2277680525034876156=="
+Content-Type: multipart/mixed; boundary="===============8231830702078699085=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 02 Dec 2026 21:11:44 -0000
-Message-Id: <179624590492.3195019.249457149695790161@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 21:12:07 -0000
+Message-Id: <179624592735.3195384.17341464575286429750@gitolite.kernel.org>
 
---===============2277680525034876156==
+--===============8231830702078699085==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,46 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 0951fb02d4cb00790709365395fd6ef533600cb5
-    new: a3c91f6fe23206df6032d623705c92da5ae118ed
-    log: revlist-0951fb02d4cb-a3c91f6fe232.txt
+    old: a3c91f6fe23206df6032d623705c92da5ae118ed
+    new: 782a14f283513f52785f7f9c207b0af2ba4aecb6
+    log: revlist-a3c91f6fe232-782a14f28351.txt
+  - ref: refs/heads/tip/urgent
+    old: d56cb1ce4eb4cfc20634c22204775bca42f7b3f3
+    new: 11cc4a6ca371aab152ef3848dc86c2f1c60747fd
+    log: revlist-d56cb1ce4eb4-11cc4a6ca371.txt
 
---===============2277680525034876156==
+--===============8231830702078699085==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0951fb02d4cb-a3c91f6fe232.txt
+Content-Disposition: attachment; filename=revlist-a3c91f6fe232-782a14f28351.txt
+
+8490a27039498f696a34b315f2934a119f8f503f Merge branch into tip/master: 'locking/urgent'
+110bb5dfa0e1f25b3fccaf0421aaa439f00ee42c Merge branch into tip/master: 'x86/urgent'
+11cc4a6ca371aab152ef3848dc86c2f1c60747fd Merge branch into tip/master: 'x86/mm'
+8a8e9425a87ce5c0c65b784019ef55968294f2e3 Merge branch into tip/master: 'core/merge'
+6a5ef0bea507dedbf385708cb2ddaf0159d022bd Merge branch into tip/master: 'timers/merge'
+0a05c20f59bb0d59c4b792e09bee642ed88b50ea Merge branch into tip/master: 'core/rseq'
+4a5e0de0b176b0d132049d3b3ed062a178d15d52 Merge branch into tip/master: 'irq/core'
+7909129607eefdde17cee975111cfb0943edb280 Merge branch into tip/master: 'irq/drivers'
+3eb324befdd3eaddc43698a6ad345e88fd012615 Merge branch into tip/master: 'irq/msi'
+7df97309ec74d14941010432e1979ff34349b708 Merge branch into tip/master: 'locking/core'
+d4d901d9121a24c3a60c60344623d5fa0aa1c17f Merge branch into tip/master: 'locking/futex'
+bdea76c77f3f51d712cb8b70a0ecdba7018bd605 Merge branch into tip/master: 'objtool/core'
+348eb97c83558ad5eb3fdbf94c9bdcd9c65360c8 Merge branch into tip/master: 'perf/core'
+9853d7297844d9fb107d71f0520de27e70a17d19 Merge branch into tip/master: 'sched/core'
+58868c62c5ce2b109e5824e2abd11b06d0568ce8 Merge branch into tip/master: 'timers/nohz'
+fd2ed8a8f55baee4210ade62199f8d2a6610ba3e Merge branch into tip/master: 'x86/apic'
+198c8ede7f3a03e55a31e1f3553e3179c073049c Merge branch into tip/master: 'x86/cleanups'
+219ea8202ab1de9038745734a32ba818ba1c842d Merge branch into tip/master: 'x86/entry'
+386f4db38482042f4f04e196bec066f95a96d7c6 Merge branch into tip/master: 'x86/misc'
+782a14f283513f52785f7f9c207b0af2ba4aecb6 Merge branch into tip/master: 'x86/sev'
+
+--===============8231830702078699085==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-d56cb1ce4eb4-11cc4a6ca371.txt
 
 b2010b3a0dbe7da9a1bccce1a78440f8083c69b7 rust: arch/um: Fix loading Rust modules
 11f186f4d3138575ed0a1a4bf9a4974b92fbef1a media: videobuf2: publish buffers in bufs_bitmap under mmap_lock
@@ -78,6 +109,8 @@ a4e3ddc683aed1e464b607defe73a0b4c69ec531 Merge tag 'drm-fixes-2026-12-02' of htt
 1d7d3e3129ac959233b7832f9374140752afa551 um: vector: Don't clean up NAPI that was never set up
 5223181839096ad60d55b98d98497e939247bd0c um: time-travel: don't use uninitialized fds from START ACK
 0810bd27d7bbccb4f579f1fbb1afc98687c4c7c3 Merge tag 'uml-fixes-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/uml/linux
-a3c91f6fe23206df6032d623705c92da5ae118ed Merge branch 'linus'
+8490a27039498f696a34b315f2934a119f8f503f Merge branch into tip/master: 'locking/urgent'
+110bb5dfa0e1f25b3fccaf0421aaa439f00ee42c Merge branch into tip/master: 'x86/urgent'
+11cc4a6ca371aab152ef3848dc86c2f1c60747fd Merge branch into tip/master: 'x86/mm'
 
---===============2277680525034876156==--
+--===============8231830702078699085==--
