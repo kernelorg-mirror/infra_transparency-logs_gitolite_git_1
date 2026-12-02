@@ -1,47 +1,43 @@
-Content-Type: multipart/mixed; boundary="===============6802940524813991555=="
+Content-Type: multipart/mixed; boundary="===============3212548267106311061=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
-Date: Wed, 02 Dec 2026 02:31:39 -0000
-Message-Id: <179617869951.2285929.16852810171764583087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Wed, 02 Dec 2026 02:36:06 -0000
+Message-Id: <179617896657.2289645.5604451873591867374@gitolite.kernel.org>
 
---===============6802940524813991555==
+--===============3212548267106311061==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/damon-hack
-user: sj
+repo: pub/scm/linux/kernel/git/netdev/net
+user: willemb
 changes:
-  - ref: refs/heads/master
-    old: 19a84eafb405ae7414da5a41a3c3249f2cc04017
-    new: 030841b89ec0b0e8360262640d53b6ebdcae056f
-    log: revlist-19a84eafb405-030841b89ec0.txt
+  - ref: refs/heads/main
+    old: 0e4c3240b03093264d501ab24c65726d29921987
+    new: 250b42eb17b7986e9a2cf7f1de6142aced72b64f
+    log: revlist-0e4c3240b030-250b42eb17b7.txt
 
---===============6802940524813991555==
+--===============3212548267106311061==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-19a84eafb405-030841b89ec0.txt
+Content-Disposition: attachment; filename=revlist-0e4c3240b030-250b42eb17b7.txt
 
-a6886d40f6dc1f3df8004792632198b12bf92a72 patches/next: add DAMON_RECLAIM age filter patch from Arijit
-c0e48a380a92b27c45a4590b8562c1cf66e357dd patches/next: DAMON_RECLAIM age filter: move to the head of the queue
-390987d9a758c03de8731640e06ae9697ea8da71 patches/next: probe hits based quota prioritization: update changelog
-fa1f5dbef635e29963079eb8a0d13c7873b2a73c todo/change: update
-f929584b961cf0949585dd25b13d463ecb771261 patches/next: probe hits based quota prioritization: add proactive changelog
-e39eee654c5e31e39f9e2129631c2fbf59c350e5 patches/next: probe hits based quota prioritization: fix wrong attrs-only case branch
-504cd70af6df9d69fb99c43fe8c0f69006bad100 patches/next: probe hits based quota prioritization: move fixup to the series section
-bfce53e628cd6a1d6e538f97dee530ed09470abc patches/next: squash fixup, update changelog
-8f0562ac7292a2d9a52832e7d6443c8e463d8bf0 patches/mm: update
-289bc8176d9cd1f346e7d90e6a6305d5c486fa48 patches/next: rebase to the latest mm-new
-24064c48d8879e6f19e2c143266480d78fc9e71f patches/next: core filter promotion: update changelog
-40b8c9c74e23a9431fd3dbb1b16b47f87fabc3b6 patches/next: core filter promotion: add proactive changelog
-b2643b78aa2607a702fc672b2be432e6cfc7322f patches/mm: update
-dc1daa97836319b73d78bb8826d171852c7f9443 patches/next: rebase to the latest mm-new
-3b018604880869493a073e037429ce104a4c2edb patches/next: attr-only mode damos quota region selection: wordsmith
-e2fe02265c0bccefa804935fbdf5bc602557d947 todo/change: update
-030841b89ec0b0e8360262640d53b6ebdcae056f patches/next: attr-only mode damos quota region selection: add proactive changelog
+df0b4706d77f584133b0f3801da582a1618c8e26 ice: do not report CHECKSUM_COMPLETE when an XDP program is attached
+a459df8f58b768e97b3916c2fe1b448c423ed46f tipc: require a NUL-terminated media name
+ce0791c3406eebf7e969c635da3b2feb30c302b5 net/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure
+a0c304e6db0f8e54831369725c305808e385e91e sctp: keep the port of a bound socket when adding an address fails
+b978a3a745a650488570a957256f9c1d06621bf7 tipc: initialize the whole connect retry delay
+1bff9e356e997676a19d3fe439a36b8c5d7668c7 xsk: keep the charged page count when pinning a umem fails
+adaec0098d5d81c36e8d85c0b7ccc9298e70741c dpll: send the device delete notification on the last unregistration
+096aa013a2755741b9d888bb15a2c393d5010096 dpll: zl3073x: do not block DPLL callbacks while PTP ops wait
+5e16fbd6c96b58d0684cf4f08c309cd114b66283 ipv6: skip walkers of other tables when a route leaves the tree
+04ca6fe63d63bafec1e97c187c108f2ddf2328ce vlan: drop the promisc/allmulti references on the real device on delete
+1ad5ef488d42320cdec2cdaeef1ea4741c3207d6 tipc: free the tunnel packets when failover tunnelling stops early
+b0d3ff0f5a22f6cbe8816815809b2ac6ceac00a1 tap: do not take consumer_lock in tap_sock_destruct()
+250b42eb17b7986e9a2cf7f1de6142aced72b64f phonet: fix use-after-free in can_respond()
 
---===============6802940524813991555==--
+--===============3212548267106311061==--
