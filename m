@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8202452440710397803=="
+Content-Type: multipart/mixed; boundary="===============5233800851010013520=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Wed, 02 Dec 2026 18:06:02 -0000
-Message-Id: <179623476281.3051517.10584330031178412237@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 18:06:09 -0000
+Message-Id: <179623476939.3051762.7264310300804286957@gitolite.kernel.org>
 
---===============8202452440710397803==
+--===============5233800851010013520==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ath/ath
 user: jjohnson
 changes:
-  - ref: refs/heads/ath-next
-    old: 0517d60096eef290c65fa60a71bbdabd0fdc4e1c
+  - ref: refs/heads/pending
+    old: 30cf44f5b688cfd76a03f03d90d8fc0781a87521
     new: 68963d5cbe90d8d8a1d96b298ac86774267fa89c
-    log: revlist-0517d60096ee-68963d5cbe90.txt
+    log: revlist-30cf44f5b688-68963d5cbe90.txt
 
---===============8202452440710397803==
+--===============5233800851010013520==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0517d60096ee-68963d5cbe90.txt
+Content-Disposition: attachment; filename=revlist-30cf44f5b688-68963d5cbe90.txt
 
 c74b39fc5c190c322d95f2251ed841572df053a6 wifi: ath12k: refactor PCI window selection to per-device layout
 1902adeed945062badcc1bd39a56aa4480c6013c wifi: ath12k: add extended QMI WLAN cfg for CE and service pipes
@@ -41,4 +41,4 @@ f50d15facd13abc16a52d1e865c43775300d5eef wifi: ath12k: add unified firmware imag
 7942026ff3d15137ee55363dccb3661fe87d2375 wifi: ath12k: add and hook Wi-Fi 8 mac80211 ops skeleton for QCN9575
 68963d5cbe90d8d8a1d96b298ac86774267fa89c wifi: ath12k: add Wi-Fi 8 PCI driver scaffolding for QCN9575
 
---===============8202452440710397803==--
+--===============5233800851010013520==--
