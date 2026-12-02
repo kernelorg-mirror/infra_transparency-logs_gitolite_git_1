@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 02 Dec 2026 16:36:59 -0000
-Message-Id: <179622941938.2977487.3770926258245360241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
+Date: Wed, 02 Dec 2026 16:37:05 -0000
+Message-Id: <179622942551.2977741.16180477189846444542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/cel/linux
+user: cel
 changes:
-  - ref: refs/heads/main
-    old: 7c13d5d5afb4ba2e8634fe5aa0a9f2bca235cb4b
-    new: c1c39137dcc3134010566ff29a81c93124efa539
+  - ref: refs/heads/nfsd-testing
+    old: b2daead2d7c04ad2dd2fc0ad06a130925bb18fcb
+    new: d959ea53b61708e58c2e19d6aaa00649b96780af
     log: |
-         c1c39137dcc3134010566ff29a81c93124efa539 net: don't leave napi->timer queued when deleting a napi
+         d959ea53b61708e58c2e19d6aaa00649b96780af SUNRPC: preserve the XDR encode limit after truncation
          
