@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2529235412027977672=="
+Content-Type: multipart/mixed; boundary="===============8297384503016773286=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 02 Dec 2026 13:48:28 -0000
-Message-Id: <179621930829.2839189.14490926264820572977@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 13:48:32 -0000
+Message-Id: <179621931242.2839415.4343950697613848355@gitolite.kernel.org>
 
---===============2529235412027977672==
+--===============8297384503016773286==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bpf/bpf-next
 user: ast
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/for-next
     old: 23eac23279b6c114ad70a176b6dd546e88a981f8
     new: c846c98451b96c2e3f0e7f792f7b3424b3b03479
     log: revlist-23eac23279b6-c846c98451b9.txt
 
---===============2529235412027977672==
+--===============8297384503016773286==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -92,4 +92,4 @@ a45322f9fdc03925eb37bcc86f84e2b4d5e95181 bpf: Tell struct_ops when a program was
 3eaace4bd1ae256f5787cadf4fecc66dadce7114 sched_ext: Treat a cancelled program as a scheduler error
 c846c98451b96c2e3f0e7f792f7b3424b3b03479 Merge branch 'cancellations'
 
---===============2529235412027977672==--
+--===============8297384503016773286==--
