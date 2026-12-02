@@ -1,52 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============5243030875454839699=="
+Content-Type: multipart/mixed; boundary="===============7051934137325169572=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/page_alloc
-Date: Wed, 02 Dec 2026 09:13:58 -0000
-Message-Id: <179620283801.2578205.8774312191660815162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 02 Dec 2026 09:15:23 -0000
+Message-Id: <179620292372.2580827.18070514770086756472@gitolite.kernel.org>
 
---===============5243030875454839699==
+--===============7051934137325169572==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/page_alloc
-user: vbabka
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/gregkh/usb
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/page_alloc/for-next
-    old: 2d19acbdae3870c2fff76e1c89fbea4f120ed447
-    new: 93d25d6a77e85e222fe0538515c5ce698fff97f1
+  - ref: refs/heads/usb-linus
+    old: 3a8ea89f018971d8b595ebf61022871d991a0299
+    new: e97963853647730d1bfa170afd95c30a683b6f02
     log: |
-         02a4b611c10c0d81ec545e239435181ada126805 mm/compaction: do not skip the free scanner's periodic lock drop
-         93d25d6a77e85e222fe0538515c5ce698fff97f1 Merge branch 'page_alloc/for-7.5/defrag_mode' into page_alloc/for-next
+         e97963853647730d1bfa170afd95c30a683b6f02 usb: gadget: uvc: fix oops on a premature STREAMON
          
 
---===============5243030875454839699==
+--===============7051934137325169572==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher A940D434992C2E8E99103D50224FA7E7CC82A664 1796202833 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mm/page_alloc.git
-nonce 1796202833-fa85e7191f406b6e17e0424a11f6a9c5761e2d09
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796202917 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
+nonce 1796202917-d409f57fa77b9696c4f2c9e39b4ee82ccab2797f
 
-2d19acbdae3870c2fff76e1c89fbea4f120ed447 93d25d6a77e85e222fe0538515c5ce698fff97f1 refs/heads/page_alloc/for-next
+3a8ea89f018971d8b595ebf61022871d991a0299 e97963853647730d1bfa170afd95c30a683b6f02 refs/heads/usb-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQFPBAABCAA5FiEEe7vIQRWZI0iWSE3xu+CwddJFiJoFAmsP4VEbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMiwyAAoJELvgsHXSRYial+IH/jj4df7Rq7U0hFEuisIC
-QFvh5BvQlizzBbpP+uPi6j2XpKGB1vG1vfuG99jKuppEODfAqXswl6DMt8k3MonN
-N60vVhYpRwTiFJ4CHk4vcvjL2PSI8+uxS/qapUh5Nw24btPhUALJutbNcPY1ZmtS
-zWwWfs3SeqRqWsF+XLO/yz4RWDU2tkSom4Cb6eHsmIkjOwhLncik4Bq1ZIOMZta/
-OSlwMKOeROxKfp4MbOFTjxOsoi3Hu/neuHtxgSFZGAPgbOtXsiQRnc7/ofAze5+x
-41vn/BNV9+Un0V9ROVuZkhCsM/dqR7x2sETe2jSpG//A9Kzlh/LdPLxxLuy7B4g9
-Mgo=
-=Cuj9
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsP4aUbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+YhYP/RmUnQNrXqQ2ihlsFPv9
+AmIOhOXGLEzWS0ojDj3PTuO32r1BxtJOs1kVCKp8kf5YtX1aP5taQrIzN+IZHG1K
+KiJbXkZKcnbc2G1dgb8GY6wnRrREWGWSf2cwUwbC4QH3TmV/nyEX/VDco3DH3ZKo
+z+FM27Htok/zTjgkc32GkUqRBME8yf7X3Go1xZnWnq6FH3ZJq7uDQcYMC2AICqVt
+QcMUrNSUtru4YTjWt5E4yscwgW9aonxpCoDn6cCTofRrxHdCdo/BjW7bdtRHMj+i
+oib1JOY4/sLcqRsclqyj9p4jVHRrwg/NoAPq3OEPeUpaeXQOXF4ROuBeMOGXPpQp
+sezBqAa59/8TOslmpZkmCUijsB8LHndostBJUrqC/v3C+MdF/TPcQ6cFCCwQ5GH2
+AN/dA+0d3l7kVlzVtp83Bb+IBgPUeLJd0KVcqnb6/jdN/3JT0g2gZzdus1sJT7Kq
+XTknReWZnUUDboVWB8Box/hvo1Bx26nOGiRTqcCIX+r7FbCm2qP0gqGAp24fTJqk
+iONM0ST30CNWq7x5oUWUqj2M7goqavmv7+Mqch7YVDUdDFuodnO+XkUoabitRhM5
+k9CWOeeiwEZBBwdDElQOR/tN8axExDrWFeHVL7Ugk7rOVYivtCZlWVw4Yc4z8+Sv
+tj0BAbZTzMa6OWlXsAYZJYh1
+=DUjn
 -----END PGP SIGNATURE-----
 
---===============5243030875454839699==--
+--===============7051934137325169572==--
