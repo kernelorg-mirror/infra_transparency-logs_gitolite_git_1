@@ -1,49 +1,43 @@
-Content-Type: multipart/mixed; boundary="===============2474617028518629537=="
+Content-Type: multipart/mixed; boundary="===============0300028655841221145=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 02 Dec 2026 03:03:57 -0000
-Message-Id: <179618063701.2308012.7818418570602555886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Wed, 02 Dec 2026 03:07:37 -0000
+Message-Id: <179618085772.2311264.7321579952317715498@gitolite.kernel.org>
 
---===============2474617028518629537==
+--===============0300028655841221145==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: willemb
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: sre
 changes:
-  - ref: refs/heads/main
-    old: 19c484e12ed269c1ce734f049cc5ccf12cb93a20
-    new: 4983929d45ec410390c98ef75c83088c0ab907f4
-    log: revlist-19c484e12ed2-4983929d45ec.txt
+  - ref: refs/heads/for-next
+    old: 6745996126a3e0c1f91601a5c038a466451f098d
+    new: d0ba35a63e51360030abaf5c28366244bb1a4ed4
+    log: revlist-6745996126a3-d0ba35a63e51.txt
 
---===============2474617028518629537==
+--===============0300028655841221145==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-19c484e12ed2-4983929d45ec.txt
+Content-Disposition: attachment; filename=revlist-6745996126a3-d0ba35a63e51.txt
 
-0ef7de9323e46e2ecc8a78efdcbfad1635791642 net/mlx4: factor VLAN parsing into mlx4_en_prep_vlan()
-436d733d25350fd86b04a5ae1e33e04e88be6126 net/mlx4: factor csum flags into mlx4_en_csum_flags()
-8b465fd09e6830ee90fbe0dd04194fdb355bb6df net/mlx4: factor HW loopback DMAC into mlx4_en_set_loopback_dmac()
-3375532812a501ba6ee0656e49d9d3191d2f2b3c net/mlx4: track whether a TX doorbell is pending
-8e4017d5dca2e151c9d9b6637d3a269b4f79e0d5 net/mlx4: flush pending doorbell when dropping a TX skb
-8ead0a4663bf0b9fd1d390dfd93bfdff95def97d Merge branch 'net-mlx4-tx-helpers-and-deferred-doorbell-fix'
-5bf78f7ba087df638efda4f174b44db5e55b400c octeontx2-af: Fix uninitialized variables in MCS alloc handlers
-d251bb5b905672a50d248958d0f8b795b7b7152b net: dsa: lan9303: add LAX9303 dev id
-f1f65de89e6a38aa5570583541cbdbdc899831bb ipip: Enable BIG TCP packets
-f813363d55683ccb86a7a6aab5d30fa220535ee0 gre: Enable BIG TCP packets
-981c6501320be96bfda6c4a3048f5da60ebb8fb1 sit: Enable BIG TCP packets
-0826314baacd246a20d9fbfe4ed83de525b44c64 ip6_tunnel: Enable BIG TCP packets
-4b315fac3edfb9db5a9afb66b7dd73f68b8bb8b6 ip6_gre: Enable BIG TCP packets
-e6e103292085497771161ce897fa23fa7c6feaf6 selftests: net: big_tcp_tunnels: Cover IP tunnels
-629ed5cd9b854c3f4a383b52a39ccfb6351aa87b Merge branch 'ip-tunnels-enable-big-tcp-packets'
-ade920327468c90969e17d92899014104cb5f59d net: dsa: motorcomm: Unregister the MDIO buses on teardown
-c8e3f22482657aead7f08e9f29d7f18e6ea3107a ipv4: route: do not allocate unreachable dst for non-IP packets
-12da9ec44209dade6f72b4bc3b3ec11f2f19c4ef net/mlx5: Add PSP header extension length match field
-4983929d45ec410390c98ef75c83088c0ab907f4 net: phylink: fix function name in phylink_replay_link_end() kernel-doc
+2880926d48fe884042a1b7b64b431f9ee9531806 dt-bindings: embedded-controller: document ASUS Transformer EC
+ccb21236e307ff60ce6b96d2f9925abf0274ce8e mfd: Add driver for ASUS Transformer embedded controller
+3fefdd9a8931eb3b8cade87193c81293256031f0 input: serio: Add driver for ASUS Transformer dock keyboard and touchpad
+4ace8a63a1612f8142cfdf5d6d4b8e1be37cce3b input: keyboard: Add driver for ASUS Transformer dock multimedia keys
+04819cdb3912f31586516ef6fc007daa3d976234 leds: Add driver for ASUS Transformer LEDs
+cd72536270e725b4f1d56df6287c4c34efe953a8 power: supply: Add driver for ASUS Transformer battery
+db6674a08304d03a194f5e09b7543323462b3516 power: supply: Add charger driver for Asus Transformers
+13322da1b24e4b8e1487829926e8bcb8014c66fc power: supply: bq27xxx: Recheck the status after an external power change
+7b4221256a4ed1d0b90de3d1ea00ade25c29670b power: supply: surface_battery: Defer AC-triggered update across suspend
+0bc252d22d045c43d06fbd68bd7aab574e6abd99 Merge tag 'ib-mfd-input-leds-power-v7.5'
+cf23495790f995b041d7c713580508168c13906f power: supply: Enable compile-testing for BATTERY_ASUS_TRANSFORMER_EC
+8fab7bdb3ab2f67f9aeaa1c007c59835012051a1 dt-bindings: power: supply: summit,smb347: Clarify the USB current limit
+d0ba35a63e51360030abaf5c28366244bb1a4ed4 power: supply: smb347: Make the APSD and AICL registers readable
 
---===============2474617028518629537==--
+--===============0300028655841221145==--
