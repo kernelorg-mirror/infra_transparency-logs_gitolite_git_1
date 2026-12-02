@@ -1,48 +1,64 @@
-Content-Type: multipart/mixed; boundary="===============5674529171572549328=="
+Content-Type: multipart/mixed; boundary="===============0822595847803760708=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
-Date: Wed, 02 Dec 2026 13:35:40 -0000
-Message-Id: <179621854068.2829044.11297843503084316007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 02 Dec 2026 13:40:25 -0000
+Message-Id: <179621882556.2832474.10192593250796584216@gitolite.kernel.org>
 
---===============5674529171572549328==
+--===============0822595847803760708==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vfs/vfs
-user: brauner
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/soc/soc
+user: krzk
+git_push_cert_status: Y
 changes:
-  - ref: refs/heads/kernel-7.5.misc
-    old: 3a3aee68a87842ad4e0f1f0692a9720fa675f7c5
-    new: 7e999a833ff3e4696a6d0bb913eea2da62343570
+  - ref: refs/heads/soc/drivers
+    old: fb44d7f760a59f45ea8e9c0ba0060bebfe85e71f
+    new: 5b4f7cd3f000d8a2088774fa3f425afa678083b2
     log: |
-         3d9b28bf402b6e93ab52e689238f9fde2ef0a15a signal: fix/simplify .si_signo checks in dequeue_synchronous_signal()
-         b6801d3e012c4052d577db9308524d70a74a1b4d signal: explain the still_pending check in dequeue_synchronous_signal()
-         7e999a833ff3e4696a6d0bb913eea2da62343570 Merge patch series "signal: fix/simplify .si_signo checks in dequeue_synchronous_signal()"
+         f144d9f031b01e945db4fceaf1247513556e4c64 firmware: imx: scu: publish the SCU IPC handles with release semantics
+         1c41569e69f527d0dd91337da5ec005575bf5b64 firmware: imx: sm: publish the protocol handle after the ops pointer
+         5085a5c7f1eb324c67ec0de5302411268b229693 soc: imx8m: fix clock reference leak in imx8m_soc_prepare()
+         398d92968e2c35be7788df3885ab6bd885b0b6ab soc: imx8m: unregister the soc and cpufreq devices if action setup fails
+         5b4f7cd3f000d8a2088774fa3f425afa678083b2 Merge tag 'imx-drivers-7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/frank.li/linux into soc/drivers
          
+  - ref: refs/heads/frank.li/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 398d92968e2c35be7788df3885ab6bd885b0b6ab
 
---===============5674529171572549328==
+--===============0822595847803760708==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 0x91C61BC06578DCA2! 1796218538 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
-nonce 1796218538-08a409d4baf5972b60774a7d684272dd842976fe
+pusher krzk@kernel.org 1796218821 +0100
+pushee kernel.org:/pub/scm/linux/kernel/git/soc/soc.git
+nonce 1796218820-7d180616eaed3943753dfb74bd3f9de79e64964c
 
-3a3aee68a87842ad4e0f1f0692a9720fa675f7c5 7e999a833ff3e4696a6d0bb913eea2da62343570 refs/heads/kernel-7.5.misc
+fb44d7f760a59f45ea8e9c0ba0060bebfe85e71f 5b4f7cd3f000d8a2088774fa3f425afa678083b2 refs/heads/soc/drivers
+0000000000000000000000000000000000000000 398d92968e2c35be7788df3885ab6bd885b0b6ab refs/heads/frank.li/drivers
 -----BEGIN PGP SIGNATURE-----
 
-iHUEABYKAB0WIQRAhzRXHqcMeLMyaSiRxhvAZXjcogUCaxAeqgAKCRCRxhvAZXjc
-ojYrAQDoyoJkfj94SysXnqF8UCXKsr3ZIAwVSYysNIsRY9XLewEA9bXTtocl3YPB
-7zhdNOPt7QzEB1qTt45k5D6pdPLVQgo=
-=BPwJ
+iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsQH8UQHGtyemtAa2Vy
+bmVsLm9yZwAKCRDBN2bmhouD18ojD/9N1JHgD5mVoAVCbiup1103WHbhLQY96E21
+JpPiuYnccGV+qOqH6jev4BazvbDI7xqmR1dY2TusaPSW2VHWTiyGgypGy7midJe4
+abjcOvKKuxUJNcXCbqZJy3+KHVSdcatCYg4SgUvBacDJeDHYQUc6ZQ5vVY+FE8xL
+aMXGtxDbHQn5IjmG4LF2wXll6lC0RKewkD+lbL4bMdU2pBgUA0yHUEsNBDeg/w/R
+ZDXUEn6k8M7QmGhhc0DFk94GnFEHpSiGgr+TB+kqn18oP1FVsQ4211gDrksrgFke
+FiXal+Cqt72aXfmc2bEaiS3ULztsYoU9mcZ6Iiainp8nu5qlcfxKcSrdBZ3V9oX8
+EZC8AlG/sii6rsBn2e1grtPFIsHxqlKWTJy8jMDMTd72CZIdU1kX01Ve1T/Eio3j
+SakJ51mEHruqdzgRizYrZwqWwKeSZ3qNsxMFq9pkFyORdqbspAO/Kn5ludQzwozh
+QoSNzmZhd9Wwic8/rF7su5dc7ZR/0d/vE0ffmN+3vFHD9x1PLOmi42IsxIPNW+m0
+h5PKa66YvmBYI56q3QgLQnezG/n0PUGWXZgiPwLxgsmdLcJD79hAU6BySx3ZOtue
+/CZAajxq2jdIb1le+fiV2wqlaQyX7u8+ngKWMyzjOapnkqTuPMjrQT1OmZzLrILk
+I33P77GkqA==
+=kvtw
 -----END PGP SIGNATURE-----
 
---===============5674529171572549328==--
+--===============0822595847803760708==--
