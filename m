@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6333103613239445629=="
+Content-Type: multipart/mixed; boundary="===============1289536210355271094=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/security/vulns
-Date: Wed, 02 Dec 2026 09:25:28 -0000
-Message-Id: <179620352893.2589347.5689981298851731151@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 09:26:15 -0000
+Message-Id: <179620357537.2589749.3855663054958987268@gitolite.kernel.org>
 
---===============6333103613239445629==
+--===============1289536210355271094==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,41 +17,41 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 9fbf878aa779d3786c8ecff533b95321853f6181
-    new: 8ff9cb3c18c743e6121301d83bbf5346b3803e14
+    old: 8ff9cb3c18c743e6121301d83bbf5346b3803e14
+    new: 60f3ee5ce1028f48aa3f7b7032015a7e49077790
     log: |
-         1a4e2df9daf54a82f2c94b181af4cca94c86d30d CVE-2026-100016: Add .vulnerable file
-         8ff9cb3c18c743e6121301d83bbf5346b3803e14 updates based on new .vulnerable file
+         0e60f05f5f707a83a56822f8021f765472da3fdd CVE-2026-53246: add stable backport commits for 6.12.y, 6.6.y, and 6.1.y
+         60f3ee5ce1028f48aa3f7b7032015a7e49077790 updates based on new .sha1 entries
          
 
---===============6333103613239445629==
+--===============1289536210355271094==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796203528 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796203574 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1796203528-4b155fad248d2932e3456eb9cbe6d7922cc73bc6
+nonce 1796203574-ac349e9c8f0f09890b0ffb8556cef16ea334cd41
 
-9fbf878aa779d3786c8ecff533b95321853f6181 8ff9cb3c18c743e6121301d83bbf5346b3803e14 refs/heads/master
+8ff9cb3c18c743e6121301d83bbf5346b3803e14 60f3ee5ce1028f48aa3f7b7032015a7e49077790 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsP5AgbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+1VkP/3h80nbQJHpY7RnfkUaj
-1HCs5WlAiUS7Sd/smtqFmh2wrEIixOgFqmsMdJrgwuSoij4nQaKsoxNWMLd/VuEh
-TwOg8l+YzjD5Q9XAgIUHX07w0Zvzjs3vfvmhGFqoQ0Jr001B6ULSP8sCeEnXZd6h
-PZUQRmrLWQYIpAE5+I7cANihag7sZ8s1WweCsbTPW5oQ6ANPJchrcoB0CLxmqc5M
-em4jdSrFt9UZ4mNITs9FU/oWpUGRcInS6Ex7mSm42IPb9FSOo5ivEBRaDp3sFjCu
-vzjnDprRxgl7KbDuFFg4U7QVH70d5vXE73JGKmmYcaARM7u4cYtLMo27Hfx6fmZK
-CtxALIe0cSpke5hOEdwToyyoIFrl06s+XyaC192ho8BDtj39uma18UOIZgX+IwTy
-KcggpKDnsuEq+hRlMnQ62rVbFiy9gTrz6pD4RqHKg5pYjI4ZEQ7p1gMwyYDrrUl3
-PIxsEo8QkXIGrht1Or3i8EF1xHRbZ7xq2M0STuozALOGGeSumSHNRdy4sbWmrsvQ
-mqhK1TmL+PtH7L+DqQFs+J+t720D80NWHZtqbqO1AnE/hBeVECDP1RUWQebbGw72
-qm15DZ6qp9DU6zPKZFl4epnDIvO7/oLeX88DBet7iyzeKOd6QFmjd617y2VfWEbJ
-wCbU22fEtMYLG9UbFnF3tmVt
-=SghI
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsP5DYbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+yf4QAIM6lMVMktr1Hqagy4xs
+RcXnu+FkKRkVhv8+IOnq1GL7hHqpJrWrAzSi3tjB2/J6bse4C0EZjgVsKbgpwIvd
+JnchKxFu+YvDndbxawBOPzXNEh7a83lug8L+pI0WC7/1puDmJdS/aCqzumyxRDrA
+BeEd1DWQ2otu3hnO1ivDo8ahzoNq3DXJCSM8hw0RoDPKRvZHGHlcb4WCCL9S10zM
+EewfHT52wcIdFO1vL93fA4UOAAsPGJZLnRcUmgrQMptxIx/3/s9IjNb0LFgkY6DJ
+JVojEbGfyMNjczENkTa9z37/8wLAuF9Y3jq/3bY9TR5USAWbWH/vAR2Z7tFZPQKJ
+U1GMzt/QcWYPvwQ1R6mIkfET6brpwh5fyOYH7GMPZ9uSrDHvZi28yc+oFw1pYIpH
+Ty3vcRCWHj/1wdNTyTTajc1ggGz8D9FAqf1dOyEZKO3aSUD2Ktzmb3tokKdldBUm
+0G7jsUSaGCGmObO/u48eAk5sD+JReyhoOXC3Xtsa5AJU+hv7Y5bfkAKtX+zVq++Z
+Rx8g22rUAJivkudxuVYuXvfKI+g0A8Blo3IKa7t09L1bWGad0ub6VWxYH4SJPhzD
+tjYYqs9eyUbO7yZC0h7pO0inU6fIH/xsg1k8cT2GhU9CJP6CzB36Oa15IE7HjusL
+raJCrBQfe0hC6KDIaAcqAfnj
+=gYun
 -----END PGP SIGNATURE-----
 
---===============6333103613239445629==--
+--===============1289536210355271094==--
