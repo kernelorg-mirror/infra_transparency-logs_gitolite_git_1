@@ -1,24 +1,43 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/slab
-Date: Wed, 02 Dec 2026 16:32:27 -0000
-Message-Id: <179622914768.2973274.14597461860126864714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/iproute2/iproute2-next
+Date: Wed, 02 Dec 2026 16:32:51 -0000
+Message-Id: <179622917179.2973572.11104954064305693013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/slab
-user: harry
+repo: pub/scm/network/iproute2/iproute2-next
+user: dsahern
 changes:
-  - ref: refs/heads/slab/for-next
-    old: 0b0985aeb9979c5fa5c3b872cecdf97ed4ed2b3e
-    new: d59573a33dcc187bf1db9fa2a254c501ffb227e5
+  - ref: refs/heads/main
+    old: 7f21855a8808f1948ced665c113184a27cceec75
+    new: a1518840a86c637e3ae982ad455708148e1bcc39
     log: |
-         7226265425e7662dfdfc6b452fd939a1b7ea037a mm/slab: drop __GFP_NOFAIL when refilling sheaves
-         73eccf8075ca5391a596d5aa44de9cf80fe83644 mm/slab: handle __GFP_NOFAIL better with prefilled sheaves
-         44afe4bbf49e7634319db6eccdd36245bcddb32b mm/slab: keep caches that drop debug flags unmergeable
-         4e0c97438c4379ce2bef5388ee600dc3f88e4e9d mm/slab: clear stale layout values in calculate_sizes()
-         7b54a887c54be8bb9979504b8f14f49e6c715845 Merge branch 'slab/for-7.5/kmalloc_nolock' into slab/for-next
-         d59573a33dcc187bf1db9fa2a254c501ffb227e5 Merge branch 'slab/for-7.5/slab_tiny' into slab/for-next
+         b71517b9fbd164024f6d3fc6999667b26abbf7b9 xfrm: rename shadowed SA direction local
+         0591210f11887b586e261450bfbf71b117c22a3f ip address: rename the shadowed parameter of ipaddr_reset_filter()
+         132fad2e121f765cad5e60b0535b7117ae355b75 lib: rename parameters that shadow globals
+         16acf5a03a9ae2dc4007c747fb9fe02ed9633a50 xfrm: rename local netlink handles that shadow the global rth
+         54be381f73e6b0333aca3dd0690622ce99daae16 tc: rename and drop shadowing locals
+         c188a75a59b81235d5a0e811520567868804ca87 ip: rename and drop shadowing locals
+         3df7c4f317f13e2884466062fd25078d2049d54c ifstat: rename shadowing local
+         0044b54dac02f7925b0bf66e84475f94dd7f413c bridge, devlink, rdma: rename shadowing locals
+         d01e6a772ad2cf60746955126f761463a3fe5628 ss: fix shadowed variable warnings
+         a1518840a86c637e3ae982ad455708148e1bcc39 Makefile: enable shadowed variable warnings
+         
+  - ref: refs/heads/master
+    old: 7f21855a8808f1948ced665c113184a27cceec75
+    new: a1518840a86c637e3ae982ad455708148e1bcc39
+    log: |
+         b71517b9fbd164024f6d3fc6999667b26abbf7b9 xfrm: rename shadowed SA direction local
+         0591210f11887b586e261450bfbf71b117c22a3f ip address: rename the shadowed parameter of ipaddr_reset_filter()
+         132fad2e121f765cad5e60b0535b7117ae355b75 lib: rename parameters that shadow globals
+         16acf5a03a9ae2dc4007c747fb9fe02ed9633a50 xfrm: rename local netlink handles that shadow the global rth
+         54be381f73e6b0333aca3dd0690622ce99daae16 tc: rename and drop shadowing locals
+         c188a75a59b81235d5a0e811520567868804ca87 ip: rename and drop shadowing locals
+         3df7c4f317f13e2884466062fd25078d2049d54c ifstat: rename shadowing local
+         0044b54dac02f7925b0bf66e84475f94dd7f413c bridge, devlink, rdma: rename shadowing locals
+         d01e6a772ad2cf60746955126f761463a3fe5628 ss: fix shadowed variable warnings
+         a1518840a86c637e3ae982ad455708148e1bcc39 Makefile: enable shadowed variable warnings
          
