@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/spacemit/linux
-Date: Wed, 02 Dec 2026 11:55:00 -0000
-Message-Id: <179621250008.2703316.15167528829053646477@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 11:55:12 -0000
+Message-Id: <179621251286.2705481.4980588728203059857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/spacemit/linux
 user: dlan
 changes:
-  - ref: refs/heads/dt-for-next
+  - ref: refs/heads/for-next
     old: fc944d2f46712e5eb09c3ef8974b44ebaf053a52
     new: e2d2c3b689275f270b4e122d9095c057e3573cc5
     log: |
