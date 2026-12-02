@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Wed, 02 Dec 2026 04:18:30 -0000
-Message-Id: <179618511097.2363302.10325657673719336142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Wed, 02 Dec 2026 04:21:34 -0000
+Message-Id: <179618529409.2366846.11814407912200296512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
-user: akpm
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/tags/mm-everything-2026-12-02-03-57
-    old: 0000000000000000000000000000000000000000
-    new: 5599b91ac2b5e1005e38a73cf7ae2d2bb3faf2ca
-  - ref: refs/tags/mm-everything-2026-12-02-04-14
-    old: 0000000000000000000000000000000000000000
-    new: 1dc4921e1fedf5ed4f27c728f1146ae05b73d9a5
+  - ref: refs/heads/master
+    old: f11c3e7e391a43a1993f137fdd8c7a760fbb1535
+    new: f9dce84d9bc5fdda5c525740a2f829539f330d3a
+    log: |
+         f9dce84d9bc5fdda5c525740a2f829539f330d3a tpm: infineon: validate the received packet length
+         
