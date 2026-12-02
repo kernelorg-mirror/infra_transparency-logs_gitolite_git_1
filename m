@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1294725284846570921=="
+Content-Type: multipart/mixed; boundary="===============0991081102475561598=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/spacemit/linux
-Date: Wed, 02 Dec 2026 11:09:54 -0000
-Message-Id: <179620979491.2667916.7508902924276880585@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 11:10:04 -0000
+Message-Id: <179620980476.2670095.2371984338547934709@gitolite.kernel.org>
 
---===============1294725284846570921==
+--===============0991081102475561598==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/spacemit/linux
 user: dlan
 changes:
-  - ref: refs/heads/dt-for-next
-    old: 126a16a9a2f24c8169234d397a2209aba41c296b
+  - ref: refs/heads/for-next
+    old: 915b15bafd289c4d1074af179cae5e7a4dca83a5
     new: fc944d2f46712e5eb09c3ef8974b44ebaf053a52
-    log: revlist-126a16a9a2f2-fc944d2f4671.txt
+    log: revlist-915b15bafd28-fc944d2f4671.txt
 
---===============1294725284846570921==
+--===============0991081102475561598==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-126a16a9a2f2-fc944d2f4671.txt
+Content-Disposition: attachment; filename=revlist-915b15bafd28-fc944d2f4671.txt
 
 7014d2653ac9309118a71fa8002acc9f8c04d0da riscv: dts: spacemit: k3: Rename PMIC node
 c3e12d0df93a3b5750b2d99b10b4100ec3fd4485 riscv: dts: spacemit: k3: Use Pin Macro
@@ -40,4 +40,4 @@ c522b2438dd2ab4044aab836b9a6aaaddebaac85 dt-bindings: riscv: spacemit: Add K3 Co
 8a8b931b91711d16dcf3d52f442a8607d8e80beb riscv: dts: spacemit: k3-deepcomputing-fml13v05: add rfkill node for Bluetooth
 fc944d2f46712e5eb09c3ef8974b44ebaf053a52 riscv: dts: spacemit: k3-deepcomputing-fml13v05: add WLAN power regulator
 
---===============1294725284846570921==--
+--===============0991081102475561598==--
