@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 02 Dec 2026 00:59:43 -0000
-Message-Id: <179617318306.2209760.13038998247731864376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Wed, 02 Dec 2026 01:02:06 -0000
+Message-Id: <179617332603.2218118.5137278358499524995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
-user: groeck
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 9065639a1dc37aef1fafcf5c0f32466219debd79
-    new: df146790ce61af674924e65a80b71a98484cfc7a
+  - ref: refs/heads/master
+    old: ac69c149f965b55e85798e516cb66e2bceb63f00
+    new: 23eac23279b6c114ad70a176b6dd546e88a981f8
     log: |
-         0c7248e634d09dc886c13e0b5f28e51f78995c52 dt-bindings: watchdog: maxim,max63xx: Add wdi-gpios
-         df146790ce61af674924e65a80b71a98484cfc7a watchdog: max63xx_wdt: Add support for specifying WDI logic via GPIO
+         23eac23279b6c114ad70a176b6dd546e88a981f8 bpf: Orphan prefetched sk on skb_do_redirect
          
