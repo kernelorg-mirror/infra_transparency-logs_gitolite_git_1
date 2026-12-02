@@ -1,23 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 02 Dec 2026 16:12:44 -0000
-Message-Id: <179622796432.2955663.3964067668919290270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 02 Dec 2026 16:12:49 -0000
+Message-Id: <179622796902.2955868.8245220246244520100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regmap
 user: broonie
 changes:
   - ref: refs/heads/for-next
-    old: 836cbaa83ebe55a55c8597c771222293f976197e
-    new: fc7af56b230b39863ea6727449269057d85c5253
+    old: 4d52fdfcf1b3bbe670353aceddd4064b43be6a3c
+    new: d328ef3851eea469f5396aaf988f15abe9c9ee74
     log: |
-         d8d4f9e00b063e8c18af8ad03cba75fe2ac73ebc ASoC: cs35l56: Add module parameter to allow factory calibration
-         003beae76817f704dfb5322b95405a425d82ee6d ASoC: wm8993: Fix unbalanced regulator disables on remove
-         c187d0ead70a82ee0194dc7602ec216e25753164 ASoC: rockchip: rockchip_sai: Fix hclk and runtime PM handling in probe
-         fde8b172a6e2327ac3663928b299f083c822a3b6 Merge asoc-linus into asoc-next
-         fc7af56b230b39863ea6727449269057d85c5253 Merge asoc/for-7.5 into asoc-next
+         e648012fd3211f6a07c43fa96bda6f89ad6efbc1 regmap: Don't free the bus context when devm init fails
+         a0ca2536454a1b4af16d388993e3278ed7089f04 regmap: mmio: Free the context if regmap init fails
+         d6325a28b23c64e17c8c77318272815597c45c68 regmap: Fix bus context frees on init failure
+         e695feb1cb20a73e94d9cbf2dbc3c81c5cebde79 Merge regmap-linus into regmap-next
+         d328ef3851eea469f5396aaf988f15abe9c9ee74 Merge regmap/for-7.5 into regmap-next
          
