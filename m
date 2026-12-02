@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 02 Dec 2026 12:17:59 -0000
-Message-Id: <179621387945.2722471.10675863410713207473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 02 Dec 2026 12:31:04 -0000
+Message-Id: <179621466476.2732610.8461932730646552926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
-user: jack
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: pabeni
 changes:
-  - ref: refs/heads/for_next
-    old: ffe1e23e5036c64a580ed581a57aff04a0e1e524
-    new: cf6df6ba8a5b3f61cc03771844cf71ac98580b14
+  - ref: refs/heads/main
+    old: 3a3cf3118f1f4fa3b5a51f5d88b27dd43737c380
+    new: fe4597b13a535ebf999053d2ed9993ec534be192
     log: |
-         2fe5b9c6f66dfab22f81a566b7c3c42390dd9adf ext2: validate directory entries before rename
-         1400161d209ea81d6f720a82fe8ebd732c203246 udf: parse umask, mode and dmode as octal again
-         cf6df6ba8a5b3f61cc03771844cf71ac98580b14 Merge udf mount option parsing fix.
+         fe4597b13a535ebf999053d2ed9993ec534be192 sctp: diag: fix stack garbage in IPv6 scope_id during dump_one lookup
          
