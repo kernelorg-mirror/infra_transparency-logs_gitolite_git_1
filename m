@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Wed, 02 Dec 2026 17:28:22 -0000
-Message-Id: <179623250224.3019266.9691410737085919760@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 17:29:23 -0000
+Message-Id: <179623256328.3019863.14524733324032857103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: c187d0ead70a82ee0194dc7602ec216e25753164
-    new: 1f94baf1ef7d426ec44893e3f3ad6e6027bb9812
+  - ref: refs/heads/spi-7.5
+    old: 1ce9be23c0e4ab6dc0df8aca2a526b9aed435032
+    new: eed44f1444bc05623f4c46b1ccb49957e2887640
     log: |
-         16b4c621221cc91179658b993b82e4d285bc7b51 ASoC: SOF: Free pin bindings on widget setup failure
-         863a41aa079fcfa8f9aa655a3790255991f09103 ASoC: pcm512x: Keep the no-PLL constraint in the private data
-         eac5de226775474100b5a6ca9e120d9eb8b67aa4 ASoC: wm8994: Put the MCLK clocks when the codec is unbound
-         1f94baf1ef7d426ec44893e3f3ad6e6027bb9812 ASoC: fix devm use in pcm512x and wm8994
+         eed44f1444bc05623f4c46b1ccb49957e2887640 spi: Fix controller reference leak in acpi_spi_device_alloc()
          
