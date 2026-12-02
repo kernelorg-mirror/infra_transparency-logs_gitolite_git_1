@@ -1,56 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============7051934137325169572=="
+Content-Type: multipart/mixed; boundary="===============7242921666559741970=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 02 Dec 2026 09:15:23 -0000
-Message-Id: <179620292372.2580827.18070514770086756472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Wed, 02 Dec 2026 09:20:32 -0000
+Message-Id: <179620323297.2584837.11672918457903690848@gitolite.kernel.org>
 
---===============7051934137325169572==
+--===============7242921666559741970==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
+repo: pub/scm/linux/security/vulns
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/usb-linus
-    old: 3a8ea89f018971d8b595ebf61022871d991a0299
-    new: e97963853647730d1bfa170afd95c30a683b6f02
+  - ref: refs/heads/master
+    old: f0d6dd809aff2159b0fe865c237778b7ffa3b6ca
+    new: f0aec6d64fea982f1c7c83ab1b7b9ca9c5e864b5
     log: |
-         e97963853647730d1bfa170afd95c30a683b6f02 usb: gadget: uvc: fix oops on a premature STREAMON
+         f0aec6d64fea982f1c7c83ab1b7b9ca9c5e864b5 proposed: Add Allen's v7.3.6 results
          
 
---===============7051934137325169572==
+--===============7242921666559741970==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796202917 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1796202917-d409f57fa77b9696c4f2c9e39b4ee82ccab2797f
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796203232 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
+nonce 1796203232-44636f9a016692888872566f6bb47550191eedb9
 
-3a8ea89f018971d8b595ebf61022871d991a0299 e97963853647730d1bfa170afd95c30a683b6f02 refs/heads/usb-linus
+f0d6dd809aff2159b0fe865c237778b7ffa3b6ca f0aec6d64fea982f1c7c83ab1b7b9ca9c5e864b5 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsP4aUbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+YhYP/RmUnQNrXqQ2ihlsFPv9
-AmIOhOXGLEzWS0ojDj3PTuO32r1BxtJOs1kVCKp8kf5YtX1aP5taQrIzN+IZHG1K
-KiJbXkZKcnbc2G1dgb8GY6wnRrREWGWSf2cwUwbC4QH3TmV/nyEX/VDco3DH3ZKo
-z+FM27Htok/zTjgkc32GkUqRBME8yf7X3Go1xZnWnq6FH3ZJq7uDQcYMC2AICqVt
-QcMUrNSUtru4YTjWt5E4yscwgW9aonxpCoDn6cCTofRrxHdCdo/BjW7bdtRHMj+i
-oib1JOY4/sLcqRsclqyj9p4jVHRrwg/NoAPq3OEPeUpaeXQOXF4ROuBeMOGXPpQp
-sezBqAa59/8TOslmpZkmCUijsB8LHndostBJUrqC/v3C+MdF/TPcQ6cFCCwQ5GH2
-AN/dA+0d3l7kVlzVtp83Bb+IBgPUeLJd0KVcqnb6/jdN/3JT0g2gZzdus1sJT7Kq
-XTknReWZnUUDboVWB8Box/hvo1Bx26nOGiRTqcCIX+r7FbCm2qP0gqGAp24fTJqk
-iONM0ST30CNWq7x5oUWUqj2M7goqavmv7+Mqch7YVDUdDFuodnO+XkUoabitRhM5
-k9CWOeeiwEZBBwdDElQOR/tN8axExDrWFeHVL7Ugk7rOVYivtCZlWVw4Yc4z8+Sv
-tj0BAbZTzMa6OWlXsAYZJYh1
-=DUjn
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsP4uAbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+9SYP/ivSinQ0gmJClnKRHn92
+AudRmB+OemxUNvj0HVUIQsCoHpJef0bPNWeTRVbIJP99lwso9oWCGqYLFLERrGA/
+GS5B0RxfowH/SWchVvk0LvVudLdq4yyPlpPX4uzxQNjhzTjLJ2umCd5yFMYwDwuA
+yAwz+3Epfy4PH41pqV4nzwp4xdDYY61HpC7cqI9/uQWEVgkbMaqLoS2VxTpJeYJi
+hrLkhNUf0PDuz5XJnJ9DhkkLgqC64Mg3qm8ERlY+4m4+M55n6qc53CON2/mDR9yo
+wKufkEdqLiopcWcT2EtWUQqYSx9XqBoVcjWGLSnHKdUESkdS44zYtEvwZk4qON2r
+NRV6muopBpu0W043iVA3Kb0/GGyuo6EkrUzLAC+RmdeGR3YYjhJkuD/u/72NwC0L
+tUHDX+SRv5TQi2dwFHHUX3lROJAp2QSTch3vksK4FKS1/AS0xt5Eluy+/D3x+Zlk
++xUSeLECZ89AcwCIR4e8IG4AGio0ziDepH0SfkxktRgwF/kelFjXoDPmKCgO+kNE
+7mTA5Yb7vZOlAxmIw55GhnA98ZKn6DOHPBi+TDbLYjBLXrCF1GiVnvk656XpDmio
+3dYUScV7hgsm0eFD+x6d0ytiXcDEB49DKJBy5mB1NI4e0XwkC4wEi7aIAFHQbTZi
+jiNyQ+zVXRLoQbc6ki8mSWQJ
+=DLBG
 -----END PGP SIGNATURE-----
 
---===============7051934137325169572==--
+--===============7242921666559741970==--
