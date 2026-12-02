@@ -1,33 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iommu/linux
-Date: Wed, 02 Dec 2026 08:31:42 -0000
-Message-Id: <179620030229.2546988.7231546256778932348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 02 Dec 2026 08:35:10 -0000
+Message-Id: <179620051004.2550203.14910695313474229197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iommu/linux
-user: joro
+repo: pub/scm/linux/kernel/git/rdma/rdma
+user: leon
 changes:
-  - ref: refs/heads/apple/dart
-    old: b6a9fa34ce4187cb69d3c588a4bbffc31ce5db8f
-    new: 5a2a66567c44dc335b4477727b7b45de8ffe4a76
+  - ref: refs/heads/wip/leon-for-next
+    old: bcf6cf321498814ccf4571e3caddb112cd257bf8
+    new: a7f7039d3346d98ddae3536eab688f065fa79848
     log: |
-         5a2a66567c44dc335b4477727b7b45de8ffe4a76 iommu/apple-dart: Properly check the error
-         
-  - ref: refs/heads/fsl/pamu
-    old: d2ec439d33365e49309abb46c34bb7124dbbdd95
-    new: 527e4768e25b7d0f727a28a2ac13489442ef8dc0
-    log: |
-         527e4768e25b7d0f727a28a2ac13489442ef8dc0 iommu/pamu: Consolidate pamu_domain_init() error handling
-         
-  - ref: refs/heads/virtio
-    old: b6a9fa34ce4187cb69d3c588a4bbffc31ce5db8f
-    new: c6badf68f545565708f98fa75900f980ac7f6904
-    log: |
-         74ccd917834fd83dc83a8792723afb065e76b6a8 iommu/virtio: Fix out-of-order teardown in viommu_remove()
-         97258bbb1ce4f374a0f0ca3798b8920f01efcd77 iommu/virtio: Prevent driver unbind via sysfs
-         c6badf68f545565708f98fa75900f980ac7f6904 iommu/virtio: Add device links for endpoints
+         a7f7039d3346d98ddae3536eab688f065fa79848 RDMA/mlx5: Don't WARN on a user iova that can't be mapped
          
