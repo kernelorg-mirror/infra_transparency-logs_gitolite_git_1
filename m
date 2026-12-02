@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mic/linux
-Date: Wed, 02 Dec 2026 15:24:17 -0000
-Message-Id: <179622505724.2915967.16876189996763258489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 02 Dec 2026 15:32:07 -0000
+Message-Id: <179622552727.2922810.15720168984597958309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mic/linux
-user: mic
+repo: pub/scm/linux/kernel/git/broonie/spi
+user: broonie
 changes:
-  - ref: refs/heads/next
-    old: e39d4badb631f2b1fe6dafd4e988cd2da81a6b9b
-    new: df765043109627e545779ed8971775b4d59808d4
+  - ref: refs/heads/for-7.5
+    old: 54e7c4d96475194293a42bde1573744c03911529
+    new: 1ce9be23c0e4ab6dc0df8aca2a526b9aed435032
     log: |
-         df765043109627e545779ed8971775b4d59808d4 landlock: Clarify namespace and capability permission boundaries
+         1ce9be23c0e4ab6dc0df8aca2a526b9aed435032 spi: Only use software node name when explicitly provided
          
