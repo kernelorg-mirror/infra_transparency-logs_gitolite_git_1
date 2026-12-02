@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7344265044377844485=="
+Content-Type: multipart/mixed; boundary="===============0839505159107502537=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 02 Dec 2026 07:21:59 -0000
-Message-Id: <179619611906.2493211.1643553073346400970@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 07:22:00 -0000
+Message-Id: <179619612052.2493332.9265835500896260503@gitolite.kernel.org>
 
---===============7344265044377844485==
+--===============0839505159107502537==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 4c508ea2c29a919e3c813147dddd620428bb7d77
-    new: 1a7610248a3802e38124ce66b07eef12277be9a0
-    log: revlist-4c508ea2c29a-1a7610248a38.txt
+  - ref: refs/heads/mm-unstable
+    old: 4bffe3da0065e60f45a0b96f7460e5e7f7d2b63a
+    new: e685fdf67323bade713c5f81015eda5094b3261b
+    log: revlist-4bffe3da0065-e685fdf67323.txt
 
---===============7344265044377844485==
+--===============0839505159107502537==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4c508ea2c29a-1a7610248a38.txt
+Content-Disposition: attachment; filename=revlist-4bffe3da0065-e685fdf67323.txt
 
 c10a3664e3a67186413b5ed1d8e7dd0d70860bb3 mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
 c66912d6e0beb291786154849f4ab69901d1e607 mm/damon/core: fix damos_walk() hang with zero watermarks interval
@@ -540,56 +540,5 @@ d09bbd750e0df278cac505c28db29edd959ceae6 mm/filemap: avoid retrying faults on uf
 c01e0e51d82d1e6b78af64dbe6e21fd1786f35b7 mm/userfaultfd: drop fork context reference outside event_wqh.lock
 93a7f15cc4464a60f722fdd980db2ea1f1d4e6c9 zram: avoid rollback UAF in zcomp_cpu_up_prepare()
 e685fdf67323bade713c5f81015eda5094b3261b zram: publish streams under lock in zcomp_cpu_up_prepare()
-2647719a51252a98e2bdc6aa4bbad10e1963473e mm/huge_memory: set memcg_data before a split page leaves the folio
-99dc48d89cffc272b3ad939d9c2b7eedac9954b1 mm/huge_memory: explain memcg_data ordering during a folio split
-ef7ffe1de73d6f880a523c8dbe3c42aae0023f8c mm/page_owner: also check PageTail before reading memcg_data
-8d49835bb16fcb8d40563ac9b3ea37a7710116f0 mm/bpf: always flush memcg stats when explicitly requested
-c71d8a1bad79544a91e3de539e18aca22538d7aa mm: vmscan: fix inverted free page check in allow_direct_reclaim()
-515bf9fbdb60ecb2a649e06635f7cb19e84fc6c9 coda: never point a file's f_mapping at a container's mapping
-f46752213e19e941208a858590bcbe259cc5cf57 mm/madvise: don't declare OOM for MADV_WILLNEED swapin
-7a7837a73ff3b8bceec233c96fbee1cfeee765ba mm/mprotect: fix unpaired notifier start at address 0
-589d4ca8a1b971853c3af671cb88f0f62c09a624 fs/proc/task_mmu: write-protect only with ptrace attach
-ea36a39de4697e2428b56eadada624b96521cc24 mm/secretmem: keep locked memory accounting until inode eviction
-74c7e211d3bd97c309bda1256798d9e78d04d326 mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()
-21d4475a57f52f3781096c20a649d706d80ef463 zram: allocate comp only if it is supported
-c235a6baf2e017b5e8d839756e2d550351fce0eb zram: validate level before allocation in zstd_setup_params()
-7bc3ef9a7efb651370b1974dfbd9214b10371223 zram: defer wb_ctl allocation in writeback_store()
-db80c884d5310e79c965599ef0f75c494a6edca6 zram: remove out label in recompress_store()
-b5aa52a2408e707d3bc241aecc96d014bde61a00 zram: create debugfs dir after register_blkdev() in zram_init()
-2f99df5e583f8423fc7167a690cf6d58bfcaffca zram: respect 80-cols limit in zram_meta_alloc()
-a6fb8ad4fb00d70b040e3ca9828d764a345e836d zram: rename mark_idle() to mark_slots_idle()
-a36a781daf0d369919a59c4cb913f40de448d7f3 mm/hugetlb_vmemmap: remove the vmemmap savings boot message
-82207fba7c773b4981129aa03ab9d59034c1da7b mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers
-00527bd31b9675e39386311bc6797190a03cdac2 mm/hugetlb_vmemmap: drop the redundant hstate argument
-b69ea5b76943ec4a9ec28298a7f786b6595b39e8 mm/hugetlb_vmemmap: open-code free_vmemmap_page()
-01cb1b2b2473312c7c6be75c51f465957f448e01 mm/hugetlb_vmemmap: drop obsolete restore refcount warning
-f5df8b99f71e2e4c4eadefe5ffa8c3e61b261010 mm/vmemmap-optimization: centralize the vmemmap optimization support check
-6ca88087b1f09c6fb5c588fb918db12463239c63 mm/mglru: rename the generation offset in lru_gen_folio_seq()
-6bac8f8d53647b1fe41ee68af0df223e1ace0419 mm/memcontrol: allow update of LRU statistic without holding LRU lock
-041a841985190e0071af0faf7562475733a56290 mm/memcontrol: avoid potential counter leak when reparenting local stats
-a415cc52c16e3762e9241a87afa2d374bc039b38 mm/mglru: make generation page counters atomic
-52f89d414e7d70936b54f7a94f626f3f17550fea mm/memcg: add folio-based lruvec live helper
-091d6896b19c1f188eaca448720a205e31232740 mm/mglru: skip the flags cmpxchg when nothing changes
-dac83949cfa9a91c9b79ab198035ceda3a5a9024 mm/mglru: frequency guided workingset promotion (MGLRU-FG)
-6d75076742e35712fe3778d7dd0505bb84f408e7 mm/mglru: make folio lru referenced times count a generic API
-1dcee19d47189e5fec7c3f2ed9c94ba72d6d5848 mm/mglru: move add/del LRU size accounting out of lru_gen_update_size()
-fb8e657f57c81c3f9c34a36ad100849d47b78592 mm/mglru, gup: mark folios referenced via a fast helper
-f9a685c36716cb4f6f3ffecc4a857a511914f13e mm/mglru, smaps: convert to LRU refs based operations for MGLRU
-9b4af2cc8c5cdfb15e98b55cc185db065ff169ab mm/damon: convert to LRU refs based operations for MGLRU
-e21fb0a356c2f2cf79e9905e0efcab0f77fb8ebd mm/khugepaged: convert to LRU refs based operations for MGLRU
-872845d6c5fc82f77287c1c1b3af11b488b75672 mm/madvise: adapt for LRU refs based operations for MGLRU
-31720ce2e3fcfc71c41f9e1a4fdea06f6119548a mm: factor out folio_mark_accessed_vma()
-6422814813e03bee193f2a772f6436c324cb8449 mm/huge_memory: mark folio as accessed more accurately on split
-f646e0ad87878247e043a9bcc6467a8d158546f4 mm/mglru: make PG_workingset helpers work based on folio LRU refs
-97dd4d68e0ca4f02888d0f923807c98a9775b77d mm/mglru: folio LRU refs based active/inactive number accounting
-b763dbdf77773277616a84f3da53c4e489803ba9 mm/mglru: make folio_inc_lru_refs lruvec lockless
-b454ac54f8fdfeafaa7433e7a5b9408c9116f597 include/linux/rculist_nulls: add hlist_nulls_add_behind_last_rcu()
-f9ce94ecc48a1b7944de8c8dca601e8a4e7a58fc mm/vmscan: move code to lru_gen_{add,del}_memcg()
-6a14dfa23a912c105714216e2875ecf11e9e402b mm/mglru: cache the last memcg node, make tail insertion constant time
-2507dd730e66cd515954bbf663f833850181130c mm/mglru: avoid redundant rotations of young memcgs
-73675cc5f66be55ab24dba01ca8459f036f33d55 mm/mglru: reschedule between memcg reclaim attempts
-c6e527656eb88b83a8cecc2dfe635379474e8345 mm/hugetlb: serialize subpool release with folio reserve restoration
-2a5248ecbf793c1346efdf503c3b4b473c3b5149 mm/compaction: do not skip the free scanner's periodic lock drop
-1a7610248a3802e38124ce66b07eef12277be9a0 mm/zsmalloc: remove shrinker
 
---===============7344265044377844485==--
+--===============0839505159107502537==--
