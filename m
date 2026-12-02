@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Wed, 02 Dec 2026 17:36:08 -0000
-Message-Id: <179623296841.3027778.11696973085438413161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rcu/linux
+Date: Wed, 02 Dec 2026 17:36:09 -0000
+Message-Id: <179623296953.3027877.4230023916390223153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/linux/kernel/git/rcu/linux
+user: jfern
 changes:
-  - ref: refs/heads/pending
-    old: 86a490d73d8d299be3aece112eeade894d1d7914
-    new: 0517d60096eef290c65fa60a71bbdabd0fdc4e1c
-    log: |
-         0517d60096eef290c65fa60a71bbdabd0fdc4e1c wifi: ath10k: reset TXBF before taking the vdev down on disassoc
-         
+  - ref: refs/heads/dev
+    old: 0000000000000000000000000000000000000000
+    new: 7c5d6e978b03d7d1e028adfbfed3ea41823a172e
