@@ -1,56 +1,42 @@
-Content-Type: multipart/mixed; boundary="===============7200579198138146130=="
+Content-Type: multipart/mixed; boundary="===============7422121615801670804=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 02 Dec 2026 14:19:33 -0000
-Message-Id: <179622117346.2868269.2991412913133549436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhiramat/linux
+Date: Wed, 02 Dec 2026 14:22:47 -0000
+Message-Id: <179622136717.2871676.11221350395143310062@gitolite.kernel.org>
 
---===============7200579198138146130==
+--===============7422121615801670804==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/soc/soc
-user: krzk
-git_push_cert_status: Y
+repo: pub/scm/linux/kernel/git/mhiramat/linux
+user: mhiramat
 changes:
-  - ref: refs/heads/for-next
-    old: a9159786d84a95ae039ab8b25b313c98bdd22ca7
-    new: 95e3d33c69117b13561e96036d363f214225bce2
-    log: |
-         95e3d33c69117b13561e96036d363f214225bce2 soc: document merges
-         
+  - ref: refs/heads/topic/wprobe-v2
+    old: cc9b026f4668f400cac390dd92035a361412e69f
+    new: 24f59f34a751a5bee8b0e5ecc57dbf263860e0fb
+    log: revlist-cc9b026f4668-24f59f34a751.txt
 
---===============7200579198138146130==
+--===============7422121615801670804==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-cc9b026f4668-24f59f34a751.txt
 
-certificate version 0.1
-pusher krzk@kernel.org 1796221172 +0100
-pushee kernel.org:/pub/scm/linux/kernel/git/soc/soc.git
-nonce 1796221171-a132cadd9310951c0e8411655e6612bdbf407356
+e159a2ddb2e2004f69f15cd0cd46cc583b7bc37d tracing: Roll back soft-mode and trigger-mode refs on register failure
+561792eba1560b856f0407d7941803ddbd907ad4 x86/hw_breakpoints: Add arch_modify_local_hw_breakpoint_addr() API
+9bb7e2de1d9e069c9bc8d726661bf95163701cc4 HWBP: Add modify_local_hw_breakpoint_addr() API
+9c34130bf2ab87e405816ad9490b436e36e77001 perf/hw_breakpoint: Add register_wide_hw_breakpoint_cpuslocked() API
+2e811e81bbd24bc58c916600ebb40e80f4798677 tracing/wprobe: Add wprobe (watchpoint probe) trace event support
+88f9f5718cc81cc22ca7a33dcf8a1da475814487 x86: hw_breakpoint: Add a kconfig to clarify when a breakpoint fires
+baf099f173791543a620454f7f783e7baf4180c7 selftests: tracing: Add a basic testcase for wprobe
+5d8359ad23920ebd590d6bd6682a0e785cab3cca selftests: tracing: Add syntax testcase for wprobe
+92a08965f907ff8723d381eb0e1747f13727323f tracing/wprobe: Add set_wprobe and clear_wprobe event triggers
+d6ded74048b4029614075ffbda7706338bf828cb selftests: tracing: Add wprobe trigger testcases
+003e6fab026d03c3ed050f08495b152df838d1c8 tracing/wprobe: Support BTF typecast in fetchargs
+24f59f34a751a5bee8b0e5ecc57dbf263860e0fb tracing/wprobe: Support BTF struct offset resolution in set_wprobe trigger
 
-a9159786d84a95ae039ab8b25b313c98bdd22ca7 95e3d33c69117b13561e96036d363f214225bce2 refs/heads/for-next
------BEGIN PGP SIGNATURE-----
-
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsQKPQQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD1yjqD/9+SB3KO+cWIDqfUu01hkfBro9KK4AlyORp
-9KILv+PYNRr0vC7jcfOJssyT+HengjnZ72mxLikHM19ylQG17u4R1ryPCQYhJBoo
-ND/n/E6zbedwt0tHT2opZBkcFMoga/FpHPeXKhUMJSMc4tjXv0EG9bGuhAgbOaW6
-R6H92tR+zJGI7XIB3bxMCK0whnXsLRh2UQwOd4G8G5mEv/vTlGA4gPOujk4huIR1
-cxBvSmnZg9LG0Tp6NCcRYghxVBiBqYFvEyc0uACV1IdrxdssmFcykk89pyv3x4aX
-vKuGcKLSlKCR5A7UotbG+L4CyadJcY2YasZIqhwEuflEaqfPGPBQnXBRFPucFRD6
-agwxzYnQnAs1+kFsHHqcUsyGLZylOIjgke0jHUwtF28V50qYNmuqZSEGLxA0YsDI
-3yNEJJBRgHTQcuT9o6pZunGSRtcGKfD8roVY0QFGc6dqFHA14LCnJ/0sMjW846E6
-cxbxM7GDgVJlnFEsRjxbfEl0EFlpxhBJG5cXBuhIPS7znrlhH4trvwRDwLFrBDgq
-XXbRBBS+vbg/1UdNBtifEvPZrCMHacTPVjoX0g2hW15nKqvmJFROMOJ0/NUQsFG7
-40q0Steur65VtAR7fU955YJVfrH0hg1P3/lKc4JwEmAa12Fjolmy3Q0NXjS2EZE6
-dZC4REw4+Q==
-=QXff
------END PGP SIGNATURE-----
-
---===============7200579198138146130==--
+--===============7422121615801670804==--
