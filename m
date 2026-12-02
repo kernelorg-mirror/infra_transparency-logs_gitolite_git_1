@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5592459027793120391=="
+Content-Type: multipart/mixed; boundary="===============3219955750507114835=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 02 Dec 2026 02:30:29 -0000
-Message-Id: <179617862925.2284520.11913438059651811680@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 02:30:30 -0000
+Message-Id: <179617863073.2284707.11814598524205359327@gitolite.kernel.org>
 
---===============5592459027793120391==
+--===============3219955750507114835==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 0bbbdf85abf48b019cb8dd7a6e87f0a8995fdcd2
-    new: 4c508ea2c29a919e3c813147dddd620428bb7d77
-    log: revlist-0bbbdf85abf4-4c508ea2c29a.txt
+  - ref: refs/heads/mm-unstable
+    old: cee8d70a6bb516f19764111023e7227b3a41f015
+    new: 4bffe3da0065e60f45a0b96f7460e5e7f7d2b63a
+    log: revlist-cee8d70a6bb5-4bffe3da0065.txt
 
---===============5592459027793120391==
+--===============3219955750507114835==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0bbbdf85abf4-4c508ea2c29a.txt
+Content-Disposition: attachment; filename=revlist-cee8d70a6bb5-4bffe3da0065.txt
 
 4ffc300a192cb8bdd8355163158fb7daffb6e23d mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
 e9627fdeac4e30d6fbc909bfcc44d2a016ace1a0 mm/damon/core: fix damos_walk() hang with zero watermarks interval
@@ -544,29 +544,5 @@ fbcedf1a10b425a5f3b951694aa0c9107ccdbbaa mm/userfaultfd: account memory allocate
 95f13bf8129c57ed8970b4523d674e3d444329f3 mm/userfaultfd: drop fork context reference outside event_wqh.lock
 8850587258e9c6c050be474b659636c13da77721 zram: avoid rollback UAF in zcomp_cpu_up_prepare()
 4bffe3da0065e60f45a0b96f7460e5e7f7d2b63a zram: publish streams under lock in zcomp_cpu_up_prepare()
-c5865f6a6af07f01527a3a24942f2b53dd3194fa mm/huge_memory: set memcg_data before a split page leaves the folio
-2a6cdba065fb0de5cc4b6bf827d0d210d47e5c13 mm/huge_memory: explain memcg_data ordering during a folio split
-fe9b7b0807da77b17afdc6571feb9f3040ae492f mm/page_owner: also check PageTail before reading memcg_data
-f2c86d2b7f002a33b2d06f19200b54b410213cf4 mm/bpf: always flush memcg stats when explicitly requested
-4b11f11e4def1dc9c45a19bb1868bb58b85c5d45 mm: vmscan: fix inverted free page check in allow_direct_reclaim()
-a24224d098d23780272d20b89744e89ca40db30f coda: never point a file's f_mapping at a container's mapping
-92e5b7d083cabd8e195c83a11a90123d06baebea mm/madvise: don't declare OOM for MADV_WILLNEED swapin
-acb8fe7935c288e2128a3714351c6a27627da5f6 mm/mprotect: fix unpaired notifier start at address 0
-986c8e9998b85cd41b3f942d2ad8d11fe3a13568 fs/proc/task_mmu: write-protect only with ptrace attach
-597046a5ea2017ab7a9bd4de121270b269056bf0 mm/secretmem: keep locked memory accounting until inode eviction
-3f8eac79149bfb309cc10be7bfaa5f7cb263b6dd mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()
-3e0a3208a2bc6f592ec8a0e2a6eb53cde5e4e6ab zram: allocate comp only if it is supported
-f3a3bb9e24468b58ce0e68f8f67feb203779cd5f zram: validate level before allocation in zstd_setup_params()
-eca53c521932211ce435a44c9c1282e329aab7b9 zram: defer wb_ctl allocation in writeback_store()
-d2eda42d203fb6b19edae146315ca91d2c688a76 zram: remove out label in recompress_store()
-83ae585ac614137f3ed4a44583eaebb6694d223f zram: create debugfs dir after register_blkdev() in zram_init()
-69265467dd2a42b123d856569b1b6b94f6fcfe24 zram: respect 80-cols limit in zram_meta_alloc()
-670b3004900f2e516c2e5709fade52ae23f0f2a9 zram: rename mark_idle() to mark_slots_idle()
-f3dbaa9d8f612aacc74285564f260ac7ff6aa3a8 mm/hugetlb_vmemmap: remove the vmemmap savings boot message
-132c48330f8308671deca472dc264c8f19560d03 mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers
-251bbf90d656b34a415cbe3e794f215712715734 mm/hugetlb_vmemmap: drop the redundant hstate argument
-2e14dbba76eae7c086b87702abee83c34e126c35 mm/hugetlb_vmemmap: open-code free_vmemmap_page()
-90a41085cbac6a496d87d9d90654a19356c543fe mm/hugetlb_vmemmap: drop obsolete restore refcount warning
-4c508ea2c29a919e3c813147dddd620428bb7d77 mm/vmemmap-optimization: centralize the vmemmap optimization support check
 
---===============5592459027793120391==--
+--===============3219955750507114835==--
