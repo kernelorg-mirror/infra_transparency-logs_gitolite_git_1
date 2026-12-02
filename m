@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Wed, 02 Dec 2026 09:44:38 -0000
-Message-Id: <179620467830.2601646.14179489005952521324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 02 Dec 2026 09:55:52 -0000
+Message-Id: <179620535291.2611603.6911404182884293213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
-user: linusw
+repo: pub/scm/linux/kernel/git/davem/net
+user: davem
 changes:
-  - ref: refs/heads/b4/ux500-epod-regulator-removal
-    old: 2577eafd53f2b72f9675ed5551d839720d290911
-    new: e27b19ca192539b5d26c6dcd27f32816dd0f77e6
+  - ref: refs/heads/main
+    old: 0d39bf81267861742b80d5f1c52e8a63e9ca0ca1
+    new: b6c8f45ed340f00bf2004d407cf7316fe3e24c48
     log: |
-         56a67707071bb4d4500896381dc7cb715498934a Let's just merge this, it is ACKed and prerequisites are in place in the powerdomain subsystem.
-         e27b19ca192539b5d26c6dcd27f32816dd0f77e6 mfd/regulator: db8500-prcmu: Remove EPOD regulators
+         b6c8f45ed340f00bf2004d407cf7316fe3e24c48 pfcp: drop packets until the device is initialised
          
