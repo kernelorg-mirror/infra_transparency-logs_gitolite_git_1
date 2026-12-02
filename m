@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4705285798183388031=="
+Content-Type: multipart/mixed; boundary="===============3965867127177018484=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/frank.li/linux
-Date: Wed, 02 Dec 2026 22:38:01 -0000
-Message-Id: <179625108180.3259288.10271060885024980442@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 22:38:05 -0000
+Message-Id: <179625108581.3259629.18172696789537686389@gitolite.kernel.org>
 
---===============4705285798183388031==
+--===============3965867127177018484==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/frank.li/linux
 user: frank.li
 changes:
-  - ref: refs/heads/for-next
-    old: ef563c662ac227bbaa9c511ca5a608fd67c2323b
-    new: 0c0bd321e788e0ed238dbc9ccb611653f3f44483
-    log: revlist-ef563c662ac2-0c0bd321e788.txt
+  - ref: refs/heads/imx/dt64
+    old: 3492dafd09c444461205628602ceed56cb2b6018
+    new: f6962059b46e1d39e868407306a18b44170c2267
+    log: revlist-3492dafd09c4-f6962059b46e.txt
 
---===============4705285798183388031==
+--===============3965867127177018484==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ef563c662ac2-0c0bd321e788.txt
+Content-Disposition: attachment; filename=revlist-3492dafd09c4-f6962059b46e.txt
 
 e546866e7a01cc9aaa0f6251452c87ac814859ca arm64: dts: imx95-aquila-lotus: Add internal voltage monitoring
 9334bcf3a13641d7f5327060076849c95c91326d arm64: dts: ls1088ardb: describe the on-board SFP cage
@@ -45,6 +45,5 @@ cc5ba83f5c81c86b7290449a7f4d231939de4565 arm64: dts: imx8mp-skov: Correct PMIC i
 c6f06f2fbd912b5826b795b4208946249c47524f arm64: dts: imx93-11x11-evk: Correct PMIC interrupt type
 20fc8910590e7310a5338ca2aefff3002399d752 arm64: dts: imx93-11x11-frdm: Correct PMIC interrupt type
 f6962059b46e1d39e868407306a18b44170c2267 arm64: dts: imx93-14x14-evk: Correct PMIC interrupt type
-0c0bd321e788e0ed238dbc9ccb611653f3f44483 Merge branch 'imx/dt64' into for-next
 
---===============4705285798183388031==--
+--===============3965867127177018484==--
