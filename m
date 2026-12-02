@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0884482350626775695=="
+Content-Type: multipart/mixed; boundary="===============6336846703462662313=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wpan/wpan
-Date: Wed, 02 Dec 2026 08:18:15 -0000
-Message-Id: <179619949508.2534810.8364662132122115638@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 08:18:17 -0000
+Message-Id: <179619949770.2534912.9479976023853836569@gitolite.kernel.org>
 
---===============0884482350626775695==
+--===============6336846703462662313==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/wpan/wpan
 user: sschmidt
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/staging
     old: b6148aaa5eb5b9f5471cc215f37eafb1299afe1c
     new: aa0363c1b535d581760ddba9bfb5f027a4edd2bd
     log: revlist-b6148aaa5eb5-aa0363c1b535.txt
 
---===============0884482350626775695==
+--===============6336846703462662313==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ ba7511b9196fc722204d174743ba71c6b70cca36 net/sched: dualpi2: refresh head timest
 0d39bf81267861742b80d5f1c52e8a63e9ca0ca1 net: ethtool: do not call get_regs() for zero-length dumps
 aa0363c1b535d581760ddba9bfb5f027a4edd2bd ieee802154: drop the extra phy reference in del_iface
 
---===============0884482350626775695==--
+--===============6336846703462662313==--
