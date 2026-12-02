@@ -1,22 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djakov/icc
-Date: Wed, 02 Dec 2026 13:52:55 -0000
-Message-Id: <179621957547.2844289.7316377266873874117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 02 Dec 2026 13:54:06 -0000
+Message-Id: <179621964634.2844969.7682255403453686983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/djakov/icc
-user: djakov
+repo: pub/scm/linux/kernel/git/mellanox/linux
+user: leon
 changes:
-  - ref: refs/heads/icc-next
-    old: 25a4c3179d31f625bf4dbd315b6544879781feeb
-    new: 1a984d27606e7a9da873df5d47ad5bac4c8cba99
+  - ref: refs/heads/mlx5-next
+    old: 8c7a99ad6d6a9e2ce2e1d705406ba7659352b91b
+    new: fa825cf0fc461f907572802724fce283ffd30730
     log: |
-         e7fd7dfa813c672d43aea2a1d0d3f4af77ac4a59 interconnect: qcom: Propagate BCM vote commit errors
-         89e1321ceebe1d0d6ddb16ee0791686d8de15372 interconnect: qcom: select REGMAP_MMIO for RPM and RPMh
-         52e16177491a5acde62534abd8d72f1eea35beec interconnect: imx: Hold a device reference for main NoC QoS
-         1a984d27606e7a9da873df5d47ad5bac4c8cba99 Merge branch 'icc-misc' into icc-next
+         0f91303c4925d5cbf1d7bac2804d0072b3a9f60e net/mlx5: Add mlx5_trigger_health_work_force()
+         107dbf73fcc3d0825f0617dedade26a242003e28 net/mlx5: Derive adversarial mode from CC guest memory encryption
+         ff25d5711f4d3bc1cb7af7b19c5ca2d224f8c2f8 net/mlx5: Add capability filtering in adversarial mode
+         4aed51404ad2c834b3d009071ff4b6118ba2250c net/mlx5: Catch too low max number of EQs
+         fa825cf0fc461f907572802724fce283ffd30730 net/mlx5: Add macros for reading log-based caps
          
