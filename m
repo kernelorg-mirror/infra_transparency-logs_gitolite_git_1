@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rcu/linux
-Date: Wed, 02 Dec 2026 21:43:55 -0000
-Message-Id: <179624783545.3217623.15041384196672184374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
+Date: Wed, 02 Dec 2026 21:46:25 -0000
+Message-Id: <179624798575.3220856.5344891930749307229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rcu/linux
-user: jfern
+repo: pub/scm/linux/kernel/git/i3c/linux
+user: abelloni
 changes:
-  - ref: refs/heads/next
-    old: 22c36a39b121ad415b2c25c30fa709cbc210fba6
-    new: cb96952118442a5590e7f323bc0f7d982ff89643
+  - ref: refs/heads/i3c/next
+    old: fa9dd321636fda4fe098124a9b9720cd61992d6b
+    new: 32fb252ec333d5d304d8b584fbd617d71d1cb45b
     log: |
-         cb96952118442a5590e7f323bc0f7d982ff89643 rcutorture: Run TREE03 priority-boost and forward-progress tests separately
+         467157f2f5baed08681fb65875b612ecd1c399a2 i3c: master: Set I2C client for dynamically attached devices
+         32fb252ec333d5d304d8b584fbd617d71d1cb45b i3c: master: Disable slave events before RSTDAA
          
