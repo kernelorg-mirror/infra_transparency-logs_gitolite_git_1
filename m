@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wpan/wpan
-Date: Wed, 02 Dec 2026 12:15:59 -0000
-Message-Id: <179621375951.2721668.7927193761668321059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 02 Dec 2026 12:17:59 -0000
+Message-Id: <179621387945.2722471.10675863410713207473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wpan/wpan
-user: sschmidt
+repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: jack
 changes:
-  - ref: refs/heads/staging
-    old: 9ab687710922af1ac7dec1374ddcf776981336ef
-    new: 3e55353ea9c71076623085df768b9d6b72a80ee0
+  - ref: refs/heads/for_next
+    old: ffe1e23e5036c64a580ed581a57aff04a0e1e524
+    new: cf6df6ba8a5b3f61cc03771844cf71ac98580b14
     log: |
-         07cea87df087ef0975aa4a65a28d1428b717ccef ieee802154: cc2520: ensure tailroom before skb_put() in promiscuous TX
-         3b5b47d6c91cf8cf4347f0ce5f282017a0b6d23b ieee802154: cc2520: flush fifop_irqwork before destroying buffer_mutex in probe
-         7e81761c90c9c74b64281b840710396e8fe77eb1 ieee802154: mcr20a: drop corrupted RX frames instead of reading 125 stale bytes
-         3e55353ea9c71076623085df768b9d6b72a80ee0 ieee802154: mcr20a: fix 1-byte out-of-bounds read in mcr20a_handle_tx()
+         2fe5b9c6f66dfab22f81a566b7c3c42390dd9adf ext2: validate directory entries before rename
+         1400161d209ea81d6f720a82fe8ebd732c203246 udf: parse umask, mode and dmode as octal again
+         cf6df6ba8a5b3f61cc03771844cf71ac98580b14 Merge udf mount option parsing fix.
          
