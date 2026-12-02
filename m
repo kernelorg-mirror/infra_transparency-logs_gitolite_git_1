@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3902893262381458958=="
+Content-Type: multipart/mixed; boundary="===============7503004737129346410=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/uml/linux
-Date: Wed, 02 Dec 2026 19:57:16 -0000
-Message-Id: <179624143608.3140064.16047365744112279677@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 20:03:04 -0000
+Message-Id: <179624178492.3143992.12522043035664259509@gitolite.kernel.org>
 
---===============3902893262381458958==
+--===============7503004737129346410==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,41 +16,37 @@ repo: pub/scm/linux/kernel/git/uml/linux
 user: jberg
 git_push_cert_status: E
 changes:
-  - ref: refs/heads/fixes
-    old: 7ea2308ccebce754fd1ac6295f26983a6878045d
-    new: 5223181839096ad60d55b98d98497e939247bd0c
-    log: |
-         1d7d3e3129ac959233b7832f9374140752afa551 um: vector: Don't clean up NAPI that was never set up
-         5223181839096ad60d55b98d98497e939247bd0c um: time-travel: don't use uninitialized fds from START ACK
-         
+  - ref: refs/tags/uml-fixes-7.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: fa419c53841ee1155d932e1c14cae3537b39dafa
 
---===============3902893262381458958==
+--===============7503004737129346410==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 7BF9099A 1796241381 -0800
+pusher 7BF9099A 1796241735 -0800
 pushee ssh+git://korg/pub/scm/linux/kernel/git/uml/linux.git
-nonce 1796241381-a9ed05c24d95c3ba40a9335f31a64525d871acf6
+nonce 1796241735-a06b67db00d41b3318279ca7ae4a6de6bb91f385
 
-7ea2308ccebce754fd1ac6295f26983a6878045d 5223181839096ad60d55b98d98497e939247bd0c refs/heads/fixes
+0000000000000000000000000000000000000000 fa419c53841ee1155d932e1c14cae3537b39dafa refs/tags/uml-fixes-7.4-rc6
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmsQd+UACgkQ10qiO8sP
-aAC63xAAmetCM7MH/fKfHdgus9otPjGiZSLgjZO/mtZhtgZqW9INq3+4IlmTx8l9
-jXa9MUxlg9aKW6/vOGj79t26DweojKtZBkomkQX1Pi9HXWS4gZduHtTCvwb0QIXP
-gmLKXV588UIT7LXq0YkSadP8yaaJYsLmsZ8hp0rEG1NVsDLsPPhodhAYEx6WwZ6+
-DlxXsAiwU5oCjKgrsJDbwsLIwbzBxDOlEmS+1jwKXwrTOyAKMDFvPcuOE2WwM0re
-DNafQkpz1y/s+yLf00lilKy7Z3Bz0LXh6vmRx6/rSwNmNkl0eRS1oEnspWii7gvK
-7pmnFkrrnXa1t/KgS9Q5dq28QTVBI0ccLj5VzhEZQCP/BskTWQoXzz78LhzqNq4f
-LvlmePtMXUCjgxSIVqp6PWI2L8tTYokDi9jCHxhnRnf0HgAxLLRJYKtQ6v1PqsVF
-d+zBBuja6I5UklzFJvr69mbp1gB2uaxT/ISEPrNtsJuosYxE9OLsfdbdwFDG4Kj1
-YBudc5J7y6dZiVJlYbk7Lr15WBswf+2r/WTBXFRJ4YVxRQvpY0bgpgjHlwtoY1y8
-vouPOYcsh7l0clpCuFFcZ5wDfiDJtj3ts2CGisCOOV+rxHoXnGaV0D+7Pa8mvh7u
-hm1udqSF3vmF92JxYF4dzAGTMc5Bou6IC+/cDhauD4Ym7puOHJU=
-=4NrF
+iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmsQeUgACgkQ10qiO8sP
+aAC+PRAAgy/qvENeQUBFcZjoUeC/yJ+2fPBw3IEZ9YtuxoaksOFRlbnz6/zBVYbj
+zZ8gYxbq5fotb1PSvZTEwmrs6P3iG+64kikgUbV4OGLWGqc4I941BJX+7IsTh8+h
+gyaE6dJuODFNtzfWwIGuIMRjLA5+JWarTrcGXqRsYV4cQRJFWhcqyWLj3ifpfozL
+3Op7IScP/PTeFZ2IbedB8OpCOLdO5Y+Srqqq9iXx4JL/4j2hGLlAD43Erx5cf5va
+GzCV6F1uwvUHbWOtZtsKsjGZvEDsvYDa4uwVvyXVNcLhrLoyiwfetIciP+3FvHdO
+M0CL3Hvgh5+UZ/K1eUmQTVuIoI+JHUKNEY4zwtHH4Z2HqS4EcHAfAjYUOuTjOtdV
+qrvALydXHIdtqaj3Wt6akXIxTvtCWUhGWP41MdMVQpQSCTpovqugqHtL6f9y4Pof
+yeJqZa+Qqgngc0Noke91xo4j1Zairb+QUnRkY40SEPCUp4itxqfi43Nlc9GPjA2Z
+MyffJL2Vpgl1UTXM3QsQUvwkfvxeOVgko1tkgZ3p0yTPKz6lPdr9rM+9lX0mCn/1
++EbtFbfbyvwHPH3zr7ziM4wpweJ0mEPkZxkz5s1i8k1tSic2eKZ0nAh7vhnzUjR2
+kamlCIwKx135UhivnZSRHBhy3VmWHmIwieqDesgBHFCvDo4PohU=
+=CPi7
 -----END PGP SIGNATURE-----
 
---===============3902893262381458958==--
+--===============7503004737129346410==--
