@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8404579973705118898=="
+Content-Type: multipart/mixed; boundary="===============7467861558547101767=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 02 Dec 2026 20:44:39 -0000
-Message-Id: <179624427955.3173637.18189544472855023533@gitolite.kernel.org>
+Date: Wed, 02 Dec 2026 20:44:42 -0000
+Message-Id: <179624428233.3173757.9926724731541474494@gitolite.kernel.org>
 
---===============8404579973705118898==
+--===============7467861558547101767==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/canary
+  - ref: refs/tags/v7.3.7-18.canary
     old: 4477d5d9f567210f3b463fb79c18bca711dfa3a2
     new: 10136c8ea85ed1020730df942bef661068519d2b
     log: revlist-4477d5d9f567-10136c8ea85e.txt
 
---===============8404579973705118898==
+--===============7467861558547101767==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ df62b88153017901c3dad95c53803ee5966aa588 Merge branch 'kernel-7.3/NFSD_TCP_WRITE
 18a5e24fc64cac556906699d39f8ea2088a1d998 Merge branch 'kernel-7.3/nfs-client-transport-percpu-with-nconnect' into kernel-7.3/canary
 10136c8ea85ed1020730df942bef661068519d2b Merge branch 'kernel-7.3/changelog-canary' into kernel-7.3/canary
 
---===============8404579973705118898==--
+--===============7467861558547101767==--
