@@ -1,23 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 03 Dec 2026 14:00:22 -0000
-Message-Id: <179630642229.4069841.1422866043554622225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Thu, 03 Dec 2026 14:02:55 -0000
+Message-Id: <179630657591.4070818.16714166384616339858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 693643ea803518bcf8605eb66a5d51db29234237
-    new: 072ee043228e0ccfbc3f92764f416eaf870179e9
+  - ref: refs/heads/ksmbd-for-next
+    old: 84fa81dafbc6199fcc5960b0d57339b1701ef741
+    new: d405d23e5b492348551018fdfa4c2581a7239cd0
     log: |
-         6e32ddd4201f2d9a3e896a8837590786137574e8 ASoC: tlv320aic32x4: Add missing DAC and driver output mixer routes
-         8422bf6cbaa0d24c71b22529e9f0d132d48d5e9d ASoC: tlv320aic32x4: Add Left and Right Mixer Amplifier DAPM support
-         b04cbc99c7cd50a96f60f8a465b6b81f3717a123 ASoC: tlv320aic32x4: Add IN1 and Mixer Amp analog bypass volume controls
-         a355ef72a14f2e0e9d9b1f41aa589e79034fb968 ASoC: tlv320aic32x4: Add CM2_L and CM2_R negative MicPGA input routing
-         072ee043228e0ccfbc3f92764f416eaf870179e9 ASoC: tlv320aic32x4: Complete analog routing, Mixer Amp bypass, and volume controls
+         d405d23e5b492348551018fdfa4c2581a7239cd0 ksmbd: update fp->conn under fp->f_lock in the durable unbind and rebind paths
          
