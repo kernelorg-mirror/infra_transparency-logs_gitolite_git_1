@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 03 Dec 2026 17:19:46 -0000
-Message-Id: <179631838626.96331.3904988724258640523@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 17:19:49 -0000
+Message-Id: <179631838964.96576.12228513081587219452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,13 +11,9 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/regulator-7.5
-    old: edf6960179ba0d8f6dfc2666e28be7eb33d27082
-    new: 06920af265f16e1e42fb310988410f0655b157a4
+  - ref: refs/heads/asoc-7.5
+    old: e09a197917f560a354a96f4bac657d3d4c002e21
+    new: 446d6c0ecb259cb1b7782824396d11e0e3ab5555
     log: |
-         51d81d3a9e8ec81672ef2e86d20df1d76867b809 regulator: dt-bindings: qcom,usb-vbus-regulator: Add pmi8998 and pm660
-         9fffa4649c2a5005a0d5c1a24ee0d708aa86e9e3 regulator: qcom_usb_vbus: Fix the MODULE_LICENSE() string
-         a56804a01deefee0ec92044949477bf4ec886929 regulator: qcom_usb_vbus: Add support for pmi8998
-         6dfd79a8b3806301549f586fd3716c171e260885 power: supply: qcom_smbx: Stop clearing software control select
-         06920af265f16e1e42fb310988410f0655b157a4 regulator: Enable Qualcomm VBUS block on PMI8998 and PM660
+         446d6c0ecb259cb1b7782824396d11e0e3ab5555 ASoC: max98363: disable runtime PM on remove
          
