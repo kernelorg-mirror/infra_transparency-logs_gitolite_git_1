@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5223302566821607885=="
+Content-Type: multipart/mixed; boundary="===============1346406561533364512=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Thu, 03 Dec 2026 10:32:07 -0000
-Message-Id: <179629392776.3894203.13087624838256302922@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 10:32:35 -0000
+Message-Id: <179629395527.3894512.3597774973645655184@gitolite.kernel.org>
 
---===============5223302566821607885==
+--===============1346406561533364512==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/klassert/ipsec
 user: klassert
 changes:
-  - ref: refs/heads/testing
+  - ref: refs/heads/master
     old: bb65a0da99bf4861dce01149ba64e875e47ae5a3
     new: 23e2765f3805a334b6b6dda454df2ff7b7cb1889
     log: revlist-bb65a0da99bf-23e2765f3805.txt
 
---===============5223302566821607885==
+--===============1346406561533364512==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ aad22dd62f2ee666ed8f750a56f94d982240c9ef net: stmmac: dwmac-socfpga: disable spl
 0a56e4bce1736d38234369602b414178da1a3e20 Merge tag 'ipsec-2026-12-01' of git://git.kernel.org/pub/scm/linux/kernel/git/klassert/ipsec
 23e2765f3805a334b6b6dda454df2ff7b7cb1889 Merge tag 'linux-can-fixes-for-7.4-20261202' of git://git.kernel.org/pub/scm/linux/kernel/git/mkl/linux-can
 
---===============5223302566821607885==--
+--===============1346406561533364512==--
