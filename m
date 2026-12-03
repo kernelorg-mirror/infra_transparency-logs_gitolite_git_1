@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 03 Dec 2026 17:19:49 -0000
-Message-Id: <179631838964.96576.12228513081587219452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 03 Dec 2026 17:22:19 -0000
+Message-Id: <179631853966.99549.11889513905572074833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/jlayton/linux
+user: jlayton
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: e09a197917f560a354a96f4bac657d3d4c002e21
-    new: 446d6c0ecb259cb1b7782824396d11e0e3ab5555
-    log: |
-         446d6c0ecb259cb1b7782824396d11e0e3ab5555 ASoC: max98363: disable runtime PM on remove
-         
+  - ref: refs/heads/nfsd-nov4-export-parse
+    old: 0000000000000000000000000000000000000000
+    new: 5a50c0287e9e9797c69a772b889a63a41ef28b5a
