@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 03 Dec 2026 10:58:40 -0000
-Message-Id: <179629552023.3915004.4663043362553507398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ojeda/linux
+Date: Thu, 03 Dec 2026 11:03:38 -0000
+Message-Id: <179629581815.3918813.5887290680028424822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mark/linux
-user: mark
+repo: pub/scm/linux/kernel/git/ojeda/linux
+user: ojeda
 changes:
-  - ref: refs/heads/arm64/fpsimd/eager-unbind
-    old: 0000000000000000000000000000000000000000
-    new: 5303db3bc44192d78442f3ba148a2ff756ef9dd9
+  - ref: refs/heads/rust-next
+    old: 82d8023ec40420ed61d7a96a173ef862741f1753
+    new: 891145d7e8a02f22dd7715a331d800e9daece17d
+    log: |
+         2ecb981dd45b11e306a8c8466cb86f7e839fc51f docs: rust: add guidelines for Display and Debug
+         891145d7e8a02f22dd7715a331d800e9daece17d rust: bindgen: disable GCC latent entropy plugin
+         
