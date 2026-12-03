@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/trace/linux-trace
-Date: Thu, 03 Dec 2026 19:16:50 -0000
-Message-Id: <179632541042.185339.8359458337035185582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Thu, 03 Dec 2026 19:17:17 -0000
+Message-Id: <179632543776.185757.12202754811498821838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/trace/linux-trace
-user: rostedt
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: xiang
 changes:
-  - ref: refs/heads/trace/for-next
-    old: 175e5f3eddc62c5ad286dc0cc0fb56e2d02d8fa4
-    new: aee1deaaf7bca2f1bb8c48cbda2d5127449c6895
+  - ref: refs/heads/dev
+    old: bf89f139e6de6331fd903b71b0f2e06905817458
+    new: 5f61b0fd301c7e7cf7db11b9ddf800a4b1810565
     log: |
-         aee1deaaf7bca2f1bb8c48cbda2d5127449c6895 kasan: Include linux/instruction_pointer.h for _RET_IP_
+         a7cb9e32de42baa579213710274a8fc9bf9a0522 erofs-utils: lib: persist opaque xattrs for incremental build
+         e205611f408a05903d76d946be0f0c2ad115cb5f erofs-utils: fix Libtool command length detection on Darwin
+         5f61b0fd301c7e7cf7db11b9ddf800a4b1810565 erofs-utils: lib: disallow incremental builds with existing fragments
          
