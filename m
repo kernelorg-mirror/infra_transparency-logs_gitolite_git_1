@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Thu, 03 Dec 2026 12:06:50 -0000
-Message-Id: <179629961049.3969737.15860354045922057840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 03 Dec 2026 12:08:51 -0000
+Message-Id: <179629973157.3970403.8012118209597678657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/rdma/rdma
+user: leon
 changes:
-  - ref: refs/heads/main
-    old: 1c7d0674647435c06a72da9a331e02103063d8a4
-    new: 9d71a9bfd9cb92614d171af1b95b83db6a5d1d25
+  - ref: refs/heads/wip/leon-for-next
+    old: 5f53e92731b71f9efadf959ee838c6ab5371eb51
+    new: 3bd41caf564c580abef19e27cd06e47b0fce3472
     log: |
-         9d71a9bfd9cb92614d171af1b95b83db6a5d1d25 r8169: clear RxOverflow before unmasking interrupts
+         3bd41caf564c580abef19e27cd06e47b0fce3472 RDMA/usnic: drop redundant kobject_get() in usnic_ib_sysfs_register_usdev()
          
