@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Thu, 03 Dec 2026 12:40:10 -0000
-Message-Id: <179630161038.3999535.313877943588939702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 03 Dec 2026 12:42:57 -0000
+Message-Id: <179630177701.4001012.2059947421072380404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
-user: linkinjeon
+repo: pub/scm/utils/util-linux/util-linux
+user: kzak
 changes:
-  - ref: refs/heads/ntfs-next
-    old: 329758f9d73b0ec537302c23c0507bbb2d495263
-    new: ec2483824394aa528f14c85e7188ea411037a932
+  - ref: refs/heads/master
+    old: e8d2f3e0337d9369a1e06014997945639cc21a46
+    new: e840a17ee4d9a9232d64d35d8d4c66baabae615a
     log: |
-         ec2483824394aa528f14c85e7188ea411037a932 ntfs: fix negative timestamps corrupting stat output
+         476902032d7d14fc6142f3a7be61440d363b29fd column: keep a right-aligned last column out of the default noextreme
+         e840a17ee4d9a9232d64d35d8d4c66baabae615a Merge branch 'column-right-noextreme' of https://github.com/het-khatusuriya/util-linux
          
