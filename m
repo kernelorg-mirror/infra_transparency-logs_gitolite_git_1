@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5459091670452706778=="
+Content-Type: multipart/mixed; boundary="===============4283309435189553111=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Thu, 03 Dec 2026 15:22:16 -0000
-Message-Id: <179631133685.4136921.15211427989760610273@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 15:24:03 -0000
+Message-Id: <179631144336.4137527.3454873394223947653@gitolite.kernel.org>
 
---===============5459091670452706778==
+--===============4283309435189553111==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,38 +16,38 @@ repo: pub/scm/linux/kernel/git/krzk/linux
 user: krzk
 git_push_cert_status: Y
 changes:
-  - ref: refs/tags/samsung-dt64-7.5
+  - ref: refs/tags/samsung-drivers-7.5
     old: 0000000000000000000000000000000000000000
-    new: 86780cb4565570a2233f4bc7689837fac62eb363
+    new: 65e8b7edbefe75956aa4a31eac2e02b278a2d5af
 
---===============5459091670452706778==
+--===============4283309435189553111==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher krzk@kernel.org 1796311335 +0100
+pusher krzk@kernel.org 1796311441 +0100
 pushee kernel.org:/pub/scm/linux/kernel/git/krzk/linux.git
-nonce 1796311334-b5be0c5f085994eb51e0d85fae0aea900b89a5c9
+nonce 1796311440-da94705bf4ed3b81d22a7911a44cc83caac9d721
 
-0000000000000000000000000000000000000000 86780cb4565570a2233f4bc7689837fac62eb363 refs/tags/samsung-dt64-7.5
+0000000000000000000000000000000000000000 65e8b7edbefe75956aa4a31eac2e02b278a2d5af refs/tags/samsung-drivers-7.5
 -----BEGIN PGP SIGNATURE-----
 
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsRiScQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD15/VD/oC/qFOZQv6v/hpcLnWPYyzOR56PKeFT2x6
-4J+skMDPF7D0ksk8R5UC1Ho2I0wKWuHf46HZd+VaId5FWdo2jeFxFnmFWumUluWY
-TonS62EkES5kSAzL0yV/+DXxg1Eh6NG3r/KXX0DnAKVuBMhrRwnjnZtuxoDBTf3x
-Plsn5TjikweAl2RGbnU+99S4TEikb2JJhkLXAhQ8jCFy07Ep9EMKbA4Ie8JSPsrn
-x0S/kkhGgs704r7DhK1V1OJ5ReKJLLnvfcwWeb8LBtTLNpgJwQXBlWNGBEOIDWVb
-13HVnkdAZpb+C7VWJIrZpC2S7i1pWt7J+XdxY9U48Lrxwv41tla4LVTijqUV55yE
-YXajeNRObZMo0ZtntMRYuhqfmZB+dhW2KHkU/enIFplycN+1TQ3iwK5V9m6VWmnn
-j9xrkcaf+VS/8buurjqTgYOPJkVHLbToO5W3LoHNSkr7nMoariA8Hi4e6eOf7TWO
-1yZ7A4IOVYAcmoIzvXBpFRWsOX3mjMbaTQiKwYGkpKJbyjduYcCrZ20g9BbZ8bed
-95lfoqBeux1dKRf5wjF1fcuMUFc8tSrESseEqJOlHMoMu6vTjJmxFH5SZgGqwSdl
-ZRyywJ+vtlxZnl9wfBE1nonx05jwK4cgBwL4j9ZNdlFpmkNxr2CTEoxh5ZbBG9Du
-Hk8kNwUTpw==
-=+Dq1
+iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsRiZEQHGtyemtAa2Vy
+bmVsLm9yZwAKCRDBN2bmhouD16KkD/0ePEvE6xIoJ+GljiqmIBPyiEtcUPZn+6L/
+YP6vAUWtfPD51bJ2lhQ/eD+9FB7Y7kfeglPwvic9MsjNnS8o1Ug2OjqQyAgMFOhN
+HGYlz8xlmPfV3d/qi12uyBDWYCxUt06G2OmY+eoIHA3pN7yXUwDHAyXWd+V/JcEQ
+qXWd4TSpjhQEDd4olSnkdq37qPsDahlER4LjNlwikqflIsfwdFXbsszSsf/Sonqd
+KY6ohynHZoFBDAXbq9Uq72d/fuAsFaytfrdVdp1K1oxkkvsjBmuft/VDBooGgV2b
+miNhTwz3k+NTZOOuSNWacRdTJ/YwsuGU6dkkLC86ePnaKDPHZTOnvPVQmkW7g0kx
+UQBhtDWdeoGC2WyyrnbgX9ReW4/ruCapaI//mQ4LuA+EKlXWE15QfbE7LA3cHHAw
+hvuDZs5WTiv6Cl1Va+qAXJz/zRGch4I60VtyfDCypyUyLy7XZtY3M7fVHJDdtZrL
+kOUiamh9bChRgFQThUEqt+I8txmmrczJ3w15TnW6Y9l4ci55u5i6cLmIhJvIiwth
+3UQljibkDWVOULawykgpV+td4KZrNa9KWjApKF0IVwuVoUCBNSakwvG42Pz8Hdr7
+T6HpAabYhZp2gwrSyZDbQClNteJDhr8InkgjGImHkph4r8CE9lzNgEAFstW5/H+b
+ukSwhkPFkQ==
+=nB5J
 -----END PGP SIGNATURE-----
 
---===============5459091670452706778==--
+--===============4283309435189553111==--
