@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0088254677156774779=="
+Content-Type: multipart/mixed; boundary="===============0963544104227035700=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 03 Dec 2026 09:39:50 -0000
-Message-Id: <179629079008.3848464.4521142711815958739@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 09:40:58 -0000
+Message-Id: <179629085803.3851375.17853091789550859656@gitolite.kernel.org>
 
---===============0088254677156774779==
+--===============0963544104227035700==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,45 +17,44 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 067637d0592a7eb1cecc14934242133d990d0c3c
-    new: 4b8e77f799513720b698a6a9e32120165be5324d
+    old: 4b8e77f799513720b698a6a9e32120165be5324d
+    new: 9cc3052565bde5e6033a9d7662d766d3de1334f5
     log: |
-         ab0ea781f13ee9962f99079b2f7af81d7197bd9e drop hwmon patch from 6.1 and 6.6
-         f410d4de5fe596306b58b9fd548dadd426e2cd50 6.1-stable patches
-         09897583e31fa5d7ea69118e6011f1a9c1851741 6.6-stable patches
-         c0bc1df257ef2d6cea22df6e9514d1fb9f74af21 6.12-stable patches
-         e198f52aa09b8f62bd99e5f4e0ca86a0c8c4baa8 6.18-stable patches
-         4b8e77f799513720b698a6a9e32120165be5324d 7.3-stable patches
+         4596cca56d65a15b435d1d4ee9d6395da0faf8b2 6.1-stable patches
+         a14be95d2c3b260b1018a0f4813a5dcfea406851 6.6-stable patches
+         dea65737c25a354d03e97ba9d6a68625cf33ce8b 6.12-stable patches
+         732dc6b5628bb3e89da903a94e025bb61c99a98e 6.18-stable patches
+         9cc3052565bde5e6033a9d7662d766d3de1334f5 7.3-stable patches
          
 
---===============0088254677156774779==
+--===============0963544104227035700==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796290785 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796290855 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796290785-ce783fa8c6388cc24c0ad65c48d8f568a0b62e07
+nonce 1796290856-00248866b50fd00bccd5f4c9426209bb0a3b68ed
 
-067637d0592a7eb1cecc14934242133d990d0c3c 4b8e77f799513720b698a6a9e32120165be5324d refs/heads/master
+4b8e77f799513720b698a6a9e32120165be5324d 9cc3052565bde5e6033a9d7662d766d3de1334f5 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsROOEbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+gGIP/jC8laI4/dc+1BvdP2zh
-hWd2J8gAw5yzq80+nS954JM2OZ2r6zMgDQp0zMCWVc2C/7PyUBbAmQDbXmMn613m
-ObDe1WqkYuVJ2mUAUhxvQmPpT+DZ0gImhBgy+KWZ8lTy4aPD2nIDSy5Hlvv5eO8r
-hlyWpzalfsANQEo6zJ+tDEiMMlcS75VeW8cqL8oBN22fsvVYpf34WEN752fM5hXO
-iAtccjoCoK8gXYV3vyRBoGsIYMMAouV5TnCr1Vas8Ec/MaTA9UFqv75EFvgRbSm2
-J/Xefd9gQ0DobVqQgGPSOvZefPncsa5QDFrVHOJLEEZMUrxAS07JeOgniE8HymHl
-FgVQglqn6kMd+dAWaDE9IjJWaDbvqh5i8Fqj4Xq32v/f5P919ibbIi/H9UHSpZAG
-WuukCC85SXPCNeFxy6TubuKCpaOMIhLt0aHBRVyCS1qMtIaEZ5ZVaXjKVHgY1aPh
-FyM2V9OSNG8uxN6PGym3M/4+AHVJt3kIygbMKS/hBWEmI6Cj/mJb28LCxpAL4feR
-ttzlAlxDN2mZvLPaif6sqdvwGQf9ypqtGgfalDgaCYaPV4LI4zgYdcVF3B8/uLCF
-cjlDlBn6kBv5GITRodYyAwCYd209P9f9nAEPQJ25HNpgJvO5UcP29/YRMoObVEQk
-2utTDHsc/KbNVUUWCy29e5rS
-=xE7q
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsROScbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+gToP/3Pwi7HQ8BYsULvU1D0S
+knkUBEKwKhUXPtT67vS4VfEnboTwCfgTkF3vxjy/U8/qmRU8ERssr3z3O3OMB8nS
+T3IzlF3tb3+NsEF+aARzI3lg5ITDBOpAUdARUITbsBNfiRqX47FXNspzxG0/lrot
+6nGyiTUHyjpknoMIG/zexS3Fdn8Y2JmF+qSwV8uXw4/fVLlzK9KTyDfaViLSWWeq
+XfDjiDWX/J0YZkv0x5erbR0b2w6zdMxm7nt8p7h/AaXBhByR/noYUKTCyLzOyJG6
+7QbXKvalFssrj+tUnlLbOePeFc7j9On2gcBEJjakXvrr6lvtGZtqcQ+OZLf9KEmt
+t5oW8qy54SPdjR4sRnsMgsC3+tGRyU7NjfGrWILdvI1m0s+cffZZhHgiPilPl+TZ
+An48c0eAeHCdvy3x8CvGrmgpAinr2o/qZw/QOMZqKmC8knWgCPe8c9Ks1mlKk8Xz
+5heOLDWhrKG590KwrT1VgImDowGX6fiaAV0LiD/pKqasuq3wCaz8tZpr4wWGJ+lD
+Q+nI9G06XzeLY2FNSKajCRqc1nwQTjcBQx5o4jvBHJDRP7gcOtgcBxxQpaSLOzW6
+PyyiSx29ReIgbyR/c/syxp77AvaCPmJ7M6IruAMuvwMnT3zXeRfTXG0onYQQlPlr
+VBm4psKvMDj3MgIXsNSdZXhE
+=DMU6
 -----END PGP SIGNATURE-----
 
---===============0088254677156774779==--
+--===============0963544104227035700==--
