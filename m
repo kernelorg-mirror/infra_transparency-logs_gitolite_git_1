@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Thu, 03 Dec 2026 16:29:43 -0000
-Message-Id: <179631538340.58019.15080804144570751906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Thu, 03 Dec 2026 16:39:17 -0000
+Message-Id: <179631595730.65214.10261675334476084418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/atorgue/stm32
-user: atorgue
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/stm32-next
-    old: 0c291b0e39bcb0cf0ac20acc916c49d70884fd14
-    new: 9f841c01afa68c42594be6e4dc1775f1f8feb060
+  - ref: refs/heads/asoc-7.5
+    old: 681cbfec99dae1055f4386bbc7cede3d56c1211e
+    new: e09a197917f560a354a96f4bac657d3d4c002e21
     log: |
-         0f0ae6ef1727e2f43d928e95e1a02907ae2b5c65 arm64: dts: st: add delay on imx335 reset gpio on stm32mp257f-dk
-         599467d063dd615c19892820e8b834d46ff8b873 arm64: dts: st: add delay on imx335 reset gpio on stm32mp257f-ev1
-         9f841c01afa68c42594be6e4dc1775f1f8feb060 arm64: dts: st: add delay on imx335 reset gpio on stm32mp235f-dk
+         e09a197917f560a354a96f4bac657d3d4c002e21 ASoC: es8316: fix MCLK_DIV clearing and 20dB mic boost routing
          
