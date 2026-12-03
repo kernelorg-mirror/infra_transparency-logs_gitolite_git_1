@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Dec 2026 09:42:54 -0000
-Message-Id: <179629097407.3852615.2218276594537556707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 03 Dec 2026 09:43:13 -0000
+Message-Id: <179629099389.3852939.3793157523907740686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 user: broonie
 changes:
   - ref: refs/heads/for-7.5
-    old: c187d0ead70a82ee0194dc7602ec216e25753164
-    new: 1f94baf1ef7d426ec44893e3f3ad6e6027bb9812
+    old: aee810fc88a9fe6552d73aea349ecc61e40a00ef
+    new: 28b3b4fa0aaf15d9a1467339934fcf883cf52fd0
     log: |
-         16b4c621221cc91179658b993b82e4d285bc7b51 ASoC: SOF: Free pin bindings on widget setup failure
-         863a41aa079fcfa8f9aa655a3790255991f09103 ASoC: pcm512x: Keep the no-PLL constraint in the private data
-         eac5de226775474100b5a6ca9e120d9eb8b67aa4 ASoC: wm8994: Put the MCLK clocks when the codec is unbound
-         1f94baf1ef7d426ec44893e3f3ad6e6027bb9812 ASoC: fix devm use in pcm512x and wm8994
+         b3098e451510be6b9614cd3b16b1bcf30531a073 spi: spidev: Allow userspace to request DTR transfers
+         4969a4eb1aa98e97e0e2cd3d964d2e7f2db5011d spi: spidev_test: Add an option to request DTR transfers
+         d36981a5d18c27ad36f951dce94a37387dd44b1c spi: spidev: Document SPI_IOC_MESSAGE_FLAGS
+         28b3b4fa0aaf15d9a1467339934fcf883cf52fd0 spi: spidev: Allow userspace to request DTR transfers
          
