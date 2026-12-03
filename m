@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1973550577364367374=="
+Content-Type: multipart/mixed; boundary="===============0131810903420295154=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 03 Dec 2026 15:31:16 -0000
-Message-Id: <179631187662.4144437.5442779815052393464@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 15:31:27 -0000
+Message-Id: <179631188750.4144637.14694963794016568943@gitolite.kernel.org>
 
---===============1973550577364367374==
+--===============0131810903420295154==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,20 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/peterz/queue
 user: peterz
 changes:
-  - ref: refs/heads/sched/urgent
-    old: fb3b7e6ff6f12a9d9877a2385399afeea08a79f3
-    new: 22bdf9cf90ec248265525c644dd71bd00d0596ab
-    log: revlist-fb3b7e6ff6f1-22bdf9cf90ec.txt
+  - ref: refs/heads/perf/urgent
+    old: 2fa73955b24a9f865bbc378986b109a0abf932f2
+    new: 3afe988f0fabd5eb747143705ddfbd5fffd65d2b
+    log: revlist-2fa73955b24a-3afe988f0fab.txt
 
---===============1973550577364367374==
+--===============0131810903420295154==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fb3b7e6ff6f1-22bdf9cf90ec.txt
+Content-Disposition: attachment; filename=revlist-2fa73955b24a-3afe988f0fab.txt
 
+e38a2455245348c3b6a92dc6c029287748ce88b3 ASoC: meson: gx-formatter: add lockdep_assert_held check
+91ad9522cca792bce350b6be5800fb0f82432dbf ASoC: meson: gx-formatter: change stream lock from mutex to spinlock
+b10c986f1769287270de248548476f6dc2275d59 net: prevent receive header offset overflow during decapsulation
 cfdd650c5dabbd2f59a0e916aa8ef3f1965a3b4b Bluetooth: mgmt: Fix read_index_list() buffer overflow
 6a296a4658124490d7dddd2b751e5f9ae5c5aec7 Bluetooth: hci_core: Take req_sync lock in hci_power_on()
 8984b72f9508b2d03c58a82d73881b5e1e5f5bc4 Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
@@ -1046,9 +1049,6 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 2b51da20dc62934a4add515a59043002f2d31d96 Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 2dc1ae5b46584a151fcfda5699e76bf7f6fc577f Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
-3cc5c627fe9e3e922b7d2e99c925ac1bfb4694e4 sched: Introduce __set_cpus_allowed_force()
-c84e634589c8ea5c452829c49e723689c81f75d3 sched: Introduce __select_fallback_rq()
-2369378f7c6a58a16d3dec61299a0f539fb1e49e sched: Absorb pi->lock into set_cpus_allowed_force()
-22bdf9cf90ec248265525c644dd71bd00d0596ab sched: Plug hole in set_cpus_allowed_ptr()
+3afe988f0fabd5eb747143705ddfbd5fffd65d2b perf/core: Drop css refcount on perf_cgroup_ensure_storage() failure
 
---===============1973550577364367374==--
+--===============0131810903420295154==--
