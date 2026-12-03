@@ -1,21 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 03 Dec 2026 01:25:06 -0000
-Message-Id: <179626110600.3389266.17578270289220182544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 03 Dec 2026 01:25:47 -0000
+Message-Id: <179626114774.3390561.8321683458422629240@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/torvalds/linux
-user: torvalds
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
   - ref: refs/heads/master
-    old: 0810bd27d7bbccb4f579f1fbb1afc98687c4c7c3
-    new: d06ce6f1eb5eeffd4ebcfde345dc34a98131d106
+    old: f7d8db28387ba2732c541caae20b5362b7dd5b7c
+    new: 0066e375a53368f665bce90b2a05de861c204bcd
     log: |
-         9842e945a0991c81993ce50926cc5a277ec1e5ba Revert "vhost: split out-of-order used ring batches at every wrap"
-         700737df3b825a1b9d0724acfc62b177f1e723df vhost: reject used ring batches larger than the ring
-         d06ce6f1eb5eeffd4ebcfde345dc34a98131d106 Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
+         8021b5d6fe0b943ef13016dcd6e77f89eb0ad206 bpf: Prepare for many main programs in one load
+         e14a1b797c3c17b2087dcb339bc97ec15e62accd bpf: Check many main programs in one set of insns
+         2d59b3a8d6df25b71800b24d51df38701fb46d56 bpf: Generate landing pads for many main programs
+         7851161035ca292536662a9ab9950c2739faae33 bpf: Take entries at BPF_PROG_LOAD
+         d47d7a8b05022935f3ad652c2c29aaabc3592930 libbpf, bpftool: Share subprogs between programs
+         91f8054f506c2495dc35482817d6050305c93c6c libbpf: Share subprogs in light skeletons
+         11002df103840051135b749c9f102992118c961a selftests/bpf: Test programs that share subprogs
+         0066e375a53368f665bce90b2a05de861c204bcd Merge branch 'bpf-share-subprogs-between-programs'
          
