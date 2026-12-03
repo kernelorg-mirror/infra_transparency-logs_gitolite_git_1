@@ -1,21 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Dec 2026 14:59:22 -0000
-Message-Id: <179630996268.4117509.8406400925453687150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Thu, 03 Dec 2026 14:59:58 -0000
+Message-Id: <179630999897.4117823.5439327912075559459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: atorgue
 changes:
-  - ref: refs/heads/for-next
-    old: b5b604242c1cc418d202d29d73fe8ec2db833a03
-    new: 0c1ab1a5948507e738792b3763e14c8b9b28c08b
+  - ref: refs/heads/stm32-next
+    old: f1324145918493cbeeaceec3041fc9bc210fc7ef
+    new: ff5da056e227c9f7c948fa74d28c97dd058581ec
     log: |
-         693643ea803518bcf8605eb66a5d51db29234237 ASoC: tas2781: read TAS2573 status registers by entry length
-         e6f3b2d47dbbcab94e8d6b78620303580e134169 Merge asoc-linus into asoc-next
-         0c1ab1a5948507e738792b3763e14c8b9b28c08b Merge asoc/for-7.5 into asoc-next
+         a8919d9f9b64aab3cdc8cd58effbe9c646dea43a arm64: dts: st: add vrefint calibration on stm32mp23
+         8785b97a0f9a86874d3b426b6d05155a9b57c7a0 arm64: dts: st: add vrefint calibration on stm32mp25
+         d0a3e741f00a414fb5bb03970b127f6318e95820 arm64: dts: st: add ADC nodes on stm32mp231
+         c663294b7fcfaac86491b1c26bc68cc9049af790 arm64: dts: st: add ADC nodes on stm32mp251
+         ff5da056e227c9f7c948fa74d28c97dd058581ec arm64: dts: st: add ADC support on stm32mp257f-ev1 board
          
