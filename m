@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jenswi/linux-tee
-Date: Thu, 03 Dec 2026 08:51:39 -0000
-Message-Id: <179628789978.3767166.14788736787636706622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Thu, 03 Dec 2026 09:02:18 -0000
+Message-Id: <179628853888.3774392.957162198776557325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jenswi/linux-tee
-user: jenswi
+repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: iwamatsu
 changes:
-  - ref: refs/tags/optee-for-v7.5
-    old: 0000000000000000000000000000000000000000
-    new: e7e220abef14be43a0396724c26cc76422069c02
+  - ref: refs/tags/linux-6.1.y-cip-rebase
+    old: 40eaa85017d6b0d82e9f622493c117f6ee5d2abc
+    new: 0000000000000000000000000000000000000000
