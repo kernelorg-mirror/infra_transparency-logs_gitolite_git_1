@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/amlogic/linux
-Date: Thu, 03 Dec 2026 19:40:34 -0000
-Message-Id: <179632683440.206342.16226916660628321078@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 19:41:46 -0000
+Message-Id: <179632690662.207148.10885820546070402715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,17 +12,17 @@ repo: pub/scm/linux/kernel/git/amlogic/linux
 user: narmstrong
 changes:
   - ref: refs/heads/for-next
-    old: e237d3ab5ea30ff98c8ca66457863454ec60e4a8
-    new: 00fab3c9d0087e78115e236df156130b8265a7dc
+    old: 00fab3c9d0087e78115e236df156130b8265a7dc
+    new: 706f2c822c2e65b77d2be43618f8ad38e89ae495
     log: |
-         9c65928a5e77855bf8b966f58ef2bc5f1de7cf4d soc: amlogic: clk-measure: Fix AXG HIFI PLL name
-         74dcac3d8b8640762587ef218294065d0626a2b9 Merge branch 'v7.5/arm64-dt' into for-next
-         ee01b0c95b285d317df7f2ecfa8b3aa912a43c57 Merge branch 'v7.5/arm-dt' into for-next
-         00fab3c9d0087e78115e236df156130b8265a7dc Merge branch 'v7.5/drivers' into for-next
+         e2165b989db0ec9077201870610b7e15cba74f8d soc: amlogic: clk-measure: Fix AXG HIFI PLL name
+         ff5a7e84514160f2269f4f06bca680b603e3107f Merge branch 'v7.5/drivers' into for-next
+         5e52fe14d5f3e9e2b94f8b5c084e929d0f91e376 Merge branch 'v7.5/arm-dt' into for-next
+         706f2c822c2e65b77d2be43618f8ad38e89ae495 Merge branch 'v7.5/arm64-dt' into for-next
          
   - ref: refs/heads/v7.5/arm64-dt
-    old: 49db8ad2807a09ca535c26eaac1b4dfe13b8db9f
-    new: 9c65928a5e77855bf8b966f58ef2bc5f1de7cf4d
-    log: |
-         9c65928a5e77855bf8b966f58ef2bc5f1de7cf4d soc: amlogic: clk-measure: Fix AXG HIFI PLL name
-         
+    old: 9c65928a5e77855bf8b966f58ef2bc5f1de7cf4d
+    new: 49db8ad2807a09ca535c26eaac1b4dfe13b8db9f
+  - ref: refs/remotes/korg/v7.5/drivers
+    old: 0000000000000000000000000000000000000000
+    new: a47962dfcc5a924d3b824ec7acf56c0c654510b8
