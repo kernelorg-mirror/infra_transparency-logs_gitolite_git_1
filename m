@@ -1,27 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Dec 2026 12:16:46 -0000
-Message-Id: <179630020643.3977684.11943699797687248309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 03 Dec 2026 12:19:49 -0000
+Message-Id: <179630038946.3978794.7550842555391513379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/utils/util-linux/util-linux
+user: kzak
 changes:
-  - ref: refs/heads/for-linus
-    old: 6112677a4669683646ec0a73d8e4919573490e86
-    new: 390cdd61a94732e60f69b435306898baa17f156e
+  - ref: refs/heads/master
+    old: eddd992cc1eeca0dd8dfd0e851979efe5fc28888
+    new: e8d2f3e0337d9369a1e06014997945639cc21a46
     log: |
-         390cdd61a94732e60f69b435306898baa17f156e ASoC: nau8822: reprogram PLL after it has been disabled
-         
-  - ref: refs/heads/for-next
-    old: 6690b1755d16abc0bd46bc771387717f70d323ef
-    new: b5b604242c1cc418d202d29d73fe8ec2db833a03
-    log: |
-         390cdd61a94732e60f69b435306898baa17f156e ASoC: nau8822: reprogram PLL after it has been disabled
-         7138049fda899747840d6b597208c43daedd5c14 Merge asoc-linus into asoc-next
-         b5b604242c1cc418d202d29d73fe8ec2db833a03 Merge asoc/for-7.5 into asoc-next
+         cd7f3363d37c25973b83b0413983ab05db81767f cfdisk: fix explicit size flag set on wrong partition
+         6949c0244c9172df9a626f843e118031d68ef193 setpriv: report failures from cap_update()
+         40a2b6f75ebb3d9c7019bf973565fa298fe735e2 tests: add setpriv capability error checks
+         2d173cd22684f57744db5586550b5f8e0008f6c2 Add SECURITY.md
+         c9a06f9585704b9a00cbc2deb89cc3a8728251e3 SECURITY.md: narrow the memory-safety exception
+         b1537113769c44508c5dd408e5c77d613cd9b8ed Merge branch 'PR/setpriv-cap-update-retval' of https://github.com/karelzak/util-linux-work
+         e8d2f3e0337d9369a1e06014997945639cc21a46 Merge branch 'branch-02' of https://github.com/Leefancy/util-linux
          
