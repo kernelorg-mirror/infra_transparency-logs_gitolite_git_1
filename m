@@ -1,45 +1,25 @@
-Content-Type: multipart/mixed; boundary="===============6590495971615244689=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Dec 2026 20:10:42 -0000
-Message-Id: <179632864276.230551.14640895011930600645@gitolite.kernel.org>
-
---===============6590495971615244689==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 03 Dec 2026 20:10:52 -0000
+Message-Id: <179632865296.230779.2787797213289366714@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 user: broonie
 changes:
   - ref: refs/heads/for-next
-    old: 7595ea9042529bfe3a03c8acd0fc89a7fd7e6da8
-    new: 92c8b08bb15f44e23aa616700a380293a3eb0c35
-    log: revlist-7595ea904252-92c8b08bb15f.txt
-
---===============6590495971615244689==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7595ea904252-92c8b08bb15f.txt
-
-4eff51876525a83e1fffdaca83fd2127ad42019f ASoC: dt-bindings: cs35l45: Tidy up BPE changes
-66bf63d2fbfff4d0beb091b014bce538db163493 ASoC: zl38060: use bounce-buffered spi_write_then_read in bus write
-0aeaa0e4ac7c473d5bf34eaa279402a975316ab1 ALSA: pcm: Add snd_pcm_add_named_chmap_ctls() for custom control names
-55ecbd44d065a3ef9584d4cf706593d6c22391cb ALSA: pcm: Report writable chmap controls as variable
-e5eb096713fc2330b211c34d0810055cce4384bb ASoC: qcom: common: Add SNDRV channel map to Q6 slot helper
-bf868d9dc8a1685bd237225577e105f866cebe4d ASoC: qcom: x1e80100: Allow userspace WSA RX chmap override
-681cbfec99dae1055f4386bbc7cede3d56c1211e ASoC: qcom: x1e80100: allow WSA channel map override
-e09a197917f560a354a96f4bac657d3d4c002e21 ASoC: es8316: fix MCLK_DIV clearing and 20dB mic boost routing
-446d6c0ecb259cb1b7782824396d11e0e3ab5555 ASoC: max98363: disable runtime PM on remove
-82956c311b59eb92d50413af0c22e196424b38f7 ASoC: codecs: tlv320adc3xxx: Add the GPIO chip with devres
-d8dc1a9c021a5aea09666120b7a4b88b6cef9810 ASoC: codecs: pm4125: check component match allocation
-99ea0d43ff934106afb7dbce25a7bd6efb2950d5 ASoC: codecs: wcd937x: check component match allocation
-441d6a9067353d1473fd2f22e0cc1bf9c40a5953 ASoC: codecs: wcd939x: check component match allocation
-875a458d0a5552a7ac519c700795e4cbef198b0d Merge asoc-linus into asoc-next
-92c8b08bb15f44e23aa616700a380293a3eb0c35 Merge asoc/for-7.5 into asoc-next
-
---===============6590495971615244689==--
+    old: d3d38329e997cfac04c331c879004019a8bf841e
+    new: 39065aac21f4a9ea8824ac6e30ce3a704f89cdfe
+    log: |
+         51d81d3a9e8ec81672ef2e86d20df1d76867b809 regulator: dt-bindings: qcom,usb-vbus-regulator: Add pmi8998 and pm660
+         9fffa4649c2a5005a0d5c1a24ee0d708aa86e9e3 regulator: qcom_usb_vbus: Fix the MODULE_LICENSE() string
+         a56804a01deefee0ec92044949477bf4ec886929 regulator: qcom_usb_vbus: Add support for pmi8998
+         6dfd79a8b3806301549f586fd3716c171e260885 power: supply: qcom_smbx: Stop clearing software control select
+         06920af265f16e1e42fb310988410f0655b157a4 regulator: Enable Qualcomm VBUS block on PMI8998 and PM660
+         f4dff3a7e028137164574e7ed5a0b51fdb8ced88 Merge regulator-linus into regulator-next
+         39065aac21f4a9ea8824ac6e30ce3a704f89cdfe Merge regulator/for-7.5 into regulator-next
+         
