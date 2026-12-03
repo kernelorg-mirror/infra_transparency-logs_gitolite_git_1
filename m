@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Thu, 03 Dec 2026 14:53:43 -0000
-Message-Id: <179630962391.4113021.9947353845211805929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 03 Dec 2026 14:54:34 -0000
+Message-Id: <179630967441.4113517.6343860396609436478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/atorgue/stm32
-user: atorgue
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/stm32-next
-    old: fcd395fcb0703dd48c522272bc750e7113dbcc3b
-    new: f1324145918493cbeeaceec3041fc9bc210fc7ef
+  - ref: refs/heads/for-7.5
+    old: 1f94baf1ef7d426ec44893e3f3ad6e6027bb9812
+    new: 693643ea803518bcf8605eb66a5d51db29234237
     log: |
-         f1324145918493cbeeaceec3041fc9bc210fc7ef arm64: dts: st: add boot phase tags for Engicam MicroGEA-STM32MP257D-RMM
+         693643ea803518bcf8605eb66a5d51db29234237 ASoC: tas2781: read TAS2573 status registers by entry length
          
