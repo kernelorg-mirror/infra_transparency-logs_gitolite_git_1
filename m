@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Thu, 03 Dec 2026 11:29:04 -0000
-Message-Id: <179629734464.3938681.2874144922004711035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 03 Dec 2026 11:30:05 -0000
+Message-Id: <179629740565.3941090.3749345874060361871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/rdma/rdma
+user: leon
 changes:
-  - ref: refs/heads/main
-    old: fe72539089a585e6f65f9d6024096b559c0c716c
-    new: f544de87c3ee77f84e857c269ed6ee99226fe66e
+  - ref: refs/heads/wip/leon-for-next
+    old: 99a51b262bde80fa0b78ba83c70db5f1b58ff240
+    new: 5f53e92731b71f9efadf959ee838c6ab5371eb51
     log: |
-         f544de87c3ee77f84e857c269ed6ee99226fe66e net/sched: act_csum: reject over-long packets before adding the offset
+         5f53e92731b71f9efadf959ee838c6ab5371eb51 RDMA/ionic: Revert the admin queue timeout increase
          
