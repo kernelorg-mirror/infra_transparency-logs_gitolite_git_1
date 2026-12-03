@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9199820393398550403=="
+Content-Type: multipart/mixed; boundary="===============1202259417800211661=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Thu, 03 Dec 2026 18:17:58 -0000
-Message-Id: <179632187840.141601.1158035859988822485@gitolite.kernel.org>
+Date: Thu, 03 Dec 2026 18:18:03 -0000
+Message-Id: <179632188351.141835.8567038392355326855@gitolite.kernel.org>
 
---===============9199820393398550403==
+--===============1202259417800211661==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 7ed616970b652ae76d99a01b468588e491021648
     new: 90ae4042bd9f35a9098d14b1a12a43df9b326e2b
     log: revlist-7ed616970b65-90ae4042bd9f.txt
 
---===============9199820393398550403==
+--===============1202259417800211661==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ f544de87c3ee77f84e857c269ed6ee99226fe66e net/sched: act_csum: reject over-long p
 9d71a9bfd9cb92614d171af1b95b83db6a5d1d25 r8169: clear RxOverflow before unmasking interrupts
 90ae4042bd9f35a9098d14b1a12a43df9b326e2b rxrpc: Fix kvec overflow when padding a path-MTU probe ACK
 
---===============9199820393398550403==--
+--===============1202259417800211661==--
