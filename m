@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 03 Dec 2026 09:31:51 -0000
-Message-Id: <179629031142.3843762.8970021846929088473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 03 Dec 2026 09:35:53 -0000
+Message-Id: <179629055389.3847343.10531587927121466176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/spi
-user: broonie
+repo: pub/scm/linux/kernel/git/kvms390/linux
+user: borntraeger
 changes:
-  - ref: refs/heads/for-next
-    old: 93004d834a3f29f37201c884bb26476b5147270a
-    new: 0652ebc58c33f1d35a90ea607bbfbf2a0b6f2c40
+  - ref: refs/heads/master
+    old: 7d0dce6d8913d06fd0789cafebc184ce96b4e631
+    new: ee06702a1f980606cb91362c8d1444bb73561c44
     log: |
-         eed44f1444bc05623f4c46b1ccb49957e2887640 spi: Fix controller reference leak in acpi_spi_device_alloc()
-         aee810fc88a9fe6552d73aea349ecc61e40a00ef spi: spidev_fdx: Remove the unused verbose counter
-         cead92bf0e6625ba44507462b09ab894e4f5e485 Merge spi-linus into spi-next
-         0652ebc58c33f1d35a90ea607bbfbf2a0b6f2c40 Merge spi/for-7.5 into spi-next
+         ee06702a1f980606cb91362c8d1444bb73561c44 KVM: s390: arm64: Drop an incomplete MMIO access when resetting a vcpu
          
