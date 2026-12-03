@@ -1,60 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============6319885678587481840=="
+Content-Type: multipart/mixed; boundary="===============4964001234373211195=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 03 Dec 2026 03:40:29 -0000
-Message-Id: <179626922910.3536140.6204055331306718275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Thu, 03 Dec 2026 03:42:21 -0000
+Message-Id: <179626934180.3537244.4753740088374704925@gitolite.kernel.org>
 
---===============6319885678587481840==
+--===============4964001234373211195==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/master
-    old: 0f25f43a5c44226b9606b82360b9514c6c1a6f89
-    new: 85f1b649a261753fdccbce314dab19a3437455a6
-    log: |
-         422dae0098a69edf3f52e4fc9e9ba5e2d4696a98 6.1-stable patches
-         9d66e953685ddf5e99c68dfa20145258618f9101 6.6-stable patches
-         31639d121b378942a0ade68865e67193edfc200e 6.12-stable patches
-         55f6f57af4359a5e4852b915b395800eb2b4a8db 6.18-stable patches
-         85f1b649a261753fdccbce314dab19a3437455a6 7.3-stable patches
-         
+  - ref: refs/heads/nsexec
+    old: 75b0e196fc29fc8cbdcedc3fb5fd2d57c89c7933
+    new: 91be085435a0a485e16a0c28fb818e684eebad74
+    log: revlist-75b0e196fc29-91be085435a0.txt
 
---===============6319885678587481840==
+--===============4964001234373211195==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-75b0e196fc29-91be085435a0.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796269228 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796269227-97ca0c358d46fb45d7a523635bd5277bce65632f
+72b840b236d102ad0e9850e8b3abffe38867702f userns: Add NS_SET_IDMAP ioctl
+754f69201fb406242bc48f3294c66a41391f5639 mount: Add mnt_ns_get_root()
+72d60a9770e662fdcf29687e9a1774ee1c8b7a07 mount: Enforce mount_too_revealing() for foreign mntns
+d86dda168e55fa75c42c0115350144e37b1b32c4 mount: Support MOVE_MOUNT_T_MNTNS in move_mount()
+0c20ab950a158e00bbf2a1f87b4dec414c69edf7 security: Pass flags to security_move_mount()
+db89dbcf460c3d0292beab3e49fb2a2f72b93775 mount: Support MOVE_MOUNT_CLONE with MOVE_MOUNT_T_MNTNS
+9e1d6af1ff56f71f8e07665b4931e9f05fdb0479 apparmor: Mediate MOVE_MOUNT_CLONE as recursive bind
+b054c1fc40ce2b6b255170e45617f6ea356ae98f userns: Factor out install_user_ns_cred()
+8165deed9a3bf526aed965b66ce40ef60bfe7613 nsproxy: Expose create_new_namespaces()
+555416c31e3adcb234f7e1869ce815eef38e5521 nsexec: Add core infrastructure
+335d352d75f0064c2600d283111248e996bfdef8 nsexec: Track init lifecycle via copy_process() and pid_namespace
+c97248d1f043125ddaddc01089a076c2b1ee2235 nsexec: Add nsexec() system call
+5bd224f0248a512c436386adda9ef29906061cb7 nsexec: Add NSEXEC_GET_NSFD ioctl
+c7fb5792f3db4cd64cc4c2bdea798fddc58a6156 nsexec: Add NSEXEC_SHARE_NSFD ioctl
+643e8b972d5a1a862dc993a2cb315733b7a0a451 exit: Support P_NSEXEC in waitid()
+0b8147bbb0187c9807d95c1a90a118e740115489 signal: Support nsexec fds in pidfd_send_signal()
+a8646f1b49efeb1e6e06950ddbdd729faa96023d fork: Support CLONE_INTO_NSEXEC in clone3()
+319b3e88d388cf9e90e1e4d3d8e43c97cb25165b fs: Support FSCONFIG_SET_NSEXEC in fsconfig()
+32e060914126c6e673190a6235b6fb8df7a3adcc proc: Implement ->set_nsexec() fs_context operation
+b1c254e996c9116f6b73785598a869c2ef58e5b2 ipc/mqueue: Implement ->set_nsexec() fs_context operation
+92ef5aa331f35af30c531299c6bf6e6163dae1a3 security: Add nsexec LSM hooks
+5dec20fc3658f7c6e84cb5476a179368d0d0c1cc landlock: Enforce namespace use restrictions on nsexec
+3b067bea2b79344d01e3fe86a74064139bc1706e bpf: Register nsexec LSM hooks
+1c6d6a1f5cd0cd5a1aa127d8cda3c499149148f2 arch: Wire up nsexec() system call
+409e7d7fa6402897fa73949a937e6606c9e6f698 docs: Document nsexec uAPI
+91be085435a0a485e16a0c28fb818e684eebad74 MAINTAINERS: Add entry for NSEXEC
 
-0f25f43a5c44226b9606b82360b9514c6c1a6f89 85f1b649a261753fdccbce314dab19a3437455a6 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsQ5KwbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+AcEP/1h8QxuKE85s1Irmtwyn
-apdxlD/tncUr2OlUasj5SmwD6ttmfDIYrptKtrwVkuynh+XOM8g/YBRbnWbSUNiA
-ccomzWPvpLCO4x/4bjIh/DjQg64tctVa6l2txKxnw5R2sRTR1RT6AVHAqmqMco67
-VACaFIY8AHE3bt3uVNvuvkXIudBDAY6ZJR+oPiBP/Je5oBy6C0xacTl4xtFNzkku
-TJAMppZonwMLglTRiM0mXVprcuRFJHLzDd3xhE75nXnF4pR0a98U1oy8VTcwPvuu
-//cO1D90cC2GFoBt1dlWlmQWzZZHo5XwBT81y4BUjMpZCZMeUx5rz5lIc5AM2tVH
-onW+mebV0X3+SAfMqJj6/2wzn5z/Hyn4wPhnsUp88kq6k7Fhowq4QzabnmRaXLIl
-K9TvxyffpEADUXkUnnFCojsTAGJGrIcZDCy89juKaLr5SxkM2gfCK0+4nXk9+jPn
-9/8hMK/uveXqk/FNHf4usJxK1FX6Dm8jefuBkRh9F+DfZiygD/K15Q64t4rczcLw
-e/1ycAqNJW3+TDJqxxz7iD4cE/JhajpHx/iph0TeTmv6iZmHPpV1Ef0TAFTqi1j/
-ZJeWSbQTle4Es6qxC1c0NLEuW3Ayh8jJt4cJcBqf9RkH3LP3cIHcBhOk0iqLEECl
-KTgLDjFf+J3EKb3X1Nxr1cSF
-=AI3y
------END PGP SIGNATURE-----
-
---===============6319885678587481840==--
+--===============4964001234373211195==--
