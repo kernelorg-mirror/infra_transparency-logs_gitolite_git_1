@@ -1,19 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 04 Dec 2026 14:52:51 -0000
-Message-Id: <179639597162.1174596.16671848151444887592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/synthmerge
+Date: Fri, 04 Dec 2026 14:53:44 -0000
+Message-Id: <179639602492.1175072.685246264054773879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: tglx
+repo: pub/scm/linux/kernel/git/andrea/synthmerge
+user: andrea
 changes:
-  - ref: refs/heads/locking/futex
-    old: 39cc4e512ebcd2a6d106d710285040a4e43c2dd9
-    new: 67aa84810c861eb94b8997386e723fa02330038b
+  - ref: refs/heads/main
+    old: ca666b2b7010997013a1309368a760bfd0cfc3cf
+    new: e512316ae42dc1ce0b0f203a4d9897818ca8db2b
     log: |
-         67aa84810c861eb94b8997386e723fa02330038b selftests/rseq: Mark variables only some builds read as unused
+         7d27c06680cb8d84c2c8a28756d808da65084a98 Lower vLLM sample thinking budget from 100000 to 10000
+         5160efacdfbbb945afe5774ef605867c4ea60f1b Extract synthllm and synthcore crates from synthmerge
+         358e9e31f5dfc63c605be913de1e141aff535516 Remove the use_backticks endpoint option
+         269dddd96685db3e143d8607df6fc349a19814ec Test bench checkpoint CSV round-trip for TestResult
+         e512316ae42dc1ce0b0f203a4d9897818ca8db2b version
          
