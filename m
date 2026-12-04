@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 04 Dec 2026 18:55:05 -0000
-Message-Id: <179641050513.1381399.5101161444914868762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 04 Dec 2026 18:55:08 -0000
+Message-Id: <179641050876.1381599.18324045194325550886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
-user: deller
+repo: pub/scm/linux/kernel/git/jlayton/linux
+user: jlayton
 changes:
-  - ref: refs/heads/for-next-v7.5
-    old: b06309d87d137704f2553353df35a6db6dba497c
-    new: 054a7b650e083684464eeea3417e363181c3741e
+  - ref: refs/heads/localio-deleg
+    old: e71894ac71c63dd2bd65301ebec2d08218f0b341
+    new: 2c009e413a49d912654940ab46ed343cbbcca7b1
     log: |
-         054a7b650e083684464eeea3417e363181c3741e parisc: fix race in iosapic_unmask_irq() missing spinlock
+         98a49e57709a5eab1d571ef8bc3fc2b8ed5af290 nfsd: don't recall a LOCALIO client's own delegations
+         c1a40e73074b69276b7d21d0cfb5f137a67670e7 NFS: tell nfsd which client a LOCALIO open is for
+         2c009e413a49d912654940ab46ed343cbbcca7b1 pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
          
