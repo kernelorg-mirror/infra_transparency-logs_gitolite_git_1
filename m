@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/slab
-Date: Fri, 04 Dec 2026 14:38:42 -0000
-Message-Id: <179639512276.1163334.7204672552558757556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 04 Dec 2026 14:38:50 -0000
+Message-Id: <179639513043.1163557.12031826903334364311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/slab
-user: harry
+repo: pub/scm/linux/kernel/git/s390/linux
+user: agordeev
 changes:
-  - ref: refs/heads/slab/for-7.5/slabinfo
-    old: 0000000000000000000000000000000000000000
-    new: 3909121ce0942332f021b402b9beea62f6554f4e
+  - ref: refs/heads/features
+    old: 18278e692a4abe56303373c4d119d0b1257c95d6
+    new: 3c4b6949e7c6395cbeb6e9099602074672df230a
+    log: |
+         3c4b6949e7c6395cbeb6e9099602074672df230a Merge branch 'dedup-machine_has_tlb_guest-usage' into features
+         
