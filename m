@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 04 Dec 2026 20:11:46 -0000
-Message-Id: <179641510664.1443948.2114977050417521879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 04 Dec 2026 20:12:15 -0000
+Message-Id: <179641513591.1444302.9914471061766005869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/arm64/linux
-user: cmarinas
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: deller
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: d15f73c1ca07485ae951a865413641afcfd98d7e
-    new: 223cb5cca80f39a23d9b312f7b3581731446e521
-    log: |
-         caf9636865a8d7ca367d119d68459fc20d627077 arm64: Fix transient negative image size observed by the linker
-         
+  - ref: refs/heads/for-next
+    old: 5cfeecef809d6fbb6b66c83f35d1c113ce6ce57e
+    new: 0000000000000000000000000000000000000000
