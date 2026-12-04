@@ -1,52 +1,58 @@
-Content-Type: multipart/mixed; boundary="===============8672971372043633050=="
+Content-Type: multipart/mixed; boundary="===============1644795625217856185=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 04 Dec 2026 17:11:45 -0000
-Message-Id: <179640430578.1292478.117262256366681079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 04 Dec 2026 17:13:02 -0000
+Message-Id: <179640438223.1292908.7560306972272097874@gitolite.kernel.org>
 
---===============8672971372043633050==
+--===============1644795625217856185==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 0b520393790001a1cc82afd2c7e904ec74e46e77
-    new: 7b765a93a1f5f1ef4f12fb8c39ab90f126350332
-    log: revlist-0b5203937900-7b765a93a1f5.txt
+  - ref: refs/heads/master
+    old: 007722b8211f7b34fdf21b1e6a9c32497633ea29
+    new: 0d72e70dfd66108a44c9b6a8bb7f04b3e9b07ae1
+    log: revlist-007722b8211f-0d72e70dfd66.txt
 
---===============8672971372043633050==
+--===============1644795625217856185==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0b5203937900-7b765a93a1f5.txt
+Content-Disposition: attachment; filename=revlist-007722b8211f-0d72e70dfd66.txt
 
-770d9763cff4271a89c302e063cc34749ee7839f ASoC: intel: atom: SST: log the byte-stream message header before handing it to the dispatch queue (uaf read of struct ipc_post)
-dfe62f3a0a44db608e60aa118e4d91d5f4515d94 ASoC: adau-utils: Fix divide-by-zero when freq_in is zero
-b5c667128d7bd9643e09df268812bbdeabe83b1e ASoC: qcom: lpass-cpu: fix RXTX WRDMA current address register readability
-dd63270c3c0de30d9127051ed3419a316eacf90a ASoC: qcom: lpass-platform: disable the RXTX & VA DMA interrupts on stop
-2fe8e59d9ef1e2f0b96938c67670956bfec2f3ab ASoC: dt-bindings: qcom,lpass: add Senary & Septenary MI2S ids
-3c969d42581585a8aa2768dde783e2058fd313fd ASoC: dt-bindings: qcom,lpass: add WSA RX and TX channels ids
-b0f98a56506f1d3b7a7ebd8e2bf94ab70c13dc21 ASoC: dt-bindings: qcom,lpass-*-macro: document less clock when ADSP is not used
-72a68004657636074b198156da24c62cf4806274 ASoC: dt-bindings: qcom,lpass-cpu: document the SM8650 LPASS
-36f4175c6309b7182267d8fc61d811652c14277d ASoC: codecs: lpass-wsa-macro: handle the macro & dcodec power domains
-7ca14cd4cd293f81eec79c2638381529af4c7286 ASoC: qcom: lpass-cpu: get the optional codec_mem3 clock
-e3d64d34720b32c16a4548ac48dde1930b09959e ASoC: qcom: lpass: add support for optional WSA interface
-5d7a83bac1f7e8b7a3baf26010eb228b79c0d79b ASoC: qcom: lpass-cdc-dma: add support for WSA codec DMA
-ee9061620717421ff86d203b44b906520542c31c ASoC: qcom: lpass: prepare to handle multiple lpaifs for i2s
-a1998ba6bc05ddc826039275edb3382fd9408a0c ASoC: qcom: lpass: add support for MI2S_SENARY & MI2S_SEPTENARY
-78926bf3f6338ece3ff14fc9abc047c4bd21a9c2 ASoC: qcom: lpass: support mapping I2S ports to multiple LPAIFs
-a1475ddf883b3bc87ea964154ad64b859baa1c60 ASoC: qcom: lpass: support LPM memory type for I2S LPAIFs
-1861178fcd77079e5d9da77433baeed69061159f ASoC: qcom: lpass: allocate LPM buffer memory to DAIs
-7b72e26ec56cd8f7ad7fa181e726bfa6d8ba30b3 ASoC: qcom: lpass: enable the right codec_mem clock when usin LPM memory
-30e2e96e25c9d7d2a0913cc27ecc93a80357a066 ASoC: qcom: add SM8650 LPASS CPU driver
-4bb8e8eb1f3cf225548a7a8f763c29ffd90a4724 ASoC: qcom: sdw: allow LPASS_CDC_DMA_WSA_RX0 as soundwire dai
-ae58d1de62441872f6cd4917d4dd31d857e50527 ASoC: qcom: sc8280xp: allow using the sc8280xp card with lpass-cpu
-7b765a93a1f5f1ef4f12fb8c39ab90f126350332 ASoC: qcom: enable SM8650 audio without ADSP firmware
+c10a3664e3a67186413b5ed1d8e7dd0d70860bb3 mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
+c66912d6e0beb291786154849f4ab69901d1e607 mm/damon/core: fix damos_walk() hang with zero watermarks interval
+b79fa4777f2ba7a077321ce8585a0c9bdad84b9f mm/damon/core: do not overwrite wmarks.activated in damos_commit()
+bd33a71136e17fdc9e2c82f8dcfef632e4a5debf memcg: free the private ID of a memcg that never comes online
+47bf71c09ab8c43093d79d5d5c6bc80da079d18a mm/msync: return -ENOMEM if page-aligned length overflows
+ef6d4a0d79c2841c397f4b60c8a49916a3356044 mm: swap: make swap_header badpages a flexible array
+44926897b6c21a5fc2ab034bf0b72d358309655c mm/vma: drop mm asynchronously in vma_start_read()
+66553146ef02aecf683bdca922a92e5471f8ffdd mm/hmm: account for subpage offsets in device-private PMDs
+a0b98d51112dc0f369c26d0b5db0e5a787d431cc mm: report all-zero cachestat for DAX mappings
+dbbff8e499fc6ded2195e3cd719bf153009d60aa mm/vmalloc: use dedicated unbound workqueues for vmap drain
+65f208e1e60850d6cb812661289d67ac12da37cd mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()
+fe366e221e0f1e3f81bcf4fef0a6a4dcf3a01357 mm/damon/core: make kdamond freezable
+3e3ec3b71b19d577a49c28ec41f4b785be506606 mm/damon/core: cleanup damos->walk_completed in damos_walk_cancel()
+3bf51e1c8407258d5560bd0be4d480f26697a6d9 mm/damon/core: do not update stat for core filter rejecting region
+858187069c7923cadd022db0fdbc563a57720287 mm/hugetlb: charge the copy made at fork to the parent
+ec48fa8604eea7a4bf9b7cac41564fc39904f103 .mailmap: update email address for Mukesh Savaliya
+fb942250c21f2e0bfd685019c32996ad10df803c .mailmap: update email address for Tushar Nimkar
+bcf55e48d78597e6c0b05068f7eb5a06bc58b4de mailmap: add entry for Yuanfang Zhang
+0e64abef16f20ed5805c3e78a5cf349653371030 mailmap: update Vivian Wang's email address
+c24a7b1e6914a04910b2a3a88a37f723b6cd78dd ipc/msg: keep expelled receivers from taking new messages
+3c19a3c827f1c47541dae8a541a35a0606c64cf9 ipc/msg: serialize receive permission checks with IPC_SET
+3ed969df4756067a7bf633b48a173a2bb3d9b683 ocfs2: unregister the JBD2 shrinker before journal shutdown
+5adbcd2061a87714bae1dc1c00c684550076c1ed mailmap: add entries for Atanas Filipov
+f437c9599d6906fd54fd09be6baebd7c6ef03e99 ocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()
+3ea98f425a5e4504a25a3b52aabbf54e5a93af7d .mailmap: fix alphabetic sorting of Lance Yang
+d9472b052944503f2d43787ffdf52fc822b98c5e .mailmap: add aliases for my many identities over the ages
+92d2746e2e6169138918209a813a4dbc14eaa473 Merge tag 'mm-hotfixes-stable-2026-12-03-13-49' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm
+0d72e70dfd66108a44c9b6a8bb7f04b3e9b07ae1 Merge tag 'mm-nonmm-hotfixes-stable-2026-12-03-14-02' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm
 
---===============8672971372043633050==--
+--===============1644795625217856185==--
