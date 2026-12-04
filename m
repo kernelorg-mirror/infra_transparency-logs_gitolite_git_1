@@ -1,30 +1,30 @@
-Content-Type: multipart/mixed; boundary="===============0992821692373893615=="
+Content-Type: multipart/mixed; boundary="===============6018546868761430555=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mptcp/linux
-Date: Fri, 04 Dec 2026 19:00:35 -0000
-Message-Id: <179641083586.1386148.9055226963409854360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
+Date: Fri, 04 Dec 2026 19:02:33 -0000
+Message-Id: <179641095349.1387154.10048682041960980303@gitolite.kernel.org>
 
---===============0992821692373893615==
+--===============6018546868761430555==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mptcp/linux
-user: matttbe
+repo: pub/scm/linux/kernel/git/tnguy/net-queue
+user: tnguy
 changes:
-  - ref: refs/heads/export-net
-    old: ef137e35ca56d952030d91019642441af7845fe2
-    new: 7152f624ab704e18c15cd79bbce9cfc26c50b12b
-    log: revlist-ef137e35ca56-7152f624ab70.txt
+  - ref: refs/heads/1GbE
+    old: 90ae4042bd9f35a9098d14b1a12a43df9b326e2b
+    new: e9d78fc6741ac06d438cf64e314c28e57014432a
+    log: revlist-90ae4042bd9f-e9d78fc6741a.txt
 
---===============0992821692373893615==
+--===============6018546868761430555==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ef137e35ca56-7152f624ab70.txt
+Content-Disposition: attachment; filename=revlist-90ae4042bd9f-e9d78fc6741a.txt
 
 24934cb6b8cd925b7c86ad818929c272a360ec53 staging: vme_user: delete driver
 6036663be30a411b895d4ce9ba4625abbec5943b drm/msm: Fix GMEM_BASE on a8xx
@@ -714,57 +714,5 @@ b784a6d4d4afd6c10e00aaa35dd469921faec2f8 net: phy: broadcom: fix two-step P2P ti
 7446512defefae6641d3c37ea41d11dd1aabfe8f net: phy: broadcom: fix one-step P2P timestamping
 58d4ac953678491c8e366d56797678567784e3d1 Merge branch 'net-phy-broadcom-fix-p2p-timestamping'
 e9d78fc6741ac06d438cf64e314c28e57014432a MAINTAINERS: add Bobby Eshleman as vsock co-maintainer
-2bb11ff38eb3aedbd1b8758e158de078d08b2da7 DO-NOT-MERGE: git markup: net
-956cbf5fd3a9df63d96ea91e5532781438979618 DO-NOT-MERGE: git markup: fixes other trees
-0959590d952700e2d7424aca148098b5057924a3 mptcp: pm: kernel: c-flag: keep local_addr_used in sync
-c9c49d3128b7b3adcbd5b26a197fbc6d9bf2486f mptcp: exclude MSG_PEEK from receive buffer autotuning
-d1372b0ed0ef074fde66b9ae983e5bc07a6ba087 mptcp: pm: work on a copy of the received RM_ADDR list
-69e13463e7ddcb798960f75c42cf9641753004d4 mptcp: pm: don't drop an RM_ADDR behind a pending one
-92ed725370cdccaa2e221dfff99c6a9b4bede3e2 mptcp: pm: don't drop an RM_ADDR because of an ADD_ADDR
-54f101aa84047700a3f1e582edf24f68bd88464b mptcp: pm: keep an RM_ADDR when computing the MSS
-707490224457f666e352d2c378aaddd1559f29db mptcp: arm the rtx timer if a push leaves data behind
-7b3f93b707c900bdc9540ac44387d6ae72695938 mptcp: force the charge for the first skb of a subflow
-2dfa24faba67ad1ddffb71cd2883894fae6147f8 mptcp: keep an orphan while it can send its data
-1924e5698b50701737d0351d1ad98a4c9e1f9af7 mptcp: limit an orphan probing a zero window
-7e6a79ade9c24bb1c9282852e019eb38322ec360 mptcp: count orphans as TCP does
-e14e184f438ef564ca2f7042b76642052aa4b1c8 mptcp: return EOF after a DATA_FIN, as TCP does
-bf312b4439fc2738fd30563ce05e2e01ed9ccb64 mptcp: let TCP send orphan data after fallback
-222be56eb3d637851ddc0ae6cc5b016b693de814 mptcp: reset the subflow on abort after fallback
-2a5951f50833010e3d58f063bab23c36e96d1df0 mptcp: wake up blocked senders when no sf left
-9537457190f845e716faf30ea706f77896661ae8 mptcp: set SEND_SHUTDOWN on close by an sf error
-acdead320e4fe9fd7212bc2c66064aa7371ed0c3 mptcp: start close timeout on initial sf shutdown
-fd6f2ca823e3546b833f6458d85cf298b8e589ee mptcp: process a DATA_FIN received with old data
-aaca135d5867b4a74d251d802287e630b55b3f46 mptcp: no sf left: process pending MP_FASTCLOSE
-d96a1826e642f7c761d3fbb321a649ccbfd5c3b9 mptcp: no sf left: process pending DATA_FIN
-c75bd3909b3f45fd51f7d4a0e50eb352b35cf3d9 mptcp: process pending close events at accept()
-e4720069baf7971070dad13d55288c914cb14106 mptcp: report errors received before accept()
-98647014ec0b59cd6eca2832bbd41149271db8a5 mptcp: clear sk_err on connect(), as TCP does
-9516c85e404c72ad4c2ccd51ec4b18f2fe198cf4 mptcp: clear DEFER_CONNECT on disconnect
-0cba6c74d670e94ba274cc32dd3370223e681d00 mptcp: report sf aborts during deferred connect
-f5851c5381ca2dbe12c95c26b0d9e6fa1024983a mptcp: no fastclose reset from SYN_SENT subflows
-9294ea57db4192861856e5f23e50efefccda643e mptcp: fastopen: keep listeners and connections
-6bc9f03b9c36c546aa7530eda9a2dacb86ae3285 mptcp: don't inherit fastopening from a listener
-fa42ef14cba1b0e3bc38315bed3854b0cea129ad mptcp: drop non-MP_JOIN cookie ACKs on PM listeners
-291ee03ee4aea5c86077f87fa9fbc75d0775df10 mptcp: close a subflow reset for a bad mapping
-e0e76545fd7d2fddf31c03ca219e5c781aa50f75 mptcp: pm: kernel: count endpoint listeners as sockets in use
-9b1a3be1c8249de25603f8a49ddf694669058c89 mptcp: count a listener once when listen() is called again
-9cf24cd4926707e41baea5d363be4830b37c92eb mptcp: send the infinite map in a single segment
-4cd13a6d5fbc91897978582d2b533ce36f86fcc9 mptcp: keep room for infinite map after fallback
-444b30b02c44818cf55e772d34a3a90c15529c21 mptcp: do not fallback while old data is in flight
-f2b3c836239c612ae255fd5600f1928cccc26b57 mptcp: stop resending data to a peer that fell back
-8229bbf3c697cf6f528d20e59c57d8394fe1ca52 mptcp: don't resend data acked without MPTCP opts
-f2368a2e2457a3ccd300b17584728d05a5f942e2 mptcp: pm: kernel: don't count signal+subflow ID 0 endp
-5d6b34b68a781899ec5695d78192dd81f8be72f0 selftests: mptcp: join: check re-adding signal+subflow ID 0 endp
-058b98b2ed071298c546435b78fc6d91c1ab024d mptcp: reclaim forward memory after coalescing skbs
-000dde4dc42269001d1677744d607f6b159f8711 mptcp: don't charge a shared page twice at accept()
-bf43014ffb4f540c6b96f53000c84a72b363c15b mptcp: don't charge the backlog twice at accept()
-6e4c5cf6b23ef3dc4bd0b292a4ce156bef1a80d3 mptcp: don't charge a subflow twice when it joins during accept()
-fb0b4cd36edd6203848e89f028159a162cf98e0f mptcp: continue the last mapping after a fallback
-80c2837629ab998e24d5192144712189ae1cdabb DO-NOT-MERGE: git markup: fixes net
-f29cecb0dc4e5fae4b19c5963433568fcccca852 DO-NOT-MERGE: mptcp: add CI support
-f0495ab4d4d125a94e9e6949492755e5c9bcfabf DO-NOT-MERGE: git markup: end common net net-next
-b87fde3602bffe90f0284e7767879e982898693c DO-NOT-MERGE: git markup: fixes net only
-13ae3b42902c00500fa8130d86e635ea2afcb4ff DO-NOT-MERGE: mptcp: improve code coverage for CI (net)
-7152f624ab704e18c15cd79bbce9cfc26c50b12b DO-NOT-MERGE: mptcp: enabled by default (net)
 
---===============0992821692373893615==--
+--===============6018546868761430555==--
