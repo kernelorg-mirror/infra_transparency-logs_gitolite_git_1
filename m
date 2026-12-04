@@ -1,23 +1,43 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/synthmerge
-Date: Fri, 04 Dec 2026 14:53:44 -0000
-Message-Id: <179639602492.1175072.685246264054773879@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============8624357860645121588=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Fri, 04 Dec 2026 14:54:23 -0000
+Message-Id: <179639606348.1175548.7601706204089949858@gitolite.kernel.org>
+
+--===============8624357860645121588==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andrea/synthmerge
-user: andrea
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: ca666b2b7010997013a1309368a760bfd0cfc3cf
-    new: e512316ae42dc1ce0b0f203a4d9897818ca8db2b
-    log: |
-         7d27c06680cb8d84c2c8a28756d808da65084a98 Lower vLLM sample thinking budget from 100000 to 10000
-         5160efacdfbbb945afe5774ef605867c4ea60f1b Extract synthllm and synthcore crates from synthmerge
-         358e9e31f5dfc63c605be913de1e141aff535516 Remove the use_backticks endpoint option
-         269dddd96685db3e143d8607df6fc349a19814ec Test bench checkpoint CSV round-trip for TestResult
-         e512316ae42dc1ce0b0f203a4d9897818ca8db2b version
-         
+  - ref: refs/heads/spi-7.5
+    old: e547ac8cabe6ddb3c6439f216e25f23f1a9615e9
+    new: a0f69888e34b20d67e0d69f7e9ff873c83489e4b
+    log: revlist-e547ac8cabe6-a0f69888e34b.txt
+
+--===============8624357860645121588==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-e547ac8cabe6-a0f69888e34b.txt
+
+c14fc746cd3577e87db9ecc3a62250780db02722 spi: amd: Validate the dummy buswidth
+ccccf4135a30225f8125144c4f65bc78e70cae63 spi: amlogic-spifc-a1: Fix a typo in a macro
+dc6920076ce4bdaf23eea03065bb4ebc30fa5b7d spi: atcspi200: Validate the dummy buswidth
+b9ba494333dae631a0ebcd3dcf6ce68eb440f965 spi: ath79: Validate the dummy buswidth
+fe053e61237e90fe2a7a7dceebe3ec45eda57d00 spi: atmel-quadspi: Drop redundant address buswidth check
+532ea486477d44fbcd04bf03a7fba4042121cf78 spi: atmel-quadspi: Reject SDR address with DDR data
+cf56e1a3679e13fbd43e4c5c7868dd8e4c7158f7 spi: atmel-quadspi: Advertise DTR for the octal controller
+3569919c1d0c85d9c9f72ebeb367e390db6a71bf spi: hisi-sfc-v3xx: Validate the dummy buswidth
+9f67233396a603503ccfcc4b6aeaae2e2fb2c5cd spi: mtk-nor: Validate the dummy buswidth
+8e06e3bbf77a62ed5a34e6fd1379a49df9f9f037 spi: sg2044-nor: Validate the dummy buswidth
+eb14685d53bb966448eb62ba8b79705792f323e3 spi: ti-qspi: Validate the dummy buswidth
+f96e0680783c3198590de97ad3704976d8acd6de spi: zynq-qspi: Validate the dummy buswidth
+a0f69888e34b20d67e0d69f7e9ff873c83489e4b spi: Misc fixes around the dummy buswidth handling
+
+--===============8624357860645121588==--
