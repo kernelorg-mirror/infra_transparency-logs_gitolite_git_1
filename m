@@ -1,20 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 04 Dec 2026 15:15:11 -0000
-Message-Id: <179639731104.1193025.6629833557248158391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/sched_ext
+Date: Fri, 04 Dec 2026 15:18:06 -0000
+Message-Id: <179639748649.1194164.6199153358887702794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/tj/sched_ext
+user: tj
 changes:
-  - ref: refs/heads/main
-    old: e08b01ffbcfea57ec1ce97ed20f11520cc09a906
-    new: 70f4f65a46a21bbb62c0762dc8ea1a686bf5506c
+  - ref: refs/heads/for-7.4-fixes
+    old: b2b011d3d9cd7e01308ba8fa5775dcd1f2f11f70
+    new: 3ad6b342e3b19535f2bb973dfe859e90bdfc0d9e
     log: |
-         1488e938c045f33cf85c494e16479ecd8eefd936 qcom: update ADSP1 firmware for nord platform
-         70f4f65a46a21bbb62c0762dc8ea1a686bf5506c Merge branch 'robot/pr-0-1796300355' into 'main'
+         3ad6b342e3b19535f2bb973dfe859e90bdfc0d9e sched_ext: Fix stale fair load weight after renice under SCX
+         
+  - ref: refs/heads/for-next
+    old: 05fb9c3599fafa37ff5d02519afec32d45c4a295
+    new: 270a9db2d3b8e933b15b89b8d751b7049d012d1d
+    log: |
+         3ad6b342e3b19535f2bb973dfe859e90bdfc0d9e sched_ext: Fix stale fair load weight after renice under SCX
+         270a9db2d3b8e933b15b89b8d751b7049d012d1d Merge branch 'for-7.4-fixes' into for-next
          
