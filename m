@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5468264715507235100=="
+Content-Type: multipart/mixed; boundary="===============0340495352498263376=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 04 Dec 2026 20:51:10 -0000
-Message-Id: <179641747084.1475555.16166324192014172460@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 20:51:14 -0000
+Message-Id: <179641747460.1475678.8499742577905636195@gitolite.kernel.org>
 
---===============5468264715507235100==
+--===============0340495352498263376==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-next
-    old: bb3e209f2c2e91b423d673fc53fbda7069fad5cf
-    new: 9c14c64b0884c5abc05f3d33f7dd86e6e97ea1d4
-    log: revlist-bb3e209f2c2e-9c14c64b0884.txt
+  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
+    old: 8dae06f916e5452948d3e07bb5d35afb43662b49
+    new: 171c8eab81f214f03429d78fe30c054e602c9bb4
+    log: revlist-8dae06f916e5-171c8eab81f2.txt
 
---===============5468264715507235100==
+--===============0340495352498263376==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-bb3e209f2c2e-9c14c64b0884.txt
+Content-Disposition: attachment; filename=revlist-8dae06f916e5-171c8eab81f2.txt
 
 286aba4cbef331b9743f2f0325fd0beb07a15c0b nfsd: unlock the locked parent after crossing a mount in CREATE
 875f9ec95899584b8341e51f42a7914d571d3367 NFSD: Check the entered export on a mount crossing
@@ -190,5 +190,6 @@ b3696b9a6b91d13d8ab3d74e341d8b6e5b78ef9f nfsd: don't access freed memory when ca
 4e74779727a539323b8bd610c69538de0541cfa3 NFSD: Do not regrow a slot in the SEQUENCE that retired it
 cca49011b551c5aa9984866663fa465c74c2c4e4 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 9c14c64b0884c5abc05f3d33f7dd86e6e97ea1d4 NFSD: Check export security on the COPY and CLONE source
+171c8eab81f214f03429d78fe30c054e602c9bb4 SUNRPC: Bound a backchannel reply by its buffer length
 
---===============5468264715507235100==--
+--===============0340495352498263376==--
