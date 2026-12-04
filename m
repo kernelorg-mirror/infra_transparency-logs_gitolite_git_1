@@ -1,43 +1,25 @@
-Content-Type: multipart/mixed; boundary="===============8624357860645121588=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 04 Dec 2026 14:54:23 -0000
-Message-Id: <179639606348.1175548.7601706204089949858@gitolite.kernel.org>
-
---===============8624357860645121588==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 04 Dec 2026 14:54:24 -0000
+Message-Id: <179639606499.1175708.13418140051169080313@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/jlayton/linux
+user: jlayton
 changes:
-  - ref: refs/heads/spi-7.5
-    old: e547ac8cabe6ddb3c6439f216e25f23f1a9615e9
-    new: a0f69888e34b20d67e0d69f7e9ff873c83489e4b
-    log: revlist-e547ac8cabe6-a0f69888e34b.txt
-
---===============8624357860645121588==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e547ac8cabe6-a0f69888e34b.txt
-
-c14fc746cd3577e87db9ecc3a62250780db02722 spi: amd: Validate the dummy buswidth
-ccccf4135a30225f8125144c4f65bc78e70cae63 spi: amlogic-spifc-a1: Fix a typo in a macro
-dc6920076ce4bdaf23eea03065bb4ebc30fa5b7d spi: atcspi200: Validate the dummy buswidth
-b9ba494333dae631a0ebcd3dcf6ce68eb440f965 spi: ath79: Validate the dummy buswidth
-fe053e61237e90fe2a7a7dceebe3ec45eda57d00 spi: atmel-quadspi: Drop redundant address buswidth check
-532ea486477d44fbcd04bf03a7fba4042121cf78 spi: atmel-quadspi: Reject SDR address with DDR data
-cf56e1a3679e13fbd43e4c5c7868dd8e4c7158f7 spi: atmel-quadspi: Advertise DTR for the octal controller
-3569919c1d0c85d9c9f72ebeb367e390db6a71bf spi: hisi-sfc-v3xx: Validate the dummy buswidth
-9f67233396a603503ccfcc4b6aeaae2e2fb2c5cd spi: mtk-nor: Validate the dummy buswidth
-8e06e3bbf77a62ed5a34e6fd1379a49df9f9f037 spi: sg2044-nor: Validate the dummy buswidth
-eb14685d53bb966448eb62ba8b79705792f323e3 spi: ti-qspi: Validate the dummy buswidth
-f96e0680783c3198590de97ad3704976d8acd6de spi: zynq-qspi: Validate the dummy buswidth
-a0f69888e34b20d67e0d69f7e9ff873c83489e4b spi: Misc fixes around the dummy buswidth handling
-
---===============8624357860645121588==--
+  - ref: refs/heads/nfs-write-congestion
+    old: 97377bfcb70af6e9a160c13edd3f11dbe1f36840
+    new: 554ed5c072ec44feb6e1253c465b47b8e0192c30
+    log: |
+         751959e8b7c1a97d4f5324d58a7445321d2c5fd0 NFS: rework write congestion control
+         25f3d6ecab32dffc60eeeb195f0c03abf0fea6af NFS: add tracepoints for write congestion
+         99043608aa177c5fb45afdb490ebc61370769bb3 NFS: move write congestion state to struct nfs_client
+         1d5604deb587bfdf8e421950131b34d4b6f8c1fd NFS: charge write congestion at RPC submission, per target client
+         95d7132cb3edc81bf662abb6ca56440eccbcea35 NFS: throttle writeback in the writepages loop, for all sync modes
+         12701c48913d694504d7ae5e4838915ea499d0a7 NFS: document write congestion control and nfs_congestion_kb
+         554ed5c072ec44feb6e1253c465b47b8e0192c30 NFS: add nfs_flush_nowait()
+         
