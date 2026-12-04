@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5593225274650313638=="
+Content-Type: multipart/mixed; boundary="===============0552852159325401027=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 04 Dec 2026 23:52:39 -0000
-Message-Id: <179642835971.1619711.15343139677584910460@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 23:52:42 -0000
+Message-Id: <179642836272.1619905.11002874788285647730@gitolite.kernel.org>
 
---===============5593225274650313638==
+--===============0552852159325401027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 5cb3415c0444c779cb2145a9b5c032067f24f29c
-    new: e7899678cb5b2ed3ca38bc5d4fb4f65d87654661
-    log: revlist-5cb3415c0444-e7899678cb5b.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: d4158a46a8e284d78e0abfde6c990d4458b1480b
+    new: 9a5359d06afb68037dab93a8e02b18be6b8723b7
+    log: revlist-d4158a46a8e2-9a5359d06afb.txt
 
---===============5593225274650313638==
+--===============0552852159325401027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5cb3415c0444-e7899678cb5b.txt
+Content-Disposition: attachment; filename=revlist-d4158a46a8e2-9a5359d06afb.txt
 
-88976911aeab0c2495cb04caa1d465d4aef26c43 NFSD: Map every NFS_ACLv3 reply status into aclstat3
-9b7758824afa4ef48abe609d053c512e396cb93d NFSD: Remove the hand-coded XDR helpers for the NFS_ACLv3 procedures
-60f193ac0afcf0c0d73eefc855d949d3ec9992e1 NFS: Move NFSACL_MAXPAGES into fs/nfs/nfs3_fs.h
-72c17aefe9d8f09c0c8fab7c9b4fdf89b0c05920 NFSD: Share the attribute conversion helpers with the NFS_ACL procs
-013a25870d11b40198e51888478474335d29029f nfs_common: Remove the unused NFS ACL stream codecs
-a03dd231dd5b9882a1c3e6bdfd220d0f3d619f52 NFSD: Accept an empty access ACL in NFS_ACL v3 SETACL
-2bfbd69f6cee5bf740d88ab19c15dc6e78900956 NFSD: Map NFS_ACLv2 entry IDs through the request's user namespace
 f90fedbeeef9cf5bf2ab9650aa9bf80876483339 NFSD: Map NFS_ACLv3 entry IDs through the request's user namespace
 fe3b4dea2a9a099beb1b96d1acf6cf99a680b112 NFSD: Don't dereference cp_clp in async COPY tracepoints
 bd16c05928d010b945ea695a76ec1a632c2459a8 NFSD: Add per-export read/write I/O mode settings
@@ -1050,5 +1043,12 @@ a7c665476e350246d2b05bbbd5d2415a4a0140d7 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 4e9e999a03d9ff355704f7270a9afd3e6c6f026a NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 99f8e433fb80523be0dd3269d16b8fb3c3d0a886 AGENTS.md: the series regrouped and on v7.3-11
 e7899678cb5b2ed3ca38bc5d4fb4f65d87654661 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+604967d9472cb3ea04194c67af1061c66426f55a nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+5c31b4e164c6065e126d4c07b7e45142264accf4 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+5726a0e28aee24965a2eae1f4a8699fb5e35376d NFS: allow nconnect up to 128
+3163d01ad5baba2e90c62190c07ab0de790dfb2f SUNRPC: hand a sent task from sending to pending without a requeue
+020689ccdafc4f0a0b60ac9c3ff54d37ba78e070 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+a740039e9a3e3cebb9c1521482e2adbec29e0597 SUNRPC: make rpciod a per-CPU workqueue
+9a5359d06afb68037dab93a8e02b18be6b8723b7 nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============5593225274650313638==--
+--===============0552852159325401027==--
