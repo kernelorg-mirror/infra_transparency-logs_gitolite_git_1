@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 04 Dec 2026 10:40:05 -0000
-Message-Id: <179638080573.967956.17859804543169034051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 04 Dec 2026 10:50:34 -0000
+Message-Id: <179638143425.975566.1396180587840992467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
+repo: pub/scm/linux/kernel/git/netdev/net
 user: pabeni
 changes:
   - ref: refs/heads/main
-    old: 8a3d0368f58e34e34d402718c7655811902a6bd4
-    new: e5ba10df689a988da8480e4f3e2a6cd88a506f97
+    old: 007722b8211f7b34fdf21b1e6a9c32497633ea29
+    new: 593142f8baa58b5b06ee35f4e15cf0f490f9695b
     log: |
-         c4118a041fd73c358a3793224fc8f1c01ac48c51 vxlan: fix out-of-bounds read in DF inherit path
-         e5ba10df689a988da8480e4f3e2a6cd88a506f97 geneve: fix out-of-bounds read in the DF inherit path
+         593142f8baa58b5b06ee35f4e15cf0f490f9695b net: keep txq->trans_start on repeated netif_tx_stop_queue()
          
