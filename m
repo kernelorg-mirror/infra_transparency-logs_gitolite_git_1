@@ -1,51 +1,16 @@
-Content-Type: multipart/mixed; boundary="===============0751605081799351834=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Fri, 04 Dec 2026 18:46:57 -0000
-Message-Id: <179641001734.1374252.2974650026800630129@gitolite.kernel.org>
-
---===============0751605081799351834==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 04 Dec 2026 18:49:37 -0000
+Message-Id: <179641017743.1374910.1157553821873179744@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/qcom/linux
-user: andersson
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: deller
 changes:
   - ref: refs/heads/for-next
-    old: 57b1238da520b03793b7705b79a8eb233b7f1ad2
-    new: 660e2d3a4550de01c5b1c5b3767a4b502f19c1fa
-    log: revlist-57b1238da520-660e2d3a4550.txt
-
---===============0751605081799351834==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-57b1238da520-660e2d3a4550.txt
-
-0fc82950266029e9f952c0f717713708adf89e34 dt-bindings: clock: qcom: Add LPASS VA CSR HeartBeat pulse clock
-1068a36a941fb71b383d7dbf77a0234c6af4001a clk: qcom: Add LPASS VA CSR heartbeat pulse clock
-a2116845add7cc00b741914ad4f21338d508057a arm64: dts: qcom: nord: Fix GPI DMA wiring of QUP SPI engines
-a44322df1f9a40d42f9f9bd8a5c27e11b76838c8 arm64: dts: qcom: pm660: Add the charger state change interrupt
-3e4becd5b74f3078803179a0f14a9296a07a70e6 arm64: dts: qcom: pmi8998: Add the charger state change interrupt
-56f13745d32f63d5a4ad1c7f7966a85c9cde24ea arm64: dts: qcom: shikra: Add WCN clock to wcn3988-pmu node
-988975e55f66bbe8164e8e399a1e61e9989d5c86 arm64: dts: qcom: hamoa: add operating points for pcie4/5/6a
-f24063a38b10f23735ff5a270804c179b995165b dt-bindings: arm: qcom: Fixup sorting of Eliza SoM entries
-dce39a27ac5235ffa17e815778bc7b58bd9a1a80 dt-bindings: arm: qcom: Document HP EliteBook 6 G1q
-06a90c2879a9e04294a37baebfc768c3ab338d83 clk: qcom: gcc-eliza: Use retention for PCIe power domains
-df7a6d73024939f34e0d0bfda1bfecf390928ff5 soc: qcom: smp2p: Start over after a restore from hibernation
-2cc98d8ee2b0d0c31906ad100e5cada3241cff96 firmware: qcom: scm: Allow QSEECOM for HP EliteBook 6 G1q
-97b5b2c776723035ccca2b0d9f7132428a46376a dt-bindings: embedded-controller: add Lenovo Yoga Slim 7x Gen 11 EC
-64f8b77e81c23b2f8cea10e8e71a44c87e05a929 soc: qcom: cmd-db: bound database walks to the mapped region
-954c2b1bbd77ffe4777f664931f65b00a8362b59 soc: qcom: smp2p: Reset the last values only when the remote restarted
-5b3529401d8f93f929bd368d59c0a3f8ddd25f73 arm64: dts: qcom: sm8350: Flatten USB controller nodes
-998c7d18798264a9efc155dc3b7a30ba904236c4 dt-bindings: clock: qcom,sm8450-videocc: Fix clock inputs for Glymur
-49451b0c1bb65e5ed6b77e3e5908f7e69e44eae6 arm64: dts: qcom: glymur: Add videocc sleep clock
-724dd85766456ab44039acbb5afd7dd170001ea9 arm64: dts: qcom: sm8750: Fix videocc clock inputs
-59a04ef66f4e975e2101f23af56ea31f20db17b5 arm64: dts: qcom: nord: Fix videocc clock inputs
-660e2d3a4550de01c5b1c5b3767a4b502f19c1fa Merge branches 'arm32-for-7.5', 'arm64-defconfig-for-7.5', 'arm64-for-7.5', 'clk-fixes-for-7.4', 'clk-for-7.5', 'drivers-fixes-for-7.4' and 'drivers-for-7.5' into for-next
-
---===============0751605081799351834==--
+    old: f7230482b52d6e39d59b805c82ddb1acfe00b089
+    new: 0000000000000000000000000000000000000000
