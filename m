@@ -1,37 +1,43 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/liveupdate/linux
-Date: Fri, 04 Dec 2026 20:23:08 -0000
-Message-Id: <179641578817.1453140.8710500801191764280@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============7331006966567824288=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+Date: Fri, 04 Dec 2026 20:28:21 -0000
+Message-Id: <179641610169.1457106.6698658085088058975@gitolite.kernel.org>
+
+--===============7331006966567824288==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/liveupdate/linux
-user: rppt
+repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+user: ij
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/kexec-next
-    old: badb20bee3897cfd50a4cec6aed5c9f3bcfc410c
-    new: 31baba50dacc74f121f725d422d9b58102fd7503
-    log: |
-         0688e97fe383a2449d71ee544a78456d895cf620 Merge branch 'kexec-fixes' into kexec-next
-         31baba50dacc74f121f725d422d9b58102fd7503 Merge branch 'kexec-7.5' into kexec-next
-         
-  - ref: refs/heads/liveupdate-7.5
-    old: 6f8be8fa8e6f98d30949762d4e73cedad280dbdb
-    new: 574e39725dca2f3c8d58282c8ef1508231d92bd8
-    log: |
-         fcee5fae50fb943530930a0d9e4195e15c8128df liveupdate: Return -ENOTTY for unknown ioctl numbers
-         574e39725dca2f3c8d58282c8ef1508231d92bd8 selftests/liveupdate: Test ENOTTY for unknown ioctl numbers
-         
-  - ref: refs/heads/next
-    old: a315dd8e29ae64a8c80f54674fa03c6acb5983ae
-    new: 13278f869c76f01ab1a6f6c694f718d9f487bd68
-    log: |
-         fcee5fae50fb943530930a0d9e4195e15c8128df liveupdate: Return -ENOTTY for unknown ioctl numbers
-         574e39725dca2f3c8d58282c8ef1508231d92bd8 selftests/liveupdate: Test ENOTTY for unknown ioctl numbers
-         99ac2ff661eb51c90fb9ad611a8ace538e11074d Merge branch 'fixes' into next
-         740b21fc694bd80aee409220478c2669a7836ffc Merge branch 'liveupdate-7.5' into next
-         13278f869c76f01ab1a6f6c694f718d9f487bd68 Merge branch 'luo-internal-api' into next
-         
+  - ref: refs/tags/platform-drivers-x86-v7.4-3
+    old: 0000000000000000000000000000000000000000
+    new: 54f5f55d5e155498235ee2b07eb0fb8dd8b50d8c
+
+--===============7331006966567824288==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1796416099 +0200
+pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
+nonce 1796416098-d96b9a2d426041b856e3bceec0f9cbffd46f2924
+
+0000000000000000000000000000000000000000 54f5f55d5e155498235ee2b07eb0fb8dd8b50d8c refs/tags/platform-drivers-x86-v7.4-3
+-----BEGIN PGP SIGNATURE-----
+
+iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCaxMiZQAKCRBZrE9hU+XO
+MdBiAP9cYiRzwOtm9IECCceU4mOoGim1vSfFL8vGkqIggOWl/wEA3CjYwMn2LSXf
+q8+zzmSpSEJ5IB+M+MUmpefnierY6go=
+=2vus
+-----END PGP SIGNATURE-----
+
+--===============7331006966567824288==--
