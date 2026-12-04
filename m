@@ -1,58 +1,61 @@
-Content-Type: multipart/mixed; boundary="===============2087072958448596383=="
+Content-Type: multipart/mixed; boundary="===============6873350146265611898=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 04 Dec 2026 09:23:40 -0000
-Message-Id: <179637622095.904362.6598936087865233733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 04 Dec 2026 09:27:11 -0000
+Message-Id: <179637643124.907866.9007515657482309388@gitolite.kernel.org>
 
---===============2087072958448596383==
+--===============6873350146265611898==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/clk/linux
-user: jbrunet
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/clk-next
-    old: 6ac79ecc6b9f916db85eeddf226e6eab02f661d1
-    new: 4992daa9782e3237a66c29d9116e919b60f6b380
-    log: revlist-6ac79ecc6b9f-4992daa9782e.txt
-  - ref: refs/heads/clk-pile
-    old: 536104a3ba8cae659daa734ccecf6c65707e1442
-    new: 0bccd5776ba86e8bac50f3b7315f787c9e9659d4
+  - ref: refs/heads/master
+    old: e7ff570a7440d581f339db73b812d4001a491c3b
+    new: a0131ad2f53385bbef9cfa629365ce4529560b0b
     log: |
-         11760168b2dc734fac12ec6bf72a4ea2edd94ddf clk: ti: fapll: Fix output clock array allocation and bounds check
-         6e4fe839c9b26a783828c988a8df0fddf91c0da9 clk: tegra: bpmp: Drop manual clock unregister on provider failure
-         2cfd6a232dbf8530fd22765393314a119ea277f0 clk: starfive: jh7110-sys: Use devres for PLL0 clock and notifier
-         7ed50affa2dce613a4f1c5b8a44828291e3fe6c0 clk: starfive: jh7110: Duplicate top clock bulk arrays per device
-         9a04ecb60736cdf9da49051ad496687dbdd6492a clk: rockchip: cpu: Allocate rate_table before registering notifier
-         512a62a656424af61621ea782c0182fa36c4f80b clk: tegra: bpmp: Skip ERR_PTR entries in tegra_bpmp_clk_of_xlate()
-         244b83d267d2924d146219dc185864a87adc643a clk: rp1: Propagate determine_rate() return value for PLL dividers
-         1dc6997a1419293f227e5f81c7bbb1138cb6028e clk: rp1: Reference secondary PLL divider clk_hw in parent tables
-         0bccd5776ba86e8bac50f3b7315f787c9e9659d4 clk: versatile: icst: Check kasprintf() and put parent node on error
+         59be5921c6fcf878e4719fd108444cb32f56af7f 6.1-stable patches
+         31ae254e604f3bce72e1b487f1ef95c7840f8582 6.6-stable patches
+         41e9d2e12dbb3f8ea546df4cde9e9237d550a290 6.12-stable patches
+         3376f82e0dee659b19b3d4f84e1909b822ed1b08 6.18-stable patches
+         1e31658eb17c70ff4ed0b675cfae412de4ae6bc3 7.3-stable patches
+         a0131ad2f53385bbef9cfa629365ce4529560b0b 6.12-stable patches
          
-  - ref: refs/heads/clk-texas
-    old: 0000000000000000000000000000000000000000
-    new: bad56c3cf3c92ea5fd50a7c953406fc4bf2c8933
 
---===============2087072958448596383==
+--===============6873350146265611898==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6ac79ecc6b9f-4992daa9782e.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-bad56c3cf3c92ea5fd50a7c953406fc4bf2c8933 clk: keystone: sci-clk: Remove firmware based clock ID detection
-11760168b2dc734fac12ec6bf72a4ea2edd94ddf clk: ti: fapll: Fix output clock array allocation and bounds check
-6e4fe839c9b26a783828c988a8df0fddf91c0da9 clk: tegra: bpmp: Drop manual clock unregister on provider failure
-2cfd6a232dbf8530fd22765393314a119ea277f0 clk: starfive: jh7110-sys: Use devres for PLL0 clock and notifier
-7ed50affa2dce613a4f1c5b8a44828291e3fe6c0 clk: starfive: jh7110: Duplicate top clock bulk arrays per device
-9a04ecb60736cdf9da49051ad496687dbdd6492a clk: rockchip: cpu: Allocate rate_table before registering notifier
-512a62a656424af61621ea782c0182fa36c4f80b clk: tegra: bpmp: Skip ERR_PTR entries in tegra_bpmp_clk_of_xlate()
-244b83d267d2924d146219dc185864a87adc643a clk: rp1: Propagate determine_rate() return value for PLL dividers
-1dc6997a1419293f227e5f81c7bbb1138cb6028e clk: rp1: Reference secondary PLL divider clk_hw in parent tables
-0bccd5776ba86e8bac50f3b7315f787c9e9659d4 clk: versatile: icst: Check kasprintf() and put parent node on error
-4992daa9782e3237a66c29d9116e919b60f6b380 Merge branches 'clk-pile' and 'clk-texas' into clk-next
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796376430 +0900
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1796376429-7a235825ae8566f586ef83de7abbd48975a070fe
 
---===============2087072958448596383==--
+e7ff570a7440d581f339db73b812d4001a491c3b a0131ad2f53385bbef9cfa629365ce4529560b0b refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsSh24bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+7Y0P/jK3qCpr9Yzwnef4HHFl
+EE1yzYTHGeJxVapucAiYaeeyFPNZkADm9R1iVG4AQNNEvWHaHL/d0fQ/jY01nTJB
+JYtrimtB6VmL15A8EpYimhXvZ1kRYq9AF3tP5bNDK35ClArqlTB5QLrpNf8808rv
+rV1kd+CZTJi1HkpDE0cEXbr7kbYWxkfJZpje9Peeu6hYo7ic8mQiK/NOs2Ll+Mgj
+Q46+2G88WYYZPOR3T5RuUz9wCzEhvB92yXr3C3D0uKGviNWZMnjg8y8mMPq5MCYM
+4VvWtv+JNeYQQ+tbpkxIK/dgScxPia6h1emMm+j0SgjmTQGUzdCtJUonuHUuTqu/
+MmkqpFyUrGW93+QsMKQ5nUSPhtQ7Sf4qDK9vvQsgbWrSIuBrDKKcvoXWHw4ju+zr
+Jahmt1tehULxICJaj2/+Y8RXGwKb2WoqacdO87NuJJi8RPLWfBeu+gr7nG+6Bi0S
+kx2nV0ow1hEZpvhgksI9azpz5MtgtZOUUEpBlR4nuVKNY7PaFX+iY4WVFyIO7pFA
+1Xl1NSY5gTDy3RWpMd3ALFPkdsbax5/7NdvbX/ITYXIXqbwEe+on4sIjwo5eYQHL
+4aCpEoeWfbEDvHnkdJbHWMVC46Y0yOPE3tCXY2J7Du8M6f/5GSTxfeKG0at8X+lY
+/OzKylD5h352xk3Xe0wXYOyS
+=fb9v
+-----END PGP SIGNATURE-----
+
+--===============6873350146265611898==--
