@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9179552540363642028=="
+Content-Type: multipart/mixed; boundary="===============4316498576624120965=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 04 Dec 2026 08:11:16 -0000
-Message-Id: <179637187608.846883.15693680490076407853@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 08:12:57 -0000
+Message-Id: <179637197785.847464.14078913339057295296@gitolite.kernel.org>
 
---===============9179552540363642028==
+--===============4316498576624120965==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,42 +17,40 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/tty-testing
-    old: aee1c0c02bd4211d6ce8d72957a6adaf0c2b5406
-    new: 235a845c0be0ab791c0f69f719944ddb5781207e
+    old: 235a845c0be0ab791c0f69f719944ddb5781207e
+    new: 58093cbbb1b2535d2a62d13ec118ab2b2f26d382
     log: |
-         2f4e83537161c2337471b9189dd22e7f0125f736 tty: n_hdlc: fix missing write() hangup check
-         d8fe32cacbd10ca2704f28a3b159d84a0875a9bc tty: n_hdlc: fix read() hangup race
-         235a845c0be0ab791c0f69f719944ddb5781207e tty: n_hdlc: fix read() hangup check
+         58093cbbb1b2535d2a62d13ec118ab2b2f26d382 serial: 8250: remove obsolete PORT_RSA support
          
 
---===============9179552540363642028==
+--===============4316498576624120965==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796371871 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796371973 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1796371871-4513aa8cce68c84c015fc4bad7161fda7851fde5
+nonce 1796371972-d3ab53ced5ed7a8563eb946d7dc8197b0d5da990
 
-aee1c0c02bd4211d6ce8d72957a6adaf0c2b5406 235a845c0be0ab791c0f69f719944ddb5781207e refs/heads/tty-testing
+235a845c0be0ab791c0f69f719944ddb5781207e 58093cbbb1b2535d2a62d13ec118ab2b2f26d382 refs/heads/tty-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsSdZ8bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk++mUP/3x9vmyFASIK9PWyIa8G
-le3JupgkAXG3DZ/+ggX3MYAba0aVqVBWizyvVYDVVQ8mmqZred2wPxe9/x1fjf/L
-6sWvtBNhZ5M4J/HZfblNIm9UM+blE77EIkxoQ92VVlCuolXs1T7J9H0kYrLEe0IU
-YaRESemoN7IUVFqsbcKg9zMtVhnXoaHuHDkgCikp40zD3P8Y18mkuHShExZT6duu
-/Djjenn0p4usLcKRV0h9QFGQFG+1XvdqFlSAkUEC84A+voGgMx7GpqAm843zgrhn
-YbfAJjl/Sn9fIH4MACJma8qCfemdXCLaV3hiVc2oimC8MvjRCYPPX4oIBCTZ+6dr
-NkoZjIJJ0kNofUFEf+53vk7fTxS65z+dAlD12iQUKgYruknpZdwceXOrF8QfFWEE
-5Jsf1QH2qDM6n89n0qKd5qzhMSfJXTZ4oXk3k8MJIN97PxLZYkTVsoUmP/uzVm1P
-nghdmSbrCdmOo0a6MMglEx+1/7eW9A4qL8D05MZ0CK2xb/KgOnAWphi7xHGrfwL7
-9hruna+qjnpxdrD2Dcl9F+MGx110cumKTaScljZKXwCAj7fhlXu4FLacdCE9A+CW
-ppQUW/TeCuc6PrzqcMQvV3Pl1snb3HPBTVdO0vKQpMfa7MpUeWCs5yLf/l0HDFLW
-ed4VesxdE5+zB6DJIVx9Fdss
-=V7Hg
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsSdgUbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+HCAP/1lVNSRdhl0/HZwOmql4
+Y6SSK5k93Vq7eMnKuFuBQkFMeIOdg3G9jYL7pkJYagLgAon5EIv0F8tr64RbsQjO
+psbFHhV8G1a+jBT7Ke3RCGG733fp78RBF2F1PYr9NBNFv0EM8pXStABaX3trXczC
+8x9PjOLp7PU84kIgmNF8AT3GmZZIfnCj12mtSaZSnndB2gtFZq/k84009q1dJxDy
+/E8HMGNMMoYt9AkNIMECElq3cDLnhS3Za6gylokuw6PxQeOPVbrUQMFBTDXZe3cb
+2OMXQHDou4IPQ3I+6VZ6Sp0JtfWfpSMI+E0CGB4bpDArSxN/ltap2+Ruauqm4Lsk
+hD29OGBzVZor4m7G+DjsLYfm7DZqwIgIRBYebTOnmOM68VV3k6O8L4W8fI+R5zR6
+XqaEVS9tqfbD3QASbQIWLeiZ1uJ0Lpe5y9pnQSh+OqB/XeBW3U1ZxiZV4D0LUI/Q
+RoN6EKsiQh+9Tc6lt2uHZFM+ZZMZ1gwFwVZpSZiQ2ra9haJamyCF9fuEZnBwixcp
+A94SSRkCrxGLipTP2RZzy6b3kmIW0/myHaW3CwljYBrtkdQMKWC07ny11GUThey9
+Wrn1MT8lOuzXAKoXNYXNnBgUAouYIDwf8//xU98L0VFcWAdw7Vir0jftIsuYyni5
+RUmJes+d+Ssh/xj/lz1ioLdO
+=0m1W
 -----END PGP SIGNATURE-----
 
---===============9179552540363642028==--
+--===============4316498576624120965==--
