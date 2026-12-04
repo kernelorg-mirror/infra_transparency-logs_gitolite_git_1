@@ -1,39 +1,72 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 04 Dec 2026 18:41:50 -0000
-Message-Id: <179640971091.1369371.10810774988382436805@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============6437523809413145828=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+Date: Fri, 04 Dec 2026 18:42:41 -0000
+Message-Id: <179640976123.1369788.16029206578414871741@gitolite.kernel.org>
+
+--===============6437523809413145828==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+user: ij
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 419ba4ac1315586071d30193d28d2f5d9f92f539
-    new: 09c7d8adddfd88216825f9963c8a7173eb83811f
-    log: |
-         6c397da8ecfe8e021a6af2cac4faaf5892acac0b ASoC: hdmi-codec: Clear the parsed ELD on unplug
-         4fdb265083992c80e44393158462cbcc958367a5 ASoC: hdmi-codec: Hold the lock while the ELD is updated or read
-         fc1af596646a39b1a1fcd6544422937cd9c53ab3 ASoC: hdmi-codec: ELD fixes for unplug and hotplug races
-         5cd76f2e304a363b9ea4cd1a8619045673f2fbc1 ASoC: dt-bindings: xlnx,audio-formatter: move allOf to the bottom
-         6fd68981ecbcbd602530e7ee335c98f1f609a133 ASoC: dt-bindings: xlnx,audio-formatter: add the AXI4-Stream clocks
-         43ea69e5eb2741abdcf7bbe31f77e40104b2f9fb ASoC: dt-bindings: xlnx,audio-formatter: add xlnx,addrwidth
-         441913a93646e439fcf3120a2aa845c439032e42 ASoC: xlnx: formatter: get the stream and audio clocks
-         c08293505965eee7e46524f8fc8453d777895abf ASoC: xlnx: formatter: set the DMA mask from xlnx,addrwidth
-         6cfd4e521f074e4506478c77310aff2d74233016 ASoC: xlnx: formatter: advertise up to eight channels
-         09c7d8adddfd88216825f9963c8a7173eb83811f ASoC: xlnx: update audio formatter support
-         
-  - ref: refs/heads/spi-7.5
-    old: a0f69888e34b20d67e0d69f7e9ff873c83489e4b
-    new: f1c3f8451a536c3ce06bc733e8b59dac0eb03fad
-    log: |
-         95d4f0e78e1231bbd2c188448288767de589c683 spi: dt-bindings: loongson,ls2k-spi: Document loongson,ls2k0300-spi compatible
-         ee9f90f47cd276bebde4f08ed39621b281a5339e spi: dt-bindings: loongson,ls2k-spi: Document loongson,ls2k0300-spi-io compatible
-         5f826b02881d9e487c75e78ad71dea17b7f3d3b8 spi: loongson: Add spi-io interrupt-driven driver
-         0ec25ae95f092f5beb92933904ce43b7254bf3f8 spi: loongson: Add DMA support to SPI-IO driver
-         5745abe3ffe09f4653c67861294bfc7aaaa6373e MAINTAINERS: Add myself as Loongson SPI maintainer
-         f1c3f8451a536c3ce06bc733e8b59dac0eb03fad spi: loongson: SPI-IO driver for Loongson-2K0300
-         
+  - ref: refs/heads/review-ilpo-next
+    old: fea9dfe6c4d93dc3f4b4b3534dc25bf283eaef08
+    new: 651456dcd86b1c066076ab895490e8557e2dcf9e
+    log: revlist-fea9dfe6c4d9-651456dcd86b.txt
+
+--===============6437523809413145828==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1796409753 +0200
+pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
+nonce 1796409753-70aa473b64c153ea9ec67d7e6f303dfb98c65d2a
+
+fea9dfe6c4d93dc3f4b4b3534dc25bf283eaef08 651456dcd86b1c066076ab895490e8557e2dcf9e refs/heads/review-ilpo-next
+-----BEGIN PGP SIGNATURE-----
+
+iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCaxMJngAKCRBZrE9hU+XO
+Me9JAP9waPgjxmtfU8wAGDXa6p1vVwiMVhlbx7A+uy7uS1UOQQEA7OlGaReKSXC3
+hgjZZK0PvgDfVlIUvMpgQhRb431CmAs=
+=RkZ/
+-----END PGP SIGNATURE-----
+
+--===============6437523809413145828==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-fea9dfe6c4d9-651456dcd86b.txt
+
+9d5a71c29d7bcd302d9b39aa8fb9e157df15935c platform/x86: thinkpad_acpi: Add helper to read fan RPM registers
+94f56401ac6e9316708574c40d5b87ee125459b7 platform/x86: thinkpad_acpi: Fix fan speed reporting on X9 Gen 1
+e2a5c3b154a6a745133fdba593e61fb9f739879b platform/x86/intel/pmc: Update NVL PCD-H LPM telemetry GUID
+24f7adc07ee29023773bf473d1bbfc4f21fc61c7 platform/x86/amd/pmc: Add Lenovo V15 G6 ARP to suspend delay quirk list
+0e92ebf638820c3d41cd7ec0182d768b71495f55 platform/x86: hp-wmi: Add Victus 16-r1xxx board 8C9A support
+06a9e90271b58bb4f9ed5e2cb07e50ccbe065191 platform/x86: uniwill-laptop: Add SLIMBOOK Executive (13th Gen Intel)
+b035ea85151f28d0445a24c54eb792d6d97eabd2 platform/x86: touchscreen_dmi: Add info for the Digma CITI 1804 tablet
+4f204d0198f3f999cc88b96045fa7e4cba607d74 platform/x86/amd: Add missing includes to wbrf
+ec087afdd6681b536f5f05875fa6918de4da6283 platform/x86/amd: send WBRF DSM payload as buffer
+8b469c35a184759a7ad1b5e248a6c2e7fb76296b platform/x86: apple-gmux: Fix max_brightness limit check in gmux_probe()
+3c2ca14d29af3ecfb7ba8df5ad5874211b2bc827 platform/surface: aggregator_registry: Add thermal sensors and fan to Surface Pro 8
+fc8e66e380929daab104a722c6d5c89c8b1d3623 platform/x86: sony-laptop: Preserve defaults for empty brightness tables
+485a2f58eb69cf8f2f99ac42bdaad1374b1559b7 platform/x86: asus-armoury: add power limits quirk for FX707ZC4
+6af355b5a0125871f0ede905c303b80bfae34d7e platform/x86/intel/pmc: Fix mode check in pmc_core_lpm_latch_mode_write()
+a3418c3fe52e16f25953e63524bf63df3f98809e platform/x86/intel/pmc: Don't truncate HW sleep time to 32 bits
+31a5db1af45e35d66e473b9e11e3b1ad8c652ab4 platform/surface: aggregator_registry: Add Surface Pro 12 (Intel)
+bc32c3f6eac508cab5eb4d153c80a6964f84a59a platform/x86/amd/pmc: Delay suspend for HP EliteBook 845 G10
+feb1d9a649f90670e5a594c177e73fb76de0c872 platform/x86: acer-wmi: Add support for Acer Nitro AN16-51
+44bf81112e56758fd338a7a20aaace2927a614f0 platform/surface: aggregator: Fix wrong completion list for pending packets
+5a73b420516fa0ec74e6011ea4f4f3edd5eeb35d platform/surface: aggregator: Fix use-after-free in ssh_ptl_shutdown()
+651456dcd86b1c066076ab895490e8557e2dcf9e platform/surface: aggregator_registry: Add thermal sensors to SL7 group
+
+--===============6437523809413145828==--
