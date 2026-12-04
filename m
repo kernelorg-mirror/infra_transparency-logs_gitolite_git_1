@@ -1,52 +1,40 @@
-Content-Type: multipart/mixed; boundary="===============6730525976779331395=="
+Content-Type: multipart/mixed; boundary="===============1742334432413901378=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 03 Dec 2026 23:59:59 -0000
-Message-Id: <179634239993.461718.15822189300870148452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Fri, 04 Dec 2026 00:04:04 -0000
+Message-Id: <179634264498.465390.10957014722708306639@gitolite.kernel.org>
 
---===============6730525976779331395==
+--===============1742334432413901378==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
-user: paulmck
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/dev
-    old: 201e43ea2cb272fc88e1f5786c9a3d58c979899c
-    new: bd3077e798e3587ef9aa91c6d8122ca2f0e08064
-    log: revlist-201e43ea2cb2-bd3077e798e3.txt
+  - ref: refs/heads/pending
+    old: 05af56783f54a52fc4dbfa43a8a0beff844a821a
+    new: 6848eba5b9211e7ec05bd3ffa2a85ce48c65ca15
+    log: revlist-05af56783f54-6848eba5b921.txt
 
---===============6730525976779331395==
+--===============1742334432413901378==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-201e43ea2cb2-bd3077e798e3.txt
+Content-Disposition: attachment; filename=revlist-05af56783f54-6848eba5b921.txt
 
-6147f22c71043ed9a43b50b788ccb975af57fa67 fixup! rcu: Provide tracing hook for periodic maximum GP duration sampling
-27d78ee5235ad852ea1dd497ba01b5884d76d405 srcu: Move callback mutex acquisition to the GP end wrapper
-535f97f48dda26f81dcae779794b3a793bb2425f srcu: Let GP completion take a size-state snapshot
-4d6bfbe56520fd9a7cfef0441160265fe52bf8ce srcu: Try idle expedited GPs in the caller
-e144674468023e8250d3a9329f821b4cb847e1a9 srcu: Check only the boot CPU callback queue in SMALL domains
-23d3a0f3b0149a48e36c7e276e69011b68a3efdb rcutorture: Add selftests for console writer progress
-40e9b5d9a7900ac4557015fa680240d30000f570 rcutorture: Compare console version counters exactly
-c3e13dd31b5e8b73a27d451d80011c06ef2926d0 rcutorture: Recognize completed writer waits in console logs
-810dd1622458534e31ecddd1fe8b42b4cdb0a47f rcutorture: Emit the version with the statistics prefix
-33b8b7f123d2c22e8cccb75a745c96044e3bfc02 rcutorture: Report completed synchronous writer waits
-c4311359cad293df790a966368589bcaa406345c rcutorture: Use writer wait counts in kernel stall diagnostics
-7919c4cda89a50f9f5a13cf4872926699cd00bad rcutorture: Add consecutive expedited waits per writer iteration
-f9ea9d2a51eec0640df517ea123977de5af1fffb rcutorture: Check NMI coverage
-ca2e6f93861dc630fd90d969496f2144f4633d1d rcutorture: Test NMI coverage result classification
-34655c4c4cf4d528c0bb1289e56f483a80f36410 rcutorture: Test NMI summary field validation
-d0b3aba586a714990217bc05b6661caa85c5c613 rcutorture: Test NMI console-log boundaries
-6c45a18032525a0c00dd30b5fdae0e14e2604b7f rcutorture: Document how to check SRCU NMI coverage
-86615b0e8bacf75edd4c7cb9b5b3405a91bb9a6a rcutorture: Document directed SRCU NMI tests
-7e8208cb7bdf053d443a5e69b0754dfb5632a465 rcuscale: Make kfree_scale_thread() exit through torture_kthread_stopping()
-a141d6da6bdb73635f495ce152b55f7fe134a96f rcuscale: Drain kfree_call_rcu() callbacks before module unload
-faf5cfef68b41e3d9c3ad051fc9c3c30f3ba673f rcutorture: Remove redundant shutdown-absorb loop in rcu_torture_boost()
-bd3077e798e3587ef9aa91c6d8122ca2f0e08064 rcu: simplify rcu_sr_normal_gp_init()
+57d1a40a819f5f0ab1fd4db03380fa93e21dc210 wifi: ath12k: Refactor peer handling for Wi-Fi 8
+08563a2acc5f8896b1f8a83e6a685317fffe88e0 wifi: ath12k: update peer index translation and ML peer ID allocation
+48b09313c6f8f300fbed81e20b9796e8fdba1bbe wifi: ath12k: Add peer create confirmation event support
+462da760fb3dd7ed2825ae6527f114055f8fe20b wifi: ath12k: Introduce ml_ready flag for ML peer ID registration tracking
+7f7202e8a688f003388037b3858fa8811776ad0b wifi: ath12k: Prepare WMI to pass peer id and STA id for Wi-Fi 8
+512831a6edfa778ac1e42474b36d04f177d9ea49 wifi: ath12k: Add CUMAC device configuration command support
+c1d08071bbd68a04a6f87313372274a3f8a52099 wifi: ath12k: Refactor NSS handling to support firmware-advertised capabilities
+5b2439167b6a79208049e8e45b8725dbb607ca4c wifi: ath12k: Authorize AP self peer and use correct peer auth mode
+502e9b9eceba8a834017816b419f55f80771418e wifi: ath12k: Add WMI peer assoc queue parameter support for Wi-Fi 8
+6848eba5b9211e7ec05bd3ffa2a85ce48c65ca15 wifi: ath12k: Add dp peer assoc arch ops and mac integration
 
---===============6730525976779331395==--
+--===============1742334432413901378==--
