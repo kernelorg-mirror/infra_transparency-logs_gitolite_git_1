@@ -1,25 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Fri, 04 Dec 2026 02:05:38 -0000
-Message-Id: <179634993898.584840.6495374601277906063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Fri, 04 Dec 2026 02:21:42 -0000
+Message-Id: <179635090250.597214.4065807699542373296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
-user: paulmck
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
   - ref: refs/heads/master
-    old: 66ab976df79e8d335306433cfc85956973b1a9ae
-    new: 46d8e61821e0affa16c55272e80c3cd345dc166a
+    old: 289cd43f93ed974660044caaaa19bfea14b1781c
+    new: e90ee54b3b65a98761f4e55e676d9e22d38facac
     log: |
-         20200391b2ad848c3ea7c97032913a1618406d93 C-multwrite-overwrite-1.litmus: Demonstrate sync-free RCU updates
-         a7c59ca58196201251fa9de69cf0e15f90b1a9ad C-multwrite-reread*.litmus: Demonstrate sync-free RCU updates
-         4df73903779e1ebd73ddf6b772b991ddfeaa1d4b CodeSamples/cpu/trimplot.sh: Add --tempdia argument
-         8eb093a4012db0ce3df5e7a80390fa672391b1ea CodeSamples/defer/rcutorture.h: Privatize the rcu_stress pipeline
-         3564a581e53408bafe6ad7e7c6b671ea98deb371 CodeSamples/defer/rcutorture.h: Allow multiple stress-test updaters
-         4b73e6b8be603c7b21dcb16b6c45160b56be386d CodeSamples/defer/rcutorture.h: Add mupd-stress
-         46d8e61821e0affa16c55272e80c3cd345dc166a CodeSamples/defer/rcutorture.h: Check for overwrite
+         bd1af1983e87df8dbbc3691dc9c9b928f70f340e bpf: Keep the lowest offset of a stack pointer that moves up
+         9bbc138dfbb2b712835d518551c18915c73871cd bpf: Let bpf_dynptr_from_mem() take memory that nothing invalidates
+         af37fb768b6b0007c5d375d0eb4c01c74793c107 bpf: Join pointers to values of two maps
+         58229f84a5260d39bd38541ad117383519f1cf6a selftests/bpf: Test walks over the stack and joins of map values
+         e90ee54b3b65a98761f4e55e676d9e22d38facac Merge branch 'bpf-keep-fewer-states-apart-because-of-pointers'
          
