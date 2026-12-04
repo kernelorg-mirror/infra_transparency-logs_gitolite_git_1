@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Fri, 04 Dec 2026 17:00:48 -0000
-Message-Id: <179640364813.1283316.17706340026042406851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Fri, 04 Dec 2026 17:02:03 -0000
+Message-Id: <179640372334.1283825.13637433630276313307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/tj/cgroup
+user: tj
 changes:
-  - ref: refs/heads/next
-    old: 884bbe77b4eb39e521dff427829111fe6265dd5d
-    new: 490eaab059f242eff7d77af30827fb50b22d4653
-    log: |
-         490eaab059f242eff7d77af30827fb50b22d4653 btf_encoder: Print the u32 overflow check offset as a u64
-         
+  - ref: refs/tags/cgroup-for-7.4-rc5-fixes
+    old: 0000000000000000000000000000000000000000
+    new: b5c0f6f74033e467cd68cf7e3bf8fbd74527ea1b
