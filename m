@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0691259885347079562=="
+Content-Type: multipart/mixed; boundary="===============5074479745559163576=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Fri, 04 Dec 2026 23:48:38 -0000
-Message-Id: <179642811840.1614635.8925905462817447988@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 23:48:39 -0000
+Message-Id: <179642811989.1614743.13313001203375060484@gitolite.kernel.org>
 
---===============0691259885347079562==
+--===============5074479745559163576==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 1a7610248a3802e38124ce66b07eef12277be9a0
-    new: d0d65ff2e433e741c23715e8359c4a248d432179
-    log: revlist-1a7610248a38-d0d65ff2e433.txt
+  - ref: refs/heads/mm-unstable
+    old: e685fdf67323bade713c5f81015eda5094b3261b
+    new: d94a8e56e35d5ac0f9902052223a18dbbc460b0d
+    log: revlist-e685fdf67323-d94a8e56e35d.txt
 
---===============0691259885347079562==
+--===============5074479745559163576==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1a7610248a38-d0d65ff2e433.txt
+Content-Disposition: attachment; filename=revlist-e685fdf67323-d94a8e56e35d.txt
 
 b0543ff1f3fcb2ce228cb7e480b4612a5e981712 mm/damon/sysfs: skip registration if DAMON core init fails
 26a16057de282af646e0cd6ba4935c686a30526b MAINTAINERS: add Harry as reviewer for the page allocator
@@ -588,19 +588,5 @@ c729ab38bcc7e525ab9650cbb91e69b40c03e4a8 include/linux/rculist_nulls: add hlist_
 aed592b885fae66aea6fcaaef866442ed6f126d5 mm/mglru: reschedule between memcg reclaim attempts
 ddc01e98165fd3f42d3d2092df7232c829b9b4de mm/hugetlb: serialize subpool release with folio reserve restoration
 d94a8e56e35d5ac0f9902052223a18dbbc460b0d percpu: skip sidelined slot in pcpu_balance_populated()
-b0914fafb0591947956f2dc732f71b709a57c156 mm/mglru: fix the outdated can_swap field of the aging command
-745bfd73d158c1570746457584843de5ad551bce selftests/damon/sysfs_memcg_path_leak: use common check_dependencies()
-ff1b9781dfe41ce2cb473216e9e4183d30a7cefb mm/damon/reclaim: use age_ms filter for min_age
-9fb4f9c47b711879f1cb0f85bbcf1e8554857018 mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
-59f4e1914a4e14695cdebd60f11046566fa5b0cb mm: kmemleak: do not hex dump objects once free tracking has stopped
-d5d0f7dd085d0929d4633ceaa3ebbd3493f1714a mm: kmemleak: annotate the lockless accesses to the enable flags
-1a34c06aef61a7783553da94a444657f43a74a0b mm/damon/core: expose damon_has_probe_weights()
-0c968edd9b977adbadee416ebdd24eec217421d9 mm/damon/ops-common: use probe hits weighted sum in damon_hot_score()
-6e3b91f4235d744500a4326ef39fb593cdf86b15 mm: use softleaf_migration_mkreadable() in change_protection()
-4c347f7f3df654a204332d09e41ddc3e682feeca mm/compaction: annotate data race for zone->free_area[order].nr_free
-2cd3c587a520f200db7c365e6348277700ab1406 userfaultfd: write-lock the VMA before clearing its uffd state
-57572586596af5bc1a131f6883105c48eb78925d userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty
-23ebb76fc4785e1471d4071fc0ab0754007438c5 userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty
-d0d65ff2e433e741c23715e8359c4a248d432179 selftests/mm: free the test context when uffd_test_ctx_init() fails
 
---===============0691259885347079562==--
+--===============5074479745559163576==--
