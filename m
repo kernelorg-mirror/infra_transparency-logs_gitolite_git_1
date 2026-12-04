@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 04 Dec 2026 12:32:30 -0000
-Message-Id: <179638755077.1058954.5172003318470702655@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 12:33:15 -0000
+Message-Id: <179638759565.1059397.17843520794025445440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ardb/linux
 user: ardb
 changes:
-  - ref: refs/heads/arm64-fpsimd-on-stack-for-libcrypto
-    old: 82ef0a6ac77cc0eaca1b5c2fc3436b18cda6ef83
+  - ref: refs/heads/arm64-fpsimd-on-stack-v5
+    old: 4fa617cc6851488759f79dc8f66822ae332d98f0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/arm64-fpsimd-on-stack-v3
-    old: 71be4afe99387c1cf11cd30255a1e8d079a4674b
+  - ref: refs/heads/arm64-fpsimd-on-stack2
+    old: b5e76712d12bee6396a6232e659ea7f10758e48b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/arm64-fpsimd-on-stack-v4
-    old: 99cd5341eaafe92eaeb8906ac329262b2fd20df1
+  - ref: refs/heads/arm64-kmode-fpsimd-alloc-on-demand
+    old: ab8fe945fd73220275ec73b5a0d7f2416e8d759e
     new: 0000000000000000000000000000000000000000
