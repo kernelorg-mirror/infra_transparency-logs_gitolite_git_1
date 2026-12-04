@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/oupton/linux
-Date: Fri, 04 Dec 2026 19:54:23 -0000
-Message-Id: <179641406327.1428840.4115722095467966349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 04 Dec 2026 19:58:23 -0000
+Message-Id: <179641430376.1432595.4510049680561694879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/oupton/linux
-user: oupton
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulmck
 changes:
-  - ref: refs/heads/kvm-arm64/sysregs-s390
-    old: 150b1095045a81506df7a017f8fd3d4847415ebb
-    new: d741c7a99fceff98141255bf9688ea6f6e4d1312
+  - ref: refs/heads/dev
+    old: bd3077e798e3587ef9aa91c6d8122ca2f0e08064
+    new: b802364ec865b84fafd9dd82bec3a828568ddb38
     log: |
-         d741c7a99fceff98141255bf9688ea6f6e4d1312 KVM: arm64: Remove unused gicv5 include
+         e4f62e1d7c92c6a4e531a7cf7c1f264a1946d0d8 rcu: use IS_ENABLED(CONFIG_RCU_TORTURE_TEST) for rcu_is_task_rcu_boosted()
+         b802364ec865b84fafd9dd82bec3a828568ddb38 refscale: keep automatic shutdown disabled for modular tests
          
