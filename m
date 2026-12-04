@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 04 Dec 2026 21:16:45 -0000
-Message-Id: <179641900555.1496834.8223067551553792061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hamza/linux
+Date: Fri, 04 Dec 2026 21:19:20 -0000
+Message-Id: <179641916090.1497794.3694362658604824049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: tglx
+repo: pub/scm/linux/kernel/git/hamza/linux
+user: hamza
 changes:
-  - ref: refs/heads/timers/core
-    old: b4c794ff2b232e081d8ad3f0575eba2c49442949
-    new: 08ae43ac43019abf1161e75db98075ee1f20f052
+  - ref: refs/meta/cgit
+    old: 5e4b2465c418c6548b68c752879386cd112fe181
+    new: 54914442c3ec7e5557a80e1df604900f3d9a3ead
     log: |
-         08ae43ac43019abf1161e75db98075ee1f20f052 time/sched_clock: Call enable_sched_clock_irqtime() with IRQs enabled
+         54914442c3ec7e5557a80e1df604900f3d9a3ead cgitrc: update description
          
