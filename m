@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Fri, 04 Dec 2026 14:35:05 -0000
-Message-Id: <179639490570.1161289.6197190080753570416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/slab
+Date: Fri, 04 Dec 2026 14:35:17 -0000
+Message-Id: <179639491725.1161495.13858414483302215775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/s390/linux
-user: agordeev
+repo: pub/scm/linux/kernel/git/mm/slab
+user: harry
 changes:
-  - ref: refs/heads/features
-    old: 565da19ce43e4f4dd4f53503802bec0db672e5f8
-    new: 18278e692a4abe56303373c4d119d0b1257c95d6
+  - ref: refs/heads/slab/for-7.5/misc
+    old: 4e0c97438c4379ce2bef5388ee600dc3f88e4e9d
+    new: fba07bcaada3a6cd6149725422e11ca4800726f1
     log: |
-         ff9d19db04b51b7514707450a5f7240371fd4ddc s390: Add CFI directives for call_on_stack
-         5bec4d759b7d4641f153bf5da199a1c3503a1a61 s390/mm: Remove gmap_asce from mm_context_t
-         0716b84bf7c5f867bdf56512f3e6727d07738d99 s390/mm: Remove unused nodat parameter from ptep flush helpers
-         704b054679885ed40be8b7952311a1462b0c2c49 s390/mm: Add ptep_ipte() helper
-         ad3d16cbf6757f4bc5f1d9d8ed95229b9db7cd09 s390/mm: Add pmdp_idte() helper
-         68ad6fa8da84fc9c5fe3f6299eaf1b502125f2a4 s390/mm: Add pudp_idte() helper
-         18278e692a4abe56303373c4d119d0b1257c95d6 Merge branch 'dedup-machine_has_tlb_guest-usage' into features
+         fba07bcaada3a6cd6149725422e11ca4800726f1 slub: avoid duplicate trace_kmalloc() in __do_kmalloc_node()
          
