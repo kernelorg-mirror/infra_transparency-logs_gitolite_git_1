@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Fri, 04 Dec 2026 16:59:08 -0000
-Message-Id: <179640354835.1279478.5732625626035311207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Fri, 04 Dec 2026 17:00:36 -0000
+Message-Id: <179640363670.1283087.11911564086404571694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tj/wq
-user: tj
+repo: pub/scm/devel/pahole/pahole
+user: almagui
 changes:
-  - ref: refs/tags/wq-for-7.4-rc5-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 71911285f28fb35f9463eaac66942387c1eb24cf
+  - ref: refs/heads/tmp.next
+    old: 884bbe77b4eb39e521dff427829111fe6265dd5d
+    new: 490eaab059f242eff7d77af30827fb50b22d4653
+    log: |
+         490eaab059f242eff7d77af30827fb50b22d4653 btf_encoder: Print the u32 overflow check offset as a u64
+         
