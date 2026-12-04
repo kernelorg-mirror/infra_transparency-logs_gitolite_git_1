@@ -1,22 +1,47 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 04 Dec 2026 16:54:45 -0000
-Message-Id: <179640328578.1275455.16914358053492452251@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============7510522539083303234=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Fri, 04 Dec 2026 16:54:56 -0000
+Message-Id: <179640329664.1275656.2140486823193706741@gitolite.kernel.org>
+
+--===============7510522539083303234==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/docs/kernel/pgpkeys
+user: mricon
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 68d4cf8c31e85291f3bd72ac1e91ed4dd1e111a9
-    new: 0b520393790001a1cc82afd2c7e904ec74e46e77
+  - ref: refs/heads/master
+    old: 17ae78031003ae3c79ed3202a2b9d4f83b7b30f8
+    new: c7087b91514724f7dc34e6cef8af146be56ef1d0
     log: |
-         9d3c2849a4e84fc7223daafa7450f0105025b860 ASoC: bcm: bcm63xx-pcm-whistler: Fix dma_desc leak and double free
-         36344043ab9748107e18cfbfad49664da817f495 ASoC: wm8903: Use devm_gpiochip_add_data() to add the GPIO chip
-         e73c30c13ab5f14e430b2a403776c5c459f90afa ASoC: wm8903: Free the IRQ when component registration fails
-         0b520393790001a1cc82afd2c7e904ec74e46e77 ASoC: rockchip: rockchip_pdm: Fix unbalanced clk disable in remove
+         50e96524fee130f767a84189bbd9ac0dc52ddf24 Remove expired key 08250084639D2D16 (John Kacur)
+         c7087b91514724f7dc34e6cef8af146be56ef1d0 Update 85F56EA4E9E8138F (Daniel Gomez)
          
+
+--===============7510522539083303234==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher B6C41CE35664996C! 1796403295 -0500
+pushee gitolite.kernel.org:pub/scm/docs/kernel/pgpkeys
+nonce 1796403295-9aedf069e4acdfcb691465127ee9c591b72ec015
+
+17ae78031003ae3c79ed3202a2b9d4f83b7b30f8 c7087b91514724f7dc34e6cef8af146be56ef1d0 refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iHUEABYKAB0WIQR2vl2yUnHhSB5njDW2xBzjVmSZbAUCaxLwXwAKCRC2xBzjVmSZ
+bNm5AQCtgxKCrqZ+yFI01Z8zt78af0cEX9TlkrTSAFH1K7hKKgEAuCwpBNkXkgOH
+jpn7f7Wj6QEipmNyC5hMY5QZf6TCNAc=
+=QIkp
+-----END PGP SIGNATURE-----
+
+--===============7510522539083303234==--
