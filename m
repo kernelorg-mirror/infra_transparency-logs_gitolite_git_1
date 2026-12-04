@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0340495352498263376=="
+Content-Type: multipart/mixed; boundary="===============8358595555420024429=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 04 Dec 2026 20:51:14 -0000
-Message-Id: <179641747460.1475678.8499742577905636195@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 20:51:18 -0000
+Message-Id: <179641747826.1475792.8466986434176757840@gitolite.kernel.org>
 
---===============0340495352498263376==
+--===============8358595555420024429==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
-    old: 8dae06f916e5452948d3e07bb5d35afb43662b49
-    new: 171c8eab81f214f03429d78fe30c054e602c9bb4
-    log: revlist-8dae06f916e5-171c8eab81f2.txt
+  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
+    old: b0eddb9b1e849a0513599a8d324cb71f369240b5
+    new: 21292e6ae13e75e7d316e99f1febec00f220a6f3
+    log: revlist-b0eddb9b1e84-21292e6ae13e.txt
 
---===============0340495352498263376==
+--===============8358595555420024429==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8dae06f916e5-171c8eab81f2.txt
+Content-Disposition: attachment; filename=revlist-b0eddb9b1e84-21292e6ae13e.txt
 
 286aba4cbef331b9743f2f0325fd0beb07a15c0b nfsd: unlock the locked parent after crossing a mount in CREATE
 875f9ec95899584b8341e51f42a7914d571d3367 NFSD: Check the entered export on a mount crossing
@@ -190,6 +190,10 @@ b3696b9a6b91d13d8ab3d74e341d8b6e5b78ef9f nfsd: don't access freed memory when ca
 4e74779727a539323b8bd610c69538de0541cfa3 NFSD: Do not regrow a slot in the SEQUENCE that retired it
 cca49011b551c5aa9984866663fa465c74c2c4e4 NFSD: Fix PUTFH wrongsec check when SAVEFH follows
 9c14c64b0884c5abc05f3d33f7dd86e6e97ea1d4 NFSD: Check export security on the COPY and CLONE source
-171c8eab81f214f03429d78fe30c054e602c9bb4 SUNRPC: Bound a backchannel reply by its buffer length
+72db83fc7b6155ae18926e7d978f0eeee4b64c57 ksmbd: fix named stream write and EOF handling
+bd12e58375cb30eac70509c520d33e51516416c0 ksmbd: use the existing xattr name for a named stream
+b7453728548516789e16d406d40a2a3c0b0f90de ksmbd: look up stream size by exact xattr name
+0051913aa0e30d794d4508d2ae0afb26deb13f70 ksmbd: return complete and aligned stream information
+21292e6ae13e75e7d316e99f1febec00f220a6f3 mm/shmem: honour F_SEAL_EXEC when an ACL is set
 
---===============0340495352498263376==--
+--===============8358595555420024429==--
