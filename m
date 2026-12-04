@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 04 Dec 2026 15:57:38 -0000
-Message-Id: <179639985869.1228181.14871971667948273492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Fri, 04 Dec 2026 16:00:09 -0000
+Message-Id: <179640000990.1231137.10020726608126964990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/regulator-7.5
-    old: 06920af265f16e1e42fb310988410f0655b157a4
-    new: 89fbbb6f108922078e4e981440b5bd3dce301b9a
+  - ref: refs/heads/main
+    old: 70f4f65a46a21bbb62c0762dc8ea1a686bf5506c
+    new: 702fbd28c809d16efc7cab0f123425a37384dd0b
     log: |
-         89fbbb6f108922078e4e981440b5bd3dce301b9a regulator: dbx500: Prevent double free in ux500_regulator_debug_init()
+         759b9d827cce09d72594d5876c0c404d681378d5 mediatek MT7928: Add bluetooth firmware for MT7928 BT
+         702fbd28c809d16efc7cab0f123425a37384dd0b Merge branch 'robot/patch-0-1796296717' into 'main'
          
