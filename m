@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6018546868761430555=="
+Content-Type: multipart/mixed; boundary="===============5846385590843525551=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Fri, 04 Dec 2026 19:02:33 -0000
-Message-Id: <179641095349.1387154.10048682041960980303@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 19:02:41 -0000
+Message-Id: <179641096109.1387348.917056621526085098@gitolite.kernel.org>
 
---===============6018546868761430555==
+--===============5846385590843525551==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 90ae4042bd9f35a9098d14b1a12a43df9b326e2b
     new: e9d78fc6741ac06d438cf64e314c28e57014432a
     log: revlist-90ae4042bd9f-e9d78fc6741a.txt
 
---===============6018546868761430555==
+--===============5846385590843525551==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -715,4 +715,4 @@ b784a6d4d4afd6c10e00aaa35dd469921faec2f8 net: phy: broadcom: fix two-step P2P ti
 58d4ac953678491c8e366d56797678567784e3d1 Merge branch 'net-phy-broadcom-fix-p2p-timestamping'
 e9d78fc6741ac06d438cf64e314c28e57014432a MAINTAINERS: add Bobby Eshleman as vsock co-maintainer
 
---===============6018546868761430555==--
+--===============5846385590843525551==--
