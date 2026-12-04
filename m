@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 04 Dec 2026 15:40:23 -0000
-Message-Id: <179639882377.1214937.13540958349518367374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Fri, 04 Dec 2026 15:42:00 -0000
+Message-Id: <179639892059.1215720.18255860176768295563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/mst/vhost
+user: mst
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: e41691f4446900420dc9fff2eb8fe029cfb56f8d
-    new: 8bac3ed52d620a20aa9b613ab71023f35b82d019
+  - ref: refs/heads/test
+    old: d849109353abbc32a3a10bbe65678b8f878fc099
+    new: 4d74498026f88e542cee8d8f95d6dacd8815e03c
     log: |
-         8bac3ed52d620a20aa9b613ab71023f35b82d019 ASoC: SOF: Intel: hda-codec: fix double put_device() on registration error
+         4d74498026f88e542cee8d8f95d6dacd8815e03c nvdimm: virtio_pmem: reset the device if nvdimm_bus_register() fails
+         
+  - ref: refs/heads/vhost
+    old: d849109353abbc32a3a10bbe65678b8f878fc099
+    new: 4d74498026f88e542cee8d8f95d6dacd8815e03c
+    log: |
+         4d74498026f88e542cee8d8f95d6dacd8815e03c nvdimm: virtio_pmem: reset the device if nvdimm_bus_register() fails
          
