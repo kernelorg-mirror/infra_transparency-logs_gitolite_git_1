@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5544615359832894677=="
+Content-Type: multipart/mixed; boundary="===============4991481483560785403=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Fri, 04 Dec 2026 10:10:07 -0000
-Message-Id: <179637900794.945453.7238657607495127088@gitolite.kernel.org>
+Date: Fri, 04 Dec 2026 10:10:48 -0000
+Message-Id: <179637904820.946113.10695919925920337814@gitolite.kernel.org>
 
---===============5544615359832894677==
+--===============4991481483560785403==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/fs/xfs/xfs-linux
 user: cem
 changes:
-  - ref: refs/heads/xfs-7.5-merge
-    old: 092fcdbdfdcaf20eb26b5d0e05ebd1f2943f41d1
+  - ref: refs/heads/for-next
+    old: a6d9628b631d6877ae00f275e816fa15d170a199
     new: ab1a77ab136c24fdbc81291530963d2be5d482d9
-    log: revlist-092fcdbdfdca-ab1a77ab136c.txt
+    log: revlist-a6d9628b631d-ab1a77ab136c.txt
 
---===============5544615359832894677==
+--===============4991481483560785403==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-092fcdbdfdca-ab1a77ab136c.txt
+Content-Disposition: attachment; filename=revlist-a6d9628b631d-ab1a77ab136c.txt
 
-c43e28d4f2d2000777478a5b87946bba65c3dfdd xfs: initialize error in xfs_getfsmap_rtdev_rtbitmap()
-ba7d05f4078051e9b68a08c213eefae0edbc8a0a xfs: pass proper leaf argument from xfs_rtrefcountbt_broot_realloc()
-bca5d7312f3772083a84f1fd172d11b7fc893701 fs: validate atomic writes after O_APPEND and limits
-3779fe1637ab7f8a8b57dfbee9ba584d6f01a893 xfs: recheck direct write alignment after write checks
-90c5a96aa301b1877f8f25b4d1d7244264569fe7 xfs: move _right_neighbor_result trace before erroring out
-c4f79502c168f1694109ab91afa5e57a678787e1 xfs: force all shared extent swap to use rmap shared path
 171517815b9e55dccf77d1af1932491bdfe648dc xfs: Fix duplicate assignment in xfs_alloc_read_agf.
 df97161c296c9ecdc03650f3d90c1828bc384488 xfs: add __printf attribute to xfs_buf_alert_ratelimited()
 035cc699cb0431c12d724a0a1ce209988c6f75d8 xfs: remove redundant stat checks after xfs_btree_insert()
@@ -55,4 +49,4 @@ e51ca8b8ad513297a5abae549c8dc3c45791c7c2 xfs: mark union xfs_btree_key 4-byte al
 ba384c4130f617764f5d375fdc006ab4de45e2c8 xfs: factor out a xfs_getfsmap_del_cursors helper
 ab1a77ab136c24fdbc81291530963d2be5d482d9 xfs: optimize getfsmap by reusing and advancing the refcount cursor
 
---===============5544615359832894677==--
+--===============4991481483560785403==--
