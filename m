@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 04 Dec 2026 19:49:07 -0000
-Message-Id: <179641374776.1424000.467575193250356920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 04 Dec 2026 19:49:49 -0000
+Message-Id: <179641378959.1424311.3930697909322553156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: tglx
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
-  - ref: refs/heads/irq/drivers
-    old: 0b1f3ec94340d91f1328bee164a7fb302d9de266
-    new: 645e24b8905ef7548201ab8262def82a3434d466
+  - ref: refs/heads/master
+    old: e28c4eafe615d2063ac5d5fe8b8d6161170a454b
+    new: 131984083160aa7cb91b00a2f5077ee3ec15b8ec
     log: |
-         645e24b8905ef7548201ab8262def82a3434d466 irqchip/gic-v5: Rename gicv5_hwirq_init() to gicv5_hwirq_set_priority()
+         f0471452f8a16cfb68260ea1fddae47a6ebbaa6b drop 3 patches based on RC review feedback
+         131984083160aa7cb91b00a2f5077ee3ec15b8ec Fixes for all trees
          
