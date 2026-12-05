@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Sat, 05 Dec 2026 22:43:33 -0000
-Message-Id: <179651061308.2605614.17818761167748699760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
+Date: Sat, 05 Dec 2026 22:45:51 -0000
+Message-Id: <179651075131.2608541.7590698537606789250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/pciutils/pciutils
-user: mj
+repo: pub/scm/linux/kernel/git/pci/pci
+user: helgaas
 changes:
-  - ref: refs/heads/master
-    old: f3bf645929ff3224f1abc0ebb2b2f3e947b238d4
-    new: ddc0ef4886b389c643b8c206b6e9c39430def964
+  - ref: refs/heads/enumeration
+    old: 333fa3685f504197941acd491b34baaa89d94b49
+    new: 098c9acc76b1bbf3970f0413052719c6fc30ad1e
     log: |
-         ddc0ef4886b389c643b8c206b6e9c39430def964 libpci: Add new direct HW access method intel-conf1-ext
+         098c9acc76b1bbf3970f0413052719c6fc30ad1e PCI: Don't read config space of disconnected devices in ext cap search
          
