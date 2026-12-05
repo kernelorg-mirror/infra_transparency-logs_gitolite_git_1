@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8535634376561004172=="
+Content-Type: multipart/mixed; boundary="===============4524988867888377613=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/abelvesa/linux
-Date: Sat, 05 Dec 2026 22:09:34 -0000
-Message-Id: <179650857423.2581029.15298357047796461337@gitolite.kernel.org>
+Date: Sat, 05 Dec 2026 22:09:43 -0000
+Message-Id: <179650858384.2581253.12689462894656658572@gitolite.kernel.org>
 
---===============8535634376561004172==
+--===============4524988867888377613==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/abelvesa/linux
 user: abelvesa
 changes:
-  - ref: refs/heads/clk/imx
+  - ref: refs/heads/for-next
     old: 52d4d1b26a5bc64de95099d0a3dd8b90dba1f3a3
     new: ef22a96a4d7de7d67e91a766f1b47b40f25b1f57
     log: revlist-52d4d1b26a5b-ef22a96a4d7d.txt
 
---===============8535634376561004172==
+--===============4524988867888377613==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ cbaa26615075e26ab54e0e8afaa10860867f75fe Merge tag 'bootconfig-fixes-v7.4-rc1' o
 79114a37ce4751d295d30d04121474fe36f019d7 clk: imx: pll14xx: Fix potential integer overflow
 ef22a96a4d7de7d67e91a766f1b47b40f25b1f57 clk: imx: imx8ulp: select REGMAP_MMIO
 
---===============8535634376561004172==--
+--===============4524988867888377613==--
