@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5742369808653214374=="
+Content-Type: multipart/mixed; boundary="===============0709524171778123831=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Sat, 05 Dec 2026 20:08:28 -0000
-Message-Id: <179650130893.2493749.14115024707257390821@gitolite.kernel.org>
+Date: Sat, 05 Dec 2026 20:08:30 -0000
+Message-Id: <179650131029.2493903.18253565076452730563@gitolite.kernel.org>
 
---===============5742369808653214374==
+--===============0709524171778123831==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,104 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/for-next
-    old: cb30f5a374c534a3d12879d85f73599489172eb6
-    new: 1ae6517ac9f77b72f0ba72ac4850a2f707c9e1c6
-    log: revlist-cb30f5a374c5-1ae6517ac9f7.txt
+  - ref: refs/heads/for-next-fixes
+    old: 3f8f4c39c294f81bad7b350a6945d315214b77a9
+    new: e21b5c5165dc94314fe074c43afb43b059eb168f
+    log: revlist-3f8f4c39c294-e21b5c5165dc.txt
 
---===============5742369808653214374==
+--===============0709524171778123831==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-cb30f5a374c5-1ae6517ac9f7.txt
+Content-Disposition: attachment; filename=revlist-3f8f4c39c294-e21b5c5165dc.txt
 
+1846c049cfe325abe0be8d1ea50eda16aa02d1a8 objtool/rust: add more `noreturn` Rust functions for Rust 1.101.0
+1eaa31fa41125db78a50abef7f0a35aa22af40d0 x86/rust: use `-Zindirect-branch-cs-prefix` for RETPOLINE builds
+df71affdd95ea60fa3fb31e666389a53fd3297db rust: iov: fix return lifetime of `copy_from_iter_raw()`
+685dc94d51ca427c0ae5983491916b1279617047 wifi: rtw89: coex: Disable pre-AGC for out-of-band links
+845dbb71d620c8f76ed63fa2cd25008194ad3426 tools: gpio: gpio-watch: do not clobber errno on read error
+74aee8e06277df39ec10ed043bae0ed5b7a83864 gpio: virtio: bound the line names block by its configured size
+9e3032dc4d92e6214ae687b4c474de9270ce74a2 gpio: virtio: compute the line names size in a size_t
+f95bdff1d53471159e3c7112c5de4f6240772521 gpio: mlxbf2: Disable interrupts around the chip lock in direction ops
+2e002a1d05b1979006f3c46eb6cb5cc36e5630ac gpiolib: keep the line state workqueue alive until device release
+a7c800982bd0cc704a92c3b616e8bb049f2e68fa ALSA: hda/realtek: Don't apply the Legion Slim 7 quirk to Lenovo V14 G2 ITL
+79f9e85150b2ad4de301e5517ea983674d6ead55 ALSA: hda/ca0132: Fix AE-5 LED strip color corruption during animation
+e2954988bb987c1432806379f602573d2388df93 ata: libata-scsi: fix the INC_512 bit test for SECURITY PROTOCOL IN/OUT
+e6e2181c6920ff59ded349a100f80cf85d074601 gpio: ljca: Validate the pin index of interrupt events
+ffe14ddfa72dc39bedf08e264e01aac097f1a011 Merge tag 'nf-26-11-16' of git://git.kernel.org/pub/scm/linux/kernel/git/netfilter/nf
+297ae15901733df7562a6781613fb49f3d270401 bonding: reject IEEE 802.15.4 and 6LoWPAN devices in bond_enslave
+748ea6c389c01af93a1d372876ab4176e3f0a916 USB: serial: mct_u232: fix NULL-deref on open() failure
+d091d9a05f78af9332785f1767467a0a88d24233 USB: serial: f81232: drain work on failed open
+f32a26faf4ceee53f9fc37b479ca33341d0ca897 ASoC: amd: yc: Add DMI quirk for GIGABYTE EAGLE 9MJ
+a12cc63129380a5364e787d92b30a3257f66c250 ata: libata-core: Add max sector quirk to INTEL SSDSCKKB240G8
+586a87701101ba11477c8b5cdc1528413318ab77 reset: core: honour optional resets when the GPIO fallback returns -ENOENT
+8868b79a430e626ad72b11d355514bed34cbb8b9 MAINTAINERS: exclude CAN documentation from general networking
+754c5f89ae2eafd6aabb4ef01917211faa0485ce pinctrl: ocelot: use a raw spinlock for the GPIO regmap
+5cf0969621bc014b5305e6ff8b7e28f20060c3e8 pinctrl: ocelot: do not use the chained irqchip behind a sleeping bus
+94f6244411ac7e3108f85d1c672e8564d10945cc MAINTAINERS: Update Ruben Wauters email address
+f02d1f70d361c42d09569e51612d6be5ffceb7d6 drm/vblank: timer: Do not block within critical section
+e109454dce1db5a5659509407305c849bc959af5 drm/vblank: Cancel vblank timer outside of critical section
+81c8333141b9aa465d98bb4c035284556e699701 net/tls: serialize context removal in tls_device_down()
+29219e5254abb48aa98feb1b5d7e7002bc917cec regulator: axp20x: AXP313A: set ramp_delay
+bb5caf7a2e0b2dae8e8905d32fc376703eabcfc4 spi: Fix runtime PM imbalance on pump transfer message error
+3a191eec3627acd558640cf4092e9e337aa15291 smb: client: convert path_consumed to mount charset units
+09599d876dd1c4ee6641aac7b467208b9a210158 MAINTAINERS: Add Suraj Gupta as AXI Ethernet co-maintainer
+a3d8527ed469a31aeeb02c5e52ed89de410e46e6 ASoC: amd: acp: fix PDM ring buffer address on ACP7.x resume
+5e9b2ad9b8384cd3c417cd5e2c3bc7eee4a72791 net/mlx5e: rep, Fix races between devcom PAIR event and uplink close
+1d1b67dcd40ae9a8dfcc823d913852b2ead05bcb ASoC: mediatek: mt8195: Fix ETDM3_OUT DAI startup error
+674605f05e0c437d68d497215a051b27db3b50d5 ASoC: amd: acp: Add ACP70 ACPI flag override for LG gram 16U55U
+6a75ce0866bb1efe67947fc5536a476381d7a9d9 smb: client: fix negative timestamps being read from smb
+b05fb50e255a3214683ee3f6a9433ea442c0ce04 Bluetooth: btintel: Don't log unsupported debug features as an error
+1f150a0bb8a1a2302f6895ac410f0aaaaa63b756 Bluetooth: hci_conn: Free the unset handle when adding a connection fails
+56abe5c17b4d7e3bdc83b9671549f407a7113ceb Bluetooth: hci_conn: Refuse new connections once HCI_UP is cleared
+1ea7a0946b9ea0a962640fc314bdef268e7c2791 Bluetooth: hci_sync: Disable connection works before draining
+ee43bade37c4578b52a76cf0cdb199d3c0019506 Bluetooth: hci_serdev: serialize flush with transmit work
+c9eb955c4fe2c2611a57625767c4cc57ab8c7558 Bluetooth: hci_mrvl: Leave the serdev port lifetime to hci_serdev
+5beb86f98c3d45f6d64be5b6d6c77480487b41b4 Bluetooth: L2CAP: return LE credits from recvmsg under the conn lock
+d341ef030f3ceb8bf25e462b23c0b4addc5d7380 accel/rocket: Check allocations before use
+9bca2b5f1a4fa93ed628d47e66d1d8df86937131 accel/rocket: Keep scheduler allocation in rocket_file_priv
+63fdb511c27afcebce797e3db580b3534ddfa639 Merge tag 'mm-core-7.4-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/mm/core
+43b85636ea0d33152bf16816b7601e785723596d drm/vc4: Drop BO usecnt before releasing the old FB
+12a321af56c436e299414d8c276457dcf387e0cf drm/vc4: Complete async page flips from an ordered workqueue
+f9fc6da01a290609428d308033143f1d96ab658f drm/vc4: Look up the async page flip fence before committing the flip
+feb416ba626e95b12fc238587f8fee93cae66c9c ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM
+562b2cc2aa88e039790248b5f1014c4850a7e528 ASoC: qcom: audioreach: only disconnect the route a mixer control owns
+2d4814dd0cddefd910e878cb8a3236d4e94c6a10 ASoC: qcom: audioreach: fix S24_LE playback and route mixer disconnects
+8b456f136a76a29fee8d36934740cb7f7fb5c837 smb: client: fix times assignments in cifs_posix_to_fattr()
+7c585e2f72633f5577b872baca6367f735ff1eec cxl/test: Free the decoder registry when cxl_test_init() fails
+a02576de05178f15ffe6fc7551496de7de8acfde cxl/port: Fix endpoint RAS error unmasking
+a0abc1e4c9d5b8b846abe4293b7bca578736da8a ieee802154: require CAP_NET_ADMIN for SIOCSIFADDR
+5a277aa7eb4d4f1f05534d6c3dcb1a9fa4f6b8f2 nvdimm/namespace: Nest mapping locks under the bus lock
+3e8c853c959e9637ed66ae1e55e0d3bb97372cc5 mac802154: llsec: reject secured frames with security level 0
+7a4e97161014d1e1d4037a407a4756dc47edc162 Merge tag 'for-net-2026-11-17' of git://git.kernel.org/pub/scm/linux/kernel/git/bluetooth/bluetooth
+035fe1092f38476f7ea14705cf735640fd217f0a neighbour: do not update an existing proxy entry on SIOCSARP
+686b5f47f8cc6ec8ad092dd10d944a75d731ea5b net: stmmac: Clear DMA errors for multi-channel interrupts
+c35761f43c582460b45429f51be5c2a0f07ed9af net: gianfar: clear the pending Rx skb when freeing the Rx ring
+6e9764591bcc34705d1c7bb13b31b7e161db4110 net: ena: avoid double-counting TX DMA mappings on failure
+c5e5ac57b559962498886435394b9cbcef20d553 net: ena: set admin device pointer before queue allocations
+728a2abd15a767f662a44030931ea7b2959b4e88 mptcp: Avoid unsequenced accesses to jiffies in mptcp_reset_tout_timer()
+cf704cc62ffaf9206f1cbc12c2a3baec316b0ac1 net: e1000: fix warning in iounmap on probe failure
+9c9863f9b9f120b771a908849157791a32eadb02 net: stmmac: re-enable on-chip parity checkers for XGMAC ASP 0x2
+0dcf21648f258d2be36def2aacc8c7ee5e15e2ee net: spacemit: Fix TX timeout work deadlocking on itself
+f60eae61466cca9b50690bd3f2b5b4b2397d9376 net: spacemit: Hold RTNL lock in emac_resume() and emac_suspend()
+76115f0ab948a6aeb66a0b9bd4e074ed52cd6946 Merge branch 'net-spacemit-fix-tx-timeout-work-deadlock-and-rtnl-in-pm-callbacks'
+c4d97ab7792e11a7e83c475505c2cbefd74a921a Merge tag 'nvme-7.4-2026-11-17' of git://git.infradead.org/nvme into block-7.4
+0a3778b93be43f80ac529a1305a521ac55207a95 tun: disallow setting ARPHRD_MCTP link type via TUNSETLINK
+ff1ee9cc8993b1e5cf6459108dba1576fee221d0 net/mlx5e: Fix XSK pool corruption when switching channels
+7ccb044c27720d48175577080b851f047ddcfd1c Merge tag 'powerpc-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/powerpc/linux
+5ec918f8d66a0311c52cc767ade67e7019beb176 net: microchip: encx24j600: Avoid unsequenced accesses to jiffies in encx24j600_tx()
+695d0824cb6b27ff1a1cdeabb2d5138f00b15251 qca_spi: Avoid unsequenced accesses to jiffies in qcaspi_netdev_tx_timeout()
+98382d41f92f048cf3cbb7af415f48a722b19ebc net: bridge: fix skb leak of reinjected link-local frames
+81d2cf1c6d567260e3195d2ef049f44446a462a7 net: sparx5: fix RX ring stall on frames from inactive ports
+1a47bc214d00fbfaeb9a963a8aac2e4e58d36e71 net: lan969x: fix RX ring stall on frames from inactive ports
+8a55761cec691ff5f67d9c009e7488fe063c9287 Merge branch 'net-sparx5-lan969x-fix-rx-ring-stall-on-frames-from-inactive-ports'
+2c0d5e36aaf3cee1bc53c761704202b845be54d6 af_unix: Fix scm_stat.nr_fds leak in unix_dgram_disconnected().
+c550cea62c1e176629b1d814365b22aecfe6f4d5 selftest: af_unix: Test scm_fds on dgram disconnect.
+2a324a58a084c5cfd7e5a2f55e0786bee170a4a5 Merge branch 'af_unix-fix-scm_stat-nr_fds-leak-in-unix_dgram_disconnected'
+20eef29b7c8465ac98d7dd6d6f2ac07a8d8056ca Merge tag 'arc-fixes-7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/vgupta/arc
+7494b0c50c9fcd9f9f5235777bb506dd45676557 hwmon: (dell-smm) Reject out-of-range pwm values
+f277230d002d03ed98b814b735f9d3d01b42020a ocfs2: serialize inode journal access with shutdown
+e9e66aa5ef1a76ec92fe41c5eb16fda7a39db279 ocfs2/dlmfs: keep the superblock alive during lock work
 fffc86cbe3ebfd7fea3937f8698e4322b3137984 ocfs2: advance locking_state through the live cursor
 27538caf7f72ce93be9c352148dba4f2274cf300 fault-inject: fix boot failure with fault injection boot parameters
 5158f371faceb185235ba42882e67a840cfd7f48 ocfs2: fix kernel BUG in ocfs2_page_mkwrite() when write_end fails
@@ -956,99 +1043,12 @@ eca06bf5923526338291ef62501b359596d2ac9d ata: libata-core: Disable LPM on ADATA 
 35a0b61ac2f0cbbbc14756d3d2e20e3ab04d0f79 Merge tag 'ata-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/libata/linux
 7641bffc3721f0d1650e52935369ec7f7bf84126 Merge tag 'usb-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb
 6cce17ffe54a9fdcadbadfd59c00de7ac2cba25d Merge tag 'staging-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/staging
-129869b1f41b5d6a3c1076de24cc3c0aa9a25790 mm/damon/core: use only installed probe in damon_merge_two_regions()
-d380e14df4a6cfef0c3157f4f87ca0700a4a846e mm/damon/core: copy only installed probe in damon_split_region_at()
-fba2c6d100079876fc0efaff2036167086665c2d mm/damon/core: remove unnecessary zero-initialization in damon_new_ctx()
-0f5b1964cb4a59ddd8ce68876f2761b403764357 mm/damon/ops-common: align MMU notifier range when clearing PTE young bit
-58d1d74dfe487849adc0e0023ded4c99bff743d5 mm/damon/ops-common: align MMU notifier range when clearing PMD young bit
-2cd9a97a4895e419f63bec890a80c8030bc939f0 mm/damon/stat: avoid 32-bit overflow in idle percentiles
-25999af6960a5abf705aedd4c940ea2bddd971de mm/damon/{p,v}addr: skip folios already on the migration target node
-bcebd2afe8cab35f42b7bdaf3b7ff7b6cbd47511 selftests/damon/sysfs.py: stop obsolete_target shells hanging the test
-114bb40f6509c2a850d3e4bb9435e786d6fc98a3 mm/damon/reclaim: fix typo and grammar
-e636d1a88ce7c748cc69383c2e7bdb7295a01092 Docs/admin-guide/mm/damon/lru_sort: fix grammar and style
-a7b3b0610d20b7ebb6ec7b3034aa5227072a89ad Docs/admin-guide/mm/damon/reclaim: document how to disable watermarks
-f9e70bf661e566cc73f3e2ae03d8a9efa196cb42 Docs/admin-guide/mm/damon: fix various typos
-dcb7a32638ed5aac67855dc65ef8b6fb688376dc Docs/admin-guide/mm/damon/lru_sort: fix copy-paste mistakes
-5b837489483236e00f6c3cef3863b9973e63fb6e Docs/admin-guide/mm/damon/usage: fix incorrect option syntax in perf example
-6617e3e970e64068070f184b4fe73406ec968add Docs/admin-guide/mm/damon/start: fix grammar
-9078a4dc18e098ab03cb166422017cbdee20442a Docs/admin-guide/mm/damon/stat: fix pronoun agreement
-e815cb6ca176453f98bb2ae326a3548f0e861176 Docs/admin-guide/mm/damon/usage: fix grammar
-88d578b358477ee27bd35a2e279f65bc2f71a22b Docs/admin-guide/mm/damon/lru_sort: fix remaining grammar
-0291238f9d70875edc6e8d211b7aab059d223c2b Docs/mm/damon/design: fix grammar and typos
-8e0622bdb1c9731279b84ada6a7538ae853b0771 Docs/mm/damon/api: fix verb form
-5c45f7062c7869177247cf24c67f7dd20a70c7ac Docs/mm/damon/maintainer-profile: fix subject-verb agreement
-2b5c540645732a6394167817aa6de92314b7ecd3 Docs/mm/damon/monitoring_intervals_tuning_example: fix grammar and typos
-783f1021575940b5d3d78048387db39cccc5acbb mm/damon/core: add DAMOS_FILTER_TYPE_AGE_MS
-0f738d57bdee478895fe02cb9e44b4c3c76d7b0e mm/damon/sysfs-schemes: support DAMOS_FILTER_TYPE_AGE_MS
-fced684b2d2f61226373d6665684777aef14892c Docs/mm/damon/design: update for age_ms damos core filter type
-34fe984df5d8887f4671cc207d76f96c49d01df6 Docs/admin-guide/mm/damon/usage: update for age_ms damos core filter
-808645ceb461545fd63a139a857355596bd3096b mm/damon/core: use list_{next,prev}_entry() in damon_{next,prev}_region()
-ec92343c45ab6394b57573b337d5a071b41e6d33 Docs/admin-guide/mm/damon/reclaim: improve language
-777dd0991f3a1f4052c9f59046622b57de64b37e mm/damon/api: define DAMON_FILTER_TYPE_ACTIVE
-8ba397e023882295be9ef5b8578a2b647e809de0 mm/damon/ops-common: implement DAMON_FILTER_TYPE_ACTIVE operation
-9f861e9b2cd36dd93dbbea6e35b44cd1eebc4ab3 mm/damon/sysfs: support LRU-activeness based DAMON filter setup
-6b8f0b5b59ca5c0f42b4cd509d91aa0520a5ff08 Docs/mm/damon/design: update for DAMON_FILTER_TYPE_ACTIVE
-1829d03ea1ff017a097aed521ec3bd5562380f02 mm/damon/paddr: add KUnit tests for addr_unit conversion
-b283cb0e668c689da3c7f8d49f4c891566ab7879 Docs/mm/damon/design: replace "same to" with "same as"
-8ed9acb9c20f097ad9d2e8a61a3feea8220a02af mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_test_commit_filter()
-d42f3332925e6e74308feaec10395e27060c6993 mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_filter_for_ops()
-e07f7412da17f553886bff5178fa087754b917fc mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS interval changes
-8923de0470a8b4b467d22902b2ed9e7cee900f69 mm/damon/core: introduce sz_ops_filter_passed_last stat
-10973f9a062d42c14137865413977e9e3df43f19 mm/damon/sysfs-schemes: add sz_ops_filter_passed_last file
-c8a83ca5c8c921d4e9860865f6beb5e5370faef4 mm/damon/tests/core-kunit: test sz_ops_filter_passed_last
-6c4d8629e66680b6abb21cd6e3510139b0179ab9 Docs/mm/damon/design: update for sz_ops_filter_passed_last
-69e4935e61efb4d01f82335b9f099f4a679cfab4 Docs/admin-guide/mm/damon/usage: update for sz_ops_filter_passed_last
-9da2c2414171747142ff887b92f09ad6d9719832 Docs/ABI/damon: update for sz_ops_filter_passed_last
-dc047d78257bd5ec325245eb7e05ccd43fa0b822 Docs/mm/damon/maintainer-profile: use damon.git for patch baselines
-d7792fb3ab1afcd8214e75d9ae1c235b95ccb04d Docs/mm/damon/maintainer-profile: drop 'SCM Trees' section
-5af498c63453ac91e0d8616526981efc830831fd Docs/mm/damon/maintainer-profile: update key cycle dates for damon.git
-ce2d1565b9f73d7bffb75f549bfcca25b20b1749 mm/damon/paddr: skip non-LRU folios as a whole in pageout
-29e1c46ffe5f0f5880ed692fd30d038760e4db93 mm/damon/core: skip apply_probes() when no probes are installed
-0ac0b972429ad1ee06f1f22edc45c14f08172759 selftests/damon/damos_quota: skip the last sample when counting exceeds
-e75f4f18fcd3c62ed95bd03129aeb141b503fcda mm/damon/tests/core-kunit: add test for damon_call()
-f117680bb13a2a99efe5da1ee0fa782499ccd4be mm/damon/api: introduce struct damon_report
-a39bac1951b82a6ad0cc3f823d874f01b4da04d9 mm/damon/core: implement data attribute report queue
-92084f2278a66c3f937b9361282c6992124e54aa mm/damon/core: introduce damon_submit_report()
-ccbfa27bbb5104aa43bc858df20e3c7a1dfc706a mm/damon/sysfs: add admin/reports/ directory
-f06ac7e952f5a1270b1a5a733cb7c90a9989b320 mm/damon/sysfs: add reports/producers/ directory
-414488072a5f37553e958339839206bf24fc62d1 mm/damon/sysfs: add producers/nr_producers file
-38682f7dd7bf1e06b216fb360b6f5ec68523b6d1 mm/damon/sysfs: implement report producer directory
-7726d7c5c2fddba7afde10ecb724d7c66cc27214 mm/damon/sysfs: implement report producer type and state files
-1990c7801725ddade8604630685c7d39c59c0128 Docs/mm/damon/design: update for report system
-2e606ff9d0b994c52912c3008edc4b1a6c4efcac Docs/admin-guide/mm/damon/usage: update for report producer sysfs
-6b96acfe4b67ba2db4d652fd65bbc7dd1c4b688b Docs/ABI/damon: update for report producer sysfs files
-698aa12356b3ef3a4b62696aab059a535efc784b mm/damon/core: introduce DAMON_FILTER_TYPE_REPORT_MADE
-fc428af5975448c80183458ba8ab696a75cc67cd mm/damon/core: introduce damon_report_exist()
-f671be25952f612b9f3bde5e855f701554352a3e mm/damon/paddr: support REPORT_MADE type probe filter
-a8d715651aad28ee681f569ba3120627fb84a7d7 mm/damon/sysfs: add filter_report_type file under probe filter directory
-b1aba3b4c73bd63c8a01a51b096c9ef83367bf21 mm/damon/sysfs: support REPORT_MADE type probe filter setup
-fe42e2df96d06c4d85fcae05d7d0b7d3855370e5 Docs/mm/damon/design: update for report_made probe filter type
-102d9f94546eb8ecd6ab83813298715134899cf1 Docs/admin-guide/mm/damon/usage: update for REPORT_MADE probe filter
-5c15a76af36231ebc9f29c20825c53a26bad11e3 Docs/ABI/damon: update for REPORT_MADE probe filter
-436acde828729f572d2a2cb97d5902b68d029214 mm/damon/api: introduce user_report report type
-a0c7b1d0ddec10936b160c8cf55a41eead1bc3c2 mm/damon/sysfs: add user_report support for report type input
-21c4a4e235393324f17c2bdbfd08f9e65ed9c84b mm/damon/sysfs: implement report producer addr_{start,end} files
-d5555f7d36313aa1ed546b497c6766e022000980 mm/damon/sysfs: implement submit command for report producer
-00a213c9cd8d18ab44aa8fb9bfb7bdfd70e9fd49 selftests/damon/sysfs.sh: add basic tests for admin/reports/
-2a39431a3bb7ebe6a788b4310bf50f4eb4e90544 Docs/mm/damon/design: update for user report support
-6c9ae12fa97ea77b3c17427a11707dff04ff78bd Docs/admin-guide/mm/damon/usage: update for user_report report support
-9341f4f9b0f37115f55829987558e2a9ae83363c Docs/ABI/damon: update for user_report report support
-eb0935432aa594a1a40e2efcddb99b65967f5291 mm/damon/sysfs: define damon_sysfs_cmd_name type and array
-5ddf660adff87876269a4ed8386ab4c5fa200332 mm/damon/sysfs: use damon_sysfs_cmd_names in state_store()
-b4a245baa2ab2a39ba67d5bdb0b5238dafc54bd9 mm/damon/sysfs: use damon_sysfs_cmd_names in state_show()
-1f95a84e854e4e6469ebc9e38c2a7b2477174472 mm/damon/sysfs: remove damon_sysfs_cmd_strs and NR_DAMON_SYSFS_CMDS
-84d26a5572f9199e8371da9516dfd4e6335bc33e mm/damon/Kconfig: update for features other than access monitoring
-fbcb525e2eb3385c9cbd59ed0a87074a3cefe117 mm/damon/Kconfig: clarify kunit scope of kunit configs
-5bf279db54a8cdf2321cd4b52ff3d44ab78daa24 mm/damon/vaddr: advance migration attempt in folio level for filter out
-eb28dc7c2100d83526c5e2af31ec5cb08c997d21 mm/damon/vaddr: use damos->last_applied for migrate action
-6de70e33ff1cd6c277042cb6b7f49a5f6039544c mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action
-1ace9fc94d2e67d08601d0f2d70336a805d763e4 mm/damon/sysfs-schemes: drop redundant and racy zero target_value check
-2d26d12dfc4c0ef30a226375810eaedca3a699cf selftests/damon/damos_apply_interval: remove unused variables
-11b932e145cc408fb9ed4f0f94fa49b8204f7afc selftests/damon: remove unused imports of sys and time modules
-f1c8f00d947177bcfd15d45ff8e9b0d32d9c2454 mm/damon: update file intro comments to call DAMON just DAMON
-55ad34f4d38ca6e17ff7f437a0fbfd8eb245a3af selftests/damon/sysfs_memcg_path_leak: use common check_dependencies()
-d663d3d288e8c480ced8e46769a1462a8bbaf02c mm/damon/reclaim: use age_ms filter for min_age
-d68ca3c136ed388aa42ef27c8a724936f5212797 mm/damon/core: expose damon_has_probe_weights()
-1ae6517ac9f77b72f0ba72ac4850a2f707c9e1c6 mm/damon/ops-common: use probe hits weighted sum in damon_hot_score()
+6c3b86357c5da7a26399cf43a66b25f34c706e1d mm/damon/stat: avoid 32-bit overflow in idle time milliseconds
+20c2564b4ed2b0df4509abda993bc597671d5655 mm/damon/core: fix damos_walk() hang with zero watermarks interval
+a0d4f1398da5d7dcadc8456806a2decb020f26d5 mm/damon/core: do not overwrite wmarks.activated in damos_commit()
+afb7148759fdccac1bb589d3575f40d5f35bd0fa mm/damon/core: make kdamond freezable
+fc95fb33e44a71d62964bfb2c5a5826cc8bb6de6 mm/damon/core: cleanup damos->walk_completed in damos_walk_cancel()
+851bd6801e7c4bd3cabfe574fd6a577761928fa1 mm/damon/core: do not update stat for core filter rejecting region
+e21b5c5165dc94314fe074c43afb43b059eb168f mm/damon/sysfs: skip registration if DAMON core init fails
 
---===============5742369808653214374==--
+--===============0709524171778123831==--
