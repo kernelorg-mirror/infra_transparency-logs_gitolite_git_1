@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Sat, 05 Dec 2026 06:47:59 -0000
-Message-Id: <179645327927.1922519.11012335222658146763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Sat, 05 Dec 2026 06:49:07 -0000
+Message-Id: <179645334758.1923120.13809456088725984512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
-user: takaswie
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/for-linus
-    old: 82d9180bdd384e36dc77c1700ab2f1dd18782a9d
-    new: f87aec12a42b7c8bcfbb931b71d19f5786ee1fe5
+  - ref: refs/heads/ksmbd-for-next
+    old: fc4acdd97e50c3797b80e979277d28be947733c4
+    new: 30eecefd78a5181175ce66cc0acd2c65c90642ce
     log: |
-         f87aec12a42b7c8bcfbb931b71d19f5786ee1fe5 firewire: core: defer old_rom assignment until kmemdup() succeeds
+         30eecefd78a5181175ce66cc0acd2c65c90642ce ksmbd: unblock a deferred byte-range lock before freeing it
          
