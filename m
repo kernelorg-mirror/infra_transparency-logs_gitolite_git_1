@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Sat, 05 Dec 2026 22:45:51 -0000
-Message-Id: <179651075131.2608541.7590698537606789250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Sat, 05 Dec 2026 22:59:58 -0000
+Message-Id: <179651159836.2616620.9348846151131176985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pci/pci
-user: helgaas
+repo: pub/scm/linux/kernel/git/xiang/erofs
+user: xiang
 changes:
-  - ref: refs/heads/enumeration
-    old: 333fa3685f504197941acd491b34baaa89d94b49
-    new: 098c9acc76b1bbf3970f0413052719c6fc30ad1e
+  - ref: refs/heads/dev-test
+    old: bb6713757f26cb11a12723b7a8ae0ec6e7200eeb
+    new: 6a23c95c701cb51f2a0d31636ba0751aa05e4b70
     log: |
-         098c9acc76b1bbf3970f0413052719c6fc30ad1e PCI: Don't read config space of disconnected devices in ext cap search
+         6a23c95c701cb51f2a0d31636ba0751aa05e4b70 erofs: keep the current mount options on remount
          
