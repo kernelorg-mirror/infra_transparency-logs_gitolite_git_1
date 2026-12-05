@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sat, 05 Dec 2026 17:39:24 -0000
-Message-Id: <179649236433.2385276.854546814722546837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 05 Dec 2026 17:39:26 -0000
+Message-Id: <179649236684.2385538.12033602680702155218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
-user: maz
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/fixes
-    old: d5497755336b73692b0d10bc37e19186734bb78b
-    new: e217f3cd91d60efdd5f16c9f5cfdb99ed9b5c021
+  - ref: refs/heads/master
+    old: 28a23309c8e40d651faf4cc3cc9b71458a11b987
+    new: 8e5ca834ee396006ec90fb3b9e404bdb5e3357d7
     log: |
-         b812841b80b2c489ff0ca4b1e489691d2e19d59b KVM: arm64: nv: Locate the VNCR page in the host page from its PA
-         553057b66907826e4d78334a2f85c8eb22d22dca KVM: arm64: nv: Inject an SEA when the VNCR walk cannot set the AF
-         7d9aa65ce555c0fe0492dc0df50cedca5e6ac44e KVM: arm64: selftests: Add a test for VNCR_EL2 translation faults
-         e217f3cd91d60efdd5f16c9f5cfdb99ed9b5c021 Merge branch kvm-arm64/mmu-fixes-7.4-3 into kvmarm-master/fixes
+         0e88c65680e2d0afd0abc557d138aed52ed43593 kho: don't release incoming bootmem areas when kho_init() fails
+         5b8a3f8fc1e81bf5ae4c77e8b644a5e6883466a0 kho: don't fail kho_init() when debugfs is disabled
+         8e5ca834ee396006ec90fb3b9e404bdb5e3357d7 Merge tag 'fixes-2026-12-05' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
          
