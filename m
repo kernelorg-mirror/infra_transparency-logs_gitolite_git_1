@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0304221349647264415=="
+Content-Type: multipart/mixed; boundary="===============9115621349763259061=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sat, 05 Dec 2026 16:21:00 -0000
-Message-Id: <179648766044.2331934.14913828662628792587@gitolite.kernel.org>
+Date: Sat, 05 Dec 2026 16:21:02 -0000
+Message-Id: <179648766200.2332018.18208062026298478999@gitolite.kernel.org>
 
---===============0304221349647264415==
+--===============9115621349763259061==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: d0d65ff2e433e741c23715e8359c4a248d432179
-    new: 43e4338eed2ded03cb7ef3f0652eb703ca32af44
-    log: revlist-d0d65ff2e433-43e4338eed2d.txt
+  - ref: refs/heads/mm-unstable
+    old: d94a8e56e35d5ac0f9902052223a18dbbc460b0d
+    new: 2d2d9f22c9c7ae457ba93480ba82ebf57cbf0df8
+    log: revlist-d94a8e56e35d-2d2d9f22c9c7.txt
 
---===============0304221349647264415==
+--===============9115621349763259061==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d0d65ff2e433-43e4338eed2d.txt
+Content-Disposition: attachment; filename=revlist-d94a8e56e35d-2d2d9f22c9c7.txt
 
 e9c43ef476d36b79b7cb903089fddf29690f349f mm/damon/sysfs: skip registration if DAMON core init fails
 00a39ea7ea5bd4a13c49fa54bdf039645213cddf MAINTAINERS: add Harry as reviewer for the page allocator
@@ -594,26 +594,5 @@ efd9949c7830687b52266a74c5bbc4de63a94985 mm: kmemleak: do not hex dump objects o
 59252f93b65bb9d6a6ed8fdc46df7ab154bae59e mm/damon/core: expose damon_has_probe_weights()
 22ba6dc84cc7635a3f8d940e69c354ebcfced51e mm/damon/ops-common: use probe hits weighted sum in damon_hot_score()
 2d2d9f22c9c7ae457ba93480ba82ebf57cbf0df8 mm: use softleaf_migration_mkreadable() in change_protection()
-5b1b1b8cfe581e82278cf2b674ac1d7b08ec76c0 mm/compaction: annotate data race for zone->free_area[order].nr_free
-b8ba3e141793ca4c13a52175eba2cc63e91c628e userfaultfd: write-lock the VMA before clearing its uffd state
-d726561d40c1f4789783197be71c1d35476d2432 userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty
-922f054a86c32c0a6e6a5d52c9024b3271978615 userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty
-cdc53e14ee4b9b037abe20a534f694156cd85c1b selftests/mm: free the test context when uffd_test_ctx_init() fails
-f371c81aac3fb5ccd6fb053761a4404d9a470544 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
-580f6362dcf529917105c73bb38d99fdf616c3c6 mm/damon/core: apply damos core filter in __damos_valid_target()
-90f1fc6443da01e8e8755eb66e1abf08a7106fc3 mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
-35e623e2ae5f31e3a0aa5f3d438ce49f49f14025 mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
-da4b7d89ccff6368efcccec53e29a312b8bc3605 memcg: add NMI stat deltas before marking the css updated
-51389e4d34e8c1c77ab9dcd67fb6d5d3b6633b2e memcg: make memcg_uncharge_kmem() NMI safe
-2af2b2a1afcb9d85bff55ac7bf800a13219ddb43 mm: memcg: fix zero throttle delay on 32-bit kernels
-817452788b83ca76a33360e7e1c808b94cf1f88f mm: memcg: fix memory.high throttle lost to u64 overflow
-c8f0e51ecece56ded319a8edf1960d9fbd222201 mm: list_lru: index per-memcg lists by memory CSS ID
-c6bdaed5220864f0e6c48d5de23ec9e81ffd0fc7 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
-9e9ba590ef6f671808ea7ad0abb37baf1d85be94 mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
-cdd9da89cd7f52655cd23d68d9c1c862fd0cf8dd mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
-1c79e5ecd753265b9d52fe1f677d9a95de70f54e selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-631e8a08f3dbab4b89377b6a94e2b365c9b70056 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-bfa17466d3aede1f0481276617c050b077a817e8 selftests/mm: restore hidden hugetlb reservation scenarios
-43e4338eed2ded03cb7ef3f0652eb703ca32af44 selftests/mm: fix and enable the multiple cgroups hugetlb tests
 
---===============0304221349647264415==--
+--===============9115621349763259061==--
