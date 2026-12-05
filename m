@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Sat, 05 Dec 2026 07:10:30 -0000
-Message-Id: <179645463095.1939852.13877566446832595200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Sat, 05 Dec 2026 07:17:32 -0000
+Message-Id: <179645505266.1944256.10150535591964701043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
-user: takaswie
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
-  - ref: refs/heads/for-linus
-    old: f87aec12a42b7c8bcfbb931b71d19f5786ee1fe5
-    new: dc6e8c0b700a8ffc7b1fd5731c8fe8e6727ebc0e
+  - ref: refs/heads/master
+    old: 0492d674fb4dca1a88b91abd79daa267efe6a7c8
+    new: 653033585181fecef93476a030e8b6a4abad65cc
     log: |
-         dc6e8c0b700a8ffc7b1fd5731c8fe8e6727ebc0e firewire: core: fix use-after-free in build_tree() error path
+         653033585181fecef93476a030e8b6a4abad65cc selftests/bpf: Remove unused arch macros in bpf_misc.h
          
