@@ -1,26 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Sat, 05 Dec 2026 11:35:41 -0000
-Message-Id: <179647054117.2130076.14051902022178954850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/linux
+Date: Sat, 05 Dec 2026 11:40:50 -0000
+Message-Id: <179647085013.2133896.7184097530248101273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mips/linux
-user: tsbogend
+repo: pub/scm/linux/kernel/git/legion/linux
+user: legion
 changes:
-  - ref: refs/heads/mips-next
-    old: 7df62275365f6d1a124dbb74fe657bf028786b17
-    new: 1d46572cfafefbe2d432f7511ac6f31e313feeba
+  - ref: refs/heads/dynfont
+    old: 7606a3d073d161269666452cffb12494877f0c55
+    new: 99074c9011562b4fce51d99bee21bf2b7fd50f43
     log: |
-         f7466db719dca2a047bb3e811a0c6be7223e406d MIPS: sgi-ip32: Fence PIO reads on CRIME 1.1
-         1bfe706e92afa7bff0babb6a602784c519775bd8 MIPS: SGI-IP22: Retry the third timer calibration sample on zero
-         d33c5c0772b60bc8d3168a8e6707606ad6c659aa MIPS: ath25: Prevent manual unbind of the AR2315 PCI host
-         feeb7dca8ab3d4faea446b1d5acb3c0962dfdc9b EDAC/octeon: enlarge the L2C error message buffer
-         5d0a0ed0f28e4594d136a7af226bd05a617574db MIPS: PCI: xtalk-bridge: disable byte swapping for SGI RAD1
-         1db9fb59e00856dd4ca8557dc3775d71951f0979 MIPS: pci-rt3883: Keep the legacy PCI host bound
-         ee9a78f4e103587a276b4cda84f82e3ecc78032b MIPS: ath79: qca953x: use the mean CPU PLL fraction when dithering
-         1d46572cfafefbe2d432f7511ac6f31e313feeba MIPS: SiByte: Fix missing function prototypes
+         7a7efa02664f102beae62b5bcab8f93584daee98 vt: add dynfont lifecycle hooks and vc_get_used_glyphs()
+         32faa596549c41b89abbc0dee293447e33bfc7f0 vt: consolemap: add con_set_unipair() and con_clear_unimap_locked()
+         4bd93e3013601e14d0a72a0854105dcea171c789 fbcon: add con_font_set_glyph() for single-glyph updates
+         a2fd12d5d04b40e9ae68c40c17c09587a7037172 vt: add experimental dynfont dynamic console font driver
+         ada605c9847c9ed975a6ee28bc8a87747c1279a2 vt: dynfont: expose glyph load and eviction statistics via sysfs
+         6a9260a00fa341b5ae40d49f4e015a4824afe363 vt: dynfont: prioritize newer glyphs on >512 screen overflow
+         99074c9011562b4fce51d99bee21bf2b7fd50f43 scripts: add gen_dynfont.py to build PSF2 v1 firmware from .hex and .otb fonts
          
