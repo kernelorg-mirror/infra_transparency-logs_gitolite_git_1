@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/legion/linux
-Date: Sat, 05 Dec 2026 11:40:50 -0000
-Message-Id: <179647085013.2133896.7184097530248101273@gitolite.kernel.org>
+Date: Sat, 05 Dec 2026 12:30:52 -0000
+Message-Id: <179647385224.2167902.18030898817442867660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,14 +12,14 @@ repo: pub/scm/linux/kernel/git/legion/linux
 user: legion
 changes:
   - ref: refs/heads/dynfont
-    old: 7606a3d073d161269666452cffb12494877f0c55
-    new: 99074c9011562b4fce51d99bee21bf2b7fd50f43
+    old: 99074c9011562b4fce51d99bee21bf2b7fd50f43
+    new: 040961707bdb26d0fdcbe118beb6ac621351e9ff
     log: |
-         7a7efa02664f102beae62b5bcab8f93584daee98 vt: add dynfont lifecycle hooks and vc_get_used_glyphs()
-         32faa596549c41b89abbc0dee293447e33bfc7f0 vt: consolemap: add con_set_unipair() and con_clear_unimap_locked()
-         4bd93e3013601e14d0a72a0854105dcea171c789 fbcon: add con_font_set_glyph() for single-glyph updates
-         a2fd12d5d04b40e9ae68c40c17c09587a7037172 vt: add experimental dynfont dynamic console font driver
-         ada605c9847c9ed975a6ee28bc8a87747c1279a2 vt: dynfont: expose glyph load and eviction statistics via sysfs
-         6a9260a00fa341b5ae40d49f4e015a4824afe363 vt: dynfont: prioritize newer glyphs on >512 screen overflow
-         99074c9011562b4fce51d99bee21bf2b7fd50f43 scripts: add gen_dynfont.py to build PSF2 v1 firmware from .hex and .otb fonts
+         088e1432a5011729a9fd51cdefb4d3b85ace25ec vt: add dynfont lifecycle hooks and vc_get_used_glyphs()
+         d04a10b5676e06532830be7178660d31448406c7 vt: consolemap: add con_set_unipair() and con_clear_unimap_locked()
+         8bb99b566f6de7f0db6632c48563debd555fcc21 fbcon: add con_font_set_glyph() for single-glyph updates
+         de1634f4e9a1f9bc1d09b51f7a60292c414ef176 vt: add experimental dynfont dynamic console font driver
+         5604932b3f669e37cad46019e1d7ce45bec87618 vt: dynfont: expose glyph load and eviction statistics via sysfs
+         c03350695266f3753527bf2e28cb9f137a99538a vt: dynfont: prioritize newer glyphs on >512 screen overflow
+         040961707bdb26d0fdcbe118beb6ac621351e9ff scripts: add gen_dynfont.py to build PSF2 v1 firmware from .hex and .otb fonts
          
