@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 06 Dec 2026 22:40:15 -0000
-Message-Id: <179659681529.3628242.16783082630728400084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Sun, 06 Dec 2026 22:46:36 -0000
+Message-Id: <179659719692.3632576.5151650796403992845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/torvalds/linux
-user: torvalds
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/heads/master
-    old: 530b1298053f061019cf07dc73e77ddd1448e96d
-    new: 292ac9b693fa0ccb541abb54c60a8507507ce364
+  - ref: refs/heads/ntfs-next
+    old: 94ebffe9b5d71d008bff5ff3c202d4980a6f2a55
+    new: 663b4f397148e48bf91be61c693e5e88a2f690bb
     log: |
-         292ac9b693fa0ccb541abb54c60a8507507ce364 Linux 7.4-rc6
+         718c28d42312860ed8f4d518e4df94106d3f6a10 ntfs: fix truncation of the attribute compression mask
+         663b4f397148e48bf91be61c693e5e88a2f690bb ntfs: fix truncation of flag masks in ntfs_new_attr_flags()
          
-  - ref: refs/tags/v7.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: c189fca927b9daba4e8520239454e925e27c1b85
