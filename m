@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1747713224864334194=="
+Content-Type: multipart/mixed; boundary="===============1454598898369326268=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 06 Dec 2026 02:00:29 -0000
-Message-Id: <179652242904.2723989.5147252476051405752@gitolite.kernel.org>
+Date: Sun, 06 Dec 2026 02:01:03 -0000
+Message-Id: <179652246388.2724681.7932622368370554237@gitolite.kernel.org>
 
---===============1747713224864334194==
+--===============1454598898369326268==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,81 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/libcrypto-next
-    old: 7845a3cc6e006f849ff882737afbd46584168eac
-    new: 84a878a7122a3d341e8ec2675cf9ad2d65217c6e
-    log: revlist-7845a3cc6e00-84a878a7122a.txt
+  - ref: refs/heads/libcrypto-fixes
+    old: 7475ea8b58616b33c04afb976cf0fbaad9dd63fb
+    new: 7099e5351864d3656a096ca0269e79b63f439939
+    log: revlist-7475ea8b5861-7099e5351864.txt
 
---===============1747713224864334194==
+--===============1454598898369326268==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7845a3cc6e00-84a878a7122a.txt
+Content-Disposition: attachment; filename=revlist-7475ea8b5861-7099e5351864.txt
 
+91ad9522cca792bce350b6be5800fb0f82432dbf ASoC: meson: gx-formatter: change stream lock from mutex to spinlock
+b10c986f1769287270de248548476f6dc2275d59 net: prevent receive header offset overflow during decapsulation
+cfdd650c5dabbd2f59a0e916aa8ef3f1965a3b4b Bluetooth: mgmt: Fix read_index_list() buffer overflow
+6a296a4658124490d7dddd2b751e5f9ae5c5aec7 Bluetooth: hci_core: Take req_sync lock in hci_power_on()
+8984b72f9508b2d03c58a82d73881b5e1e5f5bc4 Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
+c592dfe9637c65eeaff4c9f6fd869f39ad7ae472 Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
+e428ab70fb3398e835e5d70ba4839e7c06583b83 Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
+e8764a6946341e9ee809393386e7b815179c5f5f Bluetooth: SMP: Check smp_data before using SMP_DEV()
+8a119ba64f33dd9ab265d3b978f7811a80b7fe8a Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
+ad7c1f067df2772d73a3a34218a8f5db57ceb41c Bluetooth: hci_event: Validate sent command length in LE Set Ext Adv Enable
+a1a0ef3ba8e802060bfc2b0ebf131a2cf98c3b71 smb: client: don't use read data that failed signature verification
+35d159b4b4465bba19e3e5e385f4c261709cb7d3 Merge tag 'iwlwifi-fixes-2026-11-16' of https://git.kernel.org/pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+2452c00ddebe5c67365a0567b810a82008b95ee3 Merge tag 'ath-current-20261116' of git://git.kernel.org/pub/scm/linux/kernel/git/ath/ath
+47f80fcddd09b68b2b0a619bcd5a0048ccc11714 Merge tag 'rtw-2026-11-19' of https://github.com/pkshih/rtw
+b2a9f2d43bbdf6dcf178e300c815816a4fe4447d clang-format: Fix formatting of guard()
+f1715c0c04606ebbe832cc760abf49dfd6f2ae1f Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
+1e575bda30acc0bf01f799cee798d4a1c100d538 Merge tag 'net-7.4-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
+008b903f55eb4bdb1af77070bb93e6e1dfa9145d s390/cert_store: Hold keyring->sem while reading the keyring
+1be070c4dc6edbfb015e72156fadb49fbaef47b9 s390/cert_store: Fix return code handling in invalidate_keyring_keys()
+69e0c49331475082e0b92cbf320e3e5a1deb889e s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()
+2a102f513a68ef6771e1cf107c7f98985686ad71 s390/cert_store: Check key_lookup() return code in invalidate_keyring_keys()
+a1e3a45cac3d847e8ae81cc7e9db1b7b2c547a0e s390/cert_store: Unlink before invalidate in invalidate_keyring_keys()
+f992716c4c767a89b6be32e24ee6e4e41ad99da4 s390/cert_store: Fix cs_keyring reference leak in fill_cs_keyring()
+92d377a611766f6ab7b9a63a530aa7bbd434abbb s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
+1a58d930c82fcaf3a6a9e9daf21c7ae9ee088d7e s390/cert_store: Remove unnecessary static specifier in create_cs_keyring()
+8256791b74e701361398a8d0e43c55bdabadc5ca s390/cert_store: Fix error handling of get_user_session_keyring()
+aa7ee9e9cf17fcc7b0af55424aba6f0abd065fa7 s390/cert_store: Fix keyring refcount handling in get_user_session_keyring()
+5ac71bb84e34337d7be280d2c06ff9cae77b7bcf s390/cert_store: Do not search the process keyrings for the cert_store keyring
+8b4e340f7742c8c3b12353e882ad5d4d25c7acc9 s390/cert_store: Validate hash length in check_certificate_valid()
+9d263bd8ddc31c9c3ebe3612df575d70848f5772 s390/cert_store: Fix max_vcxe_length output in pr_dbf_vcssb()
+539cf27f0b090d84438b7da9045a271a947192ed s390/cert_store: Fix out-of-bounds read in pr_dbf_vce()
+2c1f57bce05244165f406e45982bbcd036071d3b s390/cert_store: Initialize ism array in query_diag320_subcodes()
+1ecc5b7c95ae585042ccbf3c587897dd99e2ddb5 nfsd: unlock the locked parent after crossing a mount in CREATE
+4e0dc0523bd98adbd45ce1c66dd1a96d4f6a3ec9 Bluetooth: mgmt: Reject zero multi advertising rotation duration
+cb3251457da29ac1118f130bf45ac696421594a8 Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
+1d7a527788584e4a88ccc532ed73bfdacd0b1e74 Bluetooth: mgmt: Fix mesh transmission locking and lifetime
+7c8dcf322b0d978c80001632c1206d5fe1ee9ba7 Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
+0434cd10518c1b58ca3f5366341f0b1c469afbca Bluetooth: MSFT: Protect the event prefix with hdev->lock
+b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5 Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags
+7f08b6ef44fa17f1a5ad3926663ddb5abe6ff68a Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
+775eca0c3df2f0272f21ebc8c812ad010fd47243 Bluetooth: MSFT: Free the response of the monitor commands
+8d3e5e6fe6d0be5634b28788abf5685d571b13a4 Bluetooth: hci_core: Don't fail removing a monitor unknown to the controller
+8dac6df92a2e66e2098bbc69061964cfe7e8375b Merge tag 'nfsd-7.4-1' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
+449cdc5e29c63aa66b41ce8c2783f6b0d84c62b0 hwmon: (ads7871) Add error handle from spi_setup()
+4feb6879b9ab42cacb905f27a44160b7f1f49d85 landlock: Add missing EINVAL case in the doc for landlock_add_rule
+ed52e47133f72195f246a9f70c98e47431bb566d fbdev: smscufx: don't free registered framebuffer on probe error
+e8645fe7419828fd95a90171149c565c1bb72911 fbdev: smscufx: keep the usb_device alive while ufx_data is in use
+ae14fe6f367a9779e108449b4af41791bd6aaa47 fbdev: smscufx: allocate the size advertised in smem_len
+b3f1631d362539cfe14571ccfd7db919ffbc08c7 fbdev: radeonfb: reject a zero pixclock in radeonfb_check_var()
+f4ee70ea3d63792288a2fa7d1af15567c650cb93 Merge tag 'kvm-s390-master-7.4-1' of git://git.kernel.org/pub/scm/linux/kernel/git/kvms390/linux into HEAD
+4beb45d23a094de2bb697535ba7c8e915eb5c7bf Merge tag 'kvm-s390-master-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/kvms390/linux into HEAD
+01d4501cf56b679e6c5e5c7ddbe9b1923d959830 Merge tag 'kvmarm-fixes-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/kvmarm/kvmarm into HEAD
+ef925fd700ea8f64ce34225f9fea1d20ae3f3cab fuse: derive short read EOF from the request offset
+6df984631391616dafd9b989a3505d93ca4fd235 virtiofs: fix use-after-free of fs->tag on device removal
+16fabae51accb1057582dcfe758fb1a8a852a07c virtiofs: disable request timeout
+0d2eb896e634c5c843600780164a9fc0f0cedf72 virtiofs: zero the reply region of the argument buffer
+a8fdb9d75e7988e637816492ff08d51cff5dabd7 fuse: don't pass a NULL inode to fuse_inode_backing() on release
+f7e0ed317736fb33d18e0b903743c2d7f9faa92c fuse: don't mark inode DAX without CONFIG_FS_DAX
+6704a78171aa20caab2cd16da9ae2ff8edd4bb1d fuse: advertise support for DAX mappings
+fea42fae07822cd717ba4b3082834bb5908bf911 fuse: set dentry epoch before making the dentry visible
+2eb2329f9ce7f29f227656cc2686fe6f1879d11c fuse: preserve ENOTCONN after failed initialization and disconnect
+ae932b1f5727004f585d603e0cbab7e0725c04cf fuse: skip dcache instantiation for readdirplus names with embedded NUL
+6008a6e34ca0446739abfff189902af2214cfff1 spi: fsl-lpspi: expand FCR TWATER and RXWATER bit fields to 4 bits
+f66297be665c067d2e96da9ce1c5767b587e17b7 ASoC: tas2781: Avoid possible zero-division
 89eba6af02ac7c7bcd0d66a3e84cb321450d4137 ASoC: codecs: ES8326: Modify Clock Configuration
 5541b1384d4c3ac781a774a0587d7aa78b4e37a9 ASoC: codecs: ES8326: issue about capture pop
 9b59871080d8ec012aec38fbb95e04ea97ecc75a ASoC: codecs: ES8326: Modify the Initialization Configuration
@@ -986,69 +1050,5 @@ a30be8b2de97d6430a91246d7d72e36a3696c2fd Merge tag 'docs-secbugs-7.4' of git://g
 fe6ff8d5d675c01793b9f051d16055dd4aa75244 Linux 7.4-rc5
 cf3448229c674ec4a1621f8bd5b9d7f27697c9fb crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
 7099e5351864d3656a096ca0269e79b63f439939 lib/crypto: gf128hash: Link libgf128hash before libaes
-375a66f2409c960f7b6d6fa04e8e924609fde652 unroll: Drop the unused unrolled and unrolled_none macros
-3aeb2cbfd439d1a2440207eff4008143d5f10913 lib/crypto: aes: use memzero_explicit() instead of memset()
-2d05ad3988a296986d23df3d3200b3fd6972e612 lib/crypto: poly1305: Hide the mask value from compilers
-3ed75d902d822291d50fad84feab60cdde908ab4 lib/crypto: aes-cmac: Hide selection mask value from compilers
-20863ad0da6f16d715b032e7689b917e7fb9d84e lib/crypto: gf128hash: Hide selection mask values from compilers
-07d80546dab9e002ab1683d619eea5539800b604 lib/crypto: gf128mul: Hide selection mask values from compilers
-602c14c18a57ac428f22fbd997830806ac8bc221 lib/crypto: x86/chacha: Rename the AVX-512VL assembly file
-a5183ecda73af2c3ba6a597b3be56ccbd5a50785 lib/crypto: x86/chacha: Wrap the 8-block AVX-512 code in a macro
-4628f55030ea81f86d112a3b12009b167f5f0d0f lib/crypto: x86/chacha: Add a 16-block AVX-512 function
-098cf7600009446584918e4d578f58a22ce27fe3 lib/crypto: x86/chacha: Use bzhi to simplify mask generation
-eb116352594c863a49c0027ea3c1deb6db123257 lib/crypto: x86/chacha: Remove vzeroupper at beginning of functions
-04eb7ada3efc4dd3b79a0e792338b61d728ebedd lib/crypto: x86/chacha: Improve interleaving in chacha_8block_xor_avx512vl()
-70d611802f755a1fe12e77afdd28f85f9825995e lib/crypto: x86/chacha: Avoid overly-narrow keystream XORs
-0444b5986a99737934f82af8ac50bc209ea6ce6c lib/crypto: x86/chacha: Simplify chacha_dosimd()
-03c7641a767881c1b2557622bbd927acb8eaa30b lib/crypto: x86/chacha: Eliminate more never-taken branches
-7235843748583de7e3099ff12b5b6f5672e84a6b lib/crypto: x86: Opt out of initializing MXCSR and 387 state
-1c8aee86f7f162d2706412d24c57992585b459ef crypto: x86 - Opt out of initializing MXCSR and 387 state
-8da92917e4166a994d8cab89abafdedc293a41f6 lib/crypto: x86/nh: Optimize nh_sse2()
-2999f7965fc74bbfc1082715132addb23320ef04 lib/crypto: x86/nh: Optimize nh_avx2()
-1b0f26a2770d6f0b7a5def76613fc5027a08ea8c lib/crypto: x86/nh: Remove unnecessary check for SSE2 support on x86_64
-866cc2787388cc5d41e8b34199c14015e460a3c7 lib/crypto: docs: Add a sentence about zeroizing raw key material
-59dbfd28032d55ed65c1810ea7621adc896db26f lib/crypto: x86/blake2s: Drop redundant checks for AVX and AVX512F
-f80206fb1e1639d69851107f7f8f9f33f5197a6c lib/crypto: x86/chacha: Drop redundant check for AVX
-e322c0fc8e9d6a7e03cdf37f09d215074d1ef5fd lib/crypto: x86/poly1305: Drop redundant checks for AVX and AVX2
-28802d1406e82f773a146f28fad93ffd3fe4ed03 lib/crypto: x86/chacha: Drop redundant moves from AVX2 code
-d5e0aaffe2574c72cf37270e0698427658c2825d lib/crypto: x86/chacha: Fix mistakes and inconsistencies in comments
-6ffcf354ee3aa5aef2d895c0c1c5e4ce087c9dd5 lib/crypto: x86/blake2s: Permute original message words in AVX-512 code
-8ab21f062f4db3e0da9918c74628cbe3228b07d6 lib/crypto: arm64/sha3: Use assembler for sha3 instructions
-4d0f2be73d08ac70f7b308ea023a1b560f2e46e7 lib/crypto: arm64/sm3: Use assembler for sm3 instructions
-557e22c88237939fe43f02d8b99dd59922e89b19 lib/crypto: x86/sha2: Drop one-off implementations for Sandy/Ivy Bridge
-864548ea9476f95c3f5818df888bd85c68473a4b lib/crypto: sparc/aes: Add and use round key load helper
-5b1139cd4fe6df272f969baf8e5661b2f93548d9 lib/crypto: sparc/aes-ctr: Migrate optimized code into library
-dbc2846537430fda7eb58cccaf706b02f1b10e53 lib/crypto: sparc/aes-ecb: Migrate optimized code into library
-f33bd70e0768f6861506690d43c91fad2cf1bda1 lib/crypto: sparc/aes-cbc: Migrate optimized code into library
-271ac506f7c397e0a7a13dff8a7045b698b4075f lib/crypto: x86/sha512-avx2: Clean up loading and byte-swapping the data
-bd959ddc8dc195420b31dbb3752e941911baeb93 lib/crypto: x86/sha512-avx2: Optimize message schedule
-bbc6234eb06a9b0a1f7525311cff219a7e7e5e14 lib/crypto: x86/sha512-avx2: Factor out SHA512_Round
-b7c0705de657b9e63a583bc9fad4d9df78d0bd8b lib/crypto: x86/sha512-avx2: Optimize SHA512_Round
-2c91230e5445b6b683f3f3051e3d4c86725b3635 lib/crypto: x86/sm3: De-bloat sm3-avx-asm_64.S
-78ca02c433b08336980e30246ecbd490bcb77d44 lib/crypto: sm3: De-bloat sm3_block_generic()
-9efb6e4fceb6be0268f1d17b8617c12dd11f1e7a lib/crypto: x86/sha512-ssse3: Roll up rounds and reduce stack usage
-8bcaac60c497afa044425e6f4aa91029f9561777 lib/crypto: aes-gcm: Add one-shot AES-GCM arch hooks
-18bb6bb2b46c0b8bb97c3a9d678cbc9f1cbdefe0 crypto: aes - Add linear fast path for AES-GCM
-f241e499c15a73ac6cbcc78218fdb918b75aa92f lib/crypto: x86/gf128hash: Optimize GHASH and POLYVAL with PCLMULQDQ and AVX
-2d93a08b05d4de75a2c9dee16ef93aaf5534e32d lib/crypto: x86/gf128hash: Optimize GHASH and POLYVAL with VPCLMULQDQ and AVX2
-6b1eeaf908914f057a36e07e26c0ab64966a6725 lib/crypto: x86/gf128hash: Optimize GHASH and POLYVAL with VPCLMULQDQ and AVX512
-b8436972ea2cd74886d108fd0d0806ce3cd2adc9 lib/crypto: x86/aes-gcm: Migrate AES-NI optimized code into library
-abe27143b652713685526e30c5377892adc6dec8 lib/crypto: x86/aes-gcm: Migrate VAES+AVX2 optimized code into library
-7069ace90a12cfbcd2e25cd0fe17b87b562ead05 lib/crypto: x86/aes-gcm: Migrate VAES+AVX512 optimized code into library
-b1ccf2b35dc53d9d495ff278baf6bae6f978c7ec crypto: x86/aesni-intel - Remove empty module
-cd360f15d4f82e2d50185ff77aaa41b8b9b96a19 lib/crypto: mpi: use a 128-bit multiply for umul_ppmm() when available
-18bb4dcab1af304493dedf72e752feacfbc949a0 crypto: lrw - Implement field multiplication without gf128mul_64k
-68aeb796d2c03cae16a6aa6ed55b8f392b864810 lib/crypto: gf128mul: Remove unused 64k bbe table functions
-f3640006684a6c9bf131d0e14e40e73c662a3d8d lib/crypto: tests: Add KUnit tests and benchmark for ChaCha
-792d92d904b54d1435c6356756e5dfbb9f07c428 lib/crypto: tests: Add some additional lengths to the ChaCha benchmark
-442852db2dce2cc0901c8df388ba7bd2fb7ed7ad lib/crypto: tests: Make the AEAD dst clearing check effective
-6d7fcee598f109b3639da6f2c33ab95379765079 lib/crypto: tests: Add skcipher-test-template.h and gen-skcipher-testvecs.py
-5200aeae4f70b3c0c5f844848746393fb15501fa lib/crypto: tests: Add KUnit test suite for AES-ECB
-5ae2593aa26d22e8cdb3e6c10fe74a86fe806a59 lib/crypto: tests: Add KUnit test suite for AES-CBC
-21715499c9f6e5fe31da684eeda6c398639c9590 lib/crypto: tests: Add KUnit test suite for AES-CBC-CTS
-54ee7a09a7ab0a299927b00562d442c3b933ef5b lib/crypto: tests: Add KUnit test suite for AES-CTR
-de626d04a94cf65af2bb9966f860aba769d4441b lib/crypto: tests: Add KUnit test suite for AES-XCTR
-d79104ed46740e3d11b1fea4338a29a128b4b638 lib/crypto: tests: Add KUnit test suite for AES-XTS
-84a878a7122a3d341e8ec2675cf9ad2d65217c6e lib/crypto: tests: Annotate POLYVAL test vectors with __nonstring
 
---===============1747713224864334194==--
+--===============1454598898369326268==--
