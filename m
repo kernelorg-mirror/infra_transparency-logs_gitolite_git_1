@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Sun, 06 Dec 2026 06:44:47 -0000
-Message-Id: <179653948788.2947191.477212946014538432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sun, 06 Dec 2026 07:00:21 -0000
+Message-Id: <179654042168.2960154.1819317172916070021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
-user: akpm
+repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: ebiggers
 changes:
-  - ref: refs/tags/mm-everything-2026-12-05-19-28
-    old: 0000000000000000000000000000000000000000
-    new: e0dda3ecf5e61c5880ac9fb7741b247583f3a904
-  - ref: refs/tags/mm-everything-2026-12-06-06-05
-    old: 0000000000000000000000000000000000000000
-    new: 118dfb0af76250f084d3ef07e151719f125d0523
-  - ref: refs/tags/mm-everything-2026-12-06-06-41
-    old: 0000000000000000000000000000000000000000
-    new: 6e27c15efe30961d902aefae9ab2a23557eb6ce2
+  - ref: refs/heads/libcrypto-next
+    old: 84a878a7122a3d341e8ec2675cf9ad2d65217c6e
+    new: cfac638a00638bfb38e6aa3c751043a6da8e57a3
+    log: |
+         4f00f0a8c467dbf186b49a70cdbe247690c32cda lib/crypto: tests: Test some longer lengths in skcipher tests
+         cfac638a00638bfb38e6aa3c751043a6da8e57a3 lib/crypto: tests: Test some longer lengths in AEAD tests
+         
