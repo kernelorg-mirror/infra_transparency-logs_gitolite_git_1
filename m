@@ -1,46 +1,46 @@
-Content-Type: multipart/mixed; boundary="===============6117157872906236910=="
+Content-Type: multipart/mixed; boundary="===============5000479304828965253=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Sun, 06 Dec 2026 13:37:15 -0000
-Message-Id: <179656423579.3234907.6806145259819236332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sun, 06 Dec 2026 14:18:27 -0000
+Message-Id: <179656670789.3264515.13039364782109537232@gitolite.kernel.org>
 
---===============6117157872906236910==
+--===============5000479304828965253==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
-user: sashal
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: mkorenbl
 changes:
-  - ref: refs/heads/master
-    old: 22d2a6bbc9210f6db0548d6151045f3f73bf7d60
-    new: df817c71a62662e77eaa1182900413c75d600c20
-    log: revlist-22d2a6bbc921-df817c71a626.txt
+  - ref: refs/heads/next
+    old: 2e38426836d729a3999223fe4c9a9fb0d2f6153b
+    new: 59c3ca9a32d2056aede901f1b2da7060696fe655
+    log: revlist-2e38426836d7-59c3ca9a32d2.txt
 
---===============6117157872906236910==
+--===============5000479304828965253==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-22d2a6bbc921-df817c71a626.txt
+Content-Disposition: attachment; filename=revlist-2e38426836d7-59c3ca9a32d2.txt
 
-bbb1fad40607cba2e335f12b86215593f8574609 CVE-2026-142800: Add .vulnerable file
-469dbbcdc1fcd823a8a11b12fb504acd33d67803 CVE-2026-142814: Add .vulnerable file
-31e6450ec3eb307ebce057d5d9820a96106ab5f6 CVE-2026-142815: Add .vulnerable file
-1efd20ef934baf469271be1b3d9ae2e09bea9fef CVE-2026-142817: Add .vulnerable file
-f98b3bbeec711fd2385aa2b3ba0a5db91b801f37 CVE-2026-142827: Add .vulnerable file
-8490f34e2126df5d3584e6122eaaeaff1a10ce8a CVE-2026-142829: Add .vulnerable file
-b425c8f889046928e7d79abf4f47ad3fd8a011b6 CVE-2026-142850: Add .vulnerable file
-dd620a8ab05eef7b5e0e537da139c41a154fe369 CVE-2026-142876: Add .vulnerable file
-e87781ba84c5c1c2e91decd82a909d671819295f CVE-2026-142983: Add .vulnerable file
-a481dcb4409e696d99f36608375bed42a9a854a3 CVE-2026-142987: Add .vulnerable file
-a68e881e2439212a18df722b11f9559480489c99 CVE-2026-142990: Add .vulnerable file
-1c9942added896c48997bc5639fbabd83b131f20 CVE-2026-143012: Add .vulnerable file
-e3480944c9bd3bf3578836614be2201918d84a95 CVE-2026-143043: Add .vulnerable file
-1c6539a7dd2c0ee515ba33833f69e6f1422f401c CVE-2026-143045: Add .vulnerable file
-a8d116ed2267b192351b5b865be10ac335da5fd2 CVE-2026-143093: Add .vulnerable file
-df817c71a62662e77eaa1182900413c75d600c20 CVE-2026-143204: Add .vulnerable file
+4acc9922fbc411be990da210ec081cc82e1782e8 wifi: iwlwifi: mld: annotate iwl_mld_rx_with_sta() as called under RCU
+39029065aba2b60645a909da44ef7dc004ee6fa8 wifi: iwlwifi: validate host commands in the transport layer
+6b3dcb9d440b93113407bd5bb0510e592b3f79f0 wifi: iwlwifi: mld: simplify status decoding
+f3a9165e853b470a00972858856a302c60f0a91d wifi: iwlwifi: mld: remove TSF_OVERLOAD flag usage
+5b27e14c79831951f45d8b373278b61d5a56ca20 wifi: iwlwifi: move the fragmented PNVM indication to trans conf
+86f649176422462c4bde7cee94ce319762d74833 wifi: iwlwifi: rework the PNVM transport APIs
+7e6e941a5e04febc1be11b9bb815f9b682a5e521 wifi: iwlwifi: fw: poll the right LMAC when dumping PHY prph
+be4cde7f5b6788895c1f98c44950534042c391f9 wifi: iwlwifi: mvm: don't take RTNL for NVM/INIT ucode
+6009b8c78d536329687aeddbb48ea2b72716766c wifi: iwlwifi: mld: don't take RTNL for NVM/INIT ucode
+066771df76b897d06773e6f801033e7e833700c4 wifi: iwlwifi: mld: unify SCD command flags check
+f1825b51871d068f1dfa4f27aee71837dc1f0177 wifi: iwlwifi: fw: api: update BAID modify API
+94dd1a6fdddf0b2b363083acb21a8da6da5dbc82 wifi: iwlwifi: fw: api: update key API
+8c59b36933a1241be19fc0be20de3d628b59a5d0 wifi: iwlwifi: pcie: split iwl_pcie_rx_handle_rb
+cfdb99284a25832e8c41cd7b284d9827deb6718c wifi: iwlwifi: prepare for split RX command buffer handling
+32e9f26d48d5fcbf6b5d8db3a4fda7c1143cdc18 wifi: iwlwifi: pcie: handle split RX buffers
+59c3ca9a32d2056aede901f1b2da7060696fe655 wifi: iwlwifi: mvm/mld: build fragmented SKBs for split RX packets
 
---===============6117157872906236910==--
+--===============5000479304828965253==--
