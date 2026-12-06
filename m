@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 06 Dec 2026 04:35:05 -0000
-Message-Id: <179653170542.2855813.4477278774203270988@gitolite.kernel.org>
+Date: Sun, 06 Dec 2026 04:52:51 -0000
+Message-Id: <179653277177.2867274.4038704019819776252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,9 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: willemb
 changes:
   - ref: refs/heads/main
-    old: af61bd1c3715acf0e7f60d77fb06d5f126abdb76
-    new: 68ece668d3d2b886f7bd7a81e1775661b9e27f4c
+    old: 68ece668d3d2b886f7bd7a81e1775661b9e27f4c
+    new: 6902a2bb708c4075d3de6ec18ab6a5864c4c1aa2
     log: |
-         43435bd91b77c5c5716a9e30c04a3d1a3734d2ca rds: free zerocopy cookies when the socket is destroyed
-         68ece668d3d2b886f7bd7a81e1775661b9e27f4c vsock/bpf: do not count psock->ingress_skb as data to read
+         6902a2bb708c4075d3de6ec18ab6a5864c4c1aa2 net/mlx5: Fix RoCE steering use-after-free on eswitch mode change
          
