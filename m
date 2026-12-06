@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/liburing
-Date: Sun, 06 Dec 2026 22:59:58 -0000
-Message-Id: <179659799887.3641317.7324776128182583838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 06 Dec 2026 23:03:01 -0000
+Message-Id: <179659818147.3644620.13352313476567409262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/liburing
-user: axboe
+repo: pub/scm/linux/kernel/git/tip/tip
+user: tglx
 changes:
-  - ref: refs/heads/master
-    old: 47c1f64d9cc7836b5b4be498099366510c5b91a2
-    new: 5836d3239a4c05941267cd96e687a73d4f930a72
+  - ref: refs/heads/timers/core
+    old: cf991ba56293172546a929eac2ce2a40d80975b4
+    new: 715a6fa575f5de9dc678d934f8f4678d40be0e05
     log: |
-         70e1559923bb8b0c66f84bcde3a13413e2452cc6 src/setup: set up the SQ array in io_uring_queue_mmap()
-         80454baff6bc9d4d3d48276a915ece7027a6e3b6 src/setup: set INT_FLAG_CQ_ENTER in io_uring_queue_mmap()
-         5836d3239a4c05941267cd96e687a73d4f930a72 Merge branch 'queue-mmap-setup' of github.com:ilyas-mallah/liburing
+         d3289736003b41f76498a5b8a5bdb472948b04d9 alarmtimer: Reject imminent-alarm suspend in PM_SUSPEND_PREPARE
+         715a6fa575f5de9dc678d934f8f4678d40be0e05 alarmtimer: Hold wakeup source on resume for imminent alarms
          
