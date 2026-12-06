@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8845906876644340954=="
+Content-Type: multipart/mixed; boundary="===============7991649520495593632=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Sun, 06 Dec 2026 05:15:55 -0000
-Message-Id: <179653415548.2885114.13853265989257333267@gitolite.kernel.org>
+Date: Sun, 06 Dec 2026 05:15:59 -0000
+Message-Id: <179653415979.2885358.10595787003525785451@gitolite.kernel.org>
 
---===============8845906876644340954==
+--===============7991649520495593632==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,9 +16,9 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/mkp-scsi-fixes
-    old: 3ad7473dd33704c393835482018a18a2a8be860f
-    new: bdab1c5cf7812e56c742bd43dc0eb45a58ee0a73
+  - ref: refs/heads/7.4/scsi-fixes
+    old: 4be084ac36f95f95e21a1e39207e87326967a73d
+    new: aa4c3f7f1c683cbe2da332774e439376d651faa0
     log: |
          1b495c4bf5e65c1707a1b789b382599e91f3ba33 scsi: target: iscsi: Queue login_work under sk_callback_lock
          5024fac61bb1733f07a930ccfda9526be45fc849 scsi: target: core: Reject emulated data-in commands with a data-out buffer
@@ -31,33 +31,33 @@ changes:
          aa4c3f7f1c683cbe2da332774e439376d651faa0 scsi: target: core: Keep Block Limits VPD page 64 bytes without atomic writes
          
 
---===============8845906876644340954==
+--===============7991649520495593632==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1796534153 -0500
+pusher 75C5DE3D 1796534158 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1796534153-273e9e6494b45c5f43d033c96ff4ea3219f25638
+nonce 1796534157-d9d6717a7ad5137b5d23cda6577ee7022e99aebb
 
-3ad7473dd33704c393835482018a18a2a8be860f bdab1c5cf7812e56c742bd43dc0eb45a58ee0a73 refs/tags/mkp-scsi-fixes
+4be084ac36f95f95e21a1e39207e87326967a73d aa4c3f7f1c683cbe2da332774e439376d651faa0 refs/heads/7.4/scsi-fixes
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsU74kACgkQ7ulgGnXF
-3j0OTA//cKrJue/jRlxg/bHWu3MnmNLwp7k+Tf2kZ1BoLEv8RVxkF3CN5UsFs6PO
-eNxcZ43TKvlFOHr8HPhHLH4G0ktzho9zxUYYhWqfFzhSNXuBBsyq1OJKF6leRmQU
-IMtrAh4o5KGsnRMQVmDhhw8yodEkIuQiCI8klbevlxqznlIPs9UbdOoce+VcgklS
-cp3UT0z4e1XMnlktXBq5wC531P/L91ROA2GawpZgghsejvs/2Fv8yv/ipLPkc4Gr
-TnVfhgElXEnrrD3sWYx5A4NJZuEAsUQf9cXDnux1U8lFhg9PHerkGi+wFNjMeI9X
-rCtOPJtSw25jy0rAOZTR/1ax0vDe7XobzuabR5mWdKXqu9926BJ6b+k+riX3Vwr3
-nl6aHtgcfAyMY1RFWrqPJP5vXGycyD2Izq05XS8CGcE1ZmfqND7Rd+cZdxYeNAzc
-B+LKp/w8ND7On6uSYiIA6b/DthXtvkwU0afdScz0fjTtSqnrrhAcBkgpSTdNiAvX
-V5GDihLapom3YMV32dNv+utpQY6qHECNbUBobQA6ynjX5hLirMeaZWKojGOhMSg9
-us1rr32ZL55RkWHrSIYy5e1JD+HnT9vJFpSGownyW9bqy6+at8ctFuSGdq35K9kf
-EnfwH+nwUG92auXUgve7nSG6LHUd+uqasSvmExtm+BifyCcO8tI=
-=pIfp
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsU744ACgkQ7ulgGnXF
+3j2RwxAAr9/2EjNMuhNNaxW6cfZ47f2ciqUCd/ygU5J8uH1F3rhZc3JXeOdm4gTy
+JIiodrNajMY0gEvNkO6C1CYeSy6p8S2M1YNUWt/j99wWJ6ukNvrLaxGk/N8RD7jF
+EwkcjJ0YWIMlUl85LJF3l0dEQG+QCeCUWDighQmOZxlqB5Dk2XBoCHQndOXPFCyQ
+ydSpkwa5g2uog4zXEP/KT3H0IHYepJvm4V/2ljK9UDPIlDYHcn5DcQE2YGNvLhdm
+xt41Gm5BsI16KU3x+lydiV/BCeKOOvp46rY1AmFW71PAYNcH0uQyUnqb4wWmh9P+
+NWPDe/ZU18o1DWEKOqKkUDooM8WzlWPAZV/Vpm73SZ98b7sUdjdUE70m69saryrZ
+ipij6Hz1amQAozqsJ2q2KKFlYIoSlhAxOzPnpjnZNsmEl9p8MCNxh3eQCRNNScKJ
+YAn01C+Z3r3vZDx+mlB0toIHM733mAxA98m4ZUgpR08bYzLyzaZ0Sl+EPXowd8X4
+C4EfdhFmdwn7aCTlD5Td1kYl7i8CzUZMiuOgNj7dkyz61goofSY6BTsoj1YCK3LO
+b8XbriiVB/U4J/Lz5O7A3FdEj/lr7y+iOlu+HlrsO0RIZI/7JKMhE/09oRMlhyRc
+SmVelYoa9hwMY8JZqOtU6Ntk4WQUVWOAvxHgrcnf74phsW84c9I=
+=jdXo
 -----END PGP SIGNATURE-----
 
---===============8845906876644340954==--
+--===============7991649520495593632==--
