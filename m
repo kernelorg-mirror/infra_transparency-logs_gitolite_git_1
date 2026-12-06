@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Sun, 06 Dec 2026 23:26:43 -0000
-Message-Id: <179659960340.3662544.1058530883649502487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/ucells
+Date: Sun, 06 Dec 2026 23:27:50 -0000
+Message-Id: <179659967072.3663128.16480544508952892376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/jarkko/ucells
+user: jarkko
 changes:
-  - ref: refs/heads/master
-    old: 74fb898dbb90a1ecf8937ab019b54c76ddf23fc0
-    new: 057ec6c9d67c0666b4b9497dff8ed20052c49467
+  - ref: refs/heads/main
+    old: 4a7e1a9e98146454865264d033f0c50cd85b83ab
+    new: 50bb77b172f55f6563d8df2ee15c651e121d5113
     log: |
-         e65b1a61f08c5a5794fc64e045b2a6c9538f6378 foo
-         057ec6c9d67c0666b4b9497dff8ed20052c49467 foo
+         e744778c33268be9e8921051c1a1413223c21670 bpf: Drop cell policy when its user namespace is freed
+         50bb77b172f55f6563d8df2ee15c651e121d5113 runfd: Use the RUNFD names for fsconfig and clone3 flags
          
