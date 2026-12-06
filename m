@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 06 Dec 2026 04:52:51 -0000
-Message-Id: <179653277177.2867274.4038704019819776252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sun, 06 Dec 2026 05:05:25 -0000
+Message-Id: <179653352523.2877459.16578680269855308866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
+repo: pub/scm/linux/kernel/git/netdev/net-next
 user: willemb
 changes:
   - ref: refs/heads/main
-    old: 68ece668d3d2b886f7bd7a81e1775661b9e27f4c
-    new: 6902a2bb708c4075d3de6ec18ab6a5864c4c1aa2
+    old: 1ca905afdd38a6bb70061967182660bcb1f2fd56
+    new: 76c4fde2458287eb92924f35fe7888e5fc427ed5
     log: |
-         6902a2bb708c4075d3de6ec18ab6a5864c4c1aa2 net/mlx5: Fix RoCE steering use-after-free on eswitch mode change
+         07d08c5579bc10fd54737e2929fe115f7021ee55 net: mlx5: Allow police as the last action of a TC rule
+         76c4fde2458287eb92924f35fe7888e5fc427ed5 selftests: net: nl_genl_mcast: unload drop_monitor if already loaded
          
