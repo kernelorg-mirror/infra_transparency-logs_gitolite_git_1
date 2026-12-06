@@ -1,56 +1,48 @@
-Content-Type: multipart/mixed; boundary="===============1279433800237032940=="
+Content-Type: multipart/mixed; boundary="===============2675067119450687031=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sun, 06 Dec 2026 02:40:02 -0000
-Message-Id: <179652480224.2741881.17115851723771578487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Sun, 06 Dec 2026 02:48:53 -0000
+Message-Id: <179652533322.2745757.11029301100602839491@gitolite.kernel.org>
 
---===============1279433800237032940==
+--===============2675067119450687031==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/usb-linus
-    old: 8e6abce7f32e9ef6b4300f461cdc004a8997d93e
-    new: 31c91301ab1b102861bc7e7ee422d88fa246b483
-    log: |
-         31c91301ab1b102861bc7e7ee422d88fa246b483 MAINTAINERS: Move myself to reviewer for Cadence USB3 DRD driver
-         
+  - ref: refs/heads/runfd
+    old: e1f032db1b62b5306a4e22e12137ee21e827745c
+    new: 289b95af096ce10ffc81eebf4f89535b3b7f2b16
+    log: revlist-e1f032db1b62-289b95af096c.txt
 
---===============1279433800237032940==
+--===============2675067119450687031==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-e1f032db1b62-289b95af096c.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796524795 +0900
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1796524795-716a2effea73d9162cad4abc81110fc2031a0cb6
+f7523ae3489f5bdb791b8534f4e5d4fb882d91ed runfd: Add core infrastructure
+ad5d4540ae56c761258d0b3d533a238e51f9f834 runfd: Track init lifecycle via copy_process() and pid_namespace
+c2dc59f6e2ba7a3ba77c76caf82fe420b415b006 runfd: Add runfd() system call
+a206b48e2be0df940424a5c8bee50d80c5ce3104 runfd: Add RUNFD_GET_NSFD ioctl
+4b76126723286b96a6cd1c5fef9c197ce7044150 runfd: Add RUNFD_SHARE_NSFD ioctl
+4f15887427d41a53b01697f0084f50f657b727da exit: Support P_RUNFD in waitid()
+dbd1fb493dcf4df5b8bd0de056c393f84b384f29 signal: Support run fds in pidfd_send_signal()
+131f7a28b338ebb44c6aec7ec7a4e2eb413ac125 fork: Support CLONE_INTO_RUNFD in clone3()
+d2f7c7dfac61e9db638b29ccfac1b0f9af7d6dbf fs: Support FSCONFIG_SET_RUNFD in fsconfig()
+4d08280b16eb0958c7b6d837b77aced0bd10b23a proc: Implement ->set_run() fs_context operation
+bf3aca95b15a19b25da1e14863d0c10335473cad ipc/mqueue: Implement ->set_run() fs_context operation
+467b4b6872254c605988da20109f4307a588ecd5 security: Mediate run creation and entry
+b62ff17dded7d9bdf62d0cada5c0badde2f68332 landlock: Use the common namespace use hook
+252c5276ad121b70d55684fbed637d959e0d72ab bpf: Classify run and namespace use LSM hooks
+f752b258661e524fd7ebe446ad3cc19993fb2a83 arch: Wire up runfd() system call
+9d8e6c665dae6da2f631619052381ca3ecd4c1cc ioctl: Register the runfd ioctl range
+9f3271170c7a09513312c076d963359da4102293 docs: Include runfd kernel-doc in the userspace API manual
+289b95af096ce10ffc81eebf4f89535b3b7f2b16 MAINTAINERS: Add entry for RUNFD
 
-8e6abce7f32e9ef6b4300f461cdc004a8997d93e 31c91301ab1b102861bc7e7ee422d88fa246b483 refs/heads/usb-linus
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsUyvsbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+wAwQAJIc6kjn2dlmOTsSMoiD
-eHx75C1icr78BJln5v7Gmrq+0VwO7nUPdND5Pgsrrn3SlrVXbJ9Xm84DYYeUUq8m
-cqi/WDKoOcsAhHgu4OQ2NWw2haEOZrV0OBUmmVVuSqkXfDTcCKJD2H+5FVoEh7GS
-ttS8VC6qUFnW9ktnZZHqI5ZC8/szznbtGJnqjFsCgEFi0TbWAJH1JM4Py7SweAvT
-oCMp5F4pB1yixacK58mykDUD2KZX9HB6FUGQj58x9/suzt40oEHVFhiCRyVlWwF8
-mdXin97jHwJ6jVGJzu00jnpV8BdLYm43ApPfJqIAu1+Zhk+/iFJ+5+Yer1e5YJGm
-j+3D96XJ9R8mPNrrwzcbhf5tJMa3X57dEAS/DbQNSfTI648QyBqh8jJrZn4RpMY5
-lnOKmooIZ/sDKV2Ljk5bFO2gZw/MDm4uk9LUNavTTcBqKfgyZEEqKUqjz4jLpjaD
-BIfSaNjjcuDroEegjuHz14/2GaroNqgHYzmgkxX7X3XUi3fPxE2T+8eN5FckyqO7
-1hK1r/jTFQ512Z7XzGXW6RdTJBxXfcsb2P86UYb/KyECEe+28a4u1G42ggiwyVvH
-IY2F0f+VEXk/LePOp5FUNsvGfB5VBeeeeVTD2b34UDHMnj/MPJoimMHEpkoJ6U+m
-yBJ6ckkDWgjVGsai1GMvOLb6
-=uqIK
------END PGP SIGNATURE-----
-
---===============1279433800237032940==--
+--===============2675067119450687031==--
