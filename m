@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5518042992865649438=="
+Content-Type: multipart/mixed; boundary="===============6249849983095880373=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sun, 06 Dec 2026 18:15:55 -0000
-Message-Id: <179658095561.3439141.14626240691615018559@gitolite.kernel.org>
+Date: Sun, 06 Dec 2026 18:15:57 -0000
+Message-Id: <179658095726.3439299.1882829937444053083@gitolite.kernel.org>
 
---===============5518042992865649438==
+--===============6249849983095880373==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 43e4338eed2ded03cb7ef3f0652eb703ca32af44
-    new: 6855c02e7d65a8539dc3f8a24946c1ff9bd81361
-    log: revlist-43e4338eed2d-6855c02e7d65.txt
+  - ref: refs/heads/mm-unstable
+    old: 2d2d9f22c9c7ae457ba93480ba82ebf57cbf0df8
+    new: 22fab53b81ff476fc0735a12c076b4a13c0da7fb
+    log: revlist-2d2d9f22c9c7-22fab53b81ff.txt
 
---===============5518042992865649438==
+--===============6249849983095880373==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-43e4338eed2d-6855c02e7d65.txt
+Content-Disposition: attachment; filename=revlist-2d2d9f22c9c7-22fab53b81ff.txt
 
 7bacaecea976ea797963f71d020c82e2f40963a3 mm/damon/sysfs: skip registration if DAMON core init fails
 4393fe332756a61d2bc9035c13f360f7c06faa0d MAINTAINERS: add Harry as reviewer for the page allocator
@@ -602,23 +602,5 @@ ea00a157b2800b953355659d58975be9bf0ced1a mm/mglru: avoid redundant rotations of 
 c0e9e72d46b530d2d6da6b4f96abacc55e4f47ff mm/mglru: fix the outdated can_swap field of the aging command
 607ea0bd95dc56e47b8258057b929140bfe788c4 mm/hugetlb: stop hashing address_space pointers for fault mutexes
 22fab53b81ff476fc0735a12c076b4a13c0da7fb percpu: skip sidelined slot in pcpu_balance_populated()
-b077fd47f35dc39c85af60220ebc12ff58289b86 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
-de008585096ba49655377d55ac8670872993f884 mm/damon/core: apply damos core filter in __damos_valid_target()
-e5b083bda85f7fdd7dc88ae50a93eed0e17013d8 mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
-7e38e3e19c0b180fe9d6ecb6fd7e38ba1d5f85a9 mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
-6ad3c66b10fcf1aa09724cef25e821a1298ef56a memcg: add NMI stat deltas before marking the css updated
-2fe06e2cb589b0ec9a3777abf02a0994ace8c566 memcg: make memcg_uncharge_kmem() NMI safe
-5674a06ac58e62937d3ff5adb3c2c3213f13e859 mm: memcg: fix zero throttle delay on 32-bit kernels
-8c3123b5312747006b021b9feb56f95486c48b4c mm: memcg: fix memory.high throttle lost to u64 overflow
-4be0781db80f8bdb11c312a625ddb50424baa53d mm: list_lru: index per-memcg lists by memory CSS ID
-9f238d671ddce42baf63cbd829900f92d5c153a0 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
-9b3c03cecb4b91434822520efe2fd0f5da27b1b4 mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
-8b642469c2ced9a42130b039f21be25b71acdf29 mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
-55eb3b230472fc251f7e9721eedd18d15b4ab6b0 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-c818743fd6fcb50ac963f22d9a95b0a998223317 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-d1ef16ad50371e6e253183cb1f92b6be61c04937 selftests/mm: restore hidden hugetlb reservation scenarios
-978600bc332fdad2e55b40d8959c38f2d558674e selftests/mm: fix and enable the multiple cgroups hugetlb tests
-a63edf0c0f39e6478e6671a8eb0377ad3c021697 mm/memory-failure: fix races when handling free HugeTLB folios
-6855c02e7d65a8539dc3f8a24946c1ff9bd81361 mm/memory-failure: don't leave a filtered HugeTLB page poisoned
 
---===============5518042992865649438==--
+--===============6249849983095880373==--
