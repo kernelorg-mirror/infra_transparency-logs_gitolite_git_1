@@ -1,72 +1,71 @@
-Content-Type: multipart/mixed; boundary="===============4954134061944697878=="
+Content-Type: multipart/mixed; boundary="===============8060871985412843456=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Sun, 06 Dec 2026 17:44:08 -0000
-Message-Id: <179657904896.3414280.17516207603435623340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 06 Dec 2026 17:45:11 -0000
+Message-Id: <179657911162.3416618.16844165489787703881@gitolite.kernel.org>
 
---===============4954134061944697878==
+--===============8060871985412843456==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-user: ij
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/for-next
-    old: fea9dfe6c4d93dc3f4b4b3534dc25bf283eaef08
-    new: 651456dcd86b1c066076ab895490e8557e2dcf9e
-    log: revlist-fea9dfe6c4d9-651456dcd86b.txt
+  - ref: refs/heads/master
+    old: d14d00a5fea1ee2540be6a2238314b7ba1e41f86
+    new: 3056a4a23e22dba4a8522e14e0ad649a620cd7d0
+    log: revlist-d14d00a5fea1-3056a4a23e22.txt
 
---===============4954134061944697878==
+--===============8060871985412843456==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-d14d00a5fea1-3056a4a23e22.txt
 
-certificate version 0.1
-pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1796579042 +0200
-pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
-nonce 1796579042-9656883ca632901bdc4b7f85f2775f7d0ed3049d
+8b1737750979339165398897c3a805864ead5fda iomap: fix offset truncation in iomap_fill_dirty_folios() on 32-bit
+bcf94025ade670a86ed9876d61fb0864a1aaa9fc signal: fix lockup in complete_signal() racing with mt exec
+1c3668a2081d1f10832b7e2f488d2c44f50eace3 fork: Don't let copy_exec_state() fail before rt_mutex_init_task()
+675308db518e207f9b13c120ae4a3a121c8ba981 fs/stat: reject invalid flags for empty paths
+05c4c34c06802d165fb0139b557e766a94dbd94c cachefiles: fix buffer size in cachefiles_preset_object_xattr()
+e7efca27aa9d143ab5b0aa11cd78d30e99347b55 bdev: do not report a statx block size below the block size
+cd8e8729bea39cf237297ee9a973350ba4458b98 fuse: preserve daemon-owned ACL permission decisions
+a9f0be2c5cb901d6a3df1aa59f8fa21bd327c1c5 fs: reintroduce SB_I_MULTIROOT
+7d7a30aa59b5815446466dfaa61145dfc68e12e8 fhandle: only warn about disconnected directories
+c988aff990d4b7a062bc46474489dcd56bd201bd Merge patch series "fs: reintroduce SB_I_MULTIROOT"
+edc664da652c4c180af0c74b810ced2c78b741d1 xattr: require inode owner or CAP_FOWNER to write user.* xattrs on sockets
+4fed2dfd842a010252ea6237b939991007b12346 fs: let pivot_root() move userspace_init_fs when nobody shares it
+9fb0037607f869683d79501b2ed3832b676cf02e fs: don't reset userspace_init_fs when PID 1 stops sharing it
+ab65f0304986def3cec149f53a8b1847c97637d2 Merge patch series "fs: don't reset userspace_init_fs when PID 1 stops sharing it"
+9a264c826a39f0eda750210df2d064110655c99e mount: pass flags to alloc_mnt_ns()
+ba38640dd62f73635cc504a1fd4f49543fddb871 ns: don't call the namespace LSM hooks for kernel-internal namespaces
+70722948ee07771a468531b19850dc523a9a15b3 Merge patch series "ns: don't call the namespace LSM hooks for kernel-internal namespaces"
+a63f17c4cacafcc9ff8c88651b42cd62b936d729 ext4: don't use the kiocb after a direct read was queued
+dfd4ce60416c46e4ce997300a77c54029d2f25e5 iomap: don't update i_size of block devices on buffered write
+35258949f900d8719f7d11683bc4fd7edeb1f815 vfs: fix file_getattr hint to request xflags
+d9a8b561f8d3954b6973b4251d892e3a029ec7e1 statmount: retry an overflowed seq buffer before any other check
+8996b7c8174a28ea4a490833c04b99bb08c3f84f kernfs: recheck of->released after acquiring the active reference
+a302736c8c0a9311280ee6b354eb10776bf68f2d iomap: disable I/O polling when direct I/O must wait
+2f5b01184af4dc16db2beb0baef57daaba74ec19 user: don't let a chrooted task join a user namespace
+c58455f2c6583be779a92d4e041c598783c53dcd mount: don't let an empty mount namespace undo a chroot
+f133fdf1a0724dd8cfc7a1d440a780ac59b04836 selftests/namespaces: test joining a user namespace from a chroot
+57b8a93e6aa2892922cf19d8cda4df89af3865ff selftests/filesystems: test empty mount namespaces from a chroot
+6c8077ba0f5c1909be55d91ced7f534a3987b831 Merge patch series "namespaces: close two ways out of a chroot"
+aad0a8ec0312234fb5d52598399c5cb7a2ad1a3b namespace: allow bind mounts of ephemeral procfs files again
+7803f38d139cc16cc31e3dc4170f5c529a905c8e selftests/filesystems: check that ephemeral procfs files can be bind-mounted
+b8e026b973764a52b92c0cdc1d3cf96f2abc1058 Merge patch series "namespace: allow bind mounts of ephemeral procfs files again"
+9241cebd55f90cf3a8de1b91f3dcf8d62c6c4e1b parisc: align the boot wrapper's page-aligned BSS
+f2bec61d798b56168af6d1ffdeec6eee7abcf181 parisc: uaccess: Avoid double evaluation of ptr in __get_user()
+53648eb53ec5b2f0de93119a3204b0449d9abcfe parisc: fix incorrect resource flags assignment in eisa_probe()
+3bcf3b48cf5642d018e06f50debbc6625f81d7ac parisc: Let RCU watch interrupts taken from idle
+73806deb4cb1e8eb777fc67f99454610056d7c17 parisc: unwind: Stop at interruptions from user space
+6a923ca66ddd55f09b8005cd6968a715f0501015 parisc: Use inc_irq_stat() for the FP assist and unaligned counters
+644c62060ecd36f913771428d11f3d232d611864 parisc: Don't enable interrupts in ipi_interrupt()
+5b354368e9b4a0219a4c7585387048974e3627e1 parisc: Don't sleep with pdc_lock held when taking down a CPU
+96a5c140c94b2ffddc7396ad04190161c6caa87a Merge tag 'vfs-7.4-rc6.fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs
+3056a4a23e22dba4a8522e14e0ad649a620cd7d0 Merge tag 'parisc-for-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/deller/parisc-linux
 
-fea9dfe6c4d93dc3f4b4b3534dc25bf283eaef08 651456dcd86b1c066076ab895490e8557e2dcf9e refs/heads/for-next
------BEGIN PGP SIGNATURE-----
-
-iHQEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCaxWe6AAKCRBZrE9hU+XO
-MVvNAPdhCnd6Fr1mHbR0tpN+OLFkp9UZd6PLVCyetRkwO14vAP9u+bxaRMlJ2VOP
-6eXwu5UHXD9rUz2u4nmvRgTmDTNlAA==
-=fQeH
------END PGP SIGNATURE-----
-
---===============4954134061944697878==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fea9dfe6c4d9-651456dcd86b.txt
-
-9d5a71c29d7bcd302d9b39aa8fb9e157df15935c platform/x86: thinkpad_acpi: Add helper to read fan RPM registers
-94f56401ac6e9316708574c40d5b87ee125459b7 platform/x86: thinkpad_acpi: Fix fan speed reporting on X9 Gen 1
-e2a5c3b154a6a745133fdba593e61fb9f739879b platform/x86/intel/pmc: Update NVL PCD-H LPM telemetry GUID
-24f7adc07ee29023773bf473d1bbfc4f21fc61c7 platform/x86/amd/pmc: Add Lenovo V15 G6 ARP to suspend delay quirk list
-0e92ebf638820c3d41cd7ec0182d768b71495f55 platform/x86: hp-wmi: Add Victus 16-r1xxx board 8C9A support
-06a9e90271b58bb4f9ed5e2cb07e50ccbe065191 platform/x86: uniwill-laptop: Add SLIMBOOK Executive (13th Gen Intel)
-b035ea85151f28d0445a24c54eb792d6d97eabd2 platform/x86: touchscreen_dmi: Add info for the Digma CITI 1804 tablet
-4f204d0198f3f999cc88b96045fa7e4cba607d74 platform/x86/amd: Add missing includes to wbrf
-ec087afdd6681b536f5f05875fa6918de4da6283 platform/x86/amd: send WBRF DSM payload as buffer
-8b469c35a184759a7ad1b5e248a6c2e7fb76296b platform/x86: apple-gmux: Fix max_brightness limit check in gmux_probe()
-3c2ca14d29af3ecfb7ba8df5ad5874211b2bc827 platform/surface: aggregator_registry: Add thermal sensors and fan to Surface Pro 8
-fc8e66e380929daab104a722c6d5c89c8b1d3623 platform/x86: sony-laptop: Preserve defaults for empty brightness tables
-485a2f58eb69cf8f2f99ac42bdaad1374b1559b7 platform/x86: asus-armoury: add power limits quirk for FX707ZC4
-6af355b5a0125871f0ede905c303b80bfae34d7e platform/x86/intel/pmc: Fix mode check in pmc_core_lpm_latch_mode_write()
-a3418c3fe52e16f25953e63524bf63df3f98809e platform/x86/intel/pmc: Don't truncate HW sleep time to 32 bits
-31a5db1af45e35d66e473b9e11e3b1ad8c652ab4 platform/surface: aggregator_registry: Add Surface Pro 12 (Intel)
-bc32c3f6eac508cab5eb4d153c80a6964f84a59a platform/x86/amd/pmc: Delay suspend for HP EliteBook 845 G10
-feb1d9a649f90670e5a594c177e73fb76de0c872 platform/x86: acer-wmi: Add support for Acer Nitro AN16-51
-44bf81112e56758fd338a7a20aaace2927a614f0 platform/surface: aggregator: Fix wrong completion list for pending packets
-5a73b420516fa0ec74e6011ea4f4f3edd5eeb35d platform/surface: aggregator: Fix use-after-free in ssh_ptl_shutdown()
-651456dcd86b1c066076ab895490e8557e2dcf9e platform/surface: aggregator_registry: Add thermal sensors to SL7 group
-
---===============4954134061944697878==--
+--===============8060871985412843456==--
