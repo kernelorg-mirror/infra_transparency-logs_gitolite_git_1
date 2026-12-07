@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6570533236946949593=="
+Content-Type: multipart/mixed; boundary="===============2091033809391394092=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 10:10:20 -0000
-Message-Id: <179663822086.22658.7548267861506416086@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 10:11:00 -0000
+Message-Id: <179663826073.23005.9091876322472280892@gitolite.kernel.org>
 
---===============6570533236946949593==
+--===============2091033809391394092==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,35 +16,38 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 962fe0ad8ab2c1b4142858e56d1a31dd74a52a4c
-    new: 99ee328cfd2c038cd72db08ef7669cc799423014
-    log: revlist-962fe0ad8ab2-99ee328cfd2c.txt
+    old: 99ee328cfd2c038cd72db08ef7669cc799423014
+    new: 69eb93a9f1f7e3847e1494122d7b5f6fee057318
+    log: revlist-99ee328cfd2c-69eb93a9f1f7.txt
 
---===============6570533236946949593==
+--===============2091033809391394092==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-962fe0ad8ab2-99ee328cfd2c.txt
+Content-Disposition: attachment; filename=revlist-99ee328cfd2c-69eb93a9f1f7.txt
 
-1585ebf64af5a8fd7b9044ec3a6024b6d253f76d Merge branch into tip/master: 'x86/mm'
-d30ded0f99f3c733f50a796711dd9d79eb06de47 Merge branch into tip/master: 'core/merge'
-dd8101d7f41b4bb21365d6b789ee39439df8526a Merge branch into tip/master: 'timers/merge'
-df92a8f65633c486bd43f6ad33c550bd41a67a52 Merge branch into tip/master: 'core/rseq'
-1d4d30aa7d91e7b8fe02f24a407d2f92bbe618b1 Merge branch into tip/master: 'irq/core'
-444e1c6174a26b388d4067ae9bef1a51e071fe97 Merge branch into tip/master: 'irq/drivers'
-f42717391e0ef6a54851057ecfe8bb360afe7d34 Merge branch into tip/master: 'irq/msi'
-9b05d306ed299c1027d9097603ecd4f84d8db5f0 Merge branch into tip/master: 'locking/core'
-9c6ed04374d478bcc36f4953a4d958d2b43b2687 Merge branch into tip/master: 'locking/futex'
-d75cde99cba38b025088d7bdcb05fb94940111e4 Merge branch into tip/master: 'objtool/core'
-1835e0f3b180522d9a7db240a946c54d5b23aa26 Merge branch into tip/master: 'perf/core'
-e1eb520f0a6774e25a5411e505b58db163c00d9d Merge branch into tip/master: 'sched/core'
-ec5b8187d59db99739faa6fb5c3a111ea65018b8 Merge branch into tip/master: 'timers/nohz'
-61256fe7c59f4257d891d5a592620606e188f911 Merge branch into tip/master: 'timers/vdso'
-052beae263ec61af113a670757b94846aca2e2ef Merge branch into tip/master: 'x86/apic'
-d663156997a7aa1f93c0b691e273eaa1f39aba99 Merge branch into tip/master: 'x86/bugs'
-94c5a5e5b20463076166054748dc56ee69c5d2b0 Merge branch into tip/master: 'x86/cleanups'
-eaa7835b95b59c9b2ab7ca2399f001fff8f963ad Merge branch into tip/master: 'x86/entry'
-eefc97a06521b239a4630ac01f77b090a036ba5e Merge branch into tip/master: 'x86/misc'
-99ee328cfd2c038cd72db08ef7669cc799423014 Merge branch into tip/master: 'x86/sev'
+77baf13e36316535beeb299ab7706ef2dd479eaa locking/rwlock: Pass rwlock to __acquire*() and __release*()
+ba420d5fc5d3d43d62272b3075fee3ac5d89193f locking/rwlock: Report lock acquisition in non-debug do_raw_*_trylock()
+5dacbe2d94faa2bf32c2b577f8536873ad1ea6da uprobes: Add missing read memory barrier in prepare_uprobe()
+26ad5e531d98f084752eca22494ebcd320b9ba04 uprobes: Skip remove_breakpoint() if UPROBE_COPY_INSN is not set
+0cc4c16b6375e4194f70d15f2395b2a12f466537 sched/fair: Use the task's cfs_rq for PELT on delayed wakeup
+c8d7d8951baad1e88a285148ced25a6173a70c00 sched/fair: Expand SIS_UTIL scan depth for small LLC system
+b29a53080db7a78aecd57ddf31af9aa8ea01a588 sched/core: Skip empty source rqs in try_steal_cookie()
+3bfe76d718d5f6a97748d8a8a39bf319f26150fd arm64: Always inline raw preempt count updates
+e73f22eede4ea0492d09e03705a4df0e9f70585c arm64: Always inline preempt count and reschedule checks
+3100839ff10eb9e50296c110c284930650ddd951 sched/preempt: Check preempt counts in notrace helpers
+81ce3d904f518e858df98c26c3f676596ce1de9f sched/fair: Use task_delayed everywhere in __dequeue_task()
+e8bd8d4e6b31c40508cb51c2f71d4befa044a8e4 sched/fair: Don't let task_tick_fair() IPI isolated CPUs
+9c43e16434b291fbbd0b5899233ea1537cfc5f9f sched/fair: Exclude delayed-dequeued tasks from sum_nr_running
+9e6c48298b59e929b7502bb666d3fe73fcfc8907 sched/fair: Use runnable task imbalance for asymmetric groups
+63eb60d84ef15ea1b6fe2dd9d8ec48c56ef08fb2 sched/topology: Simplify cache_nice_tries initialization
+ed1f25c00cf94252e7d9770fd2aec410a1c038d8 genirq: Add disable_irq_noflush()
+20a0fab68f64c13b1f9458c5645644d6a20547de PCI/MSI: Add pci_msix_write_vector_ctrl_and_flush()
+12545321e2eff415ce901a7786441d450673b528 PCI/MSI: Implement irq_mask_noflush() for MSI-X
+6260bc09ff17943a70127629f1e003dc15b6f207 Merge branch into tip/master: 'locking/urgent'
+5dc11724234096ec6d3f25bcfc999ae9af8158f3 Merge branch into tip/master: 'perf/urgent'
+c4199ba72f654c012b4adf3358ba1a3d70d2fa05 Merge branch into tip/master: 'sched/urgent'
+d50e9636e89664a9a0d084ca97515246a10e3ed4 Merge branch into tip/master: 'irq/msi'
+69eb93a9f1f7e3847e1494122d7b5f6fee057318 Merge branch into tip/master: 'sched/core'
 
---===============6570533236946949593==--
+--===============2091033809391394092==--
