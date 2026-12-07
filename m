@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1057935602015070638=="
+Content-Type: multipart/mixed; boundary="===============8406442881152004635=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 11:15:29 -0000
-Message-Id: <179664212942.76001.2759034379985875591@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 11:15:58 -0000
+Message-Id: <179664215809.76634.797470632912222792@gitolite.kernel.org>
 
---===============1057935602015070638==
+--===============8406442881152004635==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,44 +16,47 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: a4a5ded2a85743567f7d668e92b8190d95ec1b5a
-    new: 57c00868fc491580a7145103aa18a9e70d33f962
-    log: revlist-a4a5ded2a857-57c00868fc49.txt
+    old: 57c00868fc491580a7145103aa18a9e70d33f962
+    new: d40169131a939bd22f44888ff15c5ba96d59cdd6
+    log: revlist-57c00868fc49-d40169131a93.txt
+  - ref: refs/heads/tip/urgent
+    old: 98a2f62ba76e244960a629a13a986560d2aa67df
+    new: 79b77b891373afb7b15bec39c49f60e35505c26f
+    log: |
+         3292860d6ed606052249c11c4c3b4fde6f7cdc91 Merge branch into tip/master: 'locking/urgent'
+         39b4333ba769088cdbe20fa5dc42a8a7c1e792c1 Merge branch into tip/master: 'perf/urgent'
+         fa7601e9d00ba606c8ad3ac88ed0b8c351af46f9 Merge branch into tip/master: 'sched/urgent'
+         79b77b891373afb7b15bec39c49f60e35505c26f Merge branch into tip/master: 'x86/mm'
+         
 
---===============1057935602015070638==
+--===============8406442881152004635==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a4a5ded2a857-57c00868fc49.txt
+Content-Disposition: attachment; filename=revlist-57c00868fc49-d40169131a93.txt
 
-9758f80bff78af42aef744ac5c56144526f42d1b MIPS: vdso: Drop the inclusion of asm/clocksource.h
-8f4703a63ee8b02a4521db1acf3a1127488ba39a x86/vdso: Drop the inclusion of asm/vdso/clocksource.h
-16f75f61f044e981e7c9ca2ecba58e6b912be66b clocksource: hyper-v: Explicitly include asm/clocksource.h
-1e8c597f99eeedc46548cc3321e4e766fbc67132 clocksource: Drop the inclusion of asm/clocksource.h
-fe748446be528fc04c01eb5f553e440d8c55b76c Merge branch 'timers/core' into timers/merge, to resolve conflicts
-9d53d64892b0f4aaeeb689b9b5112253259cc56c Merge branch into tip/master: 'locking/urgent'
-f3985ef9be1c9c9b39a200a14f92ca4079ed4c7e Merge branch into tip/master: 'perf/urgent'
-95124e88c6f8196071c82b380bf4ef41a9c409db Merge branch into tip/master: 'sched/urgent'
-8a20338b09b0fa8d98ac6385e131397083afed4c Merge branch into tip/master: 'x86/mm'
-879f166597258454e43ffd9b71fe5720fdf1f337 Merge branch into tip/master: 'core/merge'
-1eb705ea4b483ea7744d41e914d647e8169a9d08 Merge branch into tip/master: 'timers/merge'
-07cd414fb6a4ab4ae67db3da78b194212e1f6a50 Merge branch into tip/master: 'core/rseq'
-0a8725a9afc7ad805ab0d2d916d0dddd0c7c20a7 Merge branch into tip/master: 'irq/core'
-385597a7981d7d216e560f8ea87b2768828feb13 Merge branch into tip/master: 'irq/drivers'
-574ec19a3b0ab622cc0360a36b9bc39e032b61bc Merge branch into tip/master: 'irq/msi'
-2a4286d594b9e56a874a63f81fa6159791a0b5ec Merge branch into tip/master: 'locking/core'
-e66c7034cae45df1e7e0c7fe43c6a9269c8541fe Merge branch into tip/master: 'locking/futex'
-d9eb1bbc17ff81a7a649f9050020445f21634dfc Merge branch into tip/master: 'objtool/core'
-0567653ad51498db6301141786d676c2545317cb Merge branch into tip/master: 'perf/core'
-a38cc41162387f7b2f3356970891772c06f66b3d Merge branch into tip/master: 'sched/core'
-b19ff24771f22fbb15f0ab8c476444157fba55b7 Merge branch into tip/master: 'timers/nohz'
-9a6d8c69870b936f6535c837497994469ef7c565 Merge branch into tip/master: 'timers/vdso'
-64a6342592101e1e79c78ddfdac1bf8a95536666 Merge branch into tip/master: 'x86/apic'
-82e79e541cb7654e2dc85a42c547b42aa835d054 Merge branch into tip/master: 'x86/bugs'
-e7e25fedff4cfc0f364e8288c6e88ad75d528294 Merge branch into tip/master: 'x86/cleanups'
-ac4e22e6fe34b17af23c2ea95e782752837dd8b4 Merge branch into tip/master: 'x86/entry'
-89fa40d19ab233ff540fd59e78ad40331ca62764 Merge branch into tip/master: 'x86/misc'
-06daa54ed541c4b53da745ee28dda56b377b0003 Merge branch into tip/master: 'x86/sev'
-57c00868fc491580a7145103aa18a9e70d33f962 Merge branch into tip/master: 'timers/vdso'
+3292860d6ed606052249c11c4c3b4fde6f7cdc91 Merge branch into tip/master: 'locking/urgent'
+39b4333ba769088cdbe20fa5dc42a8a7c1e792c1 Merge branch into tip/master: 'perf/urgent'
+fa7601e9d00ba606c8ad3ac88ed0b8c351af46f9 Merge branch into tip/master: 'sched/urgent'
+79b77b891373afb7b15bec39c49f60e35505c26f Merge branch into tip/master: 'x86/mm'
+f185135d96cfe49c2c556b2fc776c93b21b45938 Merge branch into tip/master: 'core/merge'
+5fbf218d613d0172ad220b613a7d2f211a39f785 Merge branch into tip/master: 'timers/merge'
+8b4c564f426ed18ddb26055ca37b4933956e433d Merge branch into tip/master: 'core/rseq'
+1f6bbd7c227a04ecffdbd3c55c63d883d2e4a0e1 Merge branch into tip/master: 'irq/core'
+d551329b121fe127867269f360904cc342919633 Merge branch into tip/master: 'irq/drivers'
+36a8711b38ca4c1da0e9ef477f715e87bc1fc9ae Merge branch into tip/master: 'irq/msi'
+45582435e946d839192302b3e1a708feb25bac15 Merge branch into tip/master: 'locking/core'
+f207966d3466ab5dc7c6e7155405edf8fbc80b77 Merge branch into tip/master: 'locking/futex'
+246468242b73119b55b92f98df070ed225bc930f Merge branch into tip/master: 'objtool/core'
+1f83edb3fb67ce242f358df026fcad4c034da82c Merge branch into tip/master: 'perf/core'
+7ab974b5b51a6b1ec821df764a0d0478c506fa26 Merge branch into tip/master: 'sched/core'
+51f76ec64c3c8c1cd3e2f388f3451a7995752d70 Merge branch into tip/master: 'timers/nohz'
+fef1ee5c93a64bbcce9498ea7fee6ebfbbe05634 Merge branch into tip/master: 'timers/vdso'
+821f78690ec7b21b3fc077141e5b45a5b4b8ae04 Merge branch into tip/master: 'x86/apic'
+ede226c8a8d01b080a48afac9cdc1d737a3607e7 Merge branch into tip/master: 'x86/bugs'
+45b083f4f5411db0302aa0e2f9caf5ccb5ae2fc7 Merge branch into tip/master: 'x86/cleanups'
+869fad86434739170748203173e337231a862adc Merge branch into tip/master: 'x86/entry'
+a6763a1e929052bbe68883dade76d573fdc1244a Merge branch into tip/master: 'x86/misc'
+d40169131a939bd22f44888ff15c5ba96d59cdd6 Merge branch into tip/master: 'x86/sev'
 
---===============1057935602015070638==--
+--===============8406442881152004635==--
