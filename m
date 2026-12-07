@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Mon, 07 Dec 2026 22:01:57 -0000
-Message-Id: <179668091717.721364.3781519285293921871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Mon, 07 Dec 2026 22:05:12 -0000
+Message-Id: <179668111204.724920.5007834077792899583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/thermal/linux
-user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/thermal/bleeding-edge
-    old: 2cf8ce116fcdcd1165ebc50e15dde11cb2775e82
-    new: e3f79d307c3a72811a240b653513ef536acc596e
+  - ref: refs/heads/main
+    old: 7438c82a12576f158391fe6e213569aad9a6ebd2
+    new: a77c4f614c21734cc2463ba4a17403858c0fa001
     log: |
-         008c39da9730e3504e17b410954d07b1bfe87cdd dt-bindings: rockchip-thermal: Add RK3308 compatible
-         1e4db471cbaa8d2e59bf05279ee501e4be83bae9 thermal/drivers/rockchip: Support RK3308 SoC in the thermal driver
-         1acf7479813eb7dd7a7420af09a0dd3e22aaa5aa dt-bindings: thermal: rockchip: Add RK3572
-         e3f79d307c3a72811a240b653513ef536acc596e thermal/drivers/rockchip: Add RK3572 support
+         432b1512f91dfccf7bc9b7623cafc5faa68ac97a linux-firmware: add firmware for MT7928 WiFi device
+         a77c4f614c21734cc2463ba4a17403858c0fa001 Merge branch 'robot/patch-0-1796283210' into 'main'
          
