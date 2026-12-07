@@ -1,20 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/liburing
-Date: Mon, 07 Dec 2026 17:31:15 -0000
-Message-Id: <179666467550.487751.12238699802139607389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Mon, 07 Dec 2026 17:39:34 -0000
+Message-Id: <179666517450.493006.13867824266778300667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/liburing
+repo: pub/scm/linux/kernel/git/axboe/linux
 user: axboe
 changes:
-  - ref: refs/heads/master
-    old: a6162581a9d174afd3bea261831a662f45ddc1e3
-    new: 60cf6d195693f5b79b650431227e9318d85f98c1
+  - ref: refs/heads/for-next
+    old: 8bf590da44be3147ec144c250d1c71bb63c14d6e
+    new: 6896f73bfb7b359b3bef41399452b2de6dfab49b
     log: |
-         a1ebb351046b55dd0d57d5b4f30b7f3a7ddfe5f2 test/sqe-mixed-sanitize: add test for stale data in 128b SQE entries
-         60cf6d195693f5b79b650431227e9318d85f98c1 Merge branch 'sqe-mixed-sanitize-test' of https://github.com/7z0423arsenova/liburing
+         2a959c01b692c56c95867f252dbc8ffec5e2f769 io_uring/dma-buf: release the I/O context before the target file
+         6896f73bfb7b359b3bef41399452b2de6dfab49b Merge branch 'io_uring-7.4' into for-next
+         
+  - ref: refs/heads/io_uring-7.4
+    old: fc66b07da5f49aed1740b2007bf69e8774e17a1b
+    new: 2a959c01b692c56c95867f252dbc8ffec5e2f769
+    log: |
+         2a959c01b692c56c95867f252dbc8ffec5e2f769 io_uring/dma-buf: release the I/O context before the target file
          
