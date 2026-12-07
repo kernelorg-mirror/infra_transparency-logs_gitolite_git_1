@@ -1,44 +1,50 @@
-Content-Type: multipart/mixed; boundary="===============1294075965603143648=="
+Content-Type: multipart/mixed; boundary="===============5845848314091690020=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Mon, 07 Dec 2026 00:54:34 -0000
-Message-Id: <179660487486.3789450.11985594360528610258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
+Date: Mon, 07 Dec 2026 00:54:41 -0000
+Message-Id: <179660488151.3789805.14320539583442935145@gitolite.kernel.org>
 
---===============1294075965603143648==
+--===============5845848314091690020==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/damon
+repo: pub/scm/linux/kernel/git/sj/damon-hack
 user: sj
 changes:
   - ref: refs/heads/master
-    old: 55b53566aca7ffffa2b0447ffc02e6b1dabca634
-    new: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    log: revlist-55b53566aca7-292ac9b693fa.txt
+    old: d3aa0daa3e9a9c2e8a3ab305432ca6a656271dc8
+    new: 65eded6710a02052d46701df028f528727ba4f27
+    log: revlist-d3aa0daa3e9a-65eded6710a0.txt
 
---===============1294075965603143648==
+--===============5845848314091690020==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-55b53566aca7-292ac9b693fa.txt
+Content-Disposition: attachment; filename=revlist-d3aa0daa3e9a-65eded6710a0.txt
 
-498a0cd25dc6beb2df2872dc72c082ff6b4813a8 tracing: Fix crash on lseek of recursed_functions file in WRONLY mode
-83d6d1287410333dccad24573cbfb1c99b260e44 tracing/filters: Fix glob matching on zero size string fields
-c7c0324147bb023221c1e78bbf038f7e1e46d43e ring-buffer: Use irqsave for the reader lock in ring_buffer_poll_remote
-19a9a8c4c63bd4335e70d0771463c88f76048e77 ring-buffer: Avoid reader_lock deadlock during panic
-c7868604fda5e937678653b8a7f67bdbeed3cb3c tracing/histograms: Reject non-string fields for synthetic string fields
-83df541b1f18c8cfde571fe1a9e23ecb61c93613 tracing: Free all event filters after RCU synchronization
-e78d3e4a9d72dbd17395118ae896b2a4d2da546d tracing: Fix trace_event_file leak on read-only instances
-a6a40ab36abb91e698b08cc7a0d3dc9455fcfaf4 tracing: Reject backup instance opens only after autoremove is queued
-0007fdb4c997937d7c89f945c718f0605f9b7d04 tracing/filters: Fix MATCH_END_ONLY on dynamic char arrays
-b26dd76962f7f80947e7b346e2e479a3d7b2953d tracing: Hold file reference in splice buffer_ref
-659f10eef1b71b734fc06fc23ee36c680c182c40 tracing: Return EOF on empty readonly instances
-f19be31878d4ad53a0ff709056a697109aec4bce tracing: Fix deadlock and UAF when rmdir races with backup autoremove
-530b1298053f061019cf07dc73e77ddd1448e96d Merge tag 'trace-v7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
-292ac9b693fa0ccb541abb54c60a8507507ce364 Linux 7.4-rc6
+3b81e8afb8e96241dbaafd90354be8228715bc11 patches/next: add tags for applied initialization fix
+952ab575ed648f4034151a581abae5d9f3ec6840 patches/next: squash applied initialization fixup
+cf99881704b0064c869fb6f737699e45c2f69123 patches/next: drop paddr folio walk refactoring
+434035d9c7d0d7e04741886eaf1bf0da318c78fa todo/fixes: update
+0761d04058f83caa25d7b99326eb911b2a182f5f todo/fixes: update
+7ea1226f3cb8a0d8cc4d93d1a7a96dacbb4af97c todo/fixes: update
+46f6832f93a61fc15232f324bdc0fd57c12f74ff patches/next: fix infinite DAMOS folio walks
+2c64080cdd06d347d66c1571b6650b284424b95b patches/next: infinite DAMOS folio walk fix: move to hotfix rfc section
+90ac43a339839bc81b50223c7551d86d668e334a patches/next: fixup infinite damos folio walk fix
+36675090a9a5e33d3e87cbed204219105ee1813b patches/next: infinite damos folio walk fix: squash fixup
+26558b5026d1f66361d58c458c1cd6d627835ef1 todo/fixes: update
+aa5a15e7169ed9e718dcaa0fef2bf7afb34d1a2a patches/next: infinite damos folio walk fix: add proactive changelog
+a422c96ba2be466379d4ee51877964b5249513bb patches/next: make paddr-kunit human readable
+612af1f9e46f48ac59deca03224fa2e787f20476 patches/next: fixup infinite damos folio walk fix
+b7308835616017ded96ffc26630ad57aac526f31 patches/next: fix infinite eligible_mem folio walk
+ab6c324336a46f2c071c29531d008e9dac13a0c1 patches/next: infinite folio walk fix: move fixup and additional fix to the section
+66a37f014f97980bf2eb474b7ef07f00c4463f1a patches/next: inifnite folio walk fix: wordsmith
+e93a330312b543884d1d220bb008459103bf65af patches/next: inifnite folio walk fix: add Fixes: to second fix
+49a1e804b3f70a9d48b10169aee98dabd71eed1d patches/next: inifnite folio walk fix: put core fix first
+65eded6710a02052d46701df028f528727ba4f27 patches/next: export damon_phys_addr() for dedup prep
 
---===============1294075965603143648==--
+--===============5845848314091690020==--
