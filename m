@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4833202209233028476=="
+Content-Type: multipart/mixed; boundary="===============8010289169221090095=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 07 Dec 2026 13:32:46 -0000
-Message-Id: <179665036664.185018.16880074474864877554@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 13:32:49 -0000
+Message-Id: <179665036931.185204.538001062089780398@gitolite.kernel.org>
 
---===============4833202209233028476==
+--===============8010289169221090095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-fixes
-    old: 956c5bf1c83eb222b603187cf5ded87215db7cf5
-    new: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    log: revlist-956c5bf1c83e-292ac9b693fa.txt
+  - ref: refs/heads/i2c/i2c-next
+    old: 289279370eae1cc84a77c2fd508482b09f17b480
+    new: 7a98ad94b58915de723e55fab4ef17b8ed9a2621
+    log: revlist-289279370eae-7a98ad94b589.txt
 
---===============4833202209233028476==
+--===============8010289169221090095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-956c5bf1c83e-292ac9b693fa.txt
+Content-Disposition: attachment; filename=revlist-289279370eae-7a98ad94b589.txt
 
-c5c8038b5d4c75d813f71ed9af9a50f02d5f4f5d ext4: add KUnit tests for fs/ext4/ialloc.c
-0dad7bef55f9b22fb71d9b9138a7a3562dee6a55 ext4: add KUnit tests for fs/ext4/balloc.c
-07ab120f16454ba028de16a2e660b75c6b5c6467 ext4: add KUnit tests for fs/ext4/orphan.c
 05f2b6927ab5511f43cce8564ce799d87544033f ext4: add KUnit tests for fs/ext4/block_validity.c
 9627baed418bf1200a5ec7309958f620d6e3d318 ext4: check multi-block overlap on left traversal in add_system_zone()
 fe3d20e702a8905ecd91716614f04771dd9cf3e4 ext4: enable full feature coverage in fs/ext4/.kunitconfig
@@ -844,6 +841,8 @@ b6c8f45ed340f00bf2004d407cf7316fe3e24c48 pfcp: drop packets until the device is 
 14524b11b49ff2e9154491a415f78b9f313a94de nvme: trace the Set Features Save bit from the right position
 735f59e7de3499858d434c92a941a95dfc16dba4 nvmet-fc: clear the DMA address of the fod that failed mapping
 d2590da0412eef1b0d625651303bfbc117d06a3c nvme-fcloop: initialize port structures before publishing them
+181a0e75bd20555f3f1d71356e9605088bf82e4a i2c: microchip-corei2c: remove clients before disabling clock
+ac2f8299d5f8eb55581a8294e10765714e5483ef Merge branch 'i2c/i2c-fixes' into i2c/i2c-next
 9b7d2f4e334e15ed0b854bff18b7e6bcbe89f847 ALSA: usb-audio: Fix missing 64bit conversions for 64 channel enhancement
 c1c39137dcc3134010566ff29a81c93124efa539 net: don't leave napi->timer queued when deleting a napi
 73d308830c6f624695c4a69991e01605d8ce4205 can: mcp251x: deliver the TX echo before RX frames of the same pass
@@ -1050,5 +1049,6 @@ bb8d40b86d3f662f4ada53fcc36853d0f879821a Merge tag 'sched-urgent-2026-12-06' of 
 55b53566aca7ffffa2b0447ffc02e6b1dabca634 Merge tag 'x86-urgent-2026-12-06' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 530b1298053f061019cf07dc73e77ddd1448e96d Merge tag 'trace-v7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 292ac9b693fa0ccb541abb54c60a8507507ce364 Linux 7.4-rc6
+7a98ad94b58915de723e55fab4ef17b8ed9a2621 Merge branch 'i2c/i2c-fixes' into i2c/i2c-next
 
---===============4833202209233028476==--
+--===============8010289169221090095==--
