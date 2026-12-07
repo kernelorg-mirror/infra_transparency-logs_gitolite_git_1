@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 17:47:55 -0000
-Message-Id: <179666567592.501141.14043171646806969609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 07 Dec 2026 17:52:15 -0000
+Message-Id: <179666593536.505290.1206878274782115028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: tglx
+repo: pub/scm/linux/kernel/git/sunxi/linux
+user: wens
 changes:
-  - ref: refs/heads/irq/drivers
-    old: 645e24b8905ef7548201ab8262def82a3434d466
-    new: a62283039b5cca8dd4b3018b3d8fd032065e9506
+  - ref: refs/heads/sunxi/dt-for-7.5
+    old: 75daf142cf8aa18158eb2919c7d256e89ed1cbd0
+    new: 2a36207d0e7b2d347b502f606eb092298d296c33
     log: |
-         56127c0c62a420268f5c5ffefa86b96017b7cd94 irqdomain: Pass temporary data to initialization callbacks
-         c31fe68730e7e017f492dd2fc3fec5c8798be20c dt-bindings: interrupt-controller: Add Cortina Systems CS7542 peripheral interrupt controller
-         a62283039b5cca8dd4b3018b3d8fd032065e9506 irqchip: Add Cortina Systems CS75xx peripheral interrupt controller
+         dddf186b8e8b04e7c02789368d3f9aa3615a2425 ARM: dts: allwinner: nanopi-neo-air: Add LPO clock to WiFi pwrseq
+         2a36207d0e7b2d347b502f606eb092298d296c33 arm64: dts: allwinner: rg35xx: keep RTL8821CS powered during suspend
          
