@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 09:54:39 -0000
-Message-Id: <179663727972.7491.9842730714673058293@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 09:54:40 -0000
+Message-Id: <179663728006.7511.459259444015603772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,12 +9,13 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tip/tip
-user: peterz
+user: mingo
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 037a68742191108e996c6138051032c0182a10b4
-    new: 26ad5e531d98f084752eca22494ebcd320b9ba04
+  - ref: refs/heads/master
+    old: 03dbdc49e9990c1c01a9497583dd2f46080b21b2
+    new: 962fe0ad8ab2c1b4142858e56d1a31dd74a52a4c
     log: |
-         5dacbe2d94faa2bf32c2b577f8536873ad1ea6da uprobes: Add missing read memory barrier in prepare_uprobe()
-         26ad5e531d98f084752eca22494ebcd320b9ba04 uprobes: Skip remove_breakpoint() if UPROBE_COPY_INSN is not set
+         a047708d4343852a780efc62b8a022b82b0027de Merge tag 'v7.4-rc6' into sched/core, to resolve conflict and pick up fixes
+         a3130bcaad88780910e90a873dfbb976ebd5f29a selftests/sched: Add a test for stuck forced idle under core scheduling
+         962fe0ad8ab2c1b4142858e56d1a31dd74a52a4c Merge branch into tip/master: 'sched/core'
          
