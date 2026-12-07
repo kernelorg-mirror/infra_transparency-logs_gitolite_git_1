@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 07 Dec 2026 19:56:16 -0000
-Message-Id: <179667337675.614617.10033391184436128003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 07 Dec 2026 19:59:01 -0000
+Message-Id: <179667354111.615839.595017974969478425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/b4/b4
-user: mricon
+repo: pub/scm/linux/kernel/git/ras/ras
+user: bp
 changes:
-  - ref: refs/heads/master
-    old: 4603714c5a8380fecce9f6df0c608f642501ad83
-    new: f027522b3913d012417940071c7dc9d12ff921f9
+  - ref: refs/heads/edac-misc
+    old: 1c0f29f23d5f9d5017f95a330b4ea1b7f356c1b0
+    new: dd48cef0d3ab1ce28cde34faf34c43cfb3cc8ce4
     log: |
-         8d3d6498b0047d07306aa097c74e55532725530e review: default the upgrade picker to the newest revision
-         f027522b3913d012417940071c7dc9d12ff921f9 review: name the target revision in the upgrade picker title
+         3a444029567d7eb5b100f14588df476c7aa2c20c MAINTAINERS: Add a common entry for orphaned EDAC drivers
+         dd48cef0d3ab1ce28cde34faf34c43cfb3cc8ce4 EDAC/mc: Convert the poll period to jiffies when it is changed
          
