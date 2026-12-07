@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Mon, 07 Dec 2026 08:47:23 -0000
-Message-Id: <179663324331.4151530.17095092794194259972@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 08:47:27 -0000
+Message-Id: <179663324721.4151777.15105586013864819938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/utils/mdadm/mdadm
 user: mtkaczyk
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/master
     old: 2a52d0baa827e8b8c9249db6991a267bec018dc2
     new: 19b1e4fdc7acde4565bba82f2ea6fa8ba0ba7c24
     log: |
