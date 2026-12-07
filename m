@@ -1,19 +1,124 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Mon, 07 Dec 2026 11:56:27 -0000
-Message-Id: <179664458739.106930.14640319278225360493@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============4451728777570921233=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Mon, 07 Dec 2026 11:57:33 -0000
+Message-Id: <179664465311.107559.14901212029694667947@gitolite.kernel.org>
+
+--===============4451728777570921233==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/security/vulns
+user: sashal
 changes:
-  - ref: refs/heads/main
-    old: 62a62abea3150f4ada4bda942e5b520a3c54dad1
-    new: c43c4dac83d6f4bacb826e5bf448752bbeeb3dc5
-    log: |
-         c43c4dac83d6f4bacb826e5bf448752bbeeb3dc5 ethtool: Allow the channel count that a memory provider needs
-         
+  - ref: refs/heads/sasha-cvss-important
+    old: ae0f59fc09695374c57148135a4fc33b45b7f619
+    new: c2d19a248861c8bf408ddbc64c9e5889db87fef5
+    log: revlist-ae0f59fc0969-c2d19a248861.txt
+
+--===============4451728777570921233==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-ae0f59fc0969-c2d19a248861.txt
+
+22d2a6bbc9210f6db0548d6151045f3f73bf7d60 updates based on new stable releases
+bbb1fad40607cba2e335f12b86215593f8574609 CVE-2026-142800: Add .vulnerable file
+469dbbcdc1fcd823a8a11b12fb504acd33d67803 CVE-2026-142814: Add .vulnerable file
+31e6450ec3eb307ebce057d5d9820a96106ab5f6 CVE-2026-142815: Add .vulnerable file
+1efd20ef934baf469271be1b3d9ae2e09bea9fef CVE-2026-142817: Add .vulnerable file
+f98b3bbeec711fd2385aa2b3ba0a5db91b801f37 CVE-2026-142827: Add .vulnerable file
+8490f34e2126df5d3584e6122eaaeaff1a10ce8a CVE-2026-142829: Add .vulnerable file
+b425c8f889046928e7d79abf4f47ad3fd8a011b6 CVE-2026-142850: Add .vulnerable file
+dd620a8ab05eef7b5e0e537da139c41a154fe369 CVE-2026-142876: Add .vulnerable file
+e87781ba84c5c1c2e91decd82a909d671819295f CVE-2026-142983: Add .vulnerable file
+a481dcb4409e696d99f36608375bed42a9a854a3 CVE-2026-142987: Add .vulnerable file
+a68e881e2439212a18df722b11f9559480489c99 CVE-2026-142990: Add .vulnerable file
+1c9942added896c48997bc5639fbabd83b131f20 CVE-2026-143012: Add .vulnerable file
+e3480944c9bd3bf3578836614be2201918d84a95 CVE-2026-143043: Add .vulnerable file
+1c6539a7dd2c0ee515ba33833f69e6f1422f401c CVE-2026-143045: Add .vulnerable file
+a8d116ed2267b192351b5b865be10ac335da5fd2 CVE-2026-143093: Add .vulnerable file
+df817c71a62662e77eaa1182900413c75d600c20 CVE-2026-143204: Add .vulnerable file
+a30e4befef6936b61f5bde66ed943acd4b841459 sasha: review 7.3.8
+f7a8bad3036c5afd8567a8c42fadaedd24fa8860 updates based on new .vulnerable entries
+e1250b05ccd4de637c5171c52777744fc1ed8892 first tiny cut of 7.3.8 review from greg
+183467d7afb4d0b3a43ffc872ecfa27d862c7aab finish up 7.3.8 review from greg
+3cb31972da8c6cb83bb705e6d5d240d1bcc2ed6b reserve some more 2026 cve ids from cve.org
+23e0bcfaa5f39a610b4b91e3eedecc9ef67e4a89 assign some CVE ids on request
+160669854ad5cb2b6d5f37d2dfee014aac1ac447 assign some 7.3.8 cve ids
+7ada20294b2a4bea1b463e36a25d80798a8075cc strip the new mbox files
+f17a89a8bbd810a2f2d9e0debe63a483eb03cd4d CVE-2026-145918: Add CVSS 3.1 score (8.8 HIGH)
+455f3059865d1f6f7b6ecdd54749fe76c0800652 CVE-2026-145913: Add CVSS 3.1 score (7.5 HIGH)
+0012257a5783c31dca6042ac1a28896c1c34cbc3 CVE-2026-145907: Add CVSS 3.1 score (7.1 HIGH)
+73e5b5bb5ebc3041c89b32ea86094f1e8bd52f46 CVE-2026-145906: Add CVSS 3.1 score (7.8 HIGH)
+94ee16234a57e0a6fdbf951f8c148d55ca4c9b25 CVE-2026-145903: Add CVSS 3.1 score (7.0 HIGH)
+971847b20ea3fed07fc9574b93ebc8c860930b6e CVE-2026-145898: Add CVSS 3.1 score (7.8 HIGH)
+488799f92ebfdd4450543b7d6929937d56aa1803 CVE-2026-143777: Add CVSS 3.1 score (7.5 HIGH)
+74cd58daf7a7f68f09833f4a1e3f0933a730b5e7 CVE-2026-143786: Add CVSS 3.1 score (8.8 HIGH)
+41b66b0c73f796527546aaff5dae56e5f9aa8040 CVE-2026-143757: Add CVSS 3.1 score (7.5 HIGH)
+2cd691b1b48f58a943ac488ff8487ed97745310d CVE-2026-143755: Add CVSS 3.1 score (8.1 HIGH)
+7b31bf9b9180677bac90e97acd833a59a421753e CVE-2026-143754: Add CVSS 3.1 score (9.8 CRITICAL)
+28e0aaa9a7af42c565e84edfc11dae6182ba650c CVE-2026-143744: Add CVSS 3.1 score (7.8 HIGH)
+188bc120523b0448c6d3ef3d3aed03655eef65a8 CVE-2026-143741: Add CVSS 3.1 score (7.0 HIGH)
+94fbdf9932175aadef91df9d995878b31f89f89c CVE-2026-143726: Add CVSS 3.1 score (7.8 HIGH)
+c3148ba4c452df6db2804d55626564fbd6675a57 CVE-2026-143727: Add CVSS 3.1 score (7.8 HIGH)
+52a88e3d8e502e59ca26e508255ce7d1f0df5010 CVE-2026-143724: Add CVSS 3.1 score (7.8 HIGH)
+05c8bd3859a8883507e47cf5a4581574fe6e3df3 CVE-2026-143725: Add CVSS 3.1 score (7.8 HIGH)
+5dd56c021334261d119f947687f4536622c732c8 CVE-2026-143718: Add CVSS 3.1 score (7.0 HIGH)
+b1a1c099d8145517e958057ede8a4b709b61615c CVE-2026-143669: Add CVSS 3.1 score (7.8 HIGH)
+cfd02c91eb7d670db897c7ece044f1c036f313b1 CVE-2026-143655: Add CVSS 3.1 score (7.8 HIGH)
+00af259559f55dd5286003d9fc75bd61f3a55266 CVE-2026-143646: Add CVSS 3.1 score (7.0 HIGH)
+ab7d7d303c22a8584475ce67fad3870a499a1d7d CVE-2026-143654: Add CVSS 3.1 score (7.8 HIGH)
+591ebd977c6fe61c5be17909f26d77597d3af3c0 CVE-2026-143651: Add CVSS 3.1 score (7.8 HIGH)
+9c6643543e7cd8707020592c024dd00a3db00b6a CVE-2026-143650: Add CVSS 3.1 score (7.8 HIGH)
+f6a2242b8ccaca5b8a709643b02a84b17fea045e CVE-2026-143661: Add CVSS 3.1 score (7.8 HIGH)
+effe33f5cda5a358a84dade28734e63d495c321f CVE-2026-143636: Add CVSS 3.1 score (7.1 HIGH)
+c3043bb53e835d8503d54406c4aa910aab120ace CVE-2026-143647: Add CVSS 3.1 score (7.8 HIGH)
+5940c1f05a66723c0895d910362b70dbb6cf39f4 CVE-2026-143639: Add CVSS 3.1 score (7.0 HIGH)
+3e41b5e0b16e1f95c3494cdf4b948f8d3b39036b CVE-2026-143632: Add CVSS 3.1 score (7.8 HIGH)
+4d5b1be0a3ef220d7feb2c19ae7ea64ce5378537 CVE-2026-143645: Add CVSS 3.1 score (7.8 HIGH)
+ac70add16faf50b1985f9c38ffdb6cb368c48451 CVE-2026-143633: Add CVSS 3.1 score (7.8 HIGH)
+a36dc940812c080d5b8e83ca57bca4fff1e2b2fa CVE-2026-143624: Add CVSS 3.1 score (7.8 HIGH)
+27414afaa02ce73913810df11a0f914386be68a3 CVE-2026-143604: Add CVSS 3.1 score (7.8 HIGH)
+641cad49a0de0202bac42240a79dca3c6f1af65c CVE-2026-143598: Add CVSS 3.1 score (7.7 HIGH)
+473664fcf115580f8edc4297c18282b700d4b2a1 CVE-2026-143556: Add CVSS 3.1 score (7.8 HIGH)
+c374efe7082b74e6fc2da9d6231bae7587a766bc CVE-2026-143580: Add CVSS 3.1 score (7.0 HIGH)
+a944ca6785b8fb60a27bf46c371293306413242b CVE-2026-143578: Add CVSS 3.1 score (7.8 HIGH)
+1020483aefeedaf22c641b1cf8c0eaf7e452cb72 CVE-2026-143584: Add CVSS 3.1 score (7.0 HIGH)
+56ebfb9f271b9dbc2131184fe740479a785d0c5a CVE-2026-143575: Add CVSS 3.1 score (7.1 HIGH)
+11fb222b8a2997c730f1ddfddcbbfa3007f18618 CVE-2026-143572: Add CVSS 3.1 score (8.8 HIGH)
+1f2db4ad6ecc6a4c1489bc6a5052bff194de43b4 CVE-2026-143558: Add CVSS 3.1 score (7.8 HIGH)
+ff2d884b44e9527f3720aeb8f8e4263c189d75c2 CVE-2026-143568: Add CVSS 3.1 score (7.8 HIGH)
+d9d2531e89b9379daf799fe442bd07598d249a16 CVE-2026-143571: Add CVSS 3.1 score (7.8 HIGH)
+36a51dc492f514e01a757b3fa4fba02bc2186c1a CVE-2026-143559: Add CVSS 3.1 score (7.8 HIGH)
+b8287cff568d6de4d7e8a1ad067a032e5880cd50 CVE-2026-143557: Add CVSS 3.1 score (7.8 HIGH)
+4322aa5233e37715c4a6c8ee0ed7938cce5b5886 CVE-2026-143561: Add CVSS 3.1 score (7.8 HIGH)
+be01552bd839e635af7e817be054a50a443ff9f0 CVE-2026-143554: Add CVSS 3.1 score (7.8 HIGH)
+edd00cf385936038b8de7276bc8b8c3d6590361c CVE-2026-143551: Add CVSS 3.1 score (9.4 CRITICAL)
+ed715c7a49b02eed2fdbe4c26db56f70aa7e2b8e CVE-2026-143546: Add CVSS 3.1 score (7.3 HIGH)
+3e49bad8ed8371260b097cefe88cc1a120738e5b CVE-2026-143552: Add CVSS 3.1 score (7.5 HIGH)
+c3682bbc36b2d6727c23d53db4e80c069b60f2ad CVE-2026-143534: Add CVSS 3.1 score (7.8 HIGH)
+e3ad354c92fbe48e70f9b93bd5c74e342a603d56 CVE-2026-143540: Add CVSS 3.1 score (8.2 HIGH)
+cb37a497b60c7eb0c1e04abe23055d55b337645b CVE-2026-143517: Add CVSS 3.1 score (7.5 HIGH)
+dfe85e03e0c5e5e4c32b291d3f60923b44369b88 CVE-2026-143522: Add CVSS 3.1 score (9.8 CRITICAL)
+feac0004d0fcfaa5fafe05fc23399f694bfccc73 CVE-2026-143532: Add CVSS 3.1 score (7.8 HIGH)
+66f5b6546597891dda8c756d081ed7b0e416f18a CVE-2026-143527: Add CVSS 3.1 score (7.8 HIGH)
+86e8b4e272ae794ab02f27f12a0c46b034414441 CVE-2026-143528: Add CVSS 3.1 score (7.8 HIGH)
+aea90ed0b784d4274a12f67efe44c4da19c947e7 CVE-2026-143493: Add CVSS 3.1 score (7.1 HIGH)
+15d8c8555a2edcc60ee93ce0a9ca9a57dac346ce CVE-2026-143506: Add CVSS 3.1 score (8.8 HIGH)
+a203abf9168a34eea146f94e0cce4c1a1718c4d1 CVE-2026-143507: Add CVSS 3.1 score (7.5 HIGH)
+5c97182e16e44c93b7178e57f67654d19e8ec4e0 CVE-2026-143499: Add CVSS 3.1 score (7.8 HIGH)
+373a7c60401a17206a188f50271a327b57346ff1 CVE-2026-143471: Add CVSS 3.1 score (7.8 HIGH)
+e55ed06aab3a02c7bfa9f985d703a067c4fdaa72 CVE-2026-143510: Add CVSS 3.1 score (7.5 HIGH)
+56c02bdf9dce5cb8153daf18750917c54f59b94d CVE-2026-143466: Add CVSS 3.1 score (7.8 HIGH)
+9c2849add301168e0586aab00f65373fa48d7436 CVE-2026-143489: Add CVSS 3.1 score (7.8 HIGH)
+48ff4224dc2c62540864a291eeb2e8dc7e588b23 CVE-2026-143480: Add CVSS 3.1 score (7.8 HIGH)
+1278b03668b6b282e45703adf5736b03a1481f26 CVE-2026-143477: Add CVSS 3.1 score (7.8 HIGH)
+465000e63761a74988fbf56fd1a21a3c601c40b5 CVE-2026-143483: Add CVSS 3.1 score (7.8 HIGH)
+c2d19a248861c8bf408ddbc64c9e5889db87fef5 CVE-2026-143475: Add CVSS 3.1 score (7.8 HIGH)
+
+--===============4451728777570921233==--
