@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============7488727034494582090=="
+Content-Type: multipart/mixed; boundary="===============1294075965603143648=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 07 Dec 2026 00:53:33 -0000
-Message-Id: <179660481370.3788902.5066483988128704909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Mon, 07 Dec 2026 00:54:34 -0000
+Message-Id: <179660487486.3789450.11985594360528610258@gitolite.kernel.org>
 
---===============7488727034494582090==
+--===============1294075965603143648==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: 292ac9b693fa0ccb541abb54c60a8507507ce364
     log: revlist-55b53566aca7-292ac9b693fa.txt
 
---===============7488727034494582090==
+--===============1294075965603143648==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -41,4 +41,4 @@ f19be31878d4ad53a0ff709056a697109aec4bce tracing: Fix deadlock and UAF when rmdi
 530b1298053f061019cf07dc73e77ddd1448e96d Merge tag 'trace-v7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 292ac9b693fa0ccb541abb54c60a8507507ce364 Linux 7.4-rc6
 
---===============7488727034494582090==--
+--===============1294075965603143648==--
