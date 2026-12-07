@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Mon, 07 Dec 2026 02:02:39 -0000
-Message-Id: <179660895935.3849091.9738710415630078004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Mon, 07 Dec 2026 02:10:10 -0000
+Message-Id: <179660941067.3855921.4869014074432932936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
-user: xiang
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/dev
-    old: 99463312c86af64e61c371e57a368634465695a2
-    new: 4bb0b90767f36fbc826a786214ba018bc14d35ae
+  - ref: refs/heads/master
+    old: 311999a461eb958a9a7f76425a7db3c5def79ffb
+    new: cc87821e863b88858aac8281630fe22438e29fc0
     log: |
-         7d6e2b355e12d595601c9024f9c73757fce1708f erofs-utils: lib: fix interlaced ztailpacking pclusters
-         4bb0b90767f36fbc826a786214ba018bc14d35ae erofs-utils: lib: don't inline uncompressed tails of interlaced inodes
+         cc87821e863b88858aac8281630fe22438e29fc0 foo
          
