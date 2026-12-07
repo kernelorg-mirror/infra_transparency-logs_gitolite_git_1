@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Mon, 07 Dec 2026 10:03:05 -0000
-Message-Id: <179663778580.15617.15442549900054114452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Mon, 07 Dec 2026 10:04:45 -0000
+Message-Id: <179663788568.16434.2809181604412706910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/xiang/erofs
+user: xiang
 changes:
-  - ref: refs/heads/main
-    old: a16891a6c2f7d76bc491eacfe35e9e6408d7e4b5
-    new: 89596bb5d15420a9286220c9e6eb54a0cb0f5069
+  - ref: refs/heads/dev-test
+    old: 83e569b475d337ee14dd9dd6c940b6797473e717
+    new: c9f1f6a547f699016bbe3425ea34828b042139c7
     log: |
-         89596bb5d15420a9286220c9e6eb54a0cb0f5069 octeontx2-pf: propagate ME IRQ registration failures
+         c9f1f6a547f699016bbe3425ea34828b042139c7 erofs: validate fsoffset alignment and fix metadata reads
+         
+  - ref: refs/heads/fixes
+    old: 83e569b475d337ee14dd9dd6c940b6797473e717
+    new: c9f1f6a547f699016bbe3425ea34828b042139c7
+    log: |
+         c9f1f6a547f699016bbe3425ea34828b042139c7 erofs: validate fsoffset alignment and fix metadata reads
          
