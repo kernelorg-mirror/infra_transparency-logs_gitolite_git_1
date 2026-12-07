@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2051221457446764645=="
+Content-Type: multipart/mixed; boundary="===============6869252510864076050=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 10:38:10 -0000
-Message-Id: <179663989020.44263.13880553889093650600@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 10:38:19 -0000
+Message-Id: <179663989953.44542.9213777341269093382@gitolite.kernel.org>
 
---===============2051221457446764645==
+--===============6869252510864076050==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
-  - ref: refs/heads/sched/core
-    old: 63eb60d84ef15ea1b6fe2dd9d8ec48c56ef08fb2
-    new: fb8afe0dd7039fbb9ce328a1ddbedbcfd90840af
-    log: revlist-63eb60d84ef1-fb8afe0dd703.txt
+  - ref: refs/heads/master
+    old: 69eb93a9f1f7e3847e1494122d7b5f6fee057318
+    new: 20016094f5765d15cf8cafca14c4894554106a9b
+    log: revlist-69eb93a9f1f7-20016094f576.txt
 
---===============2051221457446764645==
+--===============6869252510864076050==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-63eb60d84ef1-fb8afe0dd703.txt
+Content-Disposition: attachment; filename=revlist-69eb93a9f1f7-20016094f576.txt
 
 9789c255d376bf34791761fda392710dc9530b83 sched/core: Refuse SCHED_FLAG_KEEP_PARAMS that would change the policy or the class
 31a37c792da540256abfda4a0a298ebbe13c57eb sched/deadline: Do not admit bandwidth for parameters that are kept
@@ -43,5 +43,6 @@ da6fc316d5e8a9fd90db6a6c016956f15dea389a sched/deadline: Reject SCHED_DEADLINE o
 c320b18d0bce6f3af31d9b9ad38cff4690c93512 sched/debug: Show the deadline bandwidth of each runqueue
 eca747bcdfcb489a4cae2a40aa36cb30e7ab086f selftests/sched: Add a test of SCHED_DEADLINE policy round trips
 fb8afe0dd7039fbb9ce328a1ddbedbcfd90840af selftests/sched: Add a test of SCHED_DEADLINE bandwidth accounting
+20016094f5765d15cf8cafca14c4894554106a9b Merge branch into tip/master: 'sched/core'
 
---===============2051221457446764645==--
+--===============6869252510864076050==--
