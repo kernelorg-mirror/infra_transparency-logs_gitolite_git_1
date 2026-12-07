@@ -1,50 +1,48 @@
-Content-Type: multipart/mixed; boundary="===============5765199620805633597=="
+Content-Type: multipart/mixed; boundary="===============0966415396856620883=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Mon, 07 Dec 2026 13:56:27 -0000
-Message-Id: <179665178744.206137.5673405320403813107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 07 Dec 2026 14:01:46 -0000
+Message-Id: <179665210622.209888.17481582917360161166@gitolite.kernel.org>
 
---===============5765199620805633597==
+--===============0966415396856620883==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/fs/xfs/xfstests-dev
-user: zlang
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: d07dca72d2455f4ba8c660ad4c008541ccccb707
-    new: 71641219a506ac62bfa231592394265ca812670e
-    log: revlist-d07dca72d245-71641219a506.txt
+  - ref: refs/heads/asoc-7.5
+    old: 402674aa42b0148f0f77af89f689ebf94e2f0e60
+    new: 6bb48248051b7448c211832c2a6059da759b102a
+    log: revlist-402674aa42b0-6bb48248051b.txt
 
---===============5765199620805633597==
+--===============0966415396856620883==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d07dca72d245-71641219a506.txt
+Content-Disposition: attachment; filename=revlist-402674aa42b0-6bb48248051b.txt
 
-f0c21237aee6b8e3984096bba9754e0814d2d894 btrfs: test that fsynced data on a RAID stripe tree survives a power failure
-f6983d7fdbedd84a8ad47d2fed23007fbc48a31b fstests: generic: add a test case to check fsverity reads
-afc1dbc731b9459221e22f8d5be457dbc691ca84 generic/805: mask unmount failures on cleanup
-9629b4c11da49d5f0b01c983c24a810b273ba08d btrfs: test fiemap does not merge compressed extents
-2c690bd2955cd1a72a996469331a4fe61984759f lib/random.c fix undefined behavior on signed integer overflow.
-2c441bfacee88cc6b714e396cf1858c45aa7573d src/vfs: skip whiteout-device fixtures on overlayfs
-b4afae2800be4e668d5a07802bfc553654dfb0c7 xfstests: Unify the build targets under LINUX_TARGET
-7e636452ed4f2eccea2791cc7f1cfb55c7d9c30e check: set seqres before calling init_rc which could write there
-88a7dde2f6165c32d4df5aa104be40fd834f6768 xfs/619: fix mistyped seqres.full variable
-e1b8c0ff172c50cddf58c80afc82e2feec663cc7 tools/get_maintainer.pl: accept and ignore --nogit-chief-penguins
-591dc4f87a1e2a211fc2c75d2fa10a11a7d40172 btrfs: test compression attribute on filesystems mounted with nodatacow
-5a210444809fcba0d9e9d97b944b427f2932c182 fstests: rename _*_fs_sysfs_attr helpers to _*_fs_sysfs_dev_attr
-36877358472ec40f401a189081a4044d502169bd fstests: consolidate _require_fs_sysfs and _require_fs_sysfs_dev_attr
-edb33f6e3d1dad82ab1e611bb317782cf3e178e8 common: move btrfs-only sysfs policy helpers out of common/sysfs
-18e17a0c7e8f6a56295c8ec25322b7c25f90e135 common/rc: add helpers for /sys/fs/$FSTYP/features/
-24be66f776ab7627dce9bb480cef23c2e5287b88 common/rc: use common helper in _require_fanotify_ioerrors for f2fs
-4c9f6e56ad64170318e98017a37cb312150bc1e7 fstests: replace btrfs specific helpers with common sysfs helpers
-d64bdb8a716eec58a17e462fd8349575b526c94a common/rc: probe pread options with a real read
-77d36b1aae2a027041fe8fbe8cae185c77b026b9 common/rc: pass -V 1 when probing pwrite and pread -U
-71641219a506ac62bfa231592394265ca812670e generic: check that RWF_DONTCACHE I/O drops its folios
+ead74c6ae651c3eff20e988c56c299578c674b94 ASoC: qcom: common: setup fe dais before be dais
+48c6e14ddc3302042489809e7a42a4455a09dced ASoC: codecs: pm4125: add compander channels to the RX channel table
+a31ce44872ab403c90dbcdd26b82a27ad79c1dbd ASoC: qcom: sm8250: support 32-bit MI2S slots
+e2eaff55cbcd68d6485214a205d2aa8e1b6594c0 ASoC: qcom: Arduino UNO Q: DisplayPort audio playback
+2687df56421bed848d1e7714ea25819e3b168231 ASoC: soc-dai: rename list to dai_list
+91a54c5efe55f68b33bf3e83148f51ed1a03d9d1 ASoC: soc-component: rename card_aux_list to aux_list
+e92b377e6d4788ab9d51b179b99829c3577769ba ASoC: soc-component: rename list to component_total_list
+ac45b0c50d564682993148b249d63078a0f7a0da ASoC: soc-component: rename card_list to component_list
+85ed11554aedcb7561e0741b86aebcf36f45b757 ASoC: soc-core: rename list to rtd_list
+a874278469f08ea9be63305d81a9f5fc3b130cf9 ASoC: soc-core: rename list to unbound_list
+fcd1dca70708cbf6ef7315557a8ef8d5aad64639 ASoC: soc-dapm: rename list to dobj_list
+436511f5087d18b56d0df34adbb897eef5338d96 ASoC: soc-dapm: rename list to widget_list
+1f8678243c0f4bed0b123a91210e29c4e61a920d ASoC: soc-dapm: rename list to path_list
+cce774a384c1f1e8006c7a549e60af2e27979586 ASoC: soc-dapm: rename list to dapm_list
+37434b21bd865b073ddb2b4a3e680597963bc465 ASoC: soc-dapm: rename dirty to dapm_dirty_list
+6b98421eea7671212d180e75af9927537c2673ff ASoC: rename DAI/Component list name
+a4c1d1dab182204901bcd8b542eb916deab0224a ASoC: samsung: smdk_wm8994: fix device node leak in probe
+6bb48248051b7448c211832c2a6059da759b102a ASoC: rt5645: stop timer and delayed works on probe error
 
---===============5765199620805633597==--
+--===============0966415396856620883==--
