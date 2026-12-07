@@ -1,20 +1,35 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/memblock
-Date: Mon, 07 Dec 2026 15:53:36 -0000
-Message-Id: <179665881651.385426.933710220369653949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/liveupdate/linux
+Date: Mon, 07 Dec 2026 15:58:47 -0000
+Message-Id: <179665912735.390157.2171543733212736327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/memblock
+repo: pub/scm/linux/kernel/git/liveupdate/linux
 user: rppt
 changes:
-  - ref: refs/heads/for-next
-    old: b1702db770c5227dbd114e845fb97e77ff888826
-    new: ac7c811188aff9c65e9ae64d876a5a7146e26fa2
+  - ref: refs/heads/kexec-next
+    old: 31baba50dacc74f121f725d422d9b58102fd7503
+    new: ece08800bacf2981e30ef1f092cd23e18b03244e
     log: |
-         c35b2c59542e6f1ada2153265d37aedf5bcec607 mm/fake-numa: fix leak of the distance table copy on errors
-         ac7c811188aff9c65e9ae64d876a5a7146e26fa2 mm/mm_init: don't shrink large system hash tables below low_limit
+         3a929e211820a92c9f0353fe0bce85cb3aae03ee Merge branch 'kexec-fixes' into kexec-next
+         ece08800bacf2981e30ef1f092cd23e18b03244e Merge branch 'kexec-7.5' into kexec-next
+         
+  - ref: refs/heads/liveupdate-7.5
+    old: 574e39725dca2f3c8d58282c8ef1508231d92bd8
+    new: 8c7fcdaa1f2b6106280afa6935956e697e2a284e
+    log: |
+         8c7fcdaa1f2b6106280afa6935956e697e2a284e MAINTAINERS: update Pasha Tatashin's email address
+         
+  - ref: refs/heads/next
+    old: 13278f869c76f01ab1a6f6c694f718d9f487bd68
+    new: 8e231ae91c44012dfe3027653f25f97d3fddd871
+    log: |
+         8c7fcdaa1f2b6106280afa6935956e697e2a284e MAINTAINERS: update Pasha Tatashin's email address
+         f639bc7371d4a4447673bff1db4d1f2160c3acd6 Merge branch 'fixes' into next
+         0d1db0b29af4aaf9a70e5f9c42f87998a04df46e Merge branch 'liveupdate-7.5' into next
+         8e231ae91c44012dfe3027653f25f97d3fddd871 Merge branch 'luo-internal-api' into next
          
