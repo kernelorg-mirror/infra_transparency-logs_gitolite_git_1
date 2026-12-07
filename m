@@ -1,24 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/spacemit/linux
-Date: Mon, 07 Dec 2026 03:38:53 -0000
-Message-Id: <179661473389.3920583.4108735842603627779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Mon, 07 Dec 2026 03:56:17 -0000
+Message-Id: <179661577758.3933716.3692274490818339650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/spacemit/linux
-user: dlan
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: willemb
 changes:
-  - ref: refs/heads/for-next
-    old: e2d2c3b689275f270b4e122d9095c057e3573cc5
-    new: 88a521f887abdac4c7a1ec447f69b9da41647bf5
+  - ref: refs/heads/main
+    old: 34039135b164894fa64590824015c6defcd9577d
+    new: a16891a6c2f7d76bc491eacfe35e9e6408d7e4b5
     log: |
-         eb101c5a19083f0feacbab9ca360215451def8c7 riscv: dts: spacemit: k1-bananapi-f3: fix EEPROM page size
-         170a7b04c00540c8fd1547e6d89f042f10336380 riscv: dts: spacemit: k1-bananapi-cm6: fix core board EEPROM page size
-         a38ede26a700ee764afd301f29b0eaaeac6a050a riscv: dts: spacemit: k1-orangepi-r2s: fix EEPROM page size
-         d7f45c5b94280513e7518069c45978759d9763d3 riscv: dts: spacemit: k1-orangepi-rv2: fix EEPROM page size
-         e3786694dbae7b13b1521c94ec6d7d9147c46863 riscv: dts: spacemit: correct regulator for BPI-F3
-         88a521f887abdac4c7a1ec447f69b9da41647bf5 riscv: dts: spacemit: sort nodes on BPI-F3
+         1c00543eebafdbf9da88c929ebe9debfef714c99 net: lapb: fix uninitialized stack frame fields in lapb_decode()
+         6c90507b3daa36bf7244ec040b6f5ca0082b97c4 net: phy: motorcomm: add led_brightness_set for YT8521
+         fc7d785078047065bf1305e16433830d0628c3c0 net: phy: motorcomm: add missing trigger link for YT8521
+         a16891a6c2f7d76bc491eacfe35e9e6408d7e4b5 cxgb4: reject zero-length write to the MPS trace debugfs files
          
