@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Mon, 07 Dec 2026 15:32:24 -0000
-Message-Id: <179665754449.363808.17095897832335210677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 07 Dec 2026 15:36:47 -0000
+Message-Id: <179665780744.367403.842092879041691849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/brgl/linux
-user: brgl
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/pwrseq/for-next
-    old: 2b8b9c3cebe0f54a7bc5962b748d2c71ed2125b2
-    new: 11324f21602dea33522c34f8f69bbe2fffe3df6a
+  - ref: refs/heads/asoc-7.4
+    old: 394e1d6c5edeb9c48c7e550202c732763c061ccd
+    new: 5310547c148b0c4e41ead05a40b86a1c4096e3ab
     log: |
-         1c045db66390d675dc595e7ec725e1e7bb116d75 power: sequencing: Allow desc=NULL in enable/disable stub functions
-         11324f21602dea33522c34f8f69bbe2fffe3df6a Merge tag 'ib-pwrseq-allow-null-desc-for-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/brgl/linux into pwrseq/for-next
+         5310547c148b0c4e41ead05a40b86a1c4096e3ab ASoC: tas2783-sdw: restore the stereo split when no SDCA function data
          
