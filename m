@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 07 Dec 2026 14:42:54 -0000
-Message-Id: <179665457415.246391.15772229021699503649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 07 Dec 2026 14:48:03 -0000
+Message-Id: <179665488362.250322.4030706153231911906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jlayton/linux
-user: jlayton
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/localio-deleg
-    old: 2c009e413a49d912654940ab46ed343cbbcca7b1
-    new: 88e796e745fb42cb38f310fed84f5660e30c8007
+  - ref: refs/heads/for-next
+    old: 2752a2b36693851deed30a1a849adb7d569b647b
+    new: 276d8a5a3bc0e41de725e64ed42324ded712cfe3
     log: |
-         5c9abd627fa11890fd4e9f0a6650d9a0dd6e21f1 LOCALIO: don't recall a localio client's own delegations
-         a5efead8c06ccf37357d52a4438ce0787566c5ba NFSD: don't recall a LOCALIO client's own delegations
-         775157e88104b18bb77bc3d8b6c32da7ef1f2c20 NFS: tell nfsd which client a LOCALIO open is for
-         88e796e745fb42cb38f310fed84f5660e30c8007 pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+         402674aa42b0148f0f77af89f689ebf94e2f0e60 ASoC: ti: omap-abe-twl6040: fix device node leak in probe
+         01f34fb360b7577f534304e074f6aba159c04595 Merge asoc-linus into asoc-next
+         276d8a5a3bc0e41de725e64ed42324ded712cfe3 Merge asoc/for-7.5 into asoc-next
          
