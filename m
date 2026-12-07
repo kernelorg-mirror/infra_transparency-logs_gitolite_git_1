@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 07 Dec 2026 18:12:05 -0000
-Message-Id: <179666712589.524791.12468772286868281245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 07 Dec 2026 18:12:29 -0000
+Message-Id: <179666714978.525041.5066726052099015488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
+repo: pub/scm/linux/kernel/git/broonie/sound
 user: broonie
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 0763c6b05e425f42f4d6b4ec607765fd08e190f3
-    new: 2100b73d4635a9ca25eb32234acfb7cb9a8127af
+  - ref: refs/heads/for-7.4
+    old: 5310547c148b0c4e41ead05a40b86a1c4096e3ab
+    new: 846c8076334f9b3da56a0c2e1e5e48f69a5976b6
     log: |
-         2100b73d4635a9ca25eb32234acfb7cb9a8127af ASoC: max9867: Clear stale rate constraints when changing sysclk
+         846c8076334f9b3da56a0c2e1e5e48f69a5976b6 ASoC: amd: yc: Add DMI entry for Acer Extensa 215-23
          
