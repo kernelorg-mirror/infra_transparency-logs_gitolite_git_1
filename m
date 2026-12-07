@@ -1,44 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============1648368383847544069=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 07 Dec 2026 18:35:41 -0000
-Message-Id: <179666854199.546737.16164301904679423647@gitolite.kernel.org>
-
---===============1648368383847544069==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
+Date: Mon, 07 Dec 2026 18:43:38 -0000
+Message-Id: <179666901817.552153.12423874305536638672@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/clk/linux
-user: masneyb
+repo: pub/scm/linux/kernel/git/pci/pci
+user: helgaas
 changes:
-  - ref: refs/heads/clk-next
-    old: 4d503208b2cd98e0e857f6d5450a80b53183dcf0
-    new: 40897d74a987638b4cd801ce6cfe16de0e1acea3
-    log: revlist-4d503208b2cd-40897d74a987.txt
-
---===============1648368383847544069==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4d503208b2cd-40897d74a987.txt
-
-978632bef98818346c802bc75109b40a183c5c24 clk: mxl: Look up the CGU regmap by device node
-3789773e05caa90b5e87ae66b710ae7f3e31958e clk: tegra: tegra124: Stop clock init when the preamble fails
-030c937f04ae1716aa148b6ee9be735e6b7c317d clk: anlogic: Assign .num before accessing .hws
-0afa6e042a3d1decd5dca4b0b849d492a784cc64 clk: lmk04832: Assign .num before accessing .hws
-596dbd3b9affdad79ee480fcdbf1d49482a63b8b clk: mmp: audio: Assign .num before accessing .hws
-03055ff0c726bca96de14a73dab7a0624acea97a clk: sifive: prci: Assign .num before accessing .hws
-5dd7c951e1a2c8c664820db340e68be4d4ab8933 clk: visconti: Assign .num before accessing .hws
-a771252e184c6a93de377364b9bc35d6fc2fff05 clk: clocking-wizard: Assign .num before accessing .hws
-5a066b745ef5dac84a55f812433489cda502b254 clk: clps711x: Assign .num before accessing .hws
-2d0f3d949796a93060490eb1fc6f9c6484730ad7 clk: starfive: jh7100: Assign .num_reg before accessing .reg
-04141c525fcece92e9e6c7271151c20cd901092e clk: bm1880: Size .hws by the highest clock id
-da3420a12bbb2949a25b5df64ab1a06ee74f3f40 clk: bm1880: Assign .num before accessing .hws
-c61eff6c2f1e8717cc63013c65c63ab7503a97ee clk: zynqmp: Assign .num before accessing .hws
-40897d74a987638b4cd801ce6cfe16de0e1acea3 Merge branches 'clk-pile' and 'clk-tegra' into clk-next
-
---===============1648368383847544069==--
+  - ref: refs/heads/resource
+    old: f3e72ae65605707d433fa96e87afc3594eafe7a1
+    new: 83eed29457a199449613bbab92f42d2647c0ca4d
+    log: |
+         19e20cd4b5ea3c508b01d50572a0620ac6bc121d resource: Mark free space assigned
+         018fdfda3325e73bbd17c2b7abb2997394f92ba0 parisc/PCI: Clean up resource debug print & use dynamic debug
+         f1eca78fc25e34a08788281c564f9ef92f47621b PCI: Don't size or assign disabled BARs
+         ae358ba1c11fc161a5df3d7dd644c042bde8d372 PCI: Use __ffs64() for resource_size_t typed align
+         9f1374f21b5af4a9819924b804ad72724c6da1e1 PCI: Prevent zero align from reaching __ffs64()
+         4732e797fd32079a0587877f39b639a14890310f linux/log2.h: Add 64-bit roundup/down_pow_of_two_u64() variants
+         842ebc6e1ae10ec84287d0f4ae79fd325e3a6a1f PCI: Derive aligns[] array size in a define
+         83eed29457a199449613bbab92f42d2647c0ca4d PCI: Honor alignment overrides
+         
