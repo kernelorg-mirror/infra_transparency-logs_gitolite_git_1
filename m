@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6537737246337257988=="
+Content-Type: multipart/mixed; boundary="===============1328047594526592826=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 07 Dec 2026 14:32:45 -0000
-Message-Id: <179665396569.237625.12434551619413848466@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 14:34:30 -0000
+Message-Id: <179665407023.238611.4809599851967070525@gitolite.kernel.org>
 
---===============6537737246337257988==
+--===============1328047594526592826==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,40 +17,40 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: be2971e5ab510393f1147da9c8e1cb23f1a8052d
-    new: f738db32c1e55a9e5f26be984f1565c3ba8dba40
+    old: f738db32c1e55a9e5f26be984f1565c3ba8dba40
+    new: 70ff6e3027cafdc2f6a33b10122dc14f71007b07
     log: |
-         f738db32c1e55a9e5f26be984f1565c3ba8dba40 6.12-stable patches
+         70ff6e3027cafdc2f6a33b10122dc14f71007b07 6.18-stable patches
          
 
---===============6537737246337257988==
+--===============1328047594526592826==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796653963 +0900
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796654068 +0900
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796653963-f189229a443456b55e79e788971cb6f2a1302e9b
+nonce 1796654067-561d3499547acbebd9cd520930bf2d14144dcc7c
 
-be2971e5ab510393f1147da9c8e1cb23f1a8052d f738db32c1e55a9e5f26be984f1565c3ba8dba40 refs/heads/master
+f738db32c1e55a9e5f26be984f1565c3ba8dba40 70ff6e3027cafdc2f6a33b10122dc14f71007b07 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsWw4sbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ifwQAKIROrHMHd+GTGN/Ues7
-ou3/FfUwo/6IpCr3N8qoaqW0eMJ3Gib2i3BPpm2ZyTFuyBUEFALMdrrpyEiVhkY3
-Et6z6ezaZNK1y2E8OQZHMyvhnfCQC6A3I/6csULyMW6VxXBwXos0k71D8QNWqGi9
-DP6F6BhzrhrnLi+l45XpPkClxdEef0aA9xIofobK4qMMKezr1kVa0xBFyBNDngWD
-797VCJp1F8JKHLemMqHB2ejbaH5tcNZAzEkWo/KmJ0buOu+DHu8MFYcXu8/RESUg
-H5DLM2iMzSDZVfAxZKV98Lo9FdouQGX5n7p/K2ToD1o6njjuPJQVv5a7pdDBCRpf
-BpFnZJfOijxF1Uu94qTcuZDqmvGG6Q1gYMax4gAP9zj6PcR/96JocBYrlY3Kwdw8
-p86SPn1QkMIDrOMtX3y0YtMjhcQQHgD58fQiAAmpfSQ+90J8IC28dXtaynU6EhYB
-NepB4gVCZMj4M8d8n8Ks7zC2uuYI4SUUhBQ9EmSFNsjId5FmD3iFDauFRcp/lYaf
-PMIhuK5pU2xOkL9CORNLgMwksP2I8012o2OZBgCrTajwUemgV9XxIWt3VDvEeN7D
-J3lImcpd2EqBZWvavBaU1hvY1gUquepEc9OX7ZoCi7vXs+awNinFU247b0B20Ffu
-Gwn7LoERw9zMtdfPcTLqvHm4
-=DAVi
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsWw/QbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+xN4QALEeQKHHLu110EILJ9db
+0PLVMcjNvh/nfcO6FXIX18gWNO48uX188KgeOmm8FE79XF+d1g+kqexyRsPlJL2u
+px4YvyyRE7bCObm6C61XkUfrZVft6MUfbGDmtbCn4p73PoGSrLOzJcBLCweOB08G
+pI6X/J5ALboNMe5XAzvBbGSsQMGofsLP65WVe1WZqqmgfSK3WV9X6pdiQ3z5L4Ik
+ekCIpfp2TQeewdmb4R4LBffz0T0dpG7U//5iAelAEjQ4iSmVkX7kwwHQVbS1Cltp
+0u+E4+9crmvSexoxq6fB4mIbNHAova5+2UdsJWtaISah85ax5nYUR4gvaXfjisUN
+vvkbrtr9XMlrufJ1n407ygAxNazSw6isl6A4/lIIkrtiGnty1t1sNnISxsauJ+dm
+JtkgOgoGlpXimXbRebtEHqFmR2rwhndY3tvaxlP88DAXRjtw1ple100UGYI9XoZ8
+ct2J9eHr2NBlWIK/tCXtWi7U5iT0aBHXm9KSK0nrFDamKj20xtFLbgq+TMffIDSq
+tbXhiz1gkfASnCWy82vtOkpApsqlheLy3uvhExuJVsUynyY2U1E+bqkfacATown5
+xjp4jAifQMJD+5XiSLryB3VFBI8q/NOYTcv4l66OWqUJnknVezpEJcYusxKdLACI
+ldgxGV+weTH0o1DH4qKIbHlQ
+=dVjI
 -----END PGP SIGNATURE-----
 
---===============6537737246337257988==--
+--===============1328047594526592826==--
