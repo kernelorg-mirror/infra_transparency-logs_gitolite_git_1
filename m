@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8796751656483843874=="
+Content-Type: multipart/mixed; boundary="===============2049434825510804029=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 09:51:52 -0000
-Message-Id: <179663711291.5667.10425001547832611859@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 09:52:11 -0000
+Message-Id: <179663713131.6021.17412457306753641093@gitolite.kernel.org>
 
---===============8796751656483843874==
+--===============2049434825510804029==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,18 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
-  - ref: refs/heads/master
-    old: 8d23f5456ec78aa3d5003285501c5ff266a0911a
-    new: c46a6a94a9c6c209b1afe649fee7e379800329a5
-    log: revlist-8d23f5456ec7-c46a6a94a9c6.txt
+  - ref: refs/heads/timers/merge
+    old: f73ba17fefc23f848ce829bd5f1684207bb935b2
+    new: 7ac6040e896932384675ab58eec1c0433701488b
+    log: revlist-f73ba17fefc2-7ac6040e8969.txt
 
---===============8796751656483843874==
+--===============2049434825510804029==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8d23f5456ec7-c46a6a94a9c6.txt
+Content-Disposition: attachment; filename=revlist-f73ba17fefc2-7ac6040e8969.txt
 
+08ae43ac43019abf1161e75db98075ee1f20f052 time/sched_clock: Call enable_sched_clock_irqtime() with IRQs enabled
 725d3ec94c3441c8c1a2adb55089d5d6da42404b timekeeping: Allow tick_length changes to apply mid-tick
 bc8d9ba0b0d2daab186c9b1c33cc895934d7ec44 ntp: Recalculate skew_delta when the phase offset changes
 f73bc4b6084d01dec35f51f81f9d3763d774fea8 timekeeping: Bound idle sleep while a phase slew is in flight
@@ -49,9 +50,6 @@ fc9bb1facaa463c378537ce07feb6932ba08f6c2 alarmtimer: Hold wakeup source on resum
 777ebc89fd29f4469769ad17ccee3e8c9da5250d timekeeping: Introduce and use timekeeper_is_clock_valid()
 75f6e7f596308bfacc3ccbac89c6e9c06756d8a9 timekeeping: Drop the clockid_is_aux_clock() check in aux_get_res()
 180049f0866c8ccafbbfef17176c955bb2de7142 timekeeping: Drop the aux_tkd checks in aux_clock_set() and aux_clock_adj()
-e4e26d3aaf03b361447cefa1cf4ef0bb08fffdf8 x86/cpu: Mark CPUs with BTB context tagging as not affected by VMSCAPE
 7ac6040e896932384675ab58eec1c0433701488b Merge branch 'timers/core' into timers/merge, to resolve conflicts
-ba6748367e59cf75c3b321ef7bf0a8cb5fcffca0 Merge branch into tip/master: 'timers/merge'
-c46a6a94a9c6c209b1afe649fee7e379800329a5 Merge branch into tip/master: 'x86/bugs'
 
---===============8796751656483843874==--
+--===============2049434825510804029==--
