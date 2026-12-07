@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 07 Dec 2026 09:58:11 -0000
-Message-Id: <179663749102.11087.12503843960570808594@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 10:01:05 -0000
+Message-Id: <179663766563.14330.12530381840594758680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,12 +9,13 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tip/tip
-user: peterz
+user: tglx
 changes:
-  - ref: refs/heads/locking/urgent
-    old: 8c85b034ff02a8fa6ec0111c68a049e992ca29ef
-    new: ba420d5fc5d3d43d62272b3075fee3ac5d89193f
+  - ref: refs/heads/irq/msi
+    old: 3f16c006f1f6aac0d99a85b387f0685fd1bb3a4d
+    new: 12545321e2eff415ce901a7786441d450673b528
     log: |
-         77baf13e36316535beeb299ab7706ef2dd479eaa locking/rwlock: Pass rwlock to __acquire*() and __release*()
-         ba420d5fc5d3d43d62272b3075fee3ac5d89193f locking/rwlock: Report lock acquisition in non-debug do_raw_*_trylock()
+         ed1f25c00cf94252e7d9770fd2aec410a1c038d8 genirq: Add disable_irq_noflush()
+         20a0fab68f64c13b1f9458c5645644d6a20547de PCI/MSI: Add pci_msix_write_vector_ctrl_and_flush()
+         12545321e2eff415ce901a7786441d450673b528 PCI/MSI: Implement irq_mask_noflush() for MSI-X
          
