@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/liveupdate/linux
-Date: Mon, 07 Dec 2026 15:58:47 -0000
-Message-Id: <179665912735.390157.2171543733212736327@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 16:03:30 -0000
+Message-Id: <179665941045.394128.3468166655972481300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,24 +12,24 @@ repo: pub/scm/linux/kernel/git/liveupdate/linux
 user: rppt
 changes:
   - ref: refs/heads/kexec-next
-    old: 31baba50dacc74f121f725d422d9b58102fd7503
-    new: ece08800bacf2981e30ef1f092cd23e18b03244e
+    old: ece08800bacf2981e30ef1f092cd23e18b03244e
+    new: a43e5883ee7491245432de4de0a95a5a708110bf
     log: |
-         3a929e211820a92c9f0353fe0bce85cb3aae03ee Merge branch 'kexec-fixes' into kexec-next
-         ece08800bacf2981e30ef1f092cd23e18b03244e Merge branch 'kexec-7.5' into kexec-next
+         3a49fef4010e92488fa4a06e85939eecbff860e9 Merge branch 'kexec-fixes' into kexec-next
+         a43e5883ee7491245432de4de0a95a5a708110bf Merge branch 'kexec-7.5' into kexec-next
          
   - ref: refs/heads/liveupdate-7.5
-    old: 574e39725dca2f3c8d58282c8ef1508231d92bd8
-    new: 8c7fcdaa1f2b6106280afa6935956e697e2a284e
+    old: 8c7fcdaa1f2b6106280afa6935956e697e2a284e
+    new: a478b8f3ad4a31ae8b4e1d97f13768cf82e3e56e
     log: |
-         8c7fcdaa1f2b6106280afa6935956e697e2a284e MAINTAINERS: update Pasha Tatashin's email address
+         a478b8f3ad4a31ae8b4e1d97f13768cf82e3e56e selftests/liveupdate: include <termios.h> for TCGETS
          
   - ref: refs/heads/next
-    old: 13278f869c76f01ab1a6f6c694f718d9f487bd68
-    new: 8e231ae91c44012dfe3027653f25f97d3fddd871
+    old: 8e231ae91c44012dfe3027653f25f97d3fddd871
+    new: f527cc23a314f16773b2d1f75cd57ef08d1f2f24
     log: |
-         8c7fcdaa1f2b6106280afa6935956e697e2a284e MAINTAINERS: update Pasha Tatashin's email address
-         f639bc7371d4a4447673bff1db4d1f2160c3acd6 Merge branch 'fixes' into next
-         0d1db0b29af4aaf9a70e5f9c42f87998a04df46e Merge branch 'liveupdate-7.5' into next
-         8e231ae91c44012dfe3027653f25f97d3fddd871 Merge branch 'luo-internal-api' into next
+         a478b8f3ad4a31ae8b4e1d97f13768cf82e3e56e selftests/liveupdate: include <termios.h> for TCGETS
+         7c6048c9e98c9463d997661c605394e82b7e3f3c Merge branch 'fixes' into next
+         9bb2d10f2a2ed7cbe8705a49df4c820516f1410f Merge branch 'liveupdate-7.5' into next
+         f527cc23a314f16773b2d1f75cd57ef08d1f2f24 Merge branch 'luo-internal-api' into next
          
