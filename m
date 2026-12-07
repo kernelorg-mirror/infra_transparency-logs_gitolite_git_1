@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Mon, 07 Dec 2026 21:40:43 -0000
-Message-Id: <179667964345.703398.14768910253787417587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Mon, 07 Dec 2026 21:53:50 -0000
+Message-Id: <179668043039.712289.17004888625530076285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
-user: zohar
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/next-integrity
-    old: c6b51849a2c5d89edd7a47f77c14ec29af97b873
-    new: e4f466f62341fccdeead518c1b95d776090a4eea
+  - ref: refs/heads/master
+    old: b2e5f67400e1e3213ba448e17ff794f2585e9d8d
+    new: b0a3018017afc1cdadbed45fa35e261da00fbe48
     log: |
-         e4f466f62341fccdeead518c1b95d776090a4eea ima: Fix out-of-bounds read in ima_read_policy()
+         a273838a6390d26fdad5e5cfb8b030f1ef1a7696 foo
+         b0a3018017afc1cdadbed45fa35e261da00fbe48 foo
          
