@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Mon, 07 Dec 2026 12:19:29 -0000
-Message-Id: <179664596947.124678.12186960468382738229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
+Date: Mon, 07 Dec 2026 12:26:44 -0000
+Message-Id: <179664640468.131149.16203556322025303739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hyperv/linux
-user: hamza
+repo: pub/scm/linux/kernel/git/libata/linux
+user: cassel
 changes:
-  - ref: refs/heads/hyperv-fixes
-    old: b6d5e944b4eeeba6149af7fd696e8164e6f8a76f
-    new: 897c1d85422e9c96f3d8ac8ebe11426101911eb5
+  - ref: refs/heads/for-7.4-fixes
+    old: eca06bf5923526338291ef62501b359596d2ac9d
+    new: 948b5510768d82e9578ffcc7ecd1817c42c665a4
     log: |
-         25a219e06073b9effb46d15f8efd52d37843ac25 Drivers: hv: vmbus: prevent duplicate dynamic IDs
-         3b82a2c423180456a2b0c18510d00a63caebdc75 Drivers: hv: vmbus: copy dynamic IDs before dropping the lock
-         897c1d85422e9c96f3d8ac8ebe11426101911eb5 tools: hv: Zero unused bytes in KVP pool records
+         948b5510768d82e9578ffcc7ecd1817c42c665a4 ata: libata-core: Quirk INTEL SSDSC2KB480G8 max_sectors
          
