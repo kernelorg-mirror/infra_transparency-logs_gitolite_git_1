@@ -1,20 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-Date: Mon, 07 Dec 2026 15:11:21 -0000
-Message-Id: <179665628149.293336.11427128062180602976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Mon, 07 Dec 2026 15:12:10 -0000
+Message-Id: <179665633074.296470.299789798834642622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-user: jarkko
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/main
-    old: b375c82dcdcf8ccac63ed9cae824258a383aace3
-    new: 2b138017631547cab859a5f909d7376eaae0ac2a
-    log: |
-         1c68fd445c5b786794a3e61c5da3612efef1fb8d br2-external: Update tpmdd_tpm2_asymmetric.sh
-         2b138017631547cab859a5f909d7376eaae0ac2a packages/tpm2sh: Upgrade to v1.2.6
-         
+  - ref: refs/heads/pending
+    old: 18bcc11d6ab82b62d75f3fdbf5fbc12045385429
+    new: 05af56783f54a52fc4dbfa43a8a0beff844a821a
