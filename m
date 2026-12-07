@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Mon, 07 Dec 2026 11:49:21 -0000
-Message-Id: <179664416163.100442.17007537575694988042@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 11:56:27 -0000
+Message-Id: <179664458739.106930.14640319278225360493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: pabeni
 changes:
   - ref: refs/heads/main
-    old: daf7d8b87efeff8241bcfb6115fdaae6bb6765e9
-    new: 62a62abea3150f4ada4bda942e5b520a3c54dad1
+    old: 62a62abea3150f4ada4bda942e5b520a3c54dad1
+    new: c43c4dac83d6f4bacb826e5bf448752bbeeb3dc5
     log: |
-         62a62abea3150f4ada4bda942e5b520a3c54dad1 net: ethernet: mtk_eth_soc: reset dma_addr for every RX
+         c43c4dac83d6f4bacb826e5bf448752bbeeb3dc5 ethtool: Allow the channel count that a memory provider needs
          
