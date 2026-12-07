@@ -1,24 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/blktrace
-Date: Mon, 07 Dec 2026 17:40:20 -0000
-Message-Id: <179666522068.495768.6915705661029138101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 07 Dec 2026 17:41:38 -0000
+Message-Id: <179666529806.496440.3914294186383072190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/blktrace
-user: axboe
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: b3015a35bd6332dfead81aa29fed5b8a6567036f
-    new: e11406e56810923666333902b90dbe0eb6f8352f
+  - ref: refs/heads/asoc-7.4
+    old: 846c8076334f9b3da56a0c2e1e5e48f69a5976b6
+    new: d1f454ac37bec1b355b020c49df028651b908f04
     log: |
-         dadf04683db7d85a0e70cebc565224b61b899138 blktrace: sync blktrace_api.h with kernel
-         907015fc71a13c14f5c71558dabea83ebe064d43 blktrace: add RWBS for WRITE ZEROES
-         8c4ce1834302f60b99fe23f35bc485a2fa1586fc blktrace: add ioprio to blktrace
-         92193b00970a249cf6ce68a2df3722774aee9e6f blktrace: mask __BLK_TA_IOPRIO when decoding actions
-         aa6acc6a1babcd173f80180b2b7d0d5b272ba258 blktrace: add --ioprio option
-         e11406e56810923666333902b90dbe0eb6f8352f blkparse: print I/O priorities
+         8f1bba281f24198caac5a399ac1525aa43b884ae ASoC: amd: Add ACP ACPI flag override for MECHREVO WUJIE
+         139d63d72ddaaa066d0e811080aeda26daf597e6 ASoC: amd: Add ES9356 SoundWire support for ACP70
+         afbec6a234f06c4a6aba3858a6ae513fe842bce2 ASoC: es9356: Fix jack detection on MECHREVO WUJIE
+         d1f454ac37bec1b355b020c49df028651b908f04 ASoC: Add audio support for MECHREVO WUJIE 14SAG
          
