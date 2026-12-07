@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2064808625064005529=="
+Content-Type: multipart/mixed; boundary="===============9074689293629350206=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 07 Dec 2026 15:01:17 -0000
-Message-Id: <179665567716.262570.4527638753734838375@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 15:01:18 -0000
+Message-Id: <179665567870.262665.7233795212867660899@gitolite.kernel.org>
 
---===============2064808625064005529==
+--===============9074689293629350206==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 6855c02e7d65a8539dc3f8a24946c1ff9bd81361
-    new: 7591a647c7f31081a71c7092c2529b0dd36cd016
-    log: revlist-6855c02e7d65-7591a647c7f3.txt
+  - ref: refs/heads/mm-unstable
+    old: 22fab53b81ff476fc0735a12c076b4a13c0da7fb
+    new: edb1ba61d5cb8543fbb3f23d745a5a87c0530ba3
+    log: revlist-22fab53b81ff-edb1ba61d5cb.txt
 
---===============2064808625064005529==
+--===============9074689293629350206==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6855c02e7d65-7591a647c7f3.txt
+Content-Disposition: attachment; filename=revlist-22fab53b81ff-edb1ba61d5cb.txt
 
 95a5298802afc2639edbce058a265762675f0749 mm/damon/sysfs: skip registration if DAMON core init fails
 f15c0ccd75bfc891e3d9543da748a402874bd9ca MAINTAINERS: add Harry as reviewer for the page allocator
@@ -604,29 +604,5 @@ fdc0ba14da2faf444301005f8fea5740380282c3 mm/mglru: reschedule between memcg recl
 cd879df1e49053686a178533f79f49ce9c4ea28e mm/mglru: fix the outdated can_swap field of the aging command
 529140cf553448087fab940ac7ee6dcc9a7b92ce mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit
 edb1ba61d5cb8543fbb3f23d745a5a87c0530ba3 percpu: skip sidelined slot in pcpu_balance_populated()
-3c585f6a7c9ae28fd004b4e424a78db1a01ed692 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
-fe184ba6bfe1d338c267c9ffc9417a9eee7c59aa mm/damon/core: apply damos core filter in __damos_valid_target()
-fc1830c262c41b6edb3cf9a2a3bfdd252abca594 mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
-b64b6e9e23b4a66dd59166fdb0978e55080fb4ad mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
-01e8accd440767f9504905535278303e5cce8641 memcg: add NMI stat deltas before marking the css updated
-5b54d5851f8fc629dc872d17f40cee4859ef039c memcg: make memcg_uncharge_kmem() NMI safe
-0458c5dab8a84321d9673fece43aaad5b0386b5c mm: memcg: fix zero throttle delay on 32-bit kernels
-cd5a558a5762bf949a2251556ae1c65a1ec424c5 mm: memcg: fix memory.high throttle lost to u64 overflow
-2e7f3781a5eb47da39f6683f66b99bf804e301a2 mm: list_lru: index per-memcg lists by memory CSS ID
-e865dccdbcb1ddbd967e1699255756bbe642e083 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
-f5927299b626ed46a86d2ecd525c8d5c282db54f mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
-8fd1c03ed5049cd239f24ea43e4b323254f94c3d mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
-05a42bb3e4d7695d5f883c6f75fca4d5d405051e selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-cf6e50e4e4a0082207e3f723a548e2b9afb3d439 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-7576f65d736a380e2b0afb86a95876ec51e8d67f selftests/mm: restore hidden hugetlb reservation scenarios
-644d72f02419258b4c6536b1d946a810b7f9a460 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-7d22ed37c147ae092ed83f3a474ec2f692f49733 mm/memory-failure: fix races when handling free HugeTLB folios
-b5f1a6b5b6c7e4be9002a4bae5a1a69b1d8269ce mm/memory-failure: don't leave a filtered HugeTLB page poisoned
-2ba64733be33c482aa4cb59a131ae74e767be037 mm: list_lru: fix XArray node leak at destroy
-94a80710182d4be7175550a73888611bf25210f1 mm: list_lru: charge per-memcg lists and XArray nodes
-42ab8ac62bdbacdb75c851afbd6a5b252c4ca4b1 selftests/mincore: test swapped-out large tmpfs folios
-420c95ab5b2df595e2fec186a0d7fd028a4a85ce selftests/mm: test MADV_WILLNEED on a swapped-out large tmpfs folio
-91e86071c21cf5f152843bfeec65efe0edf125f2 mm/mincore: check each page's own swap slot in a large shmem entry
-7591a647c7f31081a71c7092c2529b0dd36cd016 mm/madvise: make MADV_WILLNEED read all of a large shmem swap entry
 
---===============2064808625064005529==--
+--===============9074689293629350206==--
