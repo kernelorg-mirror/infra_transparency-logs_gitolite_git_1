@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lindholm/alpha
-Date: Mon, 07 Dec 2026 06:45:39 -0000
-Message-Id: <179662593913.4065875.3503858417259307081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Mon, 07 Dec 2026 07:08:11 -0000
+Message-Id: <179662729175.4080557.2136349169737593659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/lindholm/alpha
-user: lindholm
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: linkinjeon
 changes:
-  - ref: refs/heads/for-next
-    old: 995ba4c89dd73910a175208c98e201d5c55c3589
-    new: 645efa59aedabfdf8304e805c09b96dd1b5da9bf
+  - ref: refs/heads/dev
+    old: 833f6b288993f9b8f8df7f45dbb001f2e12166ee
+    new: b043a23f33abaa85a8fcc0e758cad6e5fb9c3873
     log: |
-         e2029ab3a8e88fe27588bd8e2564c24c45009349 alpha: cleanup dead ALPHA_LARGE_VMALLOC
-         645efa59aedabfdf8304e805c09b96dd1b5da9bf alpha: cleanup obsolete stack debugging code from lib/
+         b043a23f33abaa85a8fcc0e758cad6e5fb9c3873 exfat: do not change the volume label of a read-only mount
          
