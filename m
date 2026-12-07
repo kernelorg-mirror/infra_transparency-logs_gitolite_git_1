@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5563567234239043550=="
+Content-Type: multipart/mixed; boundary="===============1374064155635859673=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 07 Dec 2026 05:02:09 -0000
-Message-Id: <179661972986.3985372.7788343995755696993@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 05:02:14 -0000
+Message-Id: <179661973405.3985590.13141277013789205388@gitolite.kernel.org>
 
---===============5563567234239043550==
+--===============1374064155635859673==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,61 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary
-    old: 714265ddd48a1a6c8e7ebe4d4af670578e2e147a
-    new: 08db49ac3a36f9d92932f96ef1caf0f1fc404b94
-    log: revlist-714265ddd48a-08db49ac3a36.txt
+  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part2
+    old: d060d42d71f24c2b14b0dc6a9c811deda6fcf53d
+    new: f91712b5ca08883bad134d7d160a4700e41034ba
+    log: revlist-d060d42d71f2-f91712b5ca08.txt
 
---===============5563567234239043550==
+--===============1374064155635859673==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-714265ddd48a-08db49ac3a36.txt
+Content-Disposition: attachment; filename=revlist-d060d42d71f2-f91712b5ca08.txt
 
-af40098b3d0ef372cbb4c0b8ca0690548b68b8a1 kernel-7.3.7-21
-3200143593c61a813a8f838d0f346e705eb56278 Merge branch 'kernel-7.3/block-DIO-alignment-fixes' into kernel-7.3/main
-5fa8e5a65ebc75098146a3deb2d31848fb3310a7 Merge branch 'kernel-7.3/baseline-reverts' into kernel-7.3/main
-215710c80300b26108a564e6da934ac50ffa0efc Merge branch 'kernel-7.3/nfs-for-7.4-1' into kernel-7.3/main
-3bf2aeefc9d0ccd8bdc91204d9d9f5a3b1caf7ea Merge branch 'kernel-7.3/nfs-for-7.4-2' into kernel-7.3/main
-d29131ba36f29cc72ff2e5282d88df1ddfe2cedb Merge branch 'kernel-7.3/trond-nfs-next' into kernel-7.3/main
-534de813e41107e7db4ef98cba6c9361550af7f3 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/main
-021e4fcb97611bfc3ab303607510d56e069ddfcc Merge branch 'kernel-7.3/nfsd-7.4' into kernel-7.3/main
-dad41ddcf62e2eeea2873e69d37fc878a243c3c7 Merge branch 'kernel-7.3/vfs-7.4-rc1.idmap-and-misc' into kernel-7.3/main
-0b82e8eda81fb13c0ad86e699bf14e2b3210c994 Merge branch 'kernel-7.3/net-7.4-rc1.misc' into kernel-7.3/main
-bb093071ebc06d1bdf62383b7cd28c617698ce5f Merge branch 'kernel-7.3/nfsd-7.4-1' into kernel-7.3/main
-33575342595577844568a1e70785d61f673f1e96 Merge branch 'kernel-7.3/nfsd-7.4-2' into kernel-7.3/main
-c7f23c5996c9103e9d489a8e5590d3c1961c8725 Merge branch 'kernel-7.3/nfsd-next' into kernel-7.3/main
-c99d5765bc78cc55bfcb877467db01824ee67e4b Merge branch 'kernel-7.3/trond-nfs-next-svc' into kernel-7.3/main
-ca7816a610c379de82392ff4b5217f2f107f9317 Merge branch 'kernel-7.3/fixes-from-stable-baseline' into kernel-7.3/main
-e2d0dd90124f1062632d8ea9281166c232ac0c2d Merge branch 'kernel-7.3/nfsd-testing' into kernel-7.3/main
-33684de2ef1e51c349584b40bb2fa3ecafb40514 Merge branch 'kernel-7.3/nfsd-testing-canary' into kernel-7.3/main
-0d07c41025b4f7fce3ec677e6360c2d195284249 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache' into kernel-7.3/main
-4f808b34cd15365b47edc65452e622da6340f8c7 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/main
-abb09b61d542dedcc693a48073e8995709ccc01e Merge branch 'kernel-7.3/nfs-testing-canary' into kernel-7.3/main
-8b4fdfbcf91af0b7756503a7c5490f679bc854f7 Merge branch 'kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO' into kernel-7.3/main
-11631d658642907ccdf42d8d073bb19173dc0d1a Merge branch 'kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention' into kernel-7.3/main
-5689ddcfcefb2e48ac59c567bda9b9a322033b84 Merge branch 'kernel-7.3/nfs-testing-canary-rdma' into kernel-7.3/main
-716486ad0d88b3552dd3e0fe364536cefc34cbcb Merge branch 'kernel-7.3/nfs-testing-canary-nfs4_acl-passthru' into kernel-7.3/main
-dd156b5338c39cc94fa7f7ff21cd283c59ced7f1 Merge branch 'kernel-7.3/changelog' into kernel-7.3/main
-1ff3813122d5c9fb721fb77840791bd91e6ba86c NFSD: issue the direct middle of a split WRITE as an async kiocb
-f4eaa886be196c90a71840bf540ed1767489095e NFS/localio: let a direct segment that is not last release the IOLOCK while in flight
-ed382459e11a2cb49599689784a19dbc87ff41b1 fs: add IOCB_NOSERIAL
-89c06488464c221b61dc365a1e70f33480802323 xfs: take the IOLOCK shared for an IOCB_NOSERIAL buffered write within one folio
-b5920af30c7b4554aa6ee9359813fdd527280faf nfs_common: mark the misaligned ends of a split write IOCB_NOSERIAL
-ada06c4bec3c7d31ed3f8c39a3218eb3dd411c51 xfs: serialise IOCB_NOSERIAL buffered writes with each other and sync DIO
-6356a652654f23d31319f5e9e1eeb01f996fc68f Merge branch 'kernel-7.3/nfsd-testing-canary-nfs_common-XFS-IOLOCK-and-async-DIO-middle' into kernel-7.3/canary
-c4265117c0c81fe1babed76eb80c15b770452111 NFS: wait for direct I/O before fsync
-7150325697c383d4414991411348ddbb8caa95c2 nfs/localio: direct-write durability policy, default dsync
-8d359f8871c18348ee5889ae781a37f771ce8a46 NFS/localio: restore task flags with memalloc_flags_restore() in workers
-30a4472fb0413088013d1cb6735db9956b08abfd NFSv3: cache only a nonzero READ reply header size
-810d2f3df63786b2f147590bd0a645b5644696a1 NFS/localio: admit each I/O through a per-CPU reference, not shared locks
-e8f096e8b1fd30f93cd40849fb864600d081bf3e NFS: io_uring NOWAIT admission for NFSv3 O_DIRECT I/O
-2cd9a27aea0acb93577bd985563582e803b277cc NFS/localio: hold freeze protection until an async write completes
-d642f3e44e2d645ef41f08c5dd25b8aa9ea8a561 NFS/localio: default-off O_DIRECT request batching
-97a1453c438e612b63752b6f278fdbe2cf880d54 task_work: export task_work_add and task_work_run for NFS LOCALIO
-228e40fe129670480b5277ed1542df7e0e57a5e1 NFS/localio: complete LOCALIO I/O without the nfsiod hop
-a266a9b27a3dfdbf7438991f7cf988c0373a6e4b NFS/localio: KUnit tests for the completion CPU choice
-4a3566949c98c000d7fb0d5d7c8c540d62070aa8 NFS/localio: re-issue a short read or write from the workqueue
 918d8484e08ff11c9c58c4cf02db31520a8aa6dd NFS: nowait_writable defaults to N
 167973e012a453466ff661dd90c2bd6350911ce7 loop: take the backing device's virtual boundary for direct I/O
 6fbba9ed38291b7353400a26f4e26ed474e51325 NFSD: Save the LAYOUTRETURN body when it is decoded into scratch
@@ -1050,5 +1006,49 @@ caf5dcb87c9085a7288a9e1c9eda78cee3ff8be0 sunrpc: cache: don't renegate a valid e
 3000b86c847a1000b4afd188955b1b0cf5d7fcd7 sunrpc: per-CPU free lists and per-CPU active count for the run-to-completion pool
 4d393c3c4ebc88aa72ab4bcddfd6b3b89badb615 nfsd: switch NFSv3 READ and WRITE run-to-completion per direction
 08db49ac3a36f9d92932f96ef1caf0f1fc404b94 configs: enable the hammerspace-7.3-performance Kunit tests
+4a972331d5bef012f1084b780567ef811cebb743 block: inline blk_map_iter_next()
+1a92001ded6e05454eec313d30f71dd24cbaa545 net: add skb_frags_hand_over()
+6883249b11dfe03304210126b240ef9406e1ca2a page_pool: keep a fixed receive region page mapped for its device
+84ac3c7c99a31ba8158faee98e0b96d11872be81 net: rx_loan: return a page's neighbouring loaned buffers in one drop
+d63c5a1bf183cbc726c540a3801b018410b366d9 SUNRPC: Take over an skb's page-pool references for a loaned frag
+d70b75534ce86ce3c00675a5420e0c304a153bbd net: rx_loan: prefetch a loaned record's struct pages a batch ahead of release
+1709bef20579b6af119cd268a1c808bb64980a88 net: rx_loan: fetch a released page's struct page a second time
+a5988d13116cdf7cc9183440f095c59885f00e31 SUNRPC: Make the share of the window a loaned record waits for tunable
+d0c23396cb0850ee525c6424fe9dbedd1b5c1b0f SUNRPC: Sleep without a timeout when the pool cannot lose the thread
+522cb4c5d0834cd8bd10793c0fbda3792c843397 SUNRPC: Cut the loads of a borrowed page's checks
+db14568ebebd1a8912211ac15d74390dedd3b457 SUNRPC: Trade only the pages a partly received loaned record holds
+bac8609a986981514fc85659e9160e0184ca62b3 SUNRPC: Check a received record's bvec table only once
+2097e7446e71610c98cdba43a222b36781a45675 SUNRPC: Do not step to the end of a bvec-backed buffer's pages
+04055bacd5e96ddb223771eb9f7a9708eff79db9 SUNRPC: Do not check a published record's bvec table again at release
+c65dc57ce8edd6f5a64a2a3d9e967f7dc3df54a6 SUNRPC: test the hold-back of a loaned record at a share of the open window
+7a2602a80d0d67c5e6e2399747d9c375816ce280 nfsd: split direct writes on real files in the receive-bvec KUnit suite
+192f094b11b5fc69e79f1b7e0f63089d9a4e91c2 nfsd: use a real file in the receive-bvec KUnit disposition test
+7f06a09e97a9815f557711aa7216521e32db91e6 nfsd: decode on a real service in the nfsd4 KUnit suite
+647696944ad41ddc7088d5f5c1819ba80aea8c0a nfsd: move the nfsd4 KUnit suite's service to a shared header
+e2920021d9227f3e53835d6d2c9788b7f642d3bc nfsd: decode on a real service in the receive-bvec KUnit suite
+ec1a0c883bbc30613681f8cc077b0e2a2bed78a6 nfsd: use the fixture's transport for the nfsd4 KUnit session tests
+ea400501ca139bebbe5c939cd5b3b2f7767e6fdb nfsd: keep the nfsd4 KUnit session tests on the test's service
+55181555c8c206d91380b3ca7a9bd2c23b6e7ddb nfsd: take the KUnit suites' request addresses from the transport
+ae1e8601e7ba87cb11c8a4e45192ac33cb2f8ae3 SUNRPC: test which pages a parked record trades in the svcsock KUnit suite
+b7e0420e5380048785a2bb6ad83e04d21f49e0d6 SUNRPC: test the checked table and the end of the pages in the KUnit suites
+f6bf61eac6d10841356b75453eed10ab6c4c1a7a SUNRPC: decode a word at a time in xdr_bvec_advance_test
+0f7f5ca4f1a8fac846a9b04b23de3c824626101a SUNRPC: test which records release walks in the svcsock KUnit suite
+fdd6babe55030e22787224b5cd1ba3d1781dd838 net: rx_loan: walk the credit lists from the newest
+a5bbf086c3d193b190a62ff2e75e6937175f3c90 net: rx_loan: raise a re-held socket's window with tcp_sock_raise_rcv_window()
+aa485d8290c354fbc9012508ef55af17269b49da NFSD_TCP_WRITE_ZEROCOPY: the handoff for the 7.3 canary on tardis2
+22da42d01d05190c014647babeab7a1028164d02 NFSD_TCP_WRITE_ZEROCOPY: how David's performance series was carried onto the 7.3 canary
+c07441b85fc3bb1fc2dfa4816197e607b10a7f64 net: rx_loan: size the KUnit tile tests to the page size
+fb10b85191090c9b43c04665c97a9454ba15bf83 nfsd: expect IOCB_NOSERIAL on a split write's buffered ends in the receive-bvec KUnit suite
+a40e5cf4a232084a5671b33d64ef1cd59808a315 nfsd: follow the canary's IOCB_DIO_GEOMETRY in the geometry KUnit test
+5c00fe2f6787b236aa85bde5592fd6fb3ca7c124 NFSD_TCP_WRITE_ZEROCOPY: run-kunit.sh enables NFSv4.0 for nfsd4_bvec_kunit
+98ccb931a8707a7b6e8b60b41e1f4d3b5947832d nfsd: say when nfsd refuses NFSv4.0 in the nfsd4 KUnit suite's q35 tests
+f49790ed6ec7d5ac721168f78945788b55f266d8 SUNRPC: skip the svcsock region pool defer test without deferred skb frees
+33efefa179e06fa14df8574a03f600de4ddb3aff NFSD_TCP_WRITE_ZEROCOPY: run-kunit.sh expects the region pool defer skip at skb_defer_max 0
+454cc3cce83f2298c8ac6b2330752f4626ad2be7 SUNRPC: expose the run-to-completion active count for the KUnit suites
+31430083e16cd578fa64672fca25617b1313ef5a SUNRPC: read the per-CPU active count in the svc_rtc KUnit suite
+756636363ef175275b74b818ce4127e107509605 NFSD_TCP_WRITE_ZEROCOPY: KUnit on build 512 in the tardis2 canary handoff
+0498ca833908b84e9243ed9b903540bdf73e1d04 NFSD_TCP_WRITE_ZEROCOPY: the rig scripts on David's region sizing and per-CPU pools
+c319d18043af02fa8d460ca631855b48cc8cf5cf NFSD_TCP_WRITE_ZEROCOPY: build 512's runtime baselines in the tardis2 canary handoff
+f91712b5ca08883bad134d7d160a4700e41034ba NFSD_TCP_WRITE_ZEROCOPY: build 512's per-CPU pools without the hop in the tardis2 canary handoff
 
---===============5563567234239043550==--
+--===============1374064155635859673==--
