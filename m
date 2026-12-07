@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vdubeyko/nilfs2
-Date: Mon, 07 Dec 2026 18:11:03 -0000
-Message-Id: <179666706399.524252.15320561704511909493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 07 Dec 2026 18:12:05 -0000
+Message-Id: <179666712589.524791.12468772286868281245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vdubeyko/nilfs2
-user: vdubeyko
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/for-next
-    old: 0d6d8f51a5eae589c1e5adc027922a4f8248ab20
-    new: 2d2a0090b4ac8c8d46d54ed23774dcf58367dd2b
+  - ref: refs/heads/asoc-7.5
+    old: 0763c6b05e425f42f4d6b4ec607765fd08e190f3
+    new: 2100b73d4635a9ca25eb32234acfb7cb9a8127af
     log: |
-         56b9e07032922716da4ba40d2fd1e29d3c96875b nilfs2: keep the current mount options on remount
-         2d2a0090b4ac8c8d46d54ed23774dcf58367dd2b nilfs2: validate segment summary sizes before recovery
+         2100b73d4635a9ca25eb32234acfb7cb9a8127af ASoC: max9867: Clear stale rate constraints when changing sysclk
          
