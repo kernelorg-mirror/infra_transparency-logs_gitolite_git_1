@@ -1,48 +1,48 @@
-Content-Type: multipart/mixed; boundary="===============0966415396856620883=="
+Content-Type: multipart/mixed; boundary="===============3577556097048413918=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 07 Dec 2026 14:01:46 -0000
-Message-Id: <179665210622.209888.17481582917360161166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Mon, 07 Dec 2026 14:03:25 -0000
+Message-Id: <179665220543.210578.7724738981872772802@gitolite.kernel.org>
 
---===============0966415396856620883==
+--===============3577556097048413918==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/fs/xfs/xfstests-dev
+user: zlang
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 402674aa42b0148f0f77af89f689ebf94e2f0e60
-    new: 6bb48248051b7448c211832c2a6059da759b102a
-    log: revlist-402674aa42b0-6bb48248051b.txt
+  - ref: refs/heads/for-next
+    old: 71641219a506ac62bfa231592394265ca812670e
+    new: 51346b3cce8c5a8b60b1ad890fa8773b558d0369
+    log: revlist-71641219a506-51346b3cce8c.txt
 
---===============0966415396856620883==
+--===============3577556097048413918==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-402674aa42b0-6bb48248051b.txt
+Content-Disposition: attachment; filename=revlist-71641219a506-51346b3cce8c.txt
 
-ead74c6ae651c3eff20e988c56c299578c674b94 ASoC: qcom: common: setup fe dais before be dais
-48c6e14ddc3302042489809e7a42a4455a09dced ASoC: codecs: pm4125: add compander channels to the RX channel table
-a31ce44872ab403c90dbcdd26b82a27ad79c1dbd ASoC: qcom: sm8250: support 32-bit MI2S slots
-e2eaff55cbcd68d6485214a205d2aa8e1b6594c0 ASoC: qcom: Arduino UNO Q: DisplayPort audio playback
-2687df56421bed848d1e7714ea25819e3b168231 ASoC: soc-dai: rename list to dai_list
-91a54c5efe55f68b33bf3e83148f51ed1a03d9d1 ASoC: soc-component: rename card_aux_list to aux_list
-e92b377e6d4788ab9d51b179b99829c3577769ba ASoC: soc-component: rename list to component_total_list
-ac45b0c50d564682993148b249d63078a0f7a0da ASoC: soc-component: rename card_list to component_list
-85ed11554aedcb7561e0741b86aebcf36f45b757 ASoC: soc-core: rename list to rtd_list
-a874278469f08ea9be63305d81a9f5fc3b130cf9 ASoC: soc-core: rename list to unbound_list
-fcd1dca70708cbf6ef7315557a8ef8d5aad64639 ASoC: soc-dapm: rename list to dobj_list
-436511f5087d18b56d0df34adbb897eef5338d96 ASoC: soc-dapm: rename list to widget_list
-1f8678243c0f4bed0b123a91210e29c4e61a920d ASoC: soc-dapm: rename list to path_list
-cce774a384c1f1e8006c7a549e60af2e27979586 ASoC: soc-dapm: rename list to dapm_list
-37434b21bd865b073ddb2b4a3e680597963bc465 ASoC: soc-dapm: rename dirty to dapm_dirty_list
-6b98421eea7671212d180e75af9927537c2673ff ASoC: rename DAI/Component list name
-a4c1d1dab182204901bcd8b542eb916deab0224a ASoC: samsung: smdk_wm8994: fix device node leak in probe
-6bb48248051b7448c211832c2a6059da759b102a ASoC: rt5645: stop timer and delayed works on probe error
+6c318c74a9bba9d9b5b1c40bbc6dfaa03d1888d8 generic: test overlayfs casefold flag changes
+21e23cdc82054b8c277f7e12120e02331738036f generic: test whiteouts on casefolded overlay layers
+7a38c0ccaea53e356bf4127e1e28749c24dc3f31 overlay: add a test for redirect_dir=followdata
+d713c0cef1e38fa93226bf34efce1ce077e6e8a2 overlay: test that syncfs and unmount persist all changes
+36fbf4abaf1f71d639ca06c5ebfc81c105d2e53a overlay: accept EIO for metacopy files with missing lazy data
+65478b0af491fbcca14d8d119e9ffc0528e5a8a5 xfs: test that swapext waits for in-flight direct I/O
+a9493111e5b48a8b98c824eb8761ec23f3a03874 xfs/654: don't complain if the healthmon xfs_io already exited
+de86ae74d69dbc8a5b6d31d8a256da407cc31fce src/t_dir_offset2: do not check d_ino of a stale first entry
+78fc19eb47790fa9c4c6c906ef54dd76d3a9a740 overlay: test d_ino of hard links in an impure dir
+2978c5bef7d8067d4f84b2dc3bb99b606fbb04f0 xfs: test that statfs does not report negative free blocks
+d99f49c91afbba0c9310e585ebc00849682a2571 xfs/438: retry failed metadata writes again
+e41d3aa14088639a32613f78c06f33e3743e5542 xfs/438: fail metadata writes with the buf_ioerror error tag
+dcf24c4a49a2dbad64244606170edc49eb21b074 ext4: test reserved GID block allocation
+797ca4a9a76c292b23103bb3a60691f417e561da generic: test that fsync on zoned doesn't fail with -EAGAIN
+e7970a7da5d27fb024e7f8c6e7d29be536d49d8a xfs: add tests using xfs_admin to the admin group
+9268c3c869d3aedfa3af8c791d8d024a24486bf6 common/overlay: fix _check_overlay_feature for default-on param-less options
+32ca1b0b01931ae9ce35733bea8bae1144d1fac4 generic: add test for garbled stat output from negative nanoseconds
+51346b3cce8c5a8b60b1ad890fa8773b558d0369 btrfs: test an incremental send scenario with hole punching
 
---===============0966415396856620883==--
+--===============3577556097048413918==--
