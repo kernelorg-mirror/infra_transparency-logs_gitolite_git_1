@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3934439754198380847=="
+Content-Type: multipart/mixed; boundary="===============8771445832525953237=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 07 Dec 2026 05:02:01 -0000
-Message-Id: <179661972103.3984909.4864906084514576853@gitolite.kernel.org>
+Date: Mon, 07 Dec 2026 05:02:04 -0000
+Message-Id: <179661972435.3985189.13601005277127615753@gitolite.kernel.org>
 
---===============3934439754198380847==
+--===============8771445832525953237==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: e7899678cb5b2ed3ca38bc5d4fb4f65d87654661
-    new: 1024e4de7c47b77762da978a0afdd7a38cfab44a
-    log: revlist-e7899678cb5b-1024e4de7c47.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: 9a5359d06afb68037dab93a8e02b18be6b8723b7
+    new: bfffc6517b0a650b3cfd1ef83b09016bb839ca7f
+    log: revlist-9a5359d06afb-bfffc6517b0a.txt
 
---===============3934439754198380847==
+--===============8771445832525953237==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e7899678cb5b-1024e4de7c47.txt
+Content-Disposition: attachment; filename=revlist-9a5359d06afb-bfffc6517b0a.txt
 
 11ef4d718b0f86020e99570c49eb890c48550442 mm: move clearing the dropbehind flag of a found folio into a helper
 70bef52fb4e2c482387902c54efd07ce9bf9bc15 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
@@ -1000,5 +1000,12 @@ c75ce8dc4666405be27fa096c1f34738fe1adb72 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 f481de1cafbe38a44847056a6b832f1fea569094 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 f12cad41726bc35477d018dd1ac0f0397b34b082 AGENTS.md: the series regrouped and on v7.3-11
 1024e4de7c47b77762da978a0afdd7a38cfab44a NFS/localio: cache the segment boundary for NOWAIT direct I/O
+7d3e62b1c588d659a5d849d96854722fa03cab87 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+e9fc6b6d647c2af8aa263d00785eae4762390ee0 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+4c8beb97531048e917cccc2501fdb3e63e34f00b NFS: allow nconnect up to 128
+2c530918426da01f138abeb8562371f9b9f5d016 SUNRPC: hand a sent task from sending to pending without a requeue
+de195af5a1897dc4375c497cef4f5b4766259352 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+2031f2439e609d894ad429221bd26d73d7b37a34 SUNRPC: make rpciod a per-CPU workqueue
+bfffc6517b0a650b3cfd1ef83b09016bb839ca7f nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============3934439754198380847==--
+--===============8771445832525953237==--
