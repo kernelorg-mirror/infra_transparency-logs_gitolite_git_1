@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 08 Dec 2026 13:42:15 -0000
-Message-Id: <179673733577.1573306.7020464156161177021@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 13:42:44 -0000
+Message-Id: <179673736434.1573633.3971192775385904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,11 +11,10 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/s390/linux
 user: agordeev
 changes:
-  - ref: refs/heads/fixes
-    old: 44ae1baa5e5c545045d820b4f6be0284af027e28
-    new: 7c102427a00a2521b5a43bd4c9024de6d90b53c5
+  - ref: refs/heads/features
+    old: 3c4b6949e7c6395cbeb6e9099602074672df230a
+    new: bb76650abd674bf98aac12f178457b003a10e874
     log: |
-         a5ca5e4ba952ffc73da6901399609074465b5cb1 s390/sclp: Bail out on invalid GDS entry
-         a121ef2df95e0bfaa36d95dacdb994fc07af216c s390/sclp_tty: Bail out on invalid GDS entry
-         7c102427a00a2521b5a43bd4c9024de6d90b53c5 s390/sclp_ocf: Fix calculation GDS values length
+         6050a90ddce3c6a5cd1e7774fe4922d99f3f8386 s390/sclp: Ensure no callback gets called after sclp_unregister()
+         bb76650abd674bf98aac12f178457b003a10e874 s390/sclp: Make parsing of received event buffers more robust
          
