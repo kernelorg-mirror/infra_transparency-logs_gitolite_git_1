@@ -1,20 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-Date: Tue, 08 Dec 2026 03:23:17 -0000
-Message-Id: <179670019778.1010027.146434373562836369@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Tue, 08 Dec 2026 03:30:35 -0000
+Message-Id: <179670063511.1016872.166327426839884645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-user: jarkko
+repo: pub/scm/linux/kernel/git/axboe/linux
+user: axboe
 changes:
-  - ref: refs/heads/main
-    old: 2b138017631547cab859a5f909d7376eaae0ac2a
-    new: 8253008cbaff2672fb341ec00beb861e5801fe60
+  - ref: refs/heads/master
+    old: 292ac9b693fa0ccb541abb54c60a8507507ce364
+    new: 36727e33dc6a7655d52370afb22696a0b418d70c
     log: |
-         a683f8fb182c95452de01a5098c7331ee05cda2b packages/tpm2sh: Upgrade to v1.2.7
-         8253008cbaff2672fb341ec00beb861e5801fe60 br2-external: Carry the Bubblewrap runfd series
+         266bb18a180c86e80a4f9fcccbb91cb3b15d1fa2 userfaultfd: remove the unused waken flag
+         13781efe819fdb9a5f5b786f7711214566dde6f0 ath10: set 'hw_restart_disconnect' for qca6174 hw3.2
+         36727e33dc6a7655d52370afb22696a0b418d70c myri10ge: fix arm64 build error
          
