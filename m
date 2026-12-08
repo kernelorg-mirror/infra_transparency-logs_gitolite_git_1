@@ -1,37 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 08 Dec 2026 12:44:29 -0000
-Message-Id: <179673386999.1515460.2709912782954082643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 08 Dec 2026 12:46:58 -0000
+Message-Id: <179673401823.1520087.9377901700060825071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tiwai/sound
-user: tiwai
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
   - ref: refs/heads/for-next
-    old: 6b83cc517fc0afedcdfed86e2611d565ceaa4ceb
-    new: d68a2029a9513ed1c3ad6324c28aba60afacb5cb
+    old: 9883744896a36ab4dcc955a53948500995c40dfd
+    new: d429426c28b30812d616d3b085ef0a2b73d76f1b
     log: |
-         3e89af4fe0f4b010dbd9b0e65737643cfabcb252 selftests/alsa: Add a config file for the test-only options
-         45648d1ad71bae16c440233ba7d18a2be5bd847b selftests: ALSA: pcmtest: Load the module when it is missing
-         0b38c5ea35a70c4033b568ab2f426d3e363fbb0d ALSA: hda/realtek: Fix headset mic and buttons on Acer Predator PT315-53
-         6a538b0bffd96fa319017ce219d6d9042c0be302 ALSA: serial-u16550: shut down buffer_timer on teardown
-         ba98851ab9b4471375abdaaeefcc10404a9a3bb0 ALSA: usb-audio: apply quirk for TTGK Technology ECHO-A
-         d68a2029a9513ed1c3ad6324c28aba60afacb5cb ALSA: opl3: Synchronise patch table updates with voice_lock
-         
-  - ref: refs/heads/master
-    old: ebd89c12396ef3deade55c44ca3ee049f474e0c5
-    new: 1fdf71fc72c908a741bfbee20b0bf16392e4cc27
-    log: |
-         3e89af4fe0f4b010dbd9b0e65737643cfabcb252 selftests/alsa: Add a config file for the test-only options
-         45648d1ad71bae16c440233ba7d18a2be5bd847b selftests: ALSA: pcmtest: Load the module when it is missing
-         f6e09871b169b3bcfcf952e50ce2009a7517b355 Merge branch 'for-next'
-         0b38c5ea35a70c4033b568ab2f426d3e363fbb0d ALSA: hda/realtek: Fix headset mic and buttons on Acer Predator PT315-53
-         6a538b0bffd96fa319017ce219d6d9042c0be302 ALSA: serial-u16550: shut down buffer_timer on teardown
-         ba98851ab9b4471375abdaaeefcc10404a9a3bb0 ALSA: usb-audio: apply quirk for TTGK Technology ECHO-A
-         d68a2029a9513ed1c3ad6324c28aba60afacb5cb ALSA: opl3: Synchronise patch table updates with voice_lock
-         1fdf71fc72c908a741bfbee20b0bf16392e4cc27 Merge branch 'for-next'
+         f278b3c5c6011f31bbeaa9b7e50ccd8124577701 ASoC: qcom: audioreach: Use the exact PCM media-format payload size
+         0763c6b05e425f42f4d6b4ec607765fd08e190f3 ASoC: pcm3168a: Require an exact SCKI ratio in provider mode
+         2100b73d4635a9ca25eb32234acfb7cb9a8127af ASoC: max9867: Clear stale rate constraints when changing sysclk
+         7b27c8f210ea9218e9ac53784e8bae58e60b22dc Merge asoc-linus into asoc-next
+         d429426c28b30812d616d3b085ef0a2b73d76f1b Merge asoc/for-7.5 into asoc-next
          
