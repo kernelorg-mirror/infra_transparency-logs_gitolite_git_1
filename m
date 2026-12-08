@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Tue, 08 Dec 2026 17:13:24 -0000
-Message-Id: <179675000478.1836958.14315498325690733404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 08 Dec 2026 17:15:09 -0000
+Message-Id: <179675010982.1845289.9905672929742122290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/tags/mm-next-fixes-2026-12-08
-    old: 0000000000000000000000000000000000000000
-    new: a1e4ec0fc1541011420d81ee05adb9678fc36c44
-  - ref: refs/tags/mm-next-2026-12-08
-    old: 0000000000000000000000000000000000000000
-    new: a3a50c226f3d1b6dbddc0242dd17acfd1ab6db78
-  - ref: refs/tags/mm-test-2026-12-08
-    old: 0000000000000000000000000000000000000000
-    new: 7bf7605ee172269d27f4b8991d48dae09f30a2e3
+  - ref: refs/heads/main
+    old: a77c4f614c21734cc2463ba4a17403858c0fa001
+    new: dcf330c88b44b9ab3748323a03e4cbb4501843ec
+    log: |
+         61e99770c0fe8ff4d56c8ab4ed8213a0ee9168f6 ice: update DDP package to 1.3.59.0
+         dcf330c88b44b9ab3748323a03e4cbb4501843ec Merge branch 'robot/pr-0-1796749770' into 'main'
+         
