@@ -1,56 +1,23 @@
-Content-Type: multipart/mixed; boundary="===============3180112469749606955=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 08 Dec 2026 01:16:12 -0000
-Message-Id: <179669257267.902891.8190407205600688400@gitolite.kernel.org>
-
---===============3180112469749606955==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 08 Dec 2026 01:24:01 -0000
+Message-Id: <179669304147.908205.14340439964554072486@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/netdev/net
+user: willemb
 changes:
-  - ref: refs/heads/master
-    old: 798b86a2c38daf1ddac1ee70a05a87e75691eb36
-    new: 7276a92fcc0754390c166b0ca7b6d78feba80352
+  - ref: refs/heads/main
+    old: 8c702ac3974bb6a9e92af393f0e087324631c12e
+    new: af0e40825a48afcfc42e15c65d1235b6e1f6981e
     log: |
-         7276a92fcc0754390c166b0ca7b6d78feba80352 6.18-stable patches
+         a315bda185d4b0b50a387162370ee0b7cca86faf tcp: Skip active TFO blackhole detection for passive sockets.
+         a5b9826329a6c87b12eab6f5b1ac342f3f85240f udp: unlink GSO segments before per-segment receive
+         8e1a31aac17e3fe8bae9d5aa98677edd53dd9029 net/mlx5e: RX, Drop ICOSQ padding NOPs on UMR allocation failure
+         ba743a69106a8bfdefe5b2c51887f3e51bfa8896 net/mlx5e: Fix channel stall after NAPI moves to another CPU
+         af0e40825a48afcfc42e15c65d1235b6e1f6981e Merge branch 'net-mlx5e-fix-channel-stall-on-affinity-change'
          
-
---===============3180112469749606955==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796692571 +0900
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796692571-0f4826e7b0c7c818cbd3cf79729e8fbd2cd18882
-
-798b86a2c38daf1ddac1ee70a05a87e75691eb36 7276a92fcc0754390c166b0ca7b6d78feba80352 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsXWlsbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+Tj4P/3vPF1DPFlytBtqNVmSS
-YxXNYpcsHsLRyj1t279aLEqPMnFLax3N0g/hmqNAuwZ47xxMEADlDRygNRcWyVT3
-E/is60NrBDkYK/L3LaDpuRe33yK4Eta85Ky3d9K6RFOBTs9r0W0ZhqVsLccuSXRD
-fzDMlMYasjnX+AgqRwX/U1kW7vvMSZLVuVk2s/hTlveUaGtprTp2Nk4vO+KNMDae
-yuLNIBNGM0qjZOnJkyMbWniylGyR2NUXQu4pc9HD+hquz94InWmH87RQjyh1fl5F
-ntEWE86pk1X8SKO/IPgerCCyQ6j+fuI10bP+TILBclXlph8tAx+XJ1C5NiSdqYn5
-/aS1BFYMwIe9uwPgW9B4SBKGLq0ZlLn/2cnXImKDrNQtVgq5aOiCInvzdJ03xOcz
-xlh5rTw9yjCiEE8ffedkLGpjip0MVgbDo/sF9o8eUkI5jgqAbmUJ2lngb55j/30i
-gBHhHQn3V1sOOCdUZMLDd9GIo9srlPA6ROWGcNi4pjjOiEnHj114Fli6KeG4ukRQ
-0ed58Vxb206MGxALE67gDVcU9Dy5m0Uv3z+XbTkK8w9RmGaKsjfU4E8XHX92yLoJ
-YgjdaJ0YjUMKFkjMw63tU6Jige739FePTwpqJRWq4WuyMVJDwzOoJYieMWPyO0ux
-3r3x99SF+Q4eDSws/DjVfQAI
-=TF5d
------END PGP SIGNATURE-----
-
---===============3180112469749606955==--
