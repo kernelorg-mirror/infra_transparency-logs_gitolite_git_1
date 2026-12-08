@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5436108681270082139=="
+Content-Type: multipart/mixed; boundary="===============1789379422515893680=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Tue, 08 Dec 2026 14:52:35 -0000
-Message-Id: <179674155555.1637680.11389098427829112674@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 14:52:37 -0000
+Message-Id: <179674155717.1637808.1796421176126558561@gitolite.kernel.org>
 
---===============5436108681270082139==
+--===============1789379422515893680==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,26 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: c3d678a97d8033920cf1ce048dc5aea22c9c81ea
-    new: fb7215802075673f30f2aefe28ccf4e0dfcf94d4
-    log: revlist-c3d678a97d80-fb7215802075.txt
+  - ref: refs/heads/mm-unstable
+    old: 13d1ec07c560cdef6875b6c91d6bee45a0f958f6
+    new: 6e088131615932d9434d443b97ec29084b5e96c5
+    log: revlist-13d1ec07c560-6e0881316159.txt
 
---===============5436108681270082139==
+--===============1789379422515893680==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c3d678a97d80-fb7215802075.txt
+Content-Disposition: attachment; filename=revlist-13d1ec07c560-6e0881316159.txt
 
+b2500658fed1be1b79bee3a819164e5f05ae3e26 memstick: mspro_block: wait for running dispatches in mspro_block_stop()
+a4b78fd9dd7aea9fe5a4e471de883b81563fc3f8 memstick: ms_block: don't erase the old block of an unmapped LBA
+ff5b4dee2ef3622c3fe6ad0286923458343a7a7b memstick: core: Remove the host ID after device_del()
+3552d128d3d31c2102061e11cdac3468cf3bb592 memstick: r592: shut down the detect timer on removal
+b3aebfc62ab0efef6c57034ab635dec8b7b30663 memstick: rtsx_usb_ms: disable poll_card work on removal
+ae0bb9b29ecb51f1524f2ad64a596b97362a610a mmc: add ISSI IS22TF128G to fixed secure erase time quirk
+4f34c36696bbafb7d3c94e1f6a562665dc791408 mmc: core: saturate erase timeout instead of overflowing
+2985af2da4aaf04e21b59e44612ac4c43fab7415 mmc: dw_mmc: Read clk-phase DT settings earlier
+e774ecc89d78033aec4934d8fc2c059155e78958 i2c: spacemit: Avoid sleeping during bus reset in atomic context
 f5ed6b20ad03c3de05d90f998401041e5715372d smb: client: use clear_and_wake_up_bit() for the inode flag bits
 8c85b034ff02a8fa6ec0111c68a049e992ca29ef futex: Don't check lock_ptr of an unqueued requeue-PI waiter
 86b669b1d3f045cd803687f2576b888fec91702b ipv6: reject released nexthop object routes in ip6_dst_check()
@@ -1041,14 +1050,5 @@ b11b6a8f761c1ef59afa8b40d22afb027403c2ca mm/mglru: reschedule between memcg recl
 46fdb3af92493b6f2f2dbc22a158ffd451b3ad7b mm/hugetlb: serialize subpool release with folio reserve restoration
 918b934a8b75e1d114f5b016a1d183eef94d12a9 mm/mglru: fix the outdated can_swap field of the aging command
 6e088131615932d9434d443b97ec29084b5e96c5 percpu: skip sidelined slot in pcpu_balance_populated()
-38a05515d459ff94235eec340c111dcf31c48c56 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-4cee696d57f532f931fdf46ab14ebf22505614d0 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-cfc2cdc44acbcf1b6d4530d482478081996d1228 selftests/mm: restore hidden hugetlb reservation scenarios
-c26b4ae6d1c4dbf579534d6f9156dd03f0b07a77 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-ec93858b147ccf82de51a74de25c3d7c167d91d0 mm/memory-failure: fix races when handling free HugeTLB folios
-5d6e5f88e2df526756f3adc7a1ccbfbd3a3a2be1 mm/memory-failure: don't leave a filtered HugeTLB page poisoned
-21c30dcedce3e823967092d41184a50840f0e1b5 mm: list_lru: fix XArray node leak at destroy
-6c792a3b57854a755ab6afe9e0a776728f973348 mm: list_lru: charge per-memcg lists and XArray nodes
-fb7215802075673f30f2aefe28ccf4e0dfcf94d4 selftests/mm: check mprotect return values in soft-dirty test
 
---===============5436108681270082139==--
+--===============1789379422515893680==--
