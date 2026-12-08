@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 08 Dec 2026 14:27:57 -0000
-Message-Id: <179674007794.1613894.17162463398116144203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 08 Dec 2026 14:29:05 -0000
+Message-Id: <179674014502.1614616.6801128277101598926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kvms390/linux
-user: borntraeger
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: maz
 changes:
-  - ref: refs/heads/master
-    old: 7cb86c0b112283708100a53a900e3955ab36a419
-    new: 4f4cc34b3d23f1c1c92ac062de6a0a6ee919d63c
+  - ref: refs/heads/fixes
+    old: fa7b096d5f6482818516a042ea0b28e96ac09973
+    new: 18595f2180efcc6eaf7b72af5336432256ade7fb
     log: |
-         4f4cc34b3d23f1c1c92ac062de6a0a6ee919d63c vfio/ccw: Flush notoper_work before returning from reset
+         c7491363a8affd7bcf7db963b14e4f040f8e1511 KVM: arm64: Mark HACR_EL2 as non-VNCR
+         18595f2180efcc6eaf7b72af5336432256ade7fb Merge branch kvm-arm64/misc-7.4-3 into kvmarm-master/fixes
          
