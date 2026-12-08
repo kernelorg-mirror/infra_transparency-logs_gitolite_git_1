@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ojeda/linux
-Date: Tue, 08 Dec 2026 10:47:26 -0000
-Message-Id: <179672684657.1394145.875114509080105581@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 10:49:10 -0000
+Message-Id: <179672695034.1394945.94161448418344808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,11 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ojeda/linux
 user: ojeda
 changes:
-  - ref: refs/heads/rust-fixes
-    old: b21a7b379e7c9cfc9b8683f35f146ef52d580611
-    new: b37698770845296feb5be65ddf26fa002d4df0cf
+  - ref: refs/heads/rust-next
+    old: 9d492857884c19d9209303851fe71242ef2bec7a
+    new: fae204399adf2deb4d8a2cf9975aa6dea8fc75c2
     log: |
-         b37698770845296feb5be65ddf26fa002d4df0cf rust: Update my email in MAINTAINERS
+         14f4f62108b1a747693fd830f840fef55a2ffb36 rust: rbtree: remove redundant comparison in find_best_match
+         6c20293bb342324195ed9f0797b352f0896f67c4 rust: rbtree: call rb_erase() before KBox::from_raw() in remove_current()
+         fae204399adf2deb4d8a2cf9975aa6dea8fc75c2 rust: num: remove narrowing `uX_into_uY` functions
          
