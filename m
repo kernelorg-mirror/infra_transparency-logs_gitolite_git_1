@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8563889733433011916=="
+Content-Type: multipart/mixed; boundary="===============6930939424328021084=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Tue, 08 Dec 2026 01:12:14 -0000
-Message-Id: <179669233410.897265.15511168467499708561@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 01:12:15 -0000
+Message-Id: <179669233560.897376.1522467523957750265@gitolite.kernel.org>
 
---===============8563889733433011916==
+--===============6930939424328021084==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 7591a647c7f31081a71c7092c2529b0dd36cd016
-    new: c3d678a97d8033920cf1ce048dc5aea22c9c81ea
-    log: revlist-7591a647c7f3-c3d678a97d80.txt
+  - ref: refs/heads/mm-unstable
+    old: edb1ba61d5cb8543fbb3f23d745a5a87c0530ba3
+    new: 13d1ec07c560cdef6875b6c91d6bee45a0f958f6
+    log: revlist-edb1ba61d5cb-13d1ec07c560.txt
 
---===============8563889733433011916==
+--===============6930939424328021084==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7591a647c7f3-c3d678a97d80.txt
+Content-Disposition: attachment; filename=revlist-edb1ba61d5cb-13d1ec07c560.txt
 
 d9e161d289fe1b2f0ed7690ca3f4d51c6875acfd mm/damon/sysfs: skip registration if DAMON core init fails
 ab29153c22e42eca8e14d8e4a0fca901663acc1c MAINTAINERS: add Harry as reviewer for the page allocator
@@ -604,25 +604,5 @@ f37af15866b45b3b264f6cd9bad1cb395bd50b4a mm/mglru: reschedule between memcg recl
 8a923769ef6a9676104eadbb2636466917d8182f mm/mglru: fix the outdated can_swap field of the aging command
 c2908b6deefb7c6621a1f7718e3ac71c2cc1b253 mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit
 13d1ec07c560cdef6875b6c91d6bee45a0f958f6 percpu: skip sidelined slot in pcpu_balance_populated()
-20f2a424992bdc239daa1671c868b9bf3dc35c46 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
-f5ecc09d8ca028c60e25fa8ee0c97f9b851f2599 mm/damon/core: apply damos core filter in __damos_valid_target()
-2d6f1b95d8f408f60bce02658d0ee921e0f078ed mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
-6565c3e1e48a51e14e09f6d5d599da12c54a3e4c mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
-815de254fc4d38712e15389fd22698969e07ad95 memcg: add NMI stat deltas before marking the css updated
-9d0aaaee501e066ccd9203d81d466d0dd28d6f47 memcg: make memcg_uncharge_kmem() NMI safe
-61383d2ccd5e42d7400bef1e2cdfa4a4359cdd75 mm: memcg: fix zero throttle delay on 32-bit kernels
-3371d1575e95df4b528e8e836809a058f58c6c4f mm: memcg: fix memory.high throttle lost to u64 overflow
-5d9b65e82b4b1286747b3a3d5d116114309275be mm: list_lru: index per-memcg lists by memory CSS ID
-6f43688ac41f4cd9496fd6e9eff635a1e7174f64 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
-b14955b71f8ea85705e3ddd90f3ba6b43c11dcca mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
-937ebc5200647e1ecb958d57dd46767e5b2e38ff mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
-69c56802a11c6616a72d9d87287b4bf52f4476d8 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-ba918ab8112e790ad4e04e83a9670586c05dbe2d selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-31451ee270bd06b2c911c156b56fbce07df6959b selftests/mm: restore hidden hugetlb reservation scenarios
-7847c6e84123bf5015c7f26f1998e2c343c0ef0c selftests/mm: fix and enable the multiple cgroups hugetlb tests
-712950da8f14d8d491e2c03329556445c78a2c07 mm/memory-failure: fix races when handling free HugeTLB folios
-a9d27df9ccf651e0c9d0b07be72aa1c939ae9e69 mm/memory-failure: don't leave a filtered HugeTLB page poisoned
-10e44e06cf87e22b8299cd38745806feeaca01ab mm: list_lru: fix XArray node leak at destroy
-c3d678a97d8033920cf1ce048dc5aea22c9c81ea mm: list_lru: charge per-memcg lists and XArray nodes
 
---===============8563889733433011916==--
+--===============6930939424328021084==--
