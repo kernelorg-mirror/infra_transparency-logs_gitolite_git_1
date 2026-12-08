@@ -1,20 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 08 Dec 2026 14:29:05 -0000
-Message-Id: <179674014502.1614616.6801128277101598926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 08 Dec 2026 14:29:31 -0000
+Message-Id: <179674017160.1614945.16931643060191230659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
-user: maz
+repo: pub/scm/linux/kernel/git/tip/tip
+user: mingo
 changes:
-  - ref: refs/heads/fixes
-    old: fa7b096d5f6482818516a042ea0b28e96ac09973
-    new: 18595f2180efcc6eaf7b72af5336432256ade7fb
+  - ref: refs/heads/master
+    old: 80714e976141333a572910a49ce2d653ad12b4af
+    new: b5e5ffda681ba84206836c158dc66056e68c4e01
     log: |
-         c7491363a8affd7bcf7db963b14e4f040f8e1511 KVM: arm64: Mark HACR_EL2 as non-VNCR
-         18595f2180efcc6eaf7b72af5336432256ade7fb Merge branch kvm-arm64/misc-7.4-3 into kvmarm-master/fixes
+         66fdf3b779d882497713ac414bb471949dd08f97 Merge branch 'locking/urgent' into locking/core, to merge fixes
+         366f9b2ba4bc7087c302c50b39f994962b759ccb locking/rwsem: Don't let readers retain the lock past a queued writer
+         b5e5ffda681ba84206836c158dc66056e68c4e01 Merge branch into tip/master: 'locking/core'
          
