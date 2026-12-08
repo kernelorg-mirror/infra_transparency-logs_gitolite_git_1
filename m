@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tnguy/firmware
-Date: Tue, 08 Dec 2026 18:47:39 -0000
-Message-Id: <179675565991.1947126.6123410216199974339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
+Date: Tue, 08 Dec 2026 18:52:22 -0000
+Message-Id: <179675594278.1951413.14652118160209817773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tnguy/firmware
-user: tnguy
+repo: pub/scm/linux/kernel/git/driver-core/driver-core
+user: dakr
 changes:
-  - ref: refs/heads/dev-queue
-    old: 61e99770c0fe8ff4d56c8ab4ed8213a0ee9168f6
-    new: dcf330c88b44b9ab3748323a03e4cbb4501843ec
+  - ref: refs/heads/driver-core-testing
+    old: 1280931d6d855fb8b30a8ffbb98d50238a7f43b8
+    new: 83c3962d644bdc9b9a32a7923566adf24bd82d92
     log: |
-         dcf330c88b44b9ab3748323a03e4cbb4501843ec Merge branch 'robot/pr-0-1796749770' into 'main'
+         83c3962d644bdc9b9a32a7923566adf24bd82d92 driver core: fw_devlink: Print supplier's fwnode for a pending sync_state
          
