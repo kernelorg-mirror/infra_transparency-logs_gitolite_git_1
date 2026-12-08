@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6116744742105135237=="
+Content-Type: multipart/mixed; boundary="===============0831735469921132939=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 08 Dec 2026 14:00:36 -0000
-Message-Id: <179673843626.1588741.14789830523690144396@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 14:00:47 -0000
+Message-Id: <179673844795.1589047.5391927838854702857@gitolite.kernel.org>
 
---===============6116744742105135237==
+--===============0831735469921132939==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
-  - ref: refs/heads/sched/core
-    old: f8f53e3d250249d178e5e087781eca4b3780aa7d
-    new: af472be82873f9e0f184a44ec22aabb3a88c9577
-    log: revlist-f8f53e3d2502-af472be82873.txt
+  - ref: refs/heads/master
+    old: 7dd4ab8d425fb5151457796ce425337920d119a4
+    new: a6ee33079b4f2f074e11db5bf420e3d25b20d282
+    log: revlist-7dd4ab8d425f-a6ee33079b4f.txt
 
---===============6116744742105135237==
+--===============0831735469921132939==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f8f53e3d2502-af472be82873.txt
+Content-Disposition: attachment; filename=revlist-7dd4ab8d425f-a6ee33079b4f.txt
 
 0249b42aa2b4ed85ba88a9aa1aad9dc2a1404482 Merge branch 'sched/urgent' into sched/core, to resolve conflict
 458264ed20fed9548141a379360ba2528b8959b9 sched/fair: Don't let task_tick_fair() IPI isolated CPUs
@@ -51,5 +51,6 @@ f7a9d675482109b463c44037c03ee65454933525 sched/deadline: Check SCHED_DEADLINE af
 e1aca2da0b1c5864d1a0cab194e8b6db2d0f83ed sched/numa: Ignore stale task placement state
 a22db8286eea835fc08fdeb26e1b95abfd973082 sched/numa: Don't migrate memory on stale placement state
 af472be82873f9e0f184a44ec22aabb3a88c9577 sched/numa: Only pick a fair task as a swap partner
+a6ee33079b4f2f074e11db5bf420e3d25b20d282 Merge branch into tip/master: 'sched/core'
 
---===============6116744742105135237==--
+--===============0831735469921132939==--
