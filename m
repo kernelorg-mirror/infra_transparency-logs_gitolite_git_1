@@ -1,26 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 08 Dec 2026 13:15:17 -0000
-Message-Id: <179673571737.1549899.9208787514795828625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/liburing
+Date: Tue, 08 Dec 2026 13:19:33 -0000
+Message-Id: <179673597355.1551843.6949974962068438724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tiwai/sound
-user: tiwai
+repo: pub/scm/linux/kernel/git/axboe/liburing
+user: axboe
 changes:
-  - ref: refs/heads/for-next
-    old: d68a2029a9513ed1c3ad6324c28aba60afacb5cb
-    new: e5f6eae012fbc6139c1919eaa0451c12347597ee
-    log: |
-         e5f6eae012fbc6139c1919eaa0451c12347597ee ALSA: hda: Validate codec address in get_response
-         
   - ref: refs/heads/master
-    old: 1fdf71fc72c908a741bfbee20b0bf16392e4cc27
-    new: 989f9fa70f465ec623af9fe0e5bcc4c643f55db1
+    old: 2286456f56a9b9b05da77aa965cd7ed08de35a54
+    new: 5215dc71d2f0c5cad44f937ad94b490d9572a9da
     log: |
-         e5f6eae012fbc6139c1919eaa0451c12347597ee ALSA: hda: Validate codec address in get_response
-         989f9fa70f465ec623af9fe0e5bcc4c643f55db1 Merge branch 'for-next'
+         5215dc71d2f0c5cad44f937ad94b490d9572a9da Add AGENTS.md with rules for AI assisted contributions
          
