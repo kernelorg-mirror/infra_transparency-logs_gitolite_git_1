@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 08 Dec 2026 16:09:34 -0000
-Message-Id: <179674617472.1761153.4944223926802588098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 08 Dec 2026 16:14:00 -0000
+Message-Id: <179674644021.1765092.14913548153171839892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: jgg
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: groeck
 changes:
-  - ref: refs/heads/for-next
-    old: 6e7e8305f4d2abbb7e6207d1590645c0b0d915f4
-    new: 1d51d64fd95d2ae784474bb524241395dfa9935f
+  - ref: refs/heads/hwmon-next
+    old: cc2408293d92748bf654ca5a026d0dcf484a1c44
+    new: db84a12e4fdc1f2a5fe2ad459b191758bb3d26c6
     log: |
-         686381a0b500ad0c450b90b7721fd1807c52813b RDMA/efa: Report device node description
-         0b8ff34c7e6da9c8334f4959f1591921308d4aed RDMA/cxgb4: fix the length of large fast-reg MRs
-         1d51d64fd95d2ae784474bb524241395dfa9935f RDMA/irdma: do not acquire zero-reference listeners
+         db84a12e4fdc1f2a5fe2ad459b191758bb3d26c6 hwmon: (nct6683) Keep the manual duty cycle if manual mode is set again
          
