@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1131033394452894690=="
+Content-Type: multipart/mixed; boundary="===============4177737089139950527=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Tue, 08 Dec 2026 22:23:01 -0000
-Message-Id: <179676858163.2137295.8045500080882674167@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 22:23:07 -0000
+Message-Id: <179676858759.2137548.6991510765817923130@gitolite.kernel.org>
 
---===============1131033394452894690==
+--===============4177737089139950527==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: e9d78fc6741ac06d438cf64e314c28e57014432a
     new: 06fe740f7becfac128bb83c66326184e2c5ffa93
     log: revlist-e9d78fc6741a-06fe740f7bec.txt
 
---===============1131033394452894690==
+--===============4177737089139950527==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -95,4 +95,4 @@ b59b9d8d190a5cc36495071d774657e6e33238ad mptcp: reclaim forward memory after coa
 29062f1e5fc65f6f73bebc759dd62d313ef1f3cf mptcp: don't charge the backlog twice at accept()
 06fe740f7becfac128bb83c66326184e2c5ffa93 Merge branch 'mptcp-misc-fixes-for-v7-4-rc7'
 
---===============1131033394452894690==--
+--===============4177737089139950527==--
