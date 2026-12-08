@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 08 Dec 2026 16:00:19 -0000
-Message-Id: <179674561917.1738762.2791591209594548540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Tue, 08 Dec 2026 16:03:02 -0000
+Message-Id: <179674578294.1753143.2943424458636138818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
-user: leon
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/usb-fixes-v1
-    old: 0000000000000000000000000000000000000000
-    new: 68d4566f423aa81f56d7d8811dca8682f1dd7ca3
+  - ref: refs/heads/asoc-7.4
+    old: afb974df932a19453a21866f7b536ddbbf780b5e
+    new: 3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce
+    log: |
+         3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce ASoC: rt712-sdca: extend settling time in PLL2 clock patch
+         
