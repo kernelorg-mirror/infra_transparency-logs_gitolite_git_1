@@ -1,74 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============8922232308298007993=="
+Content-Type: multipart/mixed; boundary="===============7134089564695016777=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 08 Dec 2026 08:40:03 -0000
-Message-Id: <179671920362.1289041.4576630906607958652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 08 Dec 2026 08:40:30 -0000
+Message-Id: <179671923030.1290093.14578941714857011636@gitolite.kernel.org>
 
---===============8922232308298007993==
+--===============7134089564695016777==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tiwai/sound
-user: tiwai
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/for-linus
-    old: 6d26ab8551001ce0e6b9f8e916c4847226e76234
-    new: 627cd316a87bc3565058d8fdec33cc1274827f92
-    log: |
-         627cd316a87bc3565058d8fdec33cc1274827f92 ALSA: usb-audio: Skip controls of UAC2/3 mixer units with short bitmap
-         
-  - ref: refs/heads/for-next
-    old: d2725ff1ae17052d2fa9424ae295fc85493d1510
-    new: 6b83cc517fc0afedcdfed86e2611d565ceaa4ceb
-    log: revlist-d2725ff1ae17-6b83cc517fc0.txt
   - ref: refs/heads/master
-    old: 2f091a41db0c4d4574a7c71c8f453930533004f9
-    new: ebd89c12396ef3deade55c44ca3ee049f474e0c5
-    log: revlist-2f091a41db0c-ebd89c12396e.txt
+    old: e3096da55f73c2ed7af3939e7d7251484ed668bd
+    new: 4c103591688fe18ea41546c3ae111e19a279179d
+    log: |
+         4c103591688fe18ea41546c3ae111e19a279179d 6.12-stable patches
+         
 
---===============8922232308298007993==
+--===============7134089564695016777==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d2725ff1ae17-6b83cc517fc0.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-e9a8dd53231bc8ac22f29ba0ab7c9f4bfc645b89 ALSA: usb-audio: qcom: Terminate QMI message handler table
-f5e893897657e4e47efcdca8d7701b0a2a9250ad ALSA: usb-audio: qcom: Fix QMI initialisation and teardown ordering
-617149932c22049b9eae8bbc40c55810cd0ad8fc ALSA: usb-audio: qcom: Fix error unwind in prepare_qmi_response()
-f03b8a15a1c052e85df97f766298fc382e3f4f2f ALSA: usb-audio: qcom: Force final offload teardown on auxiliary remove
-5f7e4fd8e91c53b59123fff26650fe10b173c396 ALSA: opl3: Reject 4-op voices beyond paired range in snd_opl3_note_on()
-ad31cfe145a1d52c32fa75644947beb7f404f65d ALSA: cs46xx: Validate bank and range in DSP download helpers
-2633319b3cc3e143f7233338a43831b408ee4cc1 ALSA: cs46xx: Check shadow_and_reallocate_code() error in module load
-126e665a1752afef3c79f4da0f34b8cfc446770e ALSA: cs46xx: Validate capture hw_params before binding hw_buf
-c15b68316c393b46ebb276dec55cdabc8b49e948 ALSA: usb-audio: qcom: Check all 16 bits of the card number
-3e0fdec8c732334805da0d0957b74d602e179d67 ALSA: hda/realtek: Honor no_shutup_pins in alc225_shutup()
-29f88384694dfdbe01e784f5e6f68653fa5f9533 ALSA: hda/realtek: Fix headphone jack pop on ASUS GU605C
-6b83cc517fc0afedcdfed86e2611d565ceaa4ceb ALSA: hda/realtek: Fix woofer bass on Dell Inspiron 16 7640 2-in-1
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796719227 +0900
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1796719228-a3a09ab37c7b4d79469a274f1730d219eca77cd1
 
---===============8922232308298007993==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2f091a41db0c-ebd89c12396e.txt
+e3096da55f73c2ed7af3939e7d7251484ed668bd 4c103591688fe18ea41546c3ae111e19a279179d refs/heads/master
+-----BEGIN PGP SIGNATURE-----
 
-e9a8dd53231bc8ac22f29ba0ab7c9f4bfc645b89 ALSA: usb-audio: qcom: Terminate QMI message handler table
-f5e893897657e4e47efcdca8d7701b0a2a9250ad ALSA: usb-audio: qcom: Fix QMI initialisation and teardown ordering
-617149932c22049b9eae8bbc40c55810cd0ad8fc ALSA: usb-audio: qcom: Fix error unwind in prepare_qmi_response()
-f03b8a15a1c052e85df97f766298fc382e3f4f2f ALSA: usb-audio: qcom: Force final offload teardown on auxiliary remove
-5f7e4fd8e91c53b59123fff26650fe10b173c396 ALSA: opl3: Reject 4-op voices beyond paired range in snd_opl3_note_on()
-ad31cfe145a1d52c32fa75644947beb7f404f65d ALSA: cs46xx: Validate bank and range in DSP download helpers
-2633319b3cc3e143f7233338a43831b408ee4cc1 ALSA: cs46xx: Check shadow_and_reallocate_code() error in module load
-126e665a1752afef3c79f4da0f34b8cfc446770e ALSA: cs46xx: Validate capture hw_params before binding hw_buf
-c15b68316c393b46ebb276dec55cdabc8b49e948 ALSA: usb-audio: qcom: Check all 16 bits of the card number
-627cd316a87bc3565058d8fdec33cc1274827f92 ALSA: usb-audio: Skip controls of UAC2/3 mixer units with short bitmap
-c6bc429237aae50dd78e34f970e981f95b7e2c41 Merge branch 'for-linus'
-3e0fdec8c732334805da0d0957b74d602e179d67 ALSA: hda/realtek: Honor no_shutup_pins in alc225_shutup()
-29f88384694dfdbe01e784f5e6f68653fa5f9533 ALSA: hda/realtek: Fix headphone jack pop on ASUS GU605C
-6b83cc517fc0afedcdfed86e2611d565ceaa4ceb ALSA: hda/realtek: Fix woofer bass on Dell Inspiron 16 7640 2-in-1
-ebd89c12396ef3deade55c44ca3ee049f474e0c5 Merge branch 'for-next'
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsXwnsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+vHwP/0h7R1z51Ln8KqK+mjBs
+Ce3YTkrW7koTctBXq4qNAnB+YSXtODloAu/wqkyb5H7ddeTJqSqmO/Inq1cdEqf1
++RyralzRnpImBEtDoWNzut9ssorMgHj3HAnbeNIxrg0J7An9Aszm0TgxOgaaPyBf
+YCcuSaDiy93lgwSToQLQ3peJlzLFJwJfac7i0UW2GHY8OkgT4sqgIG/brYMqPZhl
+gGLVZt4V1scr7ViUQgWr8jv6wLdYogKv/hxyxO9TFGbYtTBfu/MTWQ8aqnTfoOaP
+M4K3TIgQmO0cQ7VWk6TYsQ3FbqSP2ODQol/g4F1s37p+ZK62F+25tStT/B1uUGee
+dUO+Rm4XMEKEUhL1V1tBkdZY17z+nPEFCnkV27rWbdza7BATzZfjG0cpbRNsiXLU
+MfIjCsnBsV6CMhffBndvJgi0/uzuptlYqnbch7zc4ha7mOLAcxH3+X0J23yjVF1z
+tEWSr4OPlnUhbywNphIf8aCD4uF0SOT2kK8UWMSNKlTHorfBWm4rt/YSkeBzyRNG
+n2dZzS0Z+dXruDSQmmDJS6xiY/UpjynEN4dQu17pntgbOp9Zzgck1F2jaTyAkFET
+9fMzvNwAmbJ8GX2/YIb86Ap0bTV8SmzmrTpPKvUrzEVdicIepaNHJUcIg9t7b0Rl
+ZYkPBZfysMSP3g0jNAXdVqH+
+=orO1
+-----END PGP SIGNATURE-----
 
---===============8922232308298007993==--
+--===============7134089564695016777==--
