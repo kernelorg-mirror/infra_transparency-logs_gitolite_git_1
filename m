@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Tue, 08 Dec 2026 02:19:01 -0000
-Message-Id: <179669634106.955494.683109641406310373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Tue, 08 Dec 2026 02:34:13 -0000
+Message-Id: <179669725346.967468.12991691960336507106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
-user: akpm
+repo: pub/scm/linux/storage/autofs/autofs
+user: raven
 changes:
-  - ref: refs/tags/mm-everything-2026-12-08-01-07
+  - ref: refs/heads/master
+    old: ae95ab89c2d4a5d3eda1cf5cab44ed7bcf708d90
+    new: f51db854ffaf03ddfc3cecb01a7ac87cf46e8119
+    log: |
+         f51db854ffaf03ddfc3cecb01a7ac87cf46e8119 Update source tree to version 5.2.0.
+         
+  - ref: refs/tags/release_5_2_0
     old: 0000000000000000000000000000000000000000
-    new: 6aa562ff7c86041ed868ff88dfcadf9924c62394
-  - ref: refs/tags/v7.4-rc6
+    new: 8c348df3dc4509e87dff6615ba7d295ca28fab63
+  - ref: refs/tags/release_5_2_1
     old: 0000000000000000000000000000000000000000
-    new: c189fca927b9daba4e8520239454e925e27c1b85
+    new: f51db854ffaf03ddfc3cecb01a7ac87cf46e8119
