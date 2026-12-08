@@ -1,56 +1,74 @@
-Content-Type: multipart/mixed; boundary="===============0350911226534225578=="
+Content-Type: multipart/mixed; boundary="===============8922232308298007993=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 08 Dec 2026 08:39:59 -0000
-Message-Id: <179671919963.1287396.4492911354122959321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 08 Dec 2026 08:40:03 -0000
+Message-Id: <179671920362.1289041.4576630906607958652@gitolite.kernel.org>
 
---===============0350911226534225578==
+--===============8922232308298007993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/tiwai/sound
+user: tiwai
 changes:
-  - ref: refs/heads/master
-    old: 5d0bcd6773326e7a696e70045d14543f7eb14240
-    new: e3096da55f73c2ed7af3939e7d7251484ed668bd
+  - ref: refs/heads/for-linus
+    old: 6d26ab8551001ce0e6b9f8e916c4847226e76234
+    new: 627cd316a87bc3565058d8fdec33cc1274827f92
     log: |
-         e3096da55f73c2ed7af3939e7d7251484ed668bd 6.6-stable patches
+         627cd316a87bc3565058d8fdec33cc1274827f92 ALSA: usb-audio: Skip controls of UAC2/3 mixer units with short bitmap
          
+  - ref: refs/heads/for-next
+    old: d2725ff1ae17052d2fa9424ae295fc85493d1510
+    new: 6b83cc517fc0afedcdfed86e2611d565ceaa4ceb
+    log: revlist-d2725ff1ae17-6b83cc517fc0.txt
+  - ref: refs/heads/master
+    old: 2f091a41db0c4d4574a7c71c8f453930533004f9
+    new: ebd89c12396ef3deade55c44ca3ee049f474e0c5
+    log: revlist-2f091a41db0c-ebd89c12396e.txt
 
---===============0350911226534225578==
+--===============8922232308298007993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-d2725ff1ae17-6b83cc517fc0.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796719197 +0900
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796719197-4c1688336bbbf02927a6873172fccaa94b3a78ef
+e9a8dd53231bc8ac22f29ba0ab7c9f4bfc645b89 ALSA: usb-audio: qcom: Terminate QMI message handler table
+f5e893897657e4e47efcdca8d7701b0a2a9250ad ALSA: usb-audio: qcom: Fix QMI initialisation and teardown ordering
+617149932c22049b9eae8bbc40c55810cd0ad8fc ALSA: usb-audio: qcom: Fix error unwind in prepare_qmi_response()
+f03b8a15a1c052e85df97f766298fc382e3f4f2f ALSA: usb-audio: qcom: Force final offload teardown on auxiliary remove
+5f7e4fd8e91c53b59123fff26650fe10b173c396 ALSA: opl3: Reject 4-op voices beyond paired range in snd_opl3_note_on()
+ad31cfe145a1d52c32fa75644947beb7f404f65d ALSA: cs46xx: Validate bank and range in DSP download helpers
+2633319b3cc3e143f7233338a43831b408ee4cc1 ALSA: cs46xx: Check shadow_and_reallocate_code() error in module load
+126e665a1752afef3c79f4da0f34b8cfc446770e ALSA: cs46xx: Validate capture hw_params before binding hw_buf
+c15b68316c393b46ebb276dec55cdabc8b49e948 ALSA: usb-audio: qcom: Check all 16 bits of the card number
+3e0fdec8c732334805da0d0957b74d602e179d67 ALSA: hda/realtek: Honor no_shutup_pins in alc225_shutup()
+29f88384694dfdbe01e784f5e6f68653fa5f9533 ALSA: hda/realtek: Fix headphone jack pop on ASUS GU605C
+6b83cc517fc0afedcdfed86e2611d565ceaa4ceb ALSA: hda/realtek: Fix woofer bass on Dell Inspiron 16 7640 2-in-1
 
-5d0bcd6773326e7a696e70045d14543f7eb14240 e3096da55f73c2ed7af3939e7d7251484ed668bd refs/heads/master
------BEGIN PGP SIGNATURE-----
+--===============8922232308298007993==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-2f091a41db0c-ebd89c12396e.txt
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsXwl0bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+d6QQAKu9cF1GKs4jUaB1p8L6
-TpTGRuZTlDd6CGklDs7xEq9PaBHxL33TqQD6Nb7KywcV0SkV0cWAvEgerAROiLIu
-execMBzpLXKiOCIg+raDBipZATPSl8/EBFgXrLzQh3b0h5iwcg0zoBp4xEwx86w6
-tYsIDcleJ9//pCI4DwpKcm1G2HneIDvXB9LUNc2UQu1p8K8C1k9vUjiiMjpZpKmm
-37uYB03zZSlpjsOKxcWbbfRi0a2Bur7dXVn4qp4KmiI5l1YkL5Wcd9zyFb94SiGJ
-LUHkyIqmJC6T1MIGJEo6FNv4zUrYajBRIB1q3MiiZEcyur9OLPBXzkFWMS+K6f7r
-d8tJOrNpV9LCLwuVL3864Cej/GGyiX3C9JlOxevPXt2c52+JWzuUfYdf+6MVQWpY
-EdwIKO1W2pB2KIQSd1L8iLmTFIWmh54L0OpjZVAM4+nqFhAV2Afn1buus6SZAID9
-ZTdq0RpNyRITkXDM1ZwGu3jjWI8Umuq1eL83TTcX1iou4akl/0/PKVFhQzdFvjQF
-2jULVblUbGBGB0dugIVPDxUnrgI+tk1LDCmiN6/M8De0pWJHxRdcNUAqWMMsqIDL
-q3LWlAU+gU9l4kp+kpqxxGlw6/GqeQUoCtGwFyyp6AxGIxY2tITzKckORpTvM8K0
-Fm9cZ7xtm7ZTcPZYi8o8evsF
-=BhI1
------END PGP SIGNATURE-----
+e9a8dd53231bc8ac22f29ba0ab7c9f4bfc645b89 ALSA: usb-audio: qcom: Terminate QMI message handler table
+f5e893897657e4e47efcdca8d7701b0a2a9250ad ALSA: usb-audio: qcom: Fix QMI initialisation and teardown ordering
+617149932c22049b9eae8bbc40c55810cd0ad8fc ALSA: usb-audio: qcom: Fix error unwind in prepare_qmi_response()
+f03b8a15a1c052e85df97f766298fc382e3f4f2f ALSA: usb-audio: qcom: Force final offload teardown on auxiliary remove
+5f7e4fd8e91c53b59123fff26650fe10b173c396 ALSA: opl3: Reject 4-op voices beyond paired range in snd_opl3_note_on()
+ad31cfe145a1d52c32fa75644947beb7f404f65d ALSA: cs46xx: Validate bank and range in DSP download helpers
+2633319b3cc3e143f7233338a43831b408ee4cc1 ALSA: cs46xx: Check shadow_and_reallocate_code() error in module load
+126e665a1752afef3c79f4da0f34b8cfc446770e ALSA: cs46xx: Validate capture hw_params before binding hw_buf
+c15b68316c393b46ebb276dec55cdabc8b49e948 ALSA: usb-audio: qcom: Check all 16 bits of the card number
+627cd316a87bc3565058d8fdec33cc1274827f92 ALSA: usb-audio: Skip controls of UAC2/3 mixer units with short bitmap
+c6bc429237aae50dd78e34f970e981f95b7e2c41 Merge branch 'for-linus'
+3e0fdec8c732334805da0d0957b74d602e179d67 ALSA: hda/realtek: Honor no_shutup_pins in alc225_shutup()
+29f88384694dfdbe01e784f5e6f68653fa5f9533 ALSA: hda/realtek: Fix headphone jack pop on ASUS GU605C
+6b83cc517fc0afedcdfed86e2611d565ceaa4ceb ALSA: hda/realtek: Fix woofer bass on Dell Inspiron 16 7640 2-in-1
+ebd89c12396ef3deade55c44ca3ee049f474e0c5 Merge branch 'for-next'
 
---===============0350911226534225578==--
+--===============8922232308298007993==--
