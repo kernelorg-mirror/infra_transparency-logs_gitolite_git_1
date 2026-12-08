@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5233846660381319222=="
+Content-Type: multipart/mixed; boundary="===============5436108681270082139=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Tue, 08 Dec 2026 14:52:33 -0000
-Message-Id: <179674155353.1637456.13959387816479877137@gitolite.kernel.org>
+Date: Tue, 08 Dec 2026 14:52:35 -0000
+Message-Id: <179674155555.1637680.11389098427829112674@gitolite.kernel.org>
 
---===============5233846660381319222==
+--===============5436108681270082139==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,133 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/damon/next
-    old: 6ac37c569a4b200a659fe2620bc86cc9a2dcfab7
-    new: 1d8d42f9b029501627229d7a8300bf65bed0982d
-    log: revlist-6ac37c569a4b-1d8d42f9b029.txt
+  - ref: refs/heads/mm-new
+    old: c3d678a97d8033920cf1ce048dc5aea22c9c81ea
+    new: fb7215802075673f30f2aefe28ccf4e0dfcf94d4
+    log: revlist-c3d678a97d80-fb7215802075.txt
 
---===============5233846660381319222==
+--===============5436108681270082139==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6ac37c569a4b-1d8d42f9b029.txt
+Content-Disposition: attachment; filename=revlist-c3d678a97d80-fb7215802075.txt
 
+f5ed6b20ad03c3de05d90f998401041e5715372d smb: client: use clear_and_wake_up_bit() for the inode flag bits
+8c85b034ff02a8fa6ec0111c68a049e992ca29ef futex: Don't check lock_ptr of an unqueued requeue-PI waiter
+86b669b1d3f045cd803687f2576b888fec91702b ipv6: reject released nexthop object routes in ip6_dst_check()
+622f31147e578d19a509fd55fbbc68119c0f0c77 net/mlx5: fix a stack over-read in the QP debugfs
+eb9a6467fa0ccbf40fd0d92c25b041e3dd821784 mmc: mmc_test: Set "cnt" to the allocated size explicitly
+431f957cb67c29426cd056bb2f3bbcbedb01c314 tcp: fix CA module refcount underflow in tcp_v4_syn_recv_sock()
+911e929f07d35d4ec1727256c6b8b5ddeaf74a86 net/sched: fq_pie: clear memory_usage and flow backlog in fq_pie_reset()
+001879cb06d3a1ace78a2a36f1c8a1024eb39a14 gpio: loongson: Fix potential use-after-free on unbind
+842e752b40bfd8c5becab4edef14e87194abc88b gpio: sifive: Unregister the GPIO chip on unbind
+00d1323b10c6d34d7b47fd9a9da8026c6f43214c gpio: xlp: Unregister the GPIO chip on unbind
+ad3ba870704b545a5093f147fdd6fdcb40b92a43 watchdog: atcwdt200: select REGMAP_MMIO
+21a41535cf1730fb2dceed58d6fbd53f6d297f8a net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
+5aa79ea169d0d1a67a8163db34df13385ce01cd4 Merge branch 'net-mlx5e-fix-null-pointer-dereference-in-arfs_create_groups'
+80a141905909ae1f46938180e7fb8c7291363c9a tls: set the copy cursor before cloning plaintext
+c6e5942759482e446b67f3ee4fd20e9e271d0d31 mmc: core: use GFP_NOIO for SD cache flush buffers
+c37dc36c4bfbf145289be686bd5fe8950c66d83e net/ncsi: bound channel walks by a valid Channel Count
+d372d206e6e0eecbc8b0053617f686ba26d0b1b3 mmc: sh_mmcif: rework sg_miter handling
+9a818e74462a28ebfe698584d5211aab5cdd3887 virtio-pci: Drop inclusion of <linux/mod_devicetable.h>
+2449b912a6d200ec09c25dc597ec42d22d2eea56 virtio_ring: reject a split ring size that is not a power of two again
+11b75af5134b92756e6deb0559889ea894876730 tools/virtio: vringh_test: check that a split ring must be a power of two
+d52fc0d4830d8d81d9cf12630a1cdd307dfc2823 vhost: set dirty log bits without pinning pages on x86
+c74d1bd01a6a624ab2f5796926059852b713c929 tools/virtio: add a vhost dirty log test
+803b45f83129f5140c84b4fa5d8614f4a36ce6b3 vhost: synchronize worker freeing on vhost-net teardown
+b31ad78b6fc87209556621f615020fc02390f005 virtio: Release the OF node when unregistering the device
+083775310ce4fa21fa80f82b852f85de05f30329 nvme-multipath: delete the ANATT timer after draining ana_work
+781066b4224d6fab8523720e0689b224c54d3887 nvmet: zero the reservation report tail beyond NUMD
+b7fa6736fdffd4a04ba18f4c96d926b4e96b66a5 nvme: reject a controller type change on reinitialization
+04dcdfc5a636ae63f5674dc03703c2bf7b8b027d nvmet-tcp: reserve connect header digest and align PDUs
+6d92304f976ec23a7bfcefd505f0993ab5056ef8 nvmet-fc: put queue ref after FCP IOD cleanup
+dec3191a73935e2ed7eadffaa0bd3b723a7122a8 nvme-tcp: fix use of a released socket in nvme_tcp_poll()
+0a2aa9e35308577f38dda20e123592a6354b0eb8 nvme-pci: add NVME_QUIRK_APST_BUF_512 for Micron 2100AI/AT
+5cce12122887aec39b5b9d289cd058c8c5ca2d16 nvme-auth: validate DH value length when reusing a group
+9f333c38eac95cef6e1d54681b010c6531a7dcb2 drm/panthor: Fix NULL pointer dereference in sync signal cleanup
+2b63c96c723cad8a69dc01a40789166199c98275 net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
+b71754065395f87e89e7254f15f8f090c6327e1d mmc: rtsx_usb_sdmmc: allow legacy SD init after CMD8 timeout
+428260df6b8740cfbcbd83c6279109c996366d08 mmc: bcm2835: restore scatterlist after DMA setup failure
+65cf6d500df204cd5bb487773b26c9221d73a247 Merge tag 'qcom-clk-fixes-for-7.4' into clk-fixes
+b2e0423d643818158371825a998401cfd257c74d nvme-pci: wait for MMIO to come back after resume from suspend
+d6beb0073327394bce5777bcb6c7583f9e91714c nvme-fc: initialize result on transport failure
+da4d3b7a809a62d230d05aea80272f7682e890e2 nvmet: fix one-byte overflow in configfs string show callbacks
+76fca30e8d34eb151fcf4f363b51c21b7e8c4709 MAINTAINERS: don't CC netdev on netfilter patches
+62d3c1bdb8c93af2de1978bfaf3ed80cd553ccb0 sched_ext: Reject rq-lock-sensitive kfuncs from ops.sub_caps_updated()
+2f6b5acb51e3a49a32f5b8cc066a871031837d4b selftests/sched_ext: Add sub_caps_kfunc test
+95c201c4d3b78d2a1f273f40b13106a566de6272 Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
+874d50f9be871d1ded0452d3807b04484e7745a6 ASoC: amd: yc: Add DMI quirk for Acer Nitro AN515-46
+d31322f7c0003c4b3cba9d44c85fd73aa877c9f9 KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
+4e29a0c758a9ef3668f7e52305a6727796ff516b KVM: x86/mmu: Propagate the return from kvm_zap_all_rmap_sptes() out of __rmap_add()
+0b135caf3230bc4030c32bb7da5b8d4af64c379c KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps
+c876175f4bb87e3e19c6ecdf9b67beb895fe8bda KVM: x86: Reset local APIC timer metadata on RESET, INIT, and KVM_SET_LAPIC
+20bca73f7af4c9eae0e3a0c52a45549c9c910523 RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding
+42c613825bf235a07d112e50255c14f479814c98 LoongArch: KVM: Flush TLBs *before* dropping mmu_lock
+dc3709f44c9617c9fa6d5d0e71dc5b82f47a57b7 KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding
+27e2443f180a769a6e58a8f3821cacd01325bfc4 KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
+d6d94b952ac457d3c34aad172cacf00ef01eef8c KVM: x86/xen: Pin kvm->mm prior to borrowing mm when setting event channel
+c9c6a91ce0371a7f951c3d2f2bad7bcead6a4840 KVM: Fold kvm_flush_shadow_all() into kvm_mmu_notifier_release()
+fd00a80aa395b803832ebaf1c494d721e9483dbb KVM: WARN if there are in-flight memslot updates when a VM's process exits
+fca5e4804655f39e40cf302ca37f6bd35445881b KVM: Set mn_active_invalidate_count when the VM's mm is released
+c4424cbaaf04f3d3113d838ef836529a533b390a KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying
+389bafa29e91827ee95127c40893e64295e4499f x86/fpu: Bail early from guest XFD update if XFD isn't supported
+28743b52a883547367ca1a8de86ecbc30fd9a660 x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use
+98d7c3da6a83babc4b209656411adde144ba9ece x86/fpu: Ensure guest FPU is resident in hardware when updating actual XFD MSR
+55abfb5917d39e9511ca89d37f86cdc3a1d1797b KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ
+bace70c91d6c6015036c574841bc569a13861fcc ASoC: dt-bindings: qcom,sm8250: add arduino,monza-sndcard compatible
+9ad29504a610161bc226382e88cc89792bba7627 ASoC: qcom: sc8280xp: move Arduino Monza config out of qcs8275_priv_data
+6112677a4669683646ec0a73d8e4919573490e86 ASoC: amd: yc: Add DMI quirk for MSI Crosshair A16 HX D8WGKG
+b3d348de3e99733c0791740914ad387e25145243 netfilter: nft_synproxy: only handle pure SYN and ACK packets
+fe32ee624fcc48f85bd798e37929ad110216ca71 netfilter: conntrack: limit master chain depth
+09ef4f3696ff1ef50ff5fcf521ac33a7d4317246 netfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack
+75dc1bad7897766e722e1552e5408e2497d6be36 netfilter: bridge: detach conntrack template on invalid IP frames
+3b09b4aa5f5464748d1e6ff354cfe4c8296c223b netfilter: synproxy: fix double tsoff application in server ACK TSecr
+ee5c04c7d9d5cefd08ca7eb6e9bf434fecf44f92 netfilter: nf_tables: only disable tables on a dormant transition
+19cc08c1a6a650f8e54c0461ff198be6448f425d Merge tag 'clk-fixes-for-linus-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/clk/linux
+b3e10ca0463a31a31282876e7c04393467afa074 pinctrl: amd: Correct irq-enable readback poll timeout
+8cc8b1b3b062ad9031f1cb444763666f349c9eaf watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops
+fcf40733391f2c27a55c6d6357af43dec509f8f5 net: mlx4_en: report the actual RX classification rule count
+5e3ff7927b61387cca90e4da7c5f63e3feddd8b8 net/sched: sch_teql: unshare the header before writing and fix retry strip
+b2b011d3d9cd7e01308ba8fa5775dcd1f2f11f70 sched_ext: Fix unbounded format string reads in the bstr kfuncs
+5b5339693f00c2479d45a941b54875e4e67307bb MAINTAINERS: update ibmveth maintainers
+ee5c8fcd02634e5a694f7fdcd352a0b0eb90de6a net: skbuff: limit folio refcount when copying skb frag references
+c4c0e59c6b75b620af0bbfd09417c4b314cf658f net: skbuff: limit folio refcount when rearranging skb frags
+7cdb6670b716c39b1fdb7e033d2f0f2b5d602ba2 net: skbuff: limit folio refcount when splicing pages into skbs
+ee511454c59ba3d8a5a8e4118dcc659204db81ba net: skbuff: limit folio refcount when splicing from sockets
+656683f2e292a8ab28b1863a9a8aa0f9417b58a5 Merge branch 'net-skbuff-limit-pagecache-folio-refcount'
+290165095b08c2245d751f9d4a188b5e602c2bb2 bpf: Prevent reopening BPF token inodes
+12e84ae1e0bd1f221eb804ecfa2a1e2105270015 bpf: Clear invalid tail bits when populating a cpumask
+d42a18aece311f80ce8395e6fcff33c3a7c03216 drm/i915/pps: Reject eDP ports whose PPS is already in use
+6649289ce691dfee787c3e5f3467f7cfd8bcec2b ALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()
+097bfe6923615945822c00eb7a1f6a2e00f63d98 ALSA: hda/realtek: Restore headset mic COEF and restart HP JD on init
+fa538061ca584f76bc93ba5c249e75445ed712c9 ALSA: us144mkii: Do not submit a MIDI URB when there is no data
+052a737e3ac2ec487f8e85b08f973779354b34fe ALSA: usb-audio: Add quirk flags for NexiGo HelloCam Lite webcam
+8e7597b1fdca4ebb8cd95d840b83070c6b65f4d0 ALSA: hda/realtek: Add mute LED quirk for HP Pavilion 14-dv0xxx
+44223fae126a4bdc39fed9d4462d3da2ed0eb2e4 ALSA: hda/realtek: Add mute LED quirk for HP OmniBook 5 16-ag1xxx
+88b81036cdd3f0920fcc9e4317b854abfe2fc6a2 ALSA: usb-audio: Fix Scarlett 8i6 Gen 1 router source numbering
+0d5c191586820816616028040f7facb21c2ecef9 ALSA: ctxfi: wait for a running system-timer callback in the free path
+32ef7b4de77b3462b1d784efecd2fcfd79ac9884 can: j1939: avoid address-claim timer deadlock
+0495e9b28d47d73bc8db82f646eb1b4c4ce1f890 can: j1939: do not pass a NULL skb to the socket layer
+f8308e0e371505b0fee91e114aa4b6d2cf3481c6 can: j1939: return 0 instead of user value in j1939_sk_setsockopt_flag()
+4840da2019ad262ce30a050f7679cfbc48d5039d Merge patch series "can: j1939: fixes for net"
+7d0dce6d8913d06fd0789cafebc184ce96b4e631 KVM: s390: Don't kick vcpus for floating IRQs that are no longer pending
+90fecf4749729166fc823ffe101d27e595cb5fde tcp: drain the queues of a listen() that fails
+767e6df884410553d22b576302e9b79487978645 mptcp: drain the queues of a listen() that fails
+0eee4a53c8b27955b640bc424187ae13922e92aa mptcp: clear inet_opt in the child of an IPv6 listener
+308bf0d44e1d9e3d28c668f30f81f985c30612ee mptcp: fix use-after-free of the subflow context on the delegated list
+7f1c51dce304a19ea03580f4ddcb5c2b3c0229bc mptcp: leave an orphan's DATA_FIN to the worker
+78289c2e39ef95cccdf24873f92258830a4c95de mptcp: don't leak an orphan when the PM closes its last subflow
+fc9aa6e5c0fa57edd281f9e892e300d5c25c5b28 net: add __sk_net_refcnt_upgrade() with a GFP mask
+724ee40d2dda521f5d558e8905d2a5d503042602 mptcp: pm: don't let listeners pin their netns
+ff3a60db8ee81cae9e4282b54c0ab979f5624153 mptcp: initialize drop_req in subflow_init_req()
+84050f6a68923399b51c67bfb2275f6740fd3ddf tcp: do not pass a BPF reqsk to an MPTCP listener
+d73525e6950b982fb67c74a1a64163529305a003 Merge branch 'mptcp-misc-fixes-for-v7-4-rc5'
+90c5a96aa301b1877f8f25b4d1d7244264569fe7 xfs: move _right_neighbor_result trace before erroring out
+c4f79502c168f1694109ab91afa5e57a678787e1 xfs: force all shared extent swap to use rmap shared path
+98a283a1f3d66342eea6d766a836eaf23694e0a0 xen-netfront: unregister the XDP rxq before destroying its page_pool
+7903980261cb4e87fdbb8b523a06d98fc0571783 net/mlx5: HWS, fix action STE double free on rule update
+5e42db3b6a25a91d8361af84705a835f710a9c64 drm/i915/cdclk: Fix 2 PPC hscale adjustment for min CDCLK
+dfd4ce60416c46e4ce997300a77c54029d2f25e5 iomap: don't update i_size of block devices on buffered write
 35258949f900d8719f7d11683bc4fd7edeb1f815 vfs: fix file_getattr hint to request xflags
 d9a8b561f8d3954b6973b4251d892e3a029ec7e1 statmount: retry an overflowed seq buffer before any other check
 d07b26fe7c1c253b04aa4df4f89f4f3fb416df9e smb: client: fix -EACCES when creating read-only file without O_EXCL
@@ -934,121 +1050,5 @@ ec93858b147ccf82de51a74de25c3d7c167d91d0 mm/memory-failure: fix races when handl
 21c30dcedce3e823967092d41184a50840f0e1b5 mm: list_lru: fix XArray node leak at destroy
 6c792a3b57854a755ab6afe9e0a776728f973348 mm: list_lru: charge per-memcg lists and XArray nodes
 fb7215802075673f30f2aefe28ccf4e0dfcf94d4 selftests/mm: check mprotect return values in soft-dirty test
-d5364c4716af2f6487d9252fdeee55536c00242d === mark start of DAMON hack tree ===
-2e5c7020f9eca20e0b79a0656d412e96623abebb add -damon suffix to the version name
-cec71d9133fe4a4985555558c10deef5e4aa2381 === hotfix ===
-6766b1329a9b5f8f8c8f1181c7b0b00882d57e8c ==== hotfix repost 2026-12-07 ====
-5ec80d853f4a5c012706213388e4244a27b1c18e ==== [PATCH v5 0/4] mm/damon/paddr: prevent address wrap in action walks ====
-eaec9f98043c3da13db36d8c6c8441e88d9cf312 === hotfix rfc ===
-45f65872fdbca2162094ebc83a7d03cf539c97ea ==== infinite folio walk fix ====
-615a03fa5d488c6dd537468363792cb05f7598a1 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
-a20a35610914bcdeeef4fe842099bd8ddc9795ac mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
-83e14cf7ed36c4be42a4c0627d5175e160a534e6 mm/damon/paddr: remove unused memblock.h include
-86187d4e43bfaf1019b96d8ef9a90b5897340e0d mm/damon/tests/paddr-kunit: remove unintended diff
-0393baae316987f2d835dc20caa8dd7f9247ebd9 === non-hotfix ===
-dff827ea03203f38903478e7114a17eca098fc49 ==== non-hotfix repost 2026-12-06 ====
-83ec44c308085537a84a0646973daacdcdc777bc mm/damon/core: preserve deadlines when tuned intervals are unchanged
-3ee9033b14fa92aabe1ff6bd4f3e71b0638b0649 selftests/damon/sysfs.sh: fix typos in test messages
-e56aa495f4cb899734283683783772f69161f520 selftests/damon/access_memory: disable THP for deterministic access pattern
-15e1c2c4bb102cdc3b21c60cb9de3390ac81193a === non-hotfix: rfc ===
-6a08b1c6370692b63e5ccbcadd869986e325b8a4 ==== damon_reclaim default param vals update ====
-454728ab3d62122a481ee53db9aae08ee8ade13f mm/damon/reclaim: enable monitoring intervals auto-tune by default
-d484ca984f8ab436e0ed7388827fafca13b3ce2c mm/damon/reclaim: set memory PSI 0.05% as default quota goal
-aa287ff5732f91f1bb3230bd0d4efda048a9ed4e mm/damon/reclaim: disable watermarks by default
-091f82506268449e6eb573b1a959192714a54c2c Docs/admin-guide/mm/damon/reclaim: update for changed default parameters
-c6e4e4692facf5a6a8839d6b0d5f2ebdfc1fd350 === hacks in progress ===
-371fbe43b42c28e13102d75f1118748356361c6d ==== CONFIG_DAMON_AUTOTUNE_PARAMS ====
-f838d025d906c1f75bfec43acff863e137434fed mm/damon/Kconfig: add CONFIG_DAMON_AUTOTUNE_PARAMS
-dbe50b117783c25e6bfb8a7f39c5f1d81a91fa3c ==== fault/report-based monitoring for per-cpu and write ====
-e2dde4ef80d9a31aa1322d45268c9c03eddd2c43 mm/damon/core: implement damon_report_access()
-76e262bbb8067d5f4b0cc7e9941c9635ede8dbb7 mm/damon: (fixup) fix typos
-b70e4f8a7db633ec9a4eb6d4386847f8f70f5206 mm/damon: define struct damon_sample_control
-59dc8d79f6179874cce174803631604667ebd001 mm/damon/core: commit damon_sample_control
-725fe07613c631fb5c8af788e88773e3bdd9c921 mm/damon/core: implement damon_report_page_fault()
-81ff8a68c4472ed382bce3ce16bd4c9d5e0268f7 mm/{mprotect,memory}: (no upstream-aimed hack) implement MM_CP_DAMON
-267f579b85a8c8a27d612b4afa686087ce9bb918 mm/damon/paddr: support page fault access check primitive
-af194f325276cd3f7bcc3fed141a00021fce455a mm/damon/core: apply access reports to high level snapshot
-1e656dad71aaa25ba1c6a5c08f2ce3a59b4a278f mm/damon/sysfs: implement monitoring_attrs/sample/ dir
-ddc6736c681ef82cd2c73b4c97a968527b23d919 mm/damon/sysfs: implement sample/primitives/ dir
-0f9cf1d12899657293dd7c40db70c0ece69f28cd mm/damon/sysfs: connect primitives directory with core
-950dd3f5e96a46079c9a78c66237548c0d9a5b21 Docs/mm/damon/design: document page fault sampling primitive
-1996d04cec97cf7c128e2d08a6977058e2c08e82 Docs/admin-guide/mm/damon/usage: document sample primitives dir
-95e79f05dbe16683beff25ee61c455a833eccf51 mm/damon: extend damon_access_report for origin CPU reporting
-12210e691b5503815cc4cc17f4171f51f65fc35f mm/damon/core: report access origin cpu of page faults
-1335b914579b6ba365d4334787830365ae831f82 mm/damon: implement sample filter data structure for cpus-only monitoring
-73f9b32ed26ce297981947d1afa0540df931cfb0 mm/damon/core: implement damon_sample_filter manipulations
-89f532f682507209accc46fa575ead6218e09c61 mm/damon/core: commit damon_sample_filters
-2f4251149219fd04766fd8c6b379af9b7d47ca93 mm/damon/core: apply sample filter to access reports
-5a694219201fad43af54a9ed5672ffaf03f18a94 mm/damon/sysfs: implement sample/filters/ directory
-dc56cb2c71e54629931dbbf84b7f7e484a1059cb mm/damon/sysfs: implement sample filter directory
-61a7058aa474d71f83dc60ef4db82b26ab1e5df4 mm/damon/sysfs: implement type, matching, allow files under sample filter dir
-48f9cca8ba7c1d39a8c4aa68d000ae376ac9f5aa mm/damon/sysfs: implement cpumask file under sample filter dir
-5fad8d97b33d12626f635a1024c8e4fb008dcfcb mm/damon/sysfs: connect sample filters with core layer
-3f5abd0711fa23bf4e5772448a7eb1dc07eab8c6 Docs/mm/damon/design: document sample filters
-c6590dcaae029aa93a41a2d4b24aa934981f32c8 Docs/admin-guide/mm/damon/usage: document sample filters dir
-fa4545e770a836a543c46fc61f19e9fe062d3556 mm/damon: extend damon_access_report for access-origin thread info
-160f28c1e42a91650be11d9f1800dbb3c33a4b62 mm/damon/core: report access-generated thread id of the fault event
-64baa7660f8623ed8f609b74c1623fa5b507a0d9 mm/damon: extend damon_sample_filter for threads
-09f01561619c48091d264e6f154f95b92e8f224a mm/damon/core: support threads type sample filter
-0acabfb0bd172f4d1578f4d8d270bef761fa7eb0 mm/damon/sysfs: support thread based access sample filtering
-2b07ee29bbdaa4f70370d1da429881eb3d7edd38 Docs/mm/damon/design: document threads type sample filter
-0e95ca8e526acc6a8e411dd95391154f624a63d4 Docs/admin-guide/mm/damon/usage: document tids_arr file
-061ac9499f8dca0cac47edc4caf9ac548f977d10 mm/damon: support reporting write access
-35118ee9e327bb36c767c1668a5ad76a95db5f58 mm/damon/core: report whether the page fault was for writing
-ae659bcd494bfe44421642d3c5c910e201d27f0a mm/damon/core: support write access sample filter
-9f96a30def1a7402fc36639c280e11bb6d41ca10 mm/damon/sysfs: support write-type access sample filter
-4fdb3fd4acff985392d53b285afa036ff1bed878 Docs/mm/damon/design: document write access sample filter type
-c80d2cbaaaffc77000dc760414315140910980ae mm/damon/core: elaborate access reports dropping behavior
-6faddb1f411e81b0eb1c94259ce1f2074fc551b0 ===== fault-based vaddr monitoring =====
-19d53f82882921bd4ae0497c330104f85552910c mm/damon: rename damon_access_report->addr to ->paddr
-f540db16979e6f898b7c0bddd87ec7c782cfca5d mm/damon: extend damon_access_report for virtual address
-3c2ced606dd897e0d5a602ca43cb39c93e4fc622 mm/damon/core: set damon_access_report->vaddr from page fault report
-1c737c97804d7cd958b8ab4b665c8850219673a2 mm/damon/core: support vaddr reports
-abe965e61295f280b3e36beaffde99a6ca8cbfd4 mm/damon/sysfs: move sample directory code to sysfs-sample.c
-0506b231d8bc94abc5af385e8f3ed8a6af8abc0f ==== docs for DAMON and mm ====
-36c312d4a1271d7f149ce3ce2aecd6d38ded9ead Docs/mm/damon/design: add table of contents for overall and DAMOS
-13666fecf0822e806df2e4cce313a1978cca9775 Docs/process/2.Process: Update mm tree URL
-b30d98c7cd705fa82f6c0cc44af5b6603b781302 Docs/mm/damon/design: add API link to damon_ctx
-e8669e2996bf0a1d622d7172950e8c6dd551b9ae ==== ACMA ====
-7c39f0d42c051163d12e089e5ef6b804e230ffde mm/damon: implement DAMOS actions for access-aware contiguous memory allocation
-200d9dc977ecedb3f92b6fd0e433c100a82ebb1a mm/damon: add the initial part of access/contiguity-aware memory auto-scaling module
-6759962053d4115cef8484b2441a19072a51cc89 mm/page_reporting: implement a function for reporting specific pfn range
-5af8bc75d3b598c071c5852a6068b9231121709e mm/damon/acma: implement scale down feature
-e1ba9710aed34c848ca83f37199a55c92319095e mm/damon/acma: implement scale up feature
-97730f9cb720078b928dc6520fe64428094c66ff drivers/virtio/virtio_balloon: integrate ACMA and ballooning
-eb7e56c5f766e6af49812dc8dc5acf0d6948f26d mm/damon/acma: assume damon_stop() to always succeed
-7bebfb8495956699ebc7d4927a6555f127adb181 ==== uncategorized ====
-f449a652d0cfda80f0f0ea0bd6d41e687301465a mm/damon/core: add an hacking idea concept interface prototype
-19863a6e0252f1586c1d191ba7215e7dc6aee6ed mm/damon/core: restrict total_charged_{sz,ns} to avoid overflows
-0d20d17a7c0b60726929654244136c1d1e29fc2a mm/damon: unconditionally trace damon_region_aggregated
-597da2a4e580c211e3048f14c6630c3675b318a8 mm/internal: update vma_address_end() comment for removed vma_address()
-c252ffb8d0b103fe18fbef89d27b3ee851670469 mm/damon: introduce DAMON_PREP_SET_FLUSH_PGIDLE
-f3c4a8c6b2d3a226a87555232ea4c91e306b8992 mm/damon/core: handle invalid target in damos_fix_stale_charge_pointers()
-12d7e7e9b3cbd5ec64ff1a6d8b4642519bfc6b0a mm/damon/core: introduce damon_estimated_memory_bandwidth()
-c47159ad8d4d2ef694828f825b6fdd5f98fd6eac mm/damon/stat: use damon_estimated_bw()
-f3f9b8a74351f1d1fa7c2280bbe6b626ac97484c mm/damon/core: introduce damon_idletime_pcts()
-ad3b00b60ed87253c876be2a45add789bc2e4b2e mm/damon/stat: use damon_idletime_pcts()
-5b6922f039d505df2eaa122d1c5abf1be5fb9b82 Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles
-1055c2afef95770fa923f1eefadd25e8f878221b Docs/admin-guide/mm/damon/usage: rewrite context directory
-f67bedc763e5d2a3669cc6a2bce361b6c8f60ec8 Revert "Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles"
-f26a01771f15ba7278940648e0486aa5e67d18a3 Docs/admin-guide/mm/damon/usage: update for estimated_bw
-2578ce3088bb5ed5d45bdc574f7ecb24e249a862 Docs/admin-guide/mm/damon/usage: update for idle_ms_percentiles
-8e08ef6f9f005af8ce96a39d2976b5c03ab7be72 mm/damon/api: introduce DAMON_REPORT_TYPE_NONE
-c0ac3ba400c8c3172436dd9b5776fd7c4d74b435 mm/damon/core: mark initial reports in report queue as invalid
-611fb499a76161b394e1c084f1b4522ae4f6182a mm/damon/core: make damon_report_exist() read all valid reports
-7b935fc19d2d698e804177457e79af01af0216d6 mm/damon/core: do not update damon_report_queue->nr_reports
-3ad21e1e53e4ca8126a7dd583a74ac9485309d10 mm/damon/core: remove damon_report_queue->nr_reports
-25dfb16edbd7fbb7be5d2e867d8180daae8ae992 mm/damon/api: introduce damon_report->seq
-fb0e187c41d910b119d5b229c151a8617d148bf9 mm/damon/core: initialize damon_report->seq
-40f7b2ac635f5408287470ace272b332e318c18d mm/damon/core: use dst_report in damon_submit_report()
-731aaa565cfe8c35bcbb6b0da59198351000ceff mm/damon/core: increase damon_report->seq in submit_report()
-9374e16e42305d6a51ae4fc262275a7152699c9c mm/damon/core: use damon_report->seq from damon_report_exist()
-c1e31618a9481ef8940e6d3d46c21d0ba78c02f8 mm/damon/core: make report_queue->tail atomic_t
-fb99cdc6de35bfdc67973ccd9fdbd8cc7cfd91a2 mm/damon/core: make damon_report_exist() lock-free
-d60c672416f756a99f14d1b87caa3b2acef2849a Docs/admin-guide/mm/damon/usage: link producers/ hierarchy and section
-b807861a6dc75369727d4713b8b387a59e49c850 mm/damon/sysfs: setup default producer report type as user_report
-3136d5820c1e6fa9fb1fdc61915c4a22865dd64c mm/damon/core: compare probe_hits in damos_apply_target() region merge
-372897d9b861f40866fbbae5e9e425571f9b67fb mm/damon/tests/paddr-kunit: use human readable numbers
-1d8d42f9b029501627229d7a8300bf65bed0982d mm/damon/core: export damon_phys_addr()
 
---===============5233846660381319222==--
+--===============5436108681270082139==--
