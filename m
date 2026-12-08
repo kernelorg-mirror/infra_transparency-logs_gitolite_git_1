@@ -1,28 +1,32 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 08 Dec 2026 14:22:11 -0000
-Message-Id: <179673973187.1609348.3496691431946154656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 08 Dec 2026 14:27:04 -0000
+Message-Id: <179674002425.1613440.4400298287443740106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kvms390/linux
-user: borntraeger
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: mmind
 changes:
-  - ref: refs/heads/next
-    old: a6fbf0475911839fbb72d09048abe50a28c548e5
-    new: 467dd748916e3ea16dd7a465c6330004cf27e55d
+  - ref: refs/heads/for-next
+    old: fad488104db99ac86a6fcdca33afa0be807525c2
+    new: 67d697dbcada833aa6c3e02740cf253b1dab6976
     log: |
-         1a7ea952d5f17dc59c9efb4fd7d06fda090dbdab s390/sae: Prepare handling host interrupts during SAE execution
-         36671d962bc716c3e15281a933d0a2723a8ec648 s390/sae: Add sae_entry and sae_exit symbols
-         2490db796a2087e3030759db5088ee4258dd8400 KVM: s390: Share mcck_volatile_info between KVMs
-         a050ff97ac7452e93d89dd24b2d32923862de94f s390/irq: Add kvm_exit callback for arm-on-s390
-         545d8d69270360e97c2a7594674272013114d329 KVM: s390: arm64: Enable host irq
-         94fc9a70b483b74fc67462165a222c50df358530 s390: Rename CIF_MCCK_GUEST to CIF_MCCK_SIE
-         96a14cffd78896cdc03d6318bc50b9c6dcf1b282 s390/nmi: Handle MCCKs for SAE guests
-         db9ffbe080ece1f43a9217b077e852d35f89cab1 KVM: s390: arm64: Enable SError injection
-         6a44fe43b3f9682bf86ad77f2350ba7336e8bdcd KVM: s390: arm64: Enable mcck forwarding
-         467dd748916e3ea16dd7a465c6330004cf27e55d s390/perf: Recognize SAE guests
+         89e4c72e8bb2074b71d030320aeb9c24705453b3 arm64: dts: rockchip: Add Battery Gauge to Anbernic Vita-Pro
+         63fff27f6d0b37b09ccb8e081f1800e6ade95b15 dt-bindings: arm: rockchip: Add FriendlyElec NanoPC-T6 Plus
+         c95d6b7b0ce910073433dc6b80f672593ef55364 arm64: dts: rockchip: Move sound cards to board files for NanoPC-T6
+         bd0f93580d52299aea79df31ecafd4e5b2f8e79b arm64: dts: rockchip: Add support for FriendlyElec NanoPC-T6 Plus
+         67d697dbcada833aa6c3e02740cf253b1dab6976 Merge branch 'v7.5-armsoc/dts64' into for-next
+         
+  - ref: refs/heads/v7.5-armsoc/dts64
+    old: 1fe61c1fe3e2cbc365a87eeccb03dcbb9677bb09
+    new: bd0f93580d52299aea79df31ecafd4e5b2f8e79b
+    log: |
+         89e4c72e8bb2074b71d030320aeb9c24705453b3 arm64: dts: rockchip: Add Battery Gauge to Anbernic Vita-Pro
+         63fff27f6d0b37b09ccb8e081f1800e6ade95b15 dt-bindings: arm: rockchip: Add FriendlyElec NanoPC-T6 Plus
+         c95d6b7b0ce910073433dc6b80f672593ef55364 arm64: dts: rockchip: Move sound cards to board files for NanoPC-T6
+         bd0f93580d52299aea79df31ecafd4e5b2f8e79b arm64: dts: rockchip: Add support for FriendlyElec NanoPC-T6 Plus
          
