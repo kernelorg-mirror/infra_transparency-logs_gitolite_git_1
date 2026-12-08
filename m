@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 08 Dec 2026 12:33:09 -0000
-Message-Id: <179673318977.1504048.8399942242817101220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Tue, 08 Dec 2026 12:44:29 -0000
+Message-Id: <179673386959.1515423.6484009338777412415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/for-next
-    old: 26cc0c0a3c3d23110742bc5b90836371cb6a3990
-    new: edb173a67e8f26bff7280915c6e327f5ab8b10c8
+  - ref: refs/heads/asoc-7.5
+    old: 1cf1e9870a3f7cff68d7203abe05fede02f65a47
+    new: 4cff16d8a1af9a724150a3a2e0ce585b50178519
     log: |
-         2be9dd043c0fd9ae6b80fa1a9a7fb7412effc664 hwmon: sy7636a: read the temperature only while the rails are on
-         44cfcb842e40f7bfbeb0b56aad614f7b7738e291 Merge regulator-linus into regulator-next
-         edb173a67e8f26bff7280915c6e327f5ab8b10c8 Merge regulator/for-7.5 into regulator-next
+         4cff16d8a1af9a724150a3a2e0ce585b50178519 ASoC: tac5xx2-sdw: add missing 2-byte registers to tac_sdca_mbq_size()
          
