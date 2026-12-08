@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-Date: Tue, 08 Dec 2026 04:41:09 -0000
-Message-Id: <179670486945.1070753.14256419399033556393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Tue, 08 Dec 2026 04:59:18 -0000
+Message-Id: <179670595835.1083423.11292506042929576140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-user: jarkko
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/main
-    old: 8253008cbaff2672fb341ec00beb861e5801fe60
-    new: 5fcc2074e3c0566b756afee9570968c5b41fe088
+  - ref: refs/heads/master
+    old: 232afbc4454e90d94731e87e5f0f30ea8c77ba70
+    new: 788d2259302d722676588331e41fee5eac166f38
     log: |
-         6d25fcf33bfcb17d62db3bdf0efeb3c4a0b10132 br2-external: Carry the systemd runfd series
-         5fcc2074e3c0566b756afee9570968c5b41fe088 br2-external: Carry the Podman runfd series
+         681d905d434ccc7140d229d152bfa5786a92398e foo
+         788d2259302d722676588331e41fee5eac166f38 foo
          
