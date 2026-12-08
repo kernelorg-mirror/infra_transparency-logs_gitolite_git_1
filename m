@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 08 Dec 2026 03:11:53 -0000
-Message-Id: <179669951391.1000482.15499311692687762300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Tue, 08 Dec 2026 03:12:04 -0000
+Message-Id: <179669952479.1000807.12507701895318162322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: willemb
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/main
-    old: 16b0459c5be9f7fc9343af374e2674273e23eefe
-    new: 39920e20d7e3adea0ae70955bd7984d7f54c9c16
+  - ref: refs/heads/runfd
+    old: f51064972c6419579e2c9aaccb0eac0141d01f4f
+    new: df7a49b33a8e58f0e24324393c75855083e181cf
     log: |
-         39920e20d7e3adea0ae70955bd7984d7f54c9c16 tcp: Skip congestion control updates for the same instance
+         df7a49b33a8e58f0e24324393c75855083e181cf selftests/runfd: A model-based kselftest
          
