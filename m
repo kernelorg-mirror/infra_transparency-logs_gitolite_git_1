@@ -1,20 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 08 Dec 2026 19:35:36 -0000
-Message-Id: <179675853674.1990818.9770097415859516380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mic/linux
+Date: Tue, 08 Dec 2026 19:36:34 -0000
+Message-Id: <179675859491.1991798.16676478943747549501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/regulator
-user: broonie
+repo: pub/scm/linux/kernel/git/mic/linux
+user: mic
 changes:
-  - ref: refs/heads/for-7.5
-    old: 056199e585db5c42c82818766045ac4de8e2c28d
-    new: 58923470654463e0ed2709a6dd42a757c7806069
+  - ref: refs/heads/next
+    old: e5576cc03373f8fe28d4f4aa26a0d5ef753b7ca9
+    new: 9a4cba6130875374ce702a6f14f8e1c59a54df8e
     log: |
-         d0e01f8aa6f706a063c47a4b2ae6eefee46fe3d2 regulator: qcom_spmi: Initialise OCP work before requesting its IRQ
-         58923470654463e0ed2709a6dd42a757c7806069 regulator: rpi-panel-attiny: set regmap before registering regulator
+         1f254126abb247b17b352258a11e145cc4722e94 landlock: Document the risks of sharing io_uring rings
+         19340521291eb86a1374d66d33f7f98ff32120e3 landlock: Document the access-control threat model
+         3f723025d58675e6c3493a29790865d1e5b6a203 landlock: Use TASK_IDLE in the TSYNC task work
+         7751363ddcea8fc1e28602d2fb600e9bf64f31e7 landlock: Wait for the TSYNC siblings in TASK_IDLE
+         cb4982b54332c51c52c590e2a72f26b69cba8dc0 landlock: Serialize TSYNC without exec_update_lock
+         9a4cba6130875374ce702a6f14f8e1c59a54df8e selftests/landlock: Add a TSYNC test with a sibling in vfork()
          
