@@ -1,40 +1,29 @@
-Content-Type: multipart/mixed; boundary="===============8632369506614049269=="
+Content-Type: multipart/mixed; boundary="===============4742565463453117394=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Tue, 08 Dec 2026 15:50:48 -0000
-Message-Id: <179674504847.1689451.8796774350938211207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Tue, 08 Dec 2026 15:51:22 -0000
+Message-Id: <179674508287.1690030.6046455519778291226@gitolite.kernel.org>
 
---===============8632369506614049269==
+--===============4742565463453117394==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/next/linux-next
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 user: broonie
 changes:
   - ref: refs/heads/master
     old: 065bc586f60ad077f3887e9d1ebf3b8b9600aecf
     new: 9506959bd8b31926e29de94eb4edadf4ff2b1653
     log: revlist-065bc586f60a-9506959bd8b3.txt
-  - ref: refs/heads/stable
-    old: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    new: 36727e33dc6a7655d52370afb22696a0b418d70c
-    log: |
-         266bb18a180c86e80a4f9fcccbb91cb3b15d1fa2 userfaultfd: remove the unused waken flag
-         13781efe819fdb9a5f5b786f7711214566dde6f0 ath10: set 'hw_restart_disconnect' for qca6174 hw3.2
-         36727e33dc6a7655d52370afb22696a0b418d70c myri10ge: fix arm64 build error
-         
-  - ref: refs/tags/next-20260908
-    old: 48fff903dc0a9a920185d43c07ce7ee63a8692e7
-    new: 0000000000000000000000000000000000000000
   - ref: refs/tags/next-20261208
     old: 0000000000000000000000000000000000000000
     new: acdfbd9e79e3d328c13ef9268bd9d4713c778cf1
 
---===============8632369506614049269==
+--===============4742565463453117394==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1065,4 +1054,4 @@ ada8a0c852321e84179287f830452efcadc166f1 Merge branch 'agents' of ssh://git@gito
 f6fe43d2985289a7076c7bd7a365352a93c9011c iio: max320210 Fix missing header in max30210
 9506959bd8b31926e29de94eb4edadf4ff2b1653 Add linux-next specific files for 20261208
 
---===============8632369506614049269==--
+--===============4742565463453117394==--
