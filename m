@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============9103962170431791888=="
+Content-Type: multipart/mixed; boundary="===============7214804499429931326=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jgg/iommufd
-Date: Tue, 08 Dec 2026 16:07:07 -0000
-Message-Id: <179674602786.1758611.10866471171385180156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fwctl/fwctl
+Date: Tue, 08 Dec 2026 16:07:09 -0000
+Message-Id: <179674602966.1758794.6030344731301512320@gitolite.kernel.org>
 
---===============9103962170431791888==
+--===============7214804499429931326==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jgg/iommufd
+repo: pub/scm/linux/kernel/git/fwctl/fwctl
 user: jgg
 changes:
   - ref: refs/heads/linus
@@ -20,7 +20,7 @@ changes:
     new: 36727e33dc6a7655d52370afb22696a0b418d70c
     log: revlist-fe6ff8d5d675-36727e33dc6a.txt
 
---===============9103962170431791888==
+--===============7214804499429931326==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -753,4 +753,4 @@ bb8d40b86d3f662f4ada53fcc36853d0f879821a Merge tag 'sched-urgent-2026-12-06' of 
 13781efe819fdb9a5f5b786f7711214566dde6f0 ath10: set 'hw_restart_disconnect' for qca6174 hw3.2
 36727e33dc6a7655d52370afb22696a0b418d70c myri10ge: fix arm64 build error
 
---===============9103962170431791888==--
+--===============7214804499429931326==--
