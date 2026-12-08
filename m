@@ -1,32 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Tue, 08 Dec 2026 16:45:50 -0000
-Message-Id: <179674835088.1798251.2681526682407862641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tnguy/firmware
+Date: Tue, 08 Dec 2026 16:49:15 -0000
+Message-Id: <179674855589.1799846.6067985388428581040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/tnguy/firmware
+user: tnguy
 changes:
-  - ref: refs/heads/asoc-7.4
-    old: 3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce
-    new: 29993a4d8c8d0338246ffd01e99e40221fa64d9e
+  - ref: refs/heads/main
+    old: 12872b0a1ee5bca4127e921ec1a39d585561f347
+    new: a77c4f614c21734cc2463ba4a17403858c0fa001
     log: |
-         29993a4d8c8d0338246ffd01e99e40221fa64d9e ASoC: tas2783-sdw: only split the stereo stream when the amps share a link
-         
-  - ref: refs/heads/asoc-7.5
-    old: 8268abb32e48e7728783d3deacba5a6bef707378
-    new: 0ee2dbb5a9f9fcb6c43932798883683bcaca6d0c
-    log: |
-         0ee2dbb5a9f9fcb6c43932798883683bcaca6d0c ASoC: dapm: Don't shift by a NOPM widget's shift field
-         
-  - ref: refs/heads/regulator-7.5
-    old: 056199e585db5c42c82818766045ac4de8e2c28d
-    new: 58923470654463e0ed2709a6dd42a757c7806069
-    log: |
-         d0e01f8aa6f706a063c47a4b2ae6eefee46fe3d2 regulator: qcom_spmi: Initialise OCP work before requesting its IRQ
-         58923470654463e0ed2709a6dd42a757c7806069 regulator: rpi-panel-attiny: set regmap before registering regulator
+         3c195977713bbf6097bf4ea587cddbf1ddec9e21 amdgpu: DMCUB updates for various ASICs
+         8c08c29b3c28286ad9d2eeccf7eaf313801b032c Merge branch 'amd-staging' into 'main'
+         fb88b8508cf13c9cdf6fe3b87c260856574fd431 cirrus: cs35l41: Add firmware and tuning for Lenovo Legion 7i 16IAX7
+         f567178d07c4873df35be4c7ae6bf2f3d289e860 Merge branch 'robot/pr-0-1796403265' into 'main'
+         7d32f2ae6be5b7281305f534841e75eeec33ebe2 qcom: update ADSP firmware for maili platform
+         7438c82a12576f158391fe6e213569aad9a6ebd2 Merge branch 'robot/pr-0-1796637383' into 'main'
+         432b1512f91dfccf7bc9b7623cafc5faa68ac97a linux-firmware: add firmware for MT7928 WiFi device
+         a77c4f614c21734cc2463ba4a17403858c0fa001 Merge branch 'robot/patch-0-1796283210' into 'main'
          
