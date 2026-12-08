@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Tue, 08 Dec 2026 11:09:59 -0000
-Message-Id: <179672819985.1411026.6575944981457855137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ukleinek/linux
+Date: Tue, 08 Dec 2026 11:11:20 -0000
+Message-Id: <179672828074.1414197.2980980822503345412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
-user: akpm
+repo: pub/scm/linux/kernel/git/ukleinek/linux
+user: ukleinek
 changes:
-  - ref: refs/tags/mm-everything-2026-10-07-22-20
-    old: 95a6fafc5beccd3d92547576b18c4c9439b5ac1f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/mm-everything-2026-10-08-01-46
-    old: 46c8f1fb6e499a4c632192e033e1c407582a8d91
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pwm/for-next
+    old: 6ac5b05dced08362260db910aff3d83b1cf49b23
+    new: e7b87a78433155d85acce34674318e9748322b8e
+    log: |
+         e7b87a78433155d85acce34674318e9748322b8e rust: pwm: remove unsound Device::chip helper
+         
+  - ref: refs/heads/pwm/for-nexxt
+    old: 6ac5b05dced08362260db910aff3d83b1cf49b23
+    new: e7b87a78433155d85acce34674318e9748322b8e
+    log: |
+         e7b87a78433155d85acce34674318e9748322b8e rust: pwm: remove unsound Device::chip helper
+         
