@@ -1,38 +1,40 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 08 Dec 2026 21:37:43 -0000
-Message-Id: <179676586308.2096816.4550563337797991996@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============1004187084305568800=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Tue, 08 Dec 2026 21:38:45 -0000
+Message-Id: <179676592530.2097505.674533082447725975@gitolite.kernel.org>
+
+--===============1004187084305568800==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
-user: mmind
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/for-next
-    old: 67d697dbcada833aa6c3e02740cf253b1dab6976
-    new: e5d050049e8e7765690671745a254d60176bb70a
-    log: |
-         d1102aa3fb6fe0769c156dba7967aef523fd9cd2 arm64: dts: rockchip: Keep the PCIe power of Kobol Helios64 on
-         1b6d5ecda828a923e41f4a404d1f9db1eb78663c arm64: dts: rockchip: Fix the order of the RK3588 AV1 decoder resets
-         1d7fd33c469f5ac4d428e0caf996c596b5da2c05 arm64: dts: rockchip: use rgmii-id for the Orange Pi 5/5B ethernet PHY
-         31b24143c5fece7097117be7f91cff6deaa47495 arm64: dts: rockchip: add the SPI NOR flash supply on Orange Pi 5
-         a261983746bf90b8be01a18605862b2ecb23ea4f arm64: dts: rockchip: Add USB-C DP AltMode for Orange Pi 5/5B
-         c23ef4026e1d2b27fd275d7d3469cac1d1039df6 dt-bindings: arm: rockchip: Add Seeed Studio reComputer RK3576 Dev Kit
-         3130811628a9e030116ea98c9802da48f3a0ba19 arm64: dts: rockchip: Add Seeed Studio reComputer RK3576 Dev Kit
-         e5d050049e8e7765690671745a254d60176bb70a Merge branch 'v7.5-armsoc/dts64' into for-next
-         
-  - ref: refs/heads/v7.5-armsoc/dts64
-    old: bd0f93580d52299aea79df31ecafd4e5b2f8e79b
-    new: 3130811628a9e030116ea98c9802da48f3a0ba19
-    log: |
-         d1102aa3fb6fe0769c156dba7967aef523fd9cd2 arm64: dts: rockchip: Keep the PCIe power of Kobol Helios64 on
-         1b6d5ecda828a923e41f4a404d1f9db1eb78663c arm64: dts: rockchip: Fix the order of the RK3588 AV1 decoder resets
-         1d7fd33c469f5ac4d428e0caf996c596b5da2c05 arm64: dts: rockchip: use rgmii-id for the Orange Pi 5/5B ethernet PHY
-         31b24143c5fece7097117be7f91cff6deaa47495 arm64: dts: rockchip: add the SPI NOR flash supply on Orange Pi 5
-         a261983746bf90b8be01a18605862b2ecb23ea4f arm64: dts: rockchip: Add USB-C DP AltMode for Orange Pi 5/5B
-         c23ef4026e1d2b27fd275d7d3469cac1d1039df6 dt-bindings: arm: rockchip: Add Seeed Studio reComputer RK3576 Dev Kit
-         3130811628a9e030116ea98c9802da48f3a0ba19 arm64: dts: rockchip: Add Seeed Studio reComputer RK3576 Dev Kit
-         
+  - ref: refs/heads/pending
+    old: bf1480c024abf750bde07adc1dcd7da2b5431628
+    new: b6bde0a8c5409dc14c27afab34457c17d8980039
+    log: revlist-bf1480c024ab-b6bde0a8c540.txt
+
+--===============1004187084305568800==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-bf1480c024ab-b6bde0a8c540.txt
+
+3245eb82127e853bf4a2481fe5df245f071d487f wifi: ath12k: Refactor peer handling for Wi-Fi 8
+ee8c6c8958bdd098e8a6fe5ec09816b9fc6dbaa3 wifi: ath12k: update peer index translation and ML peer ID allocation
+b9a4fc76c4d3e5da0f6a1ba58a7822a6ed9c61f1 wifi: ath12k: Add peer create confirmation event support
+5bcc8dee5a9d423cfe463b3f1d49a6715f17be06 wifi: ath12k: Introduce ml_ready flag for ML peer ID registration tracking
+b3c82520563beb98a19df6579bdfc56d957db04f wifi: ath12k: Prepare WMI to pass peer id and STA id for Wi-Fi 8
+dd1e5e825a05e7cd5354132cc9eafcb0bb78a9eb wifi: ath12k: Add CUMAC device configuration command support
+03618e29142de4208a71e0e81ca5bd0335acf011 wifi: ath12k: Refactor NSS handling to support firmware-advertised capabilities
+ddd2fdf1d1a15d6b8774cd27bd12c49ef92612ce wifi: ath12k: Authorize AP self peer and use correct peer auth mode
+eb633b7b7e9814473a04b984ce0e13b0b7844493 wifi: ath12k: Add WMI peer assoc queue parameter support for Wi-Fi 8
+b6bde0a8c5409dc14c27afab34457c17d8980039 wifi: ath12k: Add dp peer assoc arch ops and mac integration
+
+--===============1004187084305568800==--
