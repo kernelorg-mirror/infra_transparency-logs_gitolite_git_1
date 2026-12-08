@@ -1,42 +1,37 @@
-Content-Type: multipart/mixed; boundary="===============6749963968863537035=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
 Date: Tue, 08 Dec 2026 12:29:14 -0000
-Message-Id: <179673295434.1497135.4118545936760426075@gitolite.kernel.org>
-
---===============6749963968863537035==
-Content-Type: text/plain; charset="us-ascii"
+Message-Id: <179673295486.1497174.12677888482387714419@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/driver-core/driver-core
-user: dakr
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/driver-core-next
-    old: a171744d9ee20093c44ba17fbf1928bc8bb427c3
-    new: d2178d2b1be55d8cbb8f0acb1db8e69fdf437d84
-    log: revlist-a171744d9ee2-d2178d2b1be5.txt
-
---===============6749963968863537035==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a171744d9ee2-d2178d2b1be5.txt
-
-9472d33e3998d519d01cd36ea8489f0695573acd driver core: Disable driver overriding by default
-86906ece7c8c69a3bb154401cde854a400fdbc2b spi: spidev: Allow untainted use of driver_override
-0593bda788bb66799556971251409667b6d9bc35 remoteproc: Allow untainted use of driver_override
-590d09489cb3a0971e95d3aeb15846fb532cb9f5 s390/vfio: Allow untainted use of driver_override
-d3793d6151b56ccd44f8fb4c1c519bea57bf6e73 s390/cio: Allow untainted use of driver_override
-843169b87ed0c6b0a49fdc276eae2c99f89c40f4 PCI: Allow untainted driver_override for PCI stub drivers
-17e95515140cd1b56818a75cb30127583ffa2fd5 vfio: Allow untainted use of driver_override
-f171b3002c244437613d5ee219feb60364ae74f8 uio: Allow untainted use of driver_override
-253a46337e85a81167043a2780361aff5a97c452 clk: imx: scu: Allow untainted use of driver_override
-bb17fcdd19af5f5832dee34f0fc3e850e0ca2a1b slimbus: qcom-ngd-ctrl: Allow untainted use of driver_override
-e573003a37102b327ad923bdbebdd6ea7ba18fb8 ASoC: samsung: i2s: Allow untainted use of driver_override
-d2178d2b1be55d8cbb8f0acb1db8e69fdf437d84 Merge patch series "driver core: Disable driver overriding by default"
-
---===============6749963968863537035==--
+  - ref: refs/heads/for-linus
+    old: 846c8076334f9b3da56a0c2e1e5e48f69a5976b6
+    new: afb974df932a19453a21866f7b536ddbbf780b5e
+    log: |
+         8f1bba281f24198caac5a399ac1525aa43b884ae ASoC: amd: Add ACP ACPI flag override for MECHREVO WUJIE
+         139d63d72ddaaa066d0e811080aeda26daf597e6 ASoC: amd: Add ES9356 SoundWire support for ACP70
+         afbec6a234f06c4a6aba3858a6ae513fe842bce2 ASoC: es9356: Fix jack detection on MECHREVO WUJIE
+         d1f454ac37bec1b355b020c49df028651b908f04 ASoC: Add audio support for MECHREVO WUJIE 14SAG
+         75e4f38f2c961954a8b125e7985213e9ff69e349 ASoC: dt-bindings: sun4i-i2s: Add Allwinner A733 compatible
+         afb974df932a19453a21866f7b536ddbbf780b5e ASoC: dt-bindings: sun50i-h6-dmic: Add Allwinner A733 compatible
+         
+  - ref: refs/heads/for-next
+    old: 55e3cceb79dd408d2ea5966541038485c0bd0137
+    new: 2091961b988e79c8c6795f36a5c01d93e86bd97c
+    log: |
+         8f1bba281f24198caac5a399ac1525aa43b884ae ASoC: amd: Add ACP ACPI flag override for MECHREVO WUJIE
+         139d63d72ddaaa066d0e811080aeda26daf597e6 ASoC: amd: Add ES9356 SoundWire support for ACP70
+         afbec6a234f06c4a6aba3858a6ae513fe842bce2 ASoC: es9356: Fix jack detection on MECHREVO WUJIE
+         d1f454ac37bec1b355b020c49df028651b908f04 ASoC: Add audio support for MECHREVO WUJIE 14SAG
+         75e4f38f2c961954a8b125e7985213e9ff69e349 ASoC: dt-bindings: sun4i-i2s: Add Allwinner A733 compatible
+         afb974df932a19453a21866f7b536ddbbf780b5e ASoC: dt-bindings: sun50i-h6-dmic: Add Allwinner A733 compatible
+         fea107880282943efc24ff907f01d0aa3dec5d2d Merge asoc-linus into asoc-next
+         2091961b988e79c8c6795f36a5c01d93e86bd97c Merge asoc/for-7.5 into asoc-next
+         
