@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Tue, 08 Dec 2026 09:07:31 -0000
-Message-Id: <179672085198.1313321.13367927220896244968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 08 Dec 2026 09:07:57 -0000
+Message-Id: <179672087790.1313656.8524614217905418922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs
-user: xiang
+repo: pub/scm/linux/kernel/git/kvms390/linux
+user: borntraeger
 changes:
-  - ref: refs/tags/erofs-for-7.4-rc7-fixes
+  - ref: refs/tags/kvm-s390-master-7.4-4
     old: 0000000000000000000000000000000000000000
-    new: 70c05b43c9a16d1ca8b6c5ebfe8aa439e6c43289
+    new: 21154f7d79edb416f07a3539e92f99721d9bf686
