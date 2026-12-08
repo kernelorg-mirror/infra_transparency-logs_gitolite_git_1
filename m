@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
-Date: Tue, 08 Dec 2026 17:26:31 -0000
-Message-Id: <179675079163.1874998.1439067137565350565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Tue, 08 Dec 2026 17:28:43 -0000
+Message-Id: <179675092330.1876040.2140504173252245091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/driver-core/driver-core
-user: dakr
+repo: pub/scm/linux/kernel/git/ras/ras
+user: aegl
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 960e97779a9d26a6ecb9073f596a6e13f1cfad95
-    new: 8eb4e7133d461a7f0fae34627d7cd68ccd45e30d
+  - ref: refs/heads/edac-drivers
+    old: 5bde808001fac66db0db47d21bdeb9219bd040c4
+    new: 6bbf0fc3bfa2440564fa3f148360f0b7ecaa34ae
     log: |
-         8eb4e7133d461a7f0fae34627d7cd68ccd45e30d rust: pci: let drivers opt in to driver_override
+         6bbf0fc3bfa2440564fa3f148360f0b7ecaa34ae EDAC/i10nm: Acquire common PCI munits before DDR and HBM discovery
          
