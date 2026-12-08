@@ -1,27 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 08 Dec 2026 18:23:57 -0000
-Message-Id: <179675423767.1927424.8695008077232177591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tnguy/firmware
+Date: Tue, 08 Dec 2026 18:47:37 -0000
+Message-Id: <179675565710.1946848.5455496437755309489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/tnguy/firmware
+user: tnguy
 changes:
-  - ref: refs/heads/for-linus
-    old: afb974df932a19453a21866f7b536ddbbf780b5e
-    new: 3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce
+  - ref: refs/heads/main
+    old: a77c4f614c21734cc2463ba4a17403858c0fa001
+    new: dcf330c88b44b9ab3748323a03e4cbb4501843ec
     log: |
-         3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce ASoC: rt712-sdca: extend settling time in PLL2 clock patch
-         
-  - ref: refs/heads/for-next
-    old: 15f2bde65e4d6a9f7f8f9659bda8e07e7680c944
-    new: 859cf49289309e1d773576c38caedd4bd46ca242
-    log: |
-         3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce ASoC: rt712-sdca: extend settling time in PLL2 clock patch
-         56ad83e88da16d4cb52db5b239f0011199f09366 Merge asoc-linus into asoc-next
-         859cf49289309e1d773576c38caedd4bd46ca242 Merge asoc/for-7.5 into asoc-next
+         61e99770c0fe8ff4d56c8ab4ed8213a0ee9168f6 ice: update DDP package to 1.3.59.0
+         dcf330c88b44b9ab3748323a03e4cbb4501843ec Merge branch 'robot/pr-0-1796749770' into 'main'
          
