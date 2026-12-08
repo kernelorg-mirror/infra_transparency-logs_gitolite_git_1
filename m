@@ -1,26 +1,56 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 08 Dec 2026 08:11:31 -0000
-Message-Id: <179671749140.1266421.8534633088322425009@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============5365355500315116075=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 08 Dec 2026 08:39:27 -0000
+Message-Id: <179671916719.1287030.9856008095834244891@gitolite.kernel.org>
+
+--===============5365355500315116075==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/util-linux/util-linux
-user: kzak
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 1e899777e26bb65233478f3ed166d44e28224fd3
-    new: 4eceaacc1c1dc4007acbd6fdd3bd789ccfd45a9b
+    old: a279f549b4078fabb74152e84a0415fc0a563e83
+    new: 5d0bcd6773326e7a696e70045d14543f7eb14240
     log: |
-         fdeb0349a636ff4b13bda115a3199e86fc6f315f autogen.sh: check for all gettext tools needed by po/
-         401b23e3e599a8323912e0ee792e1a07f11f5320 build-sys: fail when NLS is enabled, but msgfmt is missing
-         37df8a8e3b2f167b6401b279eacf7c57896236fe tools/oss-fuzz: build without NLS
-         6dab77c9bbf2349e339dd3210e51daa400f2d7d5 autogen.sh: do not call gettext when it is not installed
-         108939c6ae158574c1bf466e6fe75917b3f86187 ci: drop the pull request labeler
-         916e01671c872b14febea9d6032721dc51041e2a ci: fail loudly on a broken OpenWrt SDK download
-         8f6046b70d3c549e63fa4900fc925c36c859af68 Merge branch 'PR/ci-drop-labeler' of https://github.com/karelzak/util-linux-work
-         4eceaacc1c1dc4007acbd6fdd3bd789ccfd45a9b Merge branch 'PR/autogen-gettext-check' of https://github.com/karelzak/util-linux-work
+         5d0bcd6773326e7a696e70045d14543f7eb14240 6.1-stable patches
          
+
+--===============5365355500315116075==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796719164 +0900
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1796719165-559651cd79eb4678730a518c93430a91e447e2fd
+
+a279f549b4078fabb74152e84a0415fc0a563e83 5d0bcd6773326e7a696e70045d14543f7eb14240 refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsXwjwbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+O+EQAI2KZ0tjaT+r29ECn//7
+RwSBoNBCKc3uOwoHn2IJC3topu5YAAsv1bBnX59na1kZUYGLhLlpasPFoo5L71tw
+UsPvfXjLSS7/MPBHQ6R8uS4c9iTZn9rxGbWsT6GrJxRKCwx1EVIbCLh6PbIgcIhE
+rGoqItFW2J9FjQOHm/VADf0D5Elze+/HOjLNtR0GHAx7D8gAo3BjJlLD/tGZHyvH
+xFLXcspisIc4uW7vkzOpHrocA9zlvje0ZeQpMT5XjN/2Dmi/efkq1z/1VrcUODom
+5rUV8ojKZqxc/Kx9LmI/h5fpllnGh9XXfdAcA/XmCepbO2CKEk+8RxoHwj4Y0dJr
+VQHjKBW7sqjN+xJTXkztPMbLQDNSjMACHKiMtgyl6YKzMTMMqWXlZqTUoDRukdsy
+yazbOz7xb7hf2NDNbZR4rUAXrteY4UKFUYsYVO01OjMT6qVtnpGHJLgnlWxb8OAM
+UZQENetcqBcOMxSEEhKTJ5Eu45+BoXAM3L5T3lwhp84pqh2oQ0tkTZko57Xq4wj/
+zHFNJiC1IDkUGAbMK98ibobuNgGdCncLprsF3oqyyP2dJ9AfDrrgjnuWa2OkBvNe
+oNTnwPBcA32B/SlCIAWxVkl60T3tDCR6xpQRmKhQYZlHoaKxJju0SDhi7RnHsuzE
+U5VEW8o8e/H/Y5izwqPLoU0d
+=AYk9
+-----END PGP SIGNATURE-----
+
+--===============5365355500315116075==--
