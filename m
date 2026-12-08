@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 08 Dec 2026 15:14:38 -0000
-Message-Id: <179674287882.1656182.2158066131004030107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 08 Dec 2026 15:17:53 -0000
+Message-Id: <179674307380.1659682.14804340872627114704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
-user: groeck
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/watchdog
-    old: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    new: 385d31f53964f385399c18c70b6c50b648fbe268
+  - ref: refs/heads/for-7.5
+    old: 2100b73d4635a9ca25eb32234acfb7cb9a8127af
+    new: 4cff16d8a1af9a724150a3a2e0ce585b50178519
     log: |
-         d84f9b52670510629e7dae06704320804519515b watchdog: starfive-wdt: Drop runtime PM reference if starting watchdog fails
-         fc2efe3a099a2232b5322c6db34720f42b4cb8bb watchdog: starfive-wdt: Balance pm_runtime_enable() on probe error paths
-         3fba8be3f234b6c3a9690982327dc48006856420 watchdog: starfive-wdt: Avoid unclocked register access in remove and PM paths
-         ee0be02df146deada31f93a45d1272460c548f8f watchdog: starfive-wdt: Fix runtime PM usage count leaks in probe and remove
-         290f781cad66ba5ede69f3e45c3e4c087ebe0ff0 watchdog: starfive-wdt: Drop runtime PM reference before registering watchdog
-         5d5a8591e44f37b1edbf688a36fc6b4ff99b2431 watchdog: starfive-wdt: Stop ping worker on system suspend
-         385d31f53964f385399c18c70b6c50b648fbe268 watchdog: starfive-wdt: Avoid unclocked MMIO access in starfive_wdt_set_timeout()
+         313b4535416a45fcb1ec9e45d6addfe251cfe873 ASoC: ti: omap-mcbsp: Use all 8 bits of CLKGDV
+         81cc0254cecd76353037d4ec7ec394110119bfe1 ASoC: ti: omap-mcbsp: Implement set_tdm_slot
+         1cf1e9870a3f7cff68d7203abe05fede02f65a47 ASoC: ti: omap-mcbsp: TDM slots for generic cards
+         4cff16d8a1af9a724150a3a2e0ce585b50178519 ASoC: tac5xx2-sdw: add missing 2-byte registers to tac_sdca_mbq_size()
          
