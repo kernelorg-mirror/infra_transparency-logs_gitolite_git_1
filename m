@@ -1,28 +1,41 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 09 Dec 2026 12:17:29 -0000
-Message-Id: <179681864937.2855055.8431257871456058827@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============8324473731655516648=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 09 Dec 2026 12:29:21 -0000
+Message-Id: <179681936126.2863777.18076990875155512227@gitolite.kernel.org>
+
+--===============8324473731655516648==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wsa/linux
-user: wsa
+repo: pub/scm/linux/kernel/git/next/linux-next
+user: broonie
 changes:
-  - ref: refs/heads/renesas/x5h/swdt-experimental
-    old: eae791bd707878bba76874a52df6ef689b39c0b3
-    new: 57d912fef2929e6f6b5e76d0ce095460b00ca579
-    log: |
-         09bfaf263d51b1be29e1df4840500a5de3d6913f dt-bindings: watchdog: renesas,wdt: Add R-Car X5H support
-         3f8d1a8191df6137138b70b4755741db5f33d604 watchdog: renesas_wdt: Add R-Car Gen5 support
-         40b49c6552f8366332688b4fd1eed3fe7a606469 arm64: dts: renesas: r8a78000: Add RWDT node
-         3af98a7b7d100183b398c240fa8c4ede9e98480d clk: renesas: r8a78000: Add RWDT clock
-         416e9561ffab98ec160f2a995e91c281e138abab pmdomain: renesas: r8a78000: Add RWDT support
-         527357c9626f518da9c02c74e714b9a023a86d9d arm64: dts: renesas: ironhide: Enable RWDT
-         5dadbe4c25053d3ac8bcd3c835d918b9b3bfa181 arm64: dts: renesas: r8a78000: Add SWDT node
-         90ebf29a4953bf756f2f00e81824b944a601077c clk: renesas: r8a78000: Add SWDT clock
-         b1f9a8799d4d6abc9289ab14f9f8d10e397b1484 pmdomain: renesas: r8a78000: Add SWDT support
-         57d912fef2929e6f6b5e76d0ce095460b00ca579 [TEST] arm64: dts: renesas: ironhide: enable SWDT
-         
+  - ref: refs/heads/fs-current
+    old: 5fd6f021efb69c6fba37701018927da9cbc1f448
+    new: b83b037f934ea2bca81cc159e11e6814bb435ac7
+    log: revlist-5fd6f021efb6-b83b037f934e.txt
+
+--===============8324473731655516648==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-5fd6f021efb6-b83b037f934e.txt
+
+0877c04c701d93b01bcb006b5e81e11e55246e0b x86/kprobes: Fix boundary check in insn_jump_into_range()
+be4c8222d931dc63b69d242b843b44b46fa0b193 uprobes: avoid postponing return-probe SRCU lease expiration
+cdbff996b9c6c0da838ae123222f7454a4888001 Merge tag 'probes-fixes-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
+b744b50f24320726694597ade66858f38efbef43 nospec: add ternary_nospec() and ternary_nospec_eq()
+87ea563af75aff83b97417b9478ec828366076d5 x86/nospec: implement ternary_nospec() and ternary_nospec_eq() with cmov
+41503c80bfc1c73951cebb06f506e3f2019c3927 arm64/nospec: implement __ternary_nospec() and __ternary_nospec_eq()
+a81a4d7804b4379744ece09c62ace8efb44840bc net: use the new ternary_nospec_eq() helper in sock_from_file()
+aa4de5963c8e3f956affefdc161aefe19f943659 fs: don't speculate past fd type checks
+13de73abd1005327054d7f574099a7af6e52f7e6 fsnotify: don't speculate past inotify/fanotify fd type checks
+a881f0a88e12fc971c84ea699875540ecc3681e0 Merge tag 'erofs-for-7.4-rc7-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs
+b83b037f934ea2bca81cc159e11e6814bb435ac7 Merge branch 'ternary-nospec'
+
+--===============8324473731655516648==--
