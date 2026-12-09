@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Wed, 09 Dec 2026 17:29:05 -0000
-Message-Id: <179683734594.3144654.13178411299768804893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Wed, 09 Dec 2026 17:30:14 -0000
+Message-Id: <179683741428.3147540.6859510551720277936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/qcom/linux
-user: andersson
+repo: pub/scm/linux/kernel/git/ras/ras
+user: bp
 changes:
-  - ref: refs/heads/for-next
-    old: 9922b1b7af74bab0061cdd3789961efa29eb7958
-    new: 9dccf7c7c36c413c27a728135afb8d46614f7b14
+  - ref: refs/heads/edac-drivers
+    old: 6bbf0fc3bfa2440564fa3f148360f0b7ecaa34ae
+    new: 2f86070aabd6d39a3f532bff6d29b933c2e06f17
     log: |
-         92581d4fe83a584c0013bee5937cc4d3baf919c9 arm64: dts: qcom: kaanapali: Add INT2 GDSC to Kaanapali DPU
-         9dccf7c7c36c413c27a728135afb8d46614f7b14 Merge branches 'arm32-for-7.5', 'arm64-defconfig-for-7.5', 'arm64-for-7.5', 'clk-fixes-for-7.4', 'clk-for-7.5', 'drivers-fixes-for-7.4' and 'drivers-for-7.5' into for-next
+         2f86070aabd6d39a3f532bff6d29b933c2e06f17 EDAC/layerscape: Allow building the driver for i.MX9
          
