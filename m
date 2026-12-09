@@ -1,52 +1,41 @@
-Content-Type: multipart/mixed; boundary="===============4191114740348130955=="
+Content-Type: multipart/mixed; boundary="===============9136857265461562095=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
-Date: Wed, 09 Dec 2026 22:49:35 -0000
-Message-Id: <179685657506.3499698.11636150104009893019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 09 Dec 2026 22:51:36 -0000
+Message-Id: <179685669647.3503351.13236032166451883266@gitolite.kernel.org>
 
---===============4191114740348130955==
+--===============9136857265461562095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vfs/vfs
-user: brauner
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/snitzer/linux
+user: snitzer
 changes:
-  - ref: refs/heads/work.readdir.kbuf.eof
-    old: 0000000000000000000000000000000000000000
-    new: 0d535b12ec72846d472db2ce20b88b9d2764d1ba
+  - ref: refs/heads/kernel-7.3/trond-nfs-next
+    old: 3050ac4928e15a1131314213bfa7bac82a073350
+    new: a2a827359ef7df6a261175d85b54ef24aab257de
+    log: revlist-3050ac4928e1-a2a827359ef7.txt
 
---===============4191114740348130955==
+--===============9136857265461562095==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-3050ac4928e1-a2a827359ef7.txt
 
-certificate version 0.1
-pusher 0x8EB056D53EECB12D! 1796856572 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
-nonce 1796856571-6fca1f91e24e9cbebf93d23b72af6cc1204ef043
+7db282c57889f9663326a1e6db5e3473d9f142eb pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
+f53ec31dee556efdb83fe81257aaeac729df7bf8 pNFS: Fix use-after-free of layout header in pnfs_update_layout()
+040a9a9ae240d6f8ca734b09b9127f92422bd8b0 NFSv4: Fix nr_active_delegations underflow on a duplicate delegation
+291dc6f0811099c01370914143b7b1171da54b66 NFS/localio: complete a write outside of file_start_write()
+0b7c919c270d58d9de8b28945ae626fe928dfbb0 SUNRPC: Fix integer overflow in gss_unwrap_resp_integ() bounds check
+1fadfb7cb93a9a1047cd2cf0b5108715def6cd0c SUNRPC: Discard cached GSS sequence numbers on credential renewal
+15eecef771cf85f060fad4d5172f5a983b6e6775 SUNRPC: Check a GSS reply body against the verifier's sequence number
+f44cbb824468fef63221e78d1677e0530aa33d2d SUNRPC: Limit the size of a GSS reply checksum
+0605da506dc2c0f644b98423d3d603cf4e9001cc NFS: accept the 'nosoftreval' mount option
+a300f55c7851d3bdbb972319497dad882cdd743d pNFS/flexfiles: end a write when a signal interrupts the DS connect
+a2a827359ef7df6a261175d85b54ef24aab257de NFS: don't release the open context from nfs_redirty_request()
 
-0000000000000000000000000000000000000000 0d535b12ec72846d472db2ce20b88b9d2764d1ba refs/heads/work.readdir.kbuf.eof
------BEGIN PGP SIGNATURE-----
-
-iQIzBAABCgAdFiEE7btrcuORLb1XUhEwjrBW1T7ssS0FAmsZ2vwACgkQjrBW1T7s
-sS18bA/8DOVDOTwZVvZnMej6H0gl/Wj8r3WpoxlSZY8YnRbjPRlqPXfBbnrtsotd
-7io/a7xzCbFaHIN1CF6MNg3Xn0zHzBFkuApcfdbGrPC6oOp4IwcRyNV7S/FIq+4W
-hl109WxfgsRQ7Js4XlhNznNIVZE5MmaNP8CFnU0UX8BCvYGINo3VBUPEGSF1kEaR
-VKIGYpLFwSwLMrZ1Vw1fON/0njkl4of+8JeLl5W/yHhu5xj6vVAXulrzmZ2HJRmb
-v1acy9XduivXVOG6UyRsy8pKRmSz6db9P8rpfEOzjMdyR3aBSmJDl3QM9kxI8i/S
-6Gq9gcZccfBpW2gv1jBYrR/IgC4ZDN77K2RArZMkhu7+4STVSrcTmOI5XFnCtIW5
-Gz2bqJtKTVQ7XhH57Y27VvG7jz81vsYXajMLlJ9oUFj6BbxN8TPH27s7Qjd837cW
-H7yxXPXJPztEIuR0FeXPypSFvAPKqcssynaexZjJjdvmmtbFQd0YZbSpquGfS33V
-WY8d0qR1uC/qzail3LfYM8byDgw/y4Z0QPjy17i6rkRpm+GYuAkNHBn8zHedTGWn
-c3/EqlVkJDljuiauUV/mluEoLgknkOcedIBluVIH1sq1vrDFyyXqAlaD2+cwjbgT
-tWpBtweU9R7ZrBiazhCTI9l9Pzb3XfhaJW8KJH0LJtXhQs3KDB8=
-=LW4T
------END PGP SIGNATURE-----
-
---===============4191114740348130955==--
+--===============9136857265461562095==--
