@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 09 Dec 2026 08:39:08 -0000
-Message-Id: <179680554879.2656490.9736613032421960061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Wed, 09 Dec 2026 08:53:07 -0000
+Message-Id: <179680638725.2668494.2327369946543095585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/brgl/linux
-user: brgl
+repo: pub/scm/linux/kernel/git/netdev/net
+user: pabeni
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: a128cbe5598c25039597e476aca8d35b067c6601
-    new: c60131b775b56b770cd7704210aaf788cc2020f3
+  - ref: refs/heads/main
+    old: 8a1263432522e04e3e56b2af6925cae8ab271566
+    new: 3ce88c9ab2caa47497304451bcb34a00db43cb3b
     log: |
-         c60131b775b56b770cd7704210aaf788cc2020f3 dt-bindings: gpio: pl061: add Ambarella CV75 variant
+         3ce88c9ab2caa47497304451bcb34a00db43cb3b ice: lock VF config while changing its MSI-X vector count
          
