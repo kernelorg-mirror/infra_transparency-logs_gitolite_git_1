@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Wed, 09 Dec 2026 17:53:28 -0000
-Message-Id: <179683880887.3167984.9579791117250683713@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 17:53:31 -0000
+Message-Id: <179683881124.3168207.1279926197614126538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,10 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/spi-7.5
-    old: e7c5dced0761fdfc9017f160cb16b6eff1feef78
-    new: 39b00ea6408be9a033bee27e8a2137d63d0a4df7
+  - ref: refs/heads/asoc-7.5
+    old: 547ca2b714a51f860a4755191e2c36ba8c5ac9fc
+    new: 9997ab0cb9fa4187961d643970ae6d58c614f380
     log: |
-         39b00ea6408be9a033bee27e8a2137d63d0a4df7 spi: airoha: rename the upper DMA address register
+         47a98dada1b7d6be61d079bca402e98cb6d1e3d8 ASoC: fsl_easrc: retain and release the firmware image
+         9997ab0cb9fa4187961d643970ae6d58c614f380 ASoC: rockchip: pdm: Use devm_clk_get_enabled() in rockchip_pdm_probe()
          
