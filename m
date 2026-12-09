@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Wed, 09 Dec 2026 14:15:09 -0000
-Message-Id: <179682570993.2956832.3138594802781282765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 09 Dec 2026 14:15:24 -0000
+Message-Id: <179682572445.2957749.10018737336092434435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: pabeni
 changes:
   - ref: refs/heads/main
-    old: e2660131267aa71894e79038a62556ef2befb243
-    new: a271878708b964934ecbc014e683f01237fd5f63
+    old: 1a31f60372ce8552a28a2ff132341f3d447f9587
+    new: eae29792e7c9768e5c236f1f071ff886b8fe2d85
     log: |
-         162e871ecb58dd1ca71bcfb5fdfacb1ede97105c rtw88: add rtw8189e_fw.bin symlink to rtlwifi/rtl8188eufw.bin
-         a271878708b964934ecbc014e683f01237fd5f63 Merge branch 'robot/patch-0-1796820284' into 'main'
+         eae29792e7c9768e5c236f1f071ff886b8fe2d85 net: wwan: t7xx: Do not call pcim_enable_device() on every reinit
          
