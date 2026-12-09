@@ -1,26 +1,51 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 09 Dec 2026 14:45:05 -0000
-Message-Id: <179682750593.2985644.10497040574541774993@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============3451549010710049071=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/page_alloc
+Date: Wed, 09 Dec 2026 14:46:34 -0000
+Message-Id: <179682759462.2986664.1976795373415808521@gitolite.kernel.org>
+
+--===============3451549010710049071==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
-user: mmind
+repo: pub/scm/linux/kernel/git/mm/page_alloc
+user: vbabka
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next
-    old: 13ed5339e1bd70a95427dbd868a8dd1b3ca15b47
-    new: b26739a0015c6bf48c488be6965c86b4ae0e95b9
+  - ref: refs/heads/page_alloc/for-7.5/defrag_mode
+    old: ec6c8a0ab68ef39ba62c8965c25571f34380797a
+    new: 714fdcdfca87ab82df44491e3d0ec62ab83bc13a
     log: |
-         743ba54aef42bc937f304ec421e0dc8dd3368385 ARM: dts: rockchip: Add virtual and hypervisor timer irqs to rv1103b
-         b26739a0015c6bf48c488be6965c86b4ae0e95b9 Merge branch 'v7.5-armsoc/dts32' into for-next
+         714fdcdfca87ab82df44491e3d0ec62ab83bc13a mm, page_alloc: honour defrag_mode in the bulk allocation
          
-  - ref: refs/heads/v7.5-armsoc/dts32
-    old: a470c5756affb7b347974cbb625d7a14f34a02d6
-    new: 743ba54aef42bc937f304ec421e0dc8dd3368385
-    log: |
-         743ba54aef42bc937f304ec421e0dc8dd3368385 ARM: dts: rockchip: Add virtual and hypervisor timer irqs to rv1103b
-         
+
+--===============3451549010710049071==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher A940D434992C2E8E99103D50224FA7E7CC82A664 1796827590 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mm/page_alloc.git
+nonce 1796827590-4311e1080a1d3e81747d61cce5b56b4975dd54d4
+
+ec6c8a0ab68ef39ba62c8965c25571f34380797a 714fdcdfca87ab82df44491e3d0ec62ab83bc13a refs/heads/page_alloc/for-7.5/defrag_mode
+-----BEGIN PGP SIGNATURE-----
+
+iQFPBAABCAA5FiEEe7vIQRWZI0iWSE3xu+CwddJFiJoFAmsZacYbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJELvgsHXSRYiakI0IAIXtEIbXadb/LPye/XzI
+oDLKcgCiW8syBTRwxnd4GRjymmKcXZeSmX787daLkY8WBJJtqU5YoNW80IaqWXQv
+UTvi7Kg/TI6fEpZm6fsJzwTRWfYbdNGtNEibVUtPdvszhZfF1UvtRx7RF7/WlwOq
+Ymo9+USAB8DN0kGb2RoQgOgfCPbdDP+0SJE+coixX7WuavKlt/jf/i8vIqCwb3al
+c+Pv2NsVR9DHcGcssybhpMCE6o465+NO8JJc+z3+29FkWwC6eyWGadhwBwdFvYLS
+/sEe6S4MBJ5OZCIwy2JE20TE2eqlLmasRbdaSsvGX90o+pl0tZxU/ehL28AZhHM8
+zYM=
+=UXDy
+-----END PGP SIGNATURE-----
+
+--===============3451549010710049071==--
