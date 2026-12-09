@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 09 Dec 2026 09:46:17 -0000
-Message-Id: <179680957736.2712978.1733124800780420023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/leds
+Date: Wed, 09 Dec 2026 09:47:26 -0000
+Message-Id: <179680964641.2713510.13399234617987752830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/lee/mfd
+repo: pub/scm/linux/kernel/git/lee/leds
 user: lee
 changes:
-  - ref: refs/tags/ib-mfd-gpio-watchdog-v7.5
-    old: 0000000000000000000000000000000000000000
-    new: a2e000e7b9f0b1de26f1e986d667cff80485d232
+  - ref: refs/heads/for-leds-next
+    old: 6881bcee6db3a7a3f9ff2b5ff01a1b43ee97bc83
+    new: b59f5b4ad729d93bdee9fb7fdad39427241c7e92
+    log: |
+         b59f5b4ad729d93bdee9fb7fdad39427241c7e92 leds: sgm3140: Put the child node reference on success
+         
