@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9136857265461562095=="
+Content-Type: multipart/mixed; boundary="===============4986269192008304904=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 09 Dec 2026 22:51:36 -0000
-Message-Id: <179685669647.3503351.13236032166451883266@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 22:51:39 -0000
+Message-Id: <179685669924.3503567.5782132731523183774@gitolite.kernel.org>
 
---===============9136857265461562095==
+--===============4986269192008304904==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/trond-nfs-next
-    old: 3050ac4928e15a1131314213bfa7bac82a073350
-    new: a2a827359ef7df6a261175d85b54ef24aab257de
-    log: revlist-3050ac4928e1-a2a827359ef7.txt
+  - ref: refs/heads/kernel-7.3/snitzer-nfs-fixes-canary
+    old: c7e357e0ae298d45e90c1f9572d4ce0e513637b7
+    new: c6680ef780105829540e0bc023e195c06162a886
+    log: revlist-c7e357e0ae29-c6680ef78010.txt
 
---===============9136857265461562095==
+--===============4986269192008304904==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-3050ac4928e1-a2a827359ef7.txt
+Content-Disposition: attachment; filename=revlist-c7e357e0ae29-c6680ef78010.txt
 
 7db282c57889f9663326a1e6db5e3473d9f142eb pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
 f53ec31dee556efdb83fe81257aaeac729df7bf8 pNFS: Fix use-after-free of layout header in pnfs_update_layout()
@@ -37,5 +37,6 @@ f44cbb824468fef63221e78d1677e0530aa33d2d SUNRPC: Limit the size of a GSS reply c
 0605da506dc2c0f644b98423d3d603cf4e9001cc NFS: accept the 'nosoftreval' mount option
 a300f55c7851d3bdbb972319497dad882cdd743d pNFS/flexfiles: end a write when a signal interrupts the DS connect
 a2a827359ef7df6a261175d85b54ef24aab257de NFS: don't release the open context from nfs_redirty_request()
+c6680ef780105829540e0bc023e195c06162a886 SUNRPC: Splice a request's pages into the TCP socket
 
---===============9136857265461562095==--
+--===============4986269192008304904==--
