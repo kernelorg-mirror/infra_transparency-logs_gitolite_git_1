@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4933107525385056468=="
+Content-Type: multipart/mixed; boundary="===============1830823137962695890=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 09 Dec 2026 07:19:01 -0000
-Message-Id: <179680074176.2591603.6053797803686724176@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 07:19:03 -0000
+Message-Id: <179680074376.2591889.12047245723985294828@gitolite.kernel.org>
 
---===============4933107525385056468==
+--===============1830823137962695890==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/damon/next
-    old: 7b5444dc4a0c0deab2ced038569475cb3e38b854
-    new: dcd4ca46d6cf09582cdc087c97dec1bacc099c56
-    log: revlist-7b5444dc4a0c-dcd4ca46d6cf.txt
+  - ref: refs/heads/mm-new
+    old: 12a7412dbd244ebc4324469c231cf0153513c009
+    new: 5de611897f30f5c33d3bc62b67a5c51c225917b4
+    log: revlist-12a7412dbd24-5de611897f30.txt
 
---===============4933107525385056468==
+--===============1830823137962695890==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7b5444dc4a0c-dcd4ca46d6cf.txt
+Content-Disposition: attachment; filename=revlist-12a7412dbd24-5de611897f30.txt
 
 05ba5e2cb4bfa22dbc6085e81d985ca0b6343c7e mm/damon/sysfs: skip registration if DAMON core init fails
 5ee42761f5954086952d98bfe1bee50cbc6646b3 MAINTAINERS: add Harry as reviewer for the page allocator
@@ -653,128 +653,5 @@ d6e5c11153ed97a97b0050f6111029d138715892 selftests/mm: restore hidden hugetlb re
 b2fbb842544fbbc47948ddf9d19e8b9d703ca493 mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
 ddd02a13e8af8a207e37681db612a2a9f30fae8b mm: zswap: add folio_memcg_zswap_writeback_enabled()
 5de611897f30f5c33d3bc62b67a5c51c225917b4 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
-4b212e21fb8a30f4af15f616c7ff7a39c2517831 === mark start of DAMON hack tree ===
-9657f57655825d280503cbb9a0442146cad2b19c add -damon suffix to the version name
-42da96591b5023132bd70ce6101ba30c3315a9a4 === hotfix ===
-a5d666644de6589033e8d8fe44f967a89e7ec432 === hotfix rfc ===
-2a3fb86e2bd82e1e2fd35ccb5feb8b7496ad9dd3 ==== infinite folio walk fix ====
-4de1e845c7ebed47bb3f7947ac8704c2ece4e5b2 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
-d44133f73d46a8d93d3d40b3697f06adc6c0af5c mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
-e6e2f36f8cf035e811abf711f95a0fcbb1631547 === non-hotfix ===
-cd8e3da400d94bc86427aefecc76f53168ac08c3 ==== for 7.6-rc1 ====
-da4920558a14f624df471503a54f33d472277654 mm/damon/core: preserve deadlines when tuned intervals are unchanged
-ce054d003efb11b1a7a99ad9302df14b38b4cd2f selftests/damon/sysfs.sh: fix typos in test messages
-136d50648ef6612e1bafc35a43aecc960d678c0f selftests/damon/access_memory: disable THP for deterministic access pattern
-c23a26dc40fbb001c87598670b5bdf28ae07db60 mm/damon/{core,stat}: fix typo and whitespace
-6ce5d1c0082117c3c2964b933d0d68554c40b549 === non-hotfix: rfc ===
-09baec73136d1933c1cc3780e60f4b3705f33d81 ==== damon_reclaim default param vals update ====
-59b7863e72aa08a651b7ab5dee5db2bf9a08fb91 mm/damon/reclaim: enable monitoring intervals auto-tune by default
-0bbff0ffbbd16a792cf08b624d43a3b3a067b4ea mm/damon/reclaim: set memory PSI 0.05% as default quota goal
-00da9f54104340657fa43dcf5927170b8245b652 mm/damon/reclaim: disable watermarks by default
-5c4ed6801eabc97fcb61a9a36b806393025808ab Docs/admin-guide/mm/damon/reclaim: update for changed default parameters
-2670746e26a87fb90f6e3d034fa190972e8d89cb === hacks in progress ===
-410dc13c7b8272967f0198de8178be6f7f47df7a ==== CONFIG_DAMON_AUTOTUNE_PARAMS ====
-420f2c37884962752916b97020ee2cc0fce348b1 mm/damon/Kconfig: add CONFIG_DAMON_AUTOTUNE_PARAMS
-9fd82cfe386f437d11946d245a6315c3e3230911 ==== fault/report-based monitoring for per-cpu and write ====
-a2b583a571857d58c87901d65e4596616c3217e5 mm/damon/core: implement damon_report_access()
-9a53ba6f6117b169b4ac35122077f2dc6dc19abb mm/damon: (fixup) fix typos
-79eabe5a9e85ba38d0b09a7e7e6b210bd542d61b mm/damon: define struct damon_sample_control
-260d12bf18d26ed8c7296b4b387ba93027e18702 mm/damon/core: commit damon_sample_control
-f52c5af13989fab436c6b2043d723dec9ea7c434 mm/damon/core: implement damon_report_page_fault()
-929f1bedd6e38717d83e039fe04ddab345936ca7 mm/{mprotect,memory}: (no upstream-aimed hack) implement MM_CP_DAMON
-147cc99594d847450d6600ef82bad5ccbd6c0cd0 mm/damon/paddr: support page fault access check primitive
-4262bd41525bebff5fd263e7880aff8ca0e6f912 mm/damon/core: apply access reports to high level snapshot
-733921449a67610e4af1084e1206e24bfa1f83dc mm/damon/sysfs: implement monitoring_attrs/sample/ dir
-7c07e3c4818ea27c232433019f9531357724c52e mm/damon/sysfs: implement sample/primitives/ dir
-63b558a8822dee8f31e61f677ec34c050dad4e87 mm/damon/sysfs: connect primitives directory with core
-01967358239141f5457407b22b49cc86fdc54191 Docs/mm/damon/design: document page fault sampling primitive
-31fe5cf030e5e38f7338d5ea3dc393d2322df4c9 Docs/admin-guide/mm/damon/usage: document sample primitives dir
-4e5137edf2ebb7b332fe7d07e2224a9e49685a14 mm/damon: extend damon_access_report for origin CPU reporting
-3782f2b3c321e5f71c42f14db0249575115fc7ed mm/damon/core: report access origin cpu of page faults
-a4c80a7e748befd9dc9dccd0e3e91cbbcb4cbe83 mm/damon: implement sample filter data structure for cpus-only monitoring
-3e682ee5533fddd6bcaa987d5629c02f766652cf mm/damon/core: implement damon_sample_filter manipulations
-36d97d0c65fba6a145912accbbff2489841423c3 mm/damon/core: commit damon_sample_filters
-dbdb9355ec5cb544fa6fc75067c0223a5d40ae8b mm/damon/core: apply sample filter to access reports
-713d6e4eefd74b0c070cc8c6381bbd8c79490f4e mm/damon/sysfs: implement sample/filters/ directory
-b2aa12d083cac5394a60872bebd6650a54ce6bcf mm/damon/sysfs: implement sample filter directory
-27f0699b7d65c99be62390a8b9fe4ccf7898d3ff mm/damon/sysfs: implement type, matching, allow files under sample filter dir
-968873b0c40b667ed9995576254ac932c3306700 mm/damon/sysfs: implement cpumask file under sample filter dir
-c04b9f89135e2ae64dae7e50d993336802372008 mm/damon/sysfs: connect sample filters with core layer
-63205afb37e78b3b920f7fe1f40a5b82f8c05590 Docs/mm/damon/design: document sample filters
-fd1b3f45d580c6e4470af838e23512ca8b91e4a3 Docs/admin-guide/mm/damon/usage: document sample filters dir
-1a3e4ec76eb53c8de7456f3e8aad8a10382f44a6 mm/damon: extend damon_access_report for access-origin thread info
-a09b0fd86a432f1baca73c65738c7e089142e669 mm/damon/core: report access-generated thread id of the fault event
-1bef00efe29a5292f388ee915488fd69dadac7b9 mm/damon: extend damon_sample_filter for threads
-317cb90b70d3a44547272616b61972d58af1cffb mm/damon/core: support threads type sample filter
-598f2625e22f8855036c2e75c94ebe147a7fca56 mm/damon/sysfs: support thread based access sample filtering
-851c87f50bb6576f1692bcc4ea595862267e880b Docs/mm/damon/design: document threads type sample filter
-125710a41ce4c1b9f23d25921902f7b3f6fc05c0 Docs/admin-guide/mm/damon/usage: document tids_arr file
-2a9da34f706ce17cbf1bd3d3ad8b565196d0a34f mm/damon: support reporting write access
-9572eb5ca19ba74c6fc0b2eb863f316030e27295 mm/damon/core: report whether the page fault was for writing
-90327e81db46717b9ea3a033974dd94ab51ee652 mm/damon/core: support write access sample filter
-62f02a9aa132a7ff19829ee3863364d20cbf5f4f mm/damon/sysfs: support write-type access sample filter
-aa82840fbcd716c1265554a8a8e5070a43b31e04 Docs/mm/damon/design: document write access sample filter type
-3c4e6d047669a76c5ca468203450682a59f22e12 mm/damon/core: elaborate access reports dropping behavior
-a7e70729c10125e501914113f52f2efae252c6cb ===== fault-based vaddr monitoring =====
-cea5f6ca4e8926082978bf256b348d92c7bcb672 mm/damon: rename damon_access_report->addr to ->paddr
-e031d71ba6ff78b70ba5292b91bafdcf9bbbe1a2 mm/damon: extend damon_access_report for virtual address
-a3e45bfbeea70895865edddeb91ab6bbd4073274 mm/damon/core: set damon_access_report->vaddr from page fault report
-6cbc85385b5d5ee4ef77251b66c5667a00fc8771 mm/damon/core: support vaddr reports
-8f4b8c625317b85940204699cee9dd239d801627 mm/damon/sysfs: move sample directory code to sysfs-sample.c
-fd437808f2925a71a51bf11b4a8345405dcf82ce ==== docs for DAMON and mm ====
-ae71d3d80089c1a9c057d48f289bd1e9b6fccc40 Docs/mm/damon/design: add table of contents for overall and DAMOS
-4dbb6a67646aa6bff5f1341949c50ccfd0959e22 Docs/process/2.Process: Update mm tree URL
-544f768cc3e4bdb02a55afaa374666f137c845c5 Docs/mm/damon/design: add API link to damon_ctx
-55c087a3c6ff3a6f3866e8ab1442ab7721edc304 ==== ACMA ====
-5ffd53257e5c9978b8a8f9987e762ad4ef4b6695 mm/damon: implement DAMOS actions for access-aware contiguous memory allocation
-2a2cc1f0baa0fa16f508ce9b0e74980bb7922b30 mm/damon: add the initial part of access/contiguity-aware memory auto-scaling module
-c8a246d7c53b68e20466feb9b9a882f42428eea8 mm/page_reporting: implement a function for reporting specific pfn range
-87ff3f8bbdb60497da312baa6fcf30aab45ae542 mm/damon/acma: implement scale down feature
-4acb99792e579e5814097e1a4c3cd656a77b2422 mm/damon/acma: implement scale up feature
-aee43da0876c8d9f832da9dc40d999ee838fcfbb drivers/virtio/virtio_balloon: integrate ACMA and ballooning
-dd1b14f9b1c565cd43b4d3768b82fe82a97905ef mm/damon/acma: assume damon_stop() to always succeed
-a7400a3a2d4a8318d14558a742eab7ada9232f5b ==== uncategorized ====
-452fd3fce128bc5ff8cf9d0a6da1d149a7ff6498 mm/damon/core: add an hacking idea concept interface prototype
-2d661a2c5c35b923aee08f1558cb04bca681bba7 mm/damon/core: restrict total_charged_{sz,ns} to avoid overflows
-c2f1c5af073981eaa50d1d49c9f78f62ec3dc580 mm/damon: unconditionally trace damon_region_aggregated
-2afd5a667de0e203e033394fd0bf3767af7ec8ef mm/internal: update vma_address_end() comment for removed vma_address()
-5c12cf3f7971b2caf8859057417691b5a07282f9 mm/damon: introduce DAMON_PREP_SET_FLUSH_PGIDLE
-a6670ceb1c3bc2e2165386c81858a1d95b31cb9a mm/damon/core: handle invalid target in damos_fix_stale_charge_pointers()
-6bf138038b218c89463fd17aaeefc374fed739a8 mm/damon/core: introduce damon_estimated_memory_bandwidth()
-8ff8fbf757e130bcd07b8b28a2c1b587400fcfc9 mm/damon/stat: use damon_estimated_bw()
-710904e64f121ea81eef4be79b046a2c44fdaa9c mm/damon/core: introduce damon_idletime_pcts()
-3309cc8c27afabf713b489733d1c1deaf668d203 mm/damon/stat: use damon_idletime_pcts()
-b6308667534d607bb0184b921f18b046467c86c7 Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles
-191818e2dbd33130425a7d89207bab74101a5f6d Docs/admin-guide/mm/damon/usage: rewrite context directory
-357f8b9722a15ab0da6bcadecdaaeba3dd39753b Revert "Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles"
-677ee0e59755bf59f10d7ed7779d819d3bcae5f0 Docs/admin-guide/mm/damon/usage: update for estimated_bw
-b55bbed008974d3887e30072cbc47c0844b1e1c4 Docs/admin-guide/mm/damon/usage: update for idle_ms_percentiles
-97660a14be5f1d440a907601c11eccf84ba06fc6 mm/damon/api: introduce DAMON_REPORT_TYPE_NONE
-bb809b5f04335de168c985ba26bb5b400f26cf74 mm/damon/core: mark initial reports in report queue as invalid
-8261948a4526113e9493e9b89afeea70bbf2a2ce mm/damon/core: make damon_report_exist() read all valid reports
-4f92a872d4dc5876be94482ae9752b4e7d2aae05 mm/damon/core: do not update damon_report_queue->nr_reports
-d569f4578f7a665b84d351b771077e2860dfe691 mm/damon/core: remove damon_report_queue->nr_reports
-a60e325da970a899bccfd36b23eb1f23520c0323 mm/damon/api: introduce damon_report->seq
-ac31aae397154fe3d1b350e796742483b3ee487b mm/damon/core: initialize damon_report->seq
-d3ec5708fb755806da19cf8933e713ba7246e82c mm/damon/core: use dst_report in damon_submit_report()
-fe5c41b62aa31db84eb02065276b345dc135df10 mm/damon/core: increase damon_report->seq in submit_report()
-a4fd6def10c861be3d71acdf3b0f4edb8f5964ca mm/damon/core: use damon_report->seq from damon_report_exist()
-06f9c83c3792b11ec55f2ced8bc11a14ac8e045a mm/damon/core: make report_queue->tail atomic_t
-d917aea062ecffe453315b31c4831f91f59185fc mm/damon/core: make damon_report_exist() lock-free
-e83e68eb03c75315c04132576bc2187e3e23b92c Docs/admin-guide/mm/damon/usage: link producers/ hierarchy and section
-5786c23012a20ad76715963491a6c3ca2f2537db mm/damon/sysfs: setup default producer report type as user_report
-f6b919507bdf719adf01061298327d58ab5d84b1 mm/damon/core: compare probe_hits in damos_apply_target() region merge
-4ca5bd8c5a3bbb47b6646b7403d5c679b6d2b656 mm/damon/tests/paddr-kunit: use human readable numbers
-176af153f2c55eb71910e82cce2291c22311c081 mm/damon/core: export damon_phys_addr()
-0bcdc5782dca03e77b31a118891ae0e338d3ba94 mm/damon/tests/core-kunit: add damon_phys_addr() test
-9231c959f1a1a307804f70ee01088accef7bbf3f mm/damon/test/paddr-kunit: remove damon_pa_phys_addr() test
-c83a0a17175fe9f7ec00ceae3644a8a403a68de9 mm/damon/paddr: use damon_phys_addr()
-ebc9bfdcb8ec96cb253ef9517bd36a9f3fcc6744 mm/damon/paddr: remove damon_pa_phys_addr()
-befeac2f39c097779594ebc2111c12eb7c5e0224 selftests/damon/damos_apply_interval: ensure DAMON is terminated
-e1e3ee3b38398411f92dc928467e4afc79c55578 selftests/damon/damos_tried_regions: ensure DAMON is stopped
-baa394d904d8528554a856697a425fd8e80d2be4 selftests/damon/damos_quota: ensure DAMON is terminated
-7a5eac97b62174be7e71aebe1112249fa57cd6b3 selftests/damon/damos_quota_goal: ensure DAMON stops before test exit
-bc0a9d8723c1804ed6812d2a531097ea5140c8dc selftest/damon/damos_apply_interval: ensure DAMON stops before test exit
-dcd4ca46d6cf09582cdc087c97dec1bacc099c56 selftests/damon/damon_nr_regions: ensure DAMON stops before test exit
 
---===============4933107525385056468==--
+--===============1830823137962695890==--
