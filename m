@@ -1,46 +1,52 @@
-Content-Type: multipart/mixed; boundary="===============2208406591958827081=="
+Content-Type: multipart/mixed; boundary="===============8790098149997203994=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/pgpkeys
-Date: Wed, 09 Dec 2026 22:09:22 -0000
-Message-Id: <179685416216.3453416.1937819228974881197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
+Date: Wed, 09 Dec 2026 22:10:03 -0000
+Message-Id: <179685420336.3455234.16123359534728393904@gitolite.kernel.org>
 
---===============2208406591958827081==
+--===============8790098149997203994==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/docs/kernel/pgpkeys
-user: mricon
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/vfs/vfs
+user: brauner
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/master
-    old: 3c6e54751b960337e309734beba4be700ab6aa1f
-    new: 18d6b74a5174014d52090fae2c941d469bd737dd
-    log: |
-         18d6b74a5174014d52090fae2c941d469bd737dd Update 814AE47C214854D6 (James Bottomley)
-         
+  - ref: refs/heads/work.readdir.kbuf
+    old: 0000000000000000000000000000000000000000
+    new: e975ec2c0fd6ad294d2fd0e89d634976840e58be
 
---===============2208406591958827081==
+--===============8790098149997203994==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher B6C41CE35664996C! 1796854161 -0500
-pushee gitolite.kernel.org:pub/scm/docs/kernel/pgpkeys
-nonce 1796854161-b92a20e67bfbf5606afed7419ad15c6776666d55
+pusher 0x8EB056D53EECB12D! 1796854200 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
+nonce 1796854199-93b9b01c6cb5fdd882348118a8782a6b0989a0d2
 
-3c6e54751b960337e309734beba4be700ab6aa1f 18d6b74a5174014d52090fae2c941d469bd737dd refs/heads/master
+0000000000000000000000000000000000000000 e975ec2c0fd6ad294d2fd0e89d634976840e58be refs/heads/work.readdir.kbuf
 -----BEGIN PGP SIGNATURE-----
 
-iHUEABYKAB0WIQR2vl2yUnHhSB5njDW2xBzjVmSZbAUCaxnRkQAKCRC2xBzjVmSZ
-bLOdAP4jAVfVa4x08ekOsKzY29D/I3qjTeFwSST0E7BLJWVdBwD/YGEgX/Nc6m1g
-nuE9ug/4z603/bnfF1KtIJusngqfaAI=
-=eBqL
+iQIzBAABCgAdFiEE7btrcuORLb1XUhEwjrBW1T7ssS0FAmsZ0bgACgkQjrBW1T7s
+sS2IuBAApxQZ4TdYwHJ6q0ZfIYDlHvHTJ9oVdpTxHJkATp86IhlTCbgqVrrEQ54J
+63NaXdlB8gqatV5HHUxg5Vq9QPftXwa7UZqBq90/vjV3ZPi2+AQpsR2hw4zW2p/l
+Us1MeffsfroFMjYIqiYQjwEYhvbuArJeinceaWZIK9MermGe4nzYQt71a46MPCvI
+TQ+eAzTmGQAtKY6q+3Ur3F0+mVmXBvw6Cz+bKiAgp00yiJ/qN+JIyPCJty/l9uQV
+AvMzuabHbs6gEcZlU+2aTiSdo9oM+5kNmzXZli5PRROBHNBF+o617yTPmGUYuy6v
+v/i1tO75eHPEDQ2dlhh2SSG4e30N8O10cbqTSgpcEqC3HW+ksqFcIx16S5U8wN4j
+BEVeBb0iKfqr3FDkUrcWENSnTO9RpbC+0Ff3HJYWIJdGX6CU/Y5Am7fgM8XYCNSq
+pChPuy4s5Uskk0RVcHWaLOzPmYzSaXUCSswh7YCpd61265BfgpFpSl4m9bEFzt4S
+RK2Kofqg0fNYuWRC5vs+kTFkHcpRltjGcDDZj2+TU7aN+bM/Ye/ToFX4y1UjjrbC
+Dz1zUGYafBRgF+Rqtm0n9n2KgUR1YHQjPlCNJsUpy+cBkwaYtUHdifqG5HAku+nC
+mOToeZYIPt2BCWbmH2C5UKDe3VvJzJDHESg6hyErsHnFZxppcDo=
+=0UyN
 -----END PGP SIGNATURE-----
 
---===============2208406591958827081==--
+--===============8790098149997203994==--
