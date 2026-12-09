@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 09 Dec 2026 15:26:34 -0000
-Message-Id: <179682999441.3026936.16911537696629143608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsc/kbuild
+Date: Wed, 09 Dec 2026 15:26:47 -0000
+Message-Id: <179683000727.3027158.1837794190266500223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/nsc/kbuild
+user: nsc
 changes:
-  - ref: refs/heads/next
-    old: 490eaab059f242eff7d77af30827fb50b22d4653
-    new: 9722a4b6ca771c28b191ae290b1f73289cbbe1f2
-    log: |
-         9722a4b6ca771c28b191ae290b1f73289cbbe1f2 btf_encoder: skip variables with composite DWARF locations
-         
+  - ref: refs/tags/kbuild-next-unstable-2026-12-09
+    old: 0000000000000000000000000000000000000000
+    new: ab09be9a8a58bb1450e74b094fbdac846520b4b3
