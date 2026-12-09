@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Wed, 09 Dec 2026 05:12:48 -0000
-Message-Id: <179679316864.2480163.13114007738547531442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Wed, 09 Dec 2026 05:12:55 -0000
+Message-Id: <179679317585.2480300.8892963782195509514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
+repo: pub/scm/linux/kernel/git/akpm/25-new
 user: akpm
 changes:
-  - ref: refs/tags/mm-everything-2026-12-09-05-12
-    old: 0000000000000000000000000000000000000000
-    new: ae87fcbd860af6d5b556cf4a7472bfc4c43b3d75
+  - ref: refs/heads/master
+    old: b58b238a6333fca36b84fbddb985b50090976da2
+    new: c61003e5405f2a76196027847cff61736df7f96b
+    log: |
+         c61003e5405f2a76196027847cff61736df7f96b foo
+         
