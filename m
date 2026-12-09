@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5279457533160412414=="
+Content-Type: multipart/mixed; boundary="===============0080863168307450130=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 09 Dec 2026 22:33:26 -0000
-Message-Id: <179685560681.3482811.7070282764761947350@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 22:33:30 -0000
+Message-Id: <179685561048.3483026.10273461323166502152@gitolite.kernel.org>
 
---===============5279457533160412414==
+--===============0080863168307450130==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO
-    old: a8b33e8f022ceae767aa8cf568c17a5dc35fb85c
-    new: b9691cd8f542344a9bf29ceae03aea6b3991669e
-    log: revlist-a8b33e8f022c-b9691cd8f542.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
+    old: 7dfab70c6486f2ac24dd734289ddf9c02d168b19
+    new: 0c6297c1950674749d2994b47ffef68f2a7a78f4
+    log: revlist-7dfab70c6486-0c6297c19506.txt
 
---===============5279457533160412414==
+--===============0080863168307450130==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a8b33e8f022c-b9691cd8f542.txt
+Content-Disposition: attachment; filename=revlist-7dfab70c6486-0c6297c19506.txt
 
 769bc3658f54e67fbc8ffec59c13f937754f320f mm: move clearing the dropbehind flag of a found folio into a helper
 c62942d807b1edd1d73bdd0289cc16de2700a1a3 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
@@ -43,5 +43,6 @@ c2ee123e5fb89bac55fb0635398bd24a0510c196 nfs_common: share the rule for persisti
 c45f79df530e28894023e942bcc22982daa7c560 NFS/localio: persist a synchronous direct write once, after all its segments
 c8a6887ff2096f0406eef96de04d6570c24fbd9d nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
 b9691cd8f542344a9bf29ceae03aea6b3991669e NFS/localio: complete a direct write that shares a page before it returns
+0c6297c1950674749d2994b47ffef68f2a7a78f4 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 
---===============5279457533160412414==--
+--===============0080863168307450130==--
