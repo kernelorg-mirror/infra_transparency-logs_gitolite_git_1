@@ -1,52 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============3590466388638535468=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/page_alloc
-Date: Wed, 09 Dec 2026 14:43:19 -0000
-Message-Id: <179682739989.2982713.16011830508033182217@gitolite.kernel.org>
-
---===============3590466388638535468==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 09 Dec 2026 14:45:05 -0000
+Message-Id: <179682750593.2985644.10497040574541774993@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/page_alloc
-user: vbabka
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: mmind
 changes:
-  - ref: refs/heads/page_alloc/for-7.5/misc
-    old: 3806131a4d9532557d7c57c8e5368967f07bbf22
-    new: bf42af4d72dd256376a0665c485afc1f39c42f54
+  - ref: refs/heads/for-next
+    old: 13ed5339e1bd70a95427dbd868a8dd1b3ca15b47
+    new: b26739a0015c6bf48c488be6965c86b4ae0e95b9
     log: |
-         52631341f61a474dc094b4e5fa7ce9e5cc0c33b2 mm, page_alloc: use ac.highest_zoneidx in bulk alloc watermark check
-         bf42af4d72dd256376a0665c485afc1f39c42f54 mm, page_alloc: honour PF_MEMALLOC_PIN in alloc_contig_frozen_pages()
+         743ba54aef42bc937f304ec421e0dc8dd3368385 ARM: dts: rockchip: Add virtual and hypervisor timer irqs to rv1103b
+         b26739a0015c6bf48c488be6965c86b4ae0e95b9 Merge branch 'v7.5-armsoc/dts32' into for-next
          
-
---===============3590466388638535468==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher A940D434992C2E8E99103D50224FA7E7CC82A664 1796827396 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mm/page_alloc.git
-nonce 1796827396-a5bf3b7cddbcefc9ecf9450b367efaf80e83dda2
-
-3806131a4d9532557d7c57c8e5368967f07bbf22 bf42af4d72dd256376a0665c485afc1f39c42f54 refs/heads/page_alloc/for-7.5/misc
------BEGIN PGP SIGNATURE-----
-
-iQFPBAABCAA5FiEEe7vIQRWZI0iWSE3xu+CwddJFiJoFAmsZaQQbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMiwyAAoJELvgsHXSRYiaqu0IAIXYcOph8yMFpaclBLIV
-yp7CxEzwbGcs+GQsRvWNrR63i0dCissxrCLvsf89gjIMZepWr5txVt31NvtaJTro
-W75MLnJ/gwRuxkfd/Gojvpb2xgNvEM71iqL5Rl7qXlk9Sqb4KurTZAkrTJaKb7Wf
-iSy5KX+ooapeMwbWu/I4gxiLXgCNMmPPbbyDtZs8W1NVbu6UCD/gTB5/A5Y6uvLs
-z3TZQlPYEEaPKU6azR9Bx+57vtuAjJ66OfUYEFBlraIdpV969lSjThO+qwwzvmBn
-waQcPAtzQRmoXX362pHH/cSFxec8pK5+B8e45WUdaSvZCFUik912BOpYp0cRcUhh
-0Wg=
-=NPqN
------END PGP SIGNATURE-----
-
---===============3590466388638535468==--
+  - ref: refs/heads/v7.5-armsoc/dts32
+    old: a470c5756affb7b347974cbb625d7a14f34a02d6
+    new: 743ba54aef42bc937f304ec421e0dc8dd3368385
+    log: |
+         743ba54aef42bc937f304ec421e0dc8dd3368385 ARM: dts: rockchip: Add virtual and hypervisor timer irqs to rv1103b
+         
