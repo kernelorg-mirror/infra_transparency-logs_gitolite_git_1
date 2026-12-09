@@ -1,58 +1,40 @@
-Content-Type: multipart/mixed; boundary="===============4515429785382220175=="
+Content-Type: multipart/mixed; boundary="===============7036151479168483230=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
-Date: Wed, 09 Dec 2026 23:27:54 -0000
-Message-Id: <179685887476.3544594.9203754038873929931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 09 Dec 2026 23:29:17 -0000
+Message-Id: <179685895796.3546716.5352361737121104222@gitolite.kernel.org>
 
---===============4515429785382220175==
+--===============7036151479168483230==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/vfs/vfs
-user: brauner
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/snitzer/linux
+user: snitzer
 changes:
-  - ref: refs/heads/work.readdir.kbuf.eof
-    old: 0d535b12ec72846d472db2ce20b88b9d2764d1ba
-    new: dbaa655de158c0a85063ed0d7d265b0f8bb047db
-    log: |
-         d7a97bceafab80fa03cf9433dbb10fdd4925a934 readdir: remember that a directory was read to its end
-         4a57b19d099498af7b2d74ceb80b1593c417d986 proc: say when a directory was read to its end
-         3036e20d28e375935a9b0d79322070011248c498 ovl: pass the end of a directory on
-         dbaa655de158c0a85063ed0d7d265b0f8bb047db selftests/filesystems: check that a rewind brings a listing back
-         
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache
+    old: 0a93470ad9f8837a0effb11fdd6b3b48d6592813
+    new: 34ed30a2086038e7072d074f2396f19128221384
+    log: revlist-0a93470ad9f8-34ed30a20860.txt
 
---===============4515429785382220175==
+--===============7036151479168483230==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-0a93470ad9f8-34ed30a20860.txt
 
-certificate version 0.1
-pusher 0x8EB056D53EECB12D! 1796858872 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
-nonce 1796858871-4ffedb166a37cc2a3093b75e45fb1a2253891282
+58d1351e4c0302adb2b7ac5742449c06a58dbbbd mm: move clearing the dropbehind flag of a found folio into a helper
+14665e874b0abfcfce8a5085ae7ff4f07aa776d2 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+d68eed2cbd7a856e550d8f92e81d089470bfc078 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+2400594ad2a8f2f50b21b9fa195467810ed5703f fs: let a DONTCACHE writer that syncs the range itself skip the kick
+32d118d9db8c88eb24ebfb37c416a0a7e8eeb8cb NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+507929382a3ed0af1128fd9d6c7242c679d41c55 mm: add folio_mark_dropbehind()
+ee817d7737c3f3c8ae9ae86a63b8a7117b31bfbd iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+18e708f900628d72614e4a6aa3befedc1ceb48b9 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+16ec993b3156feeb32b2dfff155fe76d97f96c57 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+34ed30a2086038e7072d074f2396f19128221384 nfsd: fetch direct I/O alignment for files handed to the filecache
 
-0d535b12ec72846d472db2ce20b88b9d2764d1ba dbaa655de158c0a85063ed0d7d265b0f8bb047db refs/heads/work.readdir.kbuf.eof
------BEGIN PGP SIGNATURE-----
-
-iQIzBAABCgAdFiEE7btrcuORLb1XUhEwjrBW1T7ssS0FAmsZ4/gACgkQjrBW1T7s
-sS1lPA//bsaQsOKw4RNGKATcj3mUeSlVl93q9H3NlzVgO+UD4k1euj0+7GLpqFR4
-YAr59lO5OWTnMUAIDYPUyPRPTJYyAI3A7JzIMEHXbUdOoVKqx+gBUEsxZ6R0gSFM
-WZLCDBM9aF37ipmpGIaOVoUyjxeg+nsWcdYXqjqMDak9dw8/CCGKMZMDAVTe9Av8
-yeXSzs2Wdqm2I2B9CtMg4/qSVvV4leHO1GodpHUDiytsll7VDpEVgvoSkmfujNx+
-DWR+wN8J1rNJzA7FnbH+T6LD34fBJerCumPrHVv9v2EGfOzK8zpZQsyA7sA2rAZh
-a9IVrjkc7fLZaK/2KxsUCkMg4VFvDO7aN/prlGMTZRD+d8OxyC4/LDvGwaM44bXr
-bDSJdTS0qwEPlC8rY1Pab0Y7q5NrG4WMl4F35TfeFjn2VaNWWOQn4DHvrfIy9HjU
-Qx/eCCNSwwUOHmO/owHsAPBLjILo9NoJIkQQOLUzyWs4Xdl3rUw0NfHbCZNPhzK2
-ofcdyrmUnuvq8kvoA8/UTVy1unsg2RfVZx+GqXmO8fByI+nU+TbBKycIg13mbP6Y
-0VrgLTMLcHxEi1tRERRU2WVcsowaLi+4wXw3WsGYGY9c3GnnuTWyIY5gMoz95YUF
-OiRYQhSwdJCPAdKLTrC4ywxnxSJxngqOuVK0Ix/yk+mF1eaA1eI=
-=oK3S
------END PGP SIGNATURE-----
-
---===============4515429785382220175==--
+--===============7036151479168483230==--
