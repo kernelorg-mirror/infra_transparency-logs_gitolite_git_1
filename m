@@ -1,22 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 09 Dec 2026 18:40:08 -0000
-Message-Id: <179684160867.3208836.165290821260708243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 09 Dec 2026 18:51:07 -0000
+Message-Id: <179684226731.3217442.12959622451185740080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kvms390/linux
-user: borntraeger
+repo: pub/scm/linux/kernel/git/broonie/regulator
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: 55a8c38563c023ba538146b9f8da6bb10d93284d
-    new: 1e8d4225187a4798d0da90480329396df5b401a0
+  - ref: refs/heads/for-7.5
+    old: 58923470654463e0ed2709a6dd42a757c7806069
+    new: bdb8e9deec130934361c791729268047a7cfadce
     log: |
-         c93dbecd50bfa84686196bae687bcc780aae7a68 KVM: s390: Fix race in handle_essa()
-         03d33eaa45fcb7242ab2ac50e285d0009f881538 KVM: s390: Fix race in _do_shadow_crste()
-         ea86379ba4e8953a9361802903da2658b2c81825 KVM: s390: Fix _crste_fc1()
-         1e8d4225187a4798d0da90480329396df5b401a0 KVM: s390: Fix dat_split_crste()
+         b3f05a99de8189bd1d3d503afa2f3ec5cc8c316e mfd: axp20x: Constify axp313 and axp717 cells
+         a28d723d238201c86bdd7e8ac0f83905aaace982 mfd: axp20x-i2c: Fix i2c instantiation
+         62958826e4934ea115d35f3cc547dc40ffe42286 dt-bindings: mfd: x-powers,axp152: Document AXP318W
+         d339479e1aa758dd50f1a66f601ee144f6dc1d23 mfd: axp20x: Add support for AXP318W PMIC
+         bdb8e9deec130934361c791729268047a7cfadce regulator: Merge MFD dependencies for AXP318W
          
