@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 09 Dec 2026 15:39:47 -0000
-Message-Id: <179683078738.3040146.3941588649028392633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Wed, 09 Dec 2026 15:40:57 -0000
+Message-Id: <179683085785.3043164.3784043103928989335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/lee/mfd
-user: lee
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/tags/ib-mfd-soundwire-v7.5
-    old: 0000000000000000000000000000000000000000
-    new: 2d88c798f622d4f8e4c0f7e804eaaeda9f43f5db
+  - ref: refs/heads/master
+    old: 897305c56a3f3fc9be8233a025161ebafe7f8e4e
+    new: 923607adddccf0c644290b7b4ab0ba21a34180e6
+    log: |
+         923607adddccf0c644290b7b4ab0ba21a34180e6 foo
+         
