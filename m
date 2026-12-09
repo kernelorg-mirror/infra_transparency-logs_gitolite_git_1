@@ -1,26 +1,46 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 09 Dec 2026 22:01:42 -0000
-Message-Id: <179685370256.3447587.9362772369622397745@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============2208406591958827081=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Wed, 09 Dec 2026 22:09:22 -0000
+Message-Id: <179685416216.3453416.1937819228974881197@gitolite.kernel.org>
+
+--===============2208406591958827081==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kdave/linux
-user: kdave
+repo: pub/scm/docs/kernel/pgpkeys
+user: mricon
+git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: b83b037f934ea2bca81cc159e11e6814bb435ac7
-    new: e844957d87c06463e4a63eae5a2544b9fec88b31
+    old: 3c6e54751b960337e309734beba4be700ab6aa1f
+    new: 18d6b74a5174014d52090fae2c941d469bd737dd
     log: |
-         2d775f3bede520b963e0321c89f8d2a63465d42d nfsd: don't block on a file lease while holding the parent lock
-         d03e35d8317a1bf2d8c0878472c37fb0aa181307 xen/events: take xenbus device reference for events
-         9a4a429a9682a019397fe138615ea4aa99c6203b xen/blkback: avoid freeing xenbus-device before end of use
-         dfcc1c2997bae07570f819a21d1a6cf4c904e955 xen/pciback: fix config space access validation
-         eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d xen-netback: serialise multicast filter list updates across queues
-         d369d8cad458e6d1cc66b92a3f9e03c7286b7b45 xen-netback: reset the hash configuration when the control ring goes away
-         a05103f5540130b1e8f2ebb8836b04c6f28cc504 Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip
-         e844957d87c06463e4a63eae5a2544b9fec88b31 Merge tag 'nfsd-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
+         18d6b74a5174014d52090fae2c941d469bd737dd Update 814AE47C214854D6 (James Bottomley)
          
+
+--===============2208406591958827081==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher B6C41CE35664996C! 1796854161 -0500
+pushee gitolite.kernel.org:pub/scm/docs/kernel/pgpkeys
+nonce 1796854161-b92a20e67bfbf5606afed7419ad15c6776666d55
+
+3c6e54751b960337e309734beba4be700ab6aa1f 18d6b74a5174014d52090fae2c941d469bd737dd refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iHUEABYKAB0WIQR2vl2yUnHhSB5njDW2xBzjVmSZbAUCaxnRkQAKCRC2xBzjVmSZ
+bLOdAP4jAVfVa4x08ekOsKzY29D/I3qjTeFwSST0E7BLJWVdBwD/YGEgX/Nc6m1g
+nuE9ug/4z603/bnfF1KtIJusngqfaAI=
+=eBqL
+-----END PGP SIGNATURE-----
+
+--===============2208406591958827081==--
