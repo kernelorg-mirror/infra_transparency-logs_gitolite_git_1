@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
-Date: Wed, 09 Dec 2026 17:00:07 -0000
-Message-Id: <179683560703.3118962.11231003253437320807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Wed, 09 Dec 2026 17:05:10 -0000
+Message-Id: <179683591026.3123263.313635404979484687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/libata/linux
-user: cassel
+repo: pub/scm/linux/kernel/git/qcom/linux
+user: andersson
 changes:
-  - ref: refs/heads/for-next
-    old: d931ef03ae50ff7f00fa5e16eb228e984771c68a
-    new: 2e200c786b9a65718ce85ea19be34c81d3cb5bec
+  - ref: refs/heads/arm64-for-7.5
+    old: 6c353dcfe604092f223c2b4f133925a1c4a9d07b
+    new: 6ddb74eea408e691af226be6db6acf9eac215692
     log: |
-         2e200c786b9a65718ce85ea19be34c81d3cb5bec ata: pata_parport: fix FIFO drain to read 4 bytes at a time
+         6ddb74eea408e691af226be6db6acf9eac215692 arm64: dts: qcom: glymur-asus-zenbook-a16: Describe the IR LED
          
