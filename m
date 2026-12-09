@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Wed, 09 Dec 2026 16:25:10 -0000
-Message-Id: <179683351056.3083328.371985344205386344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pza/linux
+Date: Wed, 09 Dec 2026 16:25:19 -0000
+Message-Id: <179683351912.3083558.4519478564698807515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/pza/linux
+user: pza
 changes:
-  - ref: refs/heads/main
-    old: a271878708b964934ecbc014e683f01237fd5f63
-    new: eab06815cb7f4258852e0d7b3934da8e5c43637a
+  - ref: refs/heads/reset/next
+    old: 76918eb855d09282d98fe9c107f2783ddcb18f6e
+    new: b2098946f4c319abf6ddbb5dea434f94cf040961
     log: |
-         9cf4ef75dccd7be725d3d6e431c0beb2842782d0 Linux-firmware: Add Dell ISH firmware 581.7787.0 for Intel Panther Lake systems.
-         eab06815cb7f4258852e0d7b3934da8e5c43637a Merge branch 'Dell_ISH_FW_581.7787.0' into 'main'
+         4b2a66be66279da53bdb71db4f29f18bc123aa71 reset: eswin: eic7700: select REGMAP_MMIO
+         b2098946f4c319abf6ddbb5dea434f94cf040961 reset: imx8mp-audiomix: select REGMAP_MMIO
          
