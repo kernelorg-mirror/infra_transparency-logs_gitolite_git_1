@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0792683585074261220=="
+Content-Type: multipart/mixed; boundary="===============3047942391264233421=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Wed, 09 Dec 2026 10:07:31 -0000
-Message-Id: <179681085130.2730617.15739241697159900127@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 10:09:32 -0000
+Message-Id: <179681097289.2731804.15020464857773698827@gitolite.kernel.org>
 
---===============0792683585074261220==
+--===============3047942391264233421==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,43 +17,47 @@ user: krzk
 git_push_cert_status: Y
 changes:
   - ref: refs/heads/mem-ctrl-next
-    old: 09a983166b91ae39abc733703b0bcd68802bf1b7
-    new: 72665ab574a7c5904f44e4744b217600bffb13c2
+    old: 72665ab574a7c5904f44e4744b217600bffb13c2
+    new: 9e21906a85bdc79ede434a30ed77f5c42613065f
     log: |
-         5f2414978d28d2bd3d64844eb0bcd1c2e8e7e42d memory: stm32-omm: fail probe if runtime PM setup fails
-         cc9d91d6b9b6eef1de95aa5f00c812cbeff264f2 dt-bindings: memory-controllers: mediatek,smi-larb: add mt6797
-         e96d5af0f552dd9296e697e444e62cd6e881775c dt-bindings: memory-controllers: mediatek,smi-common: add mt6797
-         72665ab574a7c5904f44e4744b217600bffb13c2 memory: mtk-smi: add mt6797 SMI common support
+         4ac6fc45a6295ef639fb4271f13b6b6418c156f4 memory: atmel-ebi: Use non-devm allocations for of_update_property()
+         f9b16112e9b1eba14f7572c61a4035c2a67fda77 memory: tegra210-emc: Stop timers on suspend and prevent training re-arm
+         830695c2f589b6bd56a32ae32c4dae3145099d7f memory: stm32_omm: Depopulate child devices before disabling clocks
+         6ce17de330cb9de9818ef0922c45b1c176f71596 memory: stm32_omm: Fix double FIELD_PREP() and clamp for REQ2ACK
+         36d97e4777f672d9882f6b09141e6f301b23b490 memory: stm32_omm: Avoid division by zero in req2ack calculation
+         5f0dfd303c9f0c5d6e6efcf9681272f6e063c15c memory: stm32_omm: Shift and mask AMCR value in stm32_omm_set_amcr()
+         f438dda7268b822caae9f1b2824082d8d663cbb1 memory: emif: Avoid __fls(0) and underflow in of_get_ddr_info()
+         9e21906a85bdc79ede434a30ed77f5c42613065f memory: emif: Clear invalid custom_configs in get_device_details()
          
 
---===============0792683585074261220==
+--===============3047942391264233421==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher krzk@kernel.org 1796810849 +0100
+pusher krzk@kernel.org 1796810971 +0100
 pushee kernel.org:/pub/scm/linux/kernel/git/krzk/linux-mem-ctrl.git
-nonce 1796810849-495f17068c43c3e2e63aff32cf5957b839377461
+nonce 1796810970-761cbacab2a1a160d2faa0dc7b25085f29e768a5
 
-09a983166b91ae39abc733703b0bcd68802bf1b7 72665ab574a7c5904f44e4744b217600bffb13c2 refs/heads/mem-ctrl-next
+72665ab574a7c5904f44e4744b217600bffb13c2 9e21906a85bdc79ede434a30ed77f5c42613065f refs/heads/mem-ctrl-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsZKGEQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD19rOD/9+cQTfdkssIxHzfFe8j953/T2RyuT7Wx5S
-0lIX2nTBVabuYdz+mIfWxEUN/yzCFCqAd5B+j9pDL+r5CYER0l7nekHGNBVCCxw9
-PxxO2qqIIXpcI5rs/wVzwOCMM5KuSQhj/tPsaNYJ9vXdPx+lrD5gctQ+r6tsC4B5
-BSKHGRmaqJ3hmcdIh7BYj4idoyuSaRlyxGFgZIqqwLAYOp35g6UajYniUlDDnjvl
-wAbo7mx+MV03dB4qBoGoz0Txm9JJ+Zbp56mjd3BdsfAQ+dplbkeZWH44i6496hGk
-fKggcOiGrms7AvRbkmmRtqPY8faqBZ7W1GAxKEAzSAqAB2Sir/+pV0sb0VKnDBYD
-sMOKuf0pqrv2JyaqFkKgjkjABQuK4n9QfsfcQFcNHTXYIzMaPFjYTVDvEbuOh0qm
-FIjy4fQUx7gmm2l2rkX4POhVhGe5fn6Yd+ntCrFol4TDnuk/SEequ7gFYlv2I7SK
-ynqrotpQLwTZj2eho3kFJOEunuzRL/SZr/+NQeVuiNGoApK91MlvQb5NgezD6gG2
-qXOga7OjheYuAghFDWdTNUNkeaSc4hlWSGhkuEXULILli7/fDCgTmfGU6APk2057
-FtF8YgDu5Bn+jL8+x8fqSillbHUhkTpIP2jKIWn9/53sGTHj8anCDgrNHSaOWMj1
-ZgbiFjF0PQ==
-=rPr4
+iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmsZKNsQHGtyemtAa2Vy
+bmVsLm9yZwAKCRDBN2bmhouD1zFoD/9MA3BBG8xT7qc1kW8SoE43nMV5ZVtGeA6r
+1q03yNZJR/Xxq1kDHck88+LESgFakx4tjsy/bHF7pzUKkjhCWFfT2lcB14iWygF5
+Q1bzi7sZvt819xOANolGVL823ikXPTYcZUfE+TXk230g/bnGyysljr6aKuM81rFn
+vge6rvTj9wpYldzXoY8W6E90V+i45vWhX5En9OSik1x+bMMcM6mmrXgG2K3wLpY0
+4vr6gPb3ZNEvUrTxeOq2jy7oJgdZNA8rdDVRld3FJbxGFFIyd/qiTbtAsGfBxaGk
+s+Au8Ru2JG080oWvGV13WV8uIt7MByenAB51C+/wcPAzIFpqPpX9/lhZi+a9tejN
+3WjF6Nf6Jjh9Jh/5p36CEKLTy7cm+zqAkxLhRV5WdZTLqiBWjRAdeNv038osaIGt
+Cu6ToN+gL+dMbX8QcI4Rdah478ydhbKmccm+qmqN/MPQJxWQaPn8bh4ozbRAXYz0
+EjTlrcIa5pZMP6nQAUrtCWsdLTADQNl7BxsThziCcYhAKaexR6EUtxnRanfH520W
+ZyoHLhQqFqQnzApPSuGC0UwuGDnv/PL9a82Y4/lP4ubPYBayEJvLHEbZWPyYHx5m
+Og9N22g/ywU/CK+Xv0x4l7XpuuH9Ez5ZUn4ylTpK1qDCDALLAUCXhD9LGHL7QJph
+yB8Ap64tZA==
+=wf5n
 -----END PGP SIGNATURE-----
 
---===============0792683585074261220==--
+--===============3047942391264233421==--
