@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 09 Dec 2026 05:32:52 -0000
-Message-Id: <179679437247.2496959.9713810890340539101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bmc/linux
+Date: Wed, 09 Dec 2026 06:03:29 -0000
+Message-Id: <179679620913.2520574.5916489822835328209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xen/tip
-user: jgross
+repo: pub/scm/linux/kernel/git/bmc/linux
+user: arj
 changes:
-  - ref: refs/heads/linux-next
-    old: e7ddb0ea2824ae34ccc247612d3660a19c628019
-    new: 1c440400250c2c4fc493074e2ac9e0d7f30c67de
+  - ref: refs/heads/aspeed/arm/dt
+    old: dc700084213778d811ad0616c08eccbf6431710b
+    new: c4e58c4ab7a2998abfd803e46712c0fc8ffc3e55
     log: |
-         bca2dc57697889b47676680f0c5a77fb762a2c36 xen-pciback: Hold the device lock when initializing seized devices late
-         369f61e962e16e8f9f8238a8c3f676ad80e0d666 xen/pvcalls: use free_page() for sring in pvcalls_front_remove()
-         120b1ffe7522299a96e9798d82e459c4c4f697f1 xen/xenbus: make XEN_BUS_ID_SIZE large enough for 5-digit domids
-         1c440400250c2c4fc493074e2ac9e0d7f30c67de xen/privcmd: unregister xenstore notifier on init failure
+         1ab364923194efc5d9203597af7aae2907dbd84c ARM: dts: aspeed: bletchley: Sort i2c device nodes by address
+         8d030957ceab648fd3143de736aa2ace9771c9be ARM: dts: aspeed: bletchley: Fix style warnings
+         0ed7cf500e0aedf27b3f533bffb5160c44e6ecfe ARM: dts: aspeed: bletchley: Add second source PCA9532 LED controllers
+         c4e58c4ab7a2998abfd803e46712c0fc8ffc3e55 ARM: dts: aspeed: bletchley: Add second source ISL1208 RTC
          
