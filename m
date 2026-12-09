@@ -1,21 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 09 Dec 2026 20:58:56 -0000
-Message-Id: <179684993660.3387470.11048303345404844910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 09 Dec 2026 21:10:10 -0000
+Message-Id: <179685061094.3399456.871448060551528295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/spi
-user: broonie
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/for-next
-    old: 135d4e5b4c4c7387578ee6966348ef33f8461c5c
-    new: 8a7a8a3c33512243a936ec85be981d50c5a607a2
+  - ref: refs/heads/master
+    old: b83b037f934ea2bca81cc159e11e6814bb435ac7
+    new: a05103f5540130b1e8f2ebb8836b04c6f28cc504
     log: |
-         39b00ea6408be9a033bee27e8a2137d63d0a4df7 spi: airoha: rename the upper DMA address register
-         3f5561ae5bbe146334484208a62f3f854ca06159 Merge spi-linus into spi-next
-         8a7a8a3c33512243a936ec85be981d50c5a607a2 Merge spi/for-7.5 into spi-next
+         d03e35d8317a1bf2d8c0878472c37fb0aa181307 xen/events: take xenbus device reference for events
+         9a4a429a9682a019397fe138615ea4aa99c6203b xen/blkback: avoid freeing xenbus-device before end of use
+         dfcc1c2997bae07570f819a21d1a6cf4c904e955 xen/pciback: fix config space access validation
+         eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d xen-netback: serialise multicast filter list updates across queues
+         d369d8cad458e6d1cc66b92a3f9e03c7286b7b45 xen-netback: reset the hash configuration when the control ring goes away
+         a05103f5540130b1e8f2ebb8836b04c6f28cc504 Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip
          
