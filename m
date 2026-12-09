@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Wed, 09 Dec 2026 01:29:09 -0000
-Message-Id: <179677974915.2299818.17616731946944993883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 09 Dec 2026 02:07:41 -0000
+Message-Id: <179678206101.2332510.15553560846051309111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
   - ref: refs/heads/master
-    old: 591cac0bd8340a3f42fffc100986169421591c89
-    new: a9bb1951af84dfeed416363a4bafa269148a8fee
+    old: 639350bc09f9580a82a9767e05569c801412f105
+    new: ac7ae9913631bc85c17a52fa710122ec6e87d6f5
     log: |
-         597d220787c5cc4ca895966673b568f3373f7b8b foo
-         a9bb1951af84dfeed416363a4bafa269148a8fee foo
+         ac7ae9913631bc85c17a52fa710122ec6e87d6f5 Fixes for all trees
          
