@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9051868553943407451=="
+Content-Type: multipart/mixed; boundary="===============8311240476070088255=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Wed, 09 Dec 2026 03:03:26 -0000
-Message-Id: <179678540610.2377392.14463887840047814997@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 03:21:50 -0000
+Message-Id: <179678651080.2392656.958070443865230558@gitolite.kernel.org>
 
---===============9051868553943407451==
+--===============8311240476070088255==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,52 +16,75 @@ repo: pub/scm/linux/kernel/git/axboe/linux
 user: axboe
 changes:
   - ref: refs/heads/for-7.5/block
-    old: 537338f3ca7edc90776bd6d48cb4b38dc3da7aee
-    new: 5db33d25592c2761e072637f274e1e1071190ca0
+    old: 5db33d25592c2761e072637f274e1e1071190ca0
+    new: c47a6596d8be8f6e79418d7fdd37510a1540cfa2
+    log: revlist-5db33d25592c-c47a6596d8be.txt
+  - ref: refs/heads/for-7.5/io_uring
+    old: e85a061b9d58c0d3b4d00d15362e07882475d19d
+    new: 75f65139881db1995dff3c25c5802b1d9b5e3cd6
     log: |
-         d538cac22813541df4e5fae129b35e20f51b7975 selftests: ublk: complete a striped request with its full length
-         fe48d1a8408ebc48459c864597533d7841818507 ublk: fail READ/WRITE if the result from the server is invalid
-         2dd900656b484f73117d7dd56e67f5ab7ca2f100 ublk: don't complete a short request in full
-         b5c19891e3117809460b16a82a2bbc9518d8ac53 ublk: fail a short zone append
-         5db33d25592c2761e072637f274e1e1071190ca0 selftests: ublk: test that a short request isn't completed in full
+         75f65139881db1995dff3c25c5802b1d9b5e3cd6 io_uring/zcrx: check the DMA address alignment of large rx buffers
          
   - ref: refs/heads/for-next
-    old: ed3cc66a238644041ecf34699ea11ec9aa27a42b
-    new: 3afbfda63ba54b15d6f3184b58c38770541c0b52
-    log: |
-         d538cac22813541df4e5fae129b35e20f51b7975 selftests: ublk: complete a striped request with its full length
-         fe48d1a8408ebc48459c864597533d7841818507 ublk: fail READ/WRITE if the result from the server is invalid
-         2dd900656b484f73117d7dd56e67f5ab7ca2f100 ublk: don't complete a short request in full
-         b5c19891e3117809460b16a82a2bbc9518d8ac53 ublk: fail a short zone append
-         5db33d25592c2761e072637f274e1e1071190ca0 selftests: ublk: test that a short request isn't completed in full
-         3afbfda63ba54b15d6f3184b58c38770541c0b52 Merge branch 'for-7.5/block' into for-next
-         
-  - ref: refs/heads/master
-    old: 36727e33dc6a7655d52370afb22696a0b418d70c
-    new: b83b037f934ea2bca81cc159e11e6814bb435ac7
-    log: revlist-36727e33dc6a-b83b037f934e.txt
+    old: 3afbfda63ba54b15d6f3184b58c38770541c0b52
+    new: f99d7b73ddacb041c92fafd7cfbd4735fe1c3d52
+    log: revlist-3afbfda63ba5-f99d7b73ddac.txt
 
---===============9051868553943407451==
+--===============8311240476070088255==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-36727e33dc6a-b83b037f934e.txt
+Content-Disposition: attachment; filename=revlist-5db33d25592c-c47a6596d8be.txt
 
-c1639ff1e7ab79ead8bfad51b1aeb94f7b1e3092 erofs: reject turning inode_share on during remount
-6cde45b09460bc26f4fcf25884053c39de4fb8d0 erofs: use page_private() in z_erofs_is_shortlived_page()
-bb6713757f26cb11a12723b7a8ae0ec6e7200eeb erofs: print error code in erofs_err() of erofs_readdir
-0877c04c701d93b01bcb006b5e81e11e55246e0b x86/kprobes: Fix boundary check in insn_jump_into_range()
-6a23c95c701cb51f2a0d31636ba0751aa05e4b70 erofs: keep the current mount options on remount
-be4c8222d931dc63b69d242b843b44b46fa0b193 uprobes: avoid postponing return-probe SRCU lease expiration
-c9f1f6a547f699016bbe3425ea34828b042139c7 erofs: validate fsoffset alignment and fix metadata reads
-cdbff996b9c6c0da838ae123222f7454a4888001 Merge tag 'probes-fixes-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
-b744b50f24320726694597ade66858f38efbef43 nospec: add ternary_nospec() and ternary_nospec_eq()
-87ea563af75aff83b97417b9478ec828366076d5 x86/nospec: implement ternary_nospec() and ternary_nospec_eq() with cmov
-41503c80bfc1c73951cebb06f506e3f2019c3927 arm64/nospec: implement __ternary_nospec() and __ternary_nospec_eq()
-a81a4d7804b4379744ece09c62ace8efb44840bc net: use the new ternary_nospec_eq() helper in sock_from_file()
-aa4de5963c8e3f956affefdc161aefe19f943659 fs: don't speculate past fd type checks
-13de73abd1005327054d7f574099a7af6e52f7e6 fsnotify: don't speculate past inotify/fanotify fd type checks
-a881f0a88e12fc971c84ea699875540ecc3681e0 Merge tag 'erofs-for-7.4-rc7-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs
-b83b037f934ea2bca81cc159e11e6814bb435ac7 Merge branch 'ternary-nospec'
+f0b1c786ef500e6d9f9a3085ef9850d75a54ea58 loop: defer the queue limits clear to a workqueue
+bad44bb1d8f5df8198abeaa054f47ac6b75080fb loop: report only the first unsupported-fallocate failure of each mode
+9176a511ac729b0883ea031c78d236474bf4d51a bcache: avoid freeing resources after device initialization fails
+1958092941a73819e535f858555a858b407eb3a7 badblocks: fix infinite loop on ranges of 2^31 sectors or more
+4fb9a1b3c51d390d76ddcddf175a48d4423db883 ublk: set BLK_MQ_F_STACKING on tag_set
+a10241f73274c60d5c1795b4eedd904b7b9065a5 block: Fix sparse warnings in blk_op_str()
+3921ce17744b9fd4e7095ac77c8d6165c2fc504e block: Fix a sparse warning in str_to_blk_op()
+88cb25cb345eaf53d306f3f72271dae2fb30670b blk-mq: Fix sparse warnings in block_rq_tag_wait
+a20537bfb33e6e7ae791bcbf29bffb89d8a2dcec blk-mq: Use RCU helpers when accessing q->queue_hw_ctx
+605e3b22855dfe44e7d227ad098a41666f0c2f3d blk-mq: scope the no-sleep requirement in blk_mq_alloc_request_hctx()
+6266125b0cbad55cff820b99b880d47d51e4ea8a blk-cgroup: document benign race between use_delay and delay_nsec
+141669fbd4f6ae7f6923c31e621d77ad5a3c760b blk-ioprio: check capabilities before promoting a cgroup to RT
+913543fd34d540e42c5c810fcbe1b4a5ec5af125 loop: only write back the backing file when direct I/O is used
+c29303629f1c8c09de962b383a14edb81d621fc7 block: order the bi_status load after the waiter check in __blkdev_direct_IO()
+c392ee1c468c45a80af84a8a5c5f8e832b3fe9e1 blk-crypto: clear REQ_POLLED on software-encrypted write bios
+f1cbdede88aeb73c43db220dd284e63920458259 block: move BLK_DEV_MAX_SECTORS to <linux/blkdev.h>
+d092f7d0e673a6c251d30c7ad076af9ad5bd0164 null_blk: reject device size overflow
+c99135f06850a01a78ac57cf5ad3c30a257cb47e null_blk: reject zone counts that overflow unsigned int
+05232db028209783c3ba5feaf25852d326bb5c5f null_blk: validate the configfs home_node attribute
+c47a6596d8be8f6e79418d7fdd37510a1540cfa2 nbd: use sysfs_emit() in backend_show()
 
---===============9051868553943407451==--
+--===============8311240476070088255==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-3afbfda63ba5-f99d7b73ddac.txt
+
+f0b1c786ef500e6d9f9a3085ef9850d75a54ea58 loop: defer the queue limits clear to a workqueue
+bad44bb1d8f5df8198abeaa054f47ac6b75080fb loop: report only the first unsupported-fallocate failure of each mode
+9176a511ac729b0883ea031c78d236474bf4d51a bcache: avoid freeing resources after device initialization fails
+1958092941a73819e535f858555a858b407eb3a7 badblocks: fix infinite loop on ranges of 2^31 sectors or more
+4fb9a1b3c51d390d76ddcddf175a48d4423db883 ublk: set BLK_MQ_F_STACKING on tag_set
+a10241f73274c60d5c1795b4eedd904b7b9065a5 block: Fix sparse warnings in blk_op_str()
+3921ce17744b9fd4e7095ac77c8d6165c2fc504e block: Fix a sparse warning in str_to_blk_op()
+88cb25cb345eaf53d306f3f72271dae2fb30670b blk-mq: Fix sparse warnings in block_rq_tag_wait
+a20537bfb33e6e7ae791bcbf29bffb89d8a2dcec blk-mq: Use RCU helpers when accessing q->queue_hw_ctx
+605e3b22855dfe44e7d227ad098a41666f0c2f3d blk-mq: scope the no-sleep requirement in blk_mq_alloc_request_hctx()
+75f65139881db1995dff3c25c5802b1d9b5e3cd6 io_uring/zcrx: check the DMA address alignment of large rx buffers
+6266125b0cbad55cff820b99b880d47d51e4ea8a blk-cgroup: document benign race between use_delay and delay_nsec
+141669fbd4f6ae7f6923c31e621d77ad5a3c760b blk-ioprio: check capabilities before promoting a cgroup to RT
+913543fd34d540e42c5c810fcbe1b4a5ec5af125 loop: only write back the backing file when direct I/O is used
+c29303629f1c8c09de962b383a14edb81d621fc7 block: order the bi_status load after the waiter check in __blkdev_direct_IO()
+c392ee1c468c45a80af84a8a5c5f8e832b3fe9e1 blk-crypto: clear REQ_POLLED on software-encrypted write bios
+f1cbdede88aeb73c43db220dd284e63920458259 block: move BLK_DEV_MAX_SECTORS to <linux/blkdev.h>
+d092f7d0e673a6c251d30c7ad076af9ad5bd0164 null_blk: reject device size overflow
+c99135f06850a01a78ac57cf5ad3c30a257cb47e null_blk: reject zone counts that overflow unsigned int
+05232db028209783c3ba5feaf25852d326bb5c5f null_blk: validate the configfs home_node attribute
+c47a6596d8be8f6e79418d7fdd37510a1540cfa2 nbd: use sysfs_emit() in backend_show()
+4f0cb49371d7095541422e54f906df509ba3baaf Merge branch 'for-7.5/block' into for-next
+f99d7b73ddacb041c92fafd7cfbd4735fe1c3d52 Merge branch 'for-7.5/io_uring' into for-next
+
+--===============8311240476070088255==--
