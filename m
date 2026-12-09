@@ -1,46 +1,28 @@
-Content-Type: multipart/mixed; boundary="===============4877252794470348495=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Wed, 09 Dec 2026 06:40:52 -0000
-Message-Id: <179679845245.2554984.13506165812586539561@gitolite.kernel.org>
-
---===============4877252794470348495==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
+Date: Wed, 09 Dec 2026 06:41:00 -0000
+Message-Id: <179679846004.2555772.16187438585490588660@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/damon
+repo: pub/scm/linux/kernel/git/sj/damon-hack
 user: sj
 changes:
   - ref: refs/heads/master
-    old: 36727e33dc6a7655d52370afb22696a0b418d70c
-    new: b83b037f934ea2bca81cc159e11e6814bb435ac7
-    log: revlist-36727e33dc6a-b83b037f934e.txt
-
---===============4877252794470348495==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-36727e33dc6a-b83b037f934e.txt
-
-c1639ff1e7ab79ead8bfad51b1aeb94f7b1e3092 erofs: reject turning inode_share on during remount
-6cde45b09460bc26f4fcf25884053c39de4fb8d0 erofs: use page_private() in z_erofs_is_shortlived_page()
-bb6713757f26cb11a12723b7a8ae0ec6e7200eeb erofs: print error code in erofs_err() of erofs_readdir
-0877c04c701d93b01bcb006b5e81e11e55246e0b x86/kprobes: Fix boundary check in insn_jump_into_range()
-6a23c95c701cb51f2a0d31636ba0751aa05e4b70 erofs: keep the current mount options on remount
-be4c8222d931dc63b69d242b843b44b46fa0b193 uprobes: avoid postponing return-probe SRCU lease expiration
-c9f1f6a547f699016bbe3425ea34828b042139c7 erofs: validate fsoffset alignment and fix metadata reads
-cdbff996b9c6c0da838ae123222f7454a4888001 Merge tag 'probes-fixes-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
-b744b50f24320726694597ade66858f38efbef43 nospec: add ternary_nospec() and ternary_nospec_eq()
-87ea563af75aff83b97417b9478ec828366076d5 x86/nospec: implement ternary_nospec() and ternary_nospec_eq() with cmov
-41503c80bfc1c73951cebb06f506e3f2019c3927 arm64/nospec: implement __ternary_nospec() and __ternary_nospec_eq()
-a81a4d7804b4379744ece09c62ace8efb44840bc net: use the new ternary_nospec_eq() helper in sock_from_file()
-aa4de5963c8e3f956affefdc161aefe19f943659 fs: don't speculate past fd type checks
-13de73abd1005327054d7f574099a7af6e52f7e6 fsnotify: don't speculate past inotify/fanotify fd type checks
-a881f0a88e12fc971c84ea699875540ecc3681e0 Merge tag 'erofs-for-7.4-rc7-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs
-b83b037f934ea2bca81cc159e11e6814bb435ac7 Merge branch 'ternary-nospec'
-
---===============4877252794470348495==--
+    old: 7d47183e41e1d90a5e887408e311393c6758680a
+    new: a3e7560cfcb10fd9f4930f03fa1f863782416a93
+    log: |
+         4c244ac22d3d781f05ec92d9f482adb4b40519ed patches/next: pfn-cuased infinite folio walk fix: squash fixups
+         af514da153fe961d54061c3fa8976eaaab8f11f1 patches/next: pfn-cuased infinite folio walk fix: update changelog
+         25d80e0c6a14169406839e465ae02431265b28fa todo/fixes: update
+         6ab4b0755f906acf82894b55112f597db429ca1c patches/next: pfn-cuased infinite folio walk fix: add proactive changelog
+         77c37ec5db5fa3289d8f80bf66fa271954118bc8 patches/next: remove stale metadata commits
+         82ea8e527fa56b87c82e3b63269b68d3cf80391d patches/next: update meta commit for reposting
+         88b5fac753c708957684fd76e91f311d753c6d0c patches/next: ensure DAMON for selftest is stopped
+         808bffc7c94bb3244472bd0242c2b448a884ebc7 patches/mm: update
+         237ce8a6997f1331f71fc97b87568c25f060588f patches/next: rebase to the latest mm-new
+         a3e7560cfcb10fd9f4930f03fa1f863782416a93 patches/next: add typo fixes from liujinlong
+         
