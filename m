@@ -1,436 +1,780 @@
-Content-Type: multipart/mixed; boundary="===============1795891957849537826=="
+Content-Type: multipart/mixed; boundary="===============4933107525385056468=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/android-os
-Date: Wed, 09 Dec 2026 07:16:05 -0000
-Message-Id: <179680056508.2590283.5656744104869749990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
+Date: Wed, 09 Dec 2026 07:19:01 -0000
+Message-Id: <179680074176.2591603.6053797803686724176@gitolite.kernel.org>
 
---===============1795891957849537826==
+--===============4933107525385056468==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iwlwifi/android-os
-user: egrumbach
+repo: pub/scm/linux/kernel/git/sj/linux
+user: sj
 changes:
-  - ref: refs/heads/wonder-integ
-    old: 844118ee203d486d42ea85393e235a3eb9b4cbc8
-    new: 1b11e716d0b8c0a58f97f96966272d4690bb8646
-    log: revlist-844118ee203d-1b11e716d0b8.txt
+  - ref: refs/heads/damon/next
+    old: 7b5444dc4a0c0deab2ced038569475cb3e38b854
+    new: dcd4ca46d6cf09582cdc087c97dec1bacc099c56
+    log: revlist-7b5444dc4a0c-dcd4ca46d6cf.txt
 
---===============1795891957849537826==
+--===============4933107525385056468==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-844118ee203d-1b11e716d0b8.txt
+Content-Disposition: attachment; filename=revlist-7b5444dc4a0c-dcd4ca46d6cf.txt
 
-5eaed845fc3bf939ac5a3e3fcf2f38fe1f63fc8e ANDROID: iwl7000: add debug knob to simulate FW for FATAL ERROR Test Mode
-3b0bf91d0ba2d9e1f7a03364955a0a37394ffad6 ANDROID: iwl7000: add test hooks for UEFI GUID lock-status
-243bed40847048414892f1d8089d0d1d719aede6 ANDROID: iwl7000: mac80211: clarify per-STA GTK handling code/docs
-d88a1d291fc26fcfc0b256c70acc5360e46849d1 ANDROID: iwl7000: mac80211: add key flags to debugfs
-73da2340ed40a49b3441e860243f95eaa9e89e04 ANDROID: iwl7000: mld: cope with different key/sta ordering
-0b64817fe3cf14b615e46953a0b562aaa94fa9d1 ANDROID: iwl7000: replace strncpy() with strscpy_pad()
-0d3f1506c8656206d219cfc93c003027cc3b9b04 ANDROID: iwl7000: add support for the new MPDU descriptor
-7cfc93f4aacde64332431a8a86661967d8bf8be9 ANDROID: iwl7000: support RX BAID modify command version 3
-1a68dbc6881cc5e08533e41d49494ce9eb347fe3 ANDROID: iwl7000: drop the orphaned nic_access annotations
-6ae6eb520f6df82c04ecb0b5d5b28cd6c5430945 ANDROID: iwl7000: move iwl_read_direct32()/iwl_poll_direct_bit() into pcie
-9e626ed8b5b1187ced289bec30c9641943484a5f ANDROID: iwl7000: move iwl_poll_prph_bit() into pcie
-50145d2281f1aaa107cd654006e6453d254321c2 ANDROID: iwl7000: move iwl_poll_umac_prph_bits_no_grab() into pcie
-d362fba045b2fb2c7452d2cfe9be0ab0f4faa6a6 ANDROID: iwl7000: move iwl_write_umac_prph_no_grab() into pcie
-426d6334af98b2e6725677a7445ab97021b4abd2 ANDROID: iwl7000: move iwl_write_prph64_no_grab() into pcie
-88e3d9cca23b328133a08646e7c066be03cdb86a ANDROID: iwl7000: move iwl_write64()/iwl_write_direct64() into pcie
-85bcd03c28676ca8d214e88e406e2566d7be6dd8 ANDROID: iwl7000: add _no_grab postfix to some functions
-c0ee29fda27889ea41e59adb668198142d955b5d ANDROID: iwl7000: move write8() to pcie
-7ebdca23c7100d608c68cca66f832d791a804593 ANDROID: iwl7000: mac80211: fix multi-link UHR association
-cbbeaa97f58f2361edf6b59069c663bf5e101320 ANDROID: iwl7000: add UHR MAC/PHY cap override
-2662dae63a63d48a9de083a32a7c64d1bf3a6cea ANDROID: iwl7000: disable HE ER mode
-e615914b2ed847eb4d87548029eaf77311bc3406 ANDROID: iwl7000: fw: Rename WRSS to WSSS
-08aae57514b7aaf673908b274dffe4555426385c ANDROID: iwl7000: mld: fake a valid NSS field when needed
-3d8e925188194aee1e35e0b07a3e5e00ce227c41 ANDROID: iwl7000: backports: fix the backport for cookie input
-591dfa0a7bb258cb7293c02ee5d3d7c3b30ef2a9 ANDROID: iwl7000: mld: add gp2 timestamps to TX commands
-5ad64758ab459d7136f41f3e123b0f5770e14db7 ANDROID: iwl7000: mac80211: Gracefully deauthenticate on association timeout
-0e8ff25cd87600ebf88d925657fc2a294fe65a7a ANDROID: iwl7000: mld: report RX time from channel survey
-3315f5f254d606731272bfde150706fe221f8415 ANDROID: iwl7000: ieee80211: fix FTM bufferable check
-42f59127bc2512ac76dd4161757ccfa5bf5eb350 ANDROID: iwl7000: fold write_prph_no_grab tracing into pcie
-093b1e19a4e4307eb9f519e52386f9c2e14dac9e ANDROID: iwl7000: collapse iwl_write32() into the transport API
-d4db91db7767ca482716cb68ab623b04fb36baf7 ANDROID: iwl7000: collapse iwl_read32() into the transport API
-b2d75383ff960e7cd57415c77ba901cf57dc71f7 ANDROID: iwl7000: rename iwl_trans_read_prph
-ed503c8821e81273098649e81eb7fbaa34ae75c5 ANDROID: iwl7000: collapse iwl_read_prph_no_grab() into the transport API
-6a40f0cba2bb1986eaf2c3c813cd8a05119240b3 ANDROID: iwl7000: pcie: rename pcie-internal functions
-8e2192c65160bc194991f8bb632af2e711d0e7c3 ANDROID: iwl7000: rename io helpers to iwl_trans_ prefix
-9833d8b2a2639e7385a27435f0b6ef4d67eabcea ANDROID: iwl7000: move iwl-io functions to iwl-trans
-1225437f7c9913fe183d9ad1e10874877ae2193e ANDROID: iwl7000: call generic trans API and not pcie one
-71254c7b8977220bac9ad4786136f1a48fac9ca7 ANDROID: iwl7000: mac80211: replace ieee80211_iter_keys_rcu()
-9ddeb3acbd3769181f2f599e1a377e778cef98a7 ANDROID: iwl7000: mac80211: use per-STA GTK in client mode
-37eee3ae2dd7b6e417ce5ab53fc6ce1748a05545 ANDROID: iwl7000: mac80211: allow drivers to install AP GTK on STA
-06c89bb762abd23e54873049b1955a7eb351e4b8 ANDROID: iwl7000: mld: request per-STA GTKs for the AP
-93c7f71959a90924c5d632a6e5eb9ed62c6c92e8 ANDROID: iwl7000: mld: test TX gp2 timestamps
-2f1e335d9868caf921b312c2abcdda6b48f11a81 ANDROID: iwl7000: trans: bring virtualization back
-e2dfc365dfd347f76f4811a0d7e806a2565461e3 ANDROID: iwl7000: mac80211: remove lookup_key() dead code
-3f003b5650d958040f5c75f97a49474f61426581 ANDROID: iwl7000: mld: remove unused fields from the firmware API
-ad8bd653f1d31bcd5ab1178fd5cef660e9eb4a3d ANDROID: iwl7000: mld: add STA_CONFIG_CMD version 4
-d31865edb36ecea9166273fed9838b0c7bc614a5 ANDROID: iwl7000: mac80211: don't seed an S1G sta's last_rate
-0b6ff321163c8209dbd5897c53caf8eaa4bb5e71 ANDROID: iwl7000: mac80211: fix unauthorised port check for encap offload
-c7491b228a69d2ccdba747595110ce4b8b829e9d ANDROID: iwl7000: mac80211: fix key selection for encap offload frames
-bdf82f3900d9e9fe8b5ac5d41e50518fea0f33b5 ANDROID: iwl7000: mac80211: don't send encap offload frames unencrypted
-f4867ffed092d550a5d2654af499338bc792bbcc ANDROID: iwl7000: mac80211: drop encap offload frames with a tainted key
-f5ba350182694a83ca6ff16e77e64dcd71db3f28 ANDROID: iwl7000: mac80211: remove ieee80211_sta_ps_transition() return value
-d574daf1e048de67a2d0bac653e947625c9be3b7 ANDROID: iwl7000: mac80211: make ieee80211_is_tx_data() internal
-3b64f81c77cff3ae4409089d35ab02f8488adb31 ANDROID: iwl7000: mac80211: fix IEEE80211_TX_CTL_REQ_TX_STATUS mixup
-8bc57a3b8795e740a384591e56917b2f5bed0e9c ANDROID: iwl7000: mac80211: tx: simplify control port frame transmission
-4dc14ea2d71dd9e34450e6e800672f3a3eec7e05 ANDROID: iwl7000: mac80211: remove cookie from __ieee80211_subif_start_xmit()
-70c4138e8e2b9037483b5f262bcfd2c6ee4ef9f9 ANDROID: iwl7000: mac80211: unshare the skb before building the header
-8bcd452df61ae809c1387028a294bafd26a50eff ANDROID: iwl7000: mac80211: report multicast transmission from lookup_ra_sta()
-f5be75f7f5e950f01e6013495115995a37e57390 ANDROID: iwl7000: mac80211: set flags/ctrl_flags before ieee80211_build_hdr()
-6347dbf33731e95d7db485721c0217507572cb5b ANDROID: iwl7000: mac80211: store the ack skb before building the header
-e7351301de57729ac6a2d625f442f863f7c662db ANDROID: iwl7000: mac80211: fix swapped fq_overlimit/fq_overmemory in aqm debugfs
-306863409dee0f24813e1405c755e06e845a7e32 ANDROID: iwl7000: mac80211: avoid trimming injected FCS twice
-5f83eccc527059edfc7b6742562cc59d568581e6 ANDROID: iwl7000: mac80211: serialize debugfs netdev rename with recreate
-3145b06ed22479604a59bab902a388979f83b138 ANDROID: iwl7000: mac80211: tx: Use info->flags in ieee80211_tx_h_select_key()
-45f8ca98d157ab56ecd633e93e75a562dd2e9470 ANDROID: iwl7000: mac80211: queue frames while off-channel
-d3e561d9549e0d475b514162646e6a59716f330a ANDROID: iwl7000: mac80211: fix monitor filter refcount leak
-a1ccd46b5edef49282b00ec46e073608960660d5 ANDROID: iwl7000: radiotap: add S1G TLVs and channel frequency
-e67aaeab820e135b87b24f8753ab69449009716b ANDROID: iwl7000: mac80211: report 900MHz channel for S1G band radiotap header
-755ba84596e8adacc532d99d26ba22ed6524b17e ANDROID: iwl7000: mac80211: fix stats/preemption in ieee80211_tx_control_port()
-2eb24b2e0aaae964a8e856bdd7b8be562d000e75 ANDROID: iwl7000: mac80211: don't reset the TXQ scheduling round number
-6b246d10f4858b7f59a36576e520e65da4341fde ANDROID: iwl7000: use link_sta internally to the driver
-d22ada1f3b8cc99c408f8274c816950c0019715a ANDROID: iwl7000: mac80211: change public RX API to use link stations
-1f26ee719c7d6f986e5cb798daad5388f83c2b30 ANDROID: iwl7000: mac80211: refactor RX link_id and station handling
-bb2c413963a7d7f193d51bdb8cbbf2ce204e431a ANDROID: iwl7000: mac80211: rework RX packet handling
-1317759309f8e9e495d2fc7084fcfcc6ae6e72cb ANDROID: iwl7000: mac80211: report to cfg80211 when no STA is known for a frame
-ac4fed52502145be4db03e7d88ad1fd14b954556 ANDROID: iwl7000: mac80211: pass station to ieee80211_tx_skb_tid
-4339d7cd46489aac65e03dac23d3962d9b01e83b ANDROID: iwl7000: mac80211: pass error station if non-STA transmit was requested
-155413e69a49c5520025f406dfa35f055cbeade9 ANDROID: iwl7000: mld: set cip_defer before association
-90f43b7fbbbb5c291cca148c5969f122d1d31cb6 ANDROID: iwl7000: mac80211: fix and clean up protected TWT support
-23031dd9cea38b7dd025e6aba7a86491d524d7ae ANDROID: iwl7000: mac80211: unify key finding/installation
-03f60cfd01777a6d92900e361ecf4ace17fc156d ANDROID: iwl7000: mac80211: refactor tailroom needed checks
-829fa2d2231f22fd36ba20a8a18d23bdd343084f ANDROID: iwl7000: mac80211: avoid tailroom accounting on new key installation
-89b538e53f36b9abf21a43dc9dd3dde07231923d ANDROID: iwl7000: mac80211: optimize RCU on group key rekeying
-1eb432b45cd06cdbe14f8439010695f45626f7f3 ANDROID: iwl7000: mac80211: set SP in reg connectivity with any channel
-ce0853ba3edca89baf7c9a9d3ed625fe527b5163 ANDROID: iwl7000: mld: add support for WoWLAN CIGTK API
-35d28944df681aa7d5298170de477b42a7021039 ANDROID: iwl7000: mld: support CIGTK rekey in D3
-c4917e4fa5311e213fd4a299c9d1fd2bfe17650e ANDROID: iwl7000: don't mask ucode_ver in iwl_sar_geo_support()
-d9d80a532170afa338f985f4a7edaa04d34433e2 ANDROID: iwl7000: mvm: don't send LARI_CONFIG_CHANGE to old FW
-06d3a8a8e41eba2f61594845bffead101e08f434 ANDROID: iwl7000: mld: wonder: add RX dispatch hook
-d01a55e64e813d717eedafbc84ac82c77bf8d07a ANDROID: iwl7000: mld: wonder: set link fields on ADD
-6b11d2d7916311055797666ad1d216fb772282a4 ANDROID: iwl7000: mac80211: nan: allow Rx registration for NAN beacons
-11f2d0d31cbab3e3a09520d7fbaf4eaf699fc7d4 ANDROID: iwl7000: ieee80211: add NAN service ID list attribute definitions
-87394ad05a0945411eb4100104e38575ebbd57f1 ANDROID: iwl7000: dbg: don't use bad pointer on bad work index
-8a81f2383be168901ab83a5cda5c0995c988b648 ANDROID: iwl7000: bump core version for BZ/SC/DR to 110
-168b412371132f584f6752d3e9e6e86a8b91f664 ANDROID: iwl7000: mac80211: parse and validate UHR parameters update
-1ceaddf15cf086da826bf169f490b0f85cff1ca2 ANDROID: iwl7000: mac80211: add and use ieee80211_tu_to_ktime()
-6f4b6b24a01ab69a661a39ef667eb2120ab26b96 ANDROID: iwl7000: mac80211: remove wrong unit from TTLM buffer define
-b66197d31e88aba427887a863ab0d59ac7d0dfce ANDROID: iwl7000: mac80211: mlme: refactor ieee80211_config_bw() output
-6a34a5866e3b39b9fc7a7c815c194721af13b430 ANDROID: iwl7000: mac80211: expose link STA TX bandwidth in debugfs
-64146e479a75a5838bd4ba1c6f09c69d2c2f0907 ANDROID: iwl7000: mac80211: track APs UHR DBE capabilities
-362f06f619895cd7277082db0effce32d1573e36 ANDROID: iwl7000: mac80211: find STA for beacons belonging to non-TX BSS
-048dfbae34da3aa697233e86fcda402514b29f22 ANDROID: iwl7000: mvm: fix VHT NSS reporting on pre-MQ devices
-b7110f66fb08cdcf75d21425f971d27ab3c0d470 ANDROID: iwl7000: mvm: fix the VHT MCS sent to a v1 firmware
-76988ad9819efb156f64e5286e362e0c40b90f89 ANDROID: iwl7000: mac80211: add key link_id to debugfs
-708ad1b0624644e9a9272047a69ab2128cc1c8c1 ANDROID: iwl7000: ieee80211: add MIC Padding For Protected Control Frames Only field
-da53507a77d573b245b5fead940c81c64cddcc93 ANDROID: iwl7000: mac80211: store CIP capabilities instead of MIC padding
-bf663975dd76c25366cd72503828acfb3a4ca0de ANDROID: iwl7000: mld: set CIP MIC compute pad delay to zero if possible
-da80ef1635684628148248fdb75cdad1050ffe53 ANDROID: iwl7000: wonder: update wonder from Google
-d032897a7188de028ae176c156bfa21b037fbe9f ANDROID: iwl7000: fw: api: fix D3 sequence counter docs
-5c119cf2ed82d103c8188ab674e662f160ba0742 ANDROID: iwl7000: ieee80211: check DUO in UHR operation size
-55bd38ea310fc8ee09b3ba09ed24cd22a4642562 ANDROID: iwl7000: ieee80211: fix reconfiguration MLE size check
-564b6dcc6bd864e4be9452a05b1cf138a4036ecb ANDROID: iwl7000: mld: wonder: send TLC config for wonder station
-19b825a18ab2feb0b1dba8057bea48575a3216a8 ANDROID: iwl7000: move context info APIs to a separate file
-ce6dd41718fc61d85a278b4db2b8533008a662ba ANDROID: iwl7000: rename IWL_MAX_CMD_TBS_PER_TFD
-e402ee3064db98dab02b5e572189e4698455a695 ANDROID: iwl7000: mld: don't enable RSS if there is one queue.
-8c40028f8aba33f943a351faf7a0af3e82edab6e ANDROID: iwl7000: mac80211: fix double assignment of ndp
-409d57de2ef5b471daf2e39f1c9240f1ce780e51 ANDROID: iwl7000: mvm: remove dead sta check in rx_monitor_no_data
-37ca2bdcbcd37e6caa9bad4f9f4b6b0ab82342d4 ANDROID: iwl7000: pcie: correctly read WFPM_OTP_CFG1_ADDR
-e11158ce96bf43a75348aaf0923af14860b9236f ANDROID: iwl7000: mld: avoid const in iwl_mld_chan_load_update_iter()
-b814cb179fe35d64b08457111a5dac2c4405a348 ANDROID: iwl7000: mld: fix const in iwl_mld_mu_mimo_iface_iterator
-c8a421995f3445d6580e62875ce38896920b5f2b ANDROID: iwl7000: mvm: fix beacon flags compiler warning
-3a6ed2544fb87d492e76ff8132c09cb2652d757a ANDROID: iwl7000: mvm: uninline iwl_mvm_ftm_start versions
-9f21b7432e734db0dffb6adad8a7e66ccf26a2fe ANDROID: iwl7000: mac80211: tests: fix stack variable bug
-9f9487eccd202b552228a132e18fe241f0254595 ANDROID: iwl7000: support SCD_QUEUE_CONFIG_CMD version 4
-a5492ed204bea6b3ebc9e5a3d014cc2c3a32a910 ANDROID: iwl7000: trans: dispatch bus operations through trans->ops
-6de574b01e496ad9196ce730df0c0dc4db4b98af ANDROID: iwl7000: trans: remove the unused write8 operation
-79539067136f98ba12e32f5d1b295b18509e1978 ANDROID: iwl7000: move UEFI GUID lock status to transport
-5445d241eafb982d05747325542967f3721a9f95 ANDROID: iwl7000: add PDGC platform config reader
-506a6e495957b33dd9c6dcdba505aaf301db7f8b ANDROID: iwl7000: enable external FSEQ image support unconditionally
-5e3439ff218541c554ae3a16d8a27c1630632707 ANDROID: iwl7000: support mandatory external FSEQ images for SCP2 platforms
-8c34d42d5f8073836930388b574203458e5c516f ANDROID: iwl7000: mac80211: fix per-STA GTK semantic patch
-71724b6c48b791c4da6c983a1c976054293de78e ANDROID: iwl7000: mac80211: avoid using dialog token 0
-8b1e0288249d1bf63a470d4f1aea6a4fea5b5e51 ANDROID: iwl7000: ieee80211: fix MAPC element name
-0b1cde3a491ce56b9dd0a6aeba50ee37c8926f5d ANDROID: iwl7000: mac80211: fix UHR Mode Change Tuples
-19b96c329b13581db702c7623cd941af6a1e0c8f ANDROID: iwl7000: stop the firmware completely after the reset handshake
-2f7d7d22f7a671b1a11160d82773140a594670a9 ANDROID: iwl7000: add a debug config to force the FIFO dump
-68e16af39585d6932d89080040ac75a634cfc8cc ANDROID: iwl7000: mld: dump the FW error logs from dump_error
-107fddfaee79145ff6454734048f95816100f6bf ANDROID: iwl7000: dbg: rename the time point sync argument
-1d408577aaf0be4f3e04a58f4c983fc810566010 ANDROID: iwl7000: don't send sync host commands from atomic context
-0f7496c8d079cadfc9d78aaeee53fca82e53913f ANDROID: iwl7000: mld: PHC: don't read GP2 under the PTP spinlock
-a9730607cb66ce877d623db765c3505dd87c5331 ANDROID: iwl7000: mld: take the PTP lock for the monitor timestamp
-5f693f754f1f59206f5ad4125e95a78d5e4c36c3 ANDROID: iwl7000: fw: define latest driver limits API layout
-2cbc9a22e69c6195d429abd478cb8b24db341ed0 ANDROID: iwl7000: mld: wonder: open/close wondertap0 on wondertap init/deinit
-9c6312ebb3ab71d18cde0cf993c86c60bb087355 ANDROID: iwl7000: partially enable context analysis
-ce2df8155993486651b5f9d6d50de8b9d3404188 ANDROID: iwl7000: mld: enable context analysis
-dc11d81890f0b05c9f1c92174b3b41db25cb0e86 ANDROID: iwl7000: mvm: enable context analysis
-ef73095bc6b283e795f3157beae928edbbf2817f ANDROID: iwl7000: xvt: enable context analysis
-bf161eb77dfeb09977da577ebf2f40ea3a4cd748 ANDROID: iwl7000: let the op_mode send the TXQ allocation command
-99cefc8f19a9fc252a258032710d8b147f009b90 ANDROID: iwl7000: mac80211: include TIM bitmap control for buffered S1G mcast traffic
-a6de8596eac047d1ed898151a2114782f1537ee7 ANDROID: iwl7000: mac80211: avoid out-of-bounds read for empty PREQ elements
-7596d2dd816c36765bb608aba1c5542e6acc9c50 ANDROID: iwl7000: mac80211: avoid WARN in set_bitrate_mask when sdata not in driver
-7b6c97b3f6f42adaee55b51adccc5f4ff9902a01 ANDROID: iwl7000: treewide: refresh kmalloc_obj() conversions
-064099093dee12cd8f94e95ba81c155abf7025a7 ANDROID: iwl7000: mac80211: don't apply peer rates to off-channel frames
-ae9b61a0d7937e76db6b3f49c2c0c5b1c5274d0c ANDROID: iwl7000: mac80211: don't drop scan probe requests for lack of peer rates
-77fbc3845e35d1b5465f1d2611792c1a8eca9c91 ANDROID: iwl7000: mac80211: don't start a ROC while scanning
-6532e0790fd73a72d8464ffa95c55a82c722ee3f ANDROID: iwl7000: mac80211: don't warn when an IBSS has no channel to scan
-e93a559079445b4e65d2f7bc48dd61da50fdf13a ANDROID: iwl7000: mac80211: don't offload TC setup on AP_VLAN interfaces
-e6e36d2beca3d89c632fb6528b673ae9fc6a8e1d ANDROID: iwl7000: mac80211: suppress chanctx warning for debugfs reset
-628fd6809024f468e3c239d7d246108b1544dc6f ANDROID: iwl7000: mac80211: reset state when starting AP fails
-3248c0442cfee5a73f66ab2590ee135063c0339f ANDROID: iwl7000: mac80211: reset the LED state when ifup fails
-0409c67d83635e9e46a74e855acff57d15b17404 ANDROID: iwl7000: mac80211: only operate on TDLS peers in the TDLS code
-8d51a3ae5aae759edb4a721a414ec8e337934dbd ANDROID: iwl7000: mac80211: unlist vifs when their netdev is unregistered
-9531f313e29abf91fec02c1b657df16246e33f74 ANDROID: iwl7000: mac80211: don't allow injecting frames wider than the chanctx
-469f1e5878ed7a741b5704d8536f648afad6d76c ANDROID: iwl7000: mac80211: reset the AP_VLAN tailroom counter on ifdown
-a774eb26d388554471a67c959f8fb510c12533ba ANDROID: iwl7000: mac80211: require a peer station for TDLS setup confirm
-1264a59237edc00df6161b13f8f70aac2973890b ANDROID: iwl7000: mac80211: don't allow link changes when iface is down
-502ca6fa084140909158b778289b4e3ffaabcba7 ANDROID: iwl7000: mac80211: don't access the TSF of a down interface
-c3395a9ae34f9fea675953d23dc1eef058c7f487 ANDROID: iwl7000: mac80211: add HE 6 GHz capability in the scan elems len
-7e22556f3ac38c64efcd6e1eb8acb179d652b263 ANDROID: iwl7000: mac80211: mesh: release the channel if start fails
-97a74c203187b989604d25325c5f34cc5a8ba0c6 ANDROID: iwl7000: mac80211: refuse to make a monitor active when it has no queue
-52a820b61de48101a3a80d337b1b04518beeaec0 ANDROID: iwl7000: mac80211: use assign_bit() where applicable
-db8b19295741ff9f12c96a8dcb0cf0d2ffa72b64 ANDROID: iwl7000: mac80211: count only matching reservations in reserved switch
-daba7a52381c3726622296e74d74cc10e8c79e93 ANDROID: iwl7000: mac80211: keep paired old chanctx alive
-bbfd0a317719bc946c0e5b5f475a4d4c89ec5d85 ANDROID: iwl7000: mac80211: drain PS delivery work during station teardown
-2f0b9f8630679a8e882a357f7950e41e7330a585 ANDROID: iwl7000: mac80211: drop oversized fragments to avoid extra_len overflow
-6d5650a3bd42d26b23b575588490fde9e3bd549e ANDROID: iwl7000: mac80211: handle empty FILS association request payload
-c4dd49634b06356aaebdabb4ff70becb9f9fda68 ANDROID: iwl7000: mac80211: validate TX status rate metadata
-fe061a64202763dd0e6ff0aebfe0ac6c43a77416 ANDROID: iwl7000: mac80211: shut down RX BA session timer on teardown
-fbad43bee8ae2ee1be16afdbf51e156a1ffa1f25 ANDROID: iwl7000: mac80211: keep fallback association elements alive
-6de158c73382d6dccaf2a05d0b919c21c6b683ba ANDROID: iwl7000: mac80211: prevent AP VLAN tx from other interfaces
-48ab8b510be2362ac6d5ce98e87b863080d7548d ANDROID: iwl7000: mac80211: set info->band for 802.3 encap offload frames
-1556ec03a6dd83aa332943764b7647472bbb8d07 ANDROID: iwl7000: mac80211: reject invalid 320 MHz CSA bandwidth
-5f461bfda58d0534d1c2a1d5f86f9991b5f5a271 ANDROID: iwl7000: mac80211: fix slab-out-of-bounds read in ieee80211_monitor_select_queue()
-f19415c209af29954c11a61bfa2b648d661a1a83 ANDROID: iwl7000: mac80211: fix potential ack-skb leak on error path
-d13220f21a13ed61009ef92ad8d14bbcc61c159a ANDROID: iwl7000: mac80211: start next ROC after purging an interface
-ebbdcb17486be605a59c2059c9f7b6d176706723 ANDROID: iwl7000: netfilter: flowtable: restore ieee80211 forward path
-693a65a182e670b8c647b21096ff934624c0597d ANDROID: iwl7000: mac80211: Do not report BSS parameters in AP station info
-f57303b2747336f4303acabe5df839e5e03de6db ANDROID: iwl7000: mac80211: fix TPE in channel switch wrapper parsing
-11ba0e55adac43d65689a458409e12c84eb49ac6 ANDROID: iwl7000: ieee80211: type-check (extended) element functions
-561cb0ab97e997e8c97a7154fe350e75963d4e45 ANDROID: iwl7000: mac80211: Guard FILS discovery and unsolicited broadcast probe response
-3416d01cc7861d122cec2f10b1c620abf8dd20be ANDROID: iwl7000: Revert "wifi: mac80211: do not use old MBSSID elements"
-69f0916978d2c740d5403f25f9d0817d9d895b3f ANDROID: iwl7000: mac80211: remove redundant null check in ieee80211_assign_beacon()
-763a2f7a16471f90cdb15d2841c70acaafc6ee30 ANDROID: iwl7000: mac80211: keep the BSS color while a color change is pending
-f459094cde5915493d2897f277c85bdd46b992bb ANDROID: iwl7000: mac80211: fix non-MLD link ID handling
-b0c0fca54d9dde18fddda733343a43e6cea8926d ANDROID: iwl7000: mac80211: don't switch RX link without a link ID
-cf27a1ccb67760fbe71caf2b48681a187a1c0144 ANDROID: iwl7000: mac80211: acquire wiphy lock for unlisted sdata teardown
-64d87378ec669c56148cb5b8600c0dcf99b342b5 ANDROID: iwl7000: mac80211: use the AP address as RA for a 4-addr MLO station
-ce2c7dbc7c82bfb0d9f65c7e06f798fb2ba76779 ANDROID: iwl7000: mac80211: don't estimate airtime for unsupported rate widths
-55420d3d13569af2ee9f4143a06236990c87c420 ANDROID: iwl7000: mac80211: clear fragment cache entry 'is_protected'
-c3b248a7cd6c770873de16113d4ce56302a822b9 ANDROID: iwl7000: mac80211: kill wake_txqs_tasklet on unregistration
-a76bcf36f1588344c225ced07444fe1a98978a8a ANDROID: iwl7000: mac80211: init radiotap iter after length checks
-09926d67dc15d1045409734ec1fccb951ea14550 ANDROID: iwl7000: mac80211: limit injected HT/VHT MCSes
-2df45e75da9c595e25713a3f03dc7db17ef5dbb3 ANDROID: iwl7000: mac80211: fix mbssid/rnr allocation in beacon data
-0f3a3429e3111163908d00a5b3b5a37e2197ab9a ANDROID: iwl7000: mac80211: don't read runt headers in injection
-f756d43829f0b1840e09e7cc4ace1724c80d4763 ANDROID: iwl7000: mac80211: fix TDLS setup frame length check
-18cc97526ebdf1249ebcc25a30f4fd5a8bae78a5 ANDROID: iwl7000: mac80211: handle shorter S1G TIM when parsing elements
-d7bc72d5a7354fbf1102e4a61f08ddede52f12db ANDROID: iwl7000: mac80211: set conn mode prior to parsing elements in beacon
-006be0d4d7c435c9a002cac10c744c2e07104412 ANDROID: iwl7000: mac80211: Pin module for hwflags debugfs file operations
-542ecc228601fbcf9047d742afbbab93b15a1608 ANDROID: iwl7000: mac80211: use link address as TA for non-MLO 4-addr station on MLD AP
-e59952d6d7a3175cb854a3bb9956581ae8d79772 ANDROID: iwl7000: mac80211: protect AP template pointers with a spinlock
-42bf89fdc7f7205c9d153e9c7faea8997ca1d174 ANDROID: iwl7000: mac80211: refactor beacon allocation
-e27f496deabb1f70fcf05449840435d22479a722 ANDROID: iwl7000: mac80211: implement lockless beacon updates
-21f6c573f5e25815be809e1166c8d0e0304dce89 ANDROID: iwl7000: mac80211: refactor mgmt frames TX
-77d9fafa668ecdaccf17d9fad3bdba0ec327634c ANDROID: iwl7000: mac80211: don't require wiphy mutex for probe_peer
-659e9c23a797a1cf048c45112e80591974982673 ANDROID: iwl7000: mac80211: don't require wiphy mutex for control port TX
-3f94de5e10f828050c2c1b1fb331b06c2568f45e ANDROID: iwl7000: mac80211: refactor station statistics
-e113a878af110941f4be6d1e10d3f65054e6b1db ANDROID: iwl7000: mac80211: implement unlocked STA statistics
-4f93e12d832483f46814cafeb501a7bb5533f8a8 ANDROID: iwl7000: mac80211: don't hold RTNL for rate control algo
-8ce0b2e04e3231f2a2ec0848d0eb715d4d7ffdc0 ANDROID: iwl7000: mac80211: fix interface registration error path order
-679320d0e1f9af322db91b7030b46d46c915a702 ANDROID: iwl7000: mac80211: fix encryption tailroom
-4b71dde1248974caee4894900e0fac7ef8bd2573 ANDROID: iwl7000: mac80211: reserve MME tailroom for protected beacons
-f678975e0ba63073175dcbb16b78aaaa92bb4d14 ANDROID: iwl7000: align NAN Instant Communication code with upstream
-ce8cac3f9f281c2a63751596234296777334adf6 ANDROID: iwl7000: ctx-info: align structure layout to the FW
-01dccbe3c92ec8a2b6de2d387db99d52c59713dc ANDROID: iwl7000: mvm: fix beacon notif size check for old TX API
-12c9b5660586e5632b0ccbd5f68bce702bb70c10 ANDROID: iwl7000: mld: wonder: handle RX BA setup in-driver
-e6f9e890568737435b455360e6691609eb2e90b5 ANDROID: iwl7000: mld: wonder: implement RX A-MPDU reorder
-074757bbdecb803e219038b12ccbde338031e255 ANDROID: iwl7000: give each op mode its own configure_rxq()
-4b424c218e10c17e890952f35809651bb8cc5660 ANDROID: iwl7000: Revert "wifi: mac80211: optimize RCU on group key rekeying"
-8018be819108ca12f68342a0999b4665f36a2ca2 ANDROID: iwl7000: Revert "wifi: mac80211: avoid tailroom accounting on new key installation"
-5e5ce1d2ed4873312e1c1b44150c2d11aef70c51 ANDROID: iwl7000: mac80211: handle missing tailroom in SW crypto
-f2c97892abb9045c5b88ec6670179630ae8a59f4 ANDROID: iwl7000: mac80211: don't synchronize for key tailroom
-ca0efe3855e7caa218cc3b3602b1cf7da9a75a65 ANDROID: iwl7000: dbg: apply the debug config only when the FW isn't running
-50dd68bfcfd30a3d18c0f662890d2b130f2e10f6 ANDROID: iwl7000: trans: add atomic_nic_access to the transport info
-fdb2c356e8772101c52e871adf5a804a9bfe515e ANDROID: iwl7000: mac80211: check for AID assignment issues
-5929a665093211b91cf9cb84b88703ab68553981 ANDROID: iwl7000: mld: validate the iwl_wowlan_info_notif
-8ffc0f234d87adaed72bf95612eec88c5d99014d ANDROID: iwl7000: ieee80211: correct UHR link reconf response
-b7a5b8f51894112ddd835bc01d181b36eb739a4e ANDROID: iwl7000: mac80211: mlme: partially handle UHR updates
-ac54fa3b1d37d971fdad94e1bee71a689dcafd06 ANDROID: iwl7000: mac80211: move flush fallback into drv_flush_sta()
-9d5ee0b8074ad36f7169dad4a1a29876a45b3f90 ANDROID: iwl7000: mac80211: add and use sta_from_pub()
-de23fc5b5aa27c19810211f7717c296d40afce0d ANDROID: iwl7000: mac80211: debugfs: show TX BA size in agg_status
-d3271d4b622d1516b567c626a1d714b9e582c067 ANDROID: iwl7000: mac80211: debugfs: allow sending blockack request
-f9768d00f19183449cf81c1b2f473a2e52828834 ANDROID: iwl7000: mld: return standard errno from iwl_mld_tx_mpdu()
-686e7970d069792ca08c54e7be45179d8885c228 ANDROID: iwl7000: pcie: don't send commands with irq off
-ce08e1dfb9bfe5a232fe5ec7dfa38d341e276f5c ANDROID: iwl7000: mac80211: fix use-after-free on TTLM disconnect
-1669d83febee7e5c7e4d1edc7ef6e411ea0c45b6 ANDROID: iwl7000: mac80211: do not switch to invalid link
-8606905da874bb6fe8129868a42378596bc725c9 ANDROID: iwl7000: mac80211: Drop EHT and UHR capabilities from probe requests
-6819e064116f7e24d0da9973114966fc7da4d1e8 ANDROID: iwl7000: mvm: fix the HE GI/LTF reported by a v1 firmware
-15fbfd15dfa1d3c07978a799c5805cccade9a86f ANDROID: iwl7000: mac80211: limit non-MLO STA to EHT
-1e91c69bde8259eed0c115f430a3fa5e2b00d747 ANDROID: iwl7000: usb: finalize probe
-06a3b4591b86b164f3ff77d19bfb488b991af881 ANDROID: iwl7000: validate host commands in the transport layer
-3911c79e7d59a7663bf0f5e5e5c239cd28082e8e ANDROID: iwl7000: move the fragmented PNVM indication to trans conf
-b3a0d2c329e5416f712cbbcb3a8c67da2850a358 ANDROID: iwl7000: rework the PNVM transport APIs
-1b6a988019005b54cc31c6ce28b9b3fb5d20ce52 ANDROID: iwl7000: fw: poll the right LMAC when dumping PHY prph
-cd61abc9b1f6f2e6ae5307d579f16427d56f75d2 ANDROID: iwl7000: mac80211: simplify tailroom accounting
-cc9e13b4e8115ee2eb391bd688a35e32173d13ea ANDROID: iwl7000: mac80211: don't reserve tailroom for all keys
-d7f107c9e2a6c586fc1b77ea0c543adc21c5fe25 ANDROID: iwl7000: mac80211: free keys asynchronously
-6086fa6c9a359ed82001a00eadf936292ffc3718 ANDROID: iwl7000: mac80211: remove force_synchronize from ieee80211_free_keys()
-9fbb412c5136d67bba5f0766bdd8ec5f26e04814 ANDROID: iwl7000: Revert "wifi: iwlwifi: mld: Move regulatory domain initialization"
-095dc92844d7c291d332ec81895ab751322be5d9 ANDROID: iwl7000: mld: don't take RTNL for NVM/INIT ucode
-9e5267b7f7dbc38c7406e810c8670ce6ea71c9ca ANDROID: iwl7000: mac80211: always limit TX BA buffer size
-41b614a30c26ea84b296a6bec653e69e40672a9f ANDROID: iwl7000: mac80211: report SW PN if driver can't
-8ff5e606fd8977d68668020d6a1190ba327d4b41 ANDROID: iwl7000: mac80211: rename ieee80211_sta_activate_link()
-0c7ca951b53e5daa4241adba639831c69b786d14 ANDROID: iwl7000: mac80211: clarify station link handling
-30e54a1e266bcc72cef0787fec158a1eae6ca121 ANDROID: iwl7000: mac80211: clarify change_vif_links() documentation
-953964a3d991c809f4b04fff806e3706c4bf94c7 ANDROID: iwl7000: mac80211: add link_sta::link_conf pointer
-275f3d0990a75dfec755d0ab090d59c19ee59207 ANDROID: iwl7000: mac80211: add sta_info_alloc_with_links()
-29bbd3dbcabb5afbd462274e8555fe47429d06b9 ANDROID: iwl7000: mac80211: track sta->active_links
-2432765ed5d6058ad0618ebdf29349406b5cc907 ANDROID: iwl7000: mac80211: use sta->active_links in for_each_sta_active_link()
-3d94fbbffaacec9f84e6a44721cbf304ae6bed06 ANDROID: iwl7000: mld: unify SCD command flags check
-45115247e8d7725c1aae2d27aee5ec6023d4b745 ANDROID: iwl7000: fw: api: update BAID modify API
-560956c0e3fdb841fb6cc0c193b2764d502d2ab2 ANDROID: iwl7000: fw: api: update key API
-d19e383eb8e1d4ff06a2d6ae3f0d8d74fb90363b ANDROID: iwl7000: ieee80211: remove struct ieee80211_smd_info
-92231f86df86d5faf12919f67785916d2efe8698 ANDROID: iwl7000: pcie: split iwl_pcie_rx_handle_rb
-61e146c0904bd9c08f3c624d562fae0878e0d356 ANDROID: iwl7000: prepare for split RX command buffer handling
-8879f5e0daa0a78dcb265ad7d5096e6a27060119 ANDROID: iwl7000: pcie: handle split RX buffers
-207ecbdb0af10a3d5c0f200b4e1030e209e5ec97 ANDROID: iwl7000: mvm/mld: build fragmented SKBs for split RX packets
-261d42018829e7e085ab197ef158d47b720d1ab8 ANDROID: iwl7000: tell the firmware to split RX packets across RBs
-e6eaffde80a7630474a58357dfb3dcb53c52dffb ANDROID: iwl7000: mvm/mld: use 2K RBs when split RB mode is enabled
-f38714de630205196afabc2014527c4ad219b492 ANDROID: iwl7000: mld: wonder: reject unsupported channels
-5cfc96524a69e1413225ddd9909e39f2e7ed9253 ANDROID: iwl7000: prepare the transport for using page pool
-3eb4f52f36a0c8243ccdba5445c28632e41b9654 ANDROID: iwl7000: mld: support transports with page pool
-6c160bf936a29c0bde15c184a526acf32d77ff43 ANDROID: iwl7000: stop supporting cores 102 to 106
-2b84438dc4349e2327adba993fd902a932ad1ba5 ANDROID: iwl7000: mld: stop supporting UCODE_ALIVE_NTFY version 7
-763a3e1c75e2878c4d541487bebe3db36e045efd ANDROID: iwl7000: mld: stop supporting TX_CMD version 11
-be65ac7f4a58735cd0ce16832e6b62b1270374d2 ANDROID: iwl7000: mld: stop supporting SCAN_REQ_UMAC version 17
-3a352206e0d61cc7ac2e80c95330727b581c81dd ANDROID: iwl7000: mld: stop supporting BEACON_TEMPLATE_CMD version 14
-e1efe7f55d227e71c5f75b6274bb4cfba0940eaf ANDROID: iwl7000: mld: stop supporting REDUCE_TX_POWER_CMD version 10
-c7b5d8eeda3718d080677d325c93faf77c38c9df ANDROID: iwl7000: mld: stop supporting MAC_PM_POWER_TABLE version 2
-5e34cb2e215e809314e00937b208d745b30d01a0 ANDROID: iwl7000: mld: stop supporting MCC_UPDATE_CMD response version 8
-308caa8de6b6bbe67ca408cf1f4f85c3958f16df ANDROID: iwl7000: mld: stop supporting MAC_CONFIG_CMD version 3
-615e2711739b954190ebf57ece82c135569f9f65 ANDROID: iwl7000: mld: wonder: drop the MAC_CONFIG_CMD version check
-78665fc0334b5500f4a37b2d1b0989800a4f8afe ANDROID: iwl7000: mld: stop supporting STA_CONFIG_CMD version 2
-4e0500867c0d5f263b71436441bfa48b6c26187c ANDROID: iwl7000: mld: wonder: drop the STA_CONFIG_CMD version check
-dcbebad680379f7dab55642bfebd3f20585035e0 ANDROID: iwl7000: mld: stop supporting PER_CHAIN_LIMIT_OFFSET_CMD version 5
-50538c84809f0c9ed81b64fab13b77aa0453f6c0 ANDROID: iwl7000: mld: stop supporting PER_PLATFORM_ANT_GAIN_CMD version 7
-eadf3ec5a7fa9d65b8a6583b3f7e5956c253efd8 ANDROID: iwl7000: mld: stop supporting RFH_QUEUE_CONFIG_CMD version 2
-ccd4786ab887d2d742e5d6455dbc1a5b067c21e7 ANDROID: iwl7000: mld: stop supporting WOWLAN_INFO_NOTIFICATION version 5
-82d28d13b4d5cd0d67a555e55dc195306ef500de ANDROID: iwl7000: mld: stop supporting LARI_CONFIG_CHANGE versions 12 and 13
-fcf90daf6b2bc92d62a2cb2fcbe11b0a47ce2ce4 ANDROID: iwl7000: mld: stop supporting MCC_ALLOWED_AP_TYPE_CMD version 1
-4955e5019de5de4d5070cb3be12466d087032840 ANDROID: iwl7000: mld: stop supporting STATISTICS_OPER_NOTIF version 3
-2601cf2458b4a47f53ef2df54c6784c02c950db3 ANDROID: iwl7000: mld: assume RSC_NOTIF is always supported
-0b24cd74f646307ea0e295a9fa88a0f4d496c977 ANDROID: iwl7000: mld: stop supporting NAN_CFG_CMD version 1
-8f41f6302cf5c642a56aadabb7f39038e9e51a1c ANDROID: iwl7000: mac80211: reload TDLS header pointer after skb_linearize()
-4eea2db355d5eab437886f85ad9dca466f67c577 ANDROID: iwl7000: fw: add Alienware to TAS allow list
-6abbee83e8da793609a482a75941dbef9033bf6d ANDROID: iwl7000: mvm/mld: set truesize for injected debugfs packets
-dc0b560bedb2d81938e7bcc92a1cca2a2b556fd5 ANDROID: iwl7000: define SMD Transition frame formats
-86ed79d17c00e8b555f3b5c37c54fe432a5d34b9 ANDROID: iwl7000: mac80211: parse SMD BSS Transition Parameters element
-7b4d6a12129e32204252edeadf0d19dcf57fe5cc ANDROID: iwl7000: mac80211: implement MLE first-profile inheritance
-a2bb9e5c45d411f0a92c23de4bb53201ccaf501b ANDROID: iwl7000: mac80211: refactor link handling
-db6abc4c53134a0fcafbda78b9abbb581e8e0666 ANDROID: iwl7000: mac80211: factor out ieee80211_mgd_reset_ap_state()
-2dce8795268a239d51e0f777cffedd53d27881ee ANDROID: iwl7000: mac80211: expose MLME functions
-7ccdae4f9f0b8af73146561dc83b37ed52a6f9f2 ANDROID: iwl7000: mac80211: pass assoc_data to link config
-644faca92c0fedc0050ca6d3d3d228542780d54f ANDROID: iwl7000: mac80211: move assoc request elems into assoc data
-0510ea0c430ada8e8fcd1bf4b99edba940ffeb83 ANDROID: iwl7000: mld: fail change_vif_links if the FW is dead
-e778e779f21cf41b5649b8abd03f45d28226e891 ANDROID: iwl7000: make iwl_txq_alloc_result fields u16
-facd55adbcab2292bb3b93a79e34cb5344035e16 ANDROID: iwl7000: pcie: release partial allocation page
-818c2a36cd69b763fecd089fd29094e17bf0b47e ANDROID: iwl7000: mld: wonder: accept control and mgmt frames
-0d846585553119941281bb265e1a46e0d0d384aa ANDROID: iwl7000: mld: use link_sta->link_conf
-97bb3894e3495241961afcbe5581e9c6c9e5da12 ANDROID: iwl7000: mld: fix 2 MHz narrow RU checks
-548a17457cd060f8e57f60efa131a0db576582fb ANDROID: iwl7000: mac80211: initialize config_bw_out in callers
-2afff7b382f0cfba22de6a46e8ad62d3be6535b6 ANDROID: iwl7000: detect binary internal FSEQ
-5a9929c899173dbb256a1f4945605fc3d8822865 ANDROID: iwl7000: mld: wonder: send peer capabilities in STA config
-6e88627fd6aa1e7ffe80574fcaea9a3a33775173 ANDROID: iwl7000: xvt: fix SCD_QUEUE_CONFIG_CMD version 4
-cbc6b8d388bbc9e37419ad6805c353d7afe4eb6f ANDROID: iwl7000: pass the queue role and get the TFD format in txq_alloc
-ce7e8344870f430e894647c36b281a44841b324b ANDROID: iwl7000: add an API to stop a TX queue
-81681b7faf418e5bb80871a47863261d8b1d9cd6 ANDROID: iwl7000: mac80211: add client-side SMD Transition APIs
-6946e0c0146c67c2b9321b888331e7fff85a586a ANDROID: iwl7000: mac80211: add wrappers/tracing for ST APIs
-5a9edf57309698d7f5b5e028c50879ade667607a ANDROID: iwl7000: mac80211: expose more mlme functions for ST
-00e7cfd9b42e3355d7e4f8cf6eb7e0e185e75527 ANDROID: iwl7000: mac80211: hash all station links
-308687d7fc897d9d54380a3c4bda8aa29ec6fc47 ANDROID: iwl7000: mac80211: set up debugfs on sta links
-4e51cd2aa64aff51573d4abcfb0c6b196ecbdff7 ANDROID: iwl7000: mac80211: use sta active_links for key install
-a0ff2e91ae7dc80ece157a2ca14ff00e6cd0d0c4 ANDROID: iwl7000: mld: keep sniffer configuration over HW restarts
-2e80705248e4cba68139c097056b59e28f3177ed ANDROID: iwl7000: mld: export BSS2 color in usig1 when valid
-7bd603ec27c9c0753389aefdd13a09b59cb7357d ANDROID: iwl7000: mld: report UHR user information without data
-0f80ca9bea993cd5dc50fbc85731660cf33e6b57 ANDROID: iwl7000: mld: handle MU-MIMO UHR user info format
-c2db4b0f9e557887c4e3cf5d4fe2dc6f842b6086 ANDROID: iwl7000: Merge remote-tracking branch 'auto/master' into merge
-c925f80fe62ff3c6eacaff2bb52070ed15acd9ed ANDROID: iwl7000: mac80211: set STA active links on HW restart
-f3fd11f25fd7939779fb81d0a4f364f7b833eeac ANDROID: iwl7000: mld: wonder: fail init if CALIB_DONE times out
-330c78c8be6ac01daf731b0d9bb016e33833a5cc ANDROID: iwl7000: mld: stop supporting NAN_SCHEDULE_CMD version 1
-9f31d276deb3460528d1fa151b008e9bbead4fe1 ANDROID: iwl7000: cfg80211: add support for EPP robust management frames
-eefd0c6ae3b25b6e390e63c875d4aa7fe8cdc5e1 ANDROID: iwl7000: mac80211: add EPP protection for HT/VHT action frames
-e74a3f181678044901816924e59588639f997654 ANDROID: iwl7000: mld: support EPP robust individually addressed mgmt frames
-a38586234a080424a54714d1543a37c9978b29c4 ANDROID: iwl7000: mac80211: allow stricter chanctx relaxation checks
-d03a38ffcd700211271097cf85a2fb4afb6f765a ANDROID: iwl7000: enable stricter beacon relaxation
-d02989c4960ddd0d868bffbd97172cd7be069383 ANDROID: iwl7000: mac80211: keep NPCA on chanctx recalc
-e4fbeb6702c5075668c8c1cc315050f218e9b9ff ANDROID: iwl7000: mld: use wiphy-locked debugfs for reads
-5285745a6f3fee9727fe008cb04e5cb7d7773249 ANDROID: iwl7000: mvm: clamp offloaded TID before storing it
-db48641c95e21ed7e3edeac9167d5c93808718bf ANDROID: iwl7000: mvm: validate TID in TX response
-7ad1d5b31459fad8c06b5eebe152ff5ccabbed0d ANDROID: iwl7000: validate BAID in per-MPDU RX paths
-3dd8fcd980af63f6d4f3b86f7f71fd967e586908 ANDROID: iwl7000: mvm: clear vif_id_to_mac on AP/IBSS interface removal
-da136c8948ae539b725f033993e5b2589d969bbf ANDROID: iwl7000: xvt: support the RX DSP extended info notification
-572050d29c992e15c6a92535c735315c6b7ecf21 ANDROID: iwl7000: mld: don't buffer wiphy-locked debugfs reads
-25e0dc7093d93d44d00b4af4e48b62c0bee125fd ANDROID: iwl7000: mld: enable DPS/NPCA only from debugfs
-3daef7202f3aa792d24406d8f4362c71fa4d8f52 ANDROID: iwl7000: mld: add a stricter fw-link lookup variant
-241f9bd147d2d444c91e6e03f09161ac2db7f7c1 ANDROID: iwl7000: mld: handle EMLSR failures in UHR
-3fb9116f621198a63c7ce78314d8d1bbef667709 ANDROID: iwl7000: mvm: clear vif_id_to_mac on add_interface failure
-d6a945909d80bc2af4c8b42a555924f19931f0f7 ANDROID: iwl7000: ieee80211: stop element iteration at extended length elements
-920bafa6be69880b01fa6b30ebdd0002b8e61f72 ANDROID: iwl7000: mac80211: skip encapsulated 802.1X frame when looking for MLE
-f269a37cf9c9f822a1781b390ab04512a0015554 ANDROID: iwl7000: mac80211: clarify MLO rejection when EHT cannot be used
-12d0a7b77ff3552d6479375a383161caf4f249ac ANDROID: iwl7000: bump maximum core version for BZ/SC/DR to 111
-5411b8a12618a12a4eb8926f3e57eaeae7fa5b20 ANDROID: iwl7000: remove stale comment in iwl_tx_tso_segment()
-a7e1e68ca7892c93884b63645d089f3b2fa4b75b ANDROID: iwl7000: simplify selection of the next fw_index
-cc3329b9585cb49e0ecac59d64b52ab2e75bbcce ANDROID: iwl7000: mvm: validate FW TX queue ids before reclaim
-9cc2f323415103d178875dee54e2f3975b4bfffc ANDROID: iwl7000: mvm: always clear the sta pointer upon sta removal
-86f16cb8232a7f713a9a56a7eeb143a691a2ac0c ANDROID: iwl7000: mld: always shut down RX BA session timer
-ba9c74aebd50c32d278a6665e267467cb351e19e ANDROID: iwl7000: mvm: fix IGTK use-after-free on D3 resume
-c73278e8b00721a1bcab6c3cf01ed7be50c7c1d9 ANDROID: iwl7000: mvm: don't build an empty A-MSDU in TSO
-87535823a0c35803703046c240da7a1d62bd8614 ANDROID: iwl7000: mld: add support for HAS_CTRL_PROTECTION
-c8ec7093dc09a76de8dff0cc25eb84ea5c831810 ANDROID: iwl7000: mac80211: pass link's bss_conf to active check
-017a71ca99643043785f08955d99d45b34842b66 ANDROID: iwl7000: mac80211: mlme: use UHR OMP timeout via assoc data
-eb1f162266152cf7ec31c2d0584b77b3a3ed0b5c ANDROID: iwl7000: mac80211: mlme: pass AID to link configuration
-2f268c8e46f3beedc4952cdec3a9a1ab3a3f03a1 ANDROID: iwl7000: mac80211: mlme: remove EPCS only in ML reconf
-3d8167ee48de05425a591caf806e07c794165bc0 ANDROID: iwl7000: mac80211: mlme: set HE operation in link conf
-172283b9fb03d9dc56afa3f44538ae53d35ca35b ANDROID: iwl7000: mld: add debug config to disable EBS
-53801c5c72e9a908009a4c233e7af31bdebba82d ANDROID: iwl7000: mld: nan: don't pass NAN vendor elements to the FW
-c5b3e8cf73bfbac7641cf7100ebebe9b9a282fdb ANDROID: iwl7000: mld: nan: support version 3 of the NAN config command
-467a6cfe094970e2a9d7db8171b5bbf2cd42bec8 ANDROID: iwl7000: mld: nan: add discovery channel links to the bcast sta
-91e5b146d2a2e7d8be9ecd0cdc7b9a36a5943759 ANDROID: iwl7000: mld: nan: support Instant Communication
-24862373a2bb59daf34657a5393c7f077bf69fcc ANDROID: iwl7000: mvm: unpublish BIGTK before D3 rekey frees it
-065a3b14958d244e1e10399d3c3c548caa109607 ANDROID: iwl7000: mld: refactor some TLC functions
-42e8d6540dc7f4489dcd02fb8458514503b074a4 ANDROID: iwl7000: mld: implement partial fixed rate
-f54f464fd23d580bdd7a56c7afaac82631538a99 ANDROID: iwl7000: mld: always update the FW STAs on authorized
-f78089b346d0deda33ae19db61babf69b0f7030b ANDROID: iwl7000: report the RX queue mapping mode from the transport
-fb23d51b57abfdbbaa5f84ecb7cdf71e869b86af ANDROID: iwl7000: mld: fix STA data double free on add failure in restart
-ad67b7da01e3e52cdb829857b369e707f043a870 ANDROID: iwl7000: use platform indication in FSEQ CNVi ID
-3de1f0777435ad4da96de0bc6211266a4132fa03 ANDROID: iwl7000: reject crazy fseq image sizes
-3d52fbbbe23b76effd497f68008ac27c3d68e785 ANDROID: iwl7000: mld: separate NAN data vif removal
-16abd11d38127d46620c95df5e52836fe1003166 ANDROID: iwl7000: mld: separate NAN data vif addition
-a75eb71757afd1b523e8bb050c92a42c7ffe9b09 ANDROID: iwl7000: mld: init everything before registering the hw
-4df5089cf126ec085737d6c644fdbf93899f8ff0 ANDROID: iwl7000: mld: free host state when restart fails
-248a43c160a272288d8e100e30ca20a62eca3752 ANDROID: iwl7000: wonder: forbid the upper layers to send A-MSDUs
-bc53ed85ddb64c827ce215dda590fd27271eeaba ANDROID: iwl7000: add support for EG and SC3
-f249af5c91acbb739839fc7b890a887b3d1fdc25 ANDROID: iwl7000: add CNJ MAC and EG STC support
-db326697ad25deba5063d5cacacb75e2327d214f ANDROID: iwl7000: Revert "wifi: iwlwifi: add CNJ MAC and EG STC support"
-829d6559981ae83b3e6992daebb6284732f4885f ANDROID: iwl7000: Revert "wifi: iwlwifi: add support for EG and SC3"
-7480f4ed98d6d5234c8f3569a57b5c5efbb1c478 ANDROID: iwl7000: regulatory: add LARI config v16 support
-d1d2bc6833db3479e4e30f98ca05d104a55baf2f ANDROID: iwl7000: mld: add unstable connection vendor API
-a2c7ee242bc10035e22a30b96dc4842cfbe454d7 ANDROID: iwl7000: introduce the operational part3 statistics notification
-352839bc44b9d065bad5b2f03e680e5adc6acdf0 ANDROID: iwl7000: mld: send the unstable connection event
-f468231c4582a25954f835ac7713cecd7c73197a ANDROID: iwl7000: mld: add per-chain TX power profile selection
-a88fd7f568e960894f3c317069ca7ca8d47bc395 ANDROID: iwl7000: mld: add custom per-chain TX power limits
-0bd3c138499a30d398064171ea758492726997b4 ANDROID: iwl7000: mld: report TX power to user space
-eb5aedbe2497ac1795ecfa4d22194cb6b2c5c412 ANDROID: iwl7000: mld: document a member under the ifdef
-9c8bcfe5d8f2484dae9952c000e444361258735e ANDROID: iwl7000: reduce diff with upstream
-f2454bc7cb8b57e522bb2ac67ee3c8f1c52256cd ANDROID: iwl7000: mld: report valid unstable conn thresh values
-c3a6354469a2e02491c92b889a548b9e7847a7c0 ANDROID: iwl7000: remove backports for kernels older than 5.15
-1b11e716d0b8c0a58f97f96966272d4690bb8646 ANDROID: iwl7000: mld: wonder: handle HE/EHT frames on RX
+05ba5e2cb4bfa22dbc6085e81d985ca0b6343c7e mm/damon/sysfs: skip registration if DAMON core init fails
+5ee42761f5954086952d98bfe1bee50cbc6646b3 MAINTAINERS: add Harry as reviewer for the page allocator
+cff59a546d757b286f7896850dc522474fea1072 MAINTAINERS: add Harry as reviewer for memcg
+86f10fe70caf8a288f51ffe9efb5608f93a316b9 mm, memcg: memcg is tracking changes through a dedictated git tree
+2aac93c5e8ea70dcc80016bcd04f2d19dbbeedf8 mm/damon/paddr: prevent address wrap in pageout walks
+6ed01574a03d0aae6e12f8c5fb239577b6c72c2e mm/damon/paddr: prevent address wrap in LRU action walks
+a9deb5197f00024fff9dbde646a04512b9a36194 mm/damon/paddr: prevent address wrap in migration walks
+c7e76155210281b9c7596a85c0c2c320d6fd9bc6 mm/damon/paddr: prevent address wrap in stat walks
+6700cf10f7140dde3303a4aa083cd1cabbc81ec7 mm/vmalloc: bail out if in softirq context
+04bde84eaab755563943b891dc07920b4c01fb45 .mailmap: add entry for Kavita Kavita
+c2fb231e8c31e93e37317b2d8f0522280019d14c mailmap: map all Icenowy Zheng's mail addresses
+273b0eaade4d9d8e93378f7397f45073de6f30c8 mailmap: add entries for PJ Waskiewicz
+eb2cb0491cb05f06d621b1e75e57dcae6a20db2f mm: zswap: use separate compression and decompression requests
+4bdd2e0fa9a7fb6771f6fdaedf92ed0dd35a946b crypto: acomp - enforce MAX_SYNC_COMP_REQSIZE
+a41343dfa93dc5ccfd056036c6a4253cf08a4626 mm: zswap: use stack requests for synchronous decompression
+29f83c8bb5f25d07d2beb3a691fb7d8a21a60ca9 selftests/mm: skip collapse_compound_extreme() on THP allocation failure
+85538ea66fec9c78c77932cfdeed482b2e9b5b06 mm/vmstat: annotate data race in zone_page_state_snapshot()
+6d6480b0fcf086021d1120d7bb42b7b2e69759b6 selftests/mm: track the modules run_vmtests.sh loads
+b2a6fa2136d13b67545fdf399eacec536d839455 selftests/mm: load xfs before checking for it in run_vmtests.sh
+1998eebfeec14a0aa02898e58bd3452692c8ec8b memcg: remove unnecessary READ_ONCE() under memcg_stock.lock
+de1ae8cb45a421b97af3c68a956cb21c9d2e347a memcg: reduce nesting in consume_stock() and refill_stock()
+173bb3721ff144bb647b78d5d822273f8b15d1c8 memcg: annotate slow paths in consume_stock() and refill_stock()
+ce857f2029234fa33f93a480421976109f22f0eb memcg: uncharge pages outside memcg_stock.lock in refill_stock()
+82776d66101f82a5175938b91d4c59ab8b3084af mm/sparse-vmemmap: map shared vmemmap tail pages as read-only
+24e4f2f4580e68796cc244914cd9133f97223a61 powerpc/mm: map shared vmemmap tail pages as read-only
+03df96ef4557c15e3ab93c3fccbea74a6f4fb173 mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo()
+5f822d0a404f2a1f968ef9b3cf415adb094814e1 mm/hugetlb_vmemmap: remove hugetlb_vmemmap_optimize_bootmem_folios()
+ef67649c0bb36f6447262d5e476f021d8f635a33 mm: multi-gen LRU: use mem_cgroup_lruvec() in get_lruvec()
+c02ff3847e728ba32dddbb2fea3a6bdb267fa2e1 mm: multi-gen LRU: remove get_lruvec()
+221dd757c0e69f7e67fe7610c560b6ea2213fd50 kfence: fix pool cleanup on metadata allocation failure
+348d8edba8cb9ed35d1bef9238d96464d9e9f70e kfence: clear the pool pointer before freeing pages
+b271b90796784bc9b48cd9179f898b7ba1c55596 docs: hugetlbpage.rst: clarify HugePages_Total in hugetlbpage.rst
+8f1d1069217ac782acb4b60c2844fa2b36a756de memcg: reduce cacheline contention between lruvec stat updates and LRU lists
+388350050d1ca692ff11b5be81cf056508e79e72 memcg: don't go through the lruvec for folio and kmem lruvec stat updates
+139ff7fb5caeda99fa29f74e9b6772eee635d58c word-at-a-time: check the first byte in load_unaligned_zeropad()
+f1de3fa953e9c8ca7f6d62469e82cc30dbcf57ba kasan/test: cover load_unaligned_zeropad()
+dfa47ad454496b8a75f1458f0edfee81416c363e mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()
+1e879be1563b89d153f20318a3e2536df8f8ab10 selftests/cpu-hotplug: use $(id -u) instead of $UID for root check
+745c079c971481027cb66931f405174265b0c224 selftests/memory-hotplug: use $(id -u) instead of $UID for root check
+45b05c23fcc91b05c4eb510417368e1d9aaf6d10 mm/hugetlb: drop unused mm parameter from unmap_ref_private()
+cd8631cb9312c03c44101287591bb83ff9dcca9f mm/percpu: clean up callers of pcpu_obj_full_size()
+1eec0b79062d8b11c2a689847017c241cbc12f97 mm/mempolicy: convert mempolicy refcnt to refcount_t
+a4532959069ec0695a1f3380fd92426bbc07fb08 mm: memcontrol: remove mod_memcg_page_state()
+5390da116672f5df99816eb405f726275a45dff0 mm: memcontrol: remove page_memcg_check()
+1c6cb7667a00242b1c5187f5b75a3a59612f69be mm: generalize kernel PTE table allocation
+7c84f38eba6666adb590f576299663a1da494549 mm: generalize PMD page table allocation
+cf6de2ba9dc8d0060cf117912855de0f486540d4 mm: generalize PUD page table allocation
+50418b28f4b2d4ea77d8d79671a703e8b81736a4 kselftest: mm: rename read_pmd_pagesize() to pmd_psize()
+e4e16f447e1414b23c7f6d6012784de5eef8dcbd kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro
+73fefaac6fcfc1ab0a45a64ce16ba409259f8193 kselftest: mm: introduce size_to_shift() helper
+15904a2ae0d6edb25f101043a716e808f33553b2 selftests/mm: add MADV_COLD and MADV_PAGEOUT contract tests
+aa028e96499410f7b51243da55b83e1e007db89e selftests/mm: check MADV_COLD and MADV_PAGEOUT range handling
+ba4777730a1d2405e0630156d628168ed5ea894f selftests/mm: check that MADV_COLD and MADV_PAGEOUT reject hugetlb
+9b0b7d5ee130d25a919b8283bbec331a03ed0687 selftests/mm: check that MADV_COLD and MADV_PAGEOUT preserve shared memory
+96b5465c1c93800001500afacd89adc565e43619 selftests/mm: check MADV_COLD and MADV_PAGEOUT on partly advised THPs
+2fb66923db7f30b387ae7626cb46cb427993feb4 selftests/mm: check MADV_PAGEOUT file permissions
+6570fc13a7028d7220e84b29fba4b672f5d708cd selftests/mm: check that unauthorized MADV_PAGEOUT skips large file folios
+c85f301e2fe594aedabaaed3b7084d153fb0e2ed mm: kmemleak: scan modified objects as soon as they are grayed
+41102f527778521ef71d0dca5531a0c3d8cf8696 mm: remove pagetable_dtor_free()
+41ee3769aa8ce03a17025371fae62f4c5bccc1de mm: remove redundant pagetable_dtor() calls
+523b36d1681396665c356db071a5ed58f7a6b7fd mm/hugetlb_cma: remove two unused include files
+009e93bf8592ad423f7189ac6610b5de40334721 mm/zswap: batch the writeback IO of consecutive entries
+dc411c25fcd7c988d2bc6e9b03d9fa0aaa2d1808 mm/zswap: plug the writeback IO of an LRU walk
+112cad7ee919728bbf139c8e762845e388acdc8a userfaultfd: docs: fix an error code, two names and the POLLERR cause
+5ad0dd72582997a13058d6b1fb21faea6109e126 memcg: move memory.high enforcement out of try_charge_memcg()
+ff910193b2de652c019699edb65065febbcd4efb memcg: force charges from reclaim before trying the limits
+10157c2282f2360fc02fec2b1b9f5b9da6a40a6e memcg: use high_work for kernel threads
+e977424d72918eafa906212655f4d09a3b1872f1 memcg: use high_work for remote charges
+c9359f2b66a74a2287a3c8b3db75ca1ee2a58f11 memcg: simplify high limit handling after a charge
+2325adbb76465217ce68c1b495902d2079d2b1de mm/userfaultfd: store the child's new uffd context in the wait queue entry
+1340e816b7296fc20f4744f6d0fb6de7e2c0007f shmem: report casefold setting in mount options
+5e4695884f552642e16979ba81b761ba17e0b8a6 tools/mm/thpmaps: fix partial THP anon/file accounting
+e3edc7d9867ab2ad06e2d58e27a6f0e0ac8257da tools/mm/thpmaps: fix missing order-1 file THP statistics
+191623be2e2fd73631ea8389567d68ee16d57a87 tools/mm/thpmaps: fix missing mapping names
+41e1b45fa094cd8e032bca8b026272bdc2514617 tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames
+d92c984c82176a5fd78c046d4b3a8f65e4f0091d mm/damon/core: use only installed probe in damon_merge_two_regions()
+12444dd68b7e19ee3be6f21c9c5181e08d49e932 mm/damon/core: copy only installed probe in damon_split_region_at()
+dd6123b70ffacfd4926b94af86f73a143ba9489d mm/damon/core: remove unnecessary zero-initialization in damon_new_ctx()
+c47b8acd18c257562d7e921b6a1be49be82cc25f mm/damon/ops-common: align MMU notifier range when clearing PTE young bit
+81349d466bbd960b2d1a0959d05d2738e2d3143d mm/damon/ops-common: align MMU notifier range when clearing PMD young bit
+c634a4d3443ef9a7ef19c59c1a460805fd20b90d mm/damon/stat: avoid 32-bit overflow in idle percentiles
+4bb78d0e0c736438cde2346055b4365b27a975bf mm/damon/{p,v}addr: skip folios already on the migration target node
+8af80b3c5b0452885eab7ffca42123b6a03ce311 selftests/damon/sysfs.py: stop obsolete_target shells hanging the test
+2d6b9abc99f801f3db136cca95719549fe9a5c5a mm/damon/reclaim: fix typo and grammar
+6a33a54aaeb03e4be2419b359e55397ce0ee13c1 Docs/admin-guide/mm/damon/lru_sort: fix grammar and style
+e4ad3e308ee19a3b069687c602b6fd264b80aced Docs/admin-guide/mm/damon/reclaim: document how to disable watermarks
+71709d4ab5acba3f39200b181410c1b1ecd8bcee Docs/admin-guide/mm/damon: fix various typos
+f228b1a723694e1169da842d2d107ffb0d1fe321 Docs/admin-guide/mm/damon/lru_sort: fix copy-paste mistakes
+6ee37711c379658cac32330dece3cf52c33d635a Docs/admin-guide/mm/damon/usage: fix incorrect option syntax in perf example
+69c4051921beee8b270599f8958d83cb1d125991 mm: bypass swap readahead for zswap
+14fb03427cd88305b2e629403a17076452469182 mm/shmem: bypass swap readahead for zswap
+a7dda4fa096e063732a9338462808fa3d5843031 mm/vmscan: remove redundant !mem_cgroup_online() checks
+c282fcb5008b20a47510a975271f5d15a0f06fa3 mm/mglru: stop rotating offlined memcgs to the old generation
+50394456e507a858430c2cf69911689888c79676 mm/hugetlb_cma: fix incorrect hugetlb_cma_size assignment on malformed input
+b43417f964b783ebe7b90c0a6b5f6ed068bf9b27 mm/hugetlb: preserve persistent flags when returning folios to the pool
+a5d15bf4ec2997193cbc2d1f77caf29d93e3935d mm/hugetlb: fix NR_HUGETLB accounting for unused surplus folios
+067604b814e92f43a3a86265fbb26b1028511815 mm/hugetlb: account NR_HUGETLB at folio state transitions
+22e5858710d8150e04f41693b12673d701badc06 mm/filemap: clear page cache marks once when removing a folio
+4c87fb530947fdc556378800c7fc44c33fc53bfc Docs/admin-guide/mm/damon/start: fix grammar
+ef3fa7ae9c75c76cd5ed15457f859fb6c6356704 Docs/admin-guide/mm/damon/stat: fix pronoun agreement
+beab85605687a9645bc7a6f207bb12f80d195888 Docs/admin-guide/mm/damon/usage: fix grammar
+92b5cab880fca13db12a6fd29446e559867b572a Docs/admin-guide/mm/damon/lru_sort: fix remaining grammar
+649b19e515a8d315965cb8c3cbdb0be6968b7062 Docs/mm/damon/design: fix grammar and typos
+fd078c6a6783a8df413b63d3130f76c48a5469f3 Docs/mm/damon/api: fix verb form
+60e23e9331f37667d022810ec0bb269accddef56 Docs/mm/damon/maintainer-profile: fix subject-verb agreement
+7b24b9b2d38b643684a2cba45feda7569e89ca98 Docs/mm/damon/monitoring_intervals_tuning_example: fix grammar and typos
+9cd5390f4815124ee772c55a0aac610c0efe39c6 mm/page-writeback: avoid overflow when reporting BDI byte limits
+bc29299145056070685560d9b9b3cf463d44836e selftests/proc: cast the PROCMAP_QUERY address through uintptr_t
+28f9004b1dfbaa5f30f4ad28fa7a92dd0f790fd3 mm, swap: only allow swapped-out slots into the swap cache
+494dbe752ce6862419b5a2ddf1a2584699ca3a30 mm, swap: give hibernation swap slots their own swap table entry type
+c6e837864a775e064992de24498c1261d633b09f mm, swap: drop the swap cache guard and reclaim in swap_free_hibernation_slot()
+4bd31d984800ba790a8049522104528c9d53bbef selftests/mm: fix pointer width warnings on 32-bit architectures
+08a9e52cc213d51992f8d6b397ce8fe9a5faace4 selftests/proc: use RSS in /proc/pid/smaps_rollup tearing tests
+33db88825793101ef4a4cc8118b5a630afcd054a mm: hugetlb_vmemmap: fix OOM during head page allocation
+65c18f9e2cff4466b2a4504c965b734a26aea2be mm: hugetlb_vmemmap: remove HugeTLB-specific vmemmap optimization macros
+8afaefbefb0878a4199df21bc7992b85bf6002ff mm: hugetlb_vmemmap: unify VMEMMAP_{SPLIT,REMAP}_NO_TLB_FLUSH
+ea82e1a29d1fc1e9f5a2b5df366b2f2db2a25a36 mm: hugetlb_vmemmap: simplify vmemmap head page handling
+ac8eb3e90a5b9da644624f79cf5844192bbe8e0a mm: hugetlb_vmemmap: generalize vmemmap page allocation
+ff158d6a0fa89e6b7af51dd6adcfdcf98f6ddae0 mm: hugetlb_vmemmap: unify writable vmemmap page preparation
+75b92244619d1b33492575593079c39b78cc124f mm: hugetlb_vmemmap: rename vmemmap_remap_pte() to vmemmap_optimize_pte()
+8818ea167e4e0b569bee7b2828bf86d33665ca66 mm: hugetlb_vmemmap: simplify shared tail page handling
+45d1fb0e9330b31c9581a9d2799586d3b4df0008 mm: hugetlb_vmemmap: move alloc_vmemmap_page_list() next to its free helper
+1bc5cc1605cfd80c23c0048a4bd325bce936faae mm: hugetlb_vmemmap: make vmemmap optimization folio-oriented
+261260625875daa3689e9ab5d88a4024dd936278 mm: hugetlb_vmemmap: make vmemmap restoration folio-oriented
+d8b8f5f7bfbdc62a276398e0152e1db7137ca408 mm: hugetlb_vmemmap: unify vmemmap range restoration
+dc6c0e21b83320bae71ee1d3c7db259a7e9ca8f1 mm: hugetlb_vmemmap: make vmemmap PTE conversion folio-oriented
+bf48a9b4fc640f903c946162bedf051880c47c35 mm/zswap: drop the stale zswap entry of a zero folio
+84f3c939550807ce4c66d92db736efe3dbd91a6e mm, swap: fix large swap-in across swap file extents
+74fc3df1e216f35b4c298a9dae8ff04b780954c2 mm/swap: account synchronous swap reads as memory stall
+b833cd239fba2eb15c0cd2fda8f6de87d094a79d mm/swap: keep the swap-in pressure window open across a batch
+12cec261817a93d77a686213312d3ee06896f8c4 mm: page_owner: use %u to print the stack depot handle
+c825e67825d854a212ebca98dcfd6d9a03a8a640 tools/mm: add hwpoison-panic tool
+198b89d8df3df8253e1882dfeccc064fce92953b mm: split out memory-failure declarations from internal.h
+e7194b2ebefa68faead08550e804b4885bdcd445 selftests/mm: uffd-wp-mremap: keep the THP sizes in unsigned long
+6dfcda84a6f8633b11d056087c2276929464a7f1 selftests/mm: handle child status safely in khugepaged
+21bd6038c59310b61e3a11b769c80a4f4d084fbb mm/userfaultfd: recheck WP registration in the hugetlb UFFDIO_COPY retry
+f323969aeec0c38efc05516adf794daa4c72ef46 selftests/mm: add a uffd test for re-registering during UFFDIO_COPY
+d265d078142e55f8cbe8bbd9531d39b4cf6bd677 mm/hugetlb: fix validation of unsupported HugeTLB orders
+fa806e17c3198445cb9b21ba5d54cafe05453086 selftests/mm: add tests for UFFDIO_MOVE of a uffd-protected swap entry
+40cfea1322fdc22d09f34cd0fac8f564f7cc1a37 mm/zswap: validate dlen and normalize comp_ret on compression success
+47fc803437c4592eae4b159660f66985a08811f4 mm: nommu: set MMF_OOM_SKIP in exit_mmap()
+173b9f5937b07a0bc4a94d6e4fde1e434ca183f9 mm/mremap: fix hugetlb reservation leak on partial move
+75b34e5531db4487666b3da66806fa2934fe97b5 selftests/mm: test a partial mremap() of hugetlb memory
+3aeb0fc2e860b64ae3f512b45450f529fba9ac49 mm/mremap: reaccount on unmap failure only if accounted
+f5814966204656e378b85a1ec37bcc73be48e56d mm/mremap: restore VMA_ACCOUNT_BIT if the unmap fails
+67e00a53a63987ff3583904b666440b3abce8e82 selftests/mm: test mremap() with an old size of 0
+324c7ea9d48d3f06b6269783e56432669afb4092 mm/damon/core: add DAMOS_FILTER_TYPE_AGE_MS
+6300398e2ef809bdce49670aeeff8e810f798951 mm/damon/sysfs-schemes: support DAMOS_FILTER_TYPE_AGE_MS
+a7729efa25462cdaf3798da461104aa51cb380cf Docs/mm/damon/design: update for age_ms damos core filter type
+0c54b03c1b30f2eff425531c52362193f57580e1 Docs/admin-guide/mm/damon/usage: update for age_ms damos core filter
+990de25e042d543cac31095100d79d412029a122 mm/hugetlb_cgroup: prevent use-after-free during cgroup offlining
+24d6735e0018b4e4e415dfc1b7b14bb131f2aae1 selftests/mm: pkeys: wait for the child in become_child()
+6bd8c03b13d78068466ad6e0648af03af974e7fb powerpc/mm: make vmemmap_populate_compound_pages() static
+37ad62a8aa1ecc5651ea8a8bde37f437abc17cea powerpc/mm: drop powerpc vmemmap_can_optimize()
+65f63eb8a617e36ffc44f5f298c51525cd6f9a58 loongarch/mm: disable device DAX vmemmap optimization
+c5af69f4f96a627aca8f34c18a573d039e2b390c mm/sparse-vmemmap: drop vmemmap_can_optimize()
+7edbed3f17a6db1a16b403c28013f53c7361c065 mm/sparse-vmemmap: drop @pgmap from vmemmap population APIs
+a1f89f5b1e8721c447987b181b9d4128146cad16 mm/page-writeback: avoid unnecessary strictlimit background wakeups
+eaa318dc5d2234ba8367cb3d684c0092b008dcce mm/mprotect: don't skip uffd marker install when racing with PTE table reclaim
+d2ccd97a7554c138519f1f932c0773b8f220d42a selftests/cgroup: test_zswap: check malloc() return value
+bd817f24df06b6833cfef7c5031ed9f9cf95e3cc kselftest: alloc_tag: use the ll64 types on powerpc64
+cc4ba1f694c5d5c01a49f0007e78e80339dcf2f9 arm64/mm: add vmap_pte_set_huge() and vmap_pte_clear_huge()
+bdf4d4a33a9505b36559cf09d74ebd0d7336b3aa powerpc/8xx: add vmap_pte_set_huge()
+c7829fa724022e00e0e16f069c427e5a620b785f mm/vmalloc: use vmap_pte_set_huge()/vmap_pte_clear_huge() for PTE-level block mappings
+393be381bf806bbf9c5008a12d2aa1bb7c21a389 arm64/hugetlb: drop the init_mm special case in clear_flush()
+fd4e3db078a87555b90d9e1e9213ce6551daaa24 arm64/vmalloc: allow arch_vmap_pte_range_map_size() to batch multiple CONT_PTE
+52714265cc1c92f4eb91ef44c39076b263fadef0 mm/vmalloc: extract vmap_set_ptes() to consolidate PTE mapping logic
+8b1a3bd7b1c55cdac894619d63a54f29e28dc5b0 mm/vmalloc: extend page table walk to support larger page_shift sizes and eliminate page table rewalk
+8d12b2f439da93a549d1fd74c0cf45b405aa311a mm/vmalloc: extract vm_shift() to consolidate mapping shift selection
+3d790911a4fdf886fa4db77bb2d703a509b413ff mm/vmalloc: map contiguous pages in batches for vmap() if possible
+f84a63a37b6ef8b9f4fd8c7249dcc3bc9c114202 mm/vmalloc: align vm_area so vmap() can batch mappings
+39cdca3de6d04c2304656946da4cbc8f455221a5 mm: skip empty finite ranges in truncate_pagecache_range
+d3e48c993e8af3976427634e4937d4f655e54de0 zram: prefix backends printk-s
+1769b3f6f965ab6697a3485a2042a5a4225ce566 zram: remove debugfs entry on init failure
+3d520eee0d4a3fc48652e3f0d00d472bc7c35bb8 zram: reset writeback state in zram_reset_device()
+b1619aa8a711348de1a2343e2f00c74ea9a1b25d zram: move mark_slot_accessed() under existing slot lock sections
+f41d0df0e8a2755587903079fef6b7bc7e7ffaee zram: remove stale WARN_ON() from zram_read_page()
+8476ae7b70498fab9c4d9cbcafeab9ec5dd68f07 zram: zstd: do not allocate empty C/D-dictionaries
+c38314026e1af7742ea19b3a9c7edd38dc54d08a zram: lz4hc: pre-initialize dictionary stream in setup_params
+21f6e36848980f251b4f5d8d788151dac75d8de9 zram: lz4: use LZ4_decompress_safe_usingDict()
+71af31942f7bd03d347eb1008185f267e7b9f05b zram: lz4hc: use LZ4_decompress_safe_usingDict()
+782ba1e4069efdf559562bea58fb2a478f1bc66f zram: zstd: do not use kvzalloc() for zstd allocations
+93069ce4a264828cfe793fab35082b4f95dc5ffa zram: split zcomp into separate R/W streams
+31a5392c82339b1d6cd9265517fef83e6a4d3824 zram: introduce shared decompression streams
+ef9970ea891dedb057cbde6a8f524bb18d54ace7 zram: allocate bounce buffer for spanning objects
+a825877ffb9df4c70e564956988a1c634bd751b9 zram: borrow idle decompression streams in exclusive mode
+ce72f86add86caa9c91c380b0b391c614d53b4b6 zram: use a singleton compression context for recompression
+0da61d4ee81938951a8ceb2098b4f1999e296273 zram: drop stale comment in write_incompressible_page()
+46b93761210e7f00a72e4e9223a4088e648be419 zram: drop get_slot_handle() and set_slot_handle()
+180fb00fe8e0b0f1f7fc324a411f533b0c64c31f zsmalloc: return handle from obj_allocated()
+16cafb05a73b756d62f069af0203f3d6e16bf5ad zsmalloc: switch handle type to struct zs_handle
+04a608b16a0bae01cba633564d006a1373653188 zram: check mem_limit before allocating zsmalloc object
+70fa04832b4a3c66da2a1bfc5fb5e6f10c3cada0 zram: allocate zsmalloc object under slot lock
+4761a6f86aa4045bfe7187691766f4807fccb1ef zswap: do not free the entry if its pool is NULL
+9d76879942901b648ddc4bc7709ede7a7c8b0624 zsmalloc: encode 1-based obj_idx so valid obj is never 0
+e26c5a875a8ff191c29841a5d6b3a04769c3fff5 zsmalloc: embed struct zs_handle into zram and zswap entries
+6dd137e3457fe8ddf19eabb721879eb27e347563 zsmalloc: fold zs_obj_write() into zs_store()
+72bfdbd47795b5c782a21959e4a7194f00a0539c zsmalloc: populate new zspage outside class->lock in zs_store()
+8c04aed724cd9043804ae3a1785bb77a82a1ee5b zram: fix quadratic writeback bitmap search
+6d6d592a21475dfe93af5058b9a43689929626fc zram: lz4/lz4hc: accept dictionaries of more than 64 KiB
+967e1e1b95e7f0ac08e613a15e46ece129189ec3 tools/mm: add page_owner_filter to .gitignore
+9d2f214967a6b2861c2394551e1a80a1940e0e58 mm/damon/core: use list_{next,prev}_entry() in damon_{next,prev}_region()
+3624fd386b7f1e7df3596eddb6d1dcf4d5022bff Docs/admin-guide/mm/damon/reclaim: improve language
+6b181f1f7f173b044678f7addddd1a343c18e8c6 foo
+374cae28ba2a2bf2d7d6b578c391fe3cf6f8d725 mm/vmalloc: reject overflowing vm_map_ram page counts
+7aa4431e3259a2c6dc300e43e8d4f086052688c5 mm/vma: predicate vma_assert_stabilised() on CONFIG_DEBUG_VM
+059a42b6d492d3f39ddb0d120d0fd30842971e74 mm: only assert mmap locks if CONFIG_DEBUG_VM or lockdep is set
+b104e6afe31c1f915a992793bf0c0127b2fa5ca2 mm: only assert VMA locks if CONFIG_DEBUG_VM is set
+d79176c669c9d5559c51ba9d7f870c113aee3814 mm: convert WARN_ON_ONCE()'s to VM_WARN_ON_ONCE() in VMA lock code
+6d09635dfdce4fceaf6087430a4879c9971bf333 test_maple_tree: test maple_range_64 node below the root in RCU mode
+b129caaf421a65d074da4646e87b136847ea2e19 hugetlbfs: report inode limits without a memory subpool
+4d7ff7cd088a96e1a95c81367e354cba1f1702b8 selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test
+39bcf3d0741a9d4eaef9047ae99edba544b45dd2 mm/damon/api: define DAMON_FILTER_TYPE_ACTIVE
+92ef0b3a5cd069b7b5fc649dea67d8ca0337ed2c mm/damon/ops-common: implement DAMON_FILTER_TYPE_ACTIVE operation
+e6aa502dfbd83be172a8230c7b1471b784737903 mm/damon/sysfs: support LRU-activeness based DAMON filter setup
+d67a730a9dd0fefe45c547622146c58ea453f831 Docs/mm/damon/design: update for DAMON_FILTER_TYPE_ACTIVE
+0a1e4851a1968027b3a9a96da9520561798e4489 mm/hugetlb: charge hugetlb cgroup and memcg in alloc_hugetlb_folio_reserve()
+880ae61230efa3986b2d612eb02285e334fbbbb4 mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended
+7ff3d0026a63ee297d33df5c38d82cc6b7a66cfc zram: avoid duplicate slots in batched writeback
+0a2a150baa9a85904c331d531e7571b87ce89d0b mm/madvise: zap markers from guard regions
+9cb9b19794ee6823c354f8eb752180eadc60044d mm/cma: simplify cma_declare_contiguous_multi()
+33b88b6ceb0e1cbeabd4dc8a17267ca29a160dea selftests/mm: mlock2-tests: fix fclose(NULL) in is_vmflag_set()
+6a64b0543a0d993171c86e34983adafdfc8b0d87 mm/readahead: don't skip the fallback after aligning index down
+286978f730cccbaf383f8f5378d9bb505de0d99f selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests
+3f26e8c24d511ecc8f235b5c6795459b3b3cae9b mm/hmm: reject shadow-stack mappings
+785ebf67391df443163669d78e073b9f0a5e1209 mm/damon/paddr: add KUnit tests for addr_unit conversion
+25129fa108fc75fd5805f5265a780c0ee300bbe6 Docs/mm/damon/design: replace "same to" with "same as"
+a1b1f8af0c4fc214c72975c4c634df887dded40b hugetlb: don't restore vmemmap of non-HVOed folios on bulk restore error
+0faa643b586bfde80277ba08c5552822d0613d8f lib: xarray: free unused spare node in xas_create_range()
+dda4f9392a63100630ca48e42eaa506c78492e33 lib/test_xarray: check the offset of new root nodes
+7737b8201bb6d24c3c5f6c26f01375b29306fd73 xarray: initialise the offset of a new root node
+10358bc043ac68e565dec2e9d03d9f38f9055eb4 mm/hugetlb_vmemmap: fix HWPoison state races during optimization
+c662f4b62f1056436fc07148f85bb4aa0d2e4b71 mm/hugetlb_vmemmap: fix PMD split TLB flush race
+bc2b9c26dbde18c28464ff2b7dd66c01ac0796b4 mm/hugetlb_vmemmap: fix deadlock during PMD split
+7c314fffda440b626dff082b1a11e43e4e1cb241 selftests/mm: protection_keys: use _exit() in aarch64 ptrace tracee
+5293ea078d92a3979bb18a3406513ed7a1c878ba mm/mglru: use a smaller batch in fill/drain_evictable()
+b63eb26460ade5b33f1e198ef389c5c48263170f mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT
+73d4dc7c0235f4d97c858027ee7f8405b301ea51 mm/userfaultfd: prevent poison marker loss
+f06e53603fe3709029c6fdd1946d63366ca2b022 mm/userfaultfd: check exclusivity of the page being moved
+529ad4af5ea212243f435f31b6e8b3a1d00bc240 x86: hugetlb: disable default CMA reservations on 32-bit kernel
+1361da0da87c40e18e1f32abc21fcd5ab86d7744 mm: gup: allow long-term pins of CMA-allocated HugeTLB folios
+441dab19addf72ddecaaa757b01ba870f1195c8b mm: hugetlb: fix GFP mask propagation to CMA
+4c5c42b835aea4627fbd422e76cb127f54baf9e1 selftests/mm: handle implicit read permissions in madv_populate
+ac41a1dd5f6755152296bdf2c74533eaaebf0b6e mm: mglru: use pte_table_clamped_end() helper to calculate the end
+8d6ff5d51420b47a1a82f08bb5ee851d8a571bb4 selftests/memfd: rename local union semun to avoid bionic clash
+a6b0ac02dda6dec5bc1c402e6830be1beea25152 fs/proc/task_mmu: avoid spurious seq_file warning on interrupted VMA lookup
+be186bfed878a23741fb866707363c11b8203bb3 mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio
+ba76ffbb924b1a6667d7ded4e8d63675ec657a5c mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio
+4b01444e6ea5fc2a76f388e0b1d22194b771ef91 mm/hugetlb: compare against persistent count when freeing lowmem folios
+72495a9373004330e20c80c9a5cbca6d2edaddf9 mm/hugetlb: preserve reservations when shrinking on HIGHMEM
+2b5830bfa1704284a6aea2459cde9c300a66e516 mm/hugetlb: account temporary folios separately
+caf4bfc56bdaa5c46fd65e5c8352ffca07354f85 mm/hugetlb: keep surplus folios when the pool shrinks
+d4d566ce055d9a53b3ae8cca5030fd4b68b27fd7 mm/hugetlb: serialize page-cache allocations with truncation
+d83b6757e12d716448800916fc06015d38e8058f mm/memfd: recheck the page cache before allocating a hugetlb folio
+6e6a3b8cfd63cfcc8cad2b928ef769526d8abe40 mm/hugetlb: count again if the reserve map shrank
+7e55472ee36b8d2081dfb1c3623ef021c6d9a594 hugetlbfs: do not grow a sealed file in mmap()
+54adb534e2163a67932ef2a81b299c0bb818e954 mm/hugetlb: keep surplus folios that are reserved
+9c840d472ec4cc1e8b40290ba0435976a993fd95 mm/hugetlb: fix reservation leak on min_size= mounts
+09964d5ffedf859a2de5a3de32e07f4899d2f9d2 mm/hugetlb: account restored reservations before freeing folios
+601b96017da387bb0c096bd795ed2ad47fbb6733 mm/hugetlb: delay anon folio rmap removal until after the TLB flush
+3ffa591dea372b24e39ceeca8348f93837f528c3 mm: workingset: compare shadow nodes node-wide without kmem accounting
+4a181b7ec9151935e34bbff82c1acf4a0218173c mm/backing-dev: pass "%s" format string to device_create() in bdi_register_va()
+98a3996a7ec7e1cf2cba018f062f4d46dab95ab2 selftests/proc: include linux/mman.h for MREMAP_DONTUNMAP
+85bb6a8fb4dd792529aa045ecd058700fe1322f5 lib/test_hmm: fix alloc tag leak when splitting device-private folios
+59bb688826ced80562ebc9ce1ae10df1be6ebbaf fs/proc/task_mmu: fix lost maps entries above 2^63
+2e14f33ce8cbfa402b917469b35dc197af2698ac mm: vmstat_kunit: add synthetic benchmark for mm stats
+3d8d213e2b4a1d227c94ac2b13a9e73f1174cbc9 selftests/memfd: close fd in sysctl helpers
+3a6e30fbc5640f296c596e69a57ddf97d7ed1395 arch_numa: fix broken NUMA emulation with dummy_numa_init()
+525b77da8b1aba333d6b18ecd81380fb143a974b mm/vmalloc: drop VM_DMA_COHERENT from remap_vmalloc_range_partial
+ce8c2a6c8a1f54561c79d21fbe1c3b1eb4eeb743 mm/vmalloc: reject NULL pages in remap_vmalloc_range_partial
+bc08f8b5ff221aa2d7b151bce6d20250f592b184 mm: hugetlb: allocate larger early CMA pages first
+7a861e4197c970d109cd962e33b2a6e998ed1361 mm/list_lru: fix potential infinite loop on xa node allocation failure
+010f13173b022f9a6b620432481f6bca46fb1919 mm/mm_init: verify zones for template-initialized pages
+b898196b1fc9493af2914ad4cd0ec87787adbc27 mm/mm_init: factor out common struct page initialization
+39af919c0f0192be46955573ce26025fab0505a3 mm/mm_init: simplify zone device page initialization
+a7eab469315dc07771ece2d634e80c08ec2bc3dc mm/mm_init: factor out compound page initialization
+464be9e137a14e85f7bf5dffb0bf0be1dfd51160 mm/hugetlb: drop boot-time HVO handling for gigantic folios
+7bb2b87e0ffb48a81b47162efe655b3b462d1a9e mm/hugetlb: initialize all struct pages for bootmem hugepages
+0ed51814ae79395b1ada8848315713049ad6186f mm/hugetlb: use common compound page initialization helper
+0417a60fa5f0420e8db5009526f22b1ce27416dc mm/mm_init: make __init_single_page() static
+e057d703317ee964e396986cc160ccab5b312783 mm/cma: centralize CMA pageblock initialization
+04cbef413819d0cf2e209aea159346145edfe750 mm/cma: localize init_cma_pageblock() to cma.c
+c3560ddb1cbf8f1179e3f400f3cac3d33200956c mm/mm_init: move pageblock migratetype init to memmap helpers
+7810588b211b163da1d73becdb249ec168147f1f mm: zswap: remove dead length check in zswap_store_page()
+1309cc38b32279154fb0a681fd59cd50cbc68d72 mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_test_commit_filter()
+b39837fb9dd3df776ffd8776e0c0b6deb7c9ae40 mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_filter_for_ops()
+dcd78d41443f00708e309e2b521382ddb733bc0b mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS interval changes
+34f4f75049c756fd0a5fa0ccd301f743c25994eb mm/damon/core: introduce sz_ops_filter_passed_last stat
+994a8fe9aa261d975cf84642e2c474071d3a4645 mm/damon/sysfs-schemes: add sz_ops_filter_passed_last file
+c2d26b2aea84f7afaeb8ab3c21dc856990e51e9e mm/damon/tests/core-kunit: test sz_ops_filter_passed_last
+0c69d97979bc0d16292b6f2a367bed522b648cf6 Docs/mm/damon/design: update for sz_ops_filter_passed_last
+f21901445ac76d0051f0774c63ba8c9c794be1b3 Docs/admin-guide/mm/damon/usage: update for sz_ops_filter_passed_last
+3b7d1fdb148ab62a790ddfef74fc0798ed11aeb0 Docs/ABI/damon: update for sz_ops_filter_passed_last
+969a0d5ae41a6bacae39e99f142b5b59ce6736e5 MAINTAINERS: change DAMON SCM tree to mm/damon.git
+acaef5a29e580284ceb1ccb51ceae1e779cc1a58 Docs/mm/damon/maintainer-profile: use damon.git for patch baselines
+e7ed0986096ad0734f3bee4a9bc8e77ac4881f95 Docs/mm/damon/maintainer-profile: drop 'SCM Trees' section
+39fff563c75bd8f2f59a3132e68ec4d07fd66e79 Docs/mm/damon/maintainer-profile: update key cycle dates for damon.git
+ffa477a89def9489a7ef5c70f116c5558faadeb6 selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache
+9d34ffac7bcc74ea09071551a088d42c5263608d selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown
+e5366811bc7ce60a9297038342592449281b0082 selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2
+835b20551a26f253d42baf0c6f3e868292c8f430 selftest/mm/memory-failure: keep page-cache files linked until cleanup
+7fbf8c2411b9f60f3115f628f82a76dd0d8aeed3 selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS
+6c6abbc838ad49e3b101c659fb982db18e8dd664 selftests/mm/memory-failure: close dirty page-cache files before unlinking them
+d3ded3aa7aafbff7050bcdddd22c4a95147a2afa selftests/mm/memory-failure: extend page-cache test files with pwrite()
+318915120039892780b553080e92db79a8dfeb1a selftests/mm/memory-failure: write the whole page-cache test file for OMFS
+299be61bab25ed4931f7ff413aae4657192222da selftests/mm/memory-failure: accept EIO from close after poisoning dirty data
+c9ef706c39b7b4c82738ca873a1d438bbdf5b811 alloc_tag: use __ prefixed ELF section names
+496b8cd8a9a140543fad05f2855960ef787ae6e6 mm: shrinker: stop counting when the seq buffer overflows
+ad895891b5ee8804560f407b9240a76312bc32a8 zsmalloc: free a zspage's pages in one batch
+da235b94fdf2c6df1f57edb1345f343f424e1d8e zram: keep the hot statistics per CPU
+64e33432fd7ba6ba2d5ecc6827e3a643f6d6c613 memcg: warn when memory cgroup IDs run out
+c4db43095afc8d9d86ebfa97d4cfcdcd18b0d109 mm/hugetlb: fix NR_HUGETLB accounting for kept surplus folios
+b54a835efee677ff6df8b4d2a938730f26b2c2fe mm/userfaultfd: reject DAX mappings
+b3b529a565e76bab35563d7159e88c2c56242548 kmsan: encapsulate per-page metadata access
+90e1db68cc6c9277ba3f0b432545423bf242d0e7 mm/page_ext: fix client data alignment
+60f58f72ab231334cc7cc0881242be7793c125d2 mm/page_ext: always use vmalloc for section page extensions
+2653ca704066687b5c9f814cba02415688c8ed88 mm/page_ext: use common allocation and initialization entry points
+f538a4826a8e8b5fa7935e866be352aa5df525eb mm/page_ext: allocate page extensions early for SPARSEMEM
+915f227e03fb59a22a1af578c436c0d7792eb4c8 mm/page_ext: inline unchecked page extension lookup
+729ac055f8c8364ce2195f9b97c005746586c1b5 kmsan: fix metadata loss during HugeTLB struct page reinitialization
+f168c6473072a247e691c69a826d091bf4d8963a mm/damon/api: introduce struct damon_report
+7e0aa354d4ea461f9e5483e783ec367ac0aa647f mm/damon/core: implement data attribute report queue
+95cb0090465c78775d236e34c0f76692a4e309f3 mm/damon/core: introduce damon_submit_report()
+c5d8c164964b6abf8bff95d1b63b7f381c1af20e mm/damon/sysfs: add admin/reports/ directory
+d35adc18bbe16668017070e9e290e529e88182ad mm/damon/sysfs: add reports/producers/ directory
+29d6e99ae986d45fa2774ddc76b8eb135eb0692d mm/damon/sysfs: add producers/nr_producers file
+7e4de3dd6a8f491c74df467f19b310fe8c99c793 mm/damon/sysfs: implement report producer directory
+529d8fdc932a00aa23b8a6ba9000a4ef0616da07 mm/damon/sysfs: implement report producer type and state files
+751bd1637cfd145fa6dfcbb4be9e9671dca2feee Docs/mm/damon/design: update for report system
+08b19a3f8a241b9b6561781666c535919fab59de Docs/admin-guide/mm/damon/usage: update for report producer sysfs
+f48815ef3c106e079d06c6e0cc5bbeb8b2f03e1c Docs/ABI/damon: update for report producer sysfs files
+8df21514b4e3e1aeafd2c046b81716384a273d7a mm/damon/core: introduce DAMON_FILTER_TYPE_REPORT_MADE
+1ab5dfee320b93da03ab67765d0a5a60572917da mm/damon/core: introduce damon_report_exist()
+feb2bb11e00f68447dc3970440c9143f81af6cd1 mm/damon/paddr: support REPORT_MADE type probe filter
+cd412d9b5463fbd0976ad243d314da619ddb6bef mm/damon/sysfs: add filter_report_type file under probe filter directory
+af62069b3b68c5ccf2b1fcc39cdad2c85fa9432f mm/damon/sysfs: support REPORT_MADE type probe filter setup
+cd75a1442824f42b897d0e14364c5c2a4fde14c3 Docs/mm/damon/design: update for report_made probe filter type
+ef736bb4b5a611672d73ca2d83c5497f9d048bcc Docs/admin-guide/mm/damon/usage: update for REPORT_MADE probe filter
+b8828329347152f1a8c1543934443e243999ec5d Docs/ABI/damon: update for REPORT_MADE probe filter
+e8babb762c2d3b5a3696fa59f960e969f313b989 mm/damon/api: introduce user_report report type
+7a73e7cf2d7360a65d5d084b04607ee676468c43 mm/damon/sysfs: add user_report support for report type input
+d971b86e9b8b61296d119a83befe91656380b967 mm/damon/sysfs: implement report producer addr_{start,end} files
+1250094e23f9e3583ce1b18a32153caf5e38f50c mm/damon/sysfs: implement submit command for report producer
+1a4f4e77efc65ab5fb2055b850303a99db080c65 selftests/damon/sysfs.sh: add basic tests for admin/reports/
+e0dd0d294ad8b04095600b95c87caf9aa75a2fe4 Docs/mm/damon/design: update for user report support
+e90f04648db8ca4a6f6513a38d57a52e1e0c1506 Docs/admin-guide/mm/damon/usage: update for user_report report support
+7312ce18aae8b13447c6ac2b121970ab419fb03e Docs/ABI/damon: update for user_report report support
+0d996edc94ba62860634fff676b4f4dd34ae1300 xen/privcmd: convert mmap hook to mmap_prepare
+181a97cd6f186ae4804e70daafb15d1e23218455 KVM: PPC: Book3S: convert spapr TCE mmap hook to mmap_prepare
+a7433f4bc9183f7f3972dce461444f487d32edd3 mshv_vtl: convert mmap hooks to mmap_prepare
+eba748d99d90138883bb264ec42b97f86e54175d x86/sgx: convert vepc mmap hook to mmap_prepare
+6eda16a10b4b9f3b716e13e55f44331655b8399c udf: convert mmap hook to mmap_prepare
+415f46df8d001a2ee583c91dbf1cd9ff11d4b0dc xen: convert xenstore interface mmap hooks to mmap_prepare
+8a3d738e314bc5239943fd930079cd5b09c90e1b soc: aspeed: convert LPC and P2A control mmap hooks to mmap_prepare
+6e84723369b8d217c71a452fa002434a64766b6c soc: qcom: rmtfs_mem: convert mmap hook to mmap_prepare
+cbe98943ce63066235961c947358559e48aac417 tee: convert shm mmap hook to mmap_prepare
+4ca9fdf67934cce4ee9f8cf2e4e28ecc8513509c misc: bcm-vk: convert mmap hook to mmap_prepare
+6589fda885a70cd2fc02e115f4f8cbb292361ffb ptp: vmclock: convert mmap hook to mmap_prepare
+97284361a1690eb16fde2d1c42c583f35838b9b7 vhost-vdpa: convert mmap hook to mmap_prepare
+c47a903e02446fff1acc152efb5302f9830a6d50 mm/vmalloc: avoid false sharing with drain_vmap_work
+9c9128ca519a0ae8c81456cea97a24d173360134 mm/vmpressure: exclude costly-order reclaim from socket pressure accounting
+a43e6845a8d700d10033443a82d418b0261e4f49 userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings
+7fec3fef6334070d9d94293dcaccddbe38009fee userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD
+ed868b8aab03553439ed811ed29a901bf909272b fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect
+036f085e11f657cd0c49608e6300a12c3cbd1ab6 fs/proc/task_mmu: write-protect device-private THPs in PAGEMAP_SCAN
+a9cbf1d5f17b072009d3730810c1631daf0b45ca mm/huge_memory: build the moved huge zero PMD from the destination VMA
+ea278239f18a2ed95e3104e3ed5345dbc51420d1 mm/mremap: resolve uffd state when the context is dropped, not during the move
+00c7be1e972e80fc46818901d82a69f43e448a5d mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan
+0ffcdaffdfc2bf951448355ba2666ef8ee40a9d8 mm/vma: error out on invalid bounds in unmapped_area_topdown()
+4c59a97a37f1e98e7ee69554c59f90d4d0ca41c2 mm/vma: lock VMAs before taking mm_all_locks_mutex
+165c283e1708ee636a182f5839fb5f20ebfb624f mm/vma: fix uncharge after failed stack relocation
+9e10867dc0867a265f6e1d56dfa7016ccc77f821 mm/mremap: apply the mmap() offset limits on expansion
+a532f7b1ba512018690a8c304f2d54bd551a23fe mm/mremap: respect guard gaps on in-place expansion
+fe8449ba446df647fead9a7d556b09aed359d12c mm/vma: make brk mappings non-executable under MDWE
+1abe247ae6ddad91f200f38714d25be98ec80568 selftests/mm: uffd-wp-mremap: skip unsupported shmem and hugetlb cases
+e975c1d66de4bf31f8e972131bfc427c3ed489a4 selftests/mm: uffd-unit-tests: filter required features per memory type
+7079f371a40159846c566c01b1f6bbffd71dc9d8 Documentation/userfaultfd: document RWP behavior when the PTE is dropped
+9f55da9ece92f5e1c4c23c87a8a2a1233c6595f1 tools/mm/page_owner_sort: fix slab allocator labelling
+4c0fe4aa47fc8eb41c13a2ec7426972b472b4509 fs/proc/task_mmu: reset walk_end before each pagemap walk
+d5780ad76820ebfce07e042b6b64e0c19877e29e selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry
+afa63687ea1dc12ec87bd6aac5638273b8ba7b2a mm/damon/sysfs: define damon_sysfs_cmd_name type and array
+1e13fd2721096117daed11d2e3131d52feae07bd mm/damon/sysfs: use damon_sysfs_cmd_names in state_store()
+7554579b6f75ba4662c93fbd7e727050a92a9e57 mm/damon/sysfs: use damon_sysfs_cmd_names in state_show()
+96b104f120a8fda5b2bca6466f87fd5285b8f931 mm/damon/sysfs: remove damon_sysfs_cmd_strs and NR_DAMON_SYSFS_CMDS
+bb2c6098bd93404ac757204f35771b51f937e72d mm/damon/Kconfig: update for features other than access monitoring
+810e744bce6975e09a5f91685f3f9d35bcc03c76 mm/damon/Kconfig: clarify kunit scope of kunit configs
+0990b30d1b832857e21ff0801ae6d1392cada04c mm/damon/vaddr: advance migration attempt in folio level for filter out
+69a1e182dfca7cdb69648660b3afd7e002b4b57a mm/damon/vaddr: use damos->last_applied for migrate action
+8b4c40b5532d46abd7439d15beb745ab59bf987c mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action
+15ebc6756b23ccda1e8cd0f39a65cc93858aa088 mm/damon/sysfs-schemes: drop redundant and racy zero target_value check
+ae5f061e51959455bfcc76f798ac4bc2d01beaeb selftests/damon/damos_apply_interval: remove unused variables
+b9b0e03edefcb7c1775c10b9b2b90fba0eb6f9f0 selftests/damon: remove unused imports of sys and time modules
+2be92ee93c3e8f91c8551d6d66b6da54a90ad10a mm/damon: update file intro comments to call DAMON just DAMON
+e4f346ee990f4600c32c80afc8776d1d45e7bcd3 mm/mlock: make a zero length request a no-op whatever the alignment
+1c5e8b61173a058b6eef2d8090dba5c7a448cc2e mm/mlock: reject ranges that cannot be represented
+26b9f4fbb1c789d3474aa0696df38a283d3d7ffc selftests/mm: test mlock() and munlock() range normalisation
+d5058aab53cd3286eaca4c1252ecde6867de087e selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode
+197c2079a599946ecbd7a833339f4cd4ff6a73b1 mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()
+a4808a47b0d2aabadb5a2bda95fdcaba5395d3e2 tools/mm: page-types: flush pending idle bitmap bits after walking
+c09061dff4682deda0b7afd168a6b3e16688491c zram: do not modify cont sysfs store buffers
+7d33a5edcac83b12c3052b89b23999f38d3fb230 mm/page_owner: document shell usage of page_owner filters
+3923b53082d528b0a3bca07e826b63724013b1a3 mm/memcontrol: expose anon and file reclaim statistics in memory.stat
+b9f0bb4a2ded4192ec42f77143be6a14bfe94d02 mm/readahead: read folio order limits under the invalidate lock
+f8faca5fea12c6e1b9379a5186a02f0e6566d4e3 kfence: use a nofault store to zero the guard page
+a73bcdfc513621323a7bc39d0d6fa937ef926347 fs/proc/task_mmu: read the PMD once in smaps_pmd_entry()
+796d2b88a58f037cb0005012f934f068e97f6c75 fs/proc/task_mmu: don't read young/dirty from a non-present PMD in smaps
+35704ffc098fd9531ee61b5d60b04e551aff110e fs/proc/task_mmu: account device-private PMDs as present in smaps
+337d286e3b131aa9d216553c293f2e13a1b29474 mm/filemap: avoid retrying faults on uffd-wp markers
+5c7324a68740ffd5e9867a02df8bde28351e09c4 mm/filemap: update the folio order range atomically
+2b639732d527efcc3929c7718f6ae7e603417852 mm/userfaultfd: account memory allocated for unmap events
+e93d2bf0116ce5645a0b47a15794460ea9d43e8e mm/userfaultfd: drop fork context reference outside event_wqh.lock
+04adc026be2f2fae89be6792982182ed9040589e zram: avoid rollback UAF in zcomp_cpu_up_prepare()
+935ab77a0654cdbb596f64532365d9d0084092e9 zram: publish streams under lock in zcomp_cpu_up_prepare()
+33fc993967f154936f5e75f806e7c33ebaea74f4 mm/huge_memory: set memcg_data before a split page leaves the folio
+e369ce845db4c05ecb88faef213ef96fdf450a29 mm/page_owner: also check PageTail before reading memcg_data
+54f81e876d9d19a7fe3f0fd03fb3815c3a34dafc mm/bpf: always flush memcg stats when explicitly requested
+78cca6b0d4a2093c529195e6aeb7540c3269f011 mm: vmscan: fix inverted free page check in allow_direct_reclaim()
+4b2f5ad2e8e44077c06b69e22b803b6c24c6ef80 coda: never point a file's f_mapping at a container's mapping
+3aef97a2b08545a12dd14475246034bc6aae84a9 mm/madvise: don't declare OOM for MADV_WILLNEED swapin
+e3f4384d89972017ea8539c84d6043c0039d567c mm/mprotect: fix unpaired notifier start at address 0
+154063dabd50bbf6ba8f6ffeaec3b7b71b52aa32 fs/proc/task_mmu: write-protect only with ptrace attach
+52bda4c2a936e38d2539d85a08c9f9b02e3b089f mm/secretmem: keep locked memory accounting until inode eviction
+91b47d247bd0299f4b8d21dfa059c73a73a75f18 mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()
+db08dffb955a03059c75eea5cac97072fa5f8685 zram: allocate comp only if it is supported
+2c6d985616aa250a2d03a69e85a3deb6d077ff9b zram: validate level before allocation in zstd_setup_params()
+b3ae670bb0f8e54e4b01b4d95effe167ed0902ae zram: defer wb_ctl allocation in writeback_store()
+f2695b113288f8c4ae08d1a2e2b6aceecbec8d9d zram: remove out label in recompress_store()
+9243544bc933d6f0964ab6eef46f25284fd63475 zram: create debugfs dir after register_blkdev() in zram_init()
+156fcbcff3e79d54dbc23933d81a70a299cc6815 zram: respect 80-cols limit in zram_meta_alloc()
+d99074593bfff48a5beca2672b2b44edce82b67b zram: rename mark_idle() to mark_slots_idle()
+f6de59739914c1c8aba2ec447b2f404cccbc250b mm/hugetlb_vmemmap: remove the vmemmap savings boot message
+d644385d25a80c1b993af0348b976ed6458ddea5 mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers
+bbeb17a924635a75b88cb70958282196f6fe764f mm/hugetlb_vmemmap: drop the redundant hstate argument
+73f6e81709f15c94530d9b8f7a4d121c2e606ffb mm/hugetlb_vmemmap: open-code free_vmemmap_page()
+88491d16c9f9be7bf0c0724234377f238209d209 mm/hugetlb_vmemmap: drop obsolete restore refcount warning
+0bd05f432c2f4e40b48900c59fd5fcf700282066 mm/vmemmap-optimization: centralize the vmemmap optimization support check
+235e621c9e1ac664dfaa7080701636f764724a7c mm/secretmem: disable memfd_secret() if secretmem_init() fails
+00ab5b7cfd2fca1c196295d9f8ec028cc9d6bf5e mm/mglru: remove the unused scan_control argument of isolate_folio()
+8b18e5f763c0d64d464e4a01a6633e89f274b696 mm/maccess: check nmi_uaccess_okay() in user nofault helpers
+8d22871b0a0e7579372ecc894ba4e7cd360ebfa5 mm/cma: fix handling of free ranges that cross 4G for multi-range areas
+dec3b714351c1d8880c97987cd482a6e7a142e1e selftests/damon/sysfs_memcg_path_leak: use common check_dependencies()
+9eb2f6de259792b48cc9514cf36dbbec7deb142f mm/damon/reclaim: use age_ms filter for min_age
+65aff351e29b051fded9836e0ee6f43cf3707245 mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
+6cbd7ed13515ce2bb2dbff33d1e7a9b355438c02 mm: kmemleak: do not hex dump objects once free tracking has stopped
+3b4062583d5f52864932616474a0f0a19c33db3f mm: kmemleak: annotate the lockless accesses to the enable flags
+e9a113a5b7f06ed1ae45a0864f660fe87d945458 mm/damon/core: expose damon_has_probe_weights()
+60d57c7974d70fd8166a1ddda1d516dbaf7f6862 mm/damon/ops-common: use probe hits weighted sum in damon_hot_score()
+a64a70624a24b8f10eaa10d50001e722673534a8 mm: use softleaf_migration_mkreadable() in change_protection()
+6653f36408f6117a567a6ac65e09c260717d95b3 userfaultfd: write-lock the VMA before clearing its uffd state
+8bde2f70ef9218ee9687869e42d3a9fd68bea4a8 userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty
+cc4b9d11213777960bde1dfd36927458b7971b64 userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty
+51e1c5269f471eb3d6d554158572ccf741a6d67b selftests/mm: free the test context when uffd_test_ctx_init() fails
+a9995bae99ae18d08b3cda4c5dd84401e699f731 selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2
+c1ff751b3a4193263aaf87efc30e03a2af1ef9a3 lib/test_hmm: hold devmem_lock in dmirror_fops_release()
+7c9301472acecb065d5c74f290d6480eb7889e39 lib/test_hmm: serialize chunk removal with migration
+3121a56a19c372cbf07152cacd95ae62d4410776 mm/hugetlb: stop hashing address_space pointers for fault mutexes
+a1b17c3f4de14d1d19267209b490e7ae5b2a0e49 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
+6dce667d9538d5ddc7f394ce672155fc1a93b92e mm/damon/core: apply damos core filter in __damos_valid_target()
+0658af03fd328aad6b12ad7d03abffe481b57c26 mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
+5edefd7a789cb99767151b1a7bbec7d5cf693bc0 mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
+c92f587cf546c91478257ec7b51c62639e9fb8f2 memcg: add NMI stat deltas before marking the css updated
+727cf9233da465741141e11546515c98b4f12458 memcg: make memcg_uncharge_kmem() NMI safe
+1f42e440d15cba54d6dd859038267ce4cdc396d8 mm: memcg: fix zero throttle delay on 32-bit kernels
+0b35237245e8d4e26356807e97f9e7d2b15d13ff mm: memcg: fix memory.high throttle lost to u64 overflow
+9eedae25a73a76015df724a2430f16ac64bd417a mm: list_lru: index per-memcg lists by memory CSS ID
+147315c22e6fa715a82a84168913dd0a2ac81024 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
+23142784ba16b4a2e84c9bc68f7fc021d53a7bad mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
+9a88f4c4b1c47b7cec0a398214f53f693a46dba1 mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
+944bc5d8adbba389d297be43015a8ce03dfa0dca mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit
+c15321e106986ae3565d1571fecb8920cc3dac3a hugetlbfs: don't update i_size and ctime when fallocate() is interrupted
+7ba89f1f051b0edfb619c00e16f235442f8eba87 mm/memory-failure: fix races when handling free HugeTLB folios
+fc8f02a4536577f5cf4f096ed00287371ac21a86 mm/memory-failure: don't leave a filtered HugeTLB page poisoned
+c710279b5d2f4943049f6b06e342218718111462 mm: list_lru: fix XArray node leak at destroy
+807eded0ed2bab03d961f085d216cd17136424ed mm: list_lru: charge per-memcg lists and XArray nodes
+6905524ae12e13890088753225a189539291bb87 selftests/mm: check mprotect return values in soft-dirty test
+68ca374b9c93cf38c7cc130b5280e74ad8377d97 hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()
+2438e2856ca5831f6fa0dbdcf897dc90f2990073 mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h
+fa29b15445dabb7ccd02275b190a8c365794901c xen/grant-table: reject compound pages in xen_page_foreign
+c659d3ff194143b5f97d29b636d711e8cb104df2 mm/vmemmap-optimization: track optimization state in shared vmemmap pages
+9c45794d41ed1cfbc6f25914719e359074663162 mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized
+1bde7ee6c40ad5dc9bff30dee30c12c79c5bc5f0 mm/vma: fix mk_vma_flags() failing to constant-fold
+cc1a68943560629a40d84c66037449d946b0ecb1 mm/vma: ensure constant-folding of VMA flag operations
+56b47f759678e3b233aaf6251dc3684f5f1aa9ef mm/damon/paddr: skip non-LRU folios as a whole in pageout
+8a859adf12afd6981d589adfeb038e7d139ec0e3 mm/damon/core: skip apply_probes() when no probes are installed
+7139b0816c8e0068d7a04817f4c3f59727a429f6 selftests/damon/damos_quota: skip the last sample when counting exceeds
+cac7393e9588814a3d346fe002aa834f1e348ebc mm/damon/tests/core-kunit: add test for damon_call()
+8e8bd68bd2097ac69e57ec4d898032c521d0b492 mm/mmap: free gathered pages before MMF_OOM_SKIP
+e3a29390d66a8e355e401c553c5690256a9c48bd mm: cachestat: count each page only once
+a605121bc22a551d052b2b72b0e898b9f8cd48eb mm: cachestat: restart the walk after each entry
+65f3487043d3a4c83445d0af7253a70c327c6631 percpu: fix contig hints that are too low
+48620d83851aced4d082dda2399e5baead84cafe percpu: search the whole reserved chunk
+332f56669f9e64d97ce47a4f04ab6153576f7036 percpu: queue the balance work on an unbound workqueue
+70cb48e45645f2af475d05ecf68b22277ba650bc mm/memcontrol: drop unused vmscan tracepoint include
+100f7d6c4820af61b5803befffa0e44f63a9f152 mm/vmscan: move vmscan tracepoints to a local header
+4daaf2ce42c48fa4d80809c17c00c835ed61d0c4 mm/vmscan: move struct scan_control to a dedicated header
+461b8316f9a75f2cb30f8808325c68a72f281b36 mm/vmscan: pass scan_control to the vmscan tracepoints
+26a064ff53266630b932ba380cf3b1715c60bd3d mm/mglru: add tracepoint for scan_folios()
+6ba4d05d95397ea53a8881b5f8bb5d6db519cf84 mm/mglru: add lruvec_gen_size() helper
+dc45081f1f641726e2668b17e23f311981c0a935 mm/mglru: add tracepoint for aging
+9d8cd61fd86dd6a41ff48e1fb75b6ea0543a54f7 alloc_tag: add trace events for tracing allocations
+d73fc5b65c445c79488a650b4f7276d1728e3684 alloc_tag: introduce IOCTLs to toggle allocation tracepoints
+9d541317ff85dff8450751094ba086102f34ddf4 alloc_tag-introduce-ioctls-to-toggle-allocation-tracepoints-fix-fix
+c4ae4f8f46e8e64fb885f4f26a5d1c99eab0e5d6 alloc_tag: force inline the allocation tracing check
+5d800e424e1ffee023ae02d50baffbc73dded836 alloc_tag: add a flags field to allocinfo_filter
+2e3da9db464d554f26e1cd2efb1f86f9ca2d293a alloc_tag: extend allocinfo_filter to support tracing queries
+c8cea619c291f9ab8ea2a762a77fea2aa4dd07f3 alloc_tag: add a test for trace state toggle and filtering
+3ad5a6165a76c6e8fadd584a32ebf5648076ba85 mm/mglru: report evictable sizes per type
+ab7cbe1399dc519506ffe49cbbbfdb2bd02fd6da mm/mglru: extract lruvec_populated_min_seq() helper
+51e60cfeada8129dd90f2d510d7571996a1e14cc mm/mglru: reclaim from the oldest populated gen
+084a601f768f03e724c882c8a11eaf2257b3c716 mm/mglru: lift the forced protection of reclaimer
+5ae940095ff3b1cccba1fc14978709fd59d017dc mm/mglru: skip zones above reclaim_idx instead of rotating them
+2fe29093702c3df7ba2406a35d9e7be68e7813a5 mm/mglru: return for unavailable anon reclaim earlier
+cbd1ac434b447e8cac526c2976cced99c98abeeb mm/mglru: balance anon and file scan budget by refault rate
+d2cf431dab1345633095a19f68c920a6b126cbf9 mm/mglru: lift youngest gen protection for higher priority
+d4401bda105003dcc0c761d172f3d81f711fe953 mm/mglru: avoid placing rejected folios below populated gen
+5a4eff72ba110c51af42da92a7ff3dce8022ff36 mm/mglru: run aging when pages are rare outside the youngest gen
+36f3846fb50ea6cc5327fdf33b60656283420bb7 mm/mglru: run aging when one type is drained
+35f1411834bec335b0896aa5f12d42ce051183d1 fix-mm-mglru-Run-aging-when-one-type-is-drained.patch
+560a224369855fe6d6ac117ec9db3010e471ceee mm/mglru: restrict eviction accounting to eligible zones
+b8f230d31fdd69551586cb160c70ff2766478b7d mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq
+ea2ea1a4b1c240dcfb21163e2f89aad4b8625f20 mm/mglru: avoid prolonged anon reclaim with swappiness=200
+b25374470c4ca6d9f35fa770aba19436ec4e6740 mm/mglru: make swappiness=1 file reclaim more aggressive
+197f2421ae9ecdf104282b5cd0965aeb05840232 mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation
+a23cdc804dcfd93eb26458b584ad4e6c3079d9a3 mm/filemap: convert fault and readahead logic to use vma_flags_t
+27e165e8330a97723add320181962b16246ecb65 mm/madvise: convert madvise_vma_behavior() to use vma_flags_t
+23524a0fe1f2dc086d35f053bf34b3ff9e8cf523 mm: convert miscellaneous VMA flag tests to use vma_flags_t
+756f84e1bbe6fd062c2051fba8a7087b0cc7e42a fs/proc/task_mmu: convert VMA flag tests to use vma_flags_t
+871d6e3a0debb225b45d51ba37c6cfc96393fb14 fs/coredump: convert vma_dump_size() to use vma_flags_t
+ddc71d348eef84b9ec0d8f7701fed38792f008c1 uprobes: convert VMA flag tests to use vma_flags_t
+cf99e2079c9398566b11392e50acd1e30aa32b9b perf: convert VMA flag tests to use vma_flags_t
+8a8de297b196d8c306e02b4fbfe926d27a8a5b10 apparmor: convert VMA flag tests to use vma_flags_t
+af64f1b17ebb6c9acdb46966ec641e08da17e79e ima: convert VMA flag tests to use vma_flags_t
+8a216001989d713d583eaa673d74d60731c50f5d ipe: convert VMA flag tests to use vma_flags_t
+33620b4ed1db52fd405409781978cc90ce608924 mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
+e1e38c2033a68bc18de1ba9ca41d87168c12fef0 mm/vmscan: scope freeze writeback skip to the reclaim target
+d9ad676eecb00eff0d9dd231632dc05010b4e4f1 mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix
+834908939d9b5c7b55c2d06a9e24ac5442f47090 mm/mglru: pass a seq range to lru_gen_add_folio()
+64d9cc451f4dcd336b41fda604b25112b82cabfa mm/mglru: deactivate anon folios into the oldest generation
+1b5f4e069c064d711095be9fa4258dbb9657f43a mm/hmm: refuse secretmem VMAs in hmm_range_fault()
+a42ba1f42b5f5bf85dc1f5abbabfc39ac2172405 mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix
+416ea3e69893d32b49f64b032f2bfe9fac5c7658 mm/mglru: count all generations as evictable
+24e9a0cc20242de53bff18cb9e4323cd13f75d9e mm/mglru: test PG_lru before taking a folio reference
+eafa936264723d9ac2541308dfcc64d9f4f9ba63 mm/mglru: report root reclaim to memory.pressure_level
+161fbae5346123b8e1f10c0b2149193517ccd0c5 mm/hugetlb: restore the reservation if vma_needs_reservation() fails
+117a11e0a24cc613ea99d5070b405c0b0a1e4573 mm/hugetlb: restore the reservation when racing with another reservation
+bbea03f888251f81dab4a8508015acb1e6dd725f mm/hugetlb: return the reservation to the subpool on error
+d3efdc0fd148cefc538ec43dc4bb630ce53660be mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()
+bf1be8352c16c5e9b6371edb6917a7fd79377100 mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking
+e95f8d01e29788d88b0b11ca413d90a840fad0df mm/hugetlb: always mark new page cache folios migratable
+68be0de691f78c735cb84c74f7dd31dde866d207 mm/memfd: mark new hugetlb folios migratable
+a2d3a5c767d7d8e79b760cf0a6bb1bf319b19a90 mm/hugetlb: free surplus folios of other nodes on free
+0d4c7195741b1201d74ab83c0b49ee68e58ff676 mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it
+71291bd71e171c2797bb2abd5b4f9ffd4fb86e07 mm/hugetlb: fix truncated copy result in UFFDIO_COPY
+eaa22a3646115863b469905ef6295fc21d71d4ff fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs
+8183d6d0c502fa90f5dacc4d9a2b9ab7910a2bbe hugetlbfs: fix integer overflow when punching holes
+0396520abd7499fd064897ad7827856c2d81f0bf hugetlbfs: don't zero poisoned pages in a hole punch
+f6e3052e7eaf8c6cf3e0bec445593e5fd94672f2 hugetlbfs: fix deadlock between hole punching and memory failure
+e6810db2e5879dd8a8a78fce0c18dcdfdaa32c5c hugetlbfs: don't overflow the pseudo VMA address in fallocate()
+c418aaaf46ed9149b3cf3619fbc83ad8a5962cfb hugetlbfs: don't overflow the end of the unmap range on 32-bit
+666b675cd11628895212789f516d7c41cb931106 hugetlbfs: recheck the vma range after the lock wait
+277c646492cbb60b79f4437d8a22f75e8ef6407c mm/hugetlb: don't zap non-present entries when unmapping a folio
+421bf9e9b976698b5c25c64cf934e74e7f1e215f mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON
+87adcf5b68188299c72053b63db26a1ccb2e0eef hugetlbfs: seal SHM_HUGETLB files against growth
+8519e6275b4573d2f8a2a6352ced2e390200cf50 hugetlbfs: zero all hugetlbfs-specific fields of new inodes
+b209bc87517dba0dc8b7cbdaa5aaa8cdcf1eafe0 mm/rmap: don't fail unmapping hugetlb folios from private VMAs
+3c8a2dcea4b4cb64a109bf32e5fec169abfd9ee9 mm/hugetlb: only check PMD table sharing for PMD-sized folios
+c83a240b5dd99097db75bd6f8fce5075d7569b26 mm/migrate: check hugetlb PMD sharing in move_pages()
+1f426afa84d35460d0cafe1f8dc395397a8a7044 mm/hugetlb: don't share page tables of a VMA during mprotect()
+71f95c5fb0bfed65c7fe0b469fa8d15b1e1991ab mm/hugetlb: don't unshare PMDs without PMD table sharing
+b2ef6c7644ba116d5a0ff9907b24ccfc7ae17ade mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails
+c1fad52d9ace869d22f943d90b61a9f164d8cece mm/hugetlb: count migration entries at fork and unmap
+9d57814d73405c742dce4360c3eb6d8a4d2c718e mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared
+59d97dacf64ec892ce67db433bc8d24ca186e2b2 mm/hugetlb_cgroup: track in-use folios per cgroup
+51e9d27d5c9b720c89b46eca3b4f33e5b1bdc0be mm/hugetlb_cgroup: charge faults to mm->owner
+1348b30878c7af20d3821a546039bd8ad54013a4 mm/hugetlb: resolve protnone faults without a uffd bit
+0ce63efd9831e18b458c1386aa589a55285c674a mm: memcg: always move nr_pages on reparenting for all zones
+e4917da10f976b1fdd88d6f2e63dfe74b9bfe406 mm/memcontrol: allow update of LRU statistic without holding LRU lock
+0611ddac376bfdbb8636c7417e0bc4d0211e04b4 mm/memcontrol: avoid potential counter leak when reparenting local stats
+de1d7e21bf43ed11cf967bae97b175d4bd7c1a87 mm/memcg: add folio-based lruvec live helper
+848d6e2c11c739af983c88d4688bc6fb69b4149b mm/mglru: rename the generation offset in lru_gen_folio_seq()
+c88912767f64320350b6a068513a6005053dc125 mm/mglru: make generation page counters atomic
+cd5d6a461ea16ccf3c12427436a01fbde82f6835 mm/mglru: skip the flags cmpxchg when nothing changes
+c2777a997d14526f73247093058e66b9ee3ac660 mm/mglru: frequency guided workingset promotion (MGLRU-FG)
+7ded8a118f2ed22237cb07474b173442c512b1ac mm/mglru: make folio lru referenced times count a generic API
+629ac1dc6e934554af1c62e0a7051237001e9533 mm/mglru: move add/del LRU size accounting out of lru_gen_update_size()
+1878d013b907914acef5a33e0d40c83c91d4a4c1 mm/mglru, gup: mark folios referenced via a fast helper
+a8f0dc756c67568cd93db38cd1560919c13cafa8 mm/mglru, smaps: convert to LRU refs based operations for MGLRU
+cdbaa89615404c33168901d5da63deedc1f7b1ba mm/damon: convert to LRU refs based operations for MGLRU
+a6a068599170ff24e2d1d267c4e4107ef9d7a43c mm/khugepaged: convert to LRU refs based operations for MGLRU
+25bfb8d555b2f062d436253c8dcea43d82b5e2c4 mm/madvise: adapt for LRU refs based operations for MGLRU
+899cb3d89c92c8410340fa7ff695ef29153ed403 mm: factor out folio_mark_accessed_vma()
+826833fd94782ff633769c7499adeeebacea109f mm/huge_memory: mark folio as accessed more accurately on split
+1b11ee48210d5a1bbd5174e7ba8a6788aa478bc9 mm/mglru: make PG_workingset helpers work based on folio LRU refs
+6a1b930f2a9c529e87a04dc636a1866b5843be4b mm/mglru: folio LRU refs based active/inactive number accounting
+d3cc00ac60805c6b0bbed77debafd6a69ead6900 mm/mglru: make folio_inc_lru_refs lruvec lockless
+be0f53aca7d122624f7d8820c0e1881476ddc473 include/linux/rculist_nulls: add hlist_nulls_add_behind_last_rcu()
+4b8d9b51b1df8bc36d82b3f2783fba86de779cc8 mm/vmscan: move code to lru_gen_{add,del}_memcg()
+3be20144b3137ea6f8d299fe3bed1149203d6b9f mm/mglru: cache the last memcg node, make tail insertion constant time
+90cf68f04c313f9b2f7379b5f51be1e74b62b0b2 mm/mglru: avoid redundant rotations of young memcgs
+b65081ddc64fb4ba739befa9ee7d5849d5e4adb0 mm/mglru: reschedule between memcg reclaim attempts
+3980e3139a87cc719b6d190a5f17672140772ad4 mm/hugetlb: serialize subpool release with folio reserve restoration
+ac743e17cae09b13fa8be6c778901193336d5ba8 mm/mglru: fix the outdated can_swap field of the aging command
+9fa49298138a7cd992b1db3f466402c1d2bdc82a fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch
+1004c1888541a7ed18e40646174b9b08def6dba0 mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()
+6e42d076f04a5eaf4941e47095fc037836a02154 mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure
+fd546d01da31dc4ef94ecb65fd26b64dfe47fe35 lib/test_vmalloc: check vrealloc page counts and data ranges
+9b3931d09632db9e923c9ee148567262271ceb98 mm/execmem: make sure freed memory is removed from busy_areas
+202b67d88d55e51ecac649693af8ce2f5c5ba3ef selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions
+748638106985bf6cc0b8afaecd418a98e77e7ddc mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap
+1214f9ef2219ac9943f6b6603a2beb3abf18cc17 mm/hugetlb: use vma_test() for reservation flag checks
+23b02ef8376303a4d33115e59b96e4d204a46301 mm/sparse-vmemmap: use page-table constructors for runtime tables
+e86487f17828ed8c2a22cd3c59cd417c66f03a4d mm/sparse-vmemmap: align page-table helpers with core MM
+a7c060034d094767ce14dc92964d6e49cc53de53 mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate
+4288e56fa76b5d7d51ab2cd38e52e0d58bca5fb3 mm/sparse-vmemmap: support PMD mappings spanning sections
+7ea2aec6c3bf204cfe46ab53ad7cafbf68f34ca0 powerpc/mm: remove radix-specific vmemmap PMD overrides
+3e9d35059bf01b05c2cc722c239d8a16ddddd1a6 powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix
+408809045d7918ee170eba3db3eeca8c24d55327 powerpc/mm: fix uninitialized ZONE_DEVICE struct pages with PMDs
+e4954c251309c2610ded2f1c4f35c21c6863388a powerpc/mm: reuse generic HVO vmemmap population
+adde64498788d76116b75a020aa7c0f8a58327f6 percpu: skip sidelined slot in pcpu_balance_populated()
+b23638313a482ea0e5a952d85e49126fd806ced9 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
+b7f4fb4a0331d995648ac0304e1511800c7090db selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
+d6e5c11153ed97a97b0050f6111029d138715892 selftests/mm: restore hidden hugetlb reservation scenarios
+48e40cc09e9676fd3d9515ad7aeb47946fd92ead selftests/mm: fix and enable the multiple cgroups hugetlb tests
+08e73c9cdea61f70c3bd7052952b24d261b83b06 mm/mglru: prefetch the previous folio in scan_folios()
+b2fbb842544fbbc47948ddf9d19e8b9d703ca493 mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
+ddd02a13e8af8a207e37681db612a2a9f30fae8b mm: zswap: add folio_memcg_zswap_writeback_enabled()
+5de611897f30f5c33d3bc62b67a5c51c225917b4 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
+4b212e21fb8a30f4af15f616c7ff7a39c2517831 === mark start of DAMON hack tree ===
+9657f57655825d280503cbb9a0442146cad2b19c add -damon suffix to the version name
+42da96591b5023132bd70ce6101ba30c3315a9a4 === hotfix ===
+a5d666644de6589033e8d8fe44f967a89e7ec432 === hotfix rfc ===
+2a3fb86e2bd82e1e2fd35ccb5feb8b7496ad9dd3 ==== infinite folio walk fix ====
+4de1e845c7ebed47bb3f7947ac8704c2ece4e5b2 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
+d44133f73d46a8d93d3d40b3697f06adc6c0af5c mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
+e6e2f36f8cf035e811abf711f95a0fcbb1631547 === non-hotfix ===
+cd8e3da400d94bc86427aefecc76f53168ac08c3 ==== for 7.6-rc1 ====
+da4920558a14f624df471503a54f33d472277654 mm/damon/core: preserve deadlines when tuned intervals are unchanged
+ce054d003efb11b1a7a99ad9302df14b38b4cd2f selftests/damon/sysfs.sh: fix typos in test messages
+136d50648ef6612e1bafc35a43aecc960d678c0f selftests/damon/access_memory: disable THP for deterministic access pattern
+c23a26dc40fbb001c87598670b5bdf28ae07db60 mm/damon/{core,stat}: fix typo and whitespace
+6ce5d1c0082117c3c2964b933d0d68554c40b549 === non-hotfix: rfc ===
+09baec73136d1933c1cc3780e60f4b3705f33d81 ==== damon_reclaim default param vals update ====
+59b7863e72aa08a651b7ab5dee5db2bf9a08fb91 mm/damon/reclaim: enable monitoring intervals auto-tune by default
+0bbff0ffbbd16a792cf08b624d43a3b3a067b4ea mm/damon/reclaim: set memory PSI 0.05% as default quota goal
+00da9f54104340657fa43dcf5927170b8245b652 mm/damon/reclaim: disable watermarks by default
+5c4ed6801eabc97fcb61a9a36b806393025808ab Docs/admin-guide/mm/damon/reclaim: update for changed default parameters
+2670746e26a87fb90f6e3d034fa190972e8d89cb === hacks in progress ===
+410dc13c7b8272967f0198de8178be6f7f47df7a ==== CONFIG_DAMON_AUTOTUNE_PARAMS ====
+420f2c37884962752916b97020ee2cc0fce348b1 mm/damon/Kconfig: add CONFIG_DAMON_AUTOTUNE_PARAMS
+9fd82cfe386f437d11946d245a6315c3e3230911 ==== fault/report-based monitoring for per-cpu and write ====
+a2b583a571857d58c87901d65e4596616c3217e5 mm/damon/core: implement damon_report_access()
+9a53ba6f6117b169b4ac35122077f2dc6dc19abb mm/damon: (fixup) fix typos
+79eabe5a9e85ba38d0b09a7e7e6b210bd542d61b mm/damon: define struct damon_sample_control
+260d12bf18d26ed8c7296b4b387ba93027e18702 mm/damon/core: commit damon_sample_control
+f52c5af13989fab436c6b2043d723dec9ea7c434 mm/damon/core: implement damon_report_page_fault()
+929f1bedd6e38717d83e039fe04ddab345936ca7 mm/{mprotect,memory}: (no upstream-aimed hack) implement MM_CP_DAMON
+147cc99594d847450d6600ef82bad5ccbd6c0cd0 mm/damon/paddr: support page fault access check primitive
+4262bd41525bebff5fd263e7880aff8ca0e6f912 mm/damon/core: apply access reports to high level snapshot
+733921449a67610e4af1084e1206e24bfa1f83dc mm/damon/sysfs: implement monitoring_attrs/sample/ dir
+7c07e3c4818ea27c232433019f9531357724c52e mm/damon/sysfs: implement sample/primitives/ dir
+63b558a8822dee8f31e61f677ec34c050dad4e87 mm/damon/sysfs: connect primitives directory with core
+01967358239141f5457407b22b49cc86fdc54191 Docs/mm/damon/design: document page fault sampling primitive
+31fe5cf030e5e38f7338d5ea3dc393d2322df4c9 Docs/admin-guide/mm/damon/usage: document sample primitives dir
+4e5137edf2ebb7b332fe7d07e2224a9e49685a14 mm/damon: extend damon_access_report for origin CPU reporting
+3782f2b3c321e5f71c42f14db0249575115fc7ed mm/damon/core: report access origin cpu of page faults
+a4c80a7e748befd9dc9dccd0e3e91cbbcb4cbe83 mm/damon: implement sample filter data structure for cpus-only monitoring
+3e682ee5533fddd6bcaa987d5629c02f766652cf mm/damon/core: implement damon_sample_filter manipulations
+36d97d0c65fba6a145912accbbff2489841423c3 mm/damon/core: commit damon_sample_filters
+dbdb9355ec5cb544fa6fc75067c0223a5d40ae8b mm/damon/core: apply sample filter to access reports
+713d6e4eefd74b0c070cc8c6381bbd8c79490f4e mm/damon/sysfs: implement sample/filters/ directory
+b2aa12d083cac5394a60872bebd6650a54ce6bcf mm/damon/sysfs: implement sample filter directory
+27f0699b7d65c99be62390a8b9fe4ccf7898d3ff mm/damon/sysfs: implement type, matching, allow files under sample filter dir
+968873b0c40b667ed9995576254ac932c3306700 mm/damon/sysfs: implement cpumask file under sample filter dir
+c04b9f89135e2ae64dae7e50d993336802372008 mm/damon/sysfs: connect sample filters with core layer
+63205afb37e78b3b920f7fe1f40a5b82f8c05590 Docs/mm/damon/design: document sample filters
+fd1b3f45d580c6e4470af838e23512ca8b91e4a3 Docs/admin-guide/mm/damon/usage: document sample filters dir
+1a3e4ec76eb53c8de7456f3e8aad8a10382f44a6 mm/damon: extend damon_access_report for access-origin thread info
+a09b0fd86a432f1baca73c65738c7e089142e669 mm/damon/core: report access-generated thread id of the fault event
+1bef00efe29a5292f388ee915488fd69dadac7b9 mm/damon: extend damon_sample_filter for threads
+317cb90b70d3a44547272616b61972d58af1cffb mm/damon/core: support threads type sample filter
+598f2625e22f8855036c2e75c94ebe147a7fca56 mm/damon/sysfs: support thread based access sample filtering
+851c87f50bb6576f1692bcc4ea595862267e880b Docs/mm/damon/design: document threads type sample filter
+125710a41ce4c1b9f23d25921902f7b3f6fc05c0 Docs/admin-guide/mm/damon/usage: document tids_arr file
+2a9da34f706ce17cbf1bd3d3ad8b565196d0a34f mm/damon: support reporting write access
+9572eb5ca19ba74c6fc0b2eb863f316030e27295 mm/damon/core: report whether the page fault was for writing
+90327e81db46717b9ea3a033974dd94ab51ee652 mm/damon/core: support write access sample filter
+62f02a9aa132a7ff19829ee3863364d20cbf5f4f mm/damon/sysfs: support write-type access sample filter
+aa82840fbcd716c1265554a8a8e5070a43b31e04 Docs/mm/damon/design: document write access sample filter type
+3c4e6d047669a76c5ca468203450682a59f22e12 mm/damon/core: elaborate access reports dropping behavior
+a7e70729c10125e501914113f52f2efae252c6cb ===== fault-based vaddr monitoring =====
+cea5f6ca4e8926082978bf256b348d92c7bcb672 mm/damon: rename damon_access_report->addr to ->paddr
+e031d71ba6ff78b70ba5292b91bafdcf9bbbe1a2 mm/damon: extend damon_access_report for virtual address
+a3e45bfbeea70895865edddeb91ab6bbd4073274 mm/damon/core: set damon_access_report->vaddr from page fault report
+6cbc85385b5d5ee4ef77251b66c5667a00fc8771 mm/damon/core: support vaddr reports
+8f4b8c625317b85940204699cee9dd239d801627 mm/damon/sysfs: move sample directory code to sysfs-sample.c
+fd437808f2925a71a51bf11b4a8345405dcf82ce ==== docs for DAMON and mm ====
+ae71d3d80089c1a9c057d48f289bd1e9b6fccc40 Docs/mm/damon/design: add table of contents for overall and DAMOS
+4dbb6a67646aa6bff5f1341949c50ccfd0959e22 Docs/process/2.Process: Update mm tree URL
+544f768cc3e4bdb02a55afaa374666f137c845c5 Docs/mm/damon/design: add API link to damon_ctx
+55c087a3c6ff3a6f3866e8ab1442ab7721edc304 ==== ACMA ====
+5ffd53257e5c9978b8a8f9987e762ad4ef4b6695 mm/damon: implement DAMOS actions for access-aware contiguous memory allocation
+2a2cc1f0baa0fa16f508ce9b0e74980bb7922b30 mm/damon: add the initial part of access/contiguity-aware memory auto-scaling module
+c8a246d7c53b68e20466feb9b9a882f42428eea8 mm/page_reporting: implement a function for reporting specific pfn range
+87ff3f8bbdb60497da312baa6fcf30aab45ae542 mm/damon/acma: implement scale down feature
+4acb99792e579e5814097e1a4c3cd656a77b2422 mm/damon/acma: implement scale up feature
+aee43da0876c8d9f832da9dc40d999ee838fcfbb drivers/virtio/virtio_balloon: integrate ACMA and ballooning
+dd1b14f9b1c565cd43b4d3768b82fe82a97905ef mm/damon/acma: assume damon_stop() to always succeed
+a7400a3a2d4a8318d14558a742eab7ada9232f5b ==== uncategorized ====
+452fd3fce128bc5ff8cf9d0a6da1d149a7ff6498 mm/damon/core: add an hacking idea concept interface prototype
+2d661a2c5c35b923aee08f1558cb04bca681bba7 mm/damon/core: restrict total_charged_{sz,ns} to avoid overflows
+c2f1c5af073981eaa50d1d49c9f78f62ec3dc580 mm/damon: unconditionally trace damon_region_aggregated
+2afd5a667de0e203e033394fd0bf3767af7ec8ef mm/internal: update vma_address_end() comment for removed vma_address()
+5c12cf3f7971b2caf8859057417691b5a07282f9 mm/damon: introduce DAMON_PREP_SET_FLUSH_PGIDLE
+a6670ceb1c3bc2e2165386c81858a1d95b31cb9a mm/damon/core: handle invalid target in damos_fix_stale_charge_pointers()
+6bf138038b218c89463fd17aaeefc374fed739a8 mm/damon/core: introduce damon_estimated_memory_bandwidth()
+8ff8fbf757e130bcd07b8b28a2c1b587400fcfc9 mm/damon/stat: use damon_estimated_bw()
+710904e64f121ea81eef4be79b046a2c44fdaa9c mm/damon/core: introduce damon_idletime_pcts()
+3309cc8c27afabf713b489733d1c1deaf668d203 mm/damon/stat: use damon_idletime_pcts()
+b6308667534d607bb0184b921f18b046467c86c7 Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles
+191818e2dbd33130425a7d89207bab74101a5f6d Docs/admin-guide/mm/damon/usage: rewrite context directory
+357f8b9722a15ab0da6bcadecdaaeba3dd39753b Revert "Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles"
+677ee0e59755bf59f10d7ed7779d819d3bcae5f0 Docs/admin-guide/mm/damon/usage: update for estimated_bw
+b55bbed008974d3887e30072cbc47c0844b1e1c4 Docs/admin-guide/mm/damon/usage: update for idle_ms_percentiles
+97660a14be5f1d440a907601c11eccf84ba06fc6 mm/damon/api: introduce DAMON_REPORT_TYPE_NONE
+bb809b5f04335de168c985ba26bb5b400f26cf74 mm/damon/core: mark initial reports in report queue as invalid
+8261948a4526113e9493e9b89afeea70bbf2a2ce mm/damon/core: make damon_report_exist() read all valid reports
+4f92a872d4dc5876be94482ae9752b4e7d2aae05 mm/damon/core: do not update damon_report_queue->nr_reports
+d569f4578f7a665b84d351b771077e2860dfe691 mm/damon/core: remove damon_report_queue->nr_reports
+a60e325da970a899bccfd36b23eb1f23520c0323 mm/damon/api: introduce damon_report->seq
+ac31aae397154fe3d1b350e796742483b3ee487b mm/damon/core: initialize damon_report->seq
+d3ec5708fb755806da19cf8933e713ba7246e82c mm/damon/core: use dst_report in damon_submit_report()
+fe5c41b62aa31db84eb02065276b345dc135df10 mm/damon/core: increase damon_report->seq in submit_report()
+a4fd6def10c861be3d71acdf3b0f4edb8f5964ca mm/damon/core: use damon_report->seq from damon_report_exist()
+06f9c83c3792b11ec55f2ced8bc11a14ac8e045a mm/damon/core: make report_queue->tail atomic_t
+d917aea062ecffe453315b31c4831f91f59185fc mm/damon/core: make damon_report_exist() lock-free
+e83e68eb03c75315c04132576bc2187e3e23b92c Docs/admin-guide/mm/damon/usage: link producers/ hierarchy and section
+5786c23012a20ad76715963491a6c3ca2f2537db mm/damon/sysfs: setup default producer report type as user_report
+f6b919507bdf719adf01061298327d58ab5d84b1 mm/damon/core: compare probe_hits in damos_apply_target() region merge
+4ca5bd8c5a3bbb47b6646b7403d5c679b6d2b656 mm/damon/tests/paddr-kunit: use human readable numbers
+176af153f2c55eb71910e82cce2291c22311c081 mm/damon/core: export damon_phys_addr()
+0bcdc5782dca03e77b31a118891ae0e338d3ba94 mm/damon/tests/core-kunit: add damon_phys_addr() test
+9231c959f1a1a307804f70ee01088accef7bbf3f mm/damon/test/paddr-kunit: remove damon_pa_phys_addr() test
+c83a0a17175fe9f7ec00ceae3644a8a403a68de9 mm/damon/paddr: use damon_phys_addr()
+ebc9bfdcb8ec96cb253ef9517bd36a9f3fcc6744 mm/damon/paddr: remove damon_pa_phys_addr()
+befeac2f39c097779594ebc2111c12eb7c5e0224 selftests/damon/damos_apply_interval: ensure DAMON is terminated
+e1e3ee3b38398411f92dc928467e4afc79c55578 selftests/damon/damos_tried_regions: ensure DAMON is stopped
+baa394d904d8528554a856697a425fd8e80d2be4 selftests/damon/damos_quota: ensure DAMON is terminated
+7a5eac97b62174be7e71aebe1112249fa57cd6b3 selftests/damon/damos_quota_goal: ensure DAMON stops before test exit
+bc0a9d8723c1804ed6812d2a531097ea5140c8dc selftest/damon/damos_apply_interval: ensure DAMON stops before test exit
+dcd4ca46d6cf09582cdc087c97dec1bacc099c56 selftests/damon/damon_nr_regions: ensure DAMON stops before test exit
 
---===============1795891957849537826==--
+--===============4933107525385056468==--
