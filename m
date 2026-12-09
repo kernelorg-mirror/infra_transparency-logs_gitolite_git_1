@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Wed, 09 Dec 2026 13:06:33 -0000
-Message-Id: <179682159327.2898008.13914262990862724553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Wed, 09 Dec 2026 13:11:28 -0000
+Message-Id: <179682188838.2902279.2770309245135529313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
-user: tzungbi
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/heads/for-next
-    old: ec9854f07b157ff1108748c526fb7861538e50af
-    new: 7a840a869d5e59d1796a1ba0c79b45e4049bd1e0
+  - ref: refs/heads/ntfs-next
+    old: 39921e9f7a0a489d27ffa7274757fa957e5c631c
+    new: 7768611a0701519dabb0465ef285cd0b5c5dc20b
     log: |
-         7a840a869d5e59d1796a1ba0c79b45e4049bd1e0 platform/chrome: cros_ec_lpc: Correct readmem bounds
+         7768611a0701519dabb0465ef285cd0b5c5dc20b ntfs: reject update sequence arrays that extend past the record
          
