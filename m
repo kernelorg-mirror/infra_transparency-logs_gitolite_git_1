@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Wed, 09 Dec 2026 16:24:19 -0000
-Message-Id: <179683345901.3080863.3617141355556149429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Wed, 09 Dec 2026 16:25:10 -0000
+Message-Id: <179683351056.3083328.371985344205386344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pci/pci
-user: mani
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/controller/dwc-spacemit
-    old: 86a61c2b14269e1fc159bcccd5e21ab649671428
-    new: d44ddd3ff8ce68ad9bdfdff05660c065e6f18cdf
+  - ref: refs/heads/main
+    old: a271878708b964934ecbc014e683f01237fd5f63
+    new: eab06815cb7f4258852e0d7b3934da8e5c43637a
     log: |
-         d44ddd3ff8ce68ad9bdfdff05660c065e6f18cdf PCI: spacemit-k1: Request the link speed change once the link is up
+         9cf4ef75dccd7be725d3d6e431c0beb2842782d0 Linux-firmware: Add Dell ISH firmware 581.7787.0 for Intel Panther Lake systems.
+         eab06815cb7f4258852e0d7b3934da8e5c43637a Merge branch 'Dell_ISH_FW_581.7787.0' into 'main'
          
