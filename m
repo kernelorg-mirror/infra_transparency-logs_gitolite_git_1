@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0030800848562216278=="
+Content-Type: multipart/mixed; boundary="===============1137923777846185276=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 09 Dec 2026 22:52:05 -0000
-Message-Id: <179685672566.3505173.11411621541706600767@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 22:52:08 -0000
+Message-Id: <179685672877.3505378.4537588005439897007@gitolite.kernel.org>
 
---===============0030800848562216278==
+--===============1137923777846185276==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,29 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
-    old: 8ae113fca1843ca8adc5a2339787142a69634938
-    new: 7d03b712c943e3dcdfa3dea43e04129c67c59459
-    log: revlist-8ae113fca184-7d03b712c943.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO
+    old: b9691cd8f542344a9bf29ceae03aea6b3991669e
+    new: fee20012fa9cc9e484febc26b3a7ad88f9e998de
+    log: revlist-b9691cd8f542-fee20012fa9c.txt
 
---===============0030800848562216278==
+--===============1137923777846185276==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8ae113fca184-7d03b712c943.txt
+Content-Disposition: attachment; filename=revlist-b9691cd8f542-fee20012fa9c.txt
 
+7db282c57889f9663326a1e6db5e3473d9f142eb pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
+f53ec31dee556efdb83fe81257aaeac729df7bf8 pNFS: Fix use-after-free of layout header in pnfs_update_layout()
+040a9a9ae240d6f8ca734b09b9127f92422bd8b0 NFSv4: Fix nr_active_delegations underflow on a duplicate delegation
+291dc6f0811099c01370914143b7b1171da54b66 NFS/localio: complete a write outside of file_start_write()
+0b7c919c270d58d9de8b28945ae626fe928dfbb0 SUNRPC: Fix integer overflow in gss_unwrap_resp_integ() bounds check
+1fadfb7cb93a9a1047cd2cf0b5108715def6cd0c SUNRPC: Discard cached GSS sequence numbers on credential renewal
+15eecef771cf85f060fad4d5172f5a983b6e6775 SUNRPC: Check a GSS reply body against the verifier's sequence number
+f44cbb824468fef63221e78d1677e0530aa33d2d SUNRPC: Limit the size of a GSS reply checksum
+0605da506dc2c0f644b98423d3d603cf4e9001cc NFS: accept the 'nosoftreval' mount option
+a300f55c7851d3bdbb972319497dad882cdd743d pNFS/flexfiles: end a write when a signal interrupts the DS connect
+a2a827359ef7df6a261175d85b54ef24aab257de NFS: don't release the open context from nfs_redirty_request()
+c6680ef780105829540e0bc023e195c06162a886 SUNRPC: Splice a request's pages into the TCP socket
 5b442e7073b44edef1fdf761906b476c5638bdbd nfsd: don't block on a file lease while holding the parent lock
 555f3897287eddbbbbcace8371262f88c5e5f11d SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
 56f8d4e8f6a1cd2cc6b02e4b236898afb4bef88b SUNRPC: fire svc_defer_queue tracepoint before publishing the request
@@ -244,5 +256,13 @@ dd88628e2aef0d789a53aba0aca4f0ba3f738733 mm: add folio_mark_dropbehind()
 fbf243053debc6e26eff06f5c292387981b482fa iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
 368e13600a55fff931cfdee6523244c0f6feeedd mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
 7d03b712c943e3dcdfa3dea43e04129c67c59459 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+bea0a519f4294439f9686833b1b2d92151a60f9b Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
+0ea441098d22765101661fe3d49f49ffe4c4a624 NFS: invalidate LOCALIO direct-write post-op attributes at completion
+e145444d65680d0f1fc6e8d3c527edc8feac994d nfs_common: share the direct I/O write split
+61c31a5e4ae18bc4bb34880b9de58340137a430d nfs_common: share the rule for persisting a split direct write once
+a45b488858bb54d15824c4421a335a8475cb991d NFS/localio: split direct writes using NFSD provided nfs_common code
+7b0c45df50156bb77181eba4ae9aa1cd56297a7e NFS/localio: persist a synchronous direct write once, after all its segments
+35ee56b96d00f22b11fb411bd2b734bddff8a0f4 nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+fee20012fa9cc9e484febc26b3a7ad88f9e998de NFS/localio: complete a direct write that shares a page before it returns
 
---===============0030800848562216278==--
+--===============1137923777846185276==--
