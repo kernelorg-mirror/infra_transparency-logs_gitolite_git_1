@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 09 Dec 2026 10:41:38 -0000
-Message-Id: <179681289887.2759983.13210720057573897572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 09 Dec 2026 10:46:49 -0000
+Message-Id: <179681320913.2764151.5346869926140491045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: klassert
 changes:
-  - ref: refs/heads/main
-    old: 381310733d3affdc648e45a520a535b4b82d119b
-    new: f2834d945916e7606c704f3304ccce555fddcc5c
+  - ref: refs/heads/testing
+    old: 818dce1fc13f225e576aa5b7f78538a3575f7ceb
+    new: 7de3ec41ffae0e8595f0a5ce9e8b9f6540c6877f
     log: |
-         f2834d945916e7606c704f3304ccce555fddcc5c net/rds: wake the shutdown waiter after returning the FRWR slot
+         e96e1bff8157bff7074609b9aa3d07f519e48a17 xfrm: iptfs: report the too big error to the frame's own socket
+         5bdfc67085c98783f7a30250ee2cef1b9317f20b xfrm: account each XFRMA_MIGRATE attribute in xfrm_migrate_msgsize()
+         c0112771ecf00ba54ba5c962b6f5b4c8bf93dfed xfrm: iptfs: free the first skb on checksum error
+         7de3ec41ffae0e8595f0a5ce9e8b9f6540c6877f xfrm: delete the offloaded state on the xfrm_state_construct() error path
          
