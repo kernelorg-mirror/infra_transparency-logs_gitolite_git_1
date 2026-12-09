@@ -1,20 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chleroy/linux
-Date: Wed, 09 Dec 2026 07:04:08 -0000
-Message-Id: <179679984807.2577573.4570061435581732065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djakov/icc
+Date: Wed, 09 Dec 2026 07:06:42 -0000
+Message-Id: <179680000269.2580994.428773180810361956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/chleroy/linux
-user: chleroy
+repo: pub/scm/linux/kernel/git/djakov/icc
+user: djakov
 changes:
-  - ref: refs/heads/soc_fsl
-    old: d6f886605b8fb9621fb246cb41fbd619dc34e0ed
-    new: dad67106b0653d804241bf0f90a1a23c7cdf18ed
+  - ref: refs/heads/icc-next
+    old: 0ff9e6a3d68885a7ef4b02b1c2c9d7d5f718a0aa
+    new: 4a1eb268ff80d23373f122e416a3cac318933ed6
     log: |
-         2d7c619ca6c7a7ae779350ada95debf80bf83364 soc: fsl: qbman: fix race between finding and filling an RCR entry
-         dad67106b0653d804241bf0f90a1a23c7cdf18ed soc: fsl: qbman: flush qm_set_memory() on Arm64 as well
+         29087cfa60d2ecb03d52d82f007ab4e675797007 interconnect: qcom: Propagate BCM vote commit errors
+         d849d6e3140bb626cebf5d5863705da781f6b243 interconnect: qcom: select REGMAP_MMIO for RPM and RPMh
+         f546487179ba9c4c8b08fec0a1d6aa8fc3642682 interconnect: imx: Hold a device reference for main NoC QoS
+         4a1eb268ff80d23373f122e416a3cac318933ed6 Merge branch 'icc-misc' into icc-next
          
