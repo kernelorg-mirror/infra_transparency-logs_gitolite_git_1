@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============6452224065023320434=="
+Content-Type: multipart/mixed; boundary="===============5030293157075208536=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/a.hindborg/configfs
-Date: Wed, 09 Dec 2026 12:47:04 -0000
-Message-Id: <179682042488.2880573.12223808180055475358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/a.hindborg/linux
+Date: Wed, 09 Dec 2026 12:49:37 -0000
+Message-Id: <179682057741.2881701.18197221550098213464@gitolite.kernel.org>
 
---===============6452224065023320434==
+--===============5030293157075208536==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/a.hindborg/configfs
+repo: pub/scm/linux/kernel/git/a.hindborg/linux
 user: a.hindborg
 changes:
   - ref: refs/heads/configfs-next
@@ -20,7 +20,7 @@ changes:
     new: d66375eec700313ea6f31e65d2902476e1caba92
     log: revlist-e84c9b64df61-d66375eec700.txt
 
---===============6452224065023320434==
+--===============5030293157075208536==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ e0d8e8de8bcb1ef7b749033b5af5518ba8df7bec Merge tag 'devm_kmalloc_obj-v7.4-rc2' o
 27d799e9ff9adcb86c505c819202190f856abeb7 rust: configfs: set the module owner of attributes
 d66375eec700313ea6f31e65d2902476e1caba92 MAINTAINERS: configfs-rust: move configfs-rust tree
 
---===============6452224065023320434==--
+--===============5030293157075208536==--
