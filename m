@@ -1,13 +1,9 @@
-Content-Type: multipart/mixed; boundary="===============0278580732856817016=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 09 Dec 2026 19:00:58 -0000
-Message-Id: <179684285868.3226182.5857425203151680456@gitolite.kernel.org>
-
---===============0278580732856817016==
-Content-Type: text/plain; charset="us-ascii"
+Date: Wed, 09 Dec 2026 19:01:03 -0000
+Message-Id: <179684286334.3226452.2388079646791408804@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
@@ -15,32 +11,29 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/robh/linux
 user: robh
 changes:
-  - ref: refs/heads/master
-    old: 36727e33dc6a7655d52370afb22696a0b418d70c
-    new: b83b037f934ea2bca81cc159e11e6814bb435ac7
-    log: revlist-36727e33dc6a-b83b037f934e.txt
-
---===============0278580732856817016==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-36727e33dc6a-b83b037f934e.txt
-
-c1639ff1e7ab79ead8bfad51b1aeb94f7b1e3092 erofs: reject turning inode_share on during remount
-6cde45b09460bc26f4fcf25884053c39de4fb8d0 erofs: use page_private() in z_erofs_is_shortlived_page()
-bb6713757f26cb11a12723b7a8ae0ec6e7200eeb erofs: print error code in erofs_err() of erofs_readdir
-0877c04c701d93b01bcb006b5e81e11e55246e0b x86/kprobes: Fix boundary check in insn_jump_into_range()
-6a23c95c701cb51f2a0d31636ba0751aa05e4b70 erofs: keep the current mount options on remount
-be4c8222d931dc63b69d242b843b44b46fa0b193 uprobes: avoid postponing return-probe SRCU lease expiration
-c9f1f6a547f699016bbe3425ea34828b042139c7 erofs: validate fsoffset alignment and fix metadata reads
-cdbff996b9c6c0da838ae123222f7454a4888001 Merge tag 'probes-fixes-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
-b744b50f24320726694597ade66858f38efbef43 nospec: add ternary_nospec() and ternary_nospec_eq()
-87ea563af75aff83b97417b9478ec828366076d5 x86/nospec: implement ternary_nospec() and ternary_nospec_eq() with cmov
-41503c80bfc1c73951cebb06f506e3f2019c3927 arm64/nospec: implement __ternary_nospec() and __ternary_nospec_eq()
-a81a4d7804b4379744ece09c62ace8efb44840bc net: use the new ternary_nospec_eq() helper in sock_from_file()
-aa4de5963c8e3f956affefdc161aefe19f943659 fs: don't speculate past fd type checks
-13de73abd1005327054d7f574099a7af6e52f7e6 fsnotify: don't speculate past inotify/fanotify fd type checks
-a881f0a88e12fc971c84ea699875540ecc3681e0 Merge tag 'erofs-for-7.4-rc7-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs
-b83b037f934ea2bca81cc159e11e6814bb435ac7 Merge branch 'ternary-nospec'
-
---===============0278580732856817016==--
+  - ref: refs/heads/dt/next
+    old: 630003ff92cf170953cbdfa40408eb9b5f24363c
+    new: f4755e9a66b364ff033b0aa504efae8886c323e4
+    log: |
+         efed742309621f8594c788e53307df959f2307e5 of: base: Fix stack overflow in of_parse_phandle_with_args_map()
+         6e6365bcca6da426e0c26fc8fca0be36ce5a798d of: property: fw_devlink: Follow GPIO nexus maps
+         c9623c5da75fe632f51413920c4b8e7e4837469a of: property: fw_devlink: Report unsupported supplier linking
+         16e2df13cd3047a7bd2468cdcb1696f3db8eba61 of: unittest: Test fw_devlink with GPIO nexus maps
+         038c4d6896db8bf24fd6da0bc7606353b702de53 of: property: fw_devlink: Follow PWM nexus maps
+         7847da67f7ca771302e2a356be77f1e003ee52d0 of: unittest: Test fw_devlink with PWM nexus maps
+         31548233ca63e8d2b6526d1cc86d51411a8eda7c of: property: fw_devlink: Follow clock nexus maps
+         f4755e9a66b364ff033b0aa504efae8886c323e4 of: unittest: Test fw_devlink with clock nexus maps
+         
+  - ref: refs/heads/for-next
+    old: 630003ff92cf170953cbdfa40408eb9b5f24363c
+    new: f4755e9a66b364ff033b0aa504efae8886c323e4
+    log: |
+         efed742309621f8594c788e53307df959f2307e5 of: base: Fix stack overflow in of_parse_phandle_with_args_map()
+         6e6365bcca6da426e0c26fc8fca0be36ce5a798d of: property: fw_devlink: Follow GPIO nexus maps
+         c9623c5da75fe632f51413920c4b8e7e4837469a of: property: fw_devlink: Report unsupported supplier linking
+         16e2df13cd3047a7bd2468cdcb1696f3db8eba61 of: unittest: Test fw_devlink with GPIO nexus maps
+         038c4d6896db8bf24fd6da0bc7606353b702de53 of: property: fw_devlink: Follow PWM nexus maps
+         7847da67f7ca771302e2a356be77f1e003ee52d0 of: unittest: Test fw_devlink with PWM nexus maps
+         31548233ca63e8d2b6526d1cc86d51411a8eda7c of: property: fw_devlink: Follow clock nexus maps
+         f4755e9a66b364ff033b0aa504efae8886c323e4 of: unittest: Test fw_devlink with clock nexus maps
+         
