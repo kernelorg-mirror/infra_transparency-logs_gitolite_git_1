@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1830823137962695890=="
+Content-Type: multipart/mixed; boundary="===============6972153759125521875=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 09 Dec 2026 07:19:03 -0000
-Message-Id: <179680074376.2591889.12047245723985294828@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 07:19:05 -0000
+Message-Id: <179680074536.2591993.5864241459721116116@gitolite.kernel.org>
 
---===============1830823137962695890==
+--===============6972153759125521875==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 12a7412dbd244ebc4324469c231cf0153513c009
-    new: 5de611897f30f5c33d3bc62b67a5c51c225917b4
-    log: revlist-12a7412dbd24-5de611897f30.txt
+  - ref: refs/heads/mm-unstable
+    old: 607c16f9605e38697e4111874e493726288ab64a
+    new: adde64498788d76116b75a020aa7c0f8a58327f6
+    log: revlist-607c16f9605e-adde64498788.txt
 
---===============1830823137962695890==
+--===============6972153759125521875==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-12a7412dbd24-5de611897f30.txt
+Content-Disposition: attachment; filename=revlist-607c16f9605e-adde64498788.txt
 
 05ba5e2cb4bfa22dbc6085e81d985ca0b6343c7e mm/damon/sysfs: skip registration if DAMON core init fails
 5ee42761f5954086952d98bfe1bee50cbc6646b3 MAINTAINERS: add Harry as reviewer for the page allocator
@@ -645,13 +645,5 @@ a7c060034d094767ce14dc92964d6e49cc53de53 mm/sparse-vmemmap: introduce vmemmap_op
 408809045d7918ee170eba3db3eeca8c24d55327 powerpc/mm: fix uninitialized ZONE_DEVICE struct pages with PMDs
 e4954c251309c2610ded2f1c4f35c21c6863388a powerpc/mm: reuse generic HVO vmemmap population
 adde64498788d76116b75a020aa7c0f8a58327f6 percpu: skip sidelined slot in pcpu_balance_populated()
-b23638313a482ea0e5a952d85e49126fd806ced9 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-b7f4fb4a0331d995648ac0304e1511800c7090db selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-d6e5c11153ed97a97b0050f6111029d138715892 selftests/mm: restore hidden hugetlb reservation scenarios
-48e40cc09e9676fd3d9515ad7aeb47946fd92ead selftests/mm: fix and enable the multiple cgroups hugetlb tests
-08e73c9cdea61f70c3bd7052952b24d261b83b06 mm/mglru: prefetch the previous folio in scan_folios()
-b2fbb842544fbbc47948ddf9d19e8b9d703ca493 mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
-ddd02a13e8af8a207e37681db612a2a9f30fae8b mm: zswap: add folio_memcg_zswap_writeback_enabled()
-5de611897f30f5c33d3bc62b67a5c51c225917b4 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
 
---===============1830823137962695890==--
+--===============6972153759125521875==--
