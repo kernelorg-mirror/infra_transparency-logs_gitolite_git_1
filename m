@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ojeda/linux
-Date: Wed, 09 Dec 2026 10:47:18 -0000
-Message-Id: <179681323871.2764636.6421901134556185077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Wed, 09 Dec 2026 11:04:00 -0000
+Message-Id: <179681424086.2777085.1559976583502329893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ojeda/linux
-user: ojeda
+repo: pub/scm/linux/kernel/git/netdev/net
+user: pabeni
 changes:
-  - ref: refs/heads/rust-next
-    old: fae204399adf2deb4d8a2cf9975aa6dea8fc75c2
-    new: 968b3ebf774fc38d4b9dea7da6ed77db29e79c57
+  - ref: refs/heads/main
+    old: d6606682f79e25074088935099900ac06056c30c
+    new: 8edd5216eb40e8d41035933dd1be3d5aab5ef8ba
     log: |
-         c86bea2db2058ddfda0e43f1851e725ed1399202 rust: bug: make warn_flags! take a once flag
-         968b3ebf774fc38d4b9dea7da6ed77db29e79c57 rust: bug: add warn_on_once!
+         8edd5216eb40e8d41035933dd1be3d5aab5ef8ba ice: Fix page fault on XDP_PASS skb allocation failure
          
