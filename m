@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 09 Dec 2026 11:04:00 -0000
-Message-Id: <179681424086.2777085.1559976583502329893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 09 Dec 2026 11:07:15 -0000
+Message-Id: <179681443525.2780941.9248582412530723589@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
+repo: pub/scm/linux/kernel/git/netdev/net-next
 user: pabeni
 changes:
   - ref: refs/heads/main
-    old: d6606682f79e25074088935099900ac06056c30c
-    new: 8edd5216eb40e8d41035933dd1be3d5aab5ef8ba
+    old: f2834d945916e7606c704f3304ccce555fddcc5c
+    new: 6c31585fe79551daa951617bbf9f725d04c89d45
     log: |
-         8edd5216eb40e8d41035933dd1be3d5aab5ef8ba ice: Fix page fault on XDP_PASS skb allocation failure
+         6c31585fe79551daa951617bbf9f725d04c89d45 octeontx2-af: Fix partial NPA health reporter cleanup
          
