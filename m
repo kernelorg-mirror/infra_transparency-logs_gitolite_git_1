@@ -1,23 +1,54 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 09 Dec 2026 15:17:55 -0000
-Message-Id: <179682947592.3016565.8818940546323203906@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============1976497352480321794=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/page_alloc
+Date: Wed, 09 Dec 2026 15:18:28 -0000
+Message-Id: <179682950894.3017181.11500984257279805043@gitolite.kernel.org>
+
+--===============1976497352480321794==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/mm/page_alloc
+user: vbabka
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next
-    old: 263b3adb9dbf4e2fa1e91091da3a14eb974673b0
-    new: b7355a9f207f2dd88468d094a1e5318a56e96f0a
+  - ref: refs/heads/page_alloc/for-next
+    old: 5cbfc1bb6deb639a821554c27f95d6fe67439ba4
+    new: fbd1d18f24b85a4aff9dbc18ada001d8ce5f4850
     log: |
-         bfe629c8a08cfa2b6113c08df1fd3a70f347941f ASoC: soc-core: Drop the phandle reference if DAI lookup fails
-         553a23f9b02ebe766a89964d923a8eebe1abdc4c ASoC: soc-core: Release the phandle reference after DAI name lookup
-         a1105fe1c96c27e53021a7fc6d0dc4f5d3200714 ASoC: soc-core: Fix DAI phandle reference leaks
-         d3f5b94647c92feb37d324af6e7164f6a1038d80 Merge asoc-linus into asoc-next
-         b7355a9f207f2dd88468d094a1e5318a56e96f0a Merge asoc/for-7.5 into asoc-next
+         c2b30ffbc85be4543753e76509af0a122fccf1cf mm, page_alloc: use ac.highest_zoneidx in bulk alloc watermark check
+         0228c60f79a83e675ff7eca53a4c201e529a869d mm, page_alloc: honour defrag_mode in the bulk allocation
+         5af7971e9074a8c64a8a7035dd81813b7b3aadad mm, page_alloc: honour PF_MEMALLOC_PIN in alloc_contig_frozen_pages()
+         fbd1d18f24b85a4aff9dbc18ada001d8ce5f4850 Merge branch 'page_alloc/for-7.5/defrag_mode' into page_alloc/for-next
          
+
+--===============1976497352480321794==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher A940D434992C2E8E99103D50224FA7E7CC82A664 1796829500 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mm/page_alloc.git
+nonce 1796829500-0f36af943e6664230a61ea94c399e6b26bb8e74c
+
+5cbfc1bb6deb639a821554c27f95d6fe67439ba4 fbd1d18f24b85a4aff9dbc18ada001d8ce5f4850 refs/heads/page_alloc/for-next
+-----BEGIN PGP SIGNATURE-----
+
+iQFOBAABCAA5FiEEe7vIQRWZI0iWSE3xu+CwddJFiJoFAmsZcTwbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJELvgsHXSRYiaFysH9idWeF+IcWyPmy7qkXCB
+3iTcbJoVt1N1qFijepXzsrThJo2GGpjR619jh6ZiBByfXMWF03qCIFYJkx24goq/
+S6CR9JjxJKG4IMuiHYMmfwJRTDIiW+SRk6waH7CcYeQ+bU8lrGfjYg3TN8LSDECy
+27nP9b6b3Fu+kSzCWc+jodV8lYgHa04qPig/13osY1UHLAy91eGYfrcmaMKRL6wV
+VxWoeZjYUe9tvjUjghx998sTbHvd/qsUsryQjSlPmZqoPfy8cSue+/0U5zaILs/v
+47y5FDl9qhvxN1EHo4Jz4LLOF8pxqYl8N4mPRZBwpic0NZ/yv0ZSeXBkQ9T8xnMP
+zw==
+=xbDy
+-----END PGP SIGNATURE-----
+
+--===============1976497352480321794==--
