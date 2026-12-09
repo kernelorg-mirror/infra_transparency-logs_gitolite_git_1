@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Wed, 09 Dec 2026 11:10:11 -0000
-Message-Id: <179681461152.2784346.12775892336775300985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ukleinek/linux
+Date: Wed, 09 Dec 2026 11:10:34 -0000
+Message-Id: <179681463455.2784969.13668809461326611671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
-user: akpm
+repo: pub/scm/linux/kernel/git/ukleinek/linux
+user: ukleinek
 changes:
-  - ref: refs/tags/mm-everything-2026-10-08-22-36
-    old: 3527d15c302cbddce68ccd386a01c10fa130f9a4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/mm-everything-2026-10-09-04-11
-    old: 3e686d48fc44cda6a777c6e3add9306ccbef0707
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/mm-everything-2026-10-09-06-06
-    old: 6f596c8e63ea6c4fca1a3d4ab6c6b005bf73bca3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pwm/for-next
+    old: 935fcac229f08242187a01e3ca668ce9d14e1be7
+    new: e6a37a5ed72997d4c5bce4ac35d7cb11b0e99dd9
+    log: |
+         e6a37a5ed72997d4c5bce4ac35d7cb11b0e99dd9 pwm: dwc: Fix 32 bit overflow when computing duty/period in .get_state()
+         
+  - ref: refs/heads/pwm/for-nexxt
+    old: 935fcac229f08242187a01e3ca668ce9d14e1be7
+    new: e6a37a5ed72997d4c5bce4ac35d7cb11b0e99dd9
+    log: |
+         e6a37a5ed72997d4c5bce4ac35d7cb11b0e99dd9 pwm: dwc: Fix 32 bit overflow when computing duty/period in .get_state()
+         
