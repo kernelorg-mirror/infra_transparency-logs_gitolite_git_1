@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0910395365894643496=="
+Content-Type: multipart/mixed; boundary="===============3421144634782402174=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 09 Dec 2026 06:50:29 -0000
-Message-Id: <179679902922.2567328.8390309146374994787@gitolite.kernel.org>
+Date: Wed, 09 Dec 2026 06:51:40 -0000
+Message-Id: <179679910093.2568235.4948800860592296899@gitolite.kernel.org>
 
---===============0910395365894643496==
+--===============3421144634782402174==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,7 +16,7 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-testing
+  - ref: refs/heads/tty-next
     old: 5bcb6363c45cad9abb20b0ed4696892802209958
     new: 0fc23d8d9db8e31249755a7954546703ae22b870
     log: |
@@ -28,34 +28,34 @@ changes:
          0fc23d8d9db8e31249755a7954546703ae22b870 Fix build failure after merge of the tty tree
          
 
---===============0910395365894643496==
+--===============3421144634782402174==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796799023 +0900
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796799100 +0900
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1796799023-d82baa8dcafc9c9e6ea9cd0c5269daf75e04812a
+nonce 1796799100-577c9cb981d6d65ef89c7aa5f4150c7b45f39c56
 
-5bcb6363c45cad9abb20b0ed4696892802209958 0fc23d8d9db8e31249755a7954546703ae22b870 refs/heads/tty-testing
+5bcb6363c45cad9abb20b0ed4696892802209958 0fc23d8d9db8e31249755a7954546703ae22b870 refs/heads/tty-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsY+i8bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+4IoP/07yytWtICWlxOC6R7TV
-U1CbtV/VWlu9Uvm+HslQfHgpUmhT2GBj8YwQr6w3e832kF9htaMOge6MTD4umBAP
-Y8746tYskA7uNF0mwZLZehogOzd4slTt1KZdeda8Xzsan8DjSidmTdeLqPT4C9BL
-eNlNP6Mjs6ISYXYJowehyQN5+t+OinWNVb8V7CGikddcB47q4Rj50Wm8saLt7rq7
-s/8V4lirEJsB5UHkWS3LR7dN9n+8X7WcDkrTLLkf4Wk60b9MykAO0eUsrK7ekwPv
-ZaN0sLYn2ldCUiX77guwyj5Qs+jAqOIvnRqzp2MwOb99PtT5LTMOwQfnVKsgxgo8
-vJb8JHAnKwJen721PYNQZhzGVSUiXvbcECojQJ07UX/WciQLjJbcbSGLaQkH2DDA
-RtJuNz8pZi+boU2H33ECwyFiab0E5oTnlLfhpDAyqTb5CsLytGkv1g8dhwyvK0mJ
-ZqSI7MrMsUtLHxFcuEbaGuR8eRTmsy+2uOK0XFq8Dv5FOZKLqYDSz1WzUVeP/0n2
-mubYv65JUfCtWGuFwtXYUAzVfXDBY7aNW4wG3UBdFgZ1xdjmh8g0BzBrLTpAPD/s
-0qFtckV6CzupS+MnXOxBHd3tY0378C4qwnCyze6vKov50nYCQQc2/n0n2aif78Vo
-J89VzG88V4dUA2/K6g8rWwYp
-=qydZ
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsY+nwbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+PnMQAI8zHNhzm//+4fJ2cIXJ
+0EaeWxWYnIEBpB/P/kAMiIoFdKqlei8wdrEr6jICU2JDilzQJlHJHr1maqm1kXfS
+6Z5695gySjiyfaroT/suTQz78PBSwWv1gw1/WCzHDPXUgJC7O/zdNG/RxiJ9RsXn
+AC2HrOz2f8o3UaBMqxIsNm95xxG6wa8/NumXo9ezyW16sF7f4i0Vyty5Vy22dl6B
+3wP4h2sm7psq+1RyGb9VqRfpc0prBVs/3sbGJY0NMIgxiFx3pvbohv/n45I7F2Dr
+4WvckhIdw4+WdtGdnD5eynDAgQ0kjwQQyrE9ATF9VCJTWqJ9dVAm7B0kWAR76pxi
+QH2JXwdndROjcmGLmkb8pAvVyIfyzAEgP/xIKTCRra0LJIACrj/j0llNqabzgVPc
+/xu/zgeC1rBcAS1psnSJhA8bbr3LB5pAbKdxjpmVxvfoHwLJ65sRW+gbEp5rJyYj
+K2ClkXDCknS76DnPAfD65EsKvDJTtwbFBh9a3rZhfsPcZrA+HcEwc0QbSM5pgaVj
+Oe4CL3jevkdVuPFlzlSa9yVo+MB+ZSAVwIvJBiEyJEC6HP8Zr8I30ZAL5BYnIQZO
+1w4cD8NwIGXCAgBwagqUBdZ0bYA95Pu31qqZIaIIj2vzz7LvoJoyWhTnBF6ue0v0
+yU471eFCEwbAItSCoPYg5YBk
+=qMex
 -----END PGP SIGNATURE-----
 
---===============0910395365894643496==--
+--===============3421144634782402174==--
