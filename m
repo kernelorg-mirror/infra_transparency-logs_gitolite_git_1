@@ -1,28 +1,52 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 10 Dec 2026 12:52:02 -0000
-Message-Id: <179690712284.270839.6757542110532425225@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============1526049142968308268=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
+Date: Thu, 10 Dec 2026 12:52:06 -0000
+Message-Id: <179690712639.271194.12193471093577444318@gitolite.kernel.org>
+
+--===============1526049142968308268==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/vfs/vfs
+user: brauner
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next
-    old: 78a4edebf8e51891c211b421251dce884503c531
-    new: deac1c2b94af4c8f0487a52eb107d01410195c66
-    log: |
-         39fc148050c727b631028058e5228717b6201812 ASoC: dt-bindings: nau8810: Add MCLK clock
-         76f1de02af571bf8b947294d7072a33c5421252e ASoC: nau8810: move nau8810_set_sysclk()
-         2e8f24a2cce81bdda4d61d809ab6bd460527c91f ASoC: nau8810: set NAU8810_REFIMP_80K only once
-         0febc36bdb9fe459242cea0c79bc00491fdf7af5 ASoC: nau8810: Lower debug print priority
-         28f9d67a08a8ed13cb66b331574ca3d6cb2b5e1a ASoC: nau8810: Do not configure the PLL if freq_out is zero
-         2835f9b62e91914b66b6d2c08326d2bfaacbffe1 ASoC: nau8810: Don't reconfigure PLL to the same values
-         04618f0ed2b1692b593f281e54d4714ac89ab459 ASoC: nau8810: add MCLK support
-         d0bf481efb6c67452f89f0cf9db9f2c011aa269d ASoC: nau8810: add MCLK support
-         0d5c9a04ccb369a03c54a70ad6214bfafb15c827 Merge asoc-linus into asoc-next
-         deac1c2b94af4c8f0487a52eb107d01410195c66 Merge asoc/for-7.5 into asoc-next
-         
+  - ref: refs/heads/work.readdir.kbuf.eofpos
+    old: 0000000000000000000000000000000000000000
+    new: 0dc72e97088ad504e5bbbf2a41ab0d330889317c
+
+--===============1526049142968308268==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher 0x8EB056D53EECB12D! 1796907121 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
+nonce 1796907121-84c85d92ee80a66a590a53f50def13c67d578c6e
+
+0000000000000000000000000000000000000000 0dc72e97088ad504e5bbbf2a41ab0d330889317c refs/heads/work.readdir.kbuf.eofpos
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAABCgAdFiEE7btrcuORLb1XUhEwjrBW1T7ssS0FAmsaoHEACgkQjrBW1T7s
+sS2PrQ//YzIVtK0KZ6+4aKTiTiELpSFPzk0oi+5zzwAsCS7eK2bXAHno0sufmGf8
+Opuvduu/BdOC8k1zHS2gYlhA4eW1V9JIR8aaT+Ep5HD2XLdcTaszUSfLiNAUOkPV
+0aXEw8Pyqa00wopaUqnfpAiO2bGBwezSqH61/uB7ADXD2zkvehqfNRHx1F5hOoL3
+HjMzd95uzlDzuPbLgdRqKoy2HwYbXXFnmlTu3Dd/RxWKe3CyKQ8uxI8Czwqd4NlR
+4ZpZ3QFETXM7osuT0hnqWHv3P+4tiWBiNopVuHcLx4M5nU863pQZpvzTDgVQG17F
+ctiiq/A9yAuM4e6y12yFeugroErzwnWtUVdMwLUzhIWD6AzJN4Sm29M78FXklShD
+UE2ep7KWOGpTMKXqB2tJohsr+jTIcGdPmpFD/5oe/fcDj7NIDl7/kGzy7mG7qcOf
+BJES+iHwR/GmYMdCLoG7CTLMXmz8gJFMgkQDvpmv+2NobWMEpTqGf3yoxK5O/7KW
+TWDb/z+TsI08CE7FN1yNxEUFzAf21RCFTMhieiwLH3aJfbE6IlYuOPSCi/0bSWQM
+RseHQ9HqoqT3G10p1rCfVoUFHAWsY9YBZTDtiHZt5fwVXPcNVB9HChvuyBzjZk/G
+j62lLXXMI1XleXVk3qg8w6l52hzln3CqVWVKfDV+gSgo8UZFl90=
+=NleC
+-----END PGP SIGNATURE-----
+
+--===============1526049142968308268==--
