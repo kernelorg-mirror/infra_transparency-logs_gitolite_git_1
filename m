@@ -1,20 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools-next
-Date: Thu, 10 Dec 2026 06:18:41 -0000
-Message-Id: <179688352121.3993330.6970140948592110714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 10 Dec 2026 06:41:43 -0000
+Message-Id: <179688490342.4014744.12576489160872163024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/perf/perf-tools-next
-user: namhyung
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: groeck
 changes:
-  - ref: refs/heads/tmp.perf-tools-next
-    old: 3dc5484d7309f69647db289939896fe08248ae00
-    new: 7f3a16eb23f354db8e6bc5830f2389606338ea1b
+  - ref: refs/heads/watchdog
+    old: eea65827b92bef91daa37fa434ccc5b97652cc4e
+    new: 2c79eb9cc6b64bf7085c59290037adbc90336f94
     log: |
-         9ba186b537013e0a148b265a86737507110bf3db perf test: Install tests/shell/lib/*.json in install-tests
-         7f3a16eb23f354db8e6bc5830f2389606338ea1b perf test: Define host metadata variables in common/settings.sh
+         2c79eb9cc6b64bf7085c59290037adbc90336f94 watchdog: sbsa_gwdt: restore WOR on resume
+         
+  - ref: refs/heads/watchdog-next
+    old: f0eeef7d4ab1be6cac4bd9a813dd42aad4cbfac5
+    new: 77b43f77df61d753d3dcd0a9757bbc8d193b22b9
+    log: |
+         b513e5c85d433ad041598042e0c0886249d57002 watchdog: ath79_wdt: depend on OF and allow COMPILE_TEST
+         77b43f77df61d753d3dcd0a9757bbc8d193b22b9 watchdog: ath79_wdt: convert to the watchdog core
          
