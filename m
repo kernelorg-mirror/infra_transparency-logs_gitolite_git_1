@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8796904151597742864=="
+Content-Type: multipart/mixed; boundary="===============4378476313327827779=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:04 -0000
-Message-Id: <179686722447.3709881.17866361168516793633@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:08 -0000
+Message-Id: <179686722847.3710062.15729187631995791284@gitolite.kernel.org>
 
---===============8796904151597742864==
+--===============4378476313327827779==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,52 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-vfs-7.0-rc1.atomic_open
-    old: df10572c8c34e200171ff06852678593714745a5
-    new: 405371fbaf5140a22c2705a57f07345b2a99d48f
-    log: revlist-df10572c8c34-405371fbaf51.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.1-2
+    old: 2917f6cb56a58dfafa311004f14ec6b5500f9702
+    new: 719f644b5b3345857a6e0ff86b3a3ec07e26eace
+    log: revlist-2917f6cb56a5-719f644b5b33.txt
 
---===============8796904151597742864==
+--===============4378476313327827779==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-df10572c8c34-405371fbaf51.txt
+Content-Disposition: attachment; filename=revlist-2917f6cb56a5-719f644b5b33.txt
 
-82e3214346337c9094fefb2406c900b842bdee66 irqchip/gic-v4: Use a separate lockdep class for vPE doorbell IRQs
-bb4376862d1cb4b50a9de76f50fb9aa467797e05 drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
-63fdd9fed03cf4d2d6cef039520477dd1cfb439d selftests: drivers/s390x: Select uvdevice tests using the target architecture
-a52a50deb7ccda0af227cc15a184e90a969bef6d phy: ingenic: fix unbalanced regulator disable in exit
-72d79cbc93252f89a867812ec8241e88607f2f6e phy: ti-pipe3: Fix ignored clock enable return value in init
-42fd017f26be309faefc51aa0e0f06537eac4b9b phy: ti: pipe3: Fix clock resource leak on probe errors
-a91584bb2405d25833499aa3824ed4a3b132e56e phy: ti-pipe3: Fix EPROBE_DEFER handling for clock resources
-2758bb51a4f3725ac958a1fac0cb6973496440d7 phy: ti-pipe3: Fix clock leaks in init/exit error paths
-aae8b5975622eb2047ddf33b302739b8615976d1 ksmbd: sign the last response of a compound that ends early
-512335145052a9b2e264666ba045d7d5a110ca5e scsi: lpfc: Fix race conditions in ELS retry handling
-fe21922bb8f38681770e41f4db4048cf87f6f9d0 scsi: ch: Remove the minor from ch_index_idr after device_destroy()
-714ee1e4645389ab8a0869654deeab9de4f91a52 phy: rockchip: snps-pcie3: Raise the SRAM init timeout
-13d205724de6115e6c1d394e8f5014817317b99f Bluetooth: mgmt: Fix read_index_list() buffer overflow
-70c362aef38bf0b81f2595d07104cfa7887bc092 Bluetooth: hci_core: Take req_sync lock in hci_power_on()
-95dbeca6e96d7492ee670d57d91fd6bdedff1f6b Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
-0dd5ff953160af01cae14b58c6861fe2a8e742b8 Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
-d5556229fe52cb0c6880d20e3190dda9408f70c0 Bluetooth: hci_event: Fix not using key encryption size when its known
-f9d9cefb615425b5267da071ae33d821b92ee183 Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
-648180a5a853cf362ab75ecac5fe61e47ba16044 Bluetooth: SMP: Check smp_data before using SMP_DEV()
-b0fc8a8f620a77044254eb9aa697d2f55df09f48 Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
-4d46f1295a52786abe5e830a28dbd5da2ce71338 Bluetooth: hci_event: Validate sent command length in LE Set Ext Adv Enable
-e20758602baca321fd6acff508d904c99667e7c2 s390/cert_store: Check key_lookup() return code in invalidate_keyring_keys()
-84f1e3a4f3611db2ea7e84ecc6d6249ea3e6b7a6 s390/cert_store: Fix cs_keyring reference leak in fill_cs_keyring()
-8b875d4137702fec9f5c60eee63f67dcd8cc085b s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
-d055bb4b0c13aaff2ab7019064462fd4ba46df67 s390/cert_store: Remove unnecessary static specifier in create_cs_keyring()
-886e79f59a9546c257d4588be3a0d44d9e243506 s390/cert_store: Fix error handling of get_user_session_keyring()
-0fff96d6dab34f8837c895f14bba3a16395e1d58 s390/cert_store: Fix keyring refcount handling in get_user_session_keyring()
-bfc909a39a523edddf591c6df8bbf1dda44ddea5 s390/cert_store: Do not search the process keyrings for the cert_store keyring
-3ba4d152fca5c3bbfea95bced75818e7d2acd979 s390/cert_store: Validate hash length in check_certificate_valid()
-b81caea7ef35b3fa177df3c08e9f23c6ebfaa848 s390/cert_store: Fix max_vcxe_length output in pr_dbf_vcssb()
-47f5a195d1034710072a09fd269baa05a1af7409 s390/cert_store: Fix out-of-bounds read in pr_dbf_vce()
-ee4f169e2da7f7238db27bd26b821254c30962e2 s390/cert_store: Initialize ism array in query_diag320_subcodes()
-4bf3df9a346b757ccf2a68a2265110e1317037e9 Bluetooth: mgmt: Reject zero multi advertising rotation duration
-0647a2f3edb473a5ebaecbdffa98e627ec776283 Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
-b0fbe8a9fc8fb9479c24ac6a9a89dd4005779ad5 Bluetooth: mgmt: Fix mesh transmission locking and lifetime
 1c3edca0f860b00c22cc030fee6a88926f76fbb8 Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
 7531c36080c017b3b1f78e4e9c3825f9afac70e5 Bluetooth: MSFT: Protect the event prefix with hdev->lock
 92f8fc4250779d531c96abd37f9313156cb601d3 Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
@@ -1050,5 +1015,40 @@ da1f78cc2cbbeec3fee0d9d5384f6fe9b7d2d615 NFSD: Add POSIX ACL file attributes to 
 68a10366c6a42ad032ffb6ac5a8f1a1c9c2e35e4 VFS: Prepare atomic_open() for dentry_create()
 8580ee58066e0c43653995785c23e505b932c983 VFS/knfsd: Teach dentry_create() to use atomic_open()
 405371fbaf5140a22c2705a57f07345b2a99d48f fs/namei: fix kernel-doc markup for dentry_create
+a93e660e69d8caf1b711e4e049db2c10e1508363 nfsd/sunrpc: add svc_rqst->rq_private pointer and remove rq_lease_breaker
+e7887cbe0d8d1d6931be41cfdbb551a329db3aae nfsd/sunrpc: move rq_cachetype into struct nfsd_thread_local_info
+650e2eff8db1a1f21ef84ae9d10516a40114c510 sunrpc/cache: improve RCU safety in cache_list walking.
+8473c46b2a5bbc1f65f4e969d4d6de6b64850f67 sunrpc: Kill RPC_IFDEBUG()
+d7a4aab680635a5bfe2c0c93a18f814303a56eba sunrpc: Fix compilation error (`make W=1`) when dprintk() is no-op
+e3836ae3616a121de0c621c6674f732ff6e05176 NFSD: fix nfs4_file access extra count in nfsd4_add_rdaccess_to_wrdeleg
+f2ae089e05341a777ed7002a1024564bbfc52e4a sunrpc: Add XPT flags missing from SVC_XPRT_FLAG_LIST
+e7df6c12e9eecb4f250e9c1a863957a4092b34f9 sunrpc: convert queue_lock from global spinlock to per-cache-detail lock
+6fd7be69cce62280b43a44961fa8ffb8e5359daf sunrpc: convert queue_wait from global to per-cache-detail waitqueue
+7e09dd8400753e41cd578ed94fff18997d45d110 sunrpc: split cache_detail queue into request and reader lists
+aa029b4a49cf0c2917364bbb58c373f95d883a30 nfsd: convert global state_lock to per-net deleg_lock
+2701bab32653a2e78fbca97e1986dbc9d630f37f nfsd: use dynamic allocation for oversized NFSv4.0 replay cache
+122ac99178f2f1d2cc8c9b5eb68fb52b2f4bbcf5 NFSD: Add a key for signing filehandles
+992b5e1f93f4fb5ca693169be3a3c3dac08e17f0 NFSD/export: Add sign_fh export option
+cbfd0f0034c9fa27b08a1c6b678b7bbdccef675a NFSD: Sign filehandles
+97f45b7e3bf37933834bb09f2174a746d2242ad6 SUNRPC: Tighten bounds checking in svc_rqst_replace_page
+5e23815b37bdb6c268f752151083774190394b6e SUNRPC: Allocate a separate Reply page array
+5da877dd11e19096735f10ee27adfc1cdbde1fbe SUNRPC: Handle NULL entries in svc_rqst_release_pages
+4464d222f5e2798b7f8c1a160377df5da13c1f67 svcrdma: preserve rq_next_page in svc_rdma_save_io_pages
+f91c19e20d904ecbe1c6f85e987535bfbec47970 SUNRPC: Track consumed rq_pages entries
+f6aae09656ac7d78dced6fac1d34d38fc2657784 SUNRPC: Optimize rq_respages allocation in svc_alloc_arg
+d91691276ed56890c149f6dd23260267719b19d7 svcrdma: Add fair queuing for Send Queue access
+c69925cb6c3a3dde767758667ece9372689b0711 svcrdma: Clean up use of rdma->sc_pd->device in Receive paths
+897cbbd68228983006e707a13059626f472f1096 svcrdma: Clean up use of rdma->sc_pd->device
+30273a3f50d4d6d3f9f4e641f1f6caf20163eee9 svcrdma: Factor out WR chain linking into helper
+fa8bea244eac062211d79471437d33ab859f3b3a SUNRPC: xdr.h: fix all kernel-doc warnings
+4d01085bc93ef5615ec60669e4bc2969a1932874 SUNRPC: Add svc_rqst_page_release() helper
+599253928cf04f7b48d3af2857e6ea42ce877afb NFSD: use per-operation statidx for callback procedures
+b0b2741895863eeb3ac5fec7649dd4b9d56f64b4 NFSD: convert callback RPC program to per-net namespace
+03e7fa1d69a453c251195790d08ddca9572b98be nfsd: fix comment typo in nfs3xdr
+ee90caaf89c585283100ce65db6fe7b635847f79 nfsd: fix comment typo in nfsxdr
+aed6b062c173f97180cd67049822af717be0294d nfsd: update mtime/ctime on CLONE in presense of delegated attributes
+dff9025f0114c4d571aa79170880dd947b9e692a sunrpc: start cache request seqno at 1 to fix netlink GET_REQS
+6604a89e2e4fc9a1bcc6d81acd002b35eb0a107b sunrpc: prevent out-of-bounds read in __cache_seq_start()
+719f644b5b3345857a6e0ff86b3a3ec07e26eace NFSD: Report whether fh_key was actually updated
 
---===============8796904151597742864==--
+--===============4378476313327827779==--
