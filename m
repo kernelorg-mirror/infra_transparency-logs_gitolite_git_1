@@ -1,56 +1,43 @@
-Content-Type: multipart/mixed; boundary="===============7156515795674578444=="
+Content-Type: multipart/mixed; boundary="===============2645375842989222991=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 10 Dec 2026 08:52:57 -0000
-Message-Id: <179689277735.2395.9414052831095816102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 10 Dec 2026 09:07:38 -0000
+Message-Id: <179689365811.15791.18250777897981495819@gitolite.kernel.org>
 
---===============7156515795674578444==
+--===============2645375842989222991==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: mkl
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/master
-    old: 22e6fc28bbb866e6b817541b36dc13c6c09de397
-    new: c9fcbb75ef770ec86ee0b0f27717ea3e638e5b18
-    log: |
-         c9fcbb75ef770ec86ee0b0f27717ea3e638e5b18 7.3-stable patches
-         
+  - ref: refs/tags/linux-can-next-for-7.5-20261208
+    old: 6484e9b36f616b0cc0737065a7d6913af812b479
+    new: 0000000000000000000000000000000000000000
 
---===============7156515795674578444==
+--===============2645375842989222991==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796892776 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796892775-b5c88eda82e63353d28183d2ed5369d7e141da14
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1796893653 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can-next.git
+nonce 1796893653-0d402677cf0b215433d38c858a513d5957428252
 
-22e6fc28bbb866e6b817541b36dc13c6c09de397 c9fcbb75ef770ec86ee0b0f27717ea3e638e5b18 refs/heads/master
+6484e9b36f616b0cc0737065a7d6913af812b479 0000000000000000000000000000000000000000 refs/tags/linux-can-next-for-7.5-20261208
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsaaGgbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+fWkP/R11qdeWmWa1W/H2vTe8
-BucXbBBR1Y/ZAIrKuj+FBwVvmfRpWVuzWEpKhwa8Fw632BkMWQs4njdokNJ3T4qI
-/2zq7Xati8pGANOhwUreHeJZKhhLw7cj8H0yybzlMgQFGiaBZTjwApMhwQteJilJ
-UVtD/kBvG8OeMn4XTyt1NB2CVdqnq879DBgh9c0iIKQ9xYc85WG4tKSyPtWaLBXS
-W2umCvPYxSAT9jMJlENzr2PpQFrrd3Lj2PR4AgPGOsbmnmrdNC6djnCfoWef2RCF
-FQSmQnxATgS9aSapPRkThSdl2H8VbPLzEzms/nHwr88oQ7AfpK7rzUUYMmvOIQ7z
-XIOYWIV+LpY+GKEzrbls7e8TWPvX3wtghCI/wShRXnroRr8Ta18XVmCiuRI0p1OK
-wtiAv1oFOD/WVink2xyZP3tdT9ARjFxNoZGmvH+I5+ZP3cvbBKV1DXHDdqPXHTzb
-YIHEqow/xgF/RJpqR4sVPMM1V+t1LEuSnbTIZj1FvGorzrXghIZrbsiCQSkID/NK
-jfyg6+DnvS4rXrrIFXOoiidpnWdkYzuyaZFO6RulFq3EJkLOpPpOzbdC0sRhOosQ
-5ecILwvFFB0mMZcarLH7T+bNPu5Zl6gWQD+wYNeoHIJgf572mqOuvSdtwXH+NA3+
-BGO8WYwqkJ2h2Vc/ThM+28XR
-=4r5z
+iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaxpr1hMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3S3hkBAIGYt4lGK1mtMiO0dC37z+v6oNKorDGE
+NonwWptbI5vVAP9VytCGiHjcMVCZ5QuynyflsOy2QZkvavw+9GtIh+3UCA==
+=DWMn
 -----END PGP SIGNATURE-----
 
---===============7156515795674578444==--
+--===============2645375842989222991==--
