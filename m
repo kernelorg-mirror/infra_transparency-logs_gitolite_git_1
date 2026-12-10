@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4378476313327827779=="
+Content-Type: multipart/mixed; boundary="===============6880333869936843812=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:08 -0000
-Message-Id: <179686722847.3710062.15729187631995791284@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:12 -0000
+Message-Id: <179686723200.3710243.14564643591138123842@gitolite.kernel.org>
 
---===============4378476313327827779==
+--===============6880333869936843812==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,29 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.1-2
-    old: 2917f6cb56a58dfafa311004f14ec6b5500f9702
-    new: 719f644b5b3345857a6e0ff86b3a3ec07e26eace
-    log: revlist-2917f6cb56a5-719f644b5b33.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.2
+    old: 924a081439c60081aa3f00ef6e3e8965a555e605
+    new: ae2e73f9baed5c1a597e1dde7e64a8bfb3e098aa
+    log: revlist-924a081439c6-ae2e73f9baed.txt
 
---===============4378476313327827779==
+--===============6880333869936843812==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2917f6cb56a5-719f644b5b33.txt
+Content-Disposition: attachment; filename=revlist-924a081439c6-ae2e73f9baed.txt
 
-1c3edca0f860b00c22cc030fee6a88926f76fbb8 Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
-7531c36080c017b3b1f78e4e9c3825f9afac70e5 Bluetooth: MSFT: Protect the event prefix with hdev->lock
-92f8fc4250779d531c96abd37f9313156cb601d3 Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
-208a40f2260370f9f96fd5ec1a5ce7f9a7dc5c3f Bluetooth: MSFT: Free the response of the monitor commands
-9d69d5cfdd316a0dd0bb2bbdd470023d0eef018e Bluetooth: hci_core: Don't fail removing a monitor unknown to the controller
-270bb8c3f413ef1aee3cee268583569a6d59491f HID: magicmouse: disable the multitouch work on removal
-24b2ec2a4f839e513919b55c3d2a6870b1b644ca HID: sensor-hub: Synchronize callback removal with raw events
-c68ef57472911f1766962d259d3b1e6a6d50b0a1 HID: sensor: custom: Set owner for misc device
-1f232270ea1c2fa77f6500e77346d137bcff6bd0 HID: sensor: custom: Disable sensor before hub close on removal
-19f305231d38ce1c67feb9e94e450a6b6ccb6c68 cxgb4: allocate the full ethtool filter location array
-77cb56083cabc36de9bb95d7f90695b1784f77cb net: bcm4908_enet: fix the TX ring wrap
-fdc4257d1454cd4d8a973943b7dfbc7ecef0659c net: bcm4908_enet: drop a TX frame whose DMA mapping failed
 1c167aff2f180e2e14235ff311f31502d5eda3e2 net: bcm4908_enet: release the TX ring on stop
 dd4fb1917a86a67f905024478334d4c7e52181d3 net: bcm4908_enet: unmap the buffer of a dropped RX frame
 a0bbe263d822aeca019fdd7a7d13840e6b3b80d3 net: bcm4908_enet: unmap RX buffers on stop with their mapped size
@@ -1050,5 +1038,17 @@ aed6b062c173f97180cd67049822af717be0294d nfsd: update mtime/ctime on CLONE in pr
 dff9025f0114c4d571aa79170880dd947b9e692a sunrpc: start cache request seqno at 1 to fix netlink GET_REQS
 6604a89e2e4fc9a1bcc6d81acd002b35eb0a107b sunrpc: prevent out-of-bounds read in __cache_seq_start()
 719f644b5b3345857a6e0ff86b3a3ec07e26eace NFSD: Report whether fh_key was actually updated
+7c64b05dce1e9dc90fda5b7b9cef7a3950bec137 sunrpc: skip svc_xprt_enqueue when no work is pending
+d83c356aec324c00702d644dcac75817c3cac91d sunrpc: skip svc_xprt_enqueue in svc_xprt_received when idle
+cf9e4c9e5f8ff90211f4cc0ec0df20aab5e514df sunrpc: skip svc_xprt_enqueue when transport is busy
+3a055ea383a4f576f136194e3c50b891ee5d71b5 nfsd: move struct nfsd_genl_rqstp to nfsctl.c
+7bae96813bf3342e92683a2fddee4b144266aa65 NFSD: Increase the default max_block_size to 4MB
+54e4010772bb6cec2275023f42d7aedc5b08765b svcrdma: Release write chunk resources without re-queuing
+414517c6862324f6808ce62648383fbf06d69fad Revert "NFSD: Defer sub-object cleanup in export put callbacks"
+35eeb22bc1ce4ead8b2e336b9923c4a168e06ed5 SUNRPC: Return an error from xdr_buf_to_bvec() on overflow
+0598ade95587adb15f6b3ada632f824b2156bfd3 sunrpc: harden rq_procinfo lifecycle to prevent double-free
+5c4afabb2c85e2a6a4b0fdf1bc02ce15265487cb nfsd: fix dead ACL conflict guard in nfsd4_create
+a4f9ce2b17e178cc861a4cc2db92dc04b575eaa9 nfsd: fix inverted cp_ttl check in async copy reaper
+ae2e73f9baed5c1a597e1dde7e64a8bfb3e098aa svcrdma: wake sq waiters when the transport closes
 
---===============4378476313327827779==--
+--===============6880333869936843812==--
