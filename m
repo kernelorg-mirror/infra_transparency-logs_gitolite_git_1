@@ -1,65 +1,71 @@
-Content-Type: multipart/mixed; boundary="===============7919767194906862000=="
+Content-Type: multipart/mixed; boundary="===============5051369251966617669=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Thu, 10 Dec 2026 12:14:39 -0000
-Message-Id: <179690487930.219393.12503009712401511808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+Date: Thu, 10 Dec 2026 12:22:09 -0000
+Message-Id: <179690532943.231382.17513940310648007040@gitolite.kernel.org>
 
---===============7919767194906862000==
+--===============5051369251966617669==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/next/linux-next
-user: broonie
+repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+user: ij
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/fs-current
-    old: 07aa4b02beee4a457f4d96b3a26d1a51faa2538f
-    new: 8d0f586fe2457f8b516f6c8ce38cb0492ab595a5
-    log: |
-         49c5d168a3a8f4eb27d44a2a22b7e8a856ca601f udf: fix nls leak on udf_fill_super() failure
-         47bd3dc841cb9da563071fc29fb3baab57bd9525 Merge branch 'misc-7.4' into next-fixes
-         97f29574e12e4e6284a467544c8265fadfdfc6c3 ext4: stub ext4_sb_find_get_block_nonatomic() in the inode KUnit tests
-         ad592b92d6774cb520d1492bf17685fb5eede99d ext4: set s_user_ns in the KUnit tests' fake superblocks
-         3d1dff9e98bad020e55986662928b57c57073e61 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git
-         cabc015157212a830e7c46cf7b0da0aff3ff0435 Merge branch 'next-fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git
-         8d0f586fe2457f8b516f6c8ce38cb0492ab595a5 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git
-         
-  - ref: refs/heads/fs-next
-    old: 1dc2f11d5c9791ddccbeabb84d71cb605ec29575
-    new: 8d0f586fe2457f8b516f6c8ce38cb0492ab595a5
-    log: revlist-1dc2f11d5c97-8d0f586fe245.txt
+  - ref: refs/heads/review-ilpo-next
+    old: 651456dcd86b1c066076ab895490e8557e2dcf9e
+    new: d840a1181c79ac0b919bdf6565999132583c4695
+    log: revlist-651456dcd86b-d840a1181c79.txt
 
---===============7919767194906862000==
+--===============5051369251966617669==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1dc2f11d5c97-8d0f586fe245.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-8c8dc4ec717f2ec7cb883b691f67c715e7d2b02a sched_ext: Don't enable or disable a task being forked on class changes
-c65f28c86c4b80643df67e5835c2f6fc3e9dbefa sched_ext: Don't enable a task twice when it migrates during fork
-32c7f8ae3bba90b86d2b93bc8bbcf97879be5bfb cgroup: don't lose a task in css_task_iter when a migration fails
-92006eac8202bad8a1df6f6c81a3fe504e069cc9 crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
-bfe0952fd05673193cf5fafab8c2e2c5899b9d69 lib/crypto: gf128hash: Link libgf128hash before libaes
-4e381a1ef59ed36fbfcbb2061bad057a3b496d92 cgroup/freezer: check own tasks and descendants for the frozen state
-1af3dc8e128d80d1c537ffebe31f8ad3051e61fe cgroup/freezer: test the freeze trap bit under siglock
-587aacc3f2b9c29cd9ded3f20b223f4357f50789 workqueue: Fix stall on pending pwq with no inactive work items
-d03e35d8317a1bf2d8c0878472c37fb0aa181307 xen/events: take xenbus device reference for events
-9a4a429a9682a019397fe138615ea4aa99c6203b xen/blkback: avoid freeing xenbus-device before end of use
-dfcc1c2997bae07570f819a21d1a6cf4c904e955 xen/pciback: fix config space access validation
-eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d xen-netback: serialise multicast filter list updates across queues
-d369d8cad458e6d1cc66b92a3f9e03c7286b7b45 xen-netback: reset the hash configuration when the control ring goes away
-a05103f5540130b1e8f2ebb8836b04c6f28cc504 Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip
-e844957d87c06463e4a63eae5a2544b9fec88b31 Merge tag 'nfsd-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
-6718b91131e0bfc85d0579a2857a9f3f8332cefb arm64: barrier: Hide the ternary nospec helpers from the compat vDSO
-c19bf10219fda08c9dcaa8aea6a9d324e2348789 Merge tag 'libcrypto-fixes-for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux
-1746acc780bfdb79d27e0dfbba66c6a737d89396 Merge tag 'sched_ext-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext
-469d8be630a2ade5da000b06bd1e12412400af36 Merge tag 'cgroup-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup
-07aa4b02beee4a457f4d96b3a26d1a51faa2538f Merge tag 'wq-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq
-3d1dff9e98bad020e55986662928b57c57073e61 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git
-cabc015157212a830e7c46cf7b0da0aff3ff0435 Merge branch 'next-fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git
-8d0f586fe2457f8b516f6c8ce38cb0492ab595a5 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git
+certificate version 0.1
+pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1796905324 +0200
+pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
+nonce 1796905324-4f774c50b34c4e114f029a1774e046d35bb1e3fe
 
---===============7919767194906862000==--
+651456dcd86b1c066076ab895490e8557e2dcf9e d840a1181c79ac0b919bdf6565999132583c4695 refs/heads/review-ilpo-next
+-----BEGIN PGP SIGNATURE-----
+
+iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCaxqZcAAKCRBZrE9hU+XO
+MddNAQC09IO4ObdkyBIuCUaY7TIBmI8UywYtGnliG80JVaa3owEA1V1IHiPomn4z
+06BnI9J3bZs6Le+xd2yqnyU/mvi79Ak=
+=TEbi
+-----END PGP SIGNATURE-----
+
+--===============5051369251966617669==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-651456dcd86b-d840a1181c79.txt
+
+46f97e59c811444d43fc3d9a232ef06e5c469bc5 platform/asus: asus-wmi: Add quirk for on/off-only keyboard backlight
+48dab4642133daf998fa9ec6db5c5c71c9a1a966 platform/x86: lenovo-wmi-other: Retrieve private data from firmware_attributes device
+e0548aaf5380a8834697a39f7013f43b1d522e9f platform/x86: lenovo-wmi-other: Eliminate attribute-specific callbacks
+c0f520bfa79ede5536fefad9e5bad009071a4fe6 platform/x86: lenovo-wmi-other: Factor out tunable_attr_01 definition into a macro
+aca67a5d5bf3b86aad02c5c3bb35fd9bd5ceaea4 platform/x86: lenovo-wmi-other: Constify tunable_attr_01 variables
+744ec3e964de055391236bfc3421d4da68ed833c platform/x86: lenovo-wmi-other: Hide unsupported attributes using is_visible() callback
+3be46620b9fc829dd094d04be68d2e0ed27a82a1 platform/x86/intel/tpmi/plr: Fix CPU selection on partitioned systems
+d5870439bebbebf6c94fbd0e1c197cb879d424e5 platform/x86: uniwill-laptop: Add support for MECHREVO WUJIE Series 15 X Pro
+e95e1cf171533e5578bbcbdab9b2e1f6eb631345 Introduce Synology x86 NAS LEDs driver
+0a122f7d299f38388ffaeb784617aeee2c242149 platform/x86: ideapad-laptop: Unify keyboard backlight handling
+87952a5a86765d43af3823fc93aa808bdefb75d8 platform/x86: thinkpad_acpi: Fix missing input event for TrackPoint double-tap
+291fdcf16a30008cb0956c3a6ecda2b61eb867f2 tools/wmi: dell-smbios-example: fix 1-byte stack buffer overflow in find_token()
+d0282a166482df5314d61b35158b5fbaafedb264 platform/surface: aggregator_registry: Fix Surface Laptop 8th Edition compatible
+9ef35d9db03955d628b4f1731030f8c434f08b91 platform/x86: nvidia-wmi-ec-backlight: Bound brightness values
+e1468e753a785f93c72f2e87715e22c651dc76a7 platform/x86/intel/pmc: Add Sunrise Point-H support
+562fc7c147fa236ae34b529d5abede62a0f0690c platform/asus: asus-wmi: Restore mic-mute LED state after resume
+fd2c64ebc5dc7e9d2829f768ccc271a3fc6badf8 MAINTAINERS: add myself as reviewer for the HP BIOSCFG driver
+bf349d2be0bd6a2626923dc09ba369d7ed3c50ed platform/x86: ISST: Set .owner = THIS_MODULE in isst_if_char_driver_ops
+1dff0e80546056ac331d46ec9e065b07aec94ca4 platform/x86: intel_scu_ipcutil: Set .owner = THIS_MODULE in scu_ipc_fops
+d840a1181c79ac0b919bdf6565999132583c4695 platform/x86: dell-smo8800: Don't include <linux/mod_devicetable.h>
+
+--===============5051369251966617669==--
