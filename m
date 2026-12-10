@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0215360592037329192=="
+Content-Type: multipart/mixed; boundary="===============0974934466296103921=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:31 -0000
-Message-Id: <179686719116.3708188.15011969814311287783@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:35 -0000
+Message-Id: <179686719500.3708372.16513408038148401382@gitolite.kernel.org>
 
---===============0215360592037329192==
+--===============0974934466296103921==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,32 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next
-    old: c30756a1d8de8f77e0bb6676cc3b161fe7423df7
-    new: 3f21b0d2b4e6a141ff425cf24a395950606fb818
-    log: revlist-c30756a1d8de-3f21b0d2b4e6.txt
+  - ref: refs/heads/kernel-6.12/nfs-testing-canary
+    old: 907998408bbb76fa6c9455c74df7bcc4b1f0bded
+    new: 0c9846b19e80c91d439e3a05024532b94ef1d240
+    log: revlist-907998408bbb-0c9846b19e80.txt
 
---===============0215360592037329192==
+--===============0974934466296103921==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c30756a1d8de-3f21b0d2b4e6.txt
+Content-Disposition: attachment; filename=revlist-907998408bbb-0c9846b19e80.txt
 
-6fdead7e1d7ef3bb1a951121698bd5389d3ae4c8 iio: common: fix spelling mistakes in comments
-4f84b3dc4df50969bbbaf928ccb146999754f12b iio: inv_sensors: convert to kernel types
-7bf3a1d12ff74f0d83ff6267dee91373a29bce6d iio: inv_sensors: better timestamp alignment when using watermark
-2ca8e0a0063e53038305131ede547840e281fc43 iio: inv_sensors: improve period measurement by using a longer delay
-0cd0876bd1c67216558938fc682b70d74a9731f0 iio: inv_sensors: prevent timestamps going back in time in transitions
-b37ce251509d9af5a7b420a9a7d38ebf79a14216 iio: inv_sensors: fix estimated value larger than interrupt timestamp
-36a49cf52475bf991eaa5f7cfddeac255f04521d iio: inv_sensors: do not compute period estimation when updating odr
-df521ba4c7332405b8b56e8e8351583e94f5d66f Revert "wifi: ath10k: Stop unanswered temperature reads"
-1978c06ce8ae43b36e6b79cb8df47491c86510a6 firmware: arm_scmi: Update ARM_SCMI_HAVE_TRANSPORT rationale
-468b34a2bcac43791696a7ff50b082a27083e41f firmware: smccc: Provide stubs for HAVE_ARM_SMCCC_DISCOVERY=n
-f69910b74d22bb21e845bd5344aba3d3eff41949 HID: vivaldi: Extract feature report value directly in vivaldi_feature_mapping()
-eb045f697b96ce8754d28ddc413729ea0e41b128 HID: vivaldi: avoid redundant feature report reads per usage
-1cc0bdb01b4b3603f3f44c445c987be6b1ab9a00 firmware: arm_scmi: imx: Validate MISC control response size
-68fa323600e5df8fdd5a7f2e8a9219d4c643b6e0 firmware: arm_scmi: Unregister notifier on enable failure
-751f368ee894862b8ed77db9445fd9642e5626f6 soundwire: qcom: disable the interrupt before gating the clock
 879c896a3cd4be06ce4eb9d633f3232cbcf6fe2a memory: tegra: Shut down Tegra210 EMC timers before teardown
 22d29967e7e87b77835a46198fd774bec000b843 memory: tegra: fix device_node leak in tegra186_mc_probe_device()
 a317bbbbe7ed0e1a19e6f098f6fbd363d9c89499 irqchip/gic-v4: Clear the domain and fwnode pointers after freeing them
@@ -1050,5 +1035,20 @@ f0f09b5c645690b30aefd448e66436e9a4f1fd4a NFS: remove redundant __private attribu
 a0c18b3fc32df0c2e442fdca2a925ba30584ec9e NFS/localio: hold the client across an asynchronous LOCALIO probe
 17a04a85c0bb7c45421296bae43aeb1555b79145 NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
 3f21b0d2b4e6a141ff425cf24a395950606fb818 NFS/localio: give the LOCALIO probe a short timeout of its own
+1e0d618676dcabf2ad2c1622287a0b2573b25b22 NFS/localio: issue IO inline when not in a memory-reclaim context
+31647055dde95428e48ef7eeda64ae3285dd2581 NFS/localio: remove dead FLUSH_SYNC handling from nfs_local_commit
+4c9f793c3d271d9367237b72e4d5048011ef9a6e NFS/localio: issue commit inline when not in a memory-reclaim context
+0e21e052b6ac416ab6c4e6a8863c8966b9493b0b NFS/localio: fix nfs_local_dio_misaligned tracepoint
+011e227a66ec63d5cd7d274ca3042a9c26521efd NFS: fix folio dereference before NULL check in nfs_inode_remove_request()
+2a463ef57ca4d1a1f15fc2251e4c20987dee52fc NFS/localio: detect a short read or write before the iterator has moved
+4be6fe439c76e7a9f7d991026be84395cfe1be73 NFS/localio: report the stability a DIO WRITE actually has
+62a04dca7e66f72c316fbbb7f891150c9889f220 NFS: don't release the open context of a failed write from writeback
+8c5a6909fa37e9b5703bf307bb9f581676046886 NFS: don't run the release of a WRITE or COMMIT in the submitter
+7934ce5b2c9034fab7a2e35c9bbea708ab5e33d0 NFSv4/pnfs: don't run the release of a LAYOUTCOMMIT in the submitter
+5bd15273b748e95e7a8fa624a869974673bbfc5e NFS/localio: don't run the release of a failed COMMIT in the submitter
+32153301d41662a8985fee37594d63f170839a38 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
+389ab940430b1d0b17a029ffc32fdb83cb5fa4d4 SUNRPC: Make rpciod and xprtiod visible in sysfs
+262686988f9bba9538693e1ea3ccf27153e62a70 SUNRPC: Splice a request's pages into the TCP socket
+0c9846b19e80c91d439e3a05024532b94ef1d240 NFS/localio: complete a write outside of file_start_write()
 
---===============0215360592037329192==--
+--===============0974934466296103921==--
