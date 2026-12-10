@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 10 Dec 2026 14:55:11 -0000
-Message-Id: <179691451128.404987.5355094459470245594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Thu, 10 Dec 2026 14:56:19 -0000
+Message-Id: <179691457969.406437.16457627877777273507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: 32e190be1d34feffceed9078325f28644f3788cc
-    new: b72c86d04fef93cc92f62c54e12c13f4ce80f89d
+  - ref: refs/heads/asoc-7.4
+    old: 3bb8ef7119298ae3e24cc787d719dd79b60546e1
+    new: 2a1196d87f692f953c44a54b9635b0c9f0fb1bd1
     log: |
-         b05c86205ed0e51aa2d696dd5d5b1096636bc089 i915: Xe3LPD_3002 DMC v2.33
-         b72c86d04fef93cc92f62c54e12c13f4ce80f89d Merge branch 'intel/dmc/xe3lpd_3002/2.33' into 'main'
+         003443a318c76f1558ac18eb3426b174c941a900 ASoC: Intel: soc-acpi-intel-rpl-match: add rt722 l0 support
+         2a1196d87f692f953c44a54b9635b0c9f0fb1bd1 ASoC: Intel: sof_sdw: Add quirk for HP OMEN 16 board 8A4D
          
