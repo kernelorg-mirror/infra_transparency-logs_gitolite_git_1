@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Thu, 10 Dec 2026 22:26:22 -0000
-Message-Id: <179694158205.894841.4010231330830772464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
+Date: Thu, 10 Dec 2026 22:31:48 -0000
+Message-Id: <179694190871.896987.13554868820101060167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pci/pci
-user: helgaas
+repo: pub/scm/linux/kernel/git/tnguy/net-queue
+user: tnguy
 changes:
-  - ref: refs/heads/enumeration
-    old: 2a305eca5d471e2dbdeef265ad709bb538ba6160
-    new: d93019062e37fe4840923e40c0655e24cd7f994f
+  - ref: refs/heads/100GbE
+    old: d01843b6b1782b1d8aa4df6eaab517895deab477
+    new: caf6c357bc844b9956419906eece30381f52a31a
     log: |
-         66e639cf7542c369986380b957e1dfd2ca086553 PCI: Limit MRRS of devices that can't match their upstream MPS
-         9746146bdc329081ba03f77aa952e6cee1f178b7 PCI: meson: Remove dangerous MPS configuration
-         12b3e5d7ab77ed08647088a7c9bdc518ad3c87fc PCI: meson: Rename meson_size_to_payload() to meson_size_to_mrrs()
-         d93019062e37fe4840923e40c0655e24cd7f994f PCI: Update saved Max Read Request Size in pcie_set_readrq()
+         0964e6adfce3430fb40cae7749ec7dede1f1acca MAINTAINERS: add entries for supported drivers
+         c7687868d890cb5adf825765d108d16da33f8e5f MAINTAINERS: add entry for ethernet client drivers
+         caf6c357bc844b9956419906eece30381f52a31a MAINTAINERS: add legacy drivers entry
          
