@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5886934456970385286=="
+Content-Type: multipart/mixed; boundary="===============9039568676789004165=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:50 -0000
-Message-Id: <179686721027.3709121.5455787202227262987@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:53 -0000
+Message-Id: <179686721376.3709293.611823568608660991@gitolite.kernel.org>
 
---===============5886934456970385286==
+--===============9039568676789004165==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-1
-    old: a2c7c655a39becc81ab023420a4c58cd58e0916f
-    new: aa1bfef9c183b45ee414ebd8593b288e14912882
-    log: revlist-a2c7c655a39b-aa1bfef9c183.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-2
+    old: 1822492d41b35a755217ddf912124ebdd2b5856e
+    new: 33d3beca5478cd2a811332868497d62f9eaabf56
+    log: revlist-1822492d41b3-33d3beca5478.txt
 
---===============5886934456970385286==
+--===============9039568676789004165==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a2c7c655a39b-aa1bfef9c183.txt
+Content-Disposition: attachment; filename=revlist-1822492d41b3-33d3beca5478.txt
 
-8501766f86c2e665bbf7b5ac8088daee45166a56 Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
-e43d3dff2e1a567d9989ddea6c67bc3fe003a3d9 ovl: use wrapper ovl_revert_creds()
 1e41adb30cced32c76382be8c22b199bfcef03d8 ovl: make redirect/metacopy rejection consistent
 93488939785582e8e50df6f5520a1cf07246f761 ovl: refactor ovl_lookup()
 f925b58fe2f8f14fec1a6a7ac0323ddabad5fb0f ovl: do not read the flags of a put upper dentry in lookup
@@ -1050,5 +1048,7 @@ ba64816684c8da3291d8a033897c25e3c07f525d NFSD: add Documentation/filesystems/nfs
 8aaef1a5e66e25e726486984baa7f26c4fca7b94 NFSD: nfsd-io-modes: Separate lists
 875e90412355d81ddf1b4a0140b1befd56ad2127 nfsd: fix memory leak in nfsd_create_serv error paths
 aa1bfef9c183b45ee414ebd8593b288e14912882 NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
+3f677d273724314a042ab579ebf7f746516ab6a5 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
+33d3beca5478cd2a811332868497d62f9eaabf56 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
 
---===============5886934456970385286==--
+--===============9039568676789004165==--
