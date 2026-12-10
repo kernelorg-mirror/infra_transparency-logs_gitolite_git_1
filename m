@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7584635472543245996=="
+Content-Type: multipart/mixed; boundary="===============7511616549297649537=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:49 -0000
-Message-Id: <179686534994.3670030.10807041552254970412@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:52 -0000
+Message-Id: <179686535288.3670252.12540887628020897238@gitolite.kernel.org>
 
---===============7584635472543245996==
+--===============7511616549297649537==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: 679f0d7516bda4e5879f3159d9b086738ec2c231
-    new: aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e
-    log: revlist-679f0d7516bd-aecdd622fb4e.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
+    old: bbd69ae1ca4143bc94eb8ecd06eb1842ce8fbbb4
+    new: b3c8f930259d821dccf1e68d134f70e0f1b8628a
+    log: revlist-bbd69ae1ca41-b3c8f930259d.txt
 
---===============7584635472543245996==
+--===============7511616549297649537==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-679f0d7516bd-aecdd622fb4e.txt
+Content-Disposition: attachment; filename=revlist-bbd69ae1ca41-b3c8f930259d.txt
 
-2654124951e8acf54f131e4da5a0939f80ea3075 bpf: Save irq flags on the stack when freeing a list head or rb root
-bbe01743fa7f4e231638acb14b17da9935b86771 gpiolib: fix inverted trace values in gpiod_get_array_value()
-d2ce7f0b08d3af55513312f7ad238bab81918ee8 ipv6: Honor suppress_prefixlength in fib6_lookup()
 bef8a579cfb341477b2eb594033cf91f4367fe1c net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
 e66fa4789b25d5a81670b6c02d3402b1cf653a50 ipv6: mcast: do not pass uninitialized bytes to dev_mc_add()
 697d4e6150de78bd0f3a56bbc55f19296a57a3d3 tcp: Don't clear saddr before ->put_port().
@@ -1050,5 +1047,8 @@ f4813a5da3c037b7b5709cacdea2be7a11193f7b NFSD: Verify the target directory last 
 34b69d2eb7f97ea44f48c785d450c641107bc697 SUNRPC: Add svc_rqst_set_arg_len()
 e4328b18967eab5e0ea9ab29ffb801f47c957e0d SUNRPC: Move the receive bvec iterator setup out of svcsock
 aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+f5ca786c02126c61aa030b16eb64b6820483c1e7 NFSD: don't recall a LOCALIO client's own delegations
+fa5b4eee1b3fca85e49930449f5800f1cf79d0cc NFS: tell nfsd which client a LOCALIO open is for
+b3c8f930259d821dccf1e68d134f70e0f1b8628a pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 
---===============7584635472543245996==--
+--===============7511616549297649537==--
