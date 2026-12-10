@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8584390112583638627=="
+Content-Type: multipart/mixed; boundary="===============4961813088672668457=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:40 -0000
-Message-Id: <179686534086.3668956.10379672528062787149@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:43 -0000
+Message-Id: <179686534390.3669169.8620266571577727406@gitolite.kernel.org>
 
---===============8584390112583638627==
+--===============4961813088672668457==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-next
-    old: 679f0d7516bda4e5879f3159d9b086738ec2c231
-    new: aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e
-    log: revlist-679f0d7516bd-aecdd622fb4e.txt
+  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
+    old: 087d235d540917b4a1426d52f8701dfbb03a47ed
+    new: f08ca7d2651cf123f9d8f667f1794cc23352baad
+    log: revlist-087d235d5409-f08ca7d2651c.txt
 
---===============8584390112583638627==
+--===============4961813088672668457==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-679f0d7516bd-aecdd622fb4e.txt
+Content-Disposition: attachment; filename=revlist-087d235d5409-f08ca7d2651c.txt
 
-2654124951e8acf54f131e4da5a0939f80ea3075 bpf: Save irq flags on the stack when freeing a list head or rb root
 bbe01743fa7f4e231638acb14b17da9935b86771 gpiolib: fix inverted trace values in gpiod_get_array_value()
 d2ce7f0b08d3af55513312f7ad238bab81918ee8 ipv6: Honor suppress_prefixlength in fib6_lookup()
 bef8a579cfb341477b2eb594033cf91f4367fe1c net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
@@ -1050,5 +1049,6 @@ f4813a5da3c037b7b5709cacdea2be7a11193f7b NFSD: Verify the target directory last 
 34b69d2eb7f97ea44f48c785d450c641107bc697 SUNRPC: Add svc_rqst_set_arg_len()
 e4328b18967eab5e0ea9ab29ffb801f47c957e0d SUNRPC: Move the receive bvec iterator setup out of svcsock
 aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+f08ca7d2651cf123f9d8f667f1794cc23352baad SUNRPC: Bound a backchannel reply by its buffer length
 
---===============8584390112583638627==--
+--===============4961813088672668457==--
