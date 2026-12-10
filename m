@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2753815582921731237=="
+Content-Type: multipart/mixed; boundary="===============8192637039430733242=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:10 -0000
-Message-Id: <179686711052.3703695.2010207023930650699@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:14 -0000
+Message-Id: <179686711421.3703883.9358751479675285809@gitolite.kernel.org>
 
---===============2753815582921731237==
+--===============8192637039430733242==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,36 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/improvements
-    old: 8df638e8b0741c17ca9d6970ddbce2c286f74fe9
-    new: 5f5e550a30a72def3738b76ae804913bbb93fe0b
-    log: revlist-8df638e8b074-5f5e550a30a7.txt
+  - ref: refs/heads/kernel-6.12/nvme
+    old: cf7f42dbc433674182f6b368adc229c070440985
+    new: 5488af31200ede592bf360063aa0af8d5707d6aa
+    log: revlist-cf7f42dbc433-5488af31200e.txt
 
---===============2753815582921731237==
+--===============8192637039430733242==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8df638e8b074-5f5e550a30a7.txt
+Content-Disposition: attachment; filename=revlist-cf7f42dbc433-5488af31200e.txt
 
+a02b6490385baab1df418438dadf879d92542dee cxl/port: Bound switch decoder target array access by nr_targets
+080d4baf2d01c1c6b9d359bfccdc7cc8195fc808 ASoC: rt1015: make control calibration failures observable
+1f2f348810f2125c14f423f1250fa72724dd8f77 kernfs: don't repeat or skip an entry when readdir resumes
+57a96fad19543c0670040fede6774a3d86107478 ASoC: SOF: amd: fix amd_sof_acp_remove() teardown ordering
+090924130f3a8faffc100da578468ab8df0ec1b3 ASoC: SOF: amd: fix amd_sof_acp_probe() error unwind ordering
+2e5ff1a2d50772d796d8c276e766fa3afedb3b6c cxl/cdat: Fix uninitialized stack use in bandwidth gathering
+6c112bc45f5b87229eeb569097b14b937552a55f cxl/region: Unregister the pmem region when the bridge is unbound
+de73a9e886ceac2b5f656ae9d9ce9fca3c6b9aca drm/connector: hdmi: Handle reset() state allocation failure
+a12e41c052abc68ebfbea98f8c8b60f4eadcb667 i3c: mipi-i3c-hci: Process multiple IBIs per interrupt
+d557cd126601a73a8756b0b18e1aadfb702df67b mm/gup: honour FOLL_PIN in NOMMU __get_user_pages_locked()
+6b453e5e9af4edb5d329adba00b15dd0b3efb5ec wifi: rtl8xxxu: unwind incomplete receive startup
+af9282b67dac13a6278a70694cf2558149601a84 wifi: rtl8xxxu: preserve RX requests across recoverable transfer errors
+1686fb8e8abbd3994952a7b3762683f86cc1d579 crypto: qat - hold cfg->lock when accessing config sections
+ea3964844d40b97d8947d39d52c83acaca8e6967 serial: sh-sci: Unregister UART on sysfs setup failure
+49e6b0de165005abfbd167ba5e62076a4898b85e bpf: Keep target extended until its last freplace link detaches
+6acd70ced460317eb8d0dd8b5907b65292c59a42 bpf: Check fastcall stack contract once for all stack accesses
+4dfa266efbeb73f4f551163f3f83471ef3f545a8 bpf: Look at frame 0 when telling async callback entries apart
+47097a7392d0187d8c44aa1fe9ef44b074dd30b0 ASoC: mediatek: mt8188: fix clk leak on error in audsys_clk_register
+e254b23685ce3638605c0a80a72fcd8e9a9515d4 bpf: Adjust pc-relative insn copied into its own patch
 90bf9ec4c063f478a0a822f664b819eb0a7b4a00 bpf: Fix overflow of jump offset in may_goto expansion
 f5d3e5382dbca1a639fe124a38acd526155a5103 bpf: Don't converge a loop on an iterator that was created anew
 38a9243936ffec136ea1f2fc7747b7ebce190fa7 bpf: Fix uninit read for non-fetch atomics on partially spilled slots
@@ -1027,28 +1046,9 @@ c1c36c6277167394c81b3e15dff5283b3f21651c Revert "NFSD: Consolidate the revocatio
 b357b70591786e43f20594decc3db43a68ed1fb8 Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 82a4ad269f260cfea10adc72b17938e7c12a009b Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 174a6b7a6c455f161999bac0caea0118348e4102 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
-14b81ccbe260a505d4d56d834187fa7c8bf8c791 redhat/kernel.spec: fix kernel_meta_package
-8ee59536fd31ce9f4dcaf033ac5dae9b7c9db2ef redhat/kernel.spec: for .el8 verify that gettid() is missing
-ded03d30ef0e8f9fef257fddb079fc71b9bcbbb7 PCI: Batch BAR sizing operations
-eddb24fbfc8db6fec08d6fc0bdcfb4b8c5e17b23 PCI: Fix BUILD_BUG_ON usage for old gcc
-d2bcf1c4f217d751294c29fb181ce0ca07068c27 arm/bL_switcher: Use kthread_run_on_cpu()
-b03263f3fd38664198bb467f33b0cb25b403789c soc/qman: test: Use kthread_run_on_cpu()
-81785a32ce2adb4662807b3ffea1e3689025f963 kallsyms: Use kthread_run_on_cpu()
-f0475fb614c78b29cc020d136f5666391cb5d9d2 lib: test_objpool: Use kthread_run_on_cpu()
-27c3f641d129615267391c83634a83414db0765d arm64: Exclude nohz_full CPUs from 32bits el0 support
-cf0fa26cf75bebf970733d1fd5d3f4a6816feac4 sched,arm64: Handle CPU isolation on last resort fallback rq selection
-7373ed7acc48b35cd758324d9d16e325cecee2c8 kthread: Make sure kthread hasn't started while binding it
-96ad6de1629e1a12c5018ad8f33a25c097faad56 kthread: Default affine kthread to its preferred NUMA node
-ef83911c691cb2ce060fda2ac6c713bb3ec7377b mm: Create/affine kcompactd to its preferred node
-ded0d2c7f56700167126365c360e050235691cda mm: Create/affine kswapd to its preferred node
-d2b42d03b05afab3e0ce707896cd87fc71c37885 kthread: Implement preferred affinity
-9ef774fbe6bf1e95c9425c260f4ddc27eacca327 rcu: Use kthread preferred affinity for RCU boost
-defcc1780863272abb9275538ae463a9ac02caca kthread: Unify kthread_create_on_cpu() and kthread_create_worker_on_cpu() automatic format
-2415699cdfd6910505f52ba59fd908a251826f87 treewide: Introduce kthread_run_worker[_on_cpu]()
-868d389586b3f2d104eb435a3066da5b80ea0580 rcu: Use kthread preferred affinity for RCU exp kworkers
-27c9686f040c5011f938038fd4d34605845c87bd kthread: modify kernel-doc function name to match code
-9f7b699e19731fc8c90b6ebea64d6e15cede4121 crypto: x86/crc32c - simplify code for handling fewer than 200 bytes
-7ff1b78b42c39eec5ab26be4bdb293a806482fb0 crypto: x86/crc32c - access 32-bit arguments as 32-bit
-5f5e550a30a72def3738b76ae804913bbb93fe0b crypto: x86/crc32c - eliminate jump table and excessive unrolling
+0fd4ed3d9b8f89ab23e8c843a26b072e8e1cb4ad redhat/kernel.spec: fix kernel_meta_package
+1b96cb2c47180a779034bc4b32fbef51fb24c235 redhat/kernel.spec: for .el8 verify that gettid() is missing
+a710a16f48f1ce7cf34677da765cc3586cdeaaf4 Reapply "nvme: make keep-alive synchronous operation"
+5488af31200ede592bf360063aa0af8d5707d6aa Revert "nvme-fabrics: fix kernel crash while shutting down controller"
 
---===============2753815582921731237==--
+--===============8192637039430733242==--
