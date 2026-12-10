@@ -1,37 +1,44 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/lsm
-Date: Thu, 10 Dec 2026 01:48:12 -0000
-Message-Id: <179686729265.3712970.8094143721599874712@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============2700719170430957831=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 10 Dec 2026 01:51:18 -0000
+Message-Id: <179686747840.3717183.17235266802365740698@gitolite.kernel.org>
+
+--===============2700719170430957831==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pcmoore/lsm
-user: pcmoore
+repo: pub/scm/linux/kernel/git/netdev/net
+user: willemb
 changes:
-  - ref: refs/heads/dev
-    old: 6628e7d4c6b25c8d18f1345e3a20d21829aae7e4
-    new: 187dd79656e22da60ca449d4c420ee23fe81e95e
-    log: |
-         187dd79656e22da60ca449d4c420ee23fe81e95e lsm: remove unused lockdown audit data
-         
-  - ref: refs/heads/next
-    old: b16087bef923af12425efffd4f5add4e1b48ca21
-    new: 57df24dbaf1f30f2ed8ccbc23f11dcb949a38202
-    log: |
-         6fcbf4d870209160f85553f3c8dacef771cec0c0 safesetid: use real GID for GID policy lookup
-         187dd79656e22da60ca449d4c420ee23fe81e95e lsm: remove unused lockdown audit data
-         204c81226dc2d699bb6bf4b399fc0bcbc9146c76 Automated merge of 'stable-7.4' into 'next'
-         18dc6da8d544626f73bd59e1666cdb7cfb625279 Automated merge of 'topic-7.5-01-lsm_init_ns_alloc' into 'next'
-         8dfd3a52167a7812828897bffb50cb9252c8696b Automated merge of 'topic-7.5-02-lsm_ns_free_change' into 'next'
-         443039c57f2da78e99d4b8cc80aea04b98b653a9 Automated merge of 'topic-7.5-03-lsm_foll_force' into 'next'
-         57df24dbaf1f30f2ed8ccbc23f11dcb949a38202 Automated merge of 'dev' into 'next'
-         
-  - ref: refs/heads/stable-7.4
-    old: cd045136b894113ca6e2a828738ba7c9a018723e
-    new: 6fcbf4d870209160f85553f3c8dacef771cec0c0
-    log: |
-         6fcbf4d870209160f85553f3c8dacef771cec0c0 safesetid: use real GID for GID policy lookup
-         
+  - ref: refs/heads/main
+    old: 39938b43216c6b673630304413616042d6cced3f
+    new: c6200c8035ef341800264128530210056f498f15
+    log: revlist-39938b43216c-c6200c8035ef.txt
+
+--===============2700719170430957831==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-39938b43216c-c6200c8035ef.txt
+
+173237d180cff39879b057f3498ded6468dd33ca ipv6: rpl: fix skb->csum updates in ipv6_rpl_srh_rcv()
+322fe17ee64e65bab4788a68f40879fe700a54ba ipv6: rpl: unclone the skb before modifying the packet
+e738d9871723ca5428792a9ecdf5cab7e2c9eeb6 Merge branch 'ipv6-rpl-fix-skb-csum-and-unclone-the-skb'
+90184cf628a974db485023fa033338c56cfb51c7 usbnet: don't lose rx mode updates that arrive during set_rx_mode()
+79356be1f0a4eec8912e22472257381332328db5 tipc: fix memory leak on error path in tipc_mcast_xmit()
+542ad8622023155ced4f0b57d24226563a89d405 ipv6: Do not insert a route whose nexthop device left the netns
+8fe5b963ebd5b51df301f70ce2c686987df3af32 tipc: check the monitor record length before reading it
+c6a428a9770d6f8a0c66760452fc207d1788b82f tipc: reject implicit connection using service-range sent from connection-oriented socket
+9cb17d13b7c6afbfa9e8e3d023b76decde88dcee tipc: reject SYN sent from a connection-oriented socket to a datagram server
+21b3ae89cfd98ef43d9f696a23e8f20c524ed4e0 Merge branch 'tipc-reject-invalid-use-cases-in-connection-oriented-client-server-communication'
+dae571a943d6913581c689524bbc9cf19e6e8f67 ice: fix DPLL registration on boards without the SMA clock mux
+5173a63cb747b8fdfa4f546583e234f02b402c88 ice: skip the SW pin description on boards with generic DPLL pins
+124426bc4910d2c6a2c84535ba0d40dca0cb756e Merge branch 'ice-dpll-init-fixes-for-e810-timing-boards'
+c6200c8035ef341800264128530210056f498f15 sctp: use GFP_ATOMIC for ASCONF primitives
+
+--===============2700719170430957831==--
