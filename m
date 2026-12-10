@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/linux-fbdev
-Date: Thu, 10 Dec 2026 17:09:13 -0000
-Message-Id: <179692255322.732284.7630364666636624534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 10 Dec 2026 17:12:57 -0000
+Message-Id: <179692277797.734399.14553172169868367666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/deller/linux-fbdev
-user: deller
+repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: jack
 changes:
-  - ref: refs/heads/for-next
-    old: f33df0c92b4a4862ca35474133f7fe0166d60489
-    new: 4739cb63ce2e984c67635108cea8cc80c5146d6a
+  - ref: refs/heads/for_next
+    old: cf6df6ba8a5b3f61cc03771844cf71ac98580b14
+    new: 252f2aa6a113d1aee1a42bb87981e7e013631b08
     log: |
-         c122ad5c91542605be64162b29389300dc992bbd fbdev: aty128fb: Fix the pcim_request_region() checks
-         36cfc4a84be5d8743df3d7e4e1f4bfcb851d2401 fbdev: omapfb: lcd_mipid: Fix leaks of md and the reset GPIO
-         4739cb63ce2e984c67635108cea8cc80c5146d6a fbdev: pxa3xx-gcu: set resource_mem before misc_register()
+         692c664660af88a5b5987561058cac2a9f600d34 fsnotify: use rcu_access_pointer() to test the mark connector pointers
+         252f2aa6a113d1aee1a42bb87981e7e013631b08 Pull fsnotify RCU access annotation fixes.
          
