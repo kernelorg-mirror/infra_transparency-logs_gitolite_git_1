@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6805507142233952170=="
+Content-Type: multipart/mixed; boundary="===============7483742524155546088=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:21 -0000
-Message-Id: <179686532124.3667834.16517171308086055153@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:25 -0000
+Message-Id: <179686532546.3668059.13005615647773528269@gitolite.kernel.org>
 
---===============6805507142233952170==
+--===============7483742524155546088==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,45 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4
-    old: 067992b0261701eb26fc8b0fb991225bd719eab8
-    new: 9ff721cfe146856e8d03d6edd0286376035633cb
-    log: revlist-067992b02617-9ff721cfe146.txt
+  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
+    old: 8c22c600db010ee43870af5a91b50eea6a1f38aa
+    new: ba796559e52cf051177f0f14c411389318295bfe
+    log: revlist-8c22c600db01-ba796559e52c.txt
 
---===============6805507142233952170==
+--===============7483742524155546088==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-067992b02617-9ff721cfe146.txt
+Content-Disposition: attachment; filename=revlist-8c22c600db01-ba796559e52c.txt
 
-9ecc698e25eab812c09ecb7991f013468f2348ed s390/dasd: Fix typo 'immediatly' -> 'immediately'
-65ee75cf1b3ccf056912373f215847b2704fded0 s390/dasd: Re-initialize RCD buffer with "V1.0" before every start
-1240c8b394094a9c4d8a819b1cc0d40b77b0727a sched_ext: Fix ops.enqueue/dispatch() calls before ops.cpu_online()
-46eeab6acabd395c5367cd39f45659d1641b923d ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES
-659edcc3e1d484696c1db68700e882b43db79e2f ksmbd: skip metadata-only opens in sharing checks
-02a44a9bc5e6c58140e60a5784e4d1b495a3aff7 ksmbd: skip metadata-only stream opens in the delete check
-cb528d79d9f15a47f87406ab7f3c0030998d5bfe gpio: mvebu: name regmaps to fix debugfs collisions
-b267e6dc9dc4a85abec2cf3f5f3d3fad59bbe8cd gpio: mvebu: fix sleeping-while-atomic in mvebu_gpio_level_irq_mask()
-21d5ed5caf3fcf1d0588e0a41470acf551c342ba NFSv4: wake blocking lock waiters when a delegated lock is released
-012df0a5272d57045c9351c31337dcc8e3e02a1b ext4: don't track metadata buffers on an inode during fast commit replay
-29f3bb41bb310a9731bcbfccca5facb0e6805216 ACPI: PM: Avoid initializing power management for absent devices
-b93436c579eff316b7ad99a10f9de8ac917c1e6f Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
-559b8d2cf59d26f6cbf826cde849ec8c796f83cb smb: client: remove commented-out cancel_*_requests() calls
-2504375fac5771807ffee85023e1efe3649155e2 smb: client: don't fail writeback preparation if the task is dying
-07d02c61434fb3ce4ccca640877c8d2a59d87721 smb: client: retry writeback after losing the connection, share or handle
-58d372071f1f2ca1a8683d43e7433e34a459f2f9 smb: client: let umount -f stop waiting for reconnects on hard mounts
-c9489b31f2138e6b288d53c140239cbc65907ba7 smb: client: don't replay handle reopens inside SMB2_open()
-2032a1f0dfb9a9c6efca636298a06d49067e75e2 w1: w1_therm: lock the list of slaves for the bulk read
-abc12eb6c0353228a736f6f87e44724ceb2a57e2 ipvs: read flags and seqs in master atomically
-560d65fbe4d37378d2ea341555c30475d58fc0e3 ipvs: honor the overload state and do not enter it forever
-5c0177723446d06e5ebaebe509c6883f246d5435 btrfs: fix the fsverity callback where unexpected range is verified
-82dab002b428c790720197f9326d27751defc041 usb: xhci: fix typos in comments
-9101e54f1b5c5f82e031900d0fcfdcbf5e23f132 xhci: give back TDs and clean up ep0 after disconnect
-66d22556db978a72f93ab8020b7d405d173a29b6 xhci: keep port link_inactive and connected flags in sync when polled
-09d21a7aab2c74a4499610f47edb711f3c02ff74 Revert "wifi: ath10k: Stop unanswered temperature reads"
-ad8462d7c0b92c0c46d3970d0655f4f3b1ea49aa tpm: Call cmd_ready/go_idle for each command transmission
-3242b861b9465e874eb6b613faa4b44c8dd842b0 firmware: arm_scmi: Update ARM_SCMI_HAVE_TRANSPORT rationale
-70d1655c0fbfa875605cd475ce380ee3d8480390 arm64: dts: arm: corstone1000-a320: Fix GIC redistributor region size
 54c4d5c14064c241dffd9904e7f8e8d27b586d78 firmware: arm_ffa: Compare notify_id when looking up notifier callbacks
 4e1d85e5564b308b21926b2708d7c5816d7c64ae firmware: smccc: Provide stubs for HAVE_ARM_SMCCC_DISCOVERY=n
 6db04a6bcba068b615b6017a57fcc96ed56976ca irqchip/gic-v3: Select HAVE_ARM_SMCCC_DISCOVERY only on arm64
@@ -1050,5 +1022,33 @@ bc9bdb881e21a35e0e27fb21ab613896df63edb9 NFSD: Refactor NFSv2 directory cookie e
 74344ba56d3c0dfa59128d7753d14650ee1de8b8 NFSD: Use xdrgen XDR functions for NFSv2 READDIR results
 aa15ec69db790fd6fa91158940929653a10d9b7b nfsd: Fix id-to-name cache entry leak in idtoname_parse()
 9ff721cfe146856e8d03d6edd0286376035633cb SUNRPC: use assign_bit() where applicable
+404d998e0c0a4deae5b7853191d7f712d5046825 userns: pass const uid_gid_map in lookup helpers
+ea1509043ce709f1d38c18e8e370e2c1c5ab1041 fs: port mnt_idmap_{get,put}() to const mnt_idmap
+c4d5bf1adb060613b64831971331e828c36eb468 fs: port vfs{g,u}id helpers to const mnt_idmap
+b7cb26b1fdb27deed62eb4bcae8b9647e1d1feaa fs: port fs{g,u}id helpers to const mnt_idmap
+6f8e02360579e729b60238ca1b5078b45bef0477 fs: port i_{g,u}id_into_vfs{g,u}id() to const mnt_idmap
+135cc1bc2750318d4f3c44de7fcd68a93131be53 fs: port i_{g,u}id_{needs_}update() to const mnt_idmap
+730d15bb8c4d9c4c2bd1f82bf344655617f2600d quota: port to const mnt_idmap
+7647e005f059373d49aceb2729166e87bbe2b280 fs: port privilege checking helpers to const mnt_idmap
+13152b0a9961e8ac4e7332ffc38f1e704e819948 fs: port inode_owner_or_capable() to const mnt_idmap
+daaadf70282dfad2140b7d100d31251cbcadd278 fs: port inode_init_owner() to const mnt_idmap
+fc773f98774b1871a10bfdc10cb8616e67c14f28 fs: port acl to const mnt_idmap
+3fd37c8d91e204f01decfd9135f421f23a9994f8 fs: port ->permission() to pass const mnt_idmap
+9c7a8c6ea968ea69d0038de3dc9c837824b99905 fs: port xattr to const mnt_idmap
+601e6e969da62d911252e3ca2a50a38c5fabdf89 fs: port ->fileattr_set() to pass const mnt_idmap
+f2b3874c5d3199cae4726091ec678402e84e2a20 fs: port ->set_acl() to pass const mnt_idmap
+1891ce69e76e1e34ff933849bf27595e62d781f1 fs: port ->get_acl() to pass const mnt_idmap
+cf610368245d5e571ffc9c8b7b287c086786ea3c fs: port ->tmpfile() to pass const mnt_idmap
+24a2999697b65bc155c2276696b7dccf26bb1488 fs: port ->mknod() to pass const mnt_idmap
+9c041d455097207dbc48a05759ef184e429f184a fs: port ->rename() to pass const mnt_idmap
+4ad3560d3d20c14b14c1510fdaaa1c71d42da436 fs: port ->mkdir() to pass const mnt_idmap
+0792f3190110f22a052d4cb4cff2c50ae555a105 fs: port ->symlink() to pass const mnt_idmap
+7846200f58dd1bc9e09074f2786a119d162b066d fs: port ->create() to pass const mnt_idmap
+74ec58a0511b568141331bfa8eb239bb815202df fs: port ->getattr() to pass const mnt_idmap
+7bfe283584492c147af73af4e3ea13104d0075c4 fs: port ->setattr() to pass const mnt_idmap
+12c625320ca2ade3d37a1e4b2652c9fe28515cbc fs: port vfs_*() helpers to const mnt_idmap
+b2dd11f42f794a496707fd6859efaec496a1e292 fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
+24d0d7b7910c461bab4a8da359526c96af193ef1 fs: make nop_mnt_idmap and invalid_mnt_idmap const
+ba796559e52cf051177f0f14c411389318295bfe splice: emit a single fsnotify access event per NFSD READ
 
---===============6805507142233952170==--
+--===============7483742524155546088==--
