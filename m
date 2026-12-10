@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 10 Dec 2026 11:02:41 -0000
-Message-Id: <179690056176.133423.2391512806292209371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ojeda/linux
+Date: Thu, 10 Dec 2026 11:04:36 -0000
+Message-Id: <179690067657.134660.8785993341865401158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/ojeda/linux
+user: ojeda
 changes:
-  - ref: refs/heads/main
-    old: 6e77b9b10d84bad95e45af17916505a31968f9f4
-    new: 74dc3c3189899f71375c338de32aa49bcdafb264
+  - ref: refs/heads/rust-next
+    old: 60049f3f6403c5fabf12f777519879bece83180b
+    new: 9950642ea42be282b78454b9462c58f554983f88
     log: |
-         74dc3c3189899f71375c338de32aa49bcdafb264 net: mana: Handle CPU-less NUMA nodes when assigning IRQ affinity
+         9e6d74a2111f23baf4268a94786d7fedfaa8553d rust: compiler_builtins: Fix silent trap in prohibited intrinsics
+         ae99ffc106dde072616ba40d4ab7d6350c1d9cc6 rust: generalize `build_error` to `const_eval_select`
+         9950642ea42be282b78454b9462c58f554983f88 rust: const_eval: add `#[const_only]` attribute
          
