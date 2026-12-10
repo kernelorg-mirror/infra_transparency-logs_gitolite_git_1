@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 10 Dec 2026 14:56:19 -0000
-Message-Id: <179691457969.406437.16457627877777273507@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 15:00:05 -0000
+Message-Id: <179691480563.408511.8488072454541937917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,9 +12,8 @@ repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
   - ref: refs/heads/asoc-7.4
-    old: 3bb8ef7119298ae3e24cc787d719dd79b60546e1
-    new: 2a1196d87f692f953c44a54b9635b0c9f0fb1bd1
+    old: 2a1196d87f692f953c44a54b9635b0c9f0fb1bd1
+    new: 06782353e43de6d9e1d1157dfc3069401e0cde35
     log: |
-         003443a318c76f1558ac18eb3426b174c941a900 ASoC: Intel: soc-acpi-intel-rpl-match: add rt722 l0 support
-         2a1196d87f692f953c44a54b9635b0c9f0fb1bd1 ASoC: Intel: sof_sdw: Add quirk for HP OMEN 16 board 8A4D
+         06782353e43de6d9e1d1157dfc3069401e0cde35 ASoC: amd: acp-config: Add DMI override for MSI Claw A8 BZ2EM
          
