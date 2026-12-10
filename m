@@ -1,16 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kuninori.morimoto.gx/linux
-Date: Thu, 10 Dec 2026 03:58:49 -0000
-Message-Id: <179687512990.3839700.7707577679201572413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 10 Dec 2026 04:01:59 -0000
+Message-Id: <179687531925.3843647.4891289463343170023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kuninori.morimoto.gx/linux
-user: kuninori.morimoto.gx
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
-  - ref: refs/heads/renesas-slts/v6.12.120-2026-12-10-sparrow-hawk
-    old: 0000000000000000000000000000000000000000
-    new: c059c31deaff16edd0cd9248cdfe13bd8894a54e
+  - ref: refs/heads/master
+    old: a620ef9a67fa46e7615542039d555624577fca05
+    new: b44c1fbc3808f72bebf59bad1cc1a00594b7d715
+    log: |
+         6cb77df9583a1c8275f4d422d6f366fb4936e2c1 bpftool, selftests/bpf: Use GCC's __arena keyword for the BPF arena
+         f12ba71aa06201ac4bb5e7214cf58abe369994a5 selftests/bpf: Run the arena tests with GCC's __arena keyword
+         b44c1fbc3808f72bebf59bad1cc1a00594b7d715 Merge branch 'bpf-use-gcc-s-__arena-keyword-for-the-bpf-arena'
+         
