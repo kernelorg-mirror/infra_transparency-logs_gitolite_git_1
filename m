@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8192637039430733242=="
+Content-Type: multipart/mixed; boundary="===============8046978067516232798=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:14 -0000
-Message-Id: <179686711421.3703883.9358751479675285809@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:18 -0000
+Message-Id: <179686711854.3704030.18440926896943637059@gitolite.kernel.org>
 
---===============8192637039430733242==
+--===============8046978067516232798==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nvme
-    old: cf7f42dbc433674182f6b368adc229c070440985
-    new: 5488af31200ede592bf360063aa0af8d5707d6aa
-    log: revlist-cf7f42dbc433-5488af31200e.txt
+  - ref: refs/heads/kernel-6.12/mm
+    old: b6da79e98e3880828d4d07a54d2deaeb9a49301d
+    new: 3b22d0be0aac101991b499a84d065c2e23cd66e4
+    log: revlist-b6da79e98e38-3b22d0be0aac.txt
 
---===============8192637039430733242==
+--===============8046978067516232798==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-cf7f42dbc433-5488af31200e.txt
+Content-Disposition: attachment; filename=revlist-b6da79e98e38-3b22d0be0aac.txt
 
-a02b6490385baab1df418438dadf879d92542dee cxl/port: Bound switch decoder target array access by nr_targets
 080d4baf2d01c1c6b9d359bfccdc7cc8195fc808 ASoC: rt1015: make control calibration failures observable
 1f2f348810f2125c14f423f1250fa72724dd8f77 kernfs: don't repeat or skip an entry when readdir resumes
 57a96fad19543c0670040fede6774a3d86107478 ASoC: SOF: amd: fix amd_sof_acp_remove() teardown ordering
@@ -1046,9 +1045,10 @@ c1c36c6277167394c81b3e15dff5283b3f21651c Revert "NFSD: Consolidate the revocatio
 b357b70591786e43f20594decc3db43a68ed1fb8 Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 82a4ad269f260cfea10adc72b17938e7c12a009b Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 174a6b7a6c455f161999bac0caea0118348e4102 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
-0fd4ed3d9b8f89ab23e8c843a26b072e8e1cb4ad redhat/kernel.spec: fix kernel_meta_package
-1b96cb2c47180a779034bc4b32fbef51fb24c235 redhat/kernel.spec: for .el8 verify that gettid() is missing
-a710a16f48f1ce7cf34677da765cc3586cdeaaf4 Reapply "nvme: make keep-alive synchronous operation"
-5488af31200ede592bf360063aa0af8d5707d6aa Revert "nvme-fabrics: fix kernel crash while shutting down controller"
+b764dc3014293d807dcafde2dbce1128ae70c92c redhat/kernel.spec: fix kernel_meta_package
+2634a86fa13d2210674063375b711d9336a025a0 redhat/kernel.spec: for .el8 verify that gettid() is missing
+c8965aeea5e55d5cc5517fc331cff263eb245473 filemap: filemap_read() should check that the offset is positive or zero
+91c45eaeeaa0c72100a17b6bb73cff0559d8fa1f mm/filemap: don't call folio_test_locked() without a reference in next_uptodate_folio()
+3b22d0be0aac101991b499a84d065c2e23cd66e4 filemap: move prefaulting out of hot write path
 
---===============8192637039430733242==--
+--===============8046978067516232798==--
