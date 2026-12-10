@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3727597901291039855=="
+Content-Type: multipart/mixed; boundary="===============3740045174063017535=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:16:10 -0000
-Message-Id: <179686537091.3671593.9279389426235090456@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:16:13 -0000
+Message-Id: <179686537383.3671908.5732861737819143362@gitolite.kernel.org>
 
---===============3727597901291039855==
+--===============3740045174063017535==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,28 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
-    old: ed1eeaa125953050c81e5f0e33f5afb0b576e645
-    new: 2e722308c980cb80f643dd32db76bc98c09ad45b
-    log: revlist-ed1eeaa12595-2e722308c980.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-rdma
+    old: 25799686b309f2d9883a1a4f94048444b79b3801
+    new: 0be506539691cb970024bb5f28223af60c245eb8
+    log: revlist-25799686b309-0be506539691.txt
 
---===============3727597901291039855==
+--===============3740045174063017535==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ed1eeaa12595-2e722308c980.txt
+Content-Disposition: attachment; filename=revlist-25799686b309-0be506539691.txt
 
+cb528d79d9f15a47f87406ab7f3c0030998d5bfe gpio: mvebu: name regmaps to fix debugfs collisions
+b267e6dc9dc4a85abec2cf3f5f3d3fad59bbe8cd gpio: mvebu: fix sleeping-while-atomic in mvebu_gpio_level_irq_mask()
+21d5ed5caf3fcf1d0588e0a41470acf551c342ba NFSv4: wake blocking lock waiters when a delegated lock is released
+012df0a5272d57045c9351c31337dcc8e3e02a1b ext4: don't track metadata buffers on an inode during fast commit replay
+29f3bb41bb310a9731bcbfccca5facb0e6805216 ACPI: PM: Avoid initializing power management for absent devices
+b93436c579eff316b7ad99a10f9de8ac917c1e6f Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
+559b8d2cf59d26f6cbf826cde849ec8c796f83cb smb: client: remove commented-out cancel_*_requests() calls
+2504375fac5771807ffee85023e1efe3649155e2 smb: client: don't fail writeback preparation if the task is dying
+07d02c61434fb3ce4ccca640877c8d2a59d87721 smb: client: retry writeback after losing the connection, share or handle
+58d372071f1f2ca1a8683d43e7433e34a459f2f9 smb: client: let umount -f stop waiting for reconnects on hard mounts
+c9489b31f2138e6b288d53c140239cbc65907ba7 smb: client: don't replay handle reopens inside SMB2_open()
 2032a1f0dfb9a9c6efca636298a06d49067e75e2 w1: w1_therm: lock the list of slaves for the bulk read
 abc12eb6c0353228a736f6f87e44724ceb2a57e2 ipvs: read flags and seqs in master atomically
 560d65fbe4d37378d2ea341555c30475d58fc0e3 ipvs: honor the overload state and do not enter it forever
@@ -1035,20 +1046,9 @@ efa0b4bade86d801c3db134233ca89770303cbf0 nfs4.2: add UNCACHEABLE_DIRENT_METADATA
 63109d9bbbb6600db7087201b892b840854caa29 NFSv4/flexfiles: drop NFS4_FF_MIRROR_STAT_AVAIL
 3617627500490abbf59e396d1d1570f66bbe9fe7 NFSv4/flexfiles: rotate LAYOUTSTATS reporting across a mirror's stripes
 b111a16cd31682d506abf44f188833121b17e2e3 NFSv4/flexfiles: share one helper for the start of a read and a write
-655a77a7e565f92c1bafbf8572d94934a2a5f3a0 NFS: don't take inode->i_lock twice per direct I/O for the opening owner
-5d8fd1abcd58dab2d05af4d39347f835880604bd NFS: take inode->i_lock in O_DIRECT write completion only when needed
-b08cf0eca80938d74c573887a7d9b0a26b77dcc3 NFS: skip inode->i_lock for WRITE replies that cannot change the inode
-f1ecb0f5871d032a662ac5a279d2d73138087387 NFS: don't take inode->i_lock to re-mark a stale atime
-448077bfb8a30cad1f9e2470deb66a30f5124926 NFS: check for a delegated atime before taking inode->i_lock
-71cfe303e7d84c47c76c8beff74b331d1c1b2668 NFS: skip inode->i_lock when a delegated timestamp is already current
-2148bc3fae2f658ab721133befccbdfd8ba04005 pNFS/flexfiles: don't take inode->i_lock to release empty commit info
-b729c1f8bcfa176e25418b01e5348d70ea089217 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-e0d3c3abcede8206aafc4a79914977bb6d6f6bf1 pNFS/flexfiles: don't dirty the layout segment on every data server RPC
-6e625ea1fbe91821304639ede89a431e202888f8 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
-d4a6acee88d5e0c20e7ef7a22a93bac29720a6fa NFS: finish stable O_DIRECT writes without the nfsiod round trip
-41309203d6451ad1e606f19593b84bfc9c638409 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
-1bf535cac046552369f8ba2ac50856777e322b37 pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
-ccce23f513d9449332e337b121f87abc643777d7 pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
-2e722308c980cb80f643dd32db76bc98c09ad45b pNFS: hand the page I/O descriptor's layout segment reference to the header
+e648852688bfc443e1d6c528a73e5033f7b416df xprtrdma: Allow reclaim when allocating a transport's initial requests
+5bcd7e5c13b47b3dba10049545878986393a05ee SUNRPC: Do not abandon the remaining nconnect transports after one fails
+c389363a3679acd505cfb8946d940d58da5ad135 pNFS: Report a data server left on a non-preferred transport
+0be506539691cb970024bb5f28223af60c245eb8 xprtrdma: do not clamp the FRWR depth below one chunk
 
---===============3727597901291039855==--
+--===============3740045174063017535==--
