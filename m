@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3729150427220274179=="
+Content-Type: multipart/mixed; boundary="===============3367808877514761284=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:57 -0000
-Message-Id: <179686715722.3706039.13279273067323482392@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:01 -0000
+Message-Id: <179686716133.3706230.15816745237939317056@gitolite.kernel.org>
 
---===============3729150427220274179==
+--===============3367808877514761284==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.18-3
-    old: 76258ff19fc13ba8350fbfa7095b71ce6c9ee159
-    new: ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019
-    log: revlist-76258ff19fc1-ffb4a6147b0c.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-1
+    old: d2da7a5e5912d92e3d4a42424350cea1a71021fe
+    new: fabb0a135f8f03c10a75dbf2d2df9e6ebc39c5f7
+    log: revlist-d2da7a5e5912-fabb0a135f8f.txt
 
---===============3729150427220274179==
+--===============3367808877514761284==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-76258ff19fc1-ffb4a6147b0c.txt
+Content-Disposition: attachment; filename=revlist-d2da7a5e5912-fabb0a135f8f.txt
 
-a01ae7ed3f8f3607bbbb2225e1020e36519b4470 xsk: defer software checksum until the skb is complete
-66ee4e8418ada4dc8a4ac6d8b564a7a3791dd662 cpufreq: Improve suspend-resume synchronization
-8af5330ce2be6f9ddd1243ebe72f83d94c95c150 tpm: flush timeout work outside buffer_mutex to avoid deadlock
-914e8a6085b99f72f21292150a16d7ee9b0c6d47 spi: tegra210-quad: Track DMA mapping state
-3824fd27006ac86d860c5d2898ae2b0075ae5635 watchdog: npcm: Remove unnecessary NULL check before clk_prepare_enable/clk_disable_unprepare
-aba8a64593cf4782ae4659b6520adf1adede6600 watchdog: npcm: fix clock prepare leak when setting timeout on a running watchdog
-a9056098396c0792c7758587c3aeff4b11c45817 tracing/probes: Enable newly appended probe when target event is enabled
-42d6728a39a11a2c2c51d3d968cf5d8e74e1ddf8 tracing/probes: Fix missing BTF kind checks in char pointer/array helpers
-7f03cd4ad91dac2193e45be861bfdd0f810e8e82 xfrm: Don't clobber inner headers when already set
-2b83faa5668421ad8007fb9d32160626ea17a2a5 Bluetooth: hci_core: Fix not checking skb length on hci_scodata_packet
-c6d5bd17843ce8b9b473800b64f4d76ea3f5f534 mtd: core: avoid double-free of OTP NVMEM device
-370b6ca4c9ac5e42be80c798ffddc9a487a11908 bpf: Introduce jit_required flag and remove bpf_prog_has_kfunc_call()
-80ba4e88d4f1d1b360ef419ed67e4003e39e115a bpf: Reject programs with inlined helpers if JIT is not available
-8914fe6db35d47af045797289817ce870d047194 bpf: Disallow interpreter fallback for arena-related insns
-87d068da500d7002c85ec0e59cc3334f518f026c bpf: Disallow interpreter fallback for BPF_ADDR_PERCPU insn
-e50a5117c86d43ace6718d2673ddf1aa0d159861 mm/page_alloc: don't increase highatomic reserve after pcp alloc
-2c654f23b98cdee62830a05ea0735bc318d8c996 mm/page_alloc: use existing highatomic reserves on the buddy fastpath
-95ad4843183d7565a7bc949e129df98b6148e6fc xprtrdma: serialize unmap_sync with xprt_disconnect
-a03da0e0608d0e0e05a45475efd39d2f8238ecb9 gve: Fix race between stats query and queue reconfig
-d01859a9a2b85bbc8fe05dc3e6df280668bbfa4d gve: Block invalid ring sizes when device options are 0
-8ba9d94e48fdd4951645e806af24d75ba9a7de7d net: wait for in-flight device unregistrations before netns dismantle
-6a81299878ff576ea819f248523774b434f59df2 ksmbd: pin parent dentries in SMB2 CREATE ACL path
 5d404ee87a160797b940ab526efa12d82bd1e603 ksmbd: refuse to read a handle that is not open for reading
 1d88e56b15f73c3c46710aad90ea96b3444cb304 tracing/probes: Fix BTF bitfield parsing and out-of-bounds buffer write
 9393458f8c880ac38378d1265165173476c8f32e comedi: comedi_bond: Fix leak of opened device references
@@ -1050,5 +1028,27 @@ c2ffab3b9b6701ae262bfe65ae8a3965284507e7 nfs/localio: do not issue misaligned DI
 4610aeb46edcdc7a724f6c7b557e9f3a4f7f0f2d simplify fuse_atomic_open()
 7ab52d4e926d262c0c99806e180744cd3ae22aea simplify gfs2_atomic_open()
 ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019 slightly simplify nfs_atomic_open()
+c054b8b04e29b498f34dbf9cdc19bb1222a22723 fs/nfs: fix missing declaration of nfs_idmap_cache_timeout
+78072a4bbc849167e5676ff451d42f85f54c1bc2 Pass parent directory inode and expected name to ->d_revalidate()
+fbf8985e6753f3f662b5134807e87a14343e0f3c afs_d_revalidate(): use stable name and parent inode passed by caller
+60ab54001038cbf40bf39a32cae25966fc53c711 ceph_d_revalidate(): use stable parent inode passed by caller
+727b85c6c79d5f317b50d2d92ac66fde3ada0272 ceph_d_revalidate(): propagate stable name down into request encoding
+1af91d3565e1b8ae1230ef9d9bcc9efd8c15f2ec fscrypt_d_revalidate(): use stable parent inode passed by caller
+5122ffa2b21b0f993c996b61e6845482861384ab exfat_d_revalidate(): use stable parent inode passed by caller
+ca251b4871fdbdf0e9d9117d4ba26a21c502659d vfat_revalidate{,_ci}(): use stable parent inode passed by caller
+d5d4cd5b60ad8bfa11e5033a00f0beafe5ebf325 fuse_dentry_revalidate(): use stable parent inode and name passed by caller
+9412e0a79e2ee67a61bdbff29d73c9e5b04eb999 gfs2_drevalidate(): use stable parent inode and name passed by caller
+dfad96bd314a89dd44cd8ae17b337382969b3baf nfs{,4}_lookup_validate(): use stable parent inode passed by caller
+b822837fb5fd183214ba07016e995cf6f1f142b7 nfs: fix ->d_revalidate() UAF on ->d_name accesses
+e036544c3068051def467a61c122841de2bd8893 ocfs2_dentry_revalidate(): use stable parent inode and name passed by caller
+0c7334fa4880a2410a07438c3ee6d5c060f3ebc4 orangefs_d_revalidate(): use stable parent inode and name passed by caller
+752e43fa19c95d62dcb39837f1a02584f6bbcc30 nfs: constify path argument of __vfs_getattr()
+203e51a7e2a2747e266295d66e1ee52548463918 NFSv4.1: pass transport for callback shutdown
+d411a55935f612763fbb29ee724973a6defc6b1b SUNRPC: cleanup common code in backchannel request
+b646ce1049254f403d85613343d797a963bd08a0 SUNRPC: new helper function for stopping backchannel server
+bf68c86dd7ce9f2d82edd6ababb30c015f98f21c NFSv4.1: protect destroying and nullifying bc_serv structure
+03d2119c2fcd4cc2e3078bd6a8476fb24c1fa374 nfs/localio: fix regression due to out-of-order __put_cred
+3550556e33a203ad10a38aa44b95ce925c427bbe nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
+fabb0a135f8f03c10a75dbf2d2df9e6ebc39c5f7 nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
 
---===============3729150427220274179==--
+--===============3367808877514761284==--
