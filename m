@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4261795970953991053=="
+Content-Type: multipart/mixed; boundary="===============2404726525525450942=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Thu, 10 Dec 2026 18:15:58 -0000
-Message-Id: <179692655853.767517.8506139863052381424@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 18:16:24 -0000
+Message-Id: <179692658492.767677.5088394265020303235@gitolite.kernel.org>
 
---===============4261795970953991053==
+--===============2404726525525450942==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 06fe740f7becfac128bb83c66326184e2c5ffa93
     new: 08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40
     log: revlist-06fe740f7bec-08d0d57c8b4e.txt
 
---===============4261795970953991053==
+--===============2404726525525450942==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -112,4 +112,4 @@ d324476aac83cc11869aea08938078842a60dc63 Merge branch 'rtnetlink-build-full-rtnl
 acd9eeed81f734009a5ef96724962f300a8ec525 Merge tag 'batadv-net-pullrequest-20261208' of https://git.open-mesh.org/batadv
 08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40 Merge tag 'wireless-2026-12-03' of https://git.kernel.org/pub/scm/linux/kernel/git/wireless/wireless
 
---===============4261795970953991053==--
+--===============2404726525525450942==--
