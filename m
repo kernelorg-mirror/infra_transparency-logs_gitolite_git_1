@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3876700221644854635=="
+Content-Type: multipart/mixed; boundary="===============3727597901291039855=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:16:07 -0000
-Message-Id: <179686536795.3671425.4649416649500809343@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:16:10 -0000
+Message-Id: <179686537091.3671593.9279389426235090456@gitolite.kernel.org>
 
---===============3876700221644854635==
+--===============3727597901291039855==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
-    old: 9784c49ca2e4bb0b196fd064b55d024132795a47
-    new: b729c1f8bcfa176e25418b01e5348d70ea089217
-    log: revlist-9784c49ca2e4-b729c1f8bcfa.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
+    old: ed1eeaa125953050c81e5f0e33f5afb0b576e645
+    new: 2e722308c980cb80f643dd32db76bc98c09ad45b
+    log: revlist-ed1eeaa12595-2e722308c980.txt
 
---===============3876700221644854635==
+--===============3727597901291039855==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-9784c49ca2e4-b729c1f8bcfa.txt
+Content-Disposition: attachment; filename=revlist-ed1eeaa12595-2e722308c980.txt
 
-29f3bb41bb310a9731bcbfccca5facb0e6805216 ACPI: PM: Avoid initializing power management for absent devices
-b93436c579eff316b7ad99a10f9de8ac917c1e6f Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
-559b8d2cf59d26f6cbf826cde849ec8c796f83cb smb: client: remove commented-out cancel_*_requests() calls
-2504375fac5771807ffee85023e1efe3649155e2 smb: client: don't fail writeback preparation if the task is dying
-07d02c61434fb3ce4ccca640877c8d2a59d87721 smb: client: retry writeback after losing the connection, share or handle
-58d372071f1f2ca1a8683d43e7433e34a459f2f9 smb: client: let umount -f stop waiting for reconnects on hard mounts
-c9489b31f2138e6b288d53c140239cbc65907ba7 smb: client: don't replay handle reopens inside SMB2_open()
 2032a1f0dfb9a9c6efca636298a06d49067e75e2 w1: w1_therm: lock the list of slaves for the bulk read
 abc12eb6c0353228a736f6f87e44724ceb2a57e2 ipvs: read flags and seqs in master atomically
 560d65fbe4d37378d2ea341555c30475d58fc0e3 ipvs: honor the overload state and do not enter it forever
@@ -1050,5 +1043,12 @@ f1ecb0f5871d032a662ac5a279d2d73138087387 NFS: don't take inode->i_lock to re-mar
 71cfe303e7d84c47c76c8beff74b331d1c1b2668 NFS: skip inode->i_lock when a delegated timestamp is already current
 2148bc3fae2f658ab721133befccbdfd8ba04005 pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 b729c1f8bcfa176e25418b01e5348d70ea089217 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+e0d3c3abcede8206aafc4a79914977bb6d6f6bf1 pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+6e625ea1fbe91821304639ede89a431e202888f8 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+d4a6acee88d5e0c20e7ef7a22a93bac29720a6fa NFS: finish stable O_DIRECT writes without the nfsiod round trip
+41309203d6451ad1e606f19593b84bfc9c638409 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+1bf535cac046552369f8ba2ac50856777e322b37 pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+ccce23f513d9449332e337b121f87abc643777d7 pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
+2e722308c980cb80f643dd32db76bc98c09ad45b pNFS: hand the page I/O descriptor's layout segment reference to the header
 
---===============3876700221644854635==--
+--===============3727597901291039855==--
