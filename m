@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6925165738450535926=="
+Content-Type: multipart/mixed; boundary="===============7613198518680544941=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:15 -0000
-Message-Id: <179686723565.3710434.8530945669246552907@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:19 -0000
+Message-Id: <179686723934.3710668.15664850842763309936@gitolite.kernel.org>
 
---===============6925165738450535926==
+--===============7613198518680544941==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next
-    old: 0c01ebbd6bc8c03d3caea15799cb69d090fd12c5
-    new: 86b6477650d62994790ed84bca0638b3dfd46468
-    log: revlist-0c01ebbd6bc8-86b6477650d6.txt
+  - ref: refs/heads/kernel-6.12/nfsd-fixes-from-stable-baseline
+    old: ba96b4b10bf2978cffd310eb9606a33bfbb190d6
+    new: 34ae414ac3dbe674042d4cda649d944b4213bc47
+    log: revlist-ba96b4b10bf2-34ae414ac3db.txt
 
---===============6925165738450535926==
+--===============7613198518680544941==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0c01ebbd6bc8-86b6477650d6.txt
+Content-Disposition: attachment; filename=revlist-ba96b4b10bf2-34ae414ac3db.txt
 
-3abd41828fb29d8646a2a2df3a072fe02ffe64af HID: sensor: custom: Fix state lifetime during removal
-29442929fdb284d9962510a38ef249c2f7ee9bd5 HID: sensor: custom: Serialize misc device reads
-f18b65c5a8fbdeaf2b0a79e36943af031b120831 HID: sensor: custom: Register enable attribute after misc device
-0a6e4d32407c487d5509cbfa194dc9fef2989443 HID: sensor-hub: Remove clients before stopping hardware
-8ce34776a816cec7582217ca17c1958642acdc2a HID: letsketch: skip string descriptors the firmware does not implement
-cda4e8b7b22631d8be54c685c7630f27173c5fc8 HID: nintendo: release the player ID when LED setup fails
-eabec8ca1d493fa0484e7cff51083c1a135b9f59 usb: cdns3: report endpoint reset timeout
-7e07fd78adf93abad4bbc10d46d962bdd6a10c6e Bluetooth: MSFT: Record the filter state on Command Disallowed
-9021df5fe07c7f89fed9fd234b6cb9681f7aaab7 Bluetooth: MSFT: Only enable the advertisement filter with monitors
-3d68a8fa138f8899c859d6677c6a9384f2b15f24 ALSA: pcm: Fix potential ABBA deadlock at snd_pcm_action_nonatomic()
-840f47a66c081c914bd367f1542dc2f61df7179f ipv6, calipso: fix data-race in calipso_cache_add() bucketsize check
-6237833ad90ca8f6a6ee90977139e03b9a167a62 net: marvell: prestera: disable port before changing its MAC mode
-14f5c73a90ea560f33e5371066c1ce685d9c60ab net/mlx5e: Release FIB event work flows before dropping RTNL
-18b09ab6fc22c63fee8836768062a6621e522eeb net: clear skb->mac_len in skb_unset_mac_header()
-9a4e7d30ecfca8ae88b4062be68013ad7bdbbeae net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
-7ef3a45817191b77e674b32f7e9de224ab951ea1 scsi: ufs-mediatek: Restore the M-PHY power state when va09 disable fails
-0619b8c6bb5fca0c43b0718f42e6f56aff8660d3 net: qrtr: ns: keep notifying local servers after a failed send
-aa8c4c939a18d3eb7c737791b782c8cf1f8297f5 riscv: efi: Map runtime MMIO with device attributes
-56b72592d9a34d3d6e4fd7c7bddbe3de18c27921 net: do not run out of frags in alloc_skb_with_frags()
-6bba756f06ea2587f57d0662fca374688c0034e3 net/mlx5: E-Switch, skip vport change work for disabled vports
-efd0da00900131420e4d4132597b55133e43b8f9 ice: use global queue index in TC to-queue offload
-f8ba2a0a4c42fd8b13516f0e7b0b60776d41ea74 ice: allow reading the last byte of the NVM and Shadow RAM regions
 56b8ad28f6b3f2fc18d7f8654f4d5126c31c3e78 ALSA: hda: intel: Release i915 power also when delayed probe fails
 77bf08e4669b26a715b609752d6aff08803df068 tools/bootconfig: Use the registered global tracing parameter names
 6fc81e879a013af1fd9582ac6a57e6cd0be10fb2 tun: complete the zerocopy buffer of packets consumed by XDP
@@ -1050,5 +1028,27 @@ e6a119cbdf7ba590cafcb5da0844206c5bea4f42 SUNRPC: preserve RQ_SECURE across reque
 829881809d6d6bbbc6534e4ac3c017017f0b79d3 nfsd: account for page_base when advancing rq_next_page
 c9e0b8aaf65757e7876930e84dcb19e96fcc01fe nfsd: locate the READ sink page from the reply buffer
 86b6477650d62994790ed84bca0638b3dfd46468 nfsd: keep spliced pages below rq_next_page when a READ fails
+900182737996c2d24cbfc4adfc4f88f2d4d9a957 nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown
+a754dd3968f474fed167d0cd91a86651dceb1254 nfsd: dedup nfs4_client_to_reclaim inserts
+bbdb737ec797bf29681b43ef3d11d854fdea5f61 nfsd: widen nfsd_genl_rqstp address fields to sockaddr_storage
+d169dab3584d2a24cab8f957e0f6d40637aa29f1 nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()
+a754754b9c244782543e80ee2d73f0236a17261e nfsd: fix clock domain mismatch in clients_still_reclaiming()
+3aa39ef4aac9c20351fe831659f1a27adc627845 NFSD: Prevent client use-after-free during admin state revocation
+87964fd844b7c7a0be4be0b71254b577b45423e5 NFSD: Prevent client use-after-free during delegation revoke
+2944aaa533622ae19784ce51e9c93a1734dc82f8 NFSD: Guard admin state-revocation walks with NFSD_NET_UP
+b41ad33deb7370a6d45bbe9cb2cc2e362a87332a NFSD: Consolidate the revocation-path client unpin
+baac631992173081713a8479a0a8ab84fa71534c NFSD: Prevent client use-after-free during blocked-lock reaping
+a32c2c56730aa796efe70ea8699ea85a211bb9f6 NFSD: Prevent client use-after-free during close_lru reaping
+6a8a1a1bf097ad7b2a84b4c9bf1c84a192954bc1 nfsd: fix stale s2s_cp_stateids IDR entry for async COPY
+85c8f3c06d38802c366ef36ead85d8903d9c8138 svcrdma: Clear sc_cm_id when ADDR_CHANGE replacement fails
+ffc1800f9f31d47dcc5d57d137a2edacf83d14a1 nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths
+373c7a0bba7191e4f26b7fdb9d9f77bd4b8fd6e5 NFSD: Fix out-of-bounds read in the rpc_status dump
+8fb77235cd0102bc21c43e40db15d9c2cb20c705 nfsd: defer setting NFSD4_CALLBACK_RUNNING in deleg_reaper
+dcf5ca9dc3962da36cc0ef6be29a4384613d2c2e NFSD: Count the delegations held by each client
+42f689ca46051928d95fe18000eed33a4aa6ab09 NFSD: Send a meaningful CB_RECALL_ANY keep count
+cea6c7e24db56236d170943aab4ea1ff18f8a0ed nfsd: clear CALLBACK_RUNNING on failed delegation recall queue
+2f8aee221e0f428ed935ca85998e8d94524fb71f NFSD: Map flex file layout IDs through the request's user namespace
+ec7a8055a18bc2222db558a7c8f0d85a225a8561 nfsd: convert nfsd_net boolean flags to unsigned long flags word
+34ae414ac3dbe674042d4cda649d944b4213bc47 nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update
 
---===============6925165738450535926==--
+--===============7613198518680544941==--
