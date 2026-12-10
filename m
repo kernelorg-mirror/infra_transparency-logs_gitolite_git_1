@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2635414746774145993=="
+Content-Type: multipart/mixed; boundary="===============5186739767153949376=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:16 -0000
-Message-Id: <179686717640.3707260.11393122347261855633@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:20 -0000
+Message-Id: <179686718004.3707506.15676755104331616627@gitolite.kernel.org>
 
---===============2635414746774145993==
+--===============5186739767153949376==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
-    old: e85b7ae0a876b7fe543a4426b60c35d3203bc493
-    new: 983a94e200563de2f7d4906bb37e39c9ef6e9534
-    log: revlist-e85b7ae0a876-983a94e20056.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
+    old: 05cd9bf54b1bf3d86f3616a4d88832b4373d6e97
+    new: 2860302b53adea1c72e13a237a5a163323696514
+    log: revlist-05cd9bf54b1b-2860302b53ad.txt
 
---===============2635414746774145993==
+--===============5186739767153949376==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e85b7ae0a876-983a94e20056.txt
+Content-Disposition: attachment; filename=revlist-05cd9bf54b1b-2860302b53ad.txt
 
-c16e88ffa7a7934ca4afb94ae74fd55d5b0aae1e devres: Move devm_*_action*() APIs to devres.h
 a9033ff5af6a3f016574077a68556b3013a6c8d9 devres: Add devm_is_action_added() helper
 d306ccc5a453997db0a27ad709ef67a7b4646eb2 usb: dwc3: xilinx: unwind ZynqMP platform init on probe failure and remove
 784255bc361b060506e0e670374499d95e78a497 iio: humidity: hid-sensor-humidity: Use per-instance callbacks
@@ -1050,5 +1049,6 @@ f869fc2f5b78267a61f72e5aac46c0a9e33779c8 NFS: fix writeback in presence of error
 29c1e3c86c8c31321a77c16d9f1a0b6989d8d08d NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
 f0f09b5c645690b30aefd448e66436e9a4f1fd4a NFS: remove redundant __private attribute from nfs_page_class
 983a94e200563de2f7d4906bb37e39c9ef6e9534 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
+2860302b53adea1c72e13a237a5a163323696514 NFS: write_completion: dereference loop-local req, not hdr->req
 
---===============2635414746774145993==--
+--===============5186739767153949376==--
