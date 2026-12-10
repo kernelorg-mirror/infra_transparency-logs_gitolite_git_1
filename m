@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7472089619883230193=="
+Content-Type: multipart/mixed; boundary="===============8584390112583638627=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:37 -0000
-Message-Id: <179686533736.3668809.11002174220172265486@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:40 -0000
+Message-Id: <179686534086.3668956.10379672528062787149@gitolite.kernel.org>
 
---===============7472089619883230193==
+--===============8584390112583638627==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,222 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4-3
-    old: 5b442e7073b44edef1fdf761906b476c5638bdbd
-    new: 908f525c5796a9b440de3e0054c43fc5c042f5f3
-    log: revlist-5b442e7073b4-908f525c5796.txt
+  - ref: refs/heads/kernel-7.3/nfsd-next
+    old: 679f0d7516bda4e5879f3159d9b086738ec2c231
+    new: aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e
+    log: revlist-679f0d7516bd-aecdd622fb4e.txt
 
---===============7472089619883230193==
+--===============8584390112583638627==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5b442e7073b4-908f525c5796.txt
+Content-Disposition: attachment; filename=revlist-679f0d7516bd-aecdd622fb4e.txt
 
-3ce9522a96df1e18adda21a300045cfff682347e firmware: arm_scmi: imx: Validate MISC control response size
-e3869a66a7db1f7b95cf1501bb8ea04675e60c75 firmware: arm_scmi: Unregister notifier on enable failure
-eee20005a606d94bcb2310f02691aacf529eb867 firmware: arm_scmi: Free mailbox state on mapping failure
-9f3d2502105d0ccf17db24988110a687480da1b2 drm/msm: Fix GMEM_BASE on a8xx
-075124a64cf64d4e8a91a53fa9d4dde05a63623a soundwire: qcom: disable the interrupt before gating the clock
-b029c29e550a4790a835cb7ec0bd22af1bd0e1fd memory: tegra: Shut down Tegra210 EMC timers before teardown
-dd3d02b422e863a76076c2e60223f9ccc0292fe4 memory: tegra: fix device_node leak in tegra186_mc_probe_device()
-99b16eb7d51cfc554b8e3aee16d17772873edcae irqchip/gic-v4: Clear the domain and fwnode pointers after freeing them
-648c086473f0db4a40b4a584b1f55e818a32b733 irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure
-5cc06b68cd26c492eb0ddd294baefee49ed0dfd1 reset: scmi: Set the device for the reset controller
-7b44f4d3ac177bc6c794faaeb0ad155edf8a2de9 irqchip/gic-v4: Use a separate lockdep class for vPE doorbell IRQs
-d261bb102843451d0622abe35a3dee05ac6cd8a2 reset: spacemit: Fix the RCPU2 PWM reset registers
-409dc015c8e5ecff9d9fb5b19c289ca2792b6b17 reset: Fix reset_control leak when put after controller unregister
-166fbb01e43536050db2d6113a4a8f32803007c4 reset: Fix circular locking dependency in reset_controller_unregister()
-73c339d47be3c048043a8305ead6a98d8c96cf42 drm/msm/gem: Fix VM_BIND range check
-02f598dcae1eda8840b87308629ca248385f3806 drm/msm/gem: Disallow nr_bos for VM_BIND contexts
-3d352d89ead9b0d1b14a7444edbc3fc824cd2215 drm/msm/gem: Decrement loop idx if handle lookup fails
-8e77af45ad8b0ef6710ac6a84a6f984849910b9f drm/msm/gem: Clear nr_ops in lookup_ops() failure path
-6a710c8a83e2907ed7f02bd8881a7ed4d23d913b drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
-b82dcca94233df9dbf2f7b186f9950a9b24c6d80 selftests: drivers/s390x: Select uvdevice tests using the target architecture
-d1bd7106d97dd08763eca685be435613b3290811 phy: ingenic: fix unbalanced regulator disable in exit
-643fc734f64b640b0c4fed906f4ebd4bd04c3bd8 phy: ti-pipe3: Fix ignored clock enable return value in init
-9cba31473a32f068494900bb649e3743042987b4 phy: ti: pipe3: Fix clock resource leak on probe errors
-a1191a797cd90092c73b5560848312fb238fce98 phy: ti-pipe3: Fix EPROBE_DEFER handling for clock resources
-5715d9916d0a108c34b12e22f4f2dfa18352bdd3 phy: ti-pipe3: Fix clock leaks in init/exit error paths
-ccf4dd6e6846fcb394735919d0196411556df106 Revert "phy: qcom: qmp-pcie: Skip PHY reset if already up"
-8d52b555b75d98671588931e4e7e0cf4fe146318 phy: rockchip: naneng-combphy: Fix overwritten PLL SSC control bit
-550830f72cfd6477ae64b29f7e93a96ea2a864d0 phy: PHY_GOOGLE_USB should depend on ARCH_GOOGLE
-d33f29254ae4963030348ccc586b5f215e134386 ksmbd: sign the last response of a compound that ends early
-2ed5d179d58a0cbd1941f2919515b09920ee8f0f wifi: iwlwifi: mvm: correctly check the API version
-54102b64b4dd4bba66e324ff510c3387de6182af wifi: ath9k: make sure we stop the wmi tasklet on init fail
-a85a3621b9e7a0ca276a87ff943ffdd56a195485 scsi: lpfc: Fix race conditions in ELS retry handling
-9a13e7f4eff72f904e63bb06b74c890c7dfcdbbf scsi: ch: Remove the minor from ch_index_idr after device_destroy()
-06a8fef41e099165402fb592b0890b68ac03a46d Bluetooth: L2CAP: return LE credits from recvmsg under the conn lock
-85906694db7c8f3891cd61169be22df381d78abd Bluetooth: L2CAP: Use a reserved ident for L2CAP_LE_CREDITS
-c3b10664c70ae0f6f4c3f0222d48409a62cbba01 kho: do not expose incoming sub-blob contents in debugfs
-8346a704161410bb5c1c3a54379a1b6d0b57303d phy: rockchip: snps-pcie3: Raise the SRAM init timeout
-8102925478a4b4920afe006350f0c073a1d4af07 Bluetooth: mgmt: Fix read_index_list() buffer overflow
-f64a8323db05aac1c82c8a13fbd1c055098cf1c4 Bluetooth: hci_core: Take req_sync lock in hci_power_on()
-b28c752b3493cf05cb2b6e455cd4794fb6120710 Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
-1ad172f68924246d53a1e56826ac279e6e981cc2 Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
-bd5b45b9b8f09f057f97639165e1782bfb137535 Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
-3b7e4b36e21f5db27cf7bc46e678191ba85fedda Bluetooth: SMP: Check smp_data before using SMP_DEV()
-bb79ee35726111ae7d234935d68f84ca4ecad44f Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
-80ec409e8537d9ee21079e91af287f83bace23c3 Bluetooth: hci_event: Validate sent command length in LE Set Ext Adv Enable
-ff1fc7f3caaff295e52fb2b7d36bcaf7e41ccdd7 s390/cert_store: Hold keyring->sem while reading the keyring
-6377962450d7ebd1f493050360e779e1d5104f56 s390/cert_store: Fix return code handling in invalidate_keyring_keys()
-6a53766a23b0892681d7dbc2f557c65dde46cafd s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()
-b25a021675d4fabe2ba11d0af80a7dec6c17a0a8 s390/cert_store: Check key_lookup() return code in invalidate_keyring_keys()
-57d3c6fd18ad195c340a4600396a90969439b86d s390/cert_store: Unlink before invalidate in invalidate_keyring_keys()
-df345ce0f3d5789db1a84a93522fd3835bc46a76 s390/cert_store: Fix cs_keyring reference leak in fill_cs_keyring()
-360fa6a8ca69560c642ed53684ed266dc35d6370 s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
-804d103da20f9b7ee2be88ce1868a7442ca44f8a s390/cert_store: Remove unnecessary static specifier in create_cs_keyring()
-7d98855b36ae974343dda303cc99a86af05e4bd2 s390/cert_store: Fix error handling of get_user_session_keyring()
-707ec8a7834e5d94d832723f975ae954999e8488 s390/cert_store: Fix keyring refcount handling in get_user_session_keyring()
-3beed17c6f3b3208b6d86dda40a140358cd00abe s390/cert_store: Do not search the process keyrings for the cert_store keyring
-e70c580d3c5b3a2a30ec994e0fd8c7529cff4c61 s390/cert_store: Validate hash length in check_certificate_valid()
-36b557f1c741e74f77c82e94d99821b84380fd9b s390/cert_store: Fix max_vcxe_length output in pr_dbf_vcssb()
-b18b00c28bf9940bdef6ae169dbb2dc2f911c021 s390/cert_store: Fix out-of-bounds read in pr_dbf_vce()
-0388f346808df9acfd620230a006e4cad836fa45 s390/cert_store: Initialize ism array in query_diag320_subcodes()
-091c64e0766e0aea89d05bfe6d7f4c119a540902 Bluetooth: mgmt: Reject zero multi advertising rotation duration
-de5d12135c939f7c264edaf2cb3a982adc289d87 Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
-b8f345727e4a2267cf3dc7bd537077ab5874eadc Bluetooth: mgmt: Fix mesh transmission locking and lifetime
-845ab50b2197c37b7a21c1190eb00a6f5c16e2f1 Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
-c8e7ac952f2b2d92e71412b26c4e84a250cfcade Bluetooth: MSFT: Protect the event prefix with hdev->lock
-c7eb853dcbea30b52c3db7c60dc8f15fcd0cf4c5 Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags
-b10c6de3c663849e1c88ca555fdee4cc622b1c22 Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
-3479d901d27bd7b904f243880f625f3a224001ee Bluetooth: MSFT: Free the response of the monitor commands
-f8800ac0189920d339d2960eaae42f764d24d7b4 Bluetooth: hci_core: Don't fail removing a monitor unknown to the controller
-0510125ce9b7828dabbf4dc5b1c84281cf8d99df Bluetooth: hci_sync: Fix remaining advertising instance UAFs
-aaaafd70391ba41c914fddd5c7c75b316d14880e Bluetooth: hci_sync: Use controller handles for periodic advertising
-3fed86e396f32a6b9b195e865b757ccfaceee862 HID: corsair: use disable_work_sync() to tear down the LED workers
-20267b6492234ce3557a0bc4db6b25d3cc888b23 HID: magicmouse: disable the multitouch work on removal
-a26dccc642b6f527e57e3bb01260d1d9d35bb10d HID: sensor-hub: Synchronize callback removal with raw events
-8f85bbfd05d75dc37c0b1b545ad8b26046f63d1d HID: sensor: custom: Set owner for misc device
-de4a4c7e40464041e13512cd672dd8459214f035 HID: sensor: custom: Disable sensor before hub close on removal
-c2fdf0a4f865e31c732dec197ae6450f0ae0edf2 xsk: reject TX checksum requests that overflow skb->csum_start
-b09aa85a914905247e5767f48646c2ae5d034425 fbnic: Wait for in-flight PTP timestamps before treating Tx as idle
-49eb61af6f5da3a0f0a9cfd7163fe259a05dd1e4 fbnic: Cover all of the HW stats with the stats lock
-0fe33252b6a5f47958ff95a325937376d70df3f5 fbnic: Initialize and reset the HW stats before they can be read
-7c5da4679ea6ff4bcb8913301f8d914622132ae6 cxgb4: allocate the full ethtool filter location array
-f698fb18903947a2927de829bc5c6397d99261a2 net: bcm4908_enet: fix the TX ring wrap
-d88c42745d9c063a2af9cf3d66b59978545f26c6 net: bcm4908_enet: drop a TX frame whose DMA mapping failed
-249e331927912344aa6d7a7637be1109e453204a net: bcm4908_enet: release the TX ring on stop
-2186708904ace15a57c72051c20668e75e468840 net: bcm4908_enet: unmap the buffer of a dropped RX frame
-073643094d9f5be6f5de4126a4320d33d581cbf8 net: bcm4908_enet: unmap RX buffers on stop with their mapped size
-3f554c50c6d635966c9ddbe02d1993d5699e9cfc net: bcm4908_enet: publish the buffer address before OWN
-c13f71581a0b6125a53598a2b103d3ba22938487 net: bcm4908_enet: order the TX ring index accesses
-1f3485487f378bff352eb67894ff194ab72d5559 scsi: pm8001: Offset hardware queue index for MSI-X pre-vector
-d84d791f29570b04d858493e8f425405506038b7 net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state
-36cee16fbb9f608b11d3e1d1f57b5181588d227f tcp: initialize ir_rmt_addr and ir_loc_addr in cookie_v6_check()
-c5236444e05addfc7e8ae688e7dabe4d14d5b939 tcp: accecn: initialize AccECN fields in syncookie path
-2c06ad8dde221b9d9290363391f862a374416c91 dmaengine: stm32-mdma: Fix runtime PM reference leak in pm_suspend
-e4d4042ef366a049f9cada3ec72fc88633483b5f dmaengine: idxd: Free the minor number when cdev setup fails
-15a0a237a77840d78fb2d47363e23ddb4b69d529 dmaengine: rcar-dmac: Fix PM usage counter imbalance
-642469abef3a264511d69ea005daf32feb0baf12 dmaengine: rcar-dmac: Add missing dma_descriptor_unmap()
-c4d52b75560ce300bf70a45f3363590b37eecf59 usb: gadget: f_hid: fix report_list entries leak
-cbce7eb30bd780002566ab290ccbf2af22c99d06 usb: gadget: f_hid: fix race between userspace report update and GET_REPORT response
-4c0c5ca695d33208913a4a24464d36c2c48b864b usb: gadget: f_hid: fix get_req leak when usb_gstrings_attach() fails
-6bc583ef1b9f387a190d157607e99639d5f821c4 HID: sensor: custom: Fix state lifetime during removal
-5b28cd6c5218cc4fef00a74c2e144343be5b7e5c HID: sensor: custom: Serialize misc device reads
-baf073234b46419e74d76310fd94026b6cdb9ccc HID: sensor: custom: Register enable attribute after misc device
-84d6dfee19bec682da7a02e493eb03f7faabde52 HID: sensor-hub: Remove clients before stopping hardware
-20480ea63fce387fd6606c2f78bd5637e42f5baa HID: letsketch: skip string descriptors the firmware does not implement
-9ca5bd83fd0c082fa460f5276e9b1b0f5db87bcc HID: Intel-thc-hid: Fix REGMAP dependency
-bf784d3a25b5687ac6e58f232c2b03d723ca03b2 HID: nintendo: release the player ID when LED setup fails
-f366b17fdc8d88cc5441329d94eaa9c0e606131c usb: cdns3: report endpoint reset timeout
-1bad236062e5ecd548bf9fe51525eae9c021133c Bluetooth: MSFT: Record the filter state on Command Disallowed
-fe0168bd8975969110f0facab49882c5f2c839f3 Bluetooth: MSFT: Only enable the advertisement filter with monitors
-f1c9530179ea5335f2a2b5b9a84203e5b9800717 Bluetooth: btintel_pcie: Set only MAC_INIT in btintel_pcie_mac_init()
-4f60f1401a8f047f03e4d4a06083154c15c0cb42 Bluetooth: btintel_pcie: Fold MAC_INIT into btintel_pcie_get_mac_access()
-63a09baf3c68844f78a17712e60f873182aacefa ALSA: pcm: Fix potential ABBA deadlock at snd_pcm_action_nonatomic()
-df94ff3ee03028afc5933a9e7eaac0615762ec94 ALSA: usb-audio: Ignore trailing whitespace in quirk_flags
-98f9cc31ce4224ef7b3e9cbfb703456d75274ca8 af_packet: avoid waiting for TPACKET_V3 copies at retirement
-e6059bbd47bf74c11c60004579de68ea050e2806 ipv6, calipso: fix data-race in calipso_cache_add() bucketsize check
-92db5cad834f98d1cc0d0f6efddde4957f46eb94 net: marvell: prestera: disable port before changing its MAC mode
-d24ba3abc9c0aef6e9c4225b3ba743b284621403 net/mlx5e: Release FIB event work flows before dropping RTNL
-4007f8292918eeb1e909437903746102167136d5 net: clear skb->mac_len in skb_unset_mac_header()
-373eb2e4ad67f34cd974b6b2659b0def241623ac net/mlx5: HWS, Handle NULL in vport destination action creation
-181579d9b29ceb4e1b79bc3511b1970ffa3b9d22 net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
-d0c7adb9c9e66f1c50df690ea16b9e2f4f4a8cf4 eth: fbnic: wait on the correct queues in fbnic_queue_stop()
-bf9f56320746ec95806459974fba9dd0bf668a3a eth: fbnic: skip disabled Tx rings when setting the queue NAPI
-ea450c46164160a5d68ed024fac05cdcb6a9a3af eth: fbnic: skip freed Tx rings in fbnic_get_ts_stats()
-69127b93bbd5f835892c8709c6863a3f0af0d7d4 scsi: ufs-mediatek: Use devm_regulator_get() for the va09 regulator
-8e62c0fd56c28dcb3ef859bc0535ae612582df3f scsi: ufs-mediatek: Restore the M-PHY power state when va09 disable fails
-2e9231bd772fdf78d50b10261d6eb6fbdb1918e3 net: qrtr: ns: keep notifying local servers after a failed send
-f4ec2842d9e221025f986b5cc18d81e55dcd7619 riscv: efi: Map runtime MMIO with device attributes
-d9781566753615a51e42972d91cff8feef1c5a5a net: do not run out of frags in alloc_skb_with_frags()
-19765d1eaf7eaef0909cee286c97d8570a75f7cc net/mlx5: E-Switch, skip vport change work for disabled vports
-d1e7b2396d6df2141ec44395f8febd4a0cba9126 ice: use global queue index in TC to-queue offload
-9b3e3a364c458e43219e24fb43452837dc7a63bf ice: allow reading the last byte of the NVM and Shadow RAM regions
-0682fd5b30dcd6d914f18f581c79aed7735ef541 ALSA: hda: intel: Release i915 power also when delayed probe fails
-653be15b2d35efdf38ec2dc04f1a5af86f1543f6 tools/bootconfig: Use the registered global tracing parameter names
-93b2b69e1654f5faa27436c46ba579a4c9c31a14 tracing/fprobe: Do not let KASAN check the $stackN read
-ee5f9ff00f711db73f0167b5fb8b0e9403bfac3c ttm/pool: Don't leak LRU list on shutdown
-8dd1366680f18a4acefe5e37c1ae81133891cf64 bit_spinlock: Fix the __bitlock() macro definition
-c1a1d59d85194b3684f395743b72c23f5c22b0ab srcu: Make the srcu_dereference_check() reader lock check conditional
-e82dd6bd9250beb5fe8454720722997a0cddec13 tun: complete the zerocopy buffer of packets consumed by XDP
-408015c400505100cd37565871adad8ccfba7f57 tools: gpio-hammer: Accept the maximum number of line offsets
-fb9cf0c16bfa8358ba50d63ac652c45d40e6042e tools: gpio: Preserve device listing errors in lsgpio
-920948b3a45fd11c05517330e66d42ec3b848545 tools: gpio: Return success after monitoring requested events
-045edec272606ddde9d96dec47bc04c74656aa30 s390/cert_store: Allocate keyring with link restriction
-a099957389549f6594ec221eb6a50a76b5aaf696 s390/cert_store: Only allow the kernel to create cert_store_key keys
-55836d8e6efbcff79c4b8a374f79d18be67dac25 chardev: GPIO common access methods: repair non-kernel-doc comment
-5084b9044bcf0f97091757a2d08ae01c6dcf8812 tun: flush uc and mc addresses in TUNSETLINK
-4692a1d5e312a865bade7d4289b2d0cba5c0f6ce btrfs: send: fix missing hole punching during incremental send
-0d8ee20072fd0cf2241107d61d09b01968eb921b btrfs: send: fix invalid access to inline extents in clone_range()
-4d85c99cbc8f15a8499eab745b31477bb728d50d btrfs: wait for a grace period before freeing a new device
-b4d85de01c693db484a94407dbbb27df9b6ce4c1 btrfs: fix a race between reflink and compressed writes
-81dc34a2b0fd2b56b16af05493908ad7ff872781 ASoC: fsl_asrc_m2m: fix out-of-bounds write when draining the output FIFO
-0d1491d2b85330435623ad14be83d2d2f8c5662b ASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params
-13d5cc43504c0da72ffec66682f2aabf4a9139b9 ASoC: fsl_asrc: Replace dma_request_slave_channel() by dma_request_chan()
-4ba998aec028fcaa65128dae39bf61dccedb52a8 ASoC: fsl_asrc_dma: release DMA channels on repeated hw_params
-0a42f3fcfc8f1051739c2c4f88cd9b026946e182 ASoC: fsl_easrc: fix context ownership on repeated hw_params
-8cc9483dba79589e618735281afd3fcd1d552b63 ASoC: fsl_asrc_m2m: allow only one task at a time per stream
-85175aa8bc1f89c1f84ae47f1f64f365dcdee8da cpufreq: intel_pstate: Refresh cpuinfo.max_freq when a CPU goes online
-e17b70f44e01810e39ed3fe759a45bfd2da4599b btrfs: remove devid kobject when deleting a missing device
-d8feed479c15c5ddbe3ff4f691e65060ad00ff8d btrfs: pre-flush reflink source before taking inode locks
-a3d0c05baf40474e84b40530fa50fa6fc744be62 btrfs: downgrade the reflink source inode lock for tree walking
-397c4d9d026803485f2250c3e8e1ce718114df65 btrfs: fix race between concurrent sync direct IO writes
-44aa26a1bef2a7f9e559bf16c3ab5ec654fec0c8 btrfs: zstd: fix UAF due to race between putting workspace and reclaim
-e67fd33b3756907f49903a1278c753d3347d2267 ASoC: SOF: control: reject out-of-range enum values
-d8dac89055052eb907efa5f0182fe5d68551998e btrfs: fiemap: deal with inline extent in fiemap_find_last_extent_offset()
-305c3152318658294447802cab5589a676c9ada1 btrfs: fix double release of space when cloning compressed inline extent
-591bf0b3cb8dfa8f709b50c448cb90ef26837a91 btrfs: abort transaction on failure to update inode after hole punching
-bb9c51c787a985d7e5f2ca9837545e48b90ed794 btrfs: fix blocking allocation for nowait encoded reads of inline extents
-b929b3ccf509dba96b45663dc11900d330cd41fa btrfs: fix incorrect task accounting on error during io_uring read
-7c5a98d7df888b6e13686bd878094162107024e4 btrfs: fix delayed inode count leak after failure to delete inode ref
-9958743fcad52e18f172a870640fa4b052a47dc4 ext4: Fix sparse warning in extents kunit test when EXT4_KUNIT_TESTS=m
-b56c61b3771cfd0eb6ba8357e60eb416cba1b8e0 jbd2: set JBD2_LOADED under j_state_lock
-a2c28d472e64ae447dfccb7eb4e0423ca9e11215 jbd2: document the h_invalid handle flag
-1885197a1d1aead3fa71e2c1df3cd46cbe33c41e bpf: Let the bpf_fastcall boundary cover the longest pattern
-565c365a7aa88f3a92042c3e8d03b0fd91aa0007 net: sock_reuseport: Check program type on the migration path
-25ae90ab12daebfbd1b71fec47eef2dd3259c7ba tick/sched: Make tick_nohz_full_mask and HK_TYPE_KERNEL_NOISE cpumask consistent
-6fdc57eb1b2303bfccb7deae64e205f26c5265a4 cgroup/rstat: disable preemption in css_rstat_updated()
-193177868f4784b1cba38cd242ebbc17f530bff5 x86/efi: Disregard the INITRD and MEMATTR config tables after kexec
-38fac0332e3dbee2a83bcd4e993860959c4919df efi/tpm: Allocate the event log from EFI loader data again
-61aef147277a2d39fb62b6593355f81e6e2618fc cpufreq: intel_pstate: Use dedicated lock in set_power_ctl_ee_state()
-3d47803288a83efa87ca60400f7339874075dc16 drm/xe/hwmon: Unregister hwmon before the device is unplugged
-af418963b6a0116510410bf4ae8e3b2cd20bdecd arm64: dts: st: add PSCI idle state to STM32MP25 CPU domains
-d343ef2333189f7a35d7434246f810cfe3bd4cbe arm64: dts: st: add PSCI idle state to STM32MP23 CPU domains
-3aae34fccc3806873c3c2b60bf602bde26717553 arm64: dts: st: mark STM32MP23 timer as stopping in suspend
-441a2f312d98b7616bd96be5ff35ade74185de68 ARM: dts: stm32: Fix STM32MP15xx DHCOM SoM PicoITX overlay application
-8e8c574b25388a53b1cbc907e13f582f7bbe28eb drm/ttm/tests: do not count pages after pool's teardown
-982f91e2d0edc6b92444ae1cffd41bab3c1f217b ftrace: Fix lost recursion records in ftrace_record_recursion()
-beb60e4e7db2f64d13c52f342b00d078e4241b6a ASoC: aw88166: fix backup restoring the RE value instead of saving it
-7cda309e96d3e359a7020fb2eebf686c4a302dff KEYS: trusted: caam: propagate protected key option parsing errors
-a4d3ff7239b14419fa00cb05e48a14bbe69d294b workqueue: Skip redundant unbound updates during CPU bringup
-6fa25f4d774b0d8c6e213078820db5137d5fa7ea eth: bnxt_en: restore Rx coalescing after re-allocating the completion ring
-5bfd0b0a82db98b890aa9d4e62fb1ecdf965d7d2 eth: bnxt_en: restore Tx coalescing after re-allocating the completion ring
-6eb7aeea90fb6cab45a080ddceda83e88c1837cb net: dsa: b53: initialize the jumbo frame size register offset
-b3f66d9991b08b1bcab501859508f0eeef873c17 net: dsa: b53: fix the SRAB grant timeout check
-5e02d49c3fbd5f40196bfeabe0e821fa7afc0765 net: dsa: b53: clear stale state when creating an ARL entry
-172d233c45367bbc52ecddb292686e012ce37088 net: dsa: b53: use the correct override register 2 Gbps bit
-babc6b5d37a55cb7c07341369d0b43fa4ed4559c net: dsa: b53: fix mirror port encoding on BCM5325 and BCM5365
-d289b6765b12666979337d42dd446254116849c6 net: dsa: b53: fix mirror destination and source state tracking
-082d5aa74c5a82e4c75f3fc8fd12c8d1364a94dd net: bcmasp: avoid refcount drain on probe
-433bb0f993597d080124c011a5dd0cc595fbc092 net: bcmgenet: keep DIM from getting stuck after close or suspend
-c2687f51cfb3b5a4bff1d691fdc879f41ec8ec93 net: bcmgenet: accumulate the DIM packet and byte counters
-8798ad6618386662dffccab77d130524528c3822 net: bcmgenet: reset the Rx discard count with the ring
-64eeb829b6c4778eb49f7f3ff8522ab4348384e5 net: systemport: restart DIM from the default profile on start
-36377a674900c97758d34ca0485243e9fc56dea2 net: systemport: accumulate the DIM packet and byte counters
-6c139193914cf16e68d54a2d75a451a266f5c84b ipv4: fix conntrack defrag forwarding after ip_frag_reinit()
-78f7ea24bc0ecc0c94508e74237b68f68ce7af64 tun: bound the NAPI receive queue
-b6aafd8fde5eefe5da2b46cb8411301c9ae8cb18 bpf: net_sched: Defer bpf_kfree_skb() to irq_work with irqs off
 2654124951e8acf54f131e4da5a0939f80ea3075 bpf: Save irq flags on the stack when freeing a list head or rb root
 bbe01743fa7f4e231638acb14b17da9935b86771 gpiolib: fix inverted trace values in gpiod_get_array_value()
 d2ce7f0b08d3af55513312f7ad238bab81918ee8 ipv6: Honor suppress_prefixlength in fib6_lookup()
@@ -1050,5 +845,210 @@ bc95a296cea28388415e5998b75cd4e1a1f71197 sunrpc: use sk_set_nospace() and sk_cle
 bae4d6aa7aa5362b72e8f8ebc07fc6d5b00e6800 nfsd: unlock the locked parent after crossing a mount in CREATE
 27f02f4dc5d5ac0601981724a0f8394e7278015e NFSD: Check the entered export on a mount crossing
 908f525c5796a9b440de3e0054c43fc5c042f5f3 nfsd: don't block on a file lease while holding the parent lock
+04c66da2a90fab64385e1564055bc8296586c13b SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
+c144af00a907a354fb53332ca218110ef0274128 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
+bdfff154e5db05913466f9e3f58e9f5ee9c642ac svcrdma: fix a page leak in backchannel sends
+c99ca10e73a876ebf80240f64b5c66272b8139ed svcrdma: release a send context stranded by a partial post
+59fdd8928f295561cf5d239f48bb2067dc04ce82 svcrdma: release a receive context stranded by a partial Read post
+cb0b5e1e4ac5a515ab4548f81797c2c2bf5734eb NFSD: Don't start nfsd threads from a pool_threads write
+d358f81a484c2df838102f4182379a8dcfd5469d nfsd: clear NFSD_NET_UP before dropping the generic resource reference
+45965bb34d9a91b0763723e85c70d40e79f0c374 nfsd: make max_blksize a per-namespace setting
+3ee2ab91dcef03d876c9571bff09c63aaf26bab2 nfsd: move the control plane to a per-namespace mutex
+f461e2bf4d658fa9257f545ae675514e9822fbce nfsd: rename nfsd_mutex to nfsd_global_mutex
+ba17f793585103a165a59631c889e4cd052ea05b nfsd: give the open file cache its own mutex
+76deff2f39290f27adc66a818d23e26ed7bd2224 selftests/nfsd: factor the netlink plumbing into a shared header
+d6d0bae5a86af161babea0e0a254602e7508e519 selftests/nfsd: add cross-namespace isolation tests
+dce9f0db24304c452679745ad764f8b8ac99772e selftests/nfsd: add a cross-namespace control-plane soak
+401d7e1766d6ae07a66d68a7f0119c8292f3c972 SUNRPC: in svcauth_gss_wrap_integ() resync rq_next_page after the GSS wrap
+d4bf0f63458898167c10ff3c816a58bac042adbe NFSD: read max_blksize under nfsd_mutex in write_maxblksize()
+f74c34a07ee7627ba102eb5d96ab6e16fde11fe3 lockd: allow SERVER_SET without a gracetime attribute
+f676c906e865f0f4f2cb4dc4f815a2a1d9e7ef2e selftests/nfsd: add lockd netlink configuration tests
+510d774edf21519351d9ed862f032bfec489e5da nfsd: remove the nfsdcltrack usermodehelper tracking backend
+b76089a8ed591c81c42a1ff5d802538231c4b337 nfsd: remove CONFIG_NFSD_LEGACY_CLIENT_TRACKING
+d1e90d429d909b4bd1d39c79549ce4c0f3a90fee nfs_common: Do not encode an ACL with fewer than three entries
+3a4746284d97b0382705f9afd82633911fe56f09 nfs_common: Do not stream-encode an ACL with fewer than three entries
+8a03379d1e6b9edbf548d51dff12de40239e9f4d sunrpc: reject AUTH_TLS on backchannel to prevent NULL-deref in svcauth_tls_accept
+4113f14f90953a356e378b2a4d858ec13affab63 SUNRPC: offer RPC-with-TLS only on services that implement it
+cb4ee091464000ddb36fe019ca83060e816c876b nfsd: Fix out-of-bounds read in clientstr_hashval()
+e4b1162353aab65e4c26b3dece302e590a98ea80 nfsd: hold client reference while reaping async copies
+ba57d2a5267bfc87096849fc18cf795d8f586cd4 nfsd: avoid dereferencing callback connection after unlocking
+af5a57db39dc33fe8f77c44486ca9184a3bfe605 nfsd: drain pNFS fence work during state teardown
+bb3bddf67ec7c8a59d9d489e1b741432423e81ce nfsd: fix READ payload landing one page ahead of the XDR accounting
+7eb7d405e49f1b269f65ad8bc87348276e9988b5 nfsd: pin OPEN stateid referenced by LOCK stateid
+ef0884947299b79167278b73efd681af12070179 nfs/localio: hold auth domain while opening a local filehandle
+3bbdf6ff9284389201e1c8eec012de530c50fda6 nfsd: bounds-check opnum before testing spo_must_allow
+62ac21f500241b6f0dedb004c48fdb15d17e0887 nfsd: update existing connection flags under client lock
+10f7e54ee1d800b90a5ced96c94a3da943e08820 SUNRPC: preserve RQ_SECURE across request deferral
+2669289e4edf0eef77466b6e3481e051cea8c5fd nfsd: account for page_base when advancing rq_next_page
+e22d42f64583ea601d84741d237a04383f35886e nfsd: locate the READ sink page from the reply buffer
+d6f695c22117afbe9ee0ba7f205ceb7fcad2068e nfsd: keep spliced pages below rq_next_page when a READ fails
+4cd969b85e72601baf79c26efb00c8ae6aec92fe nfsd: remove unreachable cancel of the layout fence work
+2ba8cd0bd60ea7ea3bad04aba975faf8fb68bb67 sunrpc: preserve rq_daddrlen across request deferral
+ba12a81f146c48860ab7135a8780c32b1e0af20b sunrpc: assign RQ_LOCAL from the transport on every receive
+42196ae9d47fc866964a61304c0ed6457e3fc465 SUNRPC: wake a thread after re-queueing transports in svc_clean_up_xprts()
+d7c98274d4f3978c437db629b4ef64cb4d46fe13 lockd: make the nlm_file reference count atomic
+9b88686f48f62591874f673a2e1a899183b5ac58 NFSD: Release the replay owner when an OPEN replay fails
+ea1781866f6ca7b035d83023ea3012545ebb231a NFSD: Save the stateowner reply when a seqid-mutating operation fails
+28c7dc0c9cb9fe0d6aaa6eef073d944bdc4aa99b nfsd: do not return overlapping extents in a block layout
+829e8be813ae284014d04feacf54132ae259bbe4 SUNRPC: reset the svc decode stream after unwrapping a privacy request
+299b015c4ab5ad58ce645c414ff7a4bce92d7867 NFSD: Report WND4_CANCELLED for an OPEN with WANT_CANCEL
+d09e86650b8adf9bbd5903677070948168f627c9 NFSD: Report the correct value in an OPEN response's ond_why field
+a219d417efff57cfa219540ac821a0696c0d65ab NFSD: Report WND4_CONTENTION for a recently recalled file
+77084b021314ded6b5b161709d3cd5f21dc5be16 NFSD: Report unsupported delegation upgrade and downgrade
+fbeef4472360be02b8535531b878a7e5514a5d39 NFSD: Honor OPEN4_SHARE_ACCESS_WANT_READ_DELEG on a read-write OPEN
+a251ea27b22af45e3cdb2bc595a5490cc3033c24 NFSD: Take a file unhashed during construction back off the LRU
+0b2bb37ff0b11aad6b52adcb182360b7562755f9 nfsd: do not allocate blocks for an RW layout with a minlength of zero
+50738e8cb52860d71d4ef7a990ce4223b6a0ec91 nfsd: pin source client while using COPY_NOTIFY stateid
+12d10c771c190b12e5e81dc94304bad28e106bee NFSD: Report a first-batch readdir error in the reply status
+1308a6940ae37191017f13552b5cf872b03bcfda Documentation: Add the RPC language description of NFSv3
+370dae73d028c7b77754c40a23a2802882628076 NFSD: Add infrastructure for generating NFSv3 XDR encoders and decoders
+501ee8cbd19b51ed5c2de618d92d1e7990b864b5 NFSD: Replace nfs3.h with nfs3xdr_gen.h
+94a558addeb88230a979188f8bdaee43c2be7fbd NFSD: Replace the nfsd3_createres macro
+ca9a3a163a1da262058f8c3ce7d9f03ad6380a09 NFSD: Relocate the NFSv3 XDR storage union into nfs3proc.c
+952b4a842969c9a70ac5a956e2404bc60b016cc1 NFSD: Use xdrgen XDR functions for the NFSv3 NULL procedure
+9997d60ca9afe3f78d25754bf2cbc111a3c2814f NFSD: Use xdrgen XDR functions for NFSv3 GETATTR procedure
+c0ba6c36fae7de67d149cf08d5368cfddf26b4fc NFSD: Use xdrgen XDR functions for NFSv3 SETATTR procedure
+7a15c147c3ed0da7283ff63727dcaa0e6d9d1858 NFSD: Use xdrgen XDR functions for the NFSv3 LOOKUP procedure
+6fe30f834c8f61cf1de033fefef7e11ec9ccd547 NFSD: Use xdrgen XDR functions for NFSv3 ACCESS procedure
+05db0451ad43996b99165357a78040ee6e6d5969 NFSD: Use xdrgen XDR functions for NFSv3 READLINK procedure
+8a05edd68ab9bed49b2a7bcecffd141a01eaa756 NFSD: Use xdrgen XDR functions for NFSv3 READ procedure
+eea4d1a683e175299c1599c46b15eb7cb04f28d1 NFSD: Use xdrgen XDR functions for NFSv3 WRITE procedure
+4faeacb61650264bb62f23d886c48ce61c35e8dd NFSD: Use xdrgen XDR functions for NFSv3 CREATE procedure
+943b6dc5a8addcab309c39c84bb9e8341cad6c33 NFSD: Use xdrgen XDR functions for NFSv3 MKDIR procedure
+3f556c3a3be2e16a0a57dc2a40bdb44d15e3ea18 NFSD: Use xdrgen XDR functions for NFSv3 SYMLINK procedure
+8fb03681fb27438fa422c72df8e769003abe07e4 NFSD: Use xdrgen XDR functions for NFSv3 MKNOD procedure
+1901dc460605a43292ff2ee0b1d98feb4d68734e NFSD: Use xdrgen XDR functions for the NFSv3 REMOVE procedure
+08683dbbd9b7525e0a9323d81bc934f5c2471df8 NFSD: Use xdrgen XDR functions for the NFSv3 RMDIR procedure
+b5be2e653b3eeb46d047fabd4cbb4d389026f119 NFSD: Use xdrgen XDR functions for the NFSv3 RENAME procedure
+0bc363531e0bff99a1221a235a144588b74e4d4b NFSD: Use xdrgen XDR functions for the NFSv3 LINK procedure
+31ffabd11312f770497302e103f4f456d6987868 NFSD: Use xdrgen XDR functions for the NFSv3 FSSTAT procedure
+214e2cbaf5527486cc11a137d9bffa2fc8a1f854 NFSD: Use xdrgen XDR functions for the NFSv3 FSINFO procedure
+82c514ec938b25d7405d91ae73cb1cbacd4f1951 NFSD: Use xdrgen XDR functions for the NFSv3 PATHCONF procedure
+7c7e0b674cd9acc4810452fc5094ab86f14f9158 NFSD: Use xdrgen XDR functions for the NFSv3 COMMIT procedure
+a1fe578bd5b3df29ac91ab60f5bd6c1081ab87ef NFSD: Use xdrgen XDR functions for NFSv3 READDIR arguments
+49707a6cbcd0203820b46cae14b62eda510e9744 NFSD: Use xdrgen XDR functions for NFSv3 READDIRPLUS arguments
+4bff03e198aa14e2af04c41bf15e2f6ecb8e0154 NFSD: Refactor NFSv3 directory cookie encoding
+e30f4c86d422d3ed8e6651ff3960a03cbe6952db NFSD: Refactor NFSv3 directory entry encoding
+916470d4e81bac43ad5d9a4458a386f79f20e035 NFSD: Split struct nfsd3_readdirres
+c851b45570719719cc937b16a2138d4b2b64f084 NFSD: Use xdrgen XDR functions for NFSv3 READDIR results
+ef54ef31e59064da38bf418578417b13fc77d65b NFSD: Use xdrgen XDR functions for NFSv3 READDIRPLUS results
+025bb9885a61e6ce64254ce61a5763be5996f11b SUNRPC: Remove svc_fill_symlink_pathname()
+c468498d5a0e78641b61746dc1fd00f78c5ffaa4 nfsd: prevent a double put of revoked layout stateids
+086c5e694630000c06a1c21548733f9885becf23 nfsd: fail a LAYOUTGET in progress when the layout lease is broken
+d780999973e03a15e3c8cd39f2df4ebaa71d7a1b nfsd: answer NFS4ERR_DELAY instead of waiting for a layout recall
+7f0355efbf2ab31c47ac0a5e599f803814de540f nfsd: make the time limit of a layout recall work
+c0557d669358e3395bf0e5ac3166f13e63d981f0 nfsd: run the fence script when a block layout lease break times out
+6dfe104491e6f663ab464fd032e2f081fd072829 nfsd: end a layout recall once a lease break has fenced the client
+92e78f4edc41831cbd01abac7f13c37e352424e2 nfsd: keep polling a layout recall answered with NFS4ERR_OLD_STATEID
+122eaa6311fc832915bb3daa922ee69310890190 nfsd: do not fence a client for a layout recall with no layouts left
+0d9db633e449f432ef6dfad43c4eea7d64cc2f4f svcrdma: account for inline bytes in Read chunk page budget
+4405c8de339c0a96710a569fd709ca7f04701c04 NFSD: Use direct I/O only for the last operation in a COMPOUND
+0804578a763b7a2a7315c07108695ee49991aabc NFSD: cut a misaligned direct-mode WRITE at folio boundaries
+f731e23ef44aa26509f6110ab43f80eb2d43c874 NFSD: mark the direct middle of a split WRITE IOCB_DONTCACHE as well
+e9838e9ebff754f8f22c27ba29e1136e651666a6 NFSD: only split a direct-mode WRITE for a worthwhile direct middle
+a9a2cb386fffeb42619d10a178952bb110c76577 NFSD: add direct_misaligned_dontcache debugfs knob
+cb15e902f77f9591b03d257e48baf57458eedb75 NFSD: do not use direct I/O for a READ smaller than its alignment
+505c36de0dd295c47159ac9e2951837508c3ef4b NFSD: persist a synchronous direct-mode WRITE once, after all of its segments
+94dca73741538124a70daf503d03482124f0ec0f NFSD: add tracing for how direct-mode READ and WRITE are serviced
+87245f6066d8424acc7dce233561e6a9ad8bd105 nfsd: truncate LISTXATTRS replies on error
+f1531290599a00bf0b3f31e198e875aad966bded nfsd: add NFSD_CMD_FILEHANDLE_GET for root filehandle lookup
+6f67f05089a1faa060eadcdfb89d516b7a79b2a6 nfsd: store net in svc_serv instead of deriving it from sv_permsocks
+3db09fd3d1a7e5c6c97087c18c617ec162ec8bc3 svcrdma: silently discard undersized messages
+851114c022f181eaff03f9a8289496d758e115b0 xdrgen: Reject out-of-range unsigned short values on decode
+adda558518ed6b561a99e934142653df524e14d0 xdrgen: Reject out-of-range short values on decode
+ab13aa58a9a11acac9df44dd23da40a3982c8f6a nfs_common: Export posix_acl_from_nfsacl for server ACL codecs
+2b3856454bb731602fbe583c5c8e1f25c87d9d1b NFSD: Remove the unused NFSACL_MAXWORDS macro
+f96081432c7f4c487f191b0b8d2c682fdb5ed123 NFSD: Move the definition of NFS_ACL_MAX_ENTRIES
+b18f29baeac5445186d4acc86e67bd95bdc05a0e Documentation: Add the RPC language description of NFS_ACLv2
+d54aa146b48d38bea075e945ecd30b2f1e5219c0 NFSD: Add infrastructure for generating NFS_ACLv2 XDR encoders and decoders
+f66eafd932b6162e892b2628cfb7fa339e33a843 NFSD: Remove '#include "xdr3.h"' from nfs2acl.c
+b80e77aa7d0c521654a4f5f7c356bd2b3bd11fd9 NFSD: Remove '#include "xdr.h"' from nfs2acl.c
+0021eb09614558799178db29f49289f047037d97 NFSD: Switch to using the NFS_ACLv2 status codes
+98374d4e3eef3d0cabdefab8193724b30ba0b5b4 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 NULL procedure
+3ca3ed65e1bb1d0c49cc20efea0167100b9de5ae NFSD: Implement NFS-ACL v2 ACL encoding and decoding with xdrgen
+0c56289938020e713aa934d06019f92eaa2062bc NFSD: Use xdrgen XDR functions for the NFS-ACL v2 GETACL procedure
+9c01c000306540e7039111e4288e6541e89f7402 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 SETACL procedure
+5b33c29603330904b03a43a572d7f92578626121 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 GETATTR procedure
+4062a9c91335bbd6f26ba6bc5423c54d73d6ab79 NFSD: Use xdrgen XDR functions for the NFS-ACL v2 ACCESS procedure
+2e22db263c25878eabbbee731a202641b6f7edfa NFSD: Map every NFS_ACLv2 reply status into aclstat2
+6b93566426782b269afb122d698b33ea1622598a NFSD: Accept an empty access ACL in NFS_ACL v2 SETACL
+1ce4562cd5abd0518b84cf5998509b936166754f SUNRPC: Fix use-after-free in svc_age_temp_xprts_now()
+2bda7a018297081b0fd3c5cfd157557dac1faf37 SUNRPC: fix delayed cache cleanup in write_flush
+fb0792762524c2a91c51d0dc0da314c81b979a79 xdrgen: Handle a union whose arms are all void
+8514835932785c5d92057b0fa7cbf9a7b79864a8 xdrgen: Key the width tables by type name only
+4e9c3ade6fd669ac5071e586877da5b9a3da19c6 xdrgen: Register optional-data names only for typedefs
+fde15703f073d8119c3f2e84d19f68b7c2922118 xdrgen: Take a union's numeric discriminant width from the declaration
+566cee9775702cb382b30dd0e82f3c817fb4511e Documentation: Add the RPC language description of NFS_ACLv3
+c6b445523098c7b57bb3a0707d8b418ed5fd270a NFSD: Add infrastructure for generating NFS_ACLv3 XDR encoders and decoders
+f8173608e3506366f2ac0870291a6276a661c38c NFSD: Remove '#include "xdr3.h"' from nfs3acl.c
+5cc852fa1c7e5f55d3c164a2e2e827efc1ef9ee2 NFSD: New NFS_ACLv3 status codes
+39926a908ab8f5432f14fe73ebd87074dbbca0d0 NFSD: Use xdrgen XDR functions for the NFS-ACL v3 NULL procedure
+9ac4fbe0bdc3047578b4270da25f14d865b8e325 NFSD: Implement NFS-ACL v3 ACL encoding and decoding with xdrgen
+ad6e2047486a5972f0b41a1f2c795022c7ce8b29 NFSD: Use xdrgen XDR functions for the NFS-ACL v3 GETACL procedure
+48232a1b3c10ea79b542ab2d3ec2b9eeb36169e8 NFSD: Use xdrgen XDR functions for the NFS-ACL v3 SETACL procedure
+65ced137c7fbb8f0a4bf018d6d91208945f9a13b NFSD: Map every NFS_ACLv3 reply status into aclstat3
+6b6803ab1356f5292ef6f26254d706caa7d9bace NFSD: Remove the hand-coded XDR helpers for the NFS_ACLv3 procedures
+58608a23e507c98c2a20f26915f175125370c7e1 NFS: Move NFSACL_MAXPAGES into fs/nfs/nfs3_fs.h
+f20d21584fbbdb83b7232fa74261d2c681ba69ac NFSD: Share the attribute conversion helpers with the NFS_ACL procs
+4e9d71f7c6ac5611b24c785d0b8ad8bb5f6f6adf nfs_common: Remove the unused NFS ACL stream codecs
+eb673e990da126d59ca19091d5ee16840a4a4933 NFSD: Accept an empty access ACL in NFS_ACL v3 SETACL
+bb4ac74cca57f7b37306a9cf2571884b206afe0f NFSD: Map NFS_ACLv2 entry IDs through the request's user namespace
+aa6117fb5bb27b733db121b62b5c8dc613ed064d NFSD: Map NFS_ACLv3 entry IDs through the request's user namespace
+4c74590489b8e3b3e6a9d63bdd183f2e66f504e2 NFSD: Don't dereference cp_clp in async COPY tracepoints
+b83206baf2dbf420ac35e5fd86c52f321b5fbcfc NFSD: Add per-export read/write I/O mode settings
+6fe5cb66e0982ed131ec22e19dc77c66362263d7 NFSD: Apply per-export I/O modes to READ and WRITE
+ddca5027745bcbeb5f35873904a5f0b40a16c456 NFSD: Document per-export read_io= and write_io= options
+a959f0af7af3a56c967b30c67c66688ce53de078 NFSD: Keep per-export statistics across export cache updates
+8e0ad3ce9afde90682a2a309fa4cb7d1968787ed NFSD: Count the storage reads of each export's READs
+57255e2cc08427e298b8110af4b1f70a4a69185a NFSD: Document how to choose an IO mode
+8338e75d08445e58614d7457ec7b1f5b5f7b5f01 nfsd: pin the module while a server exists
+a79f88adb1b31d399f497d649fa7c0b60f3487d9 nfsd: fix XDR tail bounds after spliced READ
+ebc1841c942ca0010dcf1241c023a5455c8fe46f nfsd: don't access freed memory when cannot grant a write delegation
+6bb34e6cf8bb9a67cfb47b311f9d9314904073a3 NFSD: Do not regrow a slot in the SEQUENCE that retired it
+e60588e87ee282dfea1d7a331dbf597adddacf1d NFSD: Fix PUTFH wrongsec check when SAVEFH follows
+93cead3bf3f90a4450c8d0a1c73f4dac47fa9854 NFSD: Check export security on the COPY and CLONE source
+7197143b602b47816d7cfb9e29d0ae722a0ebead NFSD: Let SECINFO query an export that excludes the request's flavor
+699215125a4b8e91c801438c0a1e74ce12537fca NFSD: Defer the PUTFH export security flavor check
+d4b29574ea623d10cef3c42e0cb6b16609175ffa sunrpc: fix lost wakeups when stopping service threads
+bbb82c82d4ba6e1cad05da8bbcf895436f43fb11 NFSD: Drop the READ payload when the NFSv2 GETATTR fails
+d85f3b9709f48efb960fbb4a105f2b1648669bde NFSD: Pass the link text offset as the READLINK result payload
+bf9d5a3934dba9028e7140fb5e67ab3c6eb6af89 NFSD: Check the Write chunk before inserting a spliced READ payload
+64ace00620bf837ef2efb217269ce3f40ac42095 SUNRPC: Check the Write chunk before inserting an opaque payload
+57bc927f83d137d243b7e3bfb554a1b107f02055 NFSD: Return NFS4ERR_IO when a payload overflows the Write chunk
+38dece5d50596a6258bf5fef6f98544eb9b6c1d6 NFSD: Place a word-unaligned direct READ's XDR pad in the tail
+418ae48cfaa5bd51a877bba411759f1730cf8b21 SUNRPC: Account for page_base when encoding into the reply pages
+dcbbf6341fb2a512718702d33cb13bbe5c7c9156 SUNRPC: Add KUnit tests for encoding after a nonzero page_base
+43f1738f402f5346b2d56107f26b70d1808d6f5f SUNRPC: Restore the auth slack before encoding the integrity MIC
+61ccc5b6577c86cc6eb93218c2e4011dd7e2fef5 NFSD: Round the session's reply limit down to a word
+6f8856f7ecc4bee0ea51cbe0ef8e47fed087fa54 NFSD: Account for page_base in reply-space decisions
+a67dd0968ff9681bb0702f99ad446832223eec23 NFSD: Allow a word-aligned direct READ in any COMPOUND position
+ba0cb0457ac942a733c624571acb0a2ffc5717af NFSD: Do not truncate an operation that reported an out-of-space error
+798c9d2f9bb8a091bdd014f4267e23c1d14e3fb5 SUNRPC: Load the GSS module by OID only when the mechanism is missing
+99656a22ec09801dc6262bcb93aa0d3d30cf961c NFSD: Serialize forced client expiry with state shutdown
+5806b9cd6e49e08242715310eb2fe9b8e0951836 NFSD: Check machine credentials before expiring a client in DESTROY_CLIENTID
+ea031748f19993ac055faab96a6821493a264beb NFSD: Make nn->boot_time strictly increase across state starts
+65069d8129a14bca9bd9384d2827bc8947d5793d NFSD: Give each client a display id independent of cl_id
+94eaa4fc5e257f8e60fcb6cd4b14108a176b8eef NFSD: Generate the clientid at random instead of from a counter
+7113c9d0e2bedf0933074ab84dd055324928ec38 NFSD: Stop disclosing the conflicting lock holder in a lock denial
+1c9858e3a8d05fabd195aca7d90d3f52e9b52b6e NFSD: Destroy the COPY_NOTIFY stateid IDR at netns teardown
+4beb07fb56c193f0ec5e19eb813bb3ceb9190d84 NFSD: Put a random word in each COPY_NOTIFY stateid
+eb55d4a875ddc5413345a897344ba475ae2a6437 NFSD: Fill the session ID's sequence and reserved words at random
+25ea3298920555f4605cbf4d1dcf696c845a2ee9 NFSD: Add KUnit tests for the random identifier generators
+91b8185d7d19aab5d9f89bc4256da0436ff3cff5 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
+11f7c985d5165f4bd480b0eab016597ee5677747 NFSD: Check the secure-port policy when entering an export
+5b1fc4701ddb9c877ad0fcb3c99c8eb11f72b034 NFSD: Do not validate the transport before a deferred flavor check
+487203db9015e79392e9a8b53434ec680dfc83fa NFSD: Defer the PUTFH secure-port check
+89fac067213aab0f118c5e25fa82301ad540ad3b NFSD: Report WRONGSEC from PUTFH when OPEN uses the current filehandle
+35d0ff2d941140c28b48590f46d292a44cb01df4 NFSD: Apply the entered export's credentials after LOOKUP and RESTOREFH
+66158b445709f290a3b91179962899bbb7f50144 NFSD: Use each export's credentials for the COPY and CLONE stateids
+f4813a5da3c037b7b5709cacdea2be7a11193f7b NFSD: Verify the target directory last in nfsd_link()
+4aef4e8f70d1f299e57c13180ada1e0886279964 SUNRPC: Add KUnit tests for xdr_buf_to_bvec()
+7d9dae0d011885787e755b8aaf56fb59a3a37625 SUNRPC: Reserve a leading rq_bvec slot and add svc_rqst_res_to_bvec()
+1e50202316eeb5c3cea816ff1a0069cf782ab571 SUNRPC: Send TCP replies from rq_bvec
+347d5a80f958f826f393cd5f558c174761552ae6 SUNRPC: Send UDP replies from rq_bvec
+6a478fa9515b30fd3152147c26e0f498b9ce6b31 SUNRPC: Remove svc_sock::sk_bvec
+34b69d2eb7f97ea44f48c785d450c641107bc697 SUNRPC: Add svc_rqst_set_arg_len()
+e4328b18967eab5e0ea9ab29ffb801f47c957e0d SUNRPC: Move the receive bvec iterator setup out of svcsock
+aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
 
---===============7472089619883230193==--
+--===============8584390112583638627==--
