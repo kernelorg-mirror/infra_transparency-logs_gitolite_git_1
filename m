@@ -1,52 +1,65 @@
-Content-Type: multipart/mixed; boundary="===============3071582189379795824=="
+Content-Type: multipart/mixed; boundary="===============8821758708577434554=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 10 Dec 2026 11:39:23 -0000
-Message-Id: <179690276328.173167.10030288055610624714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 10 Dec 2026 11:43:41 -0000
+Message-Id: <179690302167.179906.7154789922820983731@gitolite.kernel.org>
 
---===============3071582189379795824==
+--===============8821758708577434554==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/fdmanana/linux
-user: fdmanana
+repo: pub/scm/linux/kernel/git/netdev/net
+user: pabeni
 changes:
-  - ref: refs/heads/for-next
-    old: 88f27e1fc01538b077f06bcff27356900c89b6df
-    new: 2357ba1b2f9a90b24376ca48cf31a995eb48e6c0
-    log: revlist-88f27e1fc015-2357ba1b2f9a.txt
+  - ref: refs/heads/main
+    old: acd9eeed81f734009a5ef96724962f300a8ec525
+    new: 08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40
+    log: revlist-acd9eeed81f7-08d0d57c8b4e.txt
 
---===============3071582189379795824==
+--===============8821758708577434554==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-88f27e1fc015-2357ba1b2f9a.txt
+Content-Disposition: attachment; filename=revlist-acd9eeed81f7-08d0d57c8b4e.txt
 
-4b91537115c756da8b086fd3fd77da8bfebf848c btrfs: zoned: don't double unlock folios when cow_file_range fails
-d9bae784e98feecbc8a0e55f855c492272e9aca5 btrfs: tree-checker: validate num_stripes for partially remapped chunk
-98ea7cfe5846a27e01556cd6aad86dc13cbff123 btrfs: factor out code to log csums from csum root into a helper
-c75716c8ee5e3b4f49610265d9c817e06d8d3bbc btrfs: remove redundant log_root parameter from log_csums()
-4a812f83ae27c4d12c8cca969cb440a78020c94b btrfs: factor out code to log csums from ordered extent into a helper
-7d4d982798041e1a3ab4f410216bb1cb7c9a8dfc btrfs: simplify ordered extent iteration when logging csums
-271b4c35830756150096d70668bc1cab0f1c81f3 btrfs: warn when we don't find all the csums we need to log in the csum root
-63d410a4e6004cb206d18788a9f4d28e5e0548bb btrfs: warn when we don't find all the csums we need to log in an ordered extent
-ec617d99e46aaa4f32a4f4616b6ba71d0476ea99 btrfs: pass the extent map to btrfs_submit_compressed_read()
-d6f77d44dde4fc56ea105d2fbb2f5f11268f7fbd btrfs: don't clear dio locked bit when releasing folio
-e33872014d72af059cd6c43813a55a64cde841f6 btrfs: defrag: set the compression incompat flags with a compression level
-b1307c85eb8a0409eeb0095b0eb481b9bd46e8f5 btrfs: return a NUL-terminated label from FS_IOC_GETFSLABEL
-7339abf09e18cf0147ed972104aa19d8f873c833 btrfs: fix swapped PEEK_FIRST and PEEK_LAST of subvolume sync wait
-e5865f7c5461ebeb80efc713b4b4dcabec0f7b1d btrfs: return success when the waited subvolume is gone
-cfe238645b9b7488d27e26156ccc677270692052 btrfs: do not split COW direct writes at old extent boundaries
-4287adae81b79460ecee803a08f53c10d61f5176 btrfs: let COW direct writes start on a compressed extent
-10d2507574cd091abc094cc630946398d9322955 btrfs: zoned: fix double zone finish scheduling detection after zone reset
-a8be7ba5c8d34dcf823c8b0a62cfe8b17f255c06 btrfs: remove last_em_start from btrfs_bio_ctrl and simplify btrfs_do_readpage()
-d4a24bed2822273701210918f465672625768f27 btrfs: avoid unnecessary extent state allocation when unlocking range
-49eeda71328e9fda74bd0ffc9be3b992c8797729 btrfs: fix folio preparation for nowait buffered writes
-5c90e2fe6c977e1b08377fb197b17adb3edaf38e btrfs: fix stale PAGECACHE_TAG_DIRTY on folios straddling i_size
-2357ba1b2f9a90b24376ca48cf31a995eb48e6c0 btrfs: do iput on failure to allocate path in btrfs_remove_free_space_inode()
+ffcb3bbcfd1d94d0c4cfbb28d8997fddc573f680 wifi: nxpwifi: fix hex parsing in nxpwifi_parse_cal_cfg()
+87ac0b2fbd146b6d4a5197cc76a6edf50b838134 wifi: nxpwifi: add missing header to HOST_CMD_CFG_DATA
+5eae3863d328497d943becbbc26ecac4fe5333e6 wifi: nxpwifi: fix race on scan_processing in nxpwifi_scan_networks()
+7433b6cc9afcd26fb2211a837f977770efdf9033 wifi: nxpwifi: validate TID in ADDBA and DELBA command responses
+4fc2a562f9b0ecdb027ed8a7f5a0bd8932b34a03 wifi: nxpwifi: cancel channel switch work on teardown
+91339fa2801eb81420d03bff7eaaa042e0c41a3a wifi: nxpwifi: stop AP TX after preparing channel switch
+46892358549e8805987a1c05c97ad209c1a8e0fa wifi: nxpwifi: own beacon data used by channel switch work
+2d9943c3aab162c84dd1f894efddf3c8b73b94f8 wifi: nxpwifi: stop AP when delayed channel switch fails
+c17ca1e417857fb0fea16aedac7e73d05b93a6db wifi: brcmfmac: drop glom superframe on header parse failure
+fadacc688ceb08e31535b4384b05a6ae9d3701aa wifi: brcmfmac: skip bus_reset cancel when the work was never initialized
+6acf038efc458eb1e70c5e9c00b71326b4ca52aa wifi: mac80211: use owner vif for AP VLAN station TXQs
+f935e48bd9a6006dca4d755459dc428e14d5ee86 wifi: brcmfmac: zero-pad SDIO write to 4-byte boundary
+6d8a03e39262e80426e8cb7097ecc028365edf17 wifi: mac80211: keep the monitor chanreq empty without a channel
+884b6cb3464827b411b59362e026a63c72274ab5 wifi: mac80211: release monitor channels on suspend
+cdfd08165b88dc633303c575c088034d5a959381 wifi: mac80211: remove real monitors from the driver on suspend
+df1506479c60da2b6ea247f69258053449ae4f90 wifi: mac80211: reject a monitor channel without a running interface
+14ab0b8767778b8f6a277a5f21d1d7a0e5184fe0 wifi: mac80211: parse wrapper TPE elements without an extension offset
+d27d35947de7e2fd5e05f2d6ff69f95f3b333115 wifi: cfg80211: initialize BSS nodes after failed rehash
+c5c2e33710b5925e1a5a0019e7b575c229c223b6 wifi: mac80211: Handle AP_VLAN in station link changes
+8c9736a5184ce6198c47e426e483f3e94bf7e373 Merge tag 'nxpwifi-fixes-2026-11-19' of https://github.com/nxp-upstream/nxpwifi-next
+534ce87562e97c81285e356e8b64d230393a4606 wifi: mac80211: Return 0 from ieee80211_reconfig_nan_offload_de()
+ee30f6a4f316f3b5950bb5243c59f807f3d633ad wifi: mac80211: Return NEG_TTLM_RES_REJECT when sdata is not in driver
+ce5d626e5dbd7bce8cf817d68c2213fee894bf71 wifi: mac80211: handle failure to re-add interface on address change
+a0f515842cdc5fd690b6251ac3a7adf5f79f335a wifi: cfg80211: unlink hidden SSID members of the merged BSS on CSA
+c534437362a4e744ab1e79d91c024996ecfec381 wifi: nl80211: reject ADD_LINK for an already valid link ID
+12c0272151e32eb780885c5c58ba8df78946005a wifi: mac80211: fix MLO sband lookup in sta_set_rate_info_tx()
+1ae7fe607a117e3c3c6e30e485b8c0c026519458 wifi: cfg80211: don't parse the SNAP header of a too-short A-MSDU subframe
+35c42b20ac87165c054c582380aa0ff0de8aeb4a wifi: mac80211: clear the MBSSID options when starting an AP fails
+50c68a1b51426e00c6b27cb2361947708287f85a wifi: nxpwifi: validate tid in the RX reorder-table lookup
+96b20f09d6545a16c5bdbf6b42d5628f55c7fbcb wifi: nxpwifi: bound the pairwise-cipher OUI walk to the IE length
+16c49b85ee7ac5f63eb4c2ae99d30a66774042d6 wifi: nxpwifi: validate ext_scan buf_size against event buffer length
+e6af8fff2c954ea19f49fefc8b016489716a9ef3 wifi: nxpwifi: validate command response size against buffer length
+df1b6426e3867efbbcfd2e656b7f5d75f0370d53 wifi: nxpwifi: fix UAF after skb_realloc_headroom() in bridged RX
+2dcd468aff400f859d8e520e41814e7fd35e35aa Merge tag 'nxpwifi-fixes-2026-12-02' of https://github.com/nxp-upstream/nxpwifi-next
+08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40 Merge tag 'wireless-2026-12-03' of https://git.kernel.org/pub/scm/linux/kernel/git/wireless/wireless
 
---===============3071582189379795824==--
+--===============8821758708577434554==--
