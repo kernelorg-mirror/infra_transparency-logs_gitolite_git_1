@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Thu, 10 Dec 2026 14:12:27 -0000
-Message-Id: <179691194792.357468.2581491265772101317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Thu, 10 Dec 2026 14:15:21 -0000
+Message-Id: <179691212100.362967.12078244849607274211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: westeri
 changes:
-  - ref: refs/tags/mm-next-fixes-2026-12-10
-    old: 0000000000000000000000000000000000000000
-    new: 82437a1e0267b744fba77b97ac30c47b9497dd77
-  - ref: refs/tags/mm-next-2026-12-10
-    old: 0000000000000000000000000000000000000000
-    new: e9e961492ff4fccc825a2ebf7b5132009032f627
-  - ref: refs/tags/mm-test-2026-12-10
-    old: 0000000000000000000000000000000000000000
-    new: 429f06162a9c9b816d1df6e7f02fd7ea4014ef77
+  - ref: refs/heads/next
+    old: 376b582a762cc030eeafadb8e21c5bfbb2f18434
+    new: e0bc59811c86cfeacf85c25f794c5893504d4658
+    log: |
+         0b4bbb458cfcf99985d1195beb01237832dd5d77 thunderbolt: Fix error handling and unwind paths in nhi_probe()
+         ae5a3d37ecdd925da1e53ada5775dd424c51dddf thunderbolt: Increase the lane adapter link-up timeout value
+         b43fe638528469a2f95ec64e99efb2b325617eb5 thunderbolt: Decouple the waiting time of TB_PORT_UNPLUGGED and TB_PORT_UP
+         e0bc59811c86cfeacf85c25f794c5893504d4658 thunderbolt: Drop WARN_ON() in tb_disconnect_pci()
+         
