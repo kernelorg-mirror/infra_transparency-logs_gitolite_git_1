@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 10 Dec 2026 00:07:54 -0000
-Message-Id: <179686127441.3588843.3028867681475025181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 10 Dec 2026 00:08:03 -0000
+Message-Id: <179686128389.3589193.12968467881885625810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: willemb
+repo: pub/scm/linux/kernel/git/broonie/spi
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: c6178d99575e0f97246ac255c7b086393bb6af90
-    new: cad3772a681669b72212b4d14f4c1ea8b9436917
+  - ref: refs/heads/for-next
+    old: 8a7a8a3c33512243a936ec85be981d50c5a607a2
+    new: 28245317915fca6083f029aa48891b4bf586fc2f
     log: |
-         88c283c1575023d0c438aacab98211120a81c34c dibs: loopback: reset the client id when the owner unregisters a DMB
-         ebe37e01156866e1b7ad4d82249994b23987d5d3 page_pool: make page_pool_alloc_pages() static inline
-         d9d7d3c134c8937665bc82b8b588372d2ca3f45d page_pool: mark net_iov unlikely in __page_pool_page_can_be_recycled()
-         cad3772a681669b72212b4d14f4c1ea8b9436917 net: hso: fix use-after-free after failed tty open
+         ba318829613824fb45acb895f0cc9c08a1f6fe63 spi: dt-bindings: mediatek,spi-mt65xx: Add MT8189
+         c3ae24c07a6fc38014fc4cac74cb9f7c99c4e476 Merge spi-linus into spi-next
+         28245317915fca6083f029aa48891b4bf586fc2f Merge spi/for-7.5 into spi-next
          
