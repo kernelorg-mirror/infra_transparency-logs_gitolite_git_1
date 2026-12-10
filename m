@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4989134879584364814=="
+Content-Type: multipart/mixed; boundary="===============8068980279491347356=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:11:35 -0000
-Message-Id: <179686509543.3660682.3008782152467957652@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:11:38 -0000
+Message-Id: <179686509807.3660837.13027812979736044142@gitolite.kernel.org>
 
---===============4989134879584364814==
+--===============8068980279491347356==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/main
+  - ref: refs/tags/v7.3.7-23
     old: 96ac2205351689e0dc0cbec501b7bfb5e5d84888
     new: cc6dd24e9e956ce92d38536f86c5b5ab539086e5
     log: revlist-96ac22053516-cc6dd24e9e95.txt
 
---===============4989134879584364814==
+--===============8068980279491347356==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -53,4 +53,4 @@ ea038165482924cf4206370ae3884210e2ec6152 Merge branch 'kernel-7.3/nfs-testing-ca
 ac5e1c438f0f646e23a35035da1fe04162c69d88 Merge branch 'kernel-7.3/nfs-testing-canary-nfs4_acl-passthru' into kernel-7.3/main
 cc6dd24e9e956ce92d38536f86c5b5ab539086e5 Merge branch 'kernel-7.3/changelog' into kernel-7.3/main
 
---===============4989134879584364814==--
+--===============8068980279491347356==--
