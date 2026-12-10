@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8216880059565624315=="
+Content-Type: multipart/mixed; boundary="===============2635414746774145993=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:12 -0000
-Message-Id: <179686717244.3707054.14013039873165554858@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:16 -0000
+Message-Id: <179686717640.3707260.11393122347261855633@gitolite.kernel.org>
 
---===============8216880059565624315==
+--===============2635414746774145993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,33 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
-    old: c1738a6a3119906cfb855556b0145c95cdccee14
-    new: 2bd5da81a7d019e74decf742db2a29964f8d6cf5
-    log: revlist-c1738a6a3119-2bd5da81a7d0.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
+    old: e85b7ae0a876b7fe543a4426b60c35d3203bc493
+    new: 983a94e200563de2f7d4906bb37e39c9ef6e9534
+    log: revlist-e85b7ae0a876-983a94e20056.txt
 
---===============8216880059565624315==
+--===============2635414746774145993==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c1738a6a3119-2bd5da81a7d0.txt
+Content-Disposition: attachment; filename=revlist-e85b7ae0a876-983a94e20056.txt
 
-8501766f86c2e665bbf7b5ac8088daee45166a56 Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
-e43d3dff2e1a567d9989ddea6c67bc3fe003a3d9 ovl: use wrapper ovl_revert_creds()
-1e41adb30cced32c76382be8c22b199bfcef03d8 ovl: make redirect/metacopy rejection consistent
-93488939785582e8e50df6f5520a1cf07246f761 ovl: refactor ovl_lookup()
-f925b58fe2f8f14fec1a6a7ac0323ddabad5fb0f ovl: do not read the flags of a put upper dentry in lookup
-dc9e890148e3fd64073e0f8f5fdc2d8b0e9d5ebc ovl: fix leak of lowerdata redirect on ovl_get_inode() failure
-5832fc27ddf3009c98880bfc62f38d47172a2ca1 ovl: bump the impure dir version when linking a file with origin
-14c3644a5afb242d64b0635827121ca856750cd8 smb: client: hold server ref while queueing reconnect work
-4cf799972cf910967eefbcde8940dd80781b0d7a smb: client: don't write back through O_DIRECT handles
-84d7e86a84129f5a79a149ba4aa6f0e011fdf806 smb: client: don't fail writeback preparation if the task is dying
-56691183b880e7d2ebd6b5e3dc7936922463b7d4 serial: core: respect runtime PM when sending x_char
-76f2e490f55f2b1e43a2f8ef1ca52fff9a111423 usb: typec: ucsi: acpi: Assume UCSI 1.0 on HP ZBook 8 G2i 14
-7faad93bc1f01bf8690465f9cade13d7e0bb0c1c usb: dwc3: Always deassert xilinx resets
-cc31261472799fb90a4d5d4000793792dd4eff38 usb: dwc3: xilinx: re-assert resets on ZynqMP init error paths
-e804f0f7157eeb84f1da1f95b5207e3f70512c9f w1: w1_therm: lock the list of slaves for the bulk read
-1856ef0cdfd1bd4116a029e20bfec761c13be20e devres: add devm_remove_action_nowarn()
 c16e88ffa7a7934ca4afb94ae74fd55d5b0aae1e devres: Move devm_*_action*() APIs to devres.h
 a9033ff5af6a3f016574077a68556b3013a6c8d9 devres: Add devm_is_action_added() helper
 d306ccc5a453997db0a27ad709ef67a7b4646eb2 usb: dwc3: xilinx: unwind ZynqMP platform init on probe failure and remove
@@ -1050,5 +1034,21 @@ ee905810f7435e12bea9a4c460752f423f1e2513 NFS: Merge CONFIG_NFS_V4_1 with CONFIG_
 53f16b2ebd41d852fa134ae24a8ab2b8cd74679d SUNRPC: Change list definition method
 a4edfcb252c52f3ce43e3e08069e27f0bcc653f7 nfs: nfs4proc: Convert comma to semicolon
 2bd5da81a7d019e74decf742db2a29964f8d6cf5 NFS: Fix NFS KConfig typos
+3dceed8aef9a7f9bcaa621250387c78bfaaea098 NFSv4/pnfs: If the server is down, retry the layout returns on reboot
+d0d135d5647f01da41ff6b1724d775dd0643ac2b NFS: improve "Server wrote zero bytes" error
+397e2d396aa358cfc751fd1279be44e27b23f005 nfs: fix utimensat() for atime with delegated timestamps
+635beaeaf7a8aa3e3b1d22f970a047edd180c515 nfs: update inode ctime after removexattr operation
+8c56b2a636213c6840906b9c6f2ceb2d4bf24f89 xprtrdma: Close sendctx get/put race that can block a transport
+a63fab3831dee84a09a7e3f7e48079d54400d45c xprtrdma: Decouple frwr_wp_create from frwr_map
+909a7fd1b4154b036435cf70454d814e7675e113 xprtrdma: Replace rpcrdma_mr_seg with xdr_buf cursor
+e6a4edae73eff03c2d5b2f68e1ffc9f013240a45 xprtrdma: Scale receive batch size with credit window
+0bc402a2f0645447bb97635c86dbcab6528e0a52 NFS/blocklayout: print each device used for SCSI layouts
+53724e3f48fb31a4124d2d53cf9f2ac2cc48f0c5 pnfs/flexfiles: validate ds_versions_cnt is non-zero
+7b061e5eec5ddf0f85e1a0a41c6d474447bb9fe3 NFSv4.1: Apply session size limits on clone path
+62755d87d50100bcbfcad33dc44302ea277dfdc4 nfs: use memcpy_and_pad in decode_fh
+f869fc2f5b78267a61f72e5aac46c0a9e33779c8 NFS: fix writeback in presence of errors
+29c1e3c86c8c31321a77c16d9f1a0b6989d8d08d NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
+f0f09b5c645690b30aefd448e66436e9a4f1fd4a NFS: remove redundant __private attribute from nfs_page_class
+983a94e200563de2f7d4906bb37e39c9ef6e9534 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 
---===============8216880059565624315==--
+--===============2635414746774145993==--
