@@ -1,24 +1,51 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 10 Dec 2026 08:24:51 -0000
-Message-Id: <179689109158.4105839.3330046532892509119@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============2688982462581516941=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/slab
+Date: Thu, 10 Dec 2026 08:26:29 -0000
+Message-Id: <179689118979.4109174.7783658805085682587@gitolite.kernel.org>
+
+--===============2688982462581516941==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/soc/soc
-user: arnd
+repo: pub/scm/linux/kernel/git/mm/slab
+user: vbabka
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/arm/fixes
-    old: 21e896692e1d77804e5fa42beb087064f03b1555
-    new: 2b7dcba3ac9bebf2ffb015f5ddd2d6d7439c0c6b
+  - ref: refs/heads/slab/for-7.5/kmalloc_nolock
+    old: eb8b2d56f00b518bd8992d960cdeb26d9834ba68
+    new: 88953aca5c3f5346bd97f3691b4ffd820689c89b
     log: |
-         379d5b31878d9b258abdccccdd8e21e831448439 arm64: dts: ti: k3-am69-aquila-dev: Keep DP_PWR always enabled
-         1e9f76839b196718c48c2429b859c5c39fe21e94 arm64: dts: ti: k3-am69-aquila-clover: Keep DP_PWR always enabled
-         01f65cb131916c2928782b17d41fbbd6c06e7d2c arm64: dts: ti: k3-am625-var-som: Correct missing space
-         566085204d669ed4bd0d8d230b10f94f963e2481 arm64: dts: ti: k3-j722s-evm: Fix USB2.0_MUX_SEL hog polarity for Type-C
-         7c8130ccb954d39d4a19e662b7f5dd97d9bd85ce Merge tag 'ti-k3-dt-fixes-for-v7.4' of https://git.kernel.org/pub/scm/linux/kernel/git/ti/linux into arm/fixes
-         2b7dcba3ac9bebf2ffb015f5ddd2d6d7439c0c6b Revert "arm64: enable HAVE_SHARED_GPIOS for all ARM64 platforms"
+         88953aca5c3f5346bd97f3691b4ffd820689c89b mm/slab: do not check the cpuset if !allow_spin in get_from_any_partial()
          
+
+--===============2688982462581516941==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher A940D434992C2E8E99103D50224FA7E7CC82A664 1796891186 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mm/slab.git
+nonce 1796891185-756b98ab9bfa597105fd16106a9bede4036584a9
+
+eb8b2d56f00b518bd8992d960cdeb26d9834ba68 88953aca5c3f5346bd97f3691b4ffd820689c89b refs/heads/slab/for-7.5/kmalloc_nolock
+-----BEGIN PGP SIGNATURE-----
+
+iQFPBAABCAA5FiEEe7vIQRWZI0iWSE3xu+CwddJFiJoFAmsaYjIbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJELvgsHXSRYiaiM8H/i0ReiEfarkeMGFAt0Va
+dd2ikCgf8DzTQhqdJDh54DF4pZy+qBmo+iyIRYdThwByH5o+tsrusFMdrPcoYpG6
+odoziPKF9LUe+uJSlLZX6Hb4bbVM/KZd38EiXpumTkoiM5TprXDOPAUHkzPKrQXu
+yWJdnFjsHJYLwP31xCG43DogwbQE+gTKQiPp07Xx3dNlSAb80Z1hLBD693/Zr0Wi
+zSu2sMMX3ZJ0NF4a3uW0VLpMfRhZXTKNR+VFYLbkmX6RmZYWZHgDQRzgZ6N6naLG
+FJts/dg/sgHg8FQkZtVGq/P0llNQ1Je4v0IZ4W2yVMEYQsnujuNP9IyRq3H95IQj
+rZA=
+=s2z8
+-----END PGP SIGNATURE-----
+
+--===============2688982462581516941==--
