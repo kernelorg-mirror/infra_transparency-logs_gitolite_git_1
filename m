@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6880333869936843812=="
+Content-Type: multipart/mixed; boundary="===============6925165738450535926=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:12 -0000
-Message-Id: <179686723200.3710243.14564643591138123842@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:15 -0000
+Message-Id: <179686723565.3710434.8530945669246552907@gitolite.kernel.org>
 
---===============6880333869936843812==
+--===============6925165738450535926==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,30 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.2
-    old: 924a081439c60081aa3f00ef6e3e8965a555e605
-    new: ae2e73f9baed5c1a597e1dde7e64a8bfb3e098aa
-    log: revlist-924a081439c6-ae2e73f9baed.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next
+    old: 0c01ebbd6bc8c03d3caea15799cb69d090fd12c5
+    new: 86b6477650d62994790ed84bca0638b3dfd46468
+    log: revlist-0c01ebbd6bc8-86b6477650d6.txt
 
---===============6880333869936843812==
+--===============6925165738450535926==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-924a081439c6-ae2e73f9baed.txt
+Content-Disposition: attachment; filename=revlist-0c01ebbd6bc8-86b6477650d6.txt
 
-1c167aff2f180e2e14235ff311f31502d5eda3e2 net: bcm4908_enet: release the TX ring on stop
-dd4fb1917a86a67f905024478334d4c7e52181d3 net: bcm4908_enet: unmap the buffer of a dropped RX frame
-a0bbe263d822aeca019fdd7a7d13840e6b3b80d3 net: bcm4908_enet: unmap RX buffers on stop with their mapped size
-42c1b3464145b5addb796a7bd73e8e4c936e1438 net: bcm4908_enet: publish the buffer address before OWN
-8d3e24a0dda4e3469eed7db4c31deae0276eedba net: bcm4908_enet: order the TX ring index accesses
-8f3a4ae5254ed841d00f13a221385de924ae073d scsi: pm8001: Offset hardware queue index for MSI-X pre-vector
-50d587dc750e9c19bfb3859c54ef4b2a826bc5e7 dmaengine: stm32-mdma: Fix runtime PM reference leak in pm_suspend
-bd7fe0a610a3db3a3befda1f13b647a2da79bc3e dmaengine: idxd: Free the minor number when cdev setup fails
-0117ac778dc9563abc5b93ede50646a7d1aaf2e8 dmaengine: rcar-dmac: Fix PM usage counter imbalance
-22631c0d3b18fe4f3b101aabdff58c20e0cfb19b dmaengine: rcar-dmac: Add missing dma_descriptor_unmap()
-7058b27f1e4896deeb06596e28389199e369c0b1 usb: gadget: f_hid: fix report_list entries leak
-0fde77fa791ea21c90acf92db11169686e2670c1 usb: gadget: f_hid: fix race between userspace report update and GET_REPORT response
-efbe2e91d22f5f077d602098bdccaed0fbc69f29 usb: gadget: f_hid: fix get_req leak when usb_gstrings_attach() fails
 3abd41828fb29d8646a2a2df3a072fe02ffe64af HID: sensor: custom: Fix state lifetime during removal
 29442929fdb284d9962510a38ef249c2f7ee9bd5 HID: sensor: custom: Serialize misc device reads
 f18b65c5a8fbdeaf2b0a79e36943af031b120831 HID: sensor: custom: Register enable attribute after misc device
@@ -1050,5 +1037,18 @@ cf9e4c9e5f8ff90211f4cc0ec0df20aab5e514df sunrpc: skip svc_xprt_enqueue when tran
 5c4afabb2c85e2a6a4b0fdf1bc02ce15265487cb nfsd: fix dead ACL conflict guard in nfsd4_create
 a4f9ce2b17e178cc861a4cc2db92dc04b575eaa9 nfsd: fix inverted cp_ttl check in async copy reaper
 ae2e73f9baed5c1a597e1dde7e64a8bfb3e098aa svcrdma: wake sq waiters when the transport closes
+eef0c91c7fb8c1f54a3a315bdd3b100c5054c5b6 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
+7ae3043c8040721cc7c77113c596485825fae0bc nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
+430739e3c013c2f8702cc618a13617ba673e9d92 nfsd: fix partial-write detection in nfsd_direct_write
+141c7d831748b8e208d4b58c0b7462275ec8b294 nfsd: hold rcu across localio cmpxchg retry
+5ff1e37e1be62022f978fc8483f358e15a35917c NFS/localio: fix ref leak on nfs_uuid_add_file failure
+4bbbaa286228561642a660438e5ff30609747f65 nfsd: fix refcount leak in nfsd_file_lru_add on insertion failure
+d0d51f3eb2fbc6c35d876ef22885b4e642cefbe5 nfsd: fix fcache_disposal UAF by inlining dispose state into nfsd_net
+3b8a3c03975b92a4e6323ea659c38fa8def7b92a nfsd: close shrinker/GC/fsnotify vs per-net shutdown race in filecache
+4bfb41d0a48d20d674708f41a2884493922a7089 nfsd: move nfsd_debugfs_init() after nfsd4_init_slabs() in init_nfsd()
+e6a119cbdf7ba590cafcb5da0844206c5bea4f42 SUNRPC: preserve RQ_SECURE across request deferral
+829881809d6d6bbbc6534e4ac3c017017f0b79d3 nfsd: account for page_base when advancing rq_next_page
+c9e0b8aaf65757e7876930e84dcb19e96fcc01fe nfsd: locate the READ sink page from the reply buffer
+86b6477650d62994790ed84bca0638b3dfd46468 nfsd: keep spliced pages below rq_next_page when a READ fails
 
---===============6880333869936843812==--
+--===============6925165738450535926==--
