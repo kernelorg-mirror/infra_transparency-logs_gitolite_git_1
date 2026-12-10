@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 10 Dec 2026 18:49:52 -0000
-Message-Id: <179692859253.785298.13543450882309713162@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 19:01:32 -0000
+Message-Id: <179692929217.791310.16159581935415486063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,11 +11,11 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/i2c-agi
-    old: 8475c0118155dfda4b1ce079b8f7c016775170c6
-    new: 7c0882fe74b606477f6ba565f349ba7a40d9ffe2
+  - ref: refs/heads/asoc-7.4
+    old: 06782353e43de6d9e1d1157dfc3069401e0cde35
+    new: 494632a5e4f03af1aa7b1d0be9a3e38f6490243f
     log: |
-         dbd912737754406c72cbdca5ce60206491fe6236 i2c: dwc-adv: Allow clock rate to be specified in match data
-         3f5cec6d959f5f253eb3a5e9bd83c4e71797e322 i2c: dwc-adv: Read ACPI bus speed limits
-         7c0882fe74b606477f6ba565f349ba7a40d9ffe2 i2c: dwc-adv: Support the controller on Arm AGI CPUs
+         8ebc1c130e9e3ccbd166ad600cd08af988f25097 ASoC: ops: Fix volume limit for SX controls
+         08a4fb7a42c75ef63c32c12b55aadc6250065942 ASoC: sdw_utils: cs42l43: Limit headphone volume on ASUS UX5406AA
+         494632a5e4f03af1aa7b1d0be9a3e38f6490243f ASoC: Limit CS42L43 headphone volume on ASUS UX5406AA
          
