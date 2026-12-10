@@ -1,20 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 10 Dec 2026 18:40:17 -0000
-Message-Id: <179692801791.782802.14946061108713740702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Thu, 10 Dec 2026 18:40:21 -0000
+Message-Id: <179692802153.782900.4871057920736772797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: sashal
+repo: pub/scm/linux/kernel/git/legion/kbd
+user: legion
 changes:
   - ref: refs/heads/master
-    old: 26f6c37062be2d6e85429faaa251bae0010e83fd
-    new: b804d03372b4591858ca2b56e003eebc29e9eb7e
+    old: ff741af17f0781f599bf559bc00a8cfc5d615fd0
+    new: ddf0cfaa0860f86f8d7484ecec5feaa7909a745d
     log: |
-         5115ad895329ec6e2b3c15a4c2f219450a8e1d9f drop 4 patches based on RC review feedback
-         b804d03372b4591858ca2b56e003eebc29e9eb7e Fixes for all trees
+         95b5442e1efdd7b5647186292396404ce3034ac7 Update po
+         ddf0cfaa0860f86f8d7484ecec5feaa7909a745d v2.11-rc1
          
+  - ref: refs/tags/v2.11-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 4a1b1b9166ef7784765e92026c5c3c89889e8f47
