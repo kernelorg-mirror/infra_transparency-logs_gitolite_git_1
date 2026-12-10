@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6586089191065812454=="
+Content-Type: multipart/mixed; boundary="===============8004877548715374131=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:48 -0000
-Message-Id: <179686714864.3705326.3915781921711627359@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:52 -0000
+Message-Id: <179686715280.3705628.768133371259415669@gitolite.kernel.org>
 
---===============6586089191065812454==
+--===============8004877548715374131==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,55 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.17-1
-    old: 4b4e200aa671ce2b803a6a45408619df11adc2dd
-    new: 5a0481e186386a267d8363df817006dcabb09442
-    log: revlist-4b4e200aa671-5a0481e18638.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.17-3
+    old: b39915b3b4ddc0d8af467747254b0d6e5f6d351a
+    new: 01c22da5d70ee68a3d48a850232b2e8698f9240f
+    log: revlist-b39915b3b4dd-01c22da5d70e.txt
 
---===============6586089191065812454==
+--===============8004877548715374131==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4b4e200aa671-5a0481e18638.txt
+Content-Disposition: attachment; filename=revlist-b39915b3b4dd-01c22da5d70e.txt
 
-2ef64b32ceb561e85d572ed2b7aaa45d36087f26 usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF
-bf132239a705c7d3672c3d7086ac911bac23ebf4 usb: gadget: f_midi: fix UAF race during IN request handling
-c4a785213a446aa2d24d05b94e40cda4d6f3ca89 usb: gadget: f_ncm: restart the TX timer if the TX freelist is empty
-63b69946c0de838af7324a504766fa13ad947d3d usb: gadget: u_serial: fix NULL deref in gs_close() after failed open
-f07b9d15d48ecec3a6d6a0b1d0af6f962e1cca0c usb: gadget: u_serial: pin ports while TTYs are installed
-22b422a9de3e5bdd030f026f8f12b88ecaa6bc5d usb: dwc3: gadget: Clear delayed stop on End Transfer completion
-2d29e5bfe5723919f0d2e8fd0b1457169a2b9c88 usb: dwc3: gadget: Issue no-op Start Transfer only for stream endpoints
-9a682d7e8131d5546466b75048044f6135a671df usb: dwc3: gadget: Recover from End Transfer timeout
-dbcecbb247d43bfcc9c3e1833879270a9145391c usb: dwc3: gadget: Reject requests to a disabled endpoint
-54c7ac6c3e5dfe6b774a960953bb5c006d2ebca2 usb: dwc3: gadget: Reset endpoint flags on controller start
-6fe7b2480fb5c6aad4ee669161db0aac05cdc6cc usb: dwc3: gadget: Track a timed out End Transfer
-fdb2a54f6730155591815114f9a477322672d6e0 usb: dwc3: gadget: Wait for End Transfer completion on ep disable
-002f486692d9c31a6a46ddefd93a108133e9c8f7 usb: dwc3: xilinx: fix system suspend and resume PHY handling
-4ec0e5c86efdb415465d4fc57fcf2b9cb9244348 w1: don't hold list_mutex while a slave is torn down
-26d20bd9e5d7875f6357b0cec8c5d3bcfa6e453c w1: ds2482: set the strong pull-up with its byte
-aba7a61c9f5aa6da518e58d14722d6dc0ffc95f4 w1: ds2805: use the bus mutex to talk on the bus
-80cc9955c6cd67fa90761b6a2774e6716ddd5791 w1: ds28e04: use the bus mutex to talk on the bus
-61807c07ab2baec1e238d53b5bcf0f67cf1adec4 w1: netlink: drop the slave after the bus is unlocked
-c388ba89918ee0d33e4d30972051bd3ab30ae9c5 w1: remove the master's files before taking its locks
-e91eecae227be8febe053cb71437e7850ddcced2 w1: use the bus mutex for the "rw" file
-eb8f27edbd9b2a17883e6f0c73fac2fe83461a99 w1: w1_therm: leave the slaves of other families alone
-2b452abc7f6a1714834b414608a9490c9db44cf2 drm/amdkfd: skip GPUs without a VM when checkpointing the BO mappings
-e2304b6b42aca6e425818c8a0e5aae523ec6e105 drm/amdgpu: fix the error handling of amdgpu_vm_init_entities()
-f4565811b80e8302eb3a25b01fa9d3dc803bbd16 USB: serial: garmin_gps: validate packet data length in nat_receive()
-8804ec0725821fda09c620f83fc6688f59c843cc USB: serial: sierra: validate URB length in instat callback
-db47e4bce733f0dc6fb9ae0caaf24942fb2c05af USB: serial: upd78f0730: fix NULL-deref on hangup
-7f8c538ce08431996c94410c48b1d1c273d8981f USB: serial: io_edgeport: fix NULL-deref on early status
-4657a3bfeec45942f58392182c93289855c66198 USB: serial: io_edgeport: fix potential close() use-after-free
-de1f07a808e3718b7bc9a95b374c3705ab8601dd USB: serial: io_edgeport: fix potential NULL-deref at open
-307e9992c359497e3ab16a09e9b386cf38306578 USB: serial: io_edgeport: move initial termios update to open()
-79b1906a44b64f831e71650d813742259c3685e6 USB: serial: io_edgeport: fix potential fifo corruption
-69ee765b58819ed7da678a7016dd771085e1b289 USB: serial: io_edgeport: fix potential use-after-free on disconnect
-0fc76408964b6766408c5e76dc200cfe9c09fbe0 USB: serial: io_edgeport: serialise MCR accesses
-43924794ecb9c9e935d0e6dcb00520c80a87d4c2 dt-bindings: iio: adc: Add syscon property for multi-SCU SoCs
-436a805cb13817a94390605cde25f1eefc6ae1e8 iio: accel: kxsd9: Fix potential use-after-free on removal
-d743cfe9845411b68fc0050b28bd41a70c19f7c9 iio: acpi: Accept comma separated values in ROTM strings
-2783dd9197d2f1bc23484a0761506fb3453883de iio: afe: rescale: expose offset if rescaler or source has one
-083accddba21c10773b42d8aae5dedf542988a0a iio: atlas-ezo: Fix humidity channel read support
 ac8ccc417f0347e825d74eb55b85bf4d8ffe267a iio: dac: mcp4725: Update the cached DAC value only on success
 1b99242f0d00470363776a6eddf5606ae42308cf iio: gyro: bmg160: reject duplicate event disable
 55da411eb0d63657d1fee349e55199ffd68f3536 iio: hid-sensor: Fix scale for magnetic north heading
@@ -1050,5 +1012,43 @@ c868687c32918bdf79cb6eb4accb7cf7e0afc4c8 sunrpc: return better error in svcauth_
 b2c701604147fd6737355c602b0fb9f0beb2bf05 sunrpc: make svc_tcp_sendmsg() take a signed sentp pointer
 14098f50757d649807ef48ab6b7060961d6e864c nfsd: don't set the ctime on delegated atime updates
 5a0481e186386a267d8363df817006dcabb09442 nfsd: avoid ref leak in nfsd_open_local_fh()
+d90d577b33d1f086e934da661701bad5c09c3d61 nfs: Add timecreate to nfs inode
+553d16195b0cd2db92d0942e6bbee67e5b0376a4 NFS: Return the file btime in the statx results when appropriate
+4e8e85a750d2a322d482d0f6f89aa823a4efdf31 nfs: use lock_two_nondirectories()
+afcf4227d9bd022139c958cdf340fe55879bbe81 pnfs: add pnfs_ds_connect trace point
+1d44a585673135545961f7bfe1ca195fe4e56dcb NFS: remove unused wpages field from struct nfs_server
+d019b2fb8ca3adb02fec96556f7a8cf1c768d7c3 NFS: remove unused time_delta field from struct nfs_server
+960f818b984198158cf7cd514dfd9a989ddfd771 NFS: remove unused pnfs_ld_data field from struct nfs_server
+a6f2979a0b1f1007e0dc722b040b6ff59c833b67 nfs: add cache_validity to the nfs_inode_event tracepoints
+ca536ca83da33f5e76fca4612c80479e5516121b nfs: add a tracepoint to nfs_inode_detach_delegation_locked
+4f721850d7d64d2b265f31c4f5bf3629e97032e6 nfs: new tracepoint in nfs_delegation_need_return
+1acb4deabb2fc29c93b6308325f7a3ba30e38ec9 nfs: new tracepoint in match_stateid operation
+e47ceec48b28eeacfc905f6a21fb7a0fcfb6d4eb NFS: Allow folio migration for the case of mode == MIGRATE_SYNC
+4563a15a034ec73046a0b2966b609fd07211e2c5 NFS: support the kernel keyring for TLS
+2375884cf2158bc24246f5f3052722e6035a79bd nfs: create a kernel keyring
+c2da5a20ffa010e9c8a9c996a1b995b7e86a5c29 SUNRPC: Remove unused xdr functions
+e2fbe8d00bb5c36e39235e1219b5918a9e58cdba NFS: Remove unused function nfs_umount
+3e6cff06dbe7790992a7a740bdab293041b16090 pNFS: Fix extent encoding in block/scsi layout
+d5484d6bd2485275cd5208faa0463bc64cc6fdf7 pNFS: Add prepare commit trace to block/scsi layout
+5a69a858ddec7cdb02d3c88a919654d3c53bab7e NFS: pass struct nfs_client_initdata to nfs4_set_client
+6b6f3cd2eca2e3304a34807d998689eb64e12a97 NFS: drop __exit from nfs_exit_keyring
+4d8d8d538429b2499ea2015394c209fdc76b1ee0 NFS: cleanup error handling in nfs4_server_common_setup
+ffb8f587b8462c125acbb612b7c7d7f7286fd838 NFS: cleanup nfs_inode_reclaim_delegation
+814778656c0f5da5d8fb5a96162997153786e980 NFS: move the delegation_watermark module parameter
+16697b2a4502d505930cb8aa8122659daf9be5f9 NFS: track active delegations per-server
+fe19b266722cbde354cd7cf031ec06760146cd03 NFS: use a hash table for delegation lookup
+47809b04215d96d38216d5cc98d542fbf44a45e4 NFS: Clean up pnfs_put_layout_hdr()/pnfs_destroy_layout_final()
+c6d08c31c38ec780ca76c47d9dbc679f811021d5 SUNRPC: Silence warnings about parameters not being described
+a12977fcf9a721069a01ba92d9747ecf53ed1c4b nfs/localio: use read_seqbegin() rather than read_seqbegin_or_lock()
+36dc5003746ac83572bc3f15ffc4baf3cdce8a4e NFSv4: Remove duplicate lookups, capability probes and fsinfo calls
+1a2d2fadd66d7ff6162d32319c24a88c5e80404f NFS/localio: nfs_close_local_fh() fix check for file closed
+b9d50e305799d0f8b93c4ac736b681b05d084a71 NFS/localio: nfs_uuid_put() fix races with nfs_open/close_local_fh()
+31c1cf88f5425bb1b6a9d39a21ddc1d80a8ea827 NFS/localio: nfs_uuid_put() fix the wake up after unlinking the file
+590dd13bf5736d783e7933fa6edbfb398ea80e34 nfs/localio: avoid bouncing LOCALIO if nfs_client_is_local()
+9a35081a72a2e064db61a13afed77ba0d438f548 NFS: Protect against 'eof page pollution'
+bf815136eda49e6bd413624aace3cc23a7a4bfad NFSv4.2: Protect copy offload and clone against 'eof page pollution'
+cd6e90bdb7757004b716a564ab2fbcca2c84ad3a NFS: Fix the marking of the folio as up to date
+71810cfd51b9691c4af89973bf06544fd6cb7c07 Revert "SUNRPC: Don't allow waiting for exiting tasks"
+01c22da5d70ee68a3d48a850232b2e8698f9240f nfs/localio: restore creds before releasing pageio data
 
---===============6586089191065812454==--
+--===============8004877548715374131==--
