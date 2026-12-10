@@ -1,24 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 10 Dec 2026 22:13:39 -0000
-Message-Id: <179694081933.888494.14261363087519073475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
+Date: Thu, 10 Dec 2026 22:15:43 -0000
+Message-Id: <179694094336.890383.7901866451689852065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
-user: broonie
+repo: pub/scm/linux/kernel/git/pci/pci
+user: helgaas
 changes:
-  - ref: refs/heads/for-7.5
-    old: 3f7c5730351a8c7312c09fc56796e56540018ca6
-    new: fcd3499bec9c00f624a28a303f2bf4f02cde898b
+  - ref: refs/heads/enumeration
+    old: 098c9acc76b1bbf3970f0413052719c6fc30ad1e
+    new: 2a305eca5d471e2dbdeef265ad709bb538ba6160
     log: |
-         64a6afeec31eab7ba80b5943c4e39f0b0075d421 ASoC: Intel: bytcht_cx2072x: Disable jack detection on exit
-         2a0b69241f53fbdcfa12d9e471bc379210f25983 ASoC: Intel: bytcht_es8316: Disable jack detection on exit
-         1420621cf66a385b18ba5c9ccbd3ad61c71c9515 ASoC: Intel: bytcr_rt5640: Disable jack detection on exit
-         f5f05cbbcda02e8cea83a6bf7f4a1e325b10921f ASoC: rt5651: Don't disable the IRQ twice when disabling jack detection
-         0d62b30c4be8f3c61ab23980be2d8c07dde20458 ASoC: Intel: bytcr_rt5651: Disable jack detection on exit
-         fcd3499bec9c00f624a28a303f2bf4f02cde898b ASoC: Intel: Disable jack detection on exit in BYT/CHT boards
+         403859420237b2415576b61d2b3799e99c8d5d33 PCI: Match the hierarchy's MPS to a device's MPSS as necessary
+         0fda29334ade768d2f001af33a83c244aff77c88 PCI: Configure Root Port MPS after scanning its hierarchy
+         e38ce03fc1cefa7c9c17210cac605f7be6224e22 PCI: Update saved Max Read Request Size in pcie_set_readrq()
+         da32013d8bcc1f18141c701708e257602e662a16 PCI: meson: Remove dangerous MPS configuration
+         2a305eca5d471e2dbdeef265ad709bb538ba6160 PCI: meson: Rename meson_size_to_payload() to meson_size_to_mrrs()
          
