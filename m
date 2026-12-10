@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5186739767153949376=="
+Content-Type: multipart/mixed; boundary="===============6996431566916041995=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:20 -0000
-Message-Id: <179686718004.3707506.15676755104331616627@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:23 -0000
+Message-Id: <179686718387.3707826.6994718956800165055@gitolite.kernel.org>
 
---===============5186739767153949376==
+--===============6996431566916041995==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
-    old: 05cd9bf54b1bf3d86f3616a4d88832b4373d6e97
-    new: 2860302b53adea1c72e13a237a5a163323696514
-    log: revlist-05cd9bf54b1b-2860302b53ad.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
+    old: a75255645e43230529c3456de5d372a32da0c8c8
+    new: 4d2b52ce37195a9e2c9555b2b4f276a5b2181b7e
+    log: revlist-a75255645e43-4d2b52ce3719.txt
 
---===============5186739767153949376==
+--===============6996431566916041995==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-05cd9bf54b1b-2860302b53ad.txt
+Content-Disposition: attachment; filename=revlist-a75255645e43-4d2b52ce3719.txt
 
-a9033ff5af6a3f016574077a68556b3013a6c8d9 devres: Add devm_is_action_added() helper
-d306ccc5a453997db0a27ad709ef67a7b4646eb2 usb: dwc3: xilinx: unwind ZynqMP platform init on probe failure and remove
-784255bc361b060506e0e670374499d95e78a497 iio: humidity: hid-sensor-humidity: Use per-instance callbacks
-1d30c0617d52f36f1ca38df93e714b2dfe8e8438 iio: proximity: hx9023s: Allocate trigger before requesting IRQ
-a109c99401686c89d1b860709a86c3306e2f6104 ipvs: read flags and seqs in master atomically
-9b612564278c2db57c768bf214761201b55c5b22 ipvs: honor the overload state and do not enter it forever
 170cab04b01c3dbd072259e367b7ba6ad5c97ca3 iio: light: apds9306: fix PM reference leak in apds9306_read_data()
 6cb2d3c8e2e67b42cfcbc4ed5efec1748f825af5 drm/ast: Handle framebuffer from dma-buf
 35d37c3259007d0ce540ee799878789fbd64d592 iio: invensense: Prevent possible integer overflow while multiplication
@@ -1050,5 +1044,11 @@ f869fc2f5b78267a61f72e5aac46c0a9e33779c8 NFS: fix writeback in presence of error
 f0f09b5c645690b30aefd448e66436e9a4f1fd4a NFS: remove redundant __private attribute from nfs_page_class
 983a94e200563de2f7d4906bb37e39c9ef6e9534 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 2860302b53adea1c72e13a237a5a163323696514 NFS: write_completion: dereference loop-local req, not hdr->req
+46a09ea12e539a5238825931beed746028786931 sunrpc: Fix error handling in rpc_sysfs_xprt_switch_add_xprt_store()
+42ded5396b1b9db6325b77accd1ccec0f455af89 NFS: show redacted cert_serial and privkey_serial in mount options
+6e752b9c6cae4a019efbf09e503cad819f16a711 sunrpc: fix uninitialized xprt_create_args structure
+49ebcbdb36d3a8aeeaa41072b12444680ae5bdaf NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
+914fce2a5361ad09253cf0b3dfa5c2741b23d983 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
+4d2b52ce37195a9e2c9555b2b4f276a5b2181b7e NFS: Use common error handling code in nfs_alloc_server()
 
---===============5186739767153949376==--
+--===============6996431566916041995==--
