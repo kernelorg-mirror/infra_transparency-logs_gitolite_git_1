@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8518658192092016906=="
+Content-Type: multipart/mixed; boundary="===============2761990398361583700=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:43 -0000
-Message-Id: <179686726382.3712060.15781797546311305920@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:47 -0000
+Message-Id: <179686726717.3712232.10991080213740516000@gitolite.kernel.org>
 
---===============8518658192092016906==
+--===============2761990398361583700==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,28 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/changelog
-    old: 50a98f2e579a7f94ad3537b7659559059cb8a8c5
-    new: 76370f54df556588c4c98f3a1b85f4742bacbaaf
-    log: revlist-50a98f2e579a-76370f54df55.txt
+  - ref: refs/heads/kernel-6.12/baseline
+    old: e03c9e36189d0c89707059bb1fe8aab1b9886e46
+    new: f088cad2e6743e2a650801672cc66a391a9ff82a
+    log: revlist-e03c9e36189d-f088cad2e674.txt
 
---===============8518658192092016906==
+--===============2761990398361583700==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-50a98f2e579a-76370f54df55.txt
+Content-Disposition: attachment; filename=revlist-e03c9e36189d-f088cad2e674.txt
 
+68fa6300073ba7b0749843ee0b0f530f2ded5ba3 net/mlx5: Lag, Return error when enabling MPESW without LAG support
+933ffb8335159bdfbb21ca2806d62108a8354984 tcp: Pass req->rsk_listener to inet_csk_reqsk_queue_drop() in tcp_check_req().
+a3cb9faee8e35057b10ff2c44df719306ff69df2 amt: use ipv6_hdr() in amt_mldv1_leave_handler()
+d7e4cdb84466e40e9b7db0dc2f8316e152f3c43e net: usb: cdc_ncm: don't underflow the NDP room check
+1f222a0aced840ff17206c6da6317b3a3f139f2a net/mlx5e: IPsec, don't match upper proto selectors in crypto offload TX
+a0e37f49efe768b15fd38f5e43ebea53a68ec170 net: phy: c45: select BASE-T1 type for the forced speed
+fd8822212fc3dbbf96531fcbc3979e2c7f456948 nsh: limit recursion in nsh_gso_segment()
+bcc0233b26f210e5104b03db5a0d3821b1170913 tracing: skip boot kprobe setup when no events were requested
+6a957cbe07555a0d603443e011826acca1978079 docs, kprobes: Fix bracket
+25c26f4ff1e4913453c518e9503fce4e45a8f2dd KEYS: do not let an unmatched key decide the search result
+30ae8ddba3ea668808872fe852239f48a1f6348f ALSA: aw2-alsa: select SND_PCM
 4e2ce0ed4032aeb7b6f8c6b75b48bca537ed8205 Xen/gnttab: improve error handling in gnttab_dma_{alloc,free}_pages()
 5be01013aae610fe99eaa2fcf8f38bc35968e0c9 coredump: prevent TIF_NOTIFY_SIGNAL from interrupting coredumps
 7786712223241f918219a71cbeb3ce0b9945ed3b s390/zcrypt: Make apfs a real unsigned int field
@@ -1039,16 +1050,5 @@ d647f48dfece1c523ed0dff583016864e71412f2 cpufreq: intel_pstate: Use dedicated lo
 9d1a0a88d90ae4f45ec1a123b0a20ffd35ae54e4 Linux 6.12.121
 0ae92e9ed4ed3e553558e90c22138cb088919191 Merge tag 'v6.12.121' into kernel-6.12/baseline
 f088cad2e6743e2a650801672cc66a391a9ff82a kernel-6.12.121-0
-647aef32b1b98a4a80eb5c09a2b4a96cef4028a3 backfill redhat/kernel.changelog-9.99 updates from previous 6.12.76 kernels
-eac53c887763fe981b01a39f5067c653549c916b backfill redhat/kernel.changelog-9.99 updates from previous 6.12.85 kernels
-af161b39c402922b924616862d46ad1708a761bf backfill redhat/kernel.changelog-9.99 updates from previous 6.12.87 kernels
-1ca80d340e707d182110a42407e8567ff382dc5d backfill changelog updates from previous 6.12.93 kernels
-67628b8e789f5fd764add469c2f19c71320f42e5 redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-df9622fe93e564b704a3289aef90050ca9333a32 backfill changelog updates from previous 6.12.110 kernels
-d5df873ed0d1a650f29025892da4a8af390ebc37 backfill changelog updates from previous 6.12.111 kernels
-400dd6a1d1441c238f4b375c06edf23e9b201016 backfill changelog updates from previous 6.12.113 kernels
-a1a1b180225fa8dc6402535d5f9e26410a2a14fc backfill changelog updates from previous 6.12.114 kernels
-d46d5eb487baff7b5b54a3f73b230f0ba56eddfe backfill changelog updates from previous 6.12.116 kernels
-76370f54df556588c4c98f3a1b85f4742bacbaaf kernel-6.12.121-9
 
---===============8518658192092016906==--
+--===============2761990398361583700==--
