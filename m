@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3367808877514761284=="
+Content-Type: multipart/mixed; boundary="===============2316359429937500042=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:01 -0000
-Message-Id: <179686716133.3706230.15816745237939317056@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:05 -0000
+Message-Id: <179686716507.3706551.6605499710231272541@gitolite.kernel.org>
 
---===============3367808877514761284==
+--===============2316359429937500042==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-1
-    old: d2da7a5e5912d92e3d4a42424350cea1a71021fe
-    new: fabb0a135f8f03c10a75dbf2d2df9e6ebc39c5f7
-    log: revlist-d2da7a5e5912-fabb0a135f8f.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-2
+    old: ee14a3ad16513878bd629d75fdd89fe19b2476d3
+    new: 4bdd6f8a7ee354420f3133cb9fe3ac9d67608fd3
+    log: revlist-ee14a3ad1651-4bdd6f8a7ee3.txt
 
---===============3367808877514761284==
+--===============2316359429937500042==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d2da7a5e5912-fabb0a135f8f.txt
+Content-Disposition: attachment; filename=revlist-ee14a3ad1651-4bdd6f8a7ee3.txt
 
-5d404ee87a160797b940ab526efa12d82bd1e603 ksmbd: refuse to read a handle that is not open for reading
-1d88e56b15f73c3c46710aad90ea96b3444cb304 tracing/probes: Fix BTF bitfield parsing and out-of-bounds buffer write
-9393458f8c880ac38378d1265165173476c8f32e comedi: comedi_bond: Fix leak of opened device references
 974740ac60b974392f48f398eeed6f7f19d076e1 Bluetooth: btusb: fix use-after-free in force_poll_sync
 6979982591184ee1ecab8b064d14c978a264afc8 tools/bootconfig: Close only opened braces in compact output
 cb723852b70eb2c62029bdcc8bd38f403ae693c9 ipv6: Remove IPV6_ADDRFORM.
@@ -1050,5 +1047,8 @@ bf68c86dd7ce9f2d82edd6ababb30c015f98f21c NFSv4.1: protect destroying and nullify
 03d2119c2fcd4cc2e3078bd6a8476fb24c1fa374 nfs/localio: fix regression due to out-of-order __put_cred
 3550556e33a203ad10a38aa44b95ce925c427bbe nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
 fabb0a135f8f03c10a75dbf2d2df9e6ebc39c5f7 nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
+2027fe89a446b070f9a2aa76e70253078f08a736 NFS/localio: Stop further I/O upon hitting an error
+2edf9c85f9c04834e5900128602df84d5f938df4 NFS/localio: Deal with page bases that are > PAGE_SIZE
+4bdd6f8a7ee354420f3133cb9fe3ac9d67608fd3 NFS: Fix size read races in truncate, fallocate and copy offload
 
---===============3367808877514761284==--
+--===============2316359429937500042==--
