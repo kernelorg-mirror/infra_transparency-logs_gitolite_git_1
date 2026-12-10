@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8248881127097826049=="
+Content-Type: multipart/mixed; boundary="===============5204417171126791800=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:38 -0000
-Message-Id: <179686719875.3708549.14417952587070671558@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:42 -0000
+Message-Id: <179686720278.3708756.9800314917236229802@gitolite.kernel.org>
 
---===============8248881127097826049==
+--===============5204417171126791800==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,54 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/block-DIO-alignment-fixes
-    old: 0de1b90570547ac8e1c72b7f8a3f4175e5166422
-    new: 6b3f94da6c680a5589ab0adc77948cfaf5061e79
-    log: revlist-0de1b9057054-6b3f94da6c68.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.18-3
+    old: 91b1b613d89160a776016e172e79d61b347c1898
+    new: 5b9056a3a93b96429680797b3a7db0e7fcc48078
+    log: revlist-91b1b613d891-5b9056a3a93b.txt
 
---===============8248881127097826049==
+--===============5204417171126791800==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0de1b9057054-6b3f94da6c68.txt
+Content-Disposition: attachment; filename=revlist-91b1b613d891-5b9056a3a93b.txt
 
-80ba4e88d4f1d1b360ef419ed67e4003e39e115a bpf: Reject programs with inlined helpers if JIT is not available
-8914fe6db35d47af045797289817ce870d047194 bpf: Disallow interpreter fallback for arena-related insns
-87d068da500d7002c85ec0e59cc3334f518f026c bpf: Disallow interpreter fallback for BPF_ADDR_PERCPU insn
-e50a5117c86d43ace6718d2673ddf1aa0d159861 mm/page_alloc: don't increase highatomic reserve after pcp alloc
-2c654f23b98cdee62830a05ea0735bc318d8c996 mm/page_alloc: use existing highatomic reserves on the buddy fastpath
-95ad4843183d7565a7bc949e129df98b6148e6fc xprtrdma: serialize unmap_sync with xprt_disconnect
-a03da0e0608d0e0e05a45475efd39d2f8238ecb9 gve: Fix race between stats query and queue reconfig
-d01859a9a2b85bbc8fe05dc3e6df280668bbfa4d gve: Block invalid ring sizes when device options are 0
-8ba9d94e48fdd4951645e806af24d75ba9a7de7d net: wait for in-flight device unregistrations before netns dismantle
-6a81299878ff576ea819f248523774b434f59df2 ksmbd: pin parent dentries in SMB2 CREATE ACL path
-5d404ee87a160797b940ab526efa12d82bd1e603 ksmbd: refuse to read a handle that is not open for reading
-1d88e56b15f73c3c46710aad90ea96b3444cb304 tracing/probes: Fix BTF bitfield parsing and out-of-bounds buffer write
-9393458f8c880ac38378d1265165173476c8f32e comedi: comedi_bond: Fix leak of opened device references
-974740ac60b974392f48f398eeed6f7f19d076e1 Bluetooth: btusb: fix use-after-free in force_poll_sync
-6979982591184ee1ecab8b064d14c978a264afc8 tools/bootconfig: Close only opened braces in compact output
-cb723852b70eb2c62029bdcc8bd38f403ae693c9 ipv6: Remove IPV6_ADDRFORM.
-28ce985ea9c1d65ef3371c94664bf1741d2486de iio: proximity: sx9360: fix sampling frequency write and available range
-5eee3ebc7febe303f8e46a97e0ac40159117a826 KEYS: Expand key->{datalen,quotalen} to unsigned int
-ccbe575b09b80725a73ddeef52a8abd040129153 keys: keyctl_pkey: replace BUG with return -EOPNOTSUPP
-4de0cc94c58ffccd5c8d1ce08ed1b0d029b48175 KEYS: Protect pkey method checks against type removal
-b6e268224cff5f641b0115b4ec999380d2d70ac9 tcp: move __reqsk_free() out of line
-b43d203f163fd4484464375264d3a5c3fcfeddec tcp: free saved_syn after an RCU grace period
-35541c2e595843acc7720a015f9a9f6842d91738 cgroup/cpuset: Correctly set isolated_cpus when switching partition state
-2cbba61093b6ebb576f80d5f1e0b7251e56b5a92 arm64: suspend: rely on daif helpers to handle PMR
-8fe4d18f7600a479e17d6e1bcaee730518984c1c arm64: suspend: Only track cpuidle context for idle tasks
-6e4619d07814c628af6cb8f7c5e4ad8f73a1d5f1 pNFS: avoid repeatedly cancelling I/O for the same lseg
-0dd417e8ca7c6878bd01f3dea71beb689aef8bb4 watchdog: rz: Discard pm_runtime_put() return values
-534e80de9a35e98aff24343797d80c34ebf4d60b watchdog: rzv2h: Use pm_runtime_put_sync()
-c3d90205337c14e91f064fc25a97f2741aea722f hwmon: (nct6775) Handle dual use registers
-2aa1dd5d494b310a7300083617737ff66e5151be s390/dasd: Fix typo 'immediatly' -> 'immediately'
-4059831fd1fdd6df00eb1ef999107f8838042105 s390/dasd: Re-initialize RCD buffer with "V1.0" before every start
-fe59920f3cad66169cb12f7857ab9750fd9e11c0 sched/core: Do not touch SMT siblings that have not joined the core yet
-ded88a384b1a72729017016402af2e26c17cdded ksmbd: skip metadata-only opens in sharing checks
-7f7f3513421070cf474a15b2716bc814f0267324 wifi: mac80211_hwsim: ignore non-generic netlink releases
-7007e517b4069f6d3e8c5ff1430a695d1dff40c6 gpio: mvebu: name regmaps to fix debugfs collisions
-90eb7f3f5a8484380c28c49782d5678e0faf5177 gpio: mvebu: fix sleeping-while-atomic in mvebu_gpio_level_irq_mask()
-25a19cbc6c831aad706d0a0ab4a4f0dcee760e31 gpio: keep the chip reference when deferred setup fails
 542c8f5a25a794d17191ebdea5986894f5d439e4 mm/mmzone: read each zoneref slot once when filtering by nodemask
 0187938be2cd8801bbb42e659c319e6072175a00 mm/page_alloc: retry allocations that raced with a zonelist rebuild
 906e03edb197ffb54f85a72da9a18575d0c59b48 mm/hugetlb: retry the pool walk when the zonelist is rebuilt
@@ -1038,17 +1001,54 @@ c2ffab3b9b6701ae262bfe65ae8a3965284507e7 nfs/localio: do not issue misaligned DI
 4610aeb46edcdc7a724f6c7b557e9f3a4f7f0f2d simplify fuse_atomic_open()
 7ab52d4e926d262c0c99806e180744cd3ae22aea simplify gfs2_atomic_open()
 ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019 slightly simplify nfs_atomic_open()
-faf8c91f7c1fbcb32d6b3020af87ab720c95a9eb block: better split mq vs non-mq code in add_disk_fwnode
-fdde265d050c72336d5c7955dcabb9f057db800a block: limit disk max sectors to (LLONG_MAX >> 9)
-56ba53001dd55f05dab9f9bbb530f59860aa843c block: make segment size limit workable for > 4K PAGE_SIZE
-83950f51aa1d381de00b7875b19cc69c74f6c2f9 block: rename min_segment_size
-1326c28f5af727600c63de8e6124c2c307805ab3 block: use bvec iterator helper for bio_may_need_split()
-5c7cfc5bf2a2833d2a075119fd047a5632ced643 block: don't initialize bi_vcnt for cloned bio in bio_iov_bvec_set()
-0b570aad08f4adc3e3a6afd1e31c4edc033c0f48 block: account for bi_bvec_done in bio_may_need_split()
-292a9e6af0bd11f95e0929bfbda600db9edbf740 block: don't set BIO_QUIET for BLK_STS_AGAIN
-9bc4d866ba8ab5c0a96c97cab275447107a0680f block: add a bio_endio_status helper
-1ca836edcdc62beaa13cab819da945bdfb9b5dae block: check bio split for unaligned bvec
-05e162ac7b7fb5687d40163239a15d42aaf4ec38 block: use blkdev_iov_iter_get_pages status for errors
-6b3f94da6c680a5589ab0adc77948cfaf5061e79 dm-delay: do not round a short delay up to the next timer tick
+ad4c13b8ec73fff2418828fa43529666618bfd1d timekeeping: Add interfaces for handling timestamps with a floor value
+b9f3dab3cb1c2bd9786ba850881115c978b89b30 timekeeping: Add percpu counter for tracking floor swap events
+ca70cf0c6fab4b603ad256bb4355b0edd72da115 fs: add infrastructure for multigrain timestamps
+4b3d4f28b842915b22cf10e4b296b75c8aaf268f fs: have setattr_copy handle multigrain timestamps appropriately
+01263ff87c7b163fc571225aa8f865c5f1686793 fs: handle delegated timestamps in setattr_copy_mgtime
+87c5a60727ac6d9d10dcf746f073c4113030fe18 fs: tracepoints around multigrain timestamp events
+a6489fab5387698062fa877f84a2f829d2d4e3de fs: add percpu counters for significant multigrain timestamp events
+9c203a2a5b9e921b45070b9dbbf7d8be81cd8bf1 Documentation: add a new file documenting multigrain timestamps
+bdd555507213b482bc413c2e360ee85c471a6212 xfs: switch to multigrain timestamps
+f56f51fd7aa5a84e3b370e73fc7b0f9ae588312e ext4: switch to multigrain timestamps
+73f83baa42138d33b07b7616f6aef651a3463932 btrfs: convert to multigrain timestamps
+c648706b4f11e3f2e9413eec771b432f36c7331e tmpfs: add support for multigrain timestamps
+558f0c3db78f46437419f67c64347e6024b457a9 NFSD: Relocate the fh_want_write() and fh_drop_write() helpers
+de22273756153be3c9cc32dde2b26a13a1acc747 NFSD: Move the fh_getattr() helper
+9c505dc7a55deafdcbef89e40c198babc7f343f7 sunrpc: delay pc_release callback until after the reply is sent
+418fd89e82cf3c9cc120eae9543036207ca1a5f6 nfsd: discard nfsd_file_get_local()
+00e54278697af2d29ca9eca4e4747b59b6fb9db3 sunrpc: Change ret code of xdr_stream_decode_opaque_fixed
+fda71df539f6c87dd43fc5bc81e60feee2a9eddf NFSD: Minor cleanup in layoutcommit decoding
+1fd84eda8f8f699eca0ddc1686bd49a7871cc846 nfsd: fix assignment of ia_ctime.tv_nsec on delegated mtime update
+c39f9d21c16eb78aa5621755261e4c541ebcaeaf nfsd: ignore ATTR_DELEG when checking ia_valid before notify_change()
+285512aed188dc5e04e4a12cf9850ef03842528b vfs: add ATTR_CTIME_SET flag
+4b847ad9a1ad917b76fd74dd943fb630e3a14e4c nfsd: use ATTR_CTIME_SET for delegated ctime updates
+8cc839d7eb237605ece99cc23df41d7f0dc1cf65 nfsd: track original timestamps in nfs4_delegation
+ee2ecfbdf6f876556de0d766cdafba36a858cad6 nfsd: fix SETATTR updates for delegated timestamps
+771285aa3fd9948ae332bae331ec70d78df656de nfsd: fix timestamp updates in CB_GETATTR
+7ad14a52310d0c5ad72fe90410ec84ef031840ed nfsd: freeze c/mtime updates with outstanding WRITE_ATTRS delegation
+b7fa153ae7dfea5867cfa06269817fcfc229f5a2 lockd: Remove space before newline
+dbe013f8e7aff80a5b3619ffb45bc89fdadcf33a nfsd: Replace open-coded conversion of bytes to hex
+0971225a141224e43a1fe4a82d8cc741c5c5aa46 nfsd: Eliminate an allocation in nfs4_make_rec_clidname()
+77714728132ad362105083156ef8aedc4ec49382 sunrpc: fix pr_notice in svc_tcp_sendto() to show correct length
+39e88c61e9c9e4dae6fc911d363ef5e746d4b14e sunrpc: eliminate return pointer in svc_tcp_sendmsg()
+8b2f03aa2edc64d63b86ade2945dd03437d0e92a NFSD: Drop redundant conversion to bool
+a30824dcbd6f01a0a55059fcd3dcd9222c5f5bc6 NFSD: Delay adding new entries to LRU
+c6b456e2794ee1242791fcc7b7d6a69b62d66230 NFSD: Reduce DRC bucket size
+cd24323c627f23e26c6890a5e50af60f987bf433 nfsd: Don't force CRYPTO_LIB_SHA256 to be built-in
+eae5aff9efafe2ddfbef30b1fbb79bc19e64d6a6 sunrpc: fix "occurence"->"occurrence"
+180e856870fb0e62768b9a1fdd3e3d24be165096 NFSD: Disallow layoutget during grace period
+9da7dfbe80d7bf3dfa60a2a9cf797ab3cb0c49c3 NFSD: Allow layoutcommit during grace period
+bfcf857d983e522a4897f3721c2e4ad83fcd9cca nfsd: delete unnecessary NULL check in __fh_verify()
+79eebed22004a66bed6e8796eb34e437b64313ec NFSD: Do the grace period check in ->proc_layoutget
+2d751dd2319247bbf88c1db287b5860be23d3e7e NFSD: Add io_cache_{read,write} controls to debugfs
+d63afb03916b73a97171c6d9e47e6e5799807cf3 SUNRPC: Make RPCSEC_GSS_KRB5 select CRYPTO instead of depending on it
+a9b75cbdd512274d444c645702f53a15d075eea7 nfsd: discard nfserr_dropit
+78450bde7e453cf5d173d01718ddc52ab0cc75f5 NFSD: Define actions for the new time_deleg FATTR4 attributes
+ca015a5759ce821258836f03e09e06fee1240810 nfsd: Avoid strlen conflict in nfsd4_encode_components_esc()
+646a57bab5df7f7811c72a3b104e65d9e0175143 Revert "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
+cd9cb6c92c149e5a6e5222dd5902d0e9b5a1eb4b NFSD: Never cache a COMPOUND when the SEQUENCE operation fails
+9966f287a5ead7bfd9bb8fed7158cfe8ba50da21 nfsd: ensure SEQUENCE replay sends a valid reply.
+5b9056a3a93b96429680797b3a7db0e7fcc48078 Revert "SUNRPC: Make RPCSEC_GSS_KRB5 select CRYPTO instead of depending on it"
 
---===============8248881127097826049==--
+--===============5204417171126791800==--
