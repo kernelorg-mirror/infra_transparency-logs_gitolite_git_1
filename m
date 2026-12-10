@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 10 Dec 2026 21:35:18 -0000
-Message-Id: <179693851891.868406.8728382187611522936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 10 Dec 2026 21:38:40 -0000
+Message-Id: <179693872052.868721.2580039434625115778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 user: broonie
 changes:
-  - ref: refs/heads/for-7.4
-    old: 06782353e43de6d9e1d1157dfc3069401e0cde35
-    new: 494632a5e4f03af1aa7b1d0be9a3e38f6490243f
+  - ref: refs/heads/for-7.5
+    old: ba318829613824fb45acb895f0cc9c08a1f6fe63
+    new: e73827450243c9142d17aea3e806e45116e0f629
     log: |
-         8ebc1c130e9e3ccbd166ad600cd08af988f25097 ASoC: ops: Fix volume limit for SX controls
-         08a4fb7a42c75ef63c32c12b55aadc6250065942 ASoC: sdw_utils: cs42l43: Limit headphone volume on ASUS UX5406AA
-         494632a5e4f03af1aa7b1d0be9a3e38f6490243f ASoC: Limit CS42L43 headphone volume on ASUS UX5406AA
+         e73827450243c9142d17aea3e806e45116e0f629 spi: MAINTAINERS: Drop redundant spi list from drivers
          
