@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3015733920893281145=="
+Content-Type: multipart/mixed; boundary="===============8216880059565624315=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:08 -0000
-Message-Id: <179686716890.3706850.2822387566853701185@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:12 -0000
+Message-Id: <179686717244.3707054.14013039873165554858@gitolite.kernel.org>
 
---===============3015733920893281145==
+--===============8216880059565624315==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-1
-    old: 82913940cd4288d448a6964cbb10234318e70012
-    new: a4edfcb252c52f3ce43e3e08069e27f0bcc653f7
-    log: revlist-82913940cd42-a4edfcb252c5.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
+    old: c1738a6a3119906cfb855556b0145c95cdccee14
+    new: 2bd5da81a7d019e74decf742db2a29964f8d6cf5
+    log: revlist-c1738a6a3119-2bd5da81a7d0.txt
 
---===============3015733920893281145==
+--===============8216880059565624315==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-82913940cd42-a4edfcb252c5.txt
+Content-Disposition: attachment; filename=revlist-c1738a6a3119-2bd5da81a7d0.txt
 
-5b9a6f177d606afd13532bed6a0f7caef0325cda ACPI: PM: Avoid initializing power management for absent devices
 8501766f86c2e665bbf7b5ac8088daee45166a56 Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
 e43d3dff2e1a567d9989ddea6c67bc3fe003a3d9 ovl: use wrapper ovl_revert_creds()
 1e41adb30cced32c76382be8c22b199bfcef03d8 ovl: make redirect/metacopy rejection consistent
@@ -1050,5 +1049,6 @@ ee905810f7435e12bea9a4c460752f423f1e2513 NFS: Merge CONFIG_NFS_V4_1 with CONFIG_
 670de88aa7a20481d158363a33a43321937535ee sunrpc: rpc_debug and others are defined even if CONFIG_SUNRPC_DEBUG unset
 53f16b2ebd41d852fa134ae24a8ab2b8cd74679d SUNRPC: Change list definition method
 a4edfcb252c52f3ce43e3e08069e27f0bcc653f7 nfs: nfs4proc: Convert comma to semicolon
+2bd5da81a7d019e74decf742db2a29964f8d6cf5 NFS: Fix NFS KConfig typos
 
---===============3015733920893281145==--
+--===============8216880059565624315==--
