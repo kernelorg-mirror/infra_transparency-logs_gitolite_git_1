@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7511616549297649537=="
+Content-Type: multipart/mixed; boundary="===============1243943124478144601=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:52 -0000
-Message-Id: <179686535288.3670252.12540887628020897238@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:55 -0000
+Message-Id: <179686535584.3670451.13380521141027258208@gitolite.kernel.org>
 
---===============7511616549297649537==
+--===============1243943124478144601==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,26 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
-    old: bbd69ae1ca4143bc94eb8ecd06eb1842ce8fbbb4
-    new: b3c8f930259d821dccf1e68d134f70e0f1b8628a
-    log: revlist-bbd69ae1ca41-b3c8f930259d.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 7d03b712c943e3dcdfa3dea43e04129c67c59459
+    new: 7d2b505a14781037e002fcea13585434ddc68473
+    log: revlist-7d03b712c943-7d2b505a1478.txt
 
---===============7511616549297649537==
+--===============1243943124478144601==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-bbd69ae1ca41-b3c8f930259d.txt
+Content-Disposition: attachment; filename=revlist-7d03b712c943-7d2b505a1478.txt
 
-bef8a579cfb341477b2eb594033cf91f4367fe1c net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
-e66fa4789b25d5a81670b6c02d3402b1cf653a50 ipv6: mcast: do not pass uninitialized bytes to dev_mc_add()
-697d4e6150de78bd0f3a56bbc55f19296a57a3d3 tcp: Don't clear saddr before ->put_port().
-b5dbfc77095682dae3e87de9894876d95adcba3b bpf: Do not allow bpf_d_path() by an id of another BTF
-8b61c76664a0223a0e68d12585216dcbb419485b bpf: Check that an extension fits the hook of its target
-0310f6d591eb82e96f3cc936927562b2ea0bf642 bpf: Take the attach type of the target for tail calls of an extension
-f68ee590c849cf18c03e69695d9cf41d60a08e60 bpf: Compare what a hook tells next to its prototype at tail calls
-b5af6856e317ce94b3097125b374372a7c427203 bpf: Reserve cookie and ip in the trampoline for tail calls
-adb6ff0017bc4d89c124f373e70bb3e288c0f914 bpf: Check that a program and a struct_ops map are for the same struct
 9b541d3b4e1824448131c0a239b3bd14438855ca bpf: Keep the names in front of a number in delegate options
 b9ed0b69ed847d948991e97e426a763f800fb9b4 bpf: Do not trust the neighbour of tp_btf/neigh_create
 e12bce2746af0a4ec423790db8de66afb8766347 bpf: Leave nothing behind in the frame of bpf_throw()
@@ -1050,5 +1041,14 @@ aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e SUNRPC: Receive UDP datagrams into rq_p
 f5ca786c02126c61aa030b16eb64b6820483c1e7 NFSD: don't recall a LOCALIO client's own delegations
 fa5b4eee1b3fca85e49930449f5800f1cf79d0cc NFS: tell nfsd which client a LOCALIO open is for
 b3c8f930259d821dccf1e68d134f70e0f1b8628a pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+3fb69e1a0e6a20c72129beecafb32aa3ec5a2785 mm: move clearing the dropbehind flag of a found folio into a helper
+95af9c477c56550ab8b6850161eccf034de3c20c mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+58533889afcd72cee2dabfb70f13a4a805f2fb6b mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+34da305a58dc101f0e2303aaf4237d9c8b21a868 fs: let a DONTCACHE writer that syncs the range itself skip the kick
+035c072dbd059a884e3265b8b50480af8d0de094 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+92c0b507664aebc120e8d48e84e85395d8a00739 mm: add folio_mark_dropbehind()
+eb70a756391dc0cfa6455f0372f3a7eec438cb57 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+3da36e8472a558d0928003b01ae5bb3c43fed07c mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+7d2b505a14781037e002fcea13585434ddc68473 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
 
---===============7511616549297649537==--
+--===============1243943124478144601==--
