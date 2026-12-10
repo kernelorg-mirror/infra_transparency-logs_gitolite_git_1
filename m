@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5991716496587619787=="
+Content-Type: multipart/mixed; boundary="===============5928659269432109822=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Thu, 10 Dec 2026 04:45:13 -0000
-Message-Id: <179687791340.3910316.11594802456619487952@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 04:45:14 -0000
+Message-Id: <179687791499.3910419.16240248549224470022@gitolite.kernel.org>
 
---===============5991716496587619787==
+--===============5928659269432109822==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: f6a5c17d0693987097c986c7dfeacfa84df62879
-    new: 74c1390e0574681adae307a67dbdb867a5ebda47
-    log: revlist-f6a5c17d0693-74c1390e0574.txt
+  - ref: refs/heads/mm-unstable
+    old: 5b558f18661619f4dd9642bfbfedc8a587154260
+    new: 41e8d4e105dd01db81e4dc07183a5be080a366e6
+    log: revlist-5b558f186616-41e8d4e105dd.txt
 
---===============5991716496587619787==
+--===============5928659269432109822==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f6a5c17d0693-74c1390e0574.txt
+Content-Disposition: attachment; filename=revlist-5b558f186616-41e8d4e105dd.txt
 
 6f1fb3fb78ff7fad76a183fcea36a6bef667f0cd foo
 9a10d962107e060ef84c3479ce66d9adb1d3363e mm/vmalloc: reject overflowing vm_map_ram page counts
@@ -442,13 +442,5 @@ e3da6e02abb52851fbfe5f66f7b57eb90786a90f mm/sparse-vmemmap: support PMD mappings
 49610f1d35285d2da189a33ecf595d72f63f9318 powerpc/mm: fix uninitialized ZONE_DEVICE struct pages with PMDs
 b577d25a37dc6f78edf1196b42b47af9694e0ba9 powerpc/mm: reuse generic HVO vmemmap population
 41e8d4e105dd01db81e4dc07183a5be080a366e6 percpu: skip sidelined slot in pcpu_balance_populated()
-2b757e5c7e1659e4cf12e4eb39a83077b09e4fa0 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-8335f24f32782a0c1aa6a3f0937a2447e1ad4fc1 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-dff5e07fc7438ccc481b4a75cef5cd070caba343 selftests/mm: restore hidden hugetlb reservation scenarios
-2e1a0c6340f9e0f36598a38edafaaeca6b5cd753 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-266ae15d1014ef33e72b032185c1951983a80eae mm/mglru: prefetch the previous folio in scan_folios()
-3b11d3b5d210e966ed88199aeccd13e1614df73d mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
-7a83dc5c77d2aeb2f6ca5aa66696aa5c8a9cc6a8 mm: zswap: add folio_memcg_zswap_writeback_enabled()
-74c1390e0574681adae307a67dbdb867a5ebda47 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
 
---===============5991716496587619787==--
+--===============5928659269432109822==--
