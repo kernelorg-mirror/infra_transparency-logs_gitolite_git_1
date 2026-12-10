@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6996431566916041995=="
+Content-Type: multipart/mixed; boundary="===============3459144993407391682=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:23 -0000
-Message-Id: <179686718387.3707826.6994718956800165055@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:27 -0000
+Message-Id: <179686718757.3708019.11289159364973607330@gitolite.kernel.org>
 
---===============6996431566916041995==
+--===============3459144993407391682==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
-    old: a75255645e43230529c3456de5d372a32da0c8c8
-    new: 4d2b52ce37195a9e2c9555b2b4f276a5b2181b7e
-    log: revlist-a75255645e43-4d2b52ce3719.txt
+  - ref: refs/heads/kernel-6.12/nfs-fixes-from-stable-baseline
+    old: b4a1aaa32b7ed4a8d2830526c6540504ecd0e606
+    new: 745e65e20c2e0c15db42bd6229556c33ef72d0ab
+    log: revlist-b4a1aaa32b7e-745e65e20c2e.txt
 
---===============6996431566916041995==
+--===============3459144993407391682==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a75255645e43-4d2b52ce3719.txt
+Content-Disposition: attachment; filename=revlist-b4a1aaa32b7e-745e65e20c2e.txt
 
-170cab04b01c3dbd072259e367b7ba6ad5c97ca3 iio: light: apds9306: fix PM reference leak in apds9306_read_data()
-6cb2d3c8e2e67b42cfcbc4ed5efec1748f825af5 drm/ast: Handle framebuffer from dma-buf
-35d37c3259007d0ce540ee799878789fbd64d592 iio: invensense: Prevent possible integer overflow while multiplication
-6fdead7e1d7ef3bb1a951121698bd5389d3ae4c8 iio: common: fix spelling mistakes in comments
-4f84b3dc4df50969bbbaf928ccb146999754f12b iio: inv_sensors: convert to kernel types
 7bf3a1d12ff74f0d83ff6267dee91373a29bce6d iio: inv_sensors: better timestamp alignment when using watermark
 2ca8e0a0063e53038305131ede547840e281fc43 iio: inv_sensors: improve period measurement by using a longer delay
 0cd0876bd1c67216558938fc682b70d74a9731f0 iio: inv_sensors: prevent timestamps going back in time in transitions
@@ -1050,5 +1045,10 @@ f0f09b5c645690b30aefd448e66436e9a4f1fd4a NFS: remove redundant __private attribu
 49ebcbdb36d3a8aeeaa41072b12444680ae5bdaf NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
 914fce2a5361ad09253cf0b3dfa5c2741b23d983 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
 4d2b52ce37195a9e2c9555b2b4f276a5b2181b7e NFS: Use common error handling code in nfs_alloc_server()
+1d02e4c1c6bdccc29c5aa5611235d94bcf8c2da8 NFS: Return a delegation the client fails to record
+31f55c7537f0aee95e5b3904903382ac5fb1ce7e NFSv4/flexfiles: fix NULL dereference for NFSv4.0 data servers
+3466a73e73aa960a63158877b67fd8988c2cda95 NFS: update ctime for atime-only UTIME_NOW requests
+29586384c424f9ebfe2e4897a8ba59a2c8a89276 xprtrdma: serialize unmap_sync with xprt_disconnect
+745e65e20c2e0c15db42bd6229556c33ef72d0ab pNFS: avoid repeatedly cancelling I/O for the same lseg
 
---===============6996431566916041995==--
+--===============3459144993407391682==--
