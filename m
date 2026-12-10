@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Thu, 10 Dec 2026 07:54:35 -0000
-Message-Id: <179688927582.4077801.6076719590100793630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 10 Dec 2026 08:07:36 -0000
+Message-Id: <179689005653.4090335.14591189930408534271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pci/pci
-user: mani
+repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: chanwoo
 changes:
-  - ref: refs/heads/controller/dwc
-    old: 570becf6960fda543f5253796ebc058ec92146a1
-    new: 03cd0b63ec9e8b4e9bfe8178a9c8a467b3431c89
-    log: |
-         03cd0b63ec9e8b4e9bfe8178a9c8a467b3431c89 PCI: dwc: Skip suspend if the 'pci->suspended' flag is set
-         
+  - ref: refs/tags/devfreq-next-for-7.5
+    old: 895b403fdb6a303c2b2cb6e3c6f99af5f923863a
+    new: 39e476922382b2e1363ff6d6fb46cfc23820541e
