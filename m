@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1203618183638909699=="
+Content-Type: multipart/mixed; boundary="===============4347168394513372561=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:57 -0000
-Message-Id: <179686721709.3709467.5173849376071805727@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:00 -0000
+Message-Id: <179686722081.3709653.16425124117064560372@gitolite.kernel.org>
 
---===============1203618183638909699==
+--===============4347168394513372561==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,56 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-3
-    old: 05bc528d07b18b16492d8092cb1fbfde744feb05
-    new: 32a6ec6364ccabf158456e47bfdb38bec2845010
-    log: revlist-05bc528d07b1-32a6ec6364cc.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-7.0-2
+    old: 5ff17c9f418b75cccc1c5f58ce056cecd8bba7a2
+    new: 990ee5b489f3ddd52e11909b20f624c41955f060
+    log: revlist-5ff17c9f418b-990ee5b489f3.txt
 
---===============1203618183638909699==
+--===============4347168394513372561==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-05bc528d07b1-32a6ec6364cc.txt
+Content-Disposition: attachment; filename=revlist-5ff17c9f418b-990ee5b489f3.txt
 
-93488939785582e8e50df6f5520a1cf07246f761 ovl: refactor ovl_lookup()
-f925b58fe2f8f14fec1a6a7ac0323ddabad5fb0f ovl: do not read the flags of a put upper dentry in lookup
-dc9e890148e3fd64073e0f8f5fdc2d8b0e9d5ebc ovl: fix leak of lowerdata redirect on ovl_get_inode() failure
-5832fc27ddf3009c98880bfc62f38d47172a2ca1 ovl: bump the impure dir version when linking a file with origin
-14c3644a5afb242d64b0635827121ca856750cd8 smb: client: hold server ref while queueing reconnect work
-4cf799972cf910967eefbcde8940dd80781b0d7a smb: client: don't write back through O_DIRECT handles
-84d7e86a84129f5a79a149ba4aa6f0e011fdf806 smb: client: don't fail writeback preparation if the task is dying
-56691183b880e7d2ebd6b5e3dc7936922463b7d4 serial: core: respect runtime PM when sending x_char
-76f2e490f55f2b1e43a2f8ef1ca52fff9a111423 usb: typec: ucsi: acpi: Assume UCSI 1.0 on HP ZBook 8 G2i 14
-7faad93bc1f01bf8690465f9cade13d7e0bb0c1c usb: dwc3: Always deassert xilinx resets
-cc31261472799fb90a4d5d4000793792dd4eff38 usb: dwc3: xilinx: re-assert resets on ZynqMP init error paths
-e804f0f7157eeb84f1da1f95b5207e3f70512c9f w1: w1_therm: lock the list of slaves for the bulk read
-1856ef0cdfd1bd4116a029e20bfec761c13be20e devres: add devm_remove_action_nowarn()
-c16e88ffa7a7934ca4afb94ae74fd55d5b0aae1e devres: Move devm_*_action*() APIs to devres.h
-a9033ff5af6a3f016574077a68556b3013a6c8d9 devres: Add devm_is_action_added() helper
-d306ccc5a453997db0a27ad709ef67a7b4646eb2 usb: dwc3: xilinx: unwind ZynqMP platform init on probe failure and remove
-784255bc361b060506e0e670374499d95e78a497 iio: humidity: hid-sensor-humidity: Use per-instance callbacks
-1d30c0617d52f36f1ca38df93e714b2dfe8e8438 iio: proximity: hx9023s: Allocate trigger before requesting IRQ
-a109c99401686c89d1b860709a86c3306e2f6104 ipvs: read flags and seqs in master atomically
-9b612564278c2db57c768bf214761201b55c5b22 ipvs: honor the overload state and do not enter it forever
-170cab04b01c3dbd072259e367b7ba6ad5c97ca3 iio: light: apds9306: fix PM reference leak in apds9306_read_data()
-6cb2d3c8e2e67b42cfcbc4ed5efec1748f825af5 drm/ast: Handle framebuffer from dma-buf
-35d37c3259007d0ce540ee799878789fbd64d592 iio: invensense: Prevent possible integer overflow while multiplication
-6fdead7e1d7ef3bb1a951121698bd5389d3ae4c8 iio: common: fix spelling mistakes in comments
-4f84b3dc4df50969bbbaf928ccb146999754f12b iio: inv_sensors: convert to kernel types
-7bf3a1d12ff74f0d83ff6267dee91373a29bce6d iio: inv_sensors: better timestamp alignment when using watermark
-2ca8e0a0063e53038305131ede547840e281fc43 iio: inv_sensors: improve period measurement by using a longer delay
-0cd0876bd1c67216558938fc682b70d74a9731f0 iio: inv_sensors: prevent timestamps going back in time in transitions
-b37ce251509d9af5a7b420a9a7d38ebf79a14216 iio: inv_sensors: fix estimated value larger than interrupt timestamp
-36a49cf52475bf991eaa5f7cfddeac255f04521d iio: inv_sensors: do not compute period estimation when updating odr
-df521ba4c7332405b8b56e8e8351583e94f5d66f Revert "wifi: ath10k: Stop unanswered temperature reads"
-1978c06ce8ae43b36e6b79cb8df47491c86510a6 firmware: arm_scmi: Update ARM_SCMI_HAVE_TRANSPORT rationale
-468b34a2bcac43791696a7ff50b082a27083e41f firmware: smccc: Provide stubs for HAVE_ARM_SMCCC_DISCOVERY=n
-f69910b74d22bb21e845bd5344aba3d3eff41949 HID: vivaldi: Extract feature report value directly in vivaldi_feature_mapping()
-eb045f697b96ce8754d28ddc413729ea0e41b128 HID: vivaldi: avoid redundant feature report reads per usage
-1cc0bdb01b4b3603f3f44c445c987be6b1ab9a00 firmware: arm_scmi: imx: Validate MISC control response size
-68fa323600e5df8fdd5a7f2e8a9219d4c643b6e0 firmware: arm_scmi: Unregister notifier on enable failure
-751f368ee894862b8ed77db9445fd9642e5626f6 soundwire: qcom: disable the interrupt before gating the clock
-879c896a3cd4be06ce4eb9d633f3232cbcf6fe2a memory: tegra: Shut down Tegra210 EMC timers before teardown
 22d29967e7e87b77835a46198fd774bec000b843 memory: tegra: fix device_node leak in tegra186_mc_probe_device()
 a317bbbbe7ed0e1a19e6f098f6fbd363d9c89499 irqchip/gic-v4: Clear the domain and fwnode pointers after freeing them
 bc6ada40e4742be533039dd2cd7bd8f9cae7a7f4 irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure
@@ -1050,5 +1011,44 @@ aa1bfef9c183b45ee414ebd8593b288e14912882 NFSD: Clear TIME_DELEG in the suppattr_
 3f677d273724314a042ab579ebf7f746516ab6a5 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
 33d3beca5478cd2a811332868497d62f9eaabf56 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
 32a6ec6364ccabf158456e47bfdb38bec2845010 NFSD: net ref data still needs to be freed even if net hasn't startup
+6b095c0d6382bb76ba48851fbbbcfef82591b884 NFSD: Clean up nfsd4_check_open_attributes()
+57652b11babdf6b918a865be85d8b22a79626f74 xdrgen: improve error reporting for invalid void declarations
+f86579e50f4a2213450c47ce3a53c858e21920b3 NFSD: Add instructions on how to deal with xdrgen files
+c84612732fcf174606fa7231f65a817699e8f898 xdrgen: Generate "if" instead of "switch" for boolean union enumerators
+a4f9f5960ea195b03770afcf5d6d87d3e95a7852 locks: ensure vfs_test_lock() never returns FILE_LOCK_DEFERRED
+29e8b60350becf1dd4ba5cd6649a2cd88ec99228 nfsd: prefix notification in nfsd4_finalize_deleg_timestamps() with "nfsd: "
+baa2fc3c1b176e5d14e8572401afccf777cc3b38 xdrgen: Emit the program number definition
+500d518389519f5783369316499d42d427d77475 nfsd: use workqueue enable/disable APIs for v4_end_grace sync
+e489670885cd27cc8d1d453ece3b9592ab336b63 xdrgen: Implement short (16-bit) integer types
+5b03032ec155012a0a937b1fe7b71431a51f6bec NFSD: fix setting FMODE_NOCMTIME in nfs4_open_delegation
+58a242beb552a1ca2108f1cc30581e10b8cef932 xdrgen: Remove inclusion of nlm4.h header
+fb483088f9c4ea156ec9c0155e05fe8c6779e7db xdrgen: Improve parse error reporting
+0aecb368eb0ae8d6fda79975e4518599e0de7680 xdrgen: Extend error reporting to AST transformation phase
+0a4491d68a123e57f4a432972c88e53aa9bcc3b3 xdrgen: Emit a max_arg_sz macro
+99684fa7192b22ea329312f966fdc84f7a9545ca xdrgen: Add enum value validation to generated decoders
+6dbbdbae64473a49a1e3677bd17e54d6bde45f80 sunrpc: split svc_set_num_threads() into two functions
+9fd8de5f4862d07507a9159efcc91d20e86b5b88 sunrpc: remove special handling of NULL pool from svc_start/stop_kthreads()
+2f2aab49b0d4a300b4685455fc403662b199d95f sunrpc: track the max number of requested threads in a pool
+c6cfe420f6ffee1ce798e31379837beee4855d48 sunrpc: introduce the concept of a minimum number of threads per pool
+75ccf748570a381ce810c6a9caf18f1943146e0c sunrpc: split new thread creation into a separate function
+2df58a0d2b5c910dac56b57f17d24370c96b54aa sunrpc: allow svc_recv() to return -ETIMEDOUT and -EBUSY
+36b35df639f215816fdd340f1eed65284b5cace8 nfsd: adjust number of running nfsd threads based on activity
+e35e1b0ff091e6c5fef55183f0cde1f3bf9bfbc9 nfsd: add controls to set the minimum number of threads per pool
+61f936bdfdfe04ba84cce90b1e0acc61f03ab60b nfsd: cancel async COPY operations when admin revokes filesystem state
+336293737e8feddb3ed394c73a33dd7edae71a9d xdrgen: Implement pass-through lines in specifications
+a831d3d85c5dcca7227ee68c7f3ffa0e4362a17c NFSD: Add a Kconfig setting to enable support for NFSv4 POSIX ACLs
+8003cbc37b4739c230347a38027d7e834398dab4 Add RPC language definition of NFSv4 POSIX ACL extension
+ac24a722f0f7adfaf7fab9a2996cba0d1100fec3 NFSD: Add nfsd4_encode_fattr4_acl_trueform
+7a41bb7931579227502cf5c243eb006cc2c0465f NFSD: Add nfsd4_encode_fattr4_acl_trueform_scope
+3f6c499d4752b71e1dd37983b6ca5dfea13af6c6 NFSD: Add nfsd4_encode_fattr4_posix_default_acl
+23e328d953b4c2dbcfdfbffe4a1910bf99873496 NFSD: Add nfsd4_encode_fattr4_posix_access_acl
+7acaf7b870a0c01a956043a6c64be991e3c2a23a NFSD: Do not allow NFSv4 (N)VERIFY to check POSIX ACL attributes
+ce0234e1643b169013de6de5712bfa3997a9b98f NFSD: Refactor nfsd_setattr()'s ACL error reporting
+b57b9c2eb8e53a6b69e17b39afa12d9a37473d6a NFSD: Add support for XDR decoding POSIX draft ACLs
+439621acb065f146e14428db641b05024854a050 NFSD: Add support for POSIX draft ACLs for file creation
+777559fd3a6830b7664e08c1b65eaf3498b3eb63 NFSD: Add POSIX draft ACL support to the NFSv4 SETATTR operation
+da1f78cc2cbbeec3fee0d9d5384f6fe9b7d2d615 NFSD: Add POSIX ACL file attributes to SUPPATTR bitmasks
+88186660bfe69c3d6750581f8893986020463bf8 nfsd: report the requested maximum number of threads instead of number running
+990ee5b489f3ddd52e11909b20f624c41955f060 NFSD: Defer sub-object cleanup in export put callbacks
 
---===============1203618183638909699==--
+--===============4347168394513372561==--
