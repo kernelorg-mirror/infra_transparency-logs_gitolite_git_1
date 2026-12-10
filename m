@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 10 Dec 2026 19:01:32 -0000
-Message-Id: <179692929217.791310.16159581935415486063@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 19:01:50 -0000
+Message-Id: <179692931097.791399.13353975671761358574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,11 +11,9 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
-  - ref: refs/heads/asoc-7.4
-    old: 06782353e43de6d9e1d1157dfc3069401e0cde35
-    new: 494632a5e4f03af1aa7b1d0be9a3e38f6490243f
+  - ref: refs/heads/asoc-7.5
+    old: b7be3e152e257cd82ad069f2b3d6dcc08cf43a45
+    new: 71090be293c4f18a32fccb595dfdece96ff18833
     log: |
-         8ebc1c130e9e3ccbd166ad600cd08af988f25097 ASoC: ops: Fix volume limit for SX controls
-         08a4fb7a42c75ef63c32c12b55aadc6250065942 ASoC: sdw_utils: cs42l43: Limit headphone volume on ASUS UX5406AA
-         494632a5e4f03af1aa7b1d0be9a3e38f6490243f ASoC: Limit CS42L43 headphone volume on ASUS UX5406AA
+         71090be293c4f18a32fccb595dfdece96ff18833 ASoC: tas2781: fix wrong page address of TAS2573 realtime registers
          
