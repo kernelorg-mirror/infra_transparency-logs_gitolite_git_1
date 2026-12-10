@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4151126190342967718=="
+Content-Type: multipart/mixed; boundary="===============4592892849547545303=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:25 -0000
-Message-Id: <179686724594.3711160.6502328524643321361@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:29 -0000
+Message-Id: <179686724934.3711335.5823175478850455179@gitolite.kernel.org>
 
---===============4151126190342967718==
+--===============4592892849547545303==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-testing
-    old: e2649de7c362841de97f40008d8686089e98ae65
-    new: c2969d47caac720565bbe9ddf6d99c7192d77c99
-    log: revlist-e2649de7c362-c2969d47caac.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary
+    old: 0558f9f60a4e0ac3c25ea08ab418cde70521cf72
+    new: 606d4ce9ad9d27b1e9b885a1e5cbe0789132824a
+    log: revlist-0558f9f60a4e-606d4ce9ad9d.txt
 
---===============4151126190342967718==
+--===============4592892849547545303==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e2649de7c362-c2969d47caac.txt
+Content-Disposition: attachment; filename=revlist-0558f9f60a4e-606d4ce9ad9d.txt
 
-14f5c73a90ea560f33e5371066c1ce685d9c60ab net/mlx5e: Release FIB event work flows before dropping RTNL
-18b09ab6fc22c63fee8836768062a6621e522eeb net: clear skb->mac_len in skb_unset_mac_header()
-9a4e7d30ecfca8ae88b4062be68013ad7bdbbeae net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
-7ef3a45817191b77e674b32f7e9de224ab951ea1 scsi: ufs-mediatek: Restore the M-PHY power state when va09 disable fails
-0619b8c6bb5fca0c43b0718f42e6f56aff8660d3 net: qrtr: ns: keep notifying local servers after a failed send
-aa8c4c939a18d3eb7c737791b782c8cf1f8297f5 riscv: efi: Map runtime MMIO with device attributes
-56b72592d9a34d3d6e4fd7c7bddbe3de18c27921 net: do not run out of frags in alloc_skb_with_frags()
 6bba756f06ea2587f57d0662fca374688c0034e3 net/mlx5: E-Switch, skip vport change work for disabled vports
 efd0da00900131420e4d4132597b55133e43b8f9 ice: use global queue index in TC to-queue offload
 f8ba2a0a4c42fd8b13516f0e7b0b60776d41ea74 ice: allow reading the last byte of the NVM and Shadow RAM regions
@@ -1050,5 +1043,12 @@ c96b44267304e7992f4759049da0d85f730deaad NFSD: mark the direct middle of a split
 ad7fb7391d027926154192016899512eac4abbd0 NFSD: persist a synchronous direct-mode WRITE once, after all of its segments
 14f41a96fc1babdbc7bc9e3b665b4f85c34897eb NFSD: add tracing for how direct-mode READ and WRITE are serviced
 c2969d47caac720565bbe9ddf6d99c7192d77c99 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
+1b7fe8cb58e64b85724ebf0b26607a5d77a8320f svcrdma: cap per-xprt sc_send_ctxts free list at sc_max_requests
+07bd0d4617753b5529d6f55c13c78de58097c549 svcrdma: track sc_send_ctxts_depth at alloc/destroy and gate _get on it
+503f6b015620aa62f826f4d0c9e5ddd2f9a1b723 svcrdma: loosen sc_send_ctxts_depth cap to 4*sc_max_requests
+b22286f0735cb8e913c1cfde5bb835b774b27ad0 svcrdma: set WQ_HIGHPRI flag for the svcrdma_wq
+3eebb1436e40893b419bf5ce81e3c650ac94d6d3 NFSD: don't recall a LOCALIO client's own delegations
+92b0a82fbe632c2ffbed3c1acd3ed4b481699717 NFS: tell nfsd which client a LOCALIO open is for
+606d4ce9ad9d27b1e9b885a1e5cbe0789132824a pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 
---===============4151126190342967718==--
+--===============4592892849547545303==--
