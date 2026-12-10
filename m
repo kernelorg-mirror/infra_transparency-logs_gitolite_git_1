@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7483742524155546088=="
+Content-Type: multipart/mixed; boundary="===============4691503317288233521=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:25 -0000
-Message-Id: <179686532546.3668059.13005615647773528269@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:28 -0000
+Message-Id: <179686532855.3668321.15440595953431599641@gitolite.kernel.org>
 
---===============7483742524155546088==
+--===============4691503317288233521==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
-    old: 8c22c600db010ee43870af5a91b50eea6a1f38aa
-    new: ba796559e52cf051177f0f14c411389318295bfe
-    log: revlist-8c22c600db01-ba796559e52c.txt
+  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
+    old: b7ed12803e8944c88d42673e310976df2cbe1d2c
+    new: 883d990ba932116058c0f721c02d16807b891d12
+    log: revlist-b7ed12803e89-883d990ba932.txt
 
---===============7483742524155546088==
+--===============4691503317288233521==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8c22c600db01-ba796559e52c.txt
+Content-Disposition: attachment; filename=revlist-b7ed12803e89-883d990ba932.txt
 
-54c4d5c14064c241dffd9904e7f8e8d27b586d78 firmware: arm_ffa: Compare notify_id when looking up notifier callbacks
-4e1d85e5564b308b21926b2708d7c5816d7c64ae firmware: smccc: Provide stubs for HAVE_ARM_SMCCC_DISCOVERY=n
-6db04a6bcba068b615b6017a57fcc96ed56976ca irqchip/gic-v3: Select HAVE_ARM_SMCCC_DISCOVERY only on arm64
 a6e69829c5dbd026dab5a1fb2a50e59009265934 HID: vivaldi: Extract feature report value directly in vivaldi_feature_mapping()
 1a951ffdbaff849c3fb48f311efff08132eb3c76 HID: vivaldi: avoid redundant feature report reads per usage
 8ae943719f4c697db76689335286d7911e58af74 firmware: arm_scmi: imx: Track copied syslog words
@@ -1050,5 +1047,8 @@ cf610368245d5e571ffc9c8b7b287c086786ea3c fs: port ->tmpfile() to pass const mnt_
 b2dd11f42f794a496707fd6859efaec496a1e292 fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
 24d0d7b7910c461bab4a8da359526c96af193ef1 fs: make nop_mnt_idmap and invalid_mnt_idmap const
 ba796559e52cf051177f0f14c411389318295bfe splice: emit a single fsnotify access event per NFSD READ
+a2dcd38e2f4798746792ed6182e499224fd0d15d net: add sk_set_nospace() and sk_clear_nospace()
+bc95a296cea28388415e5998b75cd4e1a1f71197 sunrpc: use sk_set_nospace() and sk_clear_nospace()
+883d990ba932116058c0f721c02d16807b891d12 umh, treewide: Explicitly include linux/umh.h where needed
 
---===============7483742524155546088==--
+--===============4691503317288233521==--
