@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4961813088672668457=="
+Content-Type: multipart/mixed; boundary="===============6319784581615809093=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:43 -0000
-Message-Id: <179686534390.3669169.8620266571577727406@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:47 -0000
+Message-Id: <179686534717.3669483.977285866164124805@gitolite.kernel.org>
 
---===============4961813088672668457==
+--===============6319784581615809093==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
-    old: 087d235d540917b4a1426d52f8701dfbb03a47ed
-    new: f08ca7d2651cf123f9d8f667f1794cc23352baad
-    log: revlist-087d235d5409-f08ca7d2651c.txt
+  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
+    old: bf5eaf9ed9363083441f3023fabf5eaf879a85c7
+    new: 9429cf1830082782aeb3169e9d26bb7143dc095b
+    log: revlist-bf5eaf9ed936-9429cf183008.txt
 
---===============4961813088672668457==
+--===============6319784581615809093==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-087d235d5409-f08ca7d2651c.txt
+Content-Disposition: attachment; filename=revlist-bf5eaf9ed936-9429cf183008.txt
 
-bbe01743fa7f4e231638acb14b17da9935b86771 gpiolib: fix inverted trace values in gpiod_get_array_value()
-d2ce7f0b08d3af55513312f7ad238bab81918ee8 ipv6: Honor suppress_prefixlength in fib6_lookup()
-bef8a579cfb341477b2eb594033cf91f4367fe1c net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
-e66fa4789b25d5a81670b6c02d3402b1cf653a50 ipv6: mcast: do not pass uninitialized bytes to dev_mc_add()
-697d4e6150de78bd0f3a56bbc55f19296a57a3d3 tcp: Don't clear saddr before ->put_port().
-b5dbfc77095682dae3e87de9894876d95adcba3b bpf: Do not allow bpf_d_path() by an id of another BTF
-8b61c76664a0223a0e68d12585216dcbb419485b bpf: Check that an extension fits the hook of its target
 0310f6d591eb82e96f3cc936927562b2ea0bf642 bpf: Take the attach type of the target for tail calls of an extension
 f68ee590c849cf18c03e69695d9cf41d60a08e60 bpf: Compare what a hook tells next to its prototype at tail calls
 b5af6856e317ce94b3097125b374372a7c427203 bpf: Reserve cookie and ip in the trampoline for tail calls
@@ -1049,6 +1042,13 @@ f4813a5da3c037b7b5709cacdea2be7a11193f7b NFSD: Verify the target directory last 
 34b69d2eb7f97ea44f48c785d450c641107bc697 SUNRPC: Add svc_rqst_set_arg_len()
 e4328b18967eab5e0ea9ab29ffb801f47c957e0d SUNRPC: Move the receive bvec iterator setup out of svcsock
 aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
-f08ca7d2651cf123f9d8f667f1794cc23352baad SUNRPC: Bound a backchannel reply by its buffer length
+cc720c127fc77161a24a990d3b5c47b324543aa6 ksmbd: fix named stream write and EOF handling
+3b0642044cf70f4b6fdae4d72d4be009b4c4f97a ksmbd: use the existing xattr name for a named stream
+72b2610105b0264e9ed95c42e8d409e11ac35340 ksmbd: look up stream size by exact xattr name
+14673f5aa91b124cb9c5b6dc805a946dcdb053a3 ksmbd: return complete and aligned stream information
+f5c1b5f94b6398417e60a8f5f1d176dbeb05f7ca mm/shmem: honour F_SEAL_EXEC when an ACL is set
+63d278356521da6d6f0c55926450d64c24feb2b3 fuse: preserve ENOTCONN after failed initialization and disconnect
+a4c84c8e3458d28f07f99e4b88fcba565393b1c2 ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES
+9429cf1830082782aeb3169e9d26bb7143dc095b ksmbd: pin parent dentries in SMB2 CREATE ACL path
 
---===============4961813088672668457==--
+--===============6319784581615809093==--
