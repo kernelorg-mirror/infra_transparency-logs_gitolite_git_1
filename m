@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3543573186934585039=="
+Content-Type: multipart/mixed; boundary="===============6622004385635594392=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:16:19 -0000
-Message-Id: <179686537978.3672263.5868970107818591000@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:16:22 -0000
+Message-Id: <179686538244.3672450.13321749918992744889@gitolite.kernel.org>
 
---===============3543573186934585039==
+--===============6622004385635594392==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/changelog
-    old: e1fb2766cb09b73ea3a36b202da5f24776912edf
-    new: 8f4c23a857f49b5f6fe77b013aec3a0b4f7d6cd6
-    log: revlist-e1fb2766cb09-8f4c23a857f4.txt
+  - ref: refs/heads/kernel-7.3/baseline
+    old: 8e9113b2348b34c244cadc0b0232aed7fc7cc101
+    new: 57abc21fc8b7703c234a04175be4c0efdf4c65fc
+    log: revlist-8e9113b2348b-57abc21fc8b7.txt
 
---===============3543573186934585039==
+--===============6622004385635594392==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e1fb2766cb09-8f4c23a857f4.txt
+Content-Disposition: attachment; filename=revlist-8e9113b2348b-57abc21fc8b7.txt
 
 4fc0daa162b489b7bcea64808154b666dbd35d88 sched/fair: Use guard in sched_group_set_idle()
 e0e92c81be2af7cd02f457990d227bd35403520b sched/fair: Make cfs_rq::idle the sum of ancestor tg::idle
@@ -770,15 +770,5 @@ ff88209edcf98af7cf02d7b65025f81729961ad9 userfaultfd: validate the whole range b
 5c986616994475d0e5f56f22dfddd2fadcd2c07b Linux 7.3.8
 08d38188136bad1d244e4d1d1c95f3f8e94b4383 Merge tag 'v7.3.8' into kernel-7.3/baseline
 57abc21fc8b7703c234a04175be4c0efdf4c65fc kernel-7.3.8-0
-a382d1dd844e61482b6e4c4dcfc90a8ca567e1b4 backfill redhat/kernel.changelog-9.99 updates from previous kernels
-f1c0f8f17402a1acba4e38b4eb8991eb30dabe6f backfill changelog updates from previous 7.0.10 kernels
-de33ee2819e48e0fa5e21305d5f996ace49968d8 backfill changelog updates from previous 7.1.5 kernels
-a5052a0c09afa731b96f875ba335aa092fef0c40 backfill changelog updates from previous 7.1.8 kernels
-fa976db2f4843e02b715b646ef198287e02f9e11 redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-1c3874935e24bf0f4c76ed483f4667f7b57b0e5c backfill changelog updates from previous 7.1.13 kernels
-0c9513c7975fd5f72dee15d390b64fe14bb9a9be backfill changelog updates from previous 7.3 kernels
-1d597797821fe5d86fa7ed87c10314a52a47bfb5 backfill changelog updates from previous 7.3.3 kernels
-246d21500474e2b4637e631d0311fc24f517b42f backfill changelog updates from previous 7.3.7 kernels
-8f4c23a857f49b5f6fe77b013aec3a0b4f7d6cd6 kernel-7.3.8-24
 
---===============3543573186934585039==--
+--===============6622004385635594392==--
