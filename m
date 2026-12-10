@@ -1,1020 +1,571 @@
-Content-Type: multipart/mixed; boundary="===============8739456389244532403=="
+Content-Type: multipart/mixed; boundary="===============8615911586874672682=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Thu, 10 Dec 2026 13:06:19 -0000
-Message-Id: <179690797936.287263.16576818614846565661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 10 Dec 2026 13:06:21 -0000
+Message-Id: <179690798162.287452.16053520772991197315@gitolite.kernel.org>
 
---===============8739456389244532403==
+--===============8615911586874672682==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging/for-next
-    old: be9bd4cc087f2beac3e33a86857170c3cbb8a4b5
-    new: 319ce5f43123cf9c438efaa8a62b037dbdc7fac8
-    log: revlist-be9bd4cc087f-319ce5f43123.txt
-  - ref: refs/heads/staging/for-next-fixes
-    old: 88862bcfcf6779eb3b3cb3bef0834490ef926f12
-    new: e95016ac7813e189c299b172281987089a3c8f74
-    log: revlist-88862bcfcf67-e95016ac7813.txt
-  - ref: refs/heads/staging/for-test
-    old: 28fc8ff9a9db3c7754da63a98b7818805813ca9c
-    new: da23e182e6a803ccba376cf2f248bb2d48ada419
-    log: revlist-28fc8ff9a9db-da23e182e6a8.txt
+  - ref: refs/heads/linux-7.3.y
+    old: 415cb8f872d03e9c69fbfce7ef6c42b06978a43d
+    new: ceff6c9632aed28c9d4520ad65a6d927720a9cc0
+    log: revlist-415cb8f872d0-ceff6c9632ae.txt
 
---===============8739456389244532403==
+--===============8615911586874672682==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-be9bd4cc087f-319ce5f43123.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-8c8dc4ec717f2ec7cb883b691f67c715e7d2b02a sched_ext: Don't enable or disable a task being forked on class changes
-c65f28c86c4b80643df67e5835c2f6fc3e9dbefa sched_ext: Don't enable a task twice when it migrates during fork
-32c7f8ae3bba90b86d2b93bc8bbcf97879be5bfb cgroup: don't lose a task in css_task_iter when a migration fails
-2d775f3bede520b963e0321c89f8d2a63465d42d nfsd: don't block on a file lease while holding the parent lock
-92006eac8202bad8a1df6f6c81a3fe504e069cc9 crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
-bfe0952fd05673193cf5fafab8c2e2c5899b9d69 lib/crypto: gf128hash: Link libgf128hash before libaes
-4e381a1ef59ed36fbfcbb2061bad057a3b496d92 cgroup/freezer: check own tasks and descendants for the frozen state
-1af3dc8e128d80d1c537ffebe31f8ad3051e61fe cgroup/freezer: test the freeze trap bit under siglock
-587aacc3f2b9c29cd9ded3f20b223f4357f50789 workqueue: Fix stall on pending pwq with no inactive work items
-d03e35d8317a1bf2d8c0878472c37fb0aa181307 xen/events: take xenbus device reference for events
-9a4a429a9682a019397fe138615ea4aa99c6203b xen/blkback: avoid freeing xenbus-device before end of use
-dfcc1c2997bae07570f819a21d1a6cf4c904e955 xen/pciback: fix config space access validation
-eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d xen-netback: serialise multicast filter list updates across queues
-d369d8cad458e6d1cc66b92a3f9e03c7286b7b45 xen-netback: reset the hash configuration when the control ring goes away
-a05103f5540130b1e8f2ebb8836b04c6f28cc504 Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip
-e844957d87c06463e4a63eae5a2544b9fec88b31 Merge tag 'nfsd-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
-6718b91131e0bfc85d0579a2857a9f3f8332cefb arm64: barrier: Hide the ternary nospec helpers from the compat vDSO
-c19bf10219fda08c9dcaa8aea6a9d324e2348789 Merge tag 'libcrypto-fixes-for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux
-1746acc780bfdb79d27e0dfbba66c6a737d89396 Merge tag 'sched_ext-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext
-469d8be630a2ade5da000b06bd1e12412400af36 Merge tag 'cgroup-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup
-07aa4b02beee4a457f4d96b3a26d1a51faa2538f Merge tag 'wq-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq
-9e71fc38e807ebb562fd5af042d91d7247bcee79 foo
-f0716141641f20f1cdca0e17a34829f75fa79593 mm/vmalloc: reject overflowing vm_map_ram page counts
-ae9475963994009c1149678d29688ba06fbba103 mm/vma: predicate vma_assert_stabilised() on CONFIG_DEBUG_VM
-3b9c707fea353d10b6ad5bc633b7ca7c39124365 mm: only assert mmap locks if CONFIG_DEBUG_VM or lockdep is set
-9cc47a1302363d5d2323c006819b07e75aaff967 mm: only assert VMA locks if CONFIG_DEBUG_VM is set
-717e6375314399a88190e9aef7bdb4ef35ca9e03 mm: convert WARN_ON_ONCE()'s to VM_WARN_ON_ONCE() in VMA lock code
-dfe8007ecfa6fae58c77f27f280f3107bbbef40f test_maple_tree: test maple_range_64 node below the root in RCU mode
-9ed4b52b7f45ec61ee35571a31cd7e9ee86dbd1f hugetlbfs: report inode limits without a memory subpool
-6426937b447594d7c0934db8645dcd0c509e477c selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test
-06ee6b0989a5f850d47122f731bc25fecf3e475b mm/damon/api: define DAMON_FILTER_TYPE_ACTIVE
-06db0156d814c9666974c63648c588e5704ca458 mm/damon/ops-common: implement DAMON_FILTER_TYPE_ACTIVE operation
-7512a69d0df281b046e605e0a43139c5fa4b49e9 mm/damon/sysfs: support LRU-activeness based DAMON filter setup
-6a19d163a7e89ff40503328088c86c4b5166350b Docs/mm/damon/design: update for DAMON_FILTER_TYPE_ACTIVE
-a36d11eb2118cf8910f95ddafe5a97dab672f986 mm/hugetlb: charge hugetlb cgroup and memcg in alloc_hugetlb_folio_reserve()
-834a309bc917ac0cb81ed4e47573f52b1e29d845 mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended
-9cce06d5ff35f5f2804994145a3a2450de72bb30 zram: avoid duplicate slots in batched writeback
-cacf3c34bc85ed289bb9c0a90ccb293eef8da4e3 mm/madvise: zap markers from guard regions
-572d5f4a7257963393b3d99cd33465dcfba88ea2 mm/cma: simplify cma_declare_contiguous_multi()
-307905790a365b956d345af41415ed7e3d7a705d selftests/mm: mlock2-tests: fix fclose(NULL) in is_vmflag_set()
-8e67489735781225da0d3c5708f3396c9be14c42 mm/readahead: don't skip the fallback after aligning index down
-512620ddfc0a558a8e55549057ff4813effaaf1a selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests
-78ad4096cc8fb8984d2febe297d48a2a91b0a35f mm/hmm: reject shadow-stack mappings
-d2cc911da1937f33717fe8feb55e9ad51b4811ed mm/damon/paddr: add KUnit tests for addr_unit conversion
-4795b96abc809b1b4ee40743033ee989bb0a8203 Docs/mm/damon/design: replace "same to" with "same as"
-7d62d74ca87619331288f75dea0a7888625c0ead hugetlb: don't restore vmemmap of non-HVOed folios on bulk restore error
-318bcca0a070671ae82bd3bbd38a45290961df3c lib: xarray: free unused spare node in xas_create_range()
-f087f2f249dd49822a8aa905eddf10763008828d lib/test_xarray: check the offset of new root nodes
-dba66ad354389a8d537f1af546df593022466150 xarray: initialise the offset of a new root node
-e2efb7924ccbdccf58a68687a6098aa2cb86fd72 mm/hugetlb_vmemmap: fix HWPoison state races during optimization
-e67c59c66aa02ffed603224f85ac0362078ad94f mm/hugetlb_vmemmap: fix PMD split TLB flush race
-88d20add78faa30193f3d2c7cf821b261b22fc7c mm/hugetlb_vmemmap: fix deadlock during PMD split
-05cd229fb9d17a0654f89a359b6353eadcbac0a9 selftests/mm: protection_keys: use _exit() in aarch64 ptrace tracee
-40d3c5edb9d0f46d2c0275dc9480867da0c52bab mm/mglru: use a smaller batch in fill/drain_evictable()
-09f654d37cbd8aaa042d7e666814428cb00376b3 mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT
-6ed36bbe666501c8b937655fece387f234ac0dd5 mm/userfaultfd: prevent poison marker loss
-afda43e552fc0f74496c79ede5fa6ffbded9a3c7 mm/userfaultfd: check exclusivity of the page being moved
-2a9bc7606f2b55ae0ddbf625bca0dea9d45d270f x86: hugetlb: disable default CMA reservations on 32-bit kernel
-71278edca69943328a1b4fec13954288ae0ca884 mm: gup: allow long-term pins of CMA-allocated HugeTLB folios
-dc3491e8a0ea751c502082573993051498708092 mm: hugetlb: fix GFP mask propagation to CMA
-bc2a4e3aed04ce18086b74fad592f1530830d658 selftests/mm: handle implicit read permissions in madv_populate
-a5e0cbadd77076d0561464035feca7006718de60 mm: mglru: use pte_table_clamped_end() helper to calculate the end
-35ebb426b018dacd7cb7c4f851b51551abca262b selftests/memfd: rename local union semun to avoid bionic clash
-038899acdf0cd0bfa3ddf0ba06cc3a5da48ba26c fs/proc/task_mmu: avoid spurious seq_file warning on interrupted VMA lookup
-4e1efff54b2194061f90d6c9b9013a6ff362d93f mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio
-a6758fc31584582646499e408449c6f7d38d215e mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio
-93206dad4301cab866c1d248919bbd55f6958ee6 mm/hugetlb: compare against persistent count when freeing lowmem folios
-3fa435edd2ff2bd6e2323dace9a0c77651bd40d4 mm/hugetlb: preserve reservations when shrinking on HIGHMEM
-cb246f1c5b49588cdda07006d0a86c6128ae9cd9 mm/hugetlb: account temporary folios separately
-3b5024e84a7ba6b8890aba195a1a42573b8aa83c mm/hugetlb: keep surplus folios when the pool shrinks
-2574f06a3be7eb16c8863acf641d49fbe8606354 mm/hugetlb: serialize page-cache allocations with truncation
-830a2c953a5647cda3543dec72d2007856fec412 mm/memfd: recheck the page cache before allocating a hugetlb folio
-46cc22b808dcdd6b086a26aff6f4095bc86027c1 mm/hugetlb: count again if the reserve map shrank
-7ff58aaa5a61ea42f79a6b195328a3a813ddb4d8 hugetlbfs: do not grow a sealed file in mmap()
-470bfb65d8d6a0e6e0a50f8c79390347784fb116 mm/hugetlb: keep surplus folios that are reserved
-562daaf8f6e88ee7d36057578a366856eb7c92d3 mm/hugetlb: fix reservation leak on min_size= mounts
-c2ded1b9be4ec8e50b0207987c3972858739fc55 mm/hugetlb: account restored reservations before freeing folios
-545d013e0f90d28871ba193ecd73534541e11a34 mm/hugetlb: delay anon folio rmap removal until after the TLB flush
-b5ae5ed4df86223f2c954d8dabe538ee76a40087 mm: workingset: compare shadow nodes node-wide without kmem accounting
-d08f2c66fa7b1398436b179dd7c30b19b61c10c0 mm/backing-dev: pass "%s" format string to device_create() in bdi_register_va()
-3157689e778bb40b7c1997249bb493b6884699b8 selftests/proc: include linux/mman.h for MREMAP_DONTUNMAP
-37de616841c41f7e7dc9d9963599aeceb2d87ca4 lib/test_hmm: fix alloc tag leak when splitting device-private folios
-0ba6ac18479af4839d669a04c6984413b21432f8 fs/proc/task_mmu: fix lost maps entries above 2^63
-7d8c68ed2c568ae9a2388e9e0f06f0e703fa94d4 mm: vmstat_kunit: add synthetic benchmark for mm stats
-0994907ebddff6695a3488ef8388f302aa29abc5 selftests/memfd: close fd in sysctl helpers
-6e919d174e80403e24337828d94288883b5b19c8 arch_numa: fix broken NUMA emulation with dummy_numa_init()
-82232d33822aadf194b5c129b345410d9e28e8a9 mm/vmalloc: drop VM_DMA_COHERENT from remap_vmalloc_range_partial
-de5e427824bd885f5992821fde22544f1a6fd3af mm/vmalloc: reject NULL pages in remap_vmalloc_range_partial
-74a7a9df8afcf80ab24e75e2691c2d3ec2ed72ed mm: hugetlb: allocate larger early CMA pages first
-e4fd0c4ed29cc064a04a85bd70649b89af87bf80 mm/list_lru: fix potential infinite loop on xa node allocation failure
-96588e9e0d6d32de4265dc2a8e71fe87a0a48ff8 mm/mm_init: verify zones for template-initialized pages
-267f16111c479c77b0114faee528ea227da16215 mm/mm_init: factor out common struct page initialization
-a9e0b84c602e5124be57d0e8581c8aeb0799f6e8 mm/mm_init: simplify zone device page initialization
-a7557d066ede6aa72c161a8a830b68ea24e75662 mm/mm_init: factor out compound page initialization
-e6c919968d6078857e835c549a6e1179a3bd41a0 mm/hugetlb: drop boot-time HVO handling for gigantic folios
-d35b2703d78f532ff394c5a5c6848aad67043526 mm/hugetlb: initialize all struct pages for bootmem hugepages
-6a6fa6c39da4c9f289d1cbde5432f2fda15b858a mm/hugetlb: use common compound page initialization helper
-8210ec3939614d31cbbc1526a514d164bfba8bdd mm/mm_init: make __init_single_page() static
-65ebf91695bbcf56df3081848ebc775c45b50f04 mm/cma: centralize CMA pageblock initialization
-e61442977e7155bcebc9128b6e0173d0fb4af4d6 mm/cma: localize init_cma_pageblock() to cma.c
-ce0620432a333eeb5b2ca6b6814a67cf16908f53 mm/mm_init: move pageblock migratetype init to memmap helpers
-915efda423c191ed40227502c3772155b09d7d7e mm: zswap: remove dead length check in zswap_store_page()
-54960c87f5f132f0914ee486957d259c65e579dc mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_test_commit_filter()
-97d02c0dd58a5fd9b477da293892e08dde4f585c mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_filter_for_ops()
-699a3908865b551d36e4d620ece2e403e98d1725 mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS interval changes
-81abf8e643f9db43dacb065c0a1143b21dd67146 mm/damon/core: introduce sz_ops_filter_passed_last stat
-deda536c662900775105c8cb2c8cdbd8a8f63241 mm/damon/sysfs-schemes: add sz_ops_filter_passed_last file
-56ac1730522a0bead92954bde00bd91e8407d4c2 mm/damon/tests/core-kunit: test sz_ops_filter_passed_last
-d084239d1254b76d76808d417d8d302964f29ad2 Docs/mm/damon/design: update for sz_ops_filter_passed_last
-85a2c107e3500ddf83465bde9254e4fa80fd8147 Docs/admin-guide/mm/damon/usage: update for sz_ops_filter_passed_last
-22c785e5855d9cdbab86fc70d56992e7d197b3e5 Docs/ABI/damon: update for sz_ops_filter_passed_last
-8fb2ddcae92570f0fdc4480ba0080a72b6794308 MAINTAINERS: change DAMON SCM tree to mm/damon.git
-18bc39667238b5e21025d9adaf4b0c10bb4a5149 Docs/mm/damon/maintainer-profile: use damon.git for patch baselines
-e987ab03722a450dbe8519e46a1d82f3d5b210a5 Docs/mm/damon/maintainer-profile: drop 'SCM Trees' section
-afede9cd0a81235bc7eee29caf108d0c8792d3ee Docs/mm/damon/maintainer-profile: update key cycle dates for damon.git
-616d23b0087854fe3ec43788098327450abd2cff selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache
-d47f1ef6f9287999eb8c8e1275c12dbaf36e8dbe selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown
-d36e26987a98a01ab2733ae6514ff2ce641be1e6 selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2
-7a9c30b36ae1b6642eeec3df673c22ccf0855236 selftest/mm/memory-failure: keep page-cache files linked until cleanup
-ea1d8cc2a996457f7fb59b99a009ad0812e4a84d selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS
-11e677d552f9d6201b4972d2a965935638c4b6ea selftests/mm/memory-failure: close dirty page-cache files before unlinking them
-c76338a5194d78ed47353897145d729ae40f54b2 selftests/mm/memory-failure: extend page-cache test files with pwrite()
-3520c971f96715140f265f1a8f28b4d020ec05fd selftests/mm/memory-failure: write the whole page-cache test file for OMFS
-c696217922e2c9d60f8448c862af710fd72524f3 selftests/mm/memory-failure: accept EIO from close after poisoning dirty data
-857b9f36435646620d82e8174d4a38a51bce7ae5 alloc_tag: use __ prefixed ELF section names
-3c5a9e36f0b2c00bf5011dd5a8a6708ff3615a8d mm: shrinker: stop counting when the seq buffer overflows
-a1c855be2aad23aa0e6337f97f602e6becb5066d zsmalloc: free a zspage's pages in one batch
-b5dad4fb8292d41757b3685ab9c678683d82a022 zram: keep the hot statistics per CPU
-45952031dd371b7266fa37c8901b63b1de51cba2 memcg: warn when memory cgroup IDs run out
-77bf2d7fb25c6873d514ba0ebfb487ee2e6266ac mm/hugetlb: fix NR_HUGETLB accounting for kept surplus folios
-c883d0620b645b1b584a12534e25610df8220c6f mm/userfaultfd: reject DAX mappings
-a613fa4cbd01b67c82e7c36719d5a9e0d5108417 kmsan: encapsulate per-page metadata access
-0e4229435b91945f3d47577ac8e7ff5e227604cf mm/page_ext: fix client data alignment
-a2570c31923e778bde2463781b7935bf23eff6d1 mm/page_ext: always use vmalloc for section page extensions
-664e9ae38e4fab31f6396e3047f6082b894248ee mm/page_ext: use common allocation and initialization entry points
-da09598a744cd2be97bc3ecf16aeeff28e6edc5f mm/page_ext: allocate page extensions early for SPARSEMEM
-00e324de579429298331388a523f435f9732d771 mm/page_ext: inline unchecked page extension lookup
-1a042cc7ce53013dafb3662b9a7994dbd1cd81df kmsan: fix metadata loss during HugeTLB struct page reinitialization
-0fa428d3585783520bfd476a3f0e3ef271fcc404 mm/damon/api: introduce struct damon_report
-2bc55fc768f7f49f71b8951b6ba4efd464c0a797 mm/damon/core: implement data attribute report queue
-8bfcdc901ee17742e3fb9a819150c4f88025d9cd mm/damon/core: introduce damon_submit_report()
-ccaeb243ba749b80f7a31f6190bc466973637bae mm/damon/sysfs: add admin/reports/ directory
-e2c52800b68d7556a9c2ac6e3bc2bd1fa40071f1 mm/damon/sysfs: add reports/producers/ directory
-51c2eb644135126789b2fc81c4a6069a8f339388 mm/damon/sysfs: add producers/nr_producers file
-024c966782022113d5f7d2d23211abb0e315cf21 mm/damon/sysfs: implement report producer directory
-ac070893a32b36b1127a9e3db3441ead04b34f8e mm/damon/sysfs: implement report producer type and state files
-2b01fd61f1c4dbabd303bffdee6b2d9bc6fd3d57 Docs/mm/damon/design: update for report system
-1206f43f91f607a8b08e05ac9653b11cf91cf882 Docs/admin-guide/mm/damon/usage: update for report producer sysfs
-92ed8a910d6c9ddd7c8f3c864d6967141ead524e Docs/ABI/damon: update for report producer sysfs files
-3a1b1785e81b9b4e543e9b2570df066a241386df mm/damon/core: introduce DAMON_FILTER_TYPE_REPORT_MADE
-fd257fb3cf24b3e0eacbce86b0aa6b69fc181df6 mm/damon/core: introduce damon_report_exist()
-42aa88540ae491f78c8f8c4cf745faaa2e8a391a mm/damon/paddr: support REPORT_MADE type probe filter
-17cfa465378d3feee834be9714bc03cff55dc8c8 mm/damon/sysfs: add filter_report_type file under probe filter directory
-1008988d60506d2af6c04d3361dcf6de47ac95a2 mm/damon/sysfs: support REPORT_MADE type probe filter setup
-7b2501b01ad751ef5c6a44ad65781a2c5c584bb3 Docs/mm/damon/design: update for report_made probe filter type
-7f7856c6936ee3e3e95f138a8f0b696e73bffd4a Docs/admin-guide/mm/damon/usage: update for REPORT_MADE probe filter
-9d677e342df0e7c8f3aadacbaf2db18a75633696 Docs/ABI/damon: update for REPORT_MADE probe filter
-0f0e95a4cfa0581e78c750bb8de1ce94c1067463 mm/damon/api: introduce user_report report type
-50385eac1627c27fe4c288f16deb5a91ac2d6c95 mm/damon/sysfs: add user_report support for report type input
-ae73f82688e4bb9655c79b4ce2e48a103e67d610 mm/damon/sysfs: implement report producer addr_{start,end} files
-dd3be226d3bb346b54d8bac5a508fbd2700fa53a mm/damon/sysfs: implement submit command for report producer
-b4ea64eaacdfc4893187112ce64e6c1664edd5dc selftests/damon/sysfs.sh: add basic tests for admin/reports/
-9d621fe27ab17a3a7f82cc0725656c0791ee7148 Docs/mm/damon/design: update for user report support
-01eaab7a399053526c731ad715a5b3e6a47a3c42 Docs/admin-guide/mm/damon/usage: update for user_report report support
-c2ff5e3c4253c3d5f3b4fce78f223b5b0ce24d49 Docs/ABI/damon: update for user_report report support
-6d6b33cf5f4c13e136d948aef89cfc2ef7fc12dd xen/privcmd: convert mmap hook to mmap_prepare
-79a82d8c21b9b35aae4c4bfd9d0e60784c10c8dd KVM: PPC: Book3S: convert spapr TCE mmap hook to mmap_prepare
-f71031ff9e9abc5adf61a875740c6c6f6fd22655 mshv_vtl: convert mmap hooks to mmap_prepare
-76708fd6f260a287583c2286fcecb79b41489046 x86/sgx: convert vepc mmap hook to mmap_prepare
-c6b36ed48420d4773b42613020e372da99759b73 udf: convert mmap hook to mmap_prepare
-8a3331e0278174fecf9b357a2bb58ee8a86c2d43 xen: convert xenstore interface mmap hooks to mmap_prepare
-2a62f9f74ea97067c5031e873dd8a8be968e803d soc: aspeed: convert LPC and P2A control mmap hooks to mmap_prepare
-c5a421233b866d122e763d1d6ea3c17d957a8b9c soc: qcom: rmtfs_mem: convert mmap hook to mmap_prepare
-16c55b986ff94507379baedef01509837f02f96b tee: convert shm mmap hook to mmap_prepare
-0092ebc6e3e587faa33bb4809d69c698127c2866 misc: bcm-vk: convert mmap hook to mmap_prepare
-61eefa7904d3fc505195927b1bf1f987ca1a5d31 ptp: vmclock: convert mmap hook to mmap_prepare
-97c67e8f3b1ca9a36b3d8633419d5ceeadc7eea7 vhost-vdpa: convert mmap hook to mmap_prepare
-6bef76f918a95d9c80cca0a04813b73b02102942 mm/vmalloc: avoid false sharing with drain_vmap_work
-919d7470ca548575018b366f4c096eb433f94a47 mm/vmpressure: exclude costly-order reclaim from socket pressure accounting
-a4b4411341842b05440968265ad04187b3b707d6 userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings
-e7d5777762b933d80840e7b1ad54f6e107d0b98c userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD
-0d93f8d00a0e959ee214c2fd871cbdd36e62c6ca fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect
-8b4cb364c77f8891caad19c0607e197cdb8c6624 fs/proc/task_mmu: write-protect device-private THPs in PAGEMAP_SCAN
-cf2daa4d83ac16dad99bb2bae230d26f28c97248 mm/huge_memory: build the moved huge zero PMD from the destination VMA
-ebbde4a5af78b40b8060daa533a9e35b7dd1077b mm/mremap: resolve uffd state when the context is dropped, not during the move
-90555d22a4366d88241d9e8c17078f164f7a505e mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan
-5998f356be792d33bfe5f590ceade1c5035747b3 mm/vma: error out on invalid bounds in unmapped_area_topdown()
-94a9347257dab1fcb0e2e4991e5e58ae24acf376 mm/vma: lock VMAs before taking mm_all_locks_mutex
-84837fd6fd730c9807edd99ff4c4bd2e5bf866e0 mm/vma: fix uncharge after failed stack relocation
-0c3dae6788182e4581c77741c7337d5005162b39 mm/mremap: apply the mmap() offset limits on expansion
-ee206935b5fa3e7a80b9e91663cc61c56045ff7d mm/mremap: respect guard gaps on in-place expansion
-851497fd260de7756f6da0209eb7880aea8248d8 mm/vma: make brk mappings non-executable under MDWE
-309fb4a7f88bd4583ad7e14e2902bb55a7d91a23 selftests/mm: uffd-wp-mremap: skip unsupported shmem and hugetlb cases
-0405c02662a71385de077b986ed295cded12c709 selftests/mm: uffd-unit-tests: filter required features per memory type
-5a6d2c5cbe207df3305101eb8610206738524e87 Documentation/userfaultfd: document RWP behavior when the PTE is dropped
-8febe67307986578a07a5e5cfe1a7df741573f55 tools/mm/page_owner_sort: fix slab allocator labelling
-ff59e7605f4f6147d79c410b021de7c3785e8006 fs/proc/task_mmu: reset walk_end before each pagemap walk
-1f587c6f6177f190df3fed24cc983bf8c2fff4f0 selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry
-0eb8cf9997e3fe994b092f5650e422041cbc16c5 mm/damon/sysfs: define damon_sysfs_cmd_name type and array
-f035dd7f97b6d6d28429f0af93ed944cc37ced02 mm/damon/sysfs: use damon_sysfs_cmd_names in state_store()
-2caff66c954d6128a555d530e24d2a7e0bbba12d mm/damon/sysfs: use damon_sysfs_cmd_names in state_show()
-c56b12f08aa6d3212faf9bad59c779285fe6f656 mm/damon/sysfs: remove damon_sysfs_cmd_strs and NR_DAMON_SYSFS_CMDS
-53e41cdf8dac443318399e9d8af7bf12254a3a95 mm/damon/Kconfig: update for features other than access monitoring
-5cec605fea52c1dd0bba3da42e60da281eaddcfd mm/damon/Kconfig: clarify kunit scope of kunit configs
-b722ea06d36296600f12495efb5ec4214eff108a mm/damon/vaddr: advance migration attempt in folio level for filter out
-8a6f23e2895f812ca0f57769296acfd096db57b7 mm/damon/vaddr: use damos->last_applied for migrate action
-24f534c5e10c49f8f78deb27b1824f7c6b2eddf2 mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action
-29803d8fd88fd2332d4067595912255014170334 mm/damon/sysfs-schemes: drop redundant and racy zero target_value check
-0aeaa66181c7f220bd0d42746339e8f6c9433868 selftests/damon/damos_apply_interval: remove unused variables
-f1072f3244ec0b7dcf36b9b58ac22122814d4a39 selftests/damon: remove unused imports of sys and time modules
-e7e756da2a391ca9f2a47246af4698ddcb39f7ad mm/damon: update file intro comments to call DAMON just DAMON
-083e90c7d41e6bcae9684f7b44184af58e4021c0 mm/mlock: make a zero length request a no-op whatever the alignment
-3f5e598f224bf507355adf90d6ffa39ba34be74f mm/mlock: reject ranges that cannot be represented
-b0cfb63c05d482864907166fae0f28b6d5895389 selftests/mm: test mlock() and munlock() range normalisation
-07399eb3ff20fc6c35ce689a09f99af12beb3aa2 selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode
-07a45178222db6f1c52c6f098263a8fb235ee949 mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()
-37dd4ae3615850fc0b38380afd136b5938ea3ded tools/mm: page-types: flush pending idle bitmap bits after walking
-c953929fc33c3196170dc5e1cbc6289f52d2034f zram: do not modify cont sysfs store buffers
-147c9a4929095e481767213a74a57a41dd202d65 mm/page_owner: document shell usage of page_owner filters
-2f6ab2b9c090ca12b0488b03625cf44148278b69 mm/memcontrol: expose anon and file reclaim statistics in memory.stat
-86e1c5e150be50cd246526251bda6efa422d438a mm/readahead: read folio order limits under the invalidate lock
-61aa9ae096345cc58290ea5d91effa3be93e5cc0 kfence: use a nofault store to zero the guard page
-e1a41d3e7d1a601111b8bfe4d3593a4ff057898f fs/proc/task_mmu: read the PMD once in smaps_pmd_entry()
-8cfa6ac38c60404e696b431723c2eb299fb682d9 fs/proc/task_mmu: don't read young/dirty from a non-present PMD in smaps
-ba4e9cec75252011d8730478c83c6d149493d866 fs/proc/task_mmu: account device-private PMDs as present in smaps
-243440ae2bfe024aed10c8de009b98f64c4bb370 mm/filemap: avoid retrying faults on uffd-wp markers
-21e4c81ea24deb34e6ec61edfe62854506b713ea mm/filemap: update the folio order range atomically
-1502bae1134d24b4bee0646f540897d5344bef64 mm/userfaultfd: account memory allocated for unmap events
-5ff4950f038c8dee8235aeb46dc14eef6cd6bc8d mm/userfaultfd: drop fork context reference outside event_wqh.lock
-4fb92e6552028543c28325803f2dd8bdc3147a66 zram: avoid rollback UAF in zcomp_cpu_up_prepare()
-85f468bf509b2c4a84a2a52b81866a30f65b5e56 zram: publish streams under lock in zcomp_cpu_up_prepare()
-b5d2c4d2ecef42ab3b8ff0c6abaa3916c5ba4626 mm/huge_memory: set memcg_data before a split page leaves the folio
-991926848ce807ef7497b769451657160d7328b9 mm/page_owner: also check PageTail before reading memcg_data
-182bc8498f0acb6b5a3f89223483101c974d935f mm/bpf: always flush memcg stats when explicitly requested
-3934dec45904e2361fe64f549b926effcf25e4df mm: vmscan: fix inverted free page check in allow_direct_reclaim()
-b4ff73b87d1d7ada2114ea3d528d70ab1d891af2 coda: never point a file's f_mapping at a container's mapping
-e6b664dc32a5fe5c4c689e960afa4604ed87cdc8 mm/madvise: don't declare OOM for MADV_WILLNEED swapin
-aa6ed8fbac74f8c01e0c64b9535c5a98eea7db35 mm/mprotect: fix unpaired notifier start at address 0
-1e8e7d80e0b119d35de6ced7829b693a3242e2df fs/proc/task_mmu: write-protect only with ptrace attach
-1b34ddeb657326db7d3ffb126bc729fd3a012a4b mm/secretmem: keep locked memory accounting until inode eviction
-610f66d25b0f0f5e26a74c1868512465f18838da mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()
-83e6c9229610f62df5bfd73c2fd513493a2880fe zram: allocate comp only if it is supported
-1462194e4914b247bc564fb9cc4ad201c903cd9b zram: validate level before allocation in zstd_setup_params()
-2d47eac35502a62499f9d8cc2409cd22a31d0fcd zram: defer wb_ctl allocation in writeback_store()
-c5d1072447fc22b18e75b8c011bb41b7fd1e4bed zram: remove out label in recompress_store()
-3573c6b5f295d8b304f5a575f9ef84d934d7f521 zram: create debugfs dir after register_blkdev() in zram_init()
-8b292abb478158fda2a966adec4d59113eaba190 zram: respect 80-cols limit in zram_meta_alloc()
-43a563e0cf6d9edaaf64a1e7193e47903648c3ad zram: rename mark_idle() to mark_slots_idle()
-f875eab506ff0b125d7ccf6b97da25281302b834 mm/hugetlb_vmemmap: remove the vmemmap savings boot message
-f26a1e73d7df07d2ad519d263fc09bbec4e8c44c mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers
-8ab1ea3d9f25e81d5699883c414e126d8f8c90da mm/hugetlb_vmemmap: drop the redundant hstate argument
-e776f58f15a11a137010d5113535db7839e3d0e8 mm/hugetlb_vmemmap: open-code free_vmemmap_page()
-b8b5f9d5e4bec83ab037e1703ed9da176e417d40 mm/hugetlb_vmemmap: drop obsolete restore refcount warning
-c86b51d64e33e4fb09e341cdc74b86a563cb032e mm/vmemmap-optimization: centralize the vmemmap optimization support check
-76b34c408a0e0ad79bfcdec901a5ae3c52ce8dc4 mm/secretmem: disable memfd_secret() if secretmem_init() fails
-ab5fa3e8cb8743536d143840350a7421901096c7 mm/mglru: remove the unused scan_control argument of isolate_folio()
-b6291798c2c51738af874717013a7262db7557d4 mm/maccess: check nmi_uaccess_okay() in user nofault helpers
-539411d24603733fd93b719618c3f52a021b1bbe mm/cma: fix handling of free ranges that cross 4G for multi-range areas
-35e6415306b9e522abc930ebf925b98a10f56b46 selftests/damon/sysfs_memcg_path_leak: use common check_dependencies()
-15ca64b243e4a787d630206b01ceec09a5e6d1af mm/damon/reclaim: use age_ms filter for min_age
-b5bfa4df5180aafd99786488d0d564d49eedf4da mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
-2c9d1e1309105594d3d888b48fe03b0293b289b2 mm: kmemleak: do not hex dump objects once free tracking has stopped
-5871d58de5fa5c168ca346ff081f42613d8cedd6 mm: kmemleak: annotate the lockless accesses to the enable flags
-68c54c7a791659b17b599ebc2df6ea5cd7b47934 mm/damon/core: expose damon_has_probe_weights()
-1615ace7fbc6909d29ee9cacdaad75ea3beb4ee4 mm/damon/ops-common: use probe hits weighted sum in damon_hot_score()
-93098195926c85895baa5138bc099d2c803d9ace mm: use softleaf_migration_mkreadable() in change_protection()
-28d7e604b7ea386fd70f35af942cfbd4c9c4f31d userfaultfd: write-lock the VMA before clearing its uffd state
-0ad8063650aad555b52df369f2ca2e74d2a08de8 userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty
-98ba8e8e94eae8480643690a222d0d57f0667fa7 userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty
-08b21c1a66e75a0f779471de2fe650933646fc1c selftests/mm: free the test context when uffd_test_ctx_init() fails
-45c2c84569741f9736dcd31aaa536b82ca1ef44b selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2
-63e39ca32c039d57f1b8c7947eb2db6d8cbcb044 lib/test_hmm: hold devmem_lock in dmirror_fops_release()
-48f4f4396c314d73efd49cd1a0fb7e0f7f10238f lib/test_hmm: serialize chunk removal with migration
-258d9f0d7d31d4318ac9bcbc8851f1bfe881bc1f mm/hugetlb: stop hashing address_space pointers for fault mutexes
-53d61df87451f5d50435d7908631a0176402c7f3 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
-a22f54ad20e136b9bd703b2024e81d882b304962 mm/damon/core: apply damos core filter in __damos_valid_target()
-e5bbbfc3c0b68396650f1ae7d905b5732dfcc43c mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
-2c45e71a0a8cf773a23a58c67c413504b81b08af mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
-a2efe67c8f39d7bca89988ba0cc4f91d3f60bcb4 memcg: add NMI stat deltas before marking the css updated
-4dda8539d12d8c6346ab589a42456f951d6ade67 memcg: make memcg_uncharge_kmem() NMI safe
-200e40ea76ffa02daa85f0c785351043a9be6547 mm: memcg: fix zero throttle delay on 32-bit kernels
-5aa7bed737d99e75b22ac09fd9ce57ef196ec899 mm: memcg: fix memory.high throttle lost to u64 overflow
-2237d762549c021c5bf9dddf6af73a8cafd8df1c mm: list_lru: index per-memcg lists by memory CSS ID
-ac1205d68ca3a139637512ac1181e388b1cd6f32 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
-63f6d28b36edbe2ee9036209e697c6c274bac94b mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
-769ffbcb9e5b47bd0eb7a6ea2931bdb1402a0d67 mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
-be22089ce267e8d56d476b9b7f9877e4a3d32052 mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit
-b6ac13ac0d9fee040d989adfd4a2c6f6b5ebef5b hugetlbfs: don't update i_size and ctime when fallocate() is interrupted
-ce14df7b5777fce3c2708a78948f038feb1800e4 mm/memory-failure: fix races when handling free HugeTLB folios
-28185a6a9248e1e0311ecfdc94f7608d38c76270 mm/memory-failure: don't leave a filtered HugeTLB page poisoned
-56a2d3257a3640989bef0de5b72e19b6c71e6afb mm: list_lru: fix XArray node leak at destroy
-c265c9821d0e1a47330f9f7bebf9c359c1345ecb mm: list_lru: charge per-memcg lists and XArray nodes
-b682c70a092330803f7774332501b6e51060876c selftests/mm: check mprotect return values in soft-dirty test
-2df5677c2197e7594a4ec6eada3ac2458faba8d8 hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()
-b144fa215e2a9e66342fa6c226c59be003bf7360 mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h
-26fe2e17a528ff42d611a9a5e2700353b6f06b83 xen/grant-table: reject compound pages in xen_page_foreign
-322afd4163321dff0411c09670364b3e26e129f8 mm/vmemmap-optimization: track optimization state in shared vmemmap pages
-17a68ea90cba61cbe7e02b6a2dd180ce12cfaec5 mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized
-ca7dad39549f6ee8ab248a35c2f4b306f64202eb mm/vma: fix mk_vma_flags() failing to constant-fold
-0ecd3fbf8223626097f6bb0d4c8c86cd7215fc54 mm/vma: ensure constant-folding of VMA flag operations
-f2ebef8b61d4772627720bc8ddccc9bf1c565942 mm/damon/paddr: skip non-LRU folios as a whole in pageout
-c0212590eb0808096f70b122c444fc6fb5ce085a mm/damon/core: skip apply_probes() when no probes are installed
-55732b355519c8d9a042d82264897432ffdb6300 selftests/damon/damos_quota: skip the last sample when counting exceeds
-a312666ab6fecfaf4a2411ae6816709ad025f5b2 mm/damon/tests/core-kunit: add test for damon_call()
-fe3c648d84bf4ed80d29e7ee415ae2cee81977d0 mm/mmap: free gathered pages before MMF_OOM_SKIP
-b9e3d05412499d6c0eca7695922c0dc67a28b1f6 mm: cachestat: count each page only once
-f1330aeef07540d5b9cc4347bd771e04f1cba6ca mm: cachestat: restart the walk after each entry
-e794163f49053947a48ec1afc190a3667588240e percpu: fix contig hints that are too low
-4ccb2b0d3da3d186fff5503694bf290acf39a322 percpu: search the whole reserved chunk
-b71982d08e1e18aa9a0f3b64b8f088c6b54b741e percpu: queue the balance work on an unbound workqueue
-3057f532d9b85b9776901eceb58265521a211718 mm/memcontrol: drop unused vmscan tracepoint include
-a288934430fd835e80a95a4d9436b1da92feb1dc mm/vmscan: move vmscan tracepoints to a local header
-bb60fda0e0187133996253da47c5fd4c2222f741 mm/vmscan: move struct scan_control to a dedicated header
-a285fe79dbf34929e5e8cb2dc426fbd2577f701b mm/vmscan: pass scan_control to the vmscan tracepoints
-95687eac46a7e67833d5719493346b9fdcdd6508 mm/mglru: add tracepoint for scan_folios()
-cfe6858f0284d2f0cab4bb29205b5c260e3d737a mm/mglru: add lruvec_gen_size() helper
-a079481c26f53b89d1cdf63d88a92fd3ddb0e780 mm/mglru: add tracepoint for aging
-82d5eb158e506658541c8bcf357360c239dc79d7 alloc_tag: add trace events for tracing allocations
-8c5abd1ab561311d70a853e909c6fec45eca7a82 alloc_tag: introduce IOCTLs to toggle allocation tracepoints
-48e7b858283a8bb8de33eaaba636c5d5a5c8c06a alloc_tag-introduce-ioctls-to-toggle-allocation-tracepoints-fix-fix
-945acf8eb137cd743c025389fa9188e8e972d6a4 alloc_tag: force inline the allocation tracing check
-bf52f80252785180a49f98fc3288a28e92890075 alloc_tag: add a flags field to allocinfo_filter
-1a4b90b1b8d59327db9ea0256b1c6151c46ff7b3 alloc_tag: extend allocinfo_filter to support tracing queries
-94a714ff9b3740d13a8a88b98f6238eafd9bd788 alloc_tag: add a test for trace state toggle and filtering
-3a14efb375ab6e7566bb6232a9e375fff27bcd5e mm/mglru: report evictable sizes per type
-922896d0ca596edfe30cc5a28362e2a7464a7ff9 mm/mglru: extract lruvec_populated_min_seq() helper
-d23c14a890baa590966fb5cccdbf0ac72487cc10 mm/mglru: reclaim from the oldest populated gen
-103f8b29978c75d45a0bec8f4ba4d119490ca218 mm/mglru: lift the forced protection of reclaimer
-0e535acf42802e8b94345469a2f23be830d8bfce mm/mglru: skip zones above reclaim_idx instead of rotating them
-90143ecb8fe2452ab72d98aa3ac9b8e41b7aa4a6 mm/mglru: return for unavailable anon reclaim earlier
-b91526ddbaf81daff19c107c85f62e009d893f4e mm/mglru: balance anon and file scan budget by refault rate
-6daad7ec826b150ed78478c96acab8334f0698f4 mm/mglru: lift youngest gen protection for higher priority
-168fbe2ed626c182518943b886b79cf78f0c28e7 mm/mglru: avoid placing rejected folios below populated gen
-4e616ba2be3f6b01471cb18fdf73cfa5ab6de7cf mm/mglru: run aging when pages are rare outside the youngest gen
-b1fb56907352020a20602e2c0c566c07be16ef3c mm/mglru: run aging when one type is drained
-8984ca505ccae3bf0d742ad582912a6027c30bd9 fix-mm-mglru-Run-aging-when-one-type-is-drained.patch
-3a57c74c6742beee2a94515605ad797ce51064d4 mm/mglru: restrict eviction accounting to eligible zones
-d0a4d4deff1a27318390307f98405fd95956a113 mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq
-fb7073eeff1d0a16751b7a59bdaeb84d47153fbd mm/mglru: avoid prolonged anon reclaim with swappiness=200
-31de11d10e72c30a6efb96ba475e8908e9cbaf39 mm/mglru: make swappiness=1 file reclaim more aggressive
-b1dbde7ad6964b71cd96c9deb763ed1ecea3644f mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation
-300ed3c5da21b233a8655b6ef437847b52760657 mm/filemap: convert fault and readahead logic to use vma_flags_t
-1801fd30c5a1705309c6a671627027491d456404 mm/madvise: convert madvise_vma_behavior() to use vma_flags_t
-4e5acb842fbb29a44dec8bdeaf5c3e02367faa0e mm: convert miscellaneous VMA flag tests to use vma_flags_t
-cb8c84a3deb03a2a401d807876cbf27c85324608 fs/proc/task_mmu: convert VMA flag tests to use vma_flags_t
-d27e9e4bb59ca68a0f5fa2bacf99149bb2f97ed5 fs/coredump: convert vma_dump_size() to use vma_flags_t
-031ca913ec478192e5c5e9a9c403a4460a2968ed uprobes: convert VMA flag tests to use vma_flags_t
-ace18339e6d582e6909f7197bdc9c966149afca9 perf: convert VMA flag tests to use vma_flags_t
-84a3f6633cb609b0e60fdb9ed3c62767282ee27d apparmor: convert VMA flag tests to use vma_flags_t
-3d46ed03f3ffa14b00be05aa65440022868dd05f ima: convert VMA flag tests to use vma_flags_t
-cc6f20d1901d1e2bce829cc01ebebfacbacf3c48 ipe: convert VMA flag tests to use vma_flags_t
-a38150f4f5a8133b97b4bea5079a7d65d4849b8d mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
-dfe750a326d4c6df89404b18ab90c5eced60d2e3 mm/vmscan: scope freeze writeback skip to the reclaim target
-50eb7e574dca28b8076c04e259f7c2b262ecd026 mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix
-9de2001d9b8efdb9ec9482685ad711b95c631b72 mm/mglru: pass a seq range to lru_gen_add_folio()
-97fbc26151bc11edc295fcc430533a7a45564985 mm/mglru: deactivate anon folios into the oldest generation
-c40a737e336a6323bc4eb74fb927e1e9b5bc7bd3 mm/hmm: refuse secretmem VMAs in hmm_range_fault()
-1691a2d571b1181d9862c29f016897a2c347cb43 mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix
-16d50ac0db049a1b60fe257e358100ecebfb98a5 mm/mglru: count all generations as evictable
-1dacdcce0d073fa10cdd7d1970240de4287356d2 mm/mglru: test PG_lru before taking a folio reference
-12d2f146b72ba8bf4ab54c6facd4ab6fd8273e3e mm/mglru: report root reclaim to memory.pressure_level
-aa77295ff97de4e300b8b18c83165ae48ce47bc0 mm/hugetlb: restore the reservation if vma_needs_reservation() fails
-cedb8d722e0d0b16a47e29fd1208acb7b48e29dd mm/hugetlb: restore the reservation when racing with another reservation
-6d90b0804b66c89a97cfd4a0c4aee9d2ee53e52b mm/hugetlb: return the reservation to the subpool on error
-b7092bf6227c5ccb2281cbcd8476b9c0c8760607 mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()
-e3524aca0c92bf34f57210a1c80870b20021eac8 mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking
-7a651244ba2e669a39a3c8db7a58887a42619fda mm/hugetlb: always mark new page cache folios migratable
-37422207ce54afd2398d9d8eb9102ad792aa8d27 mm/memfd: mark new hugetlb folios migratable
-e661e2d1a1c3a2e7aa5bf9a46964839014b87c50 mm/hugetlb: free surplus folios of other nodes on free
-590eede7555cf2b71aa6bf5b8e642087b82ca646 mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it
-38a3e78f02fe6424a6bcefece8f7684972cdb8be mm/hugetlb: fix truncated copy result in UFFDIO_COPY
-57ae878b98bd2d6c8bbdd84aa751db3a7ab5c0e2 fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs
-8e37a3656b6302c5fa0889a28ee4c65b61abfab6 hugetlbfs: fix integer overflow when punching holes
-35738e860107af75a217036ed36b53d51cc69d46 hugetlbfs: don't zero poisoned pages in a hole punch
-dbdc95f8394c4baa87e3be81adf2626cd0d34939 hugetlbfs: fix deadlock between hole punching and memory failure
-e310064e0c627bbeb01040a34f329d95bd425884 hugetlbfs: don't overflow the pseudo VMA address in fallocate()
-a178ddb9b1fb7447d1a576cd80e5a7e9f159b63b hugetlbfs: don't overflow the end of the unmap range on 32-bit
-e04c5bc9ef8d933586b69652c2b864e101a4c4c8 hugetlbfs: recheck the vma range after the lock wait
-062dc7f6d8d48362dd230f9219744f0df0a142eb mm/hugetlb: don't zap non-present entries when unmapping a folio
-165eb41f123c7598d4ed819215e9b4f79313d1ca mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON
-ab56632f3781bc2be1f6da85a469f9ddec26c55d hugetlbfs: seal SHM_HUGETLB files against growth
-444ec41bb1abbaed180602d14dcb2e9cc91fbeed hugetlbfs: zero all hugetlbfs-specific fields of new inodes
-60b2dd9a26a2dcfee437500d7f2aff80c1c86961 mm/rmap: don't fail unmapping hugetlb folios from private VMAs
-549f374829bbbf5d19b644400a04c1d559a6813c mm/hugetlb: only check PMD table sharing for PMD-sized folios
-fb90f8ee1f63209403242de49d2afbdd5f78484b mm/migrate: check hugetlb PMD sharing in move_pages()
-8b2243619e88ae69efb6e7d2fe3c566ab206dc63 mm/hugetlb: don't share page tables of a VMA during mprotect()
-c2ecbb94613f4dcdc79b1ead068103c13952b25e mm/hugetlb: don't unshare PMDs without PMD table sharing
-d3fddf7b79d494ffffc760deee9005e324b3a005 mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails
-dc85a6ad3b36c6af2e2f186f6fc552b3a1bf327c mm/hugetlb: count migration entries at fork and unmap
-cf0400a08bedc30e9d925d4db4a7d91246099c1b mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared
-1e987bea2fdbd50f9a4323397b4e04ee7b0280bb mm/hugetlb_cgroup: track in-use folios per cgroup
-3edec0cf33e762e0fef183f2cc2ebe873eab00c1 mm/hugetlb_cgroup: charge faults to mm->owner
-37ef76a69f0087d774d1febaa41304e3f790cf45 mm/hugetlb: resolve protnone faults without a uffd bit
-98c1bda68f1188b5f738e5aab8dc605d0b8d530b mm: memcg: always move nr_pages on reparenting for all zones
-a4d6a70af98aaca18f69a599a926eff060d9f2f9 mm/memcontrol: allow update of LRU statistic without holding LRU lock
-2a4c4f0bd04a69bdeef60b16d11c6a0b85addcd3 mm/memcontrol: avoid potential counter leak when reparenting local stats
-dc50db62c0e5648e8320438ac3397befb962ae4d mm/memcg: add folio-based lruvec live helper
-8853cfb7a8487afc1d6449e60868d0be991ba161 mm/mglru: rename the generation offset in lru_gen_folio_seq()
-e2cd3087bb530412ebb00c1e92741920970eeae9 mm/mglru: make generation page counters atomic
-05f9f6fd82325b4883813dd800df3f7f7454509c mm/mglru: skip the flags cmpxchg when nothing changes
-255ed68b3267368b44bd3bfdd7659d642f18e683 mm/mglru: frequency guided workingset promotion (MGLRU-FG)
-c934e80c8e54470a0680005e39ae2ff5b380a98e mm/mglru: make folio lru referenced times count a generic API
-cf9503f4b29795666c01008b03034733742c8163 mm/mglru: move add/del LRU size accounting out of lru_gen_update_size()
-8c9719a2c7b12de99ddc6634de1639a9850bb0ef mm/mglru, gup: mark folios referenced via a fast helper
-78d4f27e19872663f1d1d6b93fa27e780d1e7487 mm/mglru, smaps: convert to LRU refs based operations for MGLRU
-89f58a9886389f2395db910000094abaadb6dda0 mm/damon: convert to LRU refs based operations for MGLRU
-bc4ec4b33dd77392278193c322f8d8f0c9f0ebc8 mm/khugepaged: convert to LRU refs based operations for MGLRU
-2e95ada4b11c0d7d0563555ae91c555b30e47dd8 mm/madvise: adapt for LRU refs based operations for MGLRU
-9f09b2fedbf72f1f5f7939e50856cbd86a040bf6 mm: factor out folio_mark_accessed_vma()
-da6a2e234fed7236b846cfc0ddbe2b3b6efdf084 mm/huge_memory: mark folio as accessed more accurately on split
-99bab4c00a0df95f0293e77517d6f0cf7a16de9b mm/mglru: make PG_workingset helpers work based on folio LRU refs
-c30dfeb604fed34bc51f1e2f547945c2070acb08 mm/mglru: folio LRU refs based active/inactive number accounting
-78da1b40481b2ecd14acffb3e140c99c4c07ac30 mm/mglru: make folio_inc_lru_refs lruvec lockless
-52c7a1c6d8d123e9bca7f181ea4c6a95c35920f7 include/linux/rculist_nulls: add hlist_nulls_add_behind_last_rcu()
-e9bd7201f53edab667b0823e7a25c6deae31e7b0 mm/vmscan: move code to lru_gen_{add,del}_memcg()
-f7dcbc394a06da9fcf26da2359f35c584bb2ee2b mm/mglru: cache the last memcg node, make tail insertion constant time
-42bb7cacd6ca927ae0a3af19a8565316b8b36ebe mm/mglru: avoid redundant rotations of young memcgs
-345652d5ae88c8db7fa08e1890a9ab251bd77675 mm/mglru: reschedule between memcg reclaim attempts
-184c86de3195959ec076459551ca6246c52c2e40 mm/hugetlb: serialize subpool release with folio reserve restoration
-33197452073eab54563c44ab283c2f13485483e5 mm/mglru: fix the outdated can_swap field of the aging command
-f8f1e8321a5fc919922f22eed5ee574afb291975 fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch
-4af8c79c8cce18095ea5b97d6914792ea2f4d4d4 mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()
-08973f067ad9a060e882c4ad666d6820f190c492 mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure
-a352e2e9b149ae941e1eb39d4eb8e3f40115042e lib/test_vmalloc: check vrealloc page counts and data ranges
-7f98576935782f70bd4e8d25a6e84f521cbc9b76 mm/execmem: make sure freed memory is removed from busy_areas
-9a61d561d80eec95728169967f5f4531755f1e41 selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions
-a27a29f7cbf05abf195deeaa7583dba7bd452a96 mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap
-c5a59ec98de8c7bcbc95381d35f5176366978850 mm/hugetlb: use vma_test() for reservation flag checks
-b2874aeeca73759b8480b785e9f309c1e2cd1d6f mm/sparse-vmemmap: use page-table constructors for runtime tables
-db78b2a3aa9456f76e6a40897ace303e834eabfc mm/sparse-vmemmap: align page-table helpers with core MM
-48d86fe3e2cce07b6dffc28372b5804e2a2d9525 mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate
-d2205e140bb65257ac4330ec8e8cda078154186a mm/sparse-vmemmap: support PMD mappings spanning sections
-40f3234e28992076093d9191c6db53151b4bc905 powerpc/mm: remove radix-specific vmemmap PMD overrides
-c920caa470e0a705e5957bb433c93009d981202c powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix
-1e08e2fd923b266c122acf702e90887a85b6d818 powerpc/mm: fix uninitialized ZONE_DEVICE struct pages with PMDs
-6962380cb34d9dcaec5180be12516dfc24007989 powerpc/mm: reuse generic HVO vmemmap population
-bdfd830645466a1dce3e4e628132e6d3476bda08 percpu: skip sidelined slot in pcpu_balance_populated()
-88953aca5c3f5346bd97f3691b4ffd820689c89b mm/slab: do not check the cpuset if !allow_spin in get_from_any_partial()
-37db8cb4e1083473ca0a8d7c3f7987b65446e480 Merge branch 'slab/for-7.5/kmalloc_nolock' into slab/for-next
-f0e8b62eb4b7b75fc21dc51ab82fa6f44e31bef3 Merge branch 'slab/for-7.5/slab_tiny' into slab/for-next
-97afa07773be097f019aefe474d7a7f5ff58a3ea mm: shmem: exclude swapin-error markers from swap usage
-1a933536385c7ad4c18240a03385d8c0800b4fef mm: shmem: poison the full folio range on swapin error
-4f219eaecd02ec8c2f98d05be1a5587bc22b203b mm: shmem: retry swapin when the swap slot disappears
-affd6d6d03586e5185c54d5d2ce512492ef76cdf mm: shmem: avoid NULL pointer arithmetic for casefold flag
-d471daa94b59d6c855c1525a7d84b3e5c7182905 mm/mempolicy: use the untagged address for the home node VMA walk
-d9fdc612f85534213d7f8ff40eb33a0211e302d9 Merge branch 'for-next-fixes' into for-next
-8380d6da1ce3572d67c621403ea2f443c990ab89 Merge branch 'balloon-7.5.misc' into for-next
-85ec50a9089c40ad040fdc1059cec1aea8b0868c Merge branch 'core-7.5.access' into for-next
-1eb038cd54084cd595172944c446a80153f175cc Merge branch 'core-7.5.folded' into for-next
-46b88e4c39ce579ca06b5c69c8d6eeb89e9c6994 Merge branch 'core-7.5.misc' into for-next
-e59c30202a076ef163af7a1c5b647d52660956d7 Merge branch 'gup-7.5.misc' into for-next
-43219d8b94d82bf27e399edfdb4e96726173b530 Merge branch 'gup-7.5.ptebatch' into for-next
-2a45e865813522b7cdc48634ca71f5cfc268aca9 Merge branch 'ksm-7.5.misc' into for-next
-06a14972af8016c10e60505efce138fb48ad6438 Merge branch 'memhp-7.5.misc' into for-next
-9d8bc7f9362e5306d615591502013a5284257a05 Merge branch 'mempolicy-7.5.misc' into for-next
-074e1e0f8d454385b61c467ecde720b7118cf95e Merge branch 'mempolicy-7.5.shared_policy_limit' into for-next
-df3533a9790dbb8de271147ff43d61994fed5f98 Merge branch 'migrate-7.5.misc' into for-next
-4b1ef6f17f19116b933f3b2bfc6b1f8ef646418f Merge branch 'rmap-7.5.misc' into for-next
-a14977c5a8c15766887c08eb463686834d5475ac Merge branch 'shmem-7.5.misc' into for-next
-5c05274b2f45e48d714ffe012533f104d3d67d5f Merge branch 'thp-7.5.misc' into for-next
-91894f9870478b19e620ed1f47e98a5490bd6831 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next-fixes into for-next-fixes
-e95016ac7813e189c299b172281987089a3c8f74 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-f606fd0b2a67e15b83dad952b7d895d04ba1b5cb Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-3a96c87602e4523e2de3c6903a0f271fbc3886b5 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/page_alloc.git page_alloc/for-next into for-next
-e5440e899fbfd86213af27a1a3613988fa6a82cb Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/slab.git slab/for-next into for-next
-23cfb41799f7264bcda364e063084492e3216b8b Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memblock.git for-next into for-next
-31b60949ea71eecadbf8d8b4b85e788afe480be5 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
-319ce5f43123cf9c438efaa8a62b037dbdc7fac8 Fixups
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796907977 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/linux-stable-rc.git
+nonce 1796907977-83cbb880e77b920237a1ac2c9a2e6b1c2fbea3f0
 
---===============8739456389244532403==
+415cb8f872d03e9c69fbfce7ef6c42b06978a43d ceff6c9632aed28c9d4520ad65a6d927720a9cc0 refs/heads/linux-7.3.y
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsao8kbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+CfoP/j2CiuFwy4pniJtExBNe
+mekWy+6QLoFnMFdqVyBtpxeWW/Btmif+5bFDxpffnJQZjDq7rZDfXwjuhqnxmurS
+dk22ifMUxk+vgjkBsSng3d211YSMBY2Y+mn7sFV8vSskkyCy7Y91EQC0S1Mux9n/
+ldU/bwDXK6Ekx0z+2ne+jR9BOOpP8bMSNsjf8MG1nI3AVERdOiLtFk6md8vnKeQH
+awHavWpl3dpw4LWzm5kY6D0MQw6qBKq79cSU59VHSkPGMksEhRa0b9zHv/hwk4xj
+9OIpWMPtyuUsAJsf/FmOcsTJj080oTvTU5auyzIYqLb2uxKJNOmqWcAIJJrB0meV
+HTB/gq8B1UpHZ6VYkxxtcnqIjaJcYbwmFqLL0yBdxB68CNdoW1ArIOYCBBND+QzB
+X2MpF7dvF7hM1K09jrN0GjdAKVgTllkgwk7+0bAwX9H7nkdkYTNRkf+ecSwM/G1Q
+dFxzQIXM5R8A42WDgjPyGzcsWCkakygBUmwgkLljh5xVKjOGN9f6RBt4ofLoK0Gk
+O4jDoWLtVVGQIF4AjzsAbdnMInPX6Iy2iDFoDcVrwkHUQ8wo3qnD56N12WgqMN+6
+znXy/hI8c6h5jLUlVShX2ZT1dAOGdjEFPDiBpoBNTvY9FQ68F7McP89vR221IVJq
+V4PNmdtxxihLvKoFLP80dvJ+
+=5/5P
+-----END PGP SIGNATURE-----
+
+--===============8615911586874672682==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-88862bcfcf67-e95016ac7813.txt
+Content-Disposition: attachment; filename=revlist-415cb8f872d0-ceff6c9632ae.txt
 
-8c8dc4ec717f2ec7cb883b691f67c715e7d2b02a sched_ext: Don't enable or disable a task being forked on class changes
-c65f28c86c4b80643df67e5835c2f6fc3e9dbefa sched_ext: Don't enable a task twice when it migrates during fork
-32c7f8ae3bba90b86d2b93bc8bbcf97879be5bfb cgroup: don't lose a task in css_task_iter when a migration fails
-2d775f3bede520b963e0321c89f8d2a63465d42d nfsd: don't block on a file lease while holding the parent lock
-92006eac8202bad8a1df6f6c81a3fe504e069cc9 crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
-bfe0952fd05673193cf5fafab8c2e2c5899b9d69 lib/crypto: gf128hash: Link libgf128hash before libaes
-4e381a1ef59ed36fbfcbb2061bad057a3b496d92 cgroup/freezer: check own tasks and descendants for the frozen state
-1af3dc8e128d80d1c537ffebe31f8ad3051e61fe cgroup/freezer: test the freeze trap bit under siglock
-587aacc3f2b9c29cd9ded3f20b223f4357f50789 workqueue: Fix stall on pending pwq with no inactive work items
-d03e35d8317a1bf2d8c0878472c37fb0aa181307 xen/events: take xenbus device reference for events
-9a4a429a9682a019397fe138615ea4aa99c6203b xen/blkback: avoid freeing xenbus-device before end of use
-dfcc1c2997bae07570f819a21d1a6cf4c904e955 xen/pciback: fix config space access validation
-eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d xen-netback: serialise multicast filter list updates across queues
-d369d8cad458e6d1cc66b92a3f9e03c7286b7b45 xen-netback: reset the hash configuration when the control ring goes away
-a05103f5540130b1e8f2ebb8836b04c6f28cc504 Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip
-e844957d87c06463e4a63eae5a2544b9fec88b31 Merge tag 'nfsd-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
-6718b91131e0bfc85d0579a2857a9f3f8332cefb arm64: barrier: Hide the ternary nospec helpers from the compat vDSO
-c19bf10219fda08c9dcaa8aea6a9d324e2348789 Merge tag 'libcrypto-fixes-for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux
-1746acc780bfdb79d27e0dfbba66c6a737d89396 Merge tag 'sched_ext-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext
-469d8be630a2ade5da000b06bd1e12412400af36 Merge tag 'cgroup-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup
-07aa4b02beee4a457f4d96b3a26d1a51faa2538f Merge tag 'wq-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq
-91894f9870478b19e620ed1f47e98a5490bd6831 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next-fixes into for-next-fixes
-e95016ac7813e189c299b172281987089a3c8f74 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+f536ddcc89f1aa8d82fa005bf45ac18b15b24d23 drm/amdgpu: clear the entire mapping when partially unmapping
+5bc26b0cab3d1be055e954ab61f3c6686a84ec23 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
+bf0e04946c04a2dea1114ccdf19fad20291530bc drm/amd/display: Hold the VRR vblank reference only on active CRTCs
+0c14b73de604d206894fcd3e0b831a98bf152a84 nvmet: synchronize DH-CHAP secret removal
+9e3b9dca319f6caae7f66238ca1057902eab97a0 KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
+d641943e8b00b478d43b6eb92c4487a65876964a KVM: x86/mmu: Propagate the return from kvm_zap_all_rmap_sptes() out of __rmap_add()
+ae60684e48165c561485ab343ba8072c89d2d1c5 KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps
+eec8f89d1ed4957700c0d1438284ecd0ae17690c KVM: x86: Reset local APIC timer metadata on RESET, INIT, and KVM_SET_LAPIC
+f0f6bc4380193afca4426c8bd8f2ee5fa56d549a RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding
+fd93176e79f022839f8847fd02e5650d8de16242 LoongArch: KVM: Flush TLBs *before* dropping mmu_lock
+f84378fdfa39d9f8df9bc9d6b005eab22fe374e7 KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding
+70bd453d7f17aa8ddc8751ad4051cc7b66031e9a KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
+389e374e28ef760e14d8d2e226fb15626a9a7831 KVM: x86/xen: Pin kvm->mm prior to borrowing mm when setting event channel
+d996b93c9b9fceaf0fc3ec42cafe0cdac89ddb09 KVM: Fold kvm_flush_shadow_all() into kvm_mmu_notifier_release()
+b5a66440ba6f375d16ca91c3566a0c88a08df0e4 KVM: WARN if there are in-flight memslot updates when a VM's process exits
+f4b79ed86d1e0d7aa867c8be5a622dc5ffb8475e KVM: Set mn_active_invalidate_count when the VM's mm is released
+b913b95bc1164c3de6cfc625cc41e0f4ffa726b9 KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying
+d9cf3cd2f51df7474672378bbb8e3ebbe768c5e8 x86/fpu: Bail early from guest XFD update if XFD isn't supported
+361687ef1f3dbcc69054d862640442b5d02470f5 x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use
+8afb5bdb5543a12d07a3115bfea12b1c529db290 x86/fpu: Ensure guest FPU is resident in hardware when updating actual XFD MSR
+926ccc434a7bb743ca9f6e3ef65e5a33f94c51d3 KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ
+025a77953415cc9044873661c12bc335a114c2aa ata: libata-scsi: fix REQUESTED MAX LBA field for REMOVE ELEMENT AND TRUNCATE
+0e5934371dbae03ef2c1f14bfd0b21c46af40bbb selftests/bpf: Add compare_text_to_expected() helper
+5b0445d7dc14b330e41fe50c1acb4a225f549e9c io_uring/net: don't charge the folio offset to truesize for managed frags
+725117b4ebbe9d3c867042b84cedefbda62a349e io_uring/net: don't copy msg_name on a recvmsg retry
+6ea98bd0493228ccd25770bb557e1a47a495a192 io_uring/kbuf: clear REQ_F_BL_NO_RECYCLE on buffer put
+03efc42b8f6c5fbe8b114296fe0ae01125b811b5 io_uring: free the ring after a grace period
+beabe65c6b2ad1fd956e0ad87bd6ea0a58d1428b io_uring/filetable: don't install O_PATH files
+894a4f90a0fd004b66ea9f010f7ed431c5e02da4 io_uring/timeout: hold timeout_lock for the link splice
+c0627737c2b16bdc8be6e5483577e79bddad961a io_uring/cancel: always walk links under timeout_lock
+b2f878ceb8ca8616aeaf37ca59b77d844226198f io_uring/net: don't count the buffers of a send bundle
+f9c1032f455115d3f6737075c3ae06b727936d8f io_uring/net: restore the cmsg buffer on recvmsg retry
+f93fa24a395f508c99e6a3a2de9fd78e42014257 io_uring/openclose: allow an empty path with O_EMPTYPATH
+721c28d628e76c4cc0ff669e89053b5c4c2f8828 io_uring/bpf-ops: validate loop_step before registration
+52981be11cbe5e2868ae33ba3f08ad10d41e6275 io_uring: close poll activation race when enabling rings
+ea83deee9a6a2c4e19698060f297545c7883ea71 io_uring/cancel: arm local work wakeups only for submitter
+5d30bbb5dce15faae6b2bf97376288a0212c796f io_uring/zcrx: don't sync dma-bufs
+c2a76a37791832b30260ef61702e38871809ba44 io_uring: enforce task restrictions on blind MSG_RING
+f5f806ae98271f3f6cc18f3979a07faf5cced8de KVM: arm64: vgic-its: Stop the VM when handling MOVALL
+c0b6b6750318ac5f4b2a5c8d333d3a52b7e0daae KVM: arm64: vgic-its: Bound PINTID during ITE table restore
+5c82a166539c942245fbc763db225cc611577f4a irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
+0de24b615f0ddb3dae3d63a14712d3df74a7e463 KVM: arm64: vgic-its: Add signal checks in scan_its_table()
+e025c5747416b0103145a2313bad8794bf9dfed0 KVM: arm64: vgic: Linearise AP list pruning process
+bf2497d57b673551c2117eac1ab8d0ffbfd8d3d1 btrfs: fix barrier usage in btrfs_record_root_in_trans()
+fbb7a211bff60addf5b4a57e1bee667ddf6fa65f bootconfig: Avoid out-of-bounds pointer arithmetic in xbc_snprint_cmdline_filter()
+a8d59721e398992a30976f75ba30dc86a4266201 bootconfig: Fix xbc_node_compose_key_after() for value nodes
+5e7346e554358d49b09dda7cb0df6c0e0fe5e520 bootconfig: Fix xbc_verify_tree() to check subkeys of valued keys
+7748cbfe0303d2c928f5b99ecba6b10b7241a0c2 bootconfig: Free the initrd memory used by bootconfig
+0f4831d422f57626920f8e7ac7ff45564e23f425 tools/bootconfig: Reject short reads of configuration data
+a7dc6a1eb324a52dbd39af5e38f7c6523ed52f10 tools/bootconfig: Report initrd append failures
+d2ff8fac2ec42f4f006304bed64a7992b6aa96af tls: set the copy cursor before cloning plaintext
+2afee5dc2146900081ae248e81d470dcf2add058 tipc: restore write readiness when a socket's group goes away
+d582430521c5eb49c8d0257ea661f504fca97225 tcp: do not pass a BPF reqsk to an MPTCP listener
+5624c2066d3219898e7344a78ae096e0e42cb601 tcp: fix shift-out-of-bounds in inet_csk_rto_backoff()
+747a4f23df78b29a509e5078cdfce5aa46f77804 tcp: fix shift-out-of-bounds in SYN-ACK retransmit timers
+739d6657722de2df7ed3fbe9b9a36f586e6064b1 r8169: clear RxOverflow before unmasking interrupts
+7a936e4c24efebb782f8bc234bdc7baa216717d4 rxrpc: Fix kvec overflow when padding a path-MTU probe ACK
+01fe3a3f90e5d09cc9dd6558f0b1ffd7e991cabf phonet: fix use-after-free in can_respond()
+9df2e2f0f573e93d6550e434152c891ecc74c42b PCI: Cache bridge firmware secondary bus number
+883420bef5225244aeb59fce38470087fd9f35c1 ocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()
+15baa90f7188130202eb4389c0e873dc632e70e0 ocfs2: unregister the JBD2 shrinker before journal shutdown
+c532de46089165b0a44f8a6263aaa7ad2b64cd1d nvmet-fc: clear the DMA address of the fod that failed mapping
+5e8c9b22d2e012db86acda7e8371016a13934c5f nvmet-fc: skip hostport handling when the LLDD provides no hosthandle
+2ed51a045da165497285b38f744a3241762a1fd1 nvmet-tcp: reserve connect header digest and align PDUs
+63534b2a47fa174c736cde0d8184d20b2c1a8c21 nvmet: bound zone append to BIO_MAX_VECS segments
+c7ad59970b4e595160b2a38fe722fb8b90fd6431 nvmet: fix the CSTS state iteration in debugfs
+7c3b051c884e56555dd16c5805160852f7892500 nvmet: read CRTO from the capability register
+b7998853c7c41a905b22938fe80eedfdca8d09b7 nvmet: validate the LBA format count of a passthrough namespace
+e54485f37d340cca105acf243bf5399296182d73 nvmet: zero the reservation report tail beyond NUMD
+7bf9b86b4994df3fecc867827118c2e2f12892ed net/tcp-ao: fix reset key lookup for IPv4 segments on IPv6 listeners
+f9da3d2b558a91a647e2afa9da5f7d67d6ef5724 net/x25: inherit the listening socket's security label on accept
+ac095f59cbaf14be418ee4656e5d4098d3af3252 net: add __sk_net_refcnt_upgrade() with a GFP mask
+81e898e2081845c3b2778f256620ff4b870a09e5 net: af_key: fix use-after-free in dump_sp() on policy migrate
+9cc504848fa98102f716fb9525afd209ed7a03d4 net: dsa: mv88e6xxx: do not override PHYIDs on external MDIO
+bb81c128f203956a7f287101b31d645ed552464d net: gso: cow head on tcp fraglist fallback to skb_segment
+c19ef483750c4dfcda89e5e5df94dff46d829c98 net: gso: fall back to skb_segment when fraglist cannot satisfy checksum
+8f34d7c7afac764de50b6de65eb9406ee1e3bf0a net: hinic: Don't fail probe when firmware lacks rx-vlan-filter
+7141e2c98165da85f80fad362f594dcded05459c net: initialize sk_peer_lock in cloned sockets
+1a765966fa224a778b8f23db99b6b1c0bd2b576c net: mana: Set 1 usec / 1 comp as default and minimum interrupt moderation
+a47d10ff5571f67dee50cc3c1600b02b4f5a37aa net: openvswitch: make transport checksums writable
+504e03d0b0ed82c732f99b099bdba696d743b081 net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
+9797379a47f7501e2452e448892e1ee1cdf622cc net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
+a7ebe65005f0927ba96ced0fb39a967375d0ce39 net: stmmac: dwmac-socfpga: disable split header on Agilex 5
+25f1d65157f85a4bdc15f417b06145092155c0b3 net: xfrm: interface: restore dst_orig on every xfrm interface
+717d07a25f585be79388b28796d1cff125455baf net: zero the tail of ha->addr when allocating address list entries
+6dcb1743c9be3dd13be3c4cd831a3bde9cc9396d net/sched: sch_teql: unshare the header before writing and fix retry strip
+09c54386f393739c3f594b0c217977073e3bba1c net/sched: dualpi2: refresh head timestamps after trimming
+7403568b448978b5ab198783e6fc01239818e2f3 net/sched: act_csum: reject over-long packets before adding the offset
+91e69ec5a30d6067e4cda1151a5465a7b210c290 namespace: allow bind mounts of ephemeral procfs files again
+c70a2a5ececd5acd4f6cf5d5bc26638d62028176 fork: clear p->mm when copy_process() fails
+8aa32de394de07a271ddb90176726a66af1e98bf hugetlbfs: fix integer overflow in fallocate()
+adb56944fad0168438f2e3df30bd168841a9fe01 hugetlbfs: fix unmapping folios from private VMAs
+9f54f8f6c7942e748defeeb8234b9d986367ac7f memcg: flush nr_charged_bytes when the obj stock trylock fails
+1fa2f2086c1e0470ad89ba6f404daa853f0be2f0 mm/hugetlb: fix mremap() racing with page migration
+cb76ecdb14cf5020a68ca0435f2e44b3224a7d9f mm/khugepaged: mark ptes dirty and soft-dirty on mTHP collapse
+323ce3574bc9cdf7313673f972f49ead08430b6c mm/madvise: fix MADV_FREE handling for PMD-mapped THPs
+ebcadc95b3718f3ffe2f7caaae30a5cfe067011b mm/memory: mark unshare copies dirty to fix MADV_FREE data loss
+ca442f408ba67243bb57e35e5dd3a521a8999bfe mm/mglru: fix a no-op lru_gen_clear_refs() call in lru_lazyfree()
+3fce755e4894d8a664eb5241d906fd959a0c6bbe mm/migrate: allocate destination folios before locking a batch
+867f2fb2a9fae2fe92dd7399d2ac15e6d2e9b72b mm/mmu_gather: delay rmap removal on UP as well
+a005948d48b3111df4be4330095ac63c95fea973 mm/swap: skip relocation of tableless clusters
+c07a358e322a905a29a233ccb761f31f85f765f2 mm/vma: drop mm asynchronously in vma_start_read()
+5618a77e0b4540bbc41fe5b8787e3facc28e9225 mm/vmscan: flush deferred writable TLB entries before unlocking the folio
+1c048f263af952527bd7af1c935e9a63f983ca70 mm: flush stale TLB entries before installing a CoW'ed folio
+efd4e0830f91579d0778cf97599b07bc242c1ca5 mm: list_lru: fix NULL deref when a folio moves to the root memcg
+9a669cb6638708462b6cf67d82920a7fc8fedd5c mm: mglru: splice all generations when reparenting a memcg
+00cad13664d4f0968bcfbeaf6fa4605b5ddcef82 mm: vmscan: allow writeout of swapcache folios without anon mappings
+e7688ce3587123ae6464fc6e150723003c438ad6 mm/huge_memory: flush dirty file PMDs before removing rmap
+e39e0838703d1a90306ac149259f3ebf1b31939c mm/migrate_device: allocate THP deferred split heads
+2dd92f7cfc55d7121129536a2bacc4d1435e4cd1 mm/migrate_device: don't collect a range twice
+f8e7d3dc5496160af85f602a26cdf09dff56397e mm/migrate_device: don't let go of the fault page
+c27af41f7d9eb6cec137332e03e9ccfa90a0f2b6 mm/migrate_device: fix ksmd oops on a migrated KSM page
+181fde9d0b5db78c59c77418a1a3a4fe3336ab04 mm/migrate_device: fix use-after-free of the anon rmap
+30298726f06b3df33cddb86ca94e0aa415fe05f1 mm/migrate_device: look up fault folio after a split
+6edb989499f29ab9ee6883a225d91b17dd319889 net: skbuff: limit folio refcount when splicing from sockets
+f407f281517baf9ed13f69b6ec3c6c04185a2f2f net: skbuff: limit folio refcount when splicing pages into skbs
+c9148f61eeba7133adb343be94f4091de4733485 USB: cdc-acm: add control line state quirk for Telit QCX216 modems
+bf94f91489551f52848abd5172adaf35c155c0e3 USB: cdc-acm: refuse writes after disconnect
+7396b4ec9f6a9776610a47de6682a4e0d9d16a63 usbip: vudc: free the unlink item if the send fails
+085b2d8f7b962d1771c46fe3cedde7f080ba81ce usbip: clear actual_length after a failed receive
+07cde4e0a5b6a427b8072703c7f60a29f6b4e818 ACPI: utils: Ignore leading root scope prefix in string _UID match
+3fdc796054405839d1722d410d861e92ac270956 fhandle: only warn about disconnected directories
+812466826d3c65127591b2cba96c91f763aea42a iomap: fix offset truncation in iomap_fill_dirty_folios() on 32-bit
+0bd185efd27fedfdf0896bfc565d14ce41f11e4f kernfs: recheck of->released after acquiring the active reference
+3965a39313b060d0505d9a4a3b93b1795cb86f13 mount: don't let an empty mount namespace undo a chroot
+76b5f8b329eda02dad80384da9b4b89bc1a0d27d user: don't let a chrooted task join a user namespace
+81ebf75a3abb2909822e4aaa4e732dc18cd1ac98 xattr: require inode owner or CAP_FOWNER to write user.* xattrs on sockets
+9e3633051f1431d9bb48d65ae93879b1fa46e008 fs: reintroduce SB_I_MULTIROOT
+9c63c9c29de8b27fddb2584247494778d49ee1a2 fs: let pivot_root() move userspace_init_fs when nobody shares it
+2b7c557c2915784bf467dccc0383339f4a4f4e7c fs: don't reset userspace_init_fs when PID 1 stops sharing it
+9133bc2be3c914dcf3865eb920bccafc5e176c8c inet: reject unhashed sockets during timewait purge
+4c42ef75bb55f3b57b328ea79f315aa3ce086fcf inet: release newly acquired port on inet_csk_listen_start() hash error
+ab014a501b22329e5e116baa9914ca0996c358c5 kcm: reject TLS on attached TCP sockets
+71964a7ae0c0fe70d94afe784a1c57180a9ea337 l2tp: reject short IPv6 address attributes
+a292f293e4b3cdaaf8aa613259c58e35229b51f2 mptcp: fix use-after-free of the subflow context on the delegated list
+a187cb659d5e48b1e3a40aab927fb8265c07e944 mptcp: pm: don't let listeners pin their netns
+d5f56a48365a3cf24d9810cb861a96f5ad1ff262 selinux: initialize sport/dport in __ad_net_init()
+1308a2d9aedfb04b788fba349c018a7d6a1bba33 vsock/vmci: reject datagram binds in local network namespaces
+8ea2b7ce33c75c2f1c2a91547f4fab6177c486ac Bluetooth: RFCOMM: serialize RFCOMM_CONNINFO dlc->session dereference
+dce8578068cf2767206a9db20d466d400066f02c ata: libata-core: Disable LPM on ADATA SU650 with firmware XD0R3C0F
+7aebb2c6c8d201af16fc1b086d8ef309c7e991fa block: fix discard alignment for non-power-of-two granularities
+3dce8be32e5ab352b991cee19533030ae4f2d29c block: bounce user PI when writes may remap reference tags
+83820aee4da46dfb758a2928fcb7b563f3173aa9 ASoC: amd: yc: Add DMI quirk for MSI Crosshair A16 HX D8WGKG
+09b7d5fafacc83b69a389eb3a32818b23084c964 ASoC: nau8822: reprogram PLL after it has been disabled
+ce8015dcd5ab240c90584851d14d1263f87250f4 futex: Don't check lock_ptr of an unqueued requeue-PI waiter
+19215c2b3ad185d4d1e94fef93fc4d0783570c2a filemap: prefault writes starting beyond EOF
+7bee20df702b3d7dc1903faaa1d8d913d894f85a lsm: put the copy up creds when an LSM hook fails
+fddfa1aba0c5a46f9079466e9c3fc2211e293810 ntfs: convert a named $DATA stream safely when making room in a record
+eafe171410aec622c689f0579b30e3f96dc5ff49 ntfs: limit MFT mirror comparisons to system records
+c312d271778e99c99f7cd7b9368303dc50dc5b56 ntfs: validate and reserve bad clusters at mount
+e3ea8028c5e26ba9824796be2780e26cbeac0209 xfrm: keep the mode module pinned until destroy_state returns
+63c49f8b338c9a2a4107502f785b79d9184f2a56 xfrm: serialize SA activation with state deletion
+39ec98200ae60e4919c5b88e5827c1d439fb7857 clk: qcom: gcc-glymur: use collapse-voting for PCIe GDSCs
+1a85312af62a8660b27f36515609645992607913 xfrm: keep old state references until migration deletion completes
+05c4c22b51174238aefd8bc8fd7b5611edd91734 xfrm: hold migrated states through rollback
+a0f5a86936593158df8c0f4914ceb97675d9dd23 media: videobuf2: finish prepared buffers in VIDIOC_REMOVE_BUFS
+495000e4321e30c7b6f5907a05a6eefc10a85241 platform/wmi: Allow wmi module to load when acpi_disabled is set
+7e63fc8ff75059e0d8662de863b105bc160612db xfrm: account XFRMA_MARK in xfrm_sa_len()
+c446299cd948006475dc4506f3fb1b50c77724bc xfrm: replay: Fix late packet handling with ESN crypto offload
+a2aa7d771a1dcb0412e06c946f84c0f84d9f6eb1 virtio-mem: only mark the device ready in kdump mode with vmcore support
+9065f54eecf80fdc80ad17c488c7bf8215c6fd68 tools/virtio/virtio-trace: fix swapped read/write label in path error
+e6a9a452230be99c0c58fcd89ea56835a88be7ca tools/virtio/virtio_test: advance next_reset by reset_n, not completed
+c18e0329534cd1181ea6ec50dd497d9da96d1b7f virtio_console: defer HVC polling out of the virtqueue callback
+a87fec566386d44b55e051daf42104dff5838dec virtio_balloon: drain update works on probe error paths
+977ff62320e1895bcbc6ea9d1e718c26c607d4bf xfrm: espintcp: read the socket error queue for MSG_ERRQUEUE
+800db064ff5096cbd25fe4f9c51361980d699c1d xfrm: iptfs: force a dst reference before queueing an skb
+6f24ebf0d6f6a8b35d7fd4087a659f8830140298 mtd: spinand: Do not re-enable continuous reads vetoed during variant selection
+4e48467ee6665a214fcc0814dccb4a9473d31aad mtd: rawnand: samsung: fix pages_per_eraseblock calculation
+59b63ffa1ad98f98fcc0518649003f2c41dd7d44 nvme-pci: handle the missed doorbell write due to passthrough req
+722c99a2fe0e430d9e5017bdbd8978a2f3f36959 drm/mediatek: mtk_hdmi: Set tz_disabled for mt8167
+58340fa716ccdb33de4761da3ec5c7a98d932457 drm/mediatek: mtk_hdmi: Improve the secure output bit toggle
+3ba9657f6f25f667929252f362585cf40d4d9d2e drm/mediatek: mtk_crtc: Look up connector routes in the CRTC's own mmsys
+0fd213fa4220813b35ef607ac798b7dbaa849213 drm/mediatek: mtk_crtc: Skip the empty connector route slot in destroy
+304193149572fa1a72bdf9e60eb235736d14844b drm/mediatek: mtk_crtc: Pick the connector route on every CRTC enable
+ed3c7e0ff55e920ee337e55bcad83b203d7a804d drm/mediatek: Validate gamma_lut size
+c20ff22c73293314d5ea856885a140ab580a42a4 nvme-multipath: keep a large delayed_removal_secs from wrapping around
+110611cfb276c4b374b92c7df67d3db5764fde24 nvme: use assign_bit() where applicable
+92c0635487257d493434ab6a90aa94cf0b970889 nvme-multipath: apply delayed_removal_secs changes to a pending removal
+a99fbd56d446b224891da3c906a94dcf192b04ce Bluetooth: hci_conn: Terminate a PA sync while other PA syncs are open
+fb62df7dfab72502882652d8dd264799fa8ed537 Bluetooth: hci_event: Don't report a cancelled PA sync as failed
+e902a6200c16534f5e6f8b49c000a5298c54ee4b Bluetooth: hci_event: Terminate PA sync transferred while not pending
+7e263a9feb46044970bb3c60f3a46899403bc186 Bluetooth: hci_h4: Ignore the RFU bits of the ISO data load length
+1214ee36f864c82fe97020d685b1749164539494 Bluetooth: hci_sync: Don't make a periodic advertising set connectable
+24946f8b627d8713c1e47932e38e2b21f06ed95c Bluetooth: hci_sync: invoke destroy callbacks outside lock
+ccc1342da7738dcad8ac9a79fd55666acc638996 Bluetooth: hci_sync: Sync to an RPA broadcaster without its IRK
+5df8a1c2b926129ca8f1fb2de8ddd3a98eb86a8d Bluetooth: hci_sync: Write the default page timeout to the controller
+22e1757e5e03bcd4d677092eca4336368f6170b1 Bluetooth: RFCOMM: Fix slab-use-after-free in rfcomm_dev_add()
+a472ea445e54006dd4b71ecc7c006cceebdb9982 Bluetooth: RFCOMM: hold port reference during TTY registration
+99aaba84e34b6a31215c7bfb6362fec8fc966fa5 Bluetooth: RFCOMM: Hold the listener across child unlink
+88a9ba2d3303207bbded6262139bf5c9997da2cf Bluetooth: RFCOMM: Close the socket before transferring its DLC
+d079df316d41e5c4c32a8ca7fbbd72ece8d4ed7a Bluetooth: SMP: Check the key size against le_min_key_size
+3939ebb40f22966449a3467ff1f22910ddc00a03 xfs: initialize error in xfs_getfsmap_rtdev_rtbitmap()
+81d9d08efe0cc484421c8f8b3de5385f462c9d08 Bluetooth: hci_event: Don't keep the handle of a failed PA sync
+7ad6f575f6f6280880940c1d355546ba1ea89933 Bluetooth: hci_event: Terminate a PA sync nobody accepts
+1b2aebd686c485032419a1c67ea00eda48ca76e1 Bluetooth: hci_conn: Fix BIG cleanup while BISes are still bound
+c5cbc4d074c95740366aa13cda6af2462bc6df3a Bluetooth: hci_conn: Terminate a BIG before its periodic advertising
+f09eb32ea3d2ee2931f864ce78ef604186e1bcfa xfs: pass proper leaf argument from xfs_rtrefcountbt_broot_realloc()
+a1c1a9dfb6005cd0119e5792b20f56b489a5775e fs: validate atomic writes after O_APPEND and limits
+5f4650370c98bd5f0d2172673bea91f8e7b24d10 pinctrl: scmi: send the drive strength in microamperes
+c2808657386b49fa83b66d2887f2fe260d6eeb7b pinctrl: scmi: report an off setting as not set
+86d7674903b1977b9254f5b0def88f41d23fba2d pinctrl: scmi: send the settings without argument as enabled
+6983af01b76f97039b070a2aa745104e495e8b71 pinctrl: scmi: refuse an inexact drive strength in milliamperes
+832af86545e3b66988f304ba92788b07c04307c3 mac802154: Cancel scan work synchronously during hardware teardown
+bdf22913e75aa25317fe0e08acb346a853ac26b6 ieee802154: keep the original error after a netns rollback
+8262572c8900bde61058f6d8453d26541d9b9b80 mac802154: free a replaced child
+6fa0a79ad2896f134f8d8168a3cf5aadf6d2c71c mac802154: look up children by extended address
+722ebb058a18d7fbcdb16c13213b088d71180f79 pinctrl: meson: meson8: fix I2S pin group names
+992f920722e19408d5ebfefd029736d1ea9f10fc btrfs: fix anon_dev leak when snapshot creation races with a root read
+b2c804ac82c130772e9720ee009b6f967669a9e3 btrfs: fix double free of anon_dev in btrfs_get_root_ref() on -EEXIST
+a1ba430909b1b18e725f170df30ac388499920a5 btrfs: zoned: finish the zones of a relocated block group
+dea215913d271ca141326c1503977d0db1c66373 btrfs: zoned: don't treat a negative zone reservation as free zones
+58a04768811934e0e5964822d1027a3d0393977b btrfs: tracepoints: fix wrong order when printing extent map type
+154a385e254a583f952bd06cfbd5208ad6aa5bf2 btrfs: tests: zoned: fix NULL check of the active bitmap
+17ee42800dc3f7df9279ecfeb82dabd98205fd2e btrfs: zoned: don't release active zone reservations for conventional zones
+2ceb580592ea75d182dd8b8722de81ee2e8db797 btrfs: zoned: don't fail start_transaction() after a forced commit
+e17c2930517687da18726f32e5ab582936e55c5a btrfs: fix return value to report partial success for direct IO writes
+11735e43a4b744e25a76fd284ab9a8a0142b2f27 btrfs: fix missing device freeze allow on btrfs_rm_device() failure
+e502ec73253ce5efbceafb24900a6273b78836b5 signal: fix lockup in complete_signal() racing with mt exec
+f9c1f0d45e08a885216c087ec4a91eb5a85acef9 fork: Don't let copy_exec_state() fail before rt_mutex_init_task()
+f8b3fa61595019904d22358b855ab2242340d22a fs/stat: reject invalid flags for empty paths
+600f500efc084c0642c51ffa28417149f46525b3 bdev: do not report a statx block size below the block size
+311d45a2485c124f77ac56ea5a328dd2141484f7 ext4: don't use the kiocb after a direct read was queued
+4c4e8e9e8a63c781a891b73a9b7b5b18b15f98e5 pinctrl: qcom: sm8250: mark egpio as a GPIO pin function
+791a4eb0ae3d5e43d4dd3725b9614dd81fa61000 pinctrl: qcom: sm6115: mark egpio as a GPIO pin function
+641628e3d9329a8e4eaf47169ece5ff677fcb253 pinctrl: qcom: milos: mark egpio as a GPIO pin function
+91038824b5563d37351c7399829e3bd645e3c723 pinctrl: qcom: eliza: mark egpio as a GPIO pin function
+f7d4b7aa02d1da89f9c29a96730c40ca38bfa1ac pinctrl: qcom: hawi: mark egpio as a GPIO pin function
+3124d1b99994a54ac536423d75ff211b33bca8ba pinctrl: qcom: kaanapali: mark egpio as a GPIO pin function
+5b4ce02f108ab6367f87eb0b1f71c0e29fb8ce82 pinctrl: qcom: maili: mark egpio as a GPIO pin function
+ee901786f301a48ebf7f9c1718ff0a79f9d437b5 net: lan966x: use a dedicated device for DMA operations
+81d29059a9e0622f0b4d5550955dd861979148af net: lan966x: return an error for XDP frames that are not queued
+2bdf924246dd48a5c52e209e99eb8c5daec9c659 net: sparx5/lan969x: only check the DSM calendar on sparx5
+3ada46eec9ef3d224901411efecd5d83516de374 netfilter: synproxy: prevent unbounded recursion in transmit path
+e5b9b09268157179861fb8592305d3af65324127 ipv6: fix ioam6_id_wide sysctl on 32-bit architectures
+e2c532de662c826bc8fda7b7bfe14817d8871f68 ipvlan: update port flags only after ipvlan_set_port_mode() succeeds
+0a956abd285ac52b6ceb05a3339ba9feee33e65d net: marvell: prestera: Fix skb leak on error in prestera_rxtx_xmit()
+849e8c4e8fa47ef65fa18c974be56dcf6a4ce9c8 sctp: pick the AUTH key by the data chunk type that is sent
+ba0436d101ba0bd9d97822b4be0391e771956186 ipv6: fix MSG_SPLICE_PAGES with a dst trailer in __ip6_append_data()
+c6176301d9547628bc039f1155bad8061e110630 kho: don't fail kho_init() when debugfs is disabled
+57f424c10bd0a90e2934948867328a0a973d0d9a ice: don't unintentionally switch to symmetric RSS hash
+8125cd1e033975290110544051bf00ccd29f92ee iavf: don't unintentionally switch to symmetric RSS hash
+4bae3e46eb593065b10b64e53d75233acd182be7 net: stmmac: fix uninitialized axi_blen array
+69e363d25ee546e96c2535316a8bff911eca0610 net: pse-pd: tps23881: Fix reported power class
+f296aed70c296831efbb040a3b51e5dd3123b093 net/sched: sch_cake: use rcu_dereference_bh() in the cake_mq sync loop
+c51172604eddb9e6e40b8a3a1544d66aa9a32ee9 net/mlx5: E-Switch, Fix offloaded nf flowtable rules never being hit
+94d54b54bee589e41bab66c159de66b1f045da36 net: tn40xx: terminate the PHY software node property array
+e3e7c157436577ac804a893cf45d15bf89e57009 ipv6: anycast: delete the anycast route under idev->lock
+aecedc8cb19076a51f7ead18eed9a05c5d7ade05 ieee802154: 6lowpan: validate fragment offset against datagram size
+af272d83c0f998e273e7ecf8aa92a0b901367f4e tipc: compute the rekeying delay without wrapping
+c5dd680339f00603ed0b427c7c9e33782d0f74c6 gpio: mxc: Register syscore callbacks after the platform driver
+43c851ecb919b74f94679ec5fbd909e60693d290 xfrm: Give GC list nodes their own storage
+b2156817a985820e64d7c76532bd0c0e55622b8a xfrm: Serialize device state teardown
+bc3ce004d4575524f83d8b90222229299c92f6e2 xfrm: Wait for an RCU grace period before freeing device state
+5b01484cd870290929a3a464ce32d19f54f56ad3 xfrm: Serialize offload stats updates with x->lock
+b1dc27bb579fa22e460c5e0e6b514baa0c4c9c4e ipv6: reject released nexthop object routes in ip6_dst_check()
+d906b6d65079c2b21cd56a3ce6a727fbeaa31f86 net/mlx5: fix a stack over-read in the QP debugfs
+f7049587a0255a415135b2a5940bb0d71560b3e8 tcp: fix CA module refcount underflow in tcp_v4_syn_recv_sock()
+cbd6f793cb2f36cacf5f21166d17aae9b8ad4ea2 net/sched: fq_pie: clear memory_usage and flow backlog in fq_pie_reset()
+1c0940e31af2ac6035bea0140b7c8e83ba2f0751 gpio: loongson: Fix potential use-after-free on unbind
+609b7b1a7e13619a95940936ad0acc0ba72c283f gpio: sifive: Unregister the GPIO chip on unbind
+5d9d32b9b9bb50da96ad77440f7c292a4a1836f8 gpio: xlp: Unregister the GPIO chip on unbind
+ccb450905a84bce19ca90f7a8fbd7d66626607d9 watchdog: atcwdt200: select REGMAP_MMIO
+26f1d370a874013dfe910806304800562446f6ef net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
+1e3ce5cdbf58f9a58b8dc2a89c53919a332c0a40 net/ncsi: bound channel walks by a valid Channel Count
+9363d00b6b29d5df21e461cc7c31cc980fd8ac48 virtio_ring: reject a split ring size that is not a power of two again
+7b07e123dd6f91fe22c98e7cb51f189404b37429 nvmet-fc: put queue ref after FCP IOD cleanup
+fe78947da008bd587088bd88b9edc7f6ffce177d nvme-tcp: fix use of a released socket in nvme_tcp_poll()
+74cdf770480935b33462cf432e2ae1ca18cdea15 nvme-auth: validate DH value length when reusing a group
+3c3cbbdca655cc2bf9d0b91bd2fa546404b211f1 drm/panthor: Fix NULL pointer dereference in sync signal cleanup
+bc9ad97a5356aa0daa996800f816b4a3a808c36d nvme-fc: initialize result on transport failure
+9a0e5aa6e94cb77dd464b7eef5963691fd178680 ASoC: dt-bindings: qcom,sm8250: add arduino,monza-sndcard compatible
+41fc1430df861366ecce7d802de07b198a641b08 netfilter: nft_synproxy: only handle pure SYN and ACK packets
+5d3816c84d70e6bd77f6e322bf81ae445ad09ed3 netfilter: conntrack: limit master chain depth
+67de58b9885325058cd8b0684db50c560a43ece2 netfilter: synproxy: fix double tsoff application in server ACK TSecr
+73024185436c534d747c1f7b4feade7418998c35 netfilter: nf_tables: only disable tables on a dormant transition
+d338b883be59949645d18717e9b3c125156ef70f watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops
+9c4b1633586f1291d96a0b6f6448e43ee2525489 net: mlx4_en: report the actual RX classification rule count
+5453e61667397d558306bc7fb71227336de1d810 bpf: Prevent reopening BPF token inodes
+00ec9d6e11bc2b74e6dbbbbd0a451bd63163c084 bpf: Clear invalid tail bits when populating a cpumask
+cbe79d2a0176b59f4371ea44a5209ee49f64b807 ALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()
+9e8a6ca2d058dc0bfac36f8433dbae083e004958 ALSA: hda/realtek: Add quirk for Acer Predator PHN16-71
+8b398b05493125ee56fa7d7e18feb197263730f1 ALSA: hda/realtek: Fix mic mute LED on Acer Predator PHN16-71
+373331ed83666257aebe1431c51a4141898846c0 ALSA: hda/realtek: Restore headset mic COEF and restart HP JD on init
+329591df473643ce2a5e44ff1f42f38f89e99305 can: j1939: return 0 instead of user value in j1939_sk_setsockopt_flag()
+37167e318d99901ed97d4e676ed72e2d6868919c net/mlx5: HWS, fix action STE double free on rule update
+a190c69361debd442ee80024bb49c8700f317c18 drm/i915/cdclk: Fix 2 PPC hscale adjustment for min CDCLK
+738f668ed4447a2840fabeb91181639e0e1a8aeb iomap: don't update i_size of block devices on buffered write
+4544057dd6de5cf927bad1ae263c424564c4a38b vfs: fix file_getattr hint to request xflags
+304f187df88ce66746359e8cdff36340a13052c3 statmount: retry an overflowed seq buffer before any other check
+453a2fcb0d4296d4b4d9b06d6dd51be33d1347ef iomap: disable I/O polling when direct I/O must wait
+9512dd37f1603a128a65a1daf10f372769d42341 watchdog: bd96801_wdt: Set .owner = THIS_MODULE in watchdog_ops
+506ebde37562186ba0c8b907de6f077b1064c48e watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
+6d5f8ef9082d49ed165e8941a2cfd80b926c777a watchdog: max77620: Set .owner = THIS_MODULE in watchdog_ops
+02cd2ff6734823f9421fef6f74598320187a5e7a watchdog: meson_gxbb_wdt: Set .owner = THIS_MODULE in watchdog_ops
+a18e9212050b5c84c6b01d247fef991a4d6c1582 mm: kvmalloc: Bail if called with soft or hard IRQs disabled
+1ff1fed70e331430c4fe4b7dd7418694044f2513 pinctrl: rockchip: Fix RK3506 pinctrl support
+25c8ca1652430d602f5e69ed5ac2c526a136869b pinctrl: rockchip: Fix pull configuration readback on RK3506
+cf6b1bcc3d51394ea288a0894a9b85472b9a6a02 ice: do not report CHECKSUM_COMPLETE when an XDP program is attached
+b60922a27183d0f09656adb14de24fc4e165f724 tipc: require a NUL-terminated media name
+fed81d33b496bd0cd770124f22568653d6d798e7 net/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure
+6e32decd1db0019848539de00b4549beada817bc sctp: keep the port of a bound socket when adding an address fails
+2c25e1cdd3a6c0e6e4a5747f8bef6b71073bebeb tipc: initialize the whole connect retry delay
+bd2bf4f1beb361f8c690ad37e13d7fcb6392ced4 xsk: keep the charged page count when pinning a umem fails
+cdc2a5a78369a6d82146227c74e76c8edffae599 dpll: send the device delete notification on the last unregistration
+f9534951d7f826af56588310b148045933a01e9f dpll: zl3073x: do not block DPLL callbacks while PTP ops wait
+f4e88a76cccff0550045caa9f733905452cb5d61 ipv6: skip walkers of other tables when a route leaves the tree
+cc2effc83ab378a184e967b21a4ca0a3ec42c5f6 vlan: drop the promisc/allmulti references on the real device on delete
+424f9d6f0e67dce20eed1f3d87cc69bb4596da8e tipc: free the tunnel packets when failover tunnelling stops early
+ad71084596342f5bc91cb52d08fa17b0bb316321 tap: do not take consumer_lock in tap_sock_destruct()
+8c075475949178f33b40a5d98320bda167f0dbc5 net/mlx5: Fix left shift overflow calculating sf_bar_length
+2b6e654dd7d9ed9987ed33758f44394f2bea0c22 genetlink: Reject joining multicast groups no family owns
+2be83d42a773a8929306d1a7be2c01ce96db71ce xsk: parse Tx batches in packet units for all shared-UMEM pools
+4f5f8d6f52b54f0ae30c8736bc9fe398afb852f5 net/mlx5e: TC, use the owner eswitch for encap neigh updates
+dcc8799afb8ddcb7ed662a13403e157be5fe28d6 net: keep skbs that carry a socket out of gro_cells gro
+a4e684d5319d43688c80b3fa4b315cd38113d19b mm/hugetlb: charge the copy made at fork to the parent
+a003b4f20a8f37652dcc88a6acd3121fe4dee5ed eth: bnxt: fix the agg page pool recycle ring size
+d7f3f24b354281f16a1e3aa31dc46477d83b6d3d drm/bridge: nwl-dsi: Move DSI host disablement to ->atomic_post_disable()
+d3062cfd6e9f84fce05f5ff730130f3b28d52464 drm/bridge: lt9611uxc: read the flash back in read mode
+2e42b9d4a66cfa87e7d82f313f79de0b115335bc drm/bridge: lt9611uxc: report a failed firmware update as a failure
+8e8a8414598cc2001b2e68dfd00b09b0d85b9848 pfcp: drop packets until the device is initialised
+b04389be5cfcae7d9f7d1a40e35bb8ab505de2ba gpio: tc358762: fix reset gpio handling
+97e52440a36e3278995dc3d0feb27bf3e19b1ac0 nvmet: introduce struct nvmet_passthru
+fc978f6289e32322405159c6432f6ae88f017867 nvmet: use scnprintf() in the passthru device_path show
+b8407ed62b01d57c99f5989e228f1b94ea637a6b net: don't leave napi->timer queued when deleting a napi
+8267720bfaf30807b9a63e7fa639cf36654e945c drm/xe: Hold a fence reference while waiting for migration
+2e8342db2048242a7bdb51a65490292a34bacc0c drm/xe/survivability: Report sysfs failure in one place
+511019bd784860d9d8125a20ffdc8b295857c1a2 drm/xe/vsec: VSEC requires soc-remapper
+b2d99b102f7cf597e34ffd278bb1916b4382c55f drm/xe/pf: Restore default PF scheduling on failed VF enable
+ec3f796a321f54900acee63657330a5cc6b6b7ce drm/xe/survivability: Fix infinite loop in aux info traversal
+7818d659eb7af731f067eb4a5b2b5d1b5ce29230 drm/xe/hwmon: Improve mailbox power limit init and visibility
+ebc8030d821ac53577e25904d3a32c649b74000c drm/xe/guc: Scale suspend wait timeout with preempt timeout
+a51c403db30ccda32ca24baa5d2e41174f95b7ab drm/xe: Unplug the drm device on probe failure
+dee825c47e030abb8aa8af73af16f0ecdd2cf72e drm/xe: Fine grained page fault locking
+ae4496a3c881f4f7e0cc2515ee83ecd68dfad5d4 drm/xe: Bump the LRU on a successful page fault
+9325e177e9c840de5959a754747162c4824c6e26 drm/xe/configfs: Fix out-of-bounds read in parse_wa_bb_lines()
+0320c099af20c2a4333946f90d8a39df4eca5269 drm/xe/guc: Reject a duplicate deregister-done G2H
+3b45a57c406d7fcdcdf3df9709ee3830da82c0a4 drm/xe/guc: Sanity check GuC-reported hwconfig table size
+66d7376be277c73788bbf853aa1d6816aa03cfbd um: time-travel: don't use uninitialized fds from START ACK
+5a7a9067ab419099d3f5d7252a05368f9ac515ab drm/mediatek: dsi: Don't let a signal cut the IRQ wait short
+03e000500f8a5160ae3db87e8f0952638b67d2a0 drm/mediatek: dp: Unregister child devices on probe failure
+b23cf05b4fa80236bea7da9754852ef4769d2b7f drm/mediatek: mtk_hdmi_common: Fix clock reference leaks
+27172d05a562f8e292819423a028fc7fb2da04d1 drm/mediatek: Initialize ret in mtk_drm_of_ddp_path_build()
+4d887c1d13f3c983d35cd7a2893c267d67ac2639 drm/mediatek: dsi: return tx_len for write transfers in mtk_dsi_host_transfer()
+9c9860330ffeb08d67dd2fe9f0687b5098cda893 tcp: fix spurious RST when SYN_RECV race is lost
+066af5869d16909d802fea5c14695eb415ba21c7 ipv6: advance the serial after rebalancing in fib6_ifup and fib6_ifdown
+c2750237b2af30c7e8ee0d2106e4b8bc56d9a8b2 bpf: Use the checked TCP header length in the syncookie helpers
+a668c1db5a058940978a48ead7fda035e6af9564 tcp: do not BUG on an unreadable urgent byte
+ff6a53701b468e07f035f36e139bde2b776e6845 drm/panthor: Avoid false positives in iova_mapped_as_huge_page()
+9f0962ea39a71f3d1f9225c9508b70f27cfebb48 drm/panthor: Fix iova_mapped_as_huge_page() for imported BOs
+e8fb495b35012ccd4e3b2ef0083169b22a165257 gpio: avoid undersized array bitmap in get fastpath
+a761f4cd8ccbc6fa67d83afa51d36612868c3fe3 gpio: ep93xx: skip IRQ state update before resource request
+5bf16b3a62b9b1aba021b7f240a8b4f889b4d0a8 gpio: virtuser: refuse the atomic attributes for lines that can sleep
+109fc99571a7513220da2cfd2a002664f939a097 gpio: pxa: Publish the legacy IRQ domain after GPIO setup succeeds
+115ad0e4327b145814a1f5b40cf771af25529ec8 tcp_metrics: fix zero snd_cwnd_clamp from a half updated entry
+7ce8506c29c436f9f040e9a3b1c74cfd9c65cd59 net: stmmac: Advertise TX checksum offload only when supported
+a5969214b6dc1d17ebfb8f1f97cc477402e6532b nvme-hwmon: clamp threshold input before Kelvin conversion
+96b35158c57ced6a2907bd76c9a39dcfa2c91e6f watchdog: rzv2h: Avoid 32-bit overflow in max_hw_heartbeat_ms calculation
+cdad7df936612161b595af10c70491e87aac86ea bpf: Reject raw tracepoint links on coming modules
+9f4f763460e5ae8123c51fb870a26076d6106c8a bpf: Reject kprobe_multi links on coming modules
+570812b49a72024bb91e77a5e7ceb031c1b3f1e9 bpf: Read the pid ns once in bpf_task_from_vpid()
+f761279e3f40e739386b4e8716acda70d33599c9 sched_ext: Reset task fields after ops.exit_task()
+9be25327a17e6a107e61411185f30fac7ae7e584 lib/buildid: Check FMODE_READ before __kernel_read()
+9712ab624acf05a956b3633ef77ab1ef7cc1e8fb lib/buildid: Check the offset before __kernel_read()
+4f49b2a4c4eea09688eb46c57668dfc122db8707 lib/buildid: Check the file type before __kernel_read()
+abf1488cfea39f747625bebaa580d4c7e21945f8 lib/buildid: Limit the number of ELF notes per parse
+856d6d02b228e639ce575432842dff4bea946599 bpf: Fix stale skb->csum in bpf_redirect_neigh()
+b02acbb0689499124f27038ec94e6d650377db0b bpf: Destroy inode storage after an RCU grace period
+1b65782099046f0df165fe9745e229c8e4009668 firewire: core: fix use-after-free in build_tree() error path
+d4c10f8dc9ffac83e81a73e903a79b33fad2974c hwmon: (pmbus/ltc4286) support building the sensor as a module
+f2b6758fbf7651cb9950f272f68e605b4b8b74e9 serial: txx9: Drop usage of uart_match_port()
+319f1da51d0ef3a428205c6e02c67ec3c4c42074 serial: 8250: Make uart_match_port() a 8250 specific function
+3435fcc7ed0c1541540ecc758fedb9c4837e4960 ntfs: bound the adjacent cluster in MFT bitmap extension
+5a817be5ab47802ca57f5e8e8c28696ee3d89572 ntfs: fix rollback after MFT bitmap run coalescing
+471c86c19397b1d2cab7cb5bdf0b3f747152253b ntfs: don't let a fatal signal interrupt metadata reads
+6652c646147075a173bb726ea6a0b5900e64308a kbuild: AutoFDO: Disable Profi (-fno-sample-profile-use-profi)
+8f2a2eb4d6f41359e82deebba21c73500ecd2c4d gve: Fix link flap after ethtool ops
+a5e48617f73b40c04a1e5af8d9fcae8162f46e89 net: starfire: fix ioaddr sign-extension causing ioremap() failure
+3ad8562447aeb02df0b6a6a9aed470dac17a7a17 xen/events: take xenbus device reference for events
+198955aa7f061bcd253133cdda73d19dbfdf4bbc xen/blkback: avoid freeing xenbus-device before end of use
+be75c0ec06db00105ae8d73b08c1e579f3f14c4f xen/pciback: fix config space access validation
+9af3b865d38c91f8412533cba7820ef432276c0e xen-netback: serialise multicast filter list updates across queues
+ad1e64026aedde8c7be4efed4bccf7dd754374c5 xen-netback: reset the hash configuration when the control ring goes away
+5e1066cc797c55767a3e090be244e50fefb004c6 xen-netfront: unregister the XDP rxq before destroying its page_pool
+512fb60a8e49d6c89e28d3ec7ab3420d8ecf79c0 mm/damon/core: fix damos_walk() hang with zero watermarks interval
+31a9a4f4c32b4b394b4f8b802a58cb4008b317f1 KVM: s390: vsie: Rewind the PSW of ESA mode guests in the right format
+1d4162a3c53aa2b18f1c39920987e2b66547735b tracing/probes: Zero out faulted dereferenced fields
+e6e9f78ac746ed279c0fa279f4f35d0d09ec043e tracing/filters: Use atomic bitops and READ_ONCE() for trace_event_file::flags
+9a1d04379c385b1307c5a458e4f210cec6bbedfa tracing/remotes: Align field offset in remote_event_format_show()
+04e248573dad37e251fb814040f55a8495c133c6 tracing/user_events: Fail fork when event state duplication fails
+7e6ac2dc10a1e312b4a2c05b7ffceced369513e0 tracing: Reject backup instance opens only after autoremove is queued
+9b7cbe05c01714c8fba34ac6e93c8d26867b7b19 tracing: Hold file reference in splice buffer_ref
+df79ddc31cb68f8449cca587fea08a4dee99a680 tracing: Fix deadlock and UAF when rmdir races with backup autoremove
+e2db1382e825c13a78b0aecede32d136fc6216f8 tracing: Return EOF on empty readonly instances
+cb4bc3f092e999d16ca9fa8e4aa0eaa2147af5a4 tracing: Free all event filters after RCU synchronization
+ee1df4c22e13051e7a08d02d41d6c9c2c42d9f3a tracing: Fix crash on lseek of recursed_functions file in WRONLY mode
+e4865df2e0809f6b60f103c5682825cb4ab02428 tracing: Fix trace_event_file leak on read-only instances
+9242e00dbe58e223135ad8214bb514928a46afdb tracing/histograms: Reject non-string fields for synthetic string fields
+97a845c2307b4830e81438c11ec150d53a94064f tracing/filters: Fix glob matching on zero size string fields
+a96d68796dccb10cff47005b26265b831d7035bb mm: report all-zero cachestat for DAX mappings
+e77b9ec0a5ed08c957e9e06e4ac2e40fb3fee9f9 media: amd: isp4: hold buf_list_lock while sending buffers at stream start
+a24ef7bac220d4bc8e637537ee6f0d1cc97cff82 scsi: target: core: Disable protection processing for zero-block transfers
+7fdc03200d698a9f953a4492dad2c10948767b95 scsi: mpt3sas: Fix off-by-one in NVMe PRP list transfer size limit
+eda673c7facbb8c4be474a7d96b8b508ee6d999b usb: storage: shuttle_usbat: set the ATA sector size at device init
+c88b59c8395004633a00948712e152adc5703a52 cgroup: Fix divide error on long fractions in cgroup_parse_float()
+44ec29e75f44a9f04ca9ff49ce15a7390d166f9d xfrm: esp: reset outer TCP GSO metadata on espintcp input
+53b9fdbb914a94fbb6146980eab8b4fe8f24890a nvme: reject a controller type change on reinitialization
+5e333f2b7ac300be4a998ff4dba1456037ded4e0 xfs: force all shared extent swap to use rmap shared path
+200bd77050056e76659c67b00be59f6035534d15 xsk: set network header on skb at generic transmit
+28afbb592af7d36161c75ede93d054eff751ad75 ptp: vmclock: keep the device state until the last file is closed
+1f0fd37f0829ab8d5b8dd6ef63404bdd192a17bf tools/bootconfig: Consolidate xbc_init() to error message wrapper
+eb1808fdf494e898fa99cd87114b5bc89a2c1da3 bootconfig: Exclude alignment padding from bootconfig max size
+13ead62dfb41901d5a7c6213de473a16a5f2731c tcp: purge Fast Open RST queue when listen() fails
+8482d2013389e756f3cd15bed7752c64fd4747da tcp: drain the queues of a listen() that fails
+c8bf5a5c7c263bd33f30f643fcab110996fe7893 nvmet: fix one-byte overflow in configfs string show callbacks
+d1a87034b822f23f44609e07dfff65d0a1ca17e0 mm: use PFN_PHYS() in phys_mem_access_prot()
+56c3a2b15b17c3d4489bfda13d91b02c42ed506b mm/huge_memory: use NOFS when allocating while splitting folios
+e8037f61bd24f1c936154e86dc77afd722a64d76 mm, swap: fix potential NULL dereference when trying a sleep table allocation
+619d1f85245ec694b64abc511883bd8979cd067f mm/swap: publish cluster tables after reacquiring allocator locks
+1cbad18ab9c5a47db9bf1c7fbbf904a29f2bb8aa mm: fix typos in various comments
+51e0513dea2e7df936a9142a9ea6fb2a3c21a541 mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()
+52afb1d88d23a73d24e5c62dbc306fdcf2247258 net: skbuff: limit folio refcount when copying skb frag references
+ab6c081d328f94787c8ef78a03222756f7b18d06 net: don't leak pidfds through a short SO_PEERPIDFD optlen
+bca8bc7ab5b801e733fb2775e7e715e820d014ea kbuild: move gcc's -Wconstant-logical-operand to W=2
+1c2e039d15cbf57dd09d8d0b4e7da92826bcc8ab kho: docs: fix scratch_phys debugfs cross-reference
+09c107a5e613869ee0587ee1f71bbe2c9d8f150c kho: don't release incoming bootmem areas when kho_init() fails
+76018700b053f36ac496149cfba0e575b621197b net: Make skb_ext_put_sp() idempotent
+f33f0272e826424a2ca3f0a8ef674d79e7e41f46 net: Make skb_ext_put_mctp() idempotent
+4d20cbb055ecb952c1d7a3e271580c3276b5966c net: fix xfrm_state refcount underflow and leak in skb_ext COW
+9f39c4642600a93096c1420ada07b361957540c3 netfilter: xt_IDLETIMER: restrict to init_net
+08df537f856b180b33cd426e50f83042404a96e7 netfilter: conntrack: wait for RCU readers before freeing the hash
+4cce0d554ec94ba21760c29d7360f2192c26ee91 netfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack
+d12426e9c5c1a70c9b3373ee519c7543022df48d netfilter: conntrack: prevent helper extension relocation
+4b38325704b5a4ebc9331778a3fcb8ca6215aa24 netfilter: bridge: detach conntrack template on invalid IP frames
+c0a7a485898f31137a9f219ee082ac678ed2efee xfrm: iptfs: make room before copying a continuation in reassembly
+83766d13187892d180037b19a8728b2cbbc1727e xfrm: ipcomp: account full fragment pages in truesize
+2ecf04d46c0a46274bac88887cb0ec5005fdd681 xfrm: fix selector matching for IPv6 atomic fragments
+2a53a816e68ebf8dc7aaa51592945720a4f478a6 xfrm: fix IPv6 first-fragment protocol decode
+af38973530a6f9941db45dd3b0a858608f752a51 xfrm: espintcp: select receive path by skb protocol
+7d360e457995745c9e2c90492c292b263e613ae9 xfrm: check inner family via skb_dst for small_ipv6 DF clearing
+848bce2798952609bb41ba5fa9eff11c22296c38 xfrm/compat: pass on the translated length of a socket policy
+f55fc2deea3f6c54b9385378dea1e0b1f32acdb6 selinux: reject a 65535-byte xfrm context that ctx_len cannot hold
+8ad0e61f650a88525fe21d8cab52e114a2b35a73 scsi: target: iscsi: Run the Time2Retain handler in process context
+bfb14d594c124e5bdbaccffcf14bb7e685f22328 bpf: Don't use an unset inner transport header
+74cc5d2b6e58e80389413ab798b8e377697240ca bpf: Keep skb->transport_header for ESP offload
+afbd1f588d10b43fce0e6f219ce3c3eec0bfc083 ipv6: do not wait for a running gc in ip6_dst_gc()
+04db2e9f46f3195db7eba91e68610e5bd730ed9b sched_ext: Don't skip NONE tasks in sched_ext_dead()
+a7b2cdc8248b1b1bd87e32348ced97af7b0026ab usb: gadget: composite: pass the validated interface index
+6eacd3b400ec92ed0b762285c6221b0d746e0a9e x86/mce/amd: Fix bank lookup in amd_mce_usable_address()
+6b78206ba9b2716f29a923f02da0f943502195c8 x86/sev: Handle DR7 accesses in the #VC handler after GHCB teardown
+991f43d6d9a0b01629642ea67f52b815e7f5b394 efistub/x86: Fix the size type of the Apple properties protocol
+5d59bf5f4b4450597949b16fd9538ffa08f5bf80 x86/cpu/hygon: Work around XSAVES Erratum 1386
+48e1e6399a1a7a614fce9e8d647c879506b359c4 x86/CPU: Fix FPDSS on Hygon
+8451fef7682d97debe480101709ddce93c079ca2 x86/entry: Make SafeRET robust also against NMIs
+f4325c644dbc7ba0968440ca01287e41b41248b5 workqueue: fix cancel_work_sync() on ordered workqueues
+0dd8d2cd393e035c5ab08822feab8ae2fa7d49cf virtio: Release the OF node when unregistering the device
+d4d8cb5bcd74c5fce914b1f71a59bddebfc22c2c vsock/bpf: fix zero-length, MSG_OOB and MSG_ERRQUEUE reads
+45ef6deb538e4f943472cbfae6787198b14f0b41 vsock/bpf: release sock lock while waiting for data in recvmsg
+418db12eeda21d4db8cfdb8beb1f0e90c38d091f mptcp: clear inet_opt in the child of an IPv6 listener
+e653d65f487e09707038476e6563afeb1df87ba7 mptcp: do not use a raised snd_wnd for the send window
+e5ab7aabc510bfdd7ea40f3083e5173109e80557 mptcp: don't leak an orphan when the PM closes its last subflow
+99ea08752fe66730f910f47ee7769823d6cfcc7f mptcp: don't send a FIN before the pending data on fallback
+dd2f39fcb12ffcb4b00ba8710b22f75867603291 mptcp: drain the queues of a listen() that fails
+b5e9acac945f5b5d7fdde7625685cb60e1b034a3 mptcp: fix dummy mapping of overlapping segments
+d9736f4a00fae676565aa38f77ede79dda99f854 mptcp: gate diag sequence counters on CAP_NET_ADMIN
+ea7d7a2fed8ce054657d39fd9ed812f51da7cf19 mptcp: initialize drop_req in subflow_init_req()
+24fc71ace594820dd954715e7be62c87484aa256 mptcp: leave an orphan's DATA_FIN to the worker
+904d0c9ae84bf6cdaec4935136a759e8d6b6f2bf mptcp: push pending data after a sendmsg copy fault
+2dd1146ffde43cedbf1f5d1d86b4bd247590b837 mptcp: push queued data on subflows falling back at the handshake
+fa1885b5381ff05fb6e2909fa33308e5ad7c6027 mptcp: use sk instead of casting msk in check_fully_established()
+6f4d8f16d86c41652f47fac141c001c389045991 mptcp: push queued data on passive TFO subflows becoming established
+0be6a3b1987647e2fa64f2aace9c4d33b595a015 watchdog: core: Don't report time left for a stopped watchdog
+eac28d00d7634c6d28ae375a2276269cdcc0f863 watchdog: npcm: Enable clock before checking running state in probe
+51c3c3adec0e45d85bad0faede72fd9bdd5b6d6f watchdog: sbsa: Evaluate MediaTek WS0 workaround after IRQ fallback
+45649ee70c780dac4eefc3199917e247c74e9b06 watchdog: sp805: re-enable the clock in the restart handler
+dea979fe186a0a594cffc52f6caf96f4a1be6494 parisc: Let RCU watch interrupts taken from idle
+5a0ac28ee87701d5d9ff674e170be5626bbc963a dt-bindings: watchdog: arm,sp805: reference the PrimeCell binding
+63d5e9703373ee26d8b9788096fc8ea6fb1c88c8 pmdomain: rockchip: Only put clocks that have been successfully obtained
+1fbb9d937202732e1492eb812ab6e709b210a943 usb: gadget: u_ether: Fix NULL pointer deref in debug logging
+79b0f672af9739f0f468d745fb621404e78515da usb: dwc2: gadget: fix off-by-one in ep_from_windex bounds check
+550eaa41a8697bf60f0071a106dbc4d319de6d3b usb: dwc3: fix use of destroyed dwc->connect_mutex on gadget exit
+1e7ef6224c2eb80507c16a5bf0ff4298dfdc410f usb: gadget: u_ether: Protect dev->gadget access with dev->lock
+b54de1ff3ab97a05651223ad1cb9ebc3a515c2fb usb: gadget: pch_udc: don't call pch_udc_remove() from the probe error path
+7920bb4d851099626af1f7f6da665e35c67edc9c usb: gadget: f_fs: let the request keep its fence
+cd48dec57bbcc1e99e83e8c82cd423e2b90d282f usb: gadget: f_tcm: queue the BOT status requests with GFP_ATOMIC
+81bba93795bb8f95871cf8080c437958e5cab834 USB: gadget: Fix UAF in gadgetfs_fill_super()
+a9863c41b6dd6d6e31138bad0095aa6972d1e7e9 usb: cdns3: imx: fix kernel panic on remove due to kfree of static platform_data
+bec4ae640338eaeafc67fd4b0c9b8eec815614c4 usb-storage: add usb_stor_bulk_transfer_buf_timeout()
+0698ec5e9cdf6152ed93523f3f184895821e5a85 usb-storage: ene_ub6250: don't let the card-type probe hang forever
+9b75509047e5913e84f549e0874696a09ca5d660 usb-storage: onetouch: Fix potential use-after-free on input failure
+341e087160305d72e4ddab105ea1e29a9c57d064 usb-storage: reject too small values in max_sectors_store()
+58ce1f29bc497c0724789f743d2845eaeb469dc6 usb: dwc2: fix fifo reinit in dwc2_hsotg_core_init_disconnected
+5a8e742be9309433193a886b232254ae3be12b91 usb: dwc2: wa for isoc packet tx fifo flush at periodic frame boundary
+83e3c38d27e0db5eb0797ec16e7d6eb42def53d5 usb: dwc2: wait for the TT clear in endpoint_disable
+32a7ec4a1fa07856677d70a93f68b2118b223cdc usb: dwc3-am62: shut down refclk on remove
+cce8936d1ccfdeca362ed05372d70fb4dca1491b usb: dwc3: host: fix dangling xhci pointer on init failure
+a46dbe9ef8c5570771196eea16f13bd36d14c0ee usb: dwc3: host: fix props[] overflow when all quirks are enabled
+75735ab937e0c643939f27d8cf6795ee42e23945 usb: gadget: bdc: the resume callback is optional
+6fe1226e793d87d2d600ffaa63c525155fa14bd2 usb: gadget: snps_udc_plat: lock out the interrupt
+c1ec2fdb57efaae82546b274578fab984c0f96ca usb: host: ehci-orion: fix the probe without DT
+4b7e27881a939b9828cbf991e6dedd5544f6711c usb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock
+251e4f3f52bba1df68509d744f97ef9be98c926e usb: isp1760: wait for the TT clear in endpoint_disable
+a06b94d1cffce366f0db0ceafc6cf0be6faf549e usb: renesas_usbhs: link URBs with interrupts disabled
+319ef2c1ebf96b54ee6a44f4456f3a9a12690a6d usb: typec: anx7411: zero on-stack alt mode descriptors
+acbcc3724155115fa3a7581d759651448336e73d usb: typec: mux: tusb1046: fix oops on accessory modes
+2cd4e8ec905ed238bfeb86dcadd1a5d7ef35862f usb: typec: tcpm: don't wait for the VDM discovery work
+e2071e1937d02e0cb2440c91dc6f6718cf0fb21e usb: typec: mux: initialize orientation switch array
+51fa68a53e854f1a998aff2c7da59ace2945fcd1 usb: typec: ucsi: acpi: Add DMI quirk for Dell XPS platforms
+3034035791f9a10a6c2580cd18a8e58287d3d3eb selftests/bpf: Skip compare_text subtest when stdout is not saved
+54ff9f486d8ead764663f41f15ebc7b3dcbc63a8 Revert "USB: cdc-acm: refuse writes after disconnect"
+ceff6c9632aed28c9d4520ad65a6d927720a9cc0 Linux 7.3.9-rc1
 
---===============8739456389244532403==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-28fc8ff9a9db-da23e182e6a8.txt
-
-8c8dc4ec717f2ec7cb883b691f67c715e7d2b02a sched_ext: Don't enable or disable a task being forked on class changes
-c65f28c86c4b80643df67e5835c2f6fc3e9dbefa sched_ext: Don't enable a task twice when it migrates during fork
-32c7f8ae3bba90b86d2b93bc8bbcf97879be5bfb cgroup: don't lose a task in css_task_iter when a migration fails
-2d775f3bede520b963e0321c89f8d2a63465d42d nfsd: don't block on a file lease while holding the parent lock
-92006eac8202bad8a1df6f6c81a3fe504e069cc9 crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
-bfe0952fd05673193cf5fafab8c2e2c5899b9d69 lib/crypto: gf128hash: Link libgf128hash before libaes
-4e381a1ef59ed36fbfcbb2061bad057a3b496d92 cgroup/freezer: check own tasks and descendants for the frozen state
-1af3dc8e128d80d1c537ffebe31f8ad3051e61fe cgroup/freezer: test the freeze trap bit under siglock
-587aacc3f2b9c29cd9ded3f20b223f4357f50789 workqueue: Fix stall on pending pwq with no inactive work items
-d03e35d8317a1bf2d8c0878472c37fb0aa181307 xen/events: take xenbus device reference for events
-9a4a429a9682a019397fe138615ea4aa99c6203b xen/blkback: avoid freeing xenbus-device before end of use
-dfcc1c2997bae07570f819a21d1a6cf4c904e955 xen/pciback: fix config space access validation
-eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d xen-netback: serialise multicast filter list updates across queues
-d369d8cad458e6d1cc66b92a3f9e03c7286b7b45 xen-netback: reset the hash configuration when the control ring goes away
-a05103f5540130b1e8f2ebb8836b04c6f28cc504 Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip
-e844957d87c06463e4a63eae5a2544b9fec88b31 Merge tag 'nfsd-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
-6718b91131e0bfc85d0579a2857a9f3f8332cefb arm64: barrier: Hide the ternary nospec helpers from the compat vDSO
-c19bf10219fda08c9dcaa8aea6a9d324e2348789 Merge tag 'libcrypto-fixes-for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux
-1746acc780bfdb79d27e0dfbba66c6a737d89396 Merge tag 'sched_ext-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext
-469d8be630a2ade5da000b06bd1e12412400af36 Merge tag 'cgroup-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup
-07aa4b02beee4a457f4d96b3a26d1a51faa2538f Merge tag 'wq-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq
-9e71fc38e807ebb562fd5af042d91d7247bcee79 foo
-f0716141641f20f1cdca0e17a34829f75fa79593 mm/vmalloc: reject overflowing vm_map_ram page counts
-ae9475963994009c1149678d29688ba06fbba103 mm/vma: predicate vma_assert_stabilised() on CONFIG_DEBUG_VM
-3b9c707fea353d10b6ad5bc633b7ca7c39124365 mm: only assert mmap locks if CONFIG_DEBUG_VM or lockdep is set
-9cc47a1302363d5d2323c006819b07e75aaff967 mm: only assert VMA locks if CONFIG_DEBUG_VM is set
-717e6375314399a88190e9aef7bdb4ef35ca9e03 mm: convert WARN_ON_ONCE()'s to VM_WARN_ON_ONCE() in VMA lock code
-dfe8007ecfa6fae58c77f27f280f3107bbbef40f test_maple_tree: test maple_range_64 node below the root in RCU mode
-9ed4b52b7f45ec61ee35571a31cd7e9ee86dbd1f hugetlbfs: report inode limits without a memory subpool
-6426937b447594d7c0934db8645dcd0c509e477c selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test
-06ee6b0989a5f850d47122f731bc25fecf3e475b mm/damon/api: define DAMON_FILTER_TYPE_ACTIVE
-06db0156d814c9666974c63648c588e5704ca458 mm/damon/ops-common: implement DAMON_FILTER_TYPE_ACTIVE operation
-7512a69d0df281b046e605e0a43139c5fa4b49e9 mm/damon/sysfs: support LRU-activeness based DAMON filter setup
-6a19d163a7e89ff40503328088c86c4b5166350b Docs/mm/damon/design: update for DAMON_FILTER_TYPE_ACTIVE
-a36d11eb2118cf8910f95ddafe5a97dab672f986 mm/hugetlb: charge hugetlb cgroup and memcg in alloc_hugetlb_folio_reserve()
-834a309bc917ac0cb81ed4e47573f52b1e29d845 mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended
-9cce06d5ff35f5f2804994145a3a2450de72bb30 zram: avoid duplicate slots in batched writeback
-cacf3c34bc85ed289bb9c0a90ccb293eef8da4e3 mm/madvise: zap markers from guard regions
-572d5f4a7257963393b3d99cd33465dcfba88ea2 mm/cma: simplify cma_declare_contiguous_multi()
-307905790a365b956d345af41415ed7e3d7a705d selftests/mm: mlock2-tests: fix fclose(NULL) in is_vmflag_set()
-8e67489735781225da0d3c5708f3396c9be14c42 mm/readahead: don't skip the fallback after aligning index down
-512620ddfc0a558a8e55549057ff4813effaaf1a selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests
-78ad4096cc8fb8984d2febe297d48a2a91b0a35f mm/hmm: reject shadow-stack mappings
-d2cc911da1937f33717fe8feb55e9ad51b4811ed mm/damon/paddr: add KUnit tests for addr_unit conversion
-4795b96abc809b1b4ee40743033ee989bb0a8203 Docs/mm/damon/design: replace "same to" with "same as"
-7d62d74ca87619331288f75dea0a7888625c0ead hugetlb: don't restore vmemmap of non-HVOed folios on bulk restore error
-318bcca0a070671ae82bd3bbd38a45290961df3c lib: xarray: free unused spare node in xas_create_range()
-f087f2f249dd49822a8aa905eddf10763008828d lib/test_xarray: check the offset of new root nodes
-dba66ad354389a8d537f1af546df593022466150 xarray: initialise the offset of a new root node
-e2efb7924ccbdccf58a68687a6098aa2cb86fd72 mm/hugetlb_vmemmap: fix HWPoison state races during optimization
-e67c59c66aa02ffed603224f85ac0362078ad94f mm/hugetlb_vmemmap: fix PMD split TLB flush race
-88d20add78faa30193f3d2c7cf821b261b22fc7c mm/hugetlb_vmemmap: fix deadlock during PMD split
-05cd229fb9d17a0654f89a359b6353eadcbac0a9 selftests/mm: protection_keys: use _exit() in aarch64 ptrace tracee
-40d3c5edb9d0f46d2c0275dc9480867da0c52bab mm/mglru: use a smaller batch in fill/drain_evictable()
-09f654d37cbd8aaa042d7e666814428cb00376b3 mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT
-6ed36bbe666501c8b937655fece387f234ac0dd5 mm/userfaultfd: prevent poison marker loss
-afda43e552fc0f74496c79ede5fa6ffbded9a3c7 mm/userfaultfd: check exclusivity of the page being moved
-2a9bc7606f2b55ae0ddbf625bca0dea9d45d270f x86: hugetlb: disable default CMA reservations on 32-bit kernel
-71278edca69943328a1b4fec13954288ae0ca884 mm: gup: allow long-term pins of CMA-allocated HugeTLB folios
-dc3491e8a0ea751c502082573993051498708092 mm: hugetlb: fix GFP mask propagation to CMA
-bc2a4e3aed04ce18086b74fad592f1530830d658 selftests/mm: handle implicit read permissions in madv_populate
-a5e0cbadd77076d0561464035feca7006718de60 mm: mglru: use pte_table_clamped_end() helper to calculate the end
-35ebb426b018dacd7cb7c4f851b51551abca262b selftests/memfd: rename local union semun to avoid bionic clash
-038899acdf0cd0bfa3ddf0ba06cc3a5da48ba26c fs/proc/task_mmu: avoid spurious seq_file warning on interrupted VMA lookup
-4e1efff54b2194061f90d6c9b9013a6ff362d93f mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio
-a6758fc31584582646499e408449c6f7d38d215e mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio
-93206dad4301cab866c1d248919bbd55f6958ee6 mm/hugetlb: compare against persistent count when freeing lowmem folios
-3fa435edd2ff2bd6e2323dace9a0c77651bd40d4 mm/hugetlb: preserve reservations when shrinking on HIGHMEM
-cb246f1c5b49588cdda07006d0a86c6128ae9cd9 mm/hugetlb: account temporary folios separately
-3b5024e84a7ba6b8890aba195a1a42573b8aa83c mm/hugetlb: keep surplus folios when the pool shrinks
-2574f06a3be7eb16c8863acf641d49fbe8606354 mm/hugetlb: serialize page-cache allocations with truncation
-830a2c953a5647cda3543dec72d2007856fec412 mm/memfd: recheck the page cache before allocating a hugetlb folio
-46cc22b808dcdd6b086a26aff6f4095bc86027c1 mm/hugetlb: count again if the reserve map shrank
-7ff58aaa5a61ea42f79a6b195328a3a813ddb4d8 hugetlbfs: do not grow a sealed file in mmap()
-470bfb65d8d6a0e6e0a50f8c79390347784fb116 mm/hugetlb: keep surplus folios that are reserved
-562daaf8f6e88ee7d36057578a366856eb7c92d3 mm/hugetlb: fix reservation leak on min_size= mounts
-c2ded1b9be4ec8e50b0207987c3972858739fc55 mm/hugetlb: account restored reservations before freeing folios
-545d013e0f90d28871ba193ecd73534541e11a34 mm/hugetlb: delay anon folio rmap removal until after the TLB flush
-b5ae5ed4df86223f2c954d8dabe538ee76a40087 mm: workingset: compare shadow nodes node-wide without kmem accounting
-d08f2c66fa7b1398436b179dd7c30b19b61c10c0 mm/backing-dev: pass "%s" format string to device_create() in bdi_register_va()
-3157689e778bb40b7c1997249bb493b6884699b8 selftests/proc: include linux/mman.h for MREMAP_DONTUNMAP
-37de616841c41f7e7dc9d9963599aeceb2d87ca4 lib/test_hmm: fix alloc tag leak when splitting device-private folios
-0ba6ac18479af4839d669a04c6984413b21432f8 fs/proc/task_mmu: fix lost maps entries above 2^63
-7d8c68ed2c568ae9a2388e9e0f06f0e703fa94d4 mm: vmstat_kunit: add synthetic benchmark for mm stats
-0994907ebddff6695a3488ef8388f302aa29abc5 selftests/memfd: close fd in sysctl helpers
-6e919d174e80403e24337828d94288883b5b19c8 arch_numa: fix broken NUMA emulation with dummy_numa_init()
-82232d33822aadf194b5c129b345410d9e28e8a9 mm/vmalloc: drop VM_DMA_COHERENT from remap_vmalloc_range_partial
-de5e427824bd885f5992821fde22544f1a6fd3af mm/vmalloc: reject NULL pages in remap_vmalloc_range_partial
-74a7a9df8afcf80ab24e75e2691c2d3ec2ed72ed mm: hugetlb: allocate larger early CMA pages first
-e4fd0c4ed29cc064a04a85bd70649b89af87bf80 mm/list_lru: fix potential infinite loop on xa node allocation failure
-96588e9e0d6d32de4265dc2a8e71fe87a0a48ff8 mm/mm_init: verify zones for template-initialized pages
-267f16111c479c77b0114faee528ea227da16215 mm/mm_init: factor out common struct page initialization
-a9e0b84c602e5124be57d0e8581c8aeb0799f6e8 mm/mm_init: simplify zone device page initialization
-a7557d066ede6aa72c161a8a830b68ea24e75662 mm/mm_init: factor out compound page initialization
-e6c919968d6078857e835c549a6e1179a3bd41a0 mm/hugetlb: drop boot-time HVO handling for gigantic folios
-d35b2703d78f532ff394c5a5c6848aad67043526 mm/hugetlb: initialize all struct pages for bootmem hugepages
-6a6fa6c39da4c9f289d1cbde5432f2fda15b858a mm/hugetlb: use common compound page initialization helper
-8210ec3939614d31cbbc1526a514d164bfba8bdd mm/mm_init: make __init_single_page() static
-65ebf91695bbcf56df3081848ebc775c45b50f04 mm/cma: centralize CMA pageblock initialization
-e61442977e7155bcebc9128b6e0173d0fb4af4d6 mm/cma: localize init_cma_pageblock() to cma.c
-ce0620432a333eeb5b2ca6b6814a67cf16908f53 mm/mm_init: move pageblock migratetype init to memmap helpers
-915efda423c191ed40227502c3772155b09d7d7e mm: zswap: remove dead length check in zswap_store_page()
-54960c87f5f132f0914ee486957d259c65e579dc mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_test_commit_filter()
-97d02c0dd58a5fd9b477da293892e08dde4f585c mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS in damos_filter_for_ops()
-699a3908865b551d36e4d620ece2e403e98d1725 mm/damon/tests/core-kunit: test DAMOS_FILTER_TYPE_AGE_MS interval changes
-81abf8e643f9db43dacb065c0a1143b21dd67146 mm/damon/core: introduce sz_ops_filter_passed_last stat
-deda536c662900775105c8cb2c8cdbd8a8f63241 mm/damon/sysfs-schemes: add sz_ops_filter_passed_last file
-56ac1730522a0bead92954bde00bd91e8407d4c2 mm/damon/tests/core-kunit: test sz_ops_filter_passed_last
-d084239d1254b76d76808d417d8d302964f29ad2 Docs/mm/damon/design: update for sz_ops_filter_passed_last
-85a2c107e3500ddf83465bde9254e4fa80fd8147 Docs/admin-guide/mm/damon/usage: update for sz_ops_filter_passed_last
-22c785e5855d9cdbab86fc70d56992e7d197b3e5 Docs/ABI/damon: update for sz_ops_filter_passed_last
-8fb2ddcae92570f0fdc4480ba0080a72b6794308 MAINTAINERS: change DAMON SCM tree to mm/damon.git
-18bc39667238b5e21025d9adaf4b0c10bb4a5149 Docs/mm/damon/maintainer-profile: use damon.git for patch baselines
-e987ab03722a450dbe8519e46a1d82f3d5b210a5 Docs/mm/damon/maintainer-profile: drop 'SCM Trees' section
-afede9cd0a81235bc7eee29caf108d0c8792d3ee Docs/mm/damon/maintainer-profile: update key cycle dates for damon.git
-616d23b0087854fe3ec43788098327450abd2cff selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache
-d47f1ef6f9287999eb8c8e1275c12dbaf36e8dbe selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown
-d36e26987a98a01ab2733ae6514ff2ce641be1e6 selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2
-7a9c30b36ae1b6642eeec3df673c22ccf0855236 selftest/mm/memory-failure: keep page-cache files linked until cleanup
-ea1d8cc2a996457f7fb59b99a009ad0812e4a84d selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS
-11e677d552f9d6201b4972d2a965935638c4b6ea selftests/mm/memory-failure: close dirty page-cache files before unlinking them
-c76338a5194d78ed47353897145d729ae40f54b2 selftests/mm/memory-failure: extend page-cache test files with pwrite()
-3520c971f96715140f265f1a8f28b4d020ec05fd selftests/mm/memory-failure: write the whole page-cache test file for OMFS
-c696217922e2c9d60f8448c862af710fd72524f3 selftests/mm/memory-failure: accept EIO from close after poisoning dirty data
-857b9f36435646620d82e8174d4a38a51bce7ae5 alloc_tag: use __ prefixed ELF section names
-3c5a9e36f0b2c00bf5011dd5a8a6708ff3615a8d mm: shrinker: stop counting when the seq buffer overflows
-a1c855be2aad23aa0e6337f97f602e6becb5066d zsmalloc: free a zspage's pages in one batch
-b5dad4fb8292d41757b3685ab9c678683d82a022 zram: keep the hot statistics per CPU
-45952031dd371b7266fa37c8901b63b1de51cba2 memcg: warn when memory cgroup IDs run out
-77bf2d7fb25c6873d514ba0ebfb487ee2e6266ac mm/hugetlb: fix NR_HUGETLB accounting for kept surplus folios
-c883d0620b645b1b584a12534e25610df8220c6f mm/userfaultfd: reject DAX mappings
-a613fa4cbd01b67c82e7c36719d5a9e0d5108417 kmsan: encapsulate per-page metadata access
-0e4229435b91945f3d47577ac8e7ff5e227604cf mm/page_ext: fix client data alignment
-a2570c31923e778bde2463781b7935bf23eff6d1 mm/page_ext: always use vmalloc for section page extensions
-664e9ae38e4fab31f6396e3047f6082b894248ee mm/page_ext: use common allocation and initialization entry points
-da09598a744cd2be97bc3ecf16aeeff28e6edc5f mm/page_ext: allocate page extensions early for SPARSEMEM
-00e324de579429298331388a523f435f9732d771 mm/page_ext: inline unchecked page extension lookup
-1a042cc7ce53013dafb3662b9a7994dbd1cd81df kmsan: fix metadata loss during HugeTLB struct page reinitialization
-0fa428d3585783520bfd476a3f0e3ef271fcc404 mm/damon/api: introduce struct damon_report
-2bc55fc768f7f49f71b8951b6ba4efd464c0a797 mm/damon/core: implement data attribute report queue
-8bfcdc901ee17742e3fb9a819150c4f88025d9cd mm/damon/core: introduce damon_submit_report()
-ccaeb243ba749b80f7a31f6190bc466973637bae mm/damon/sysfs: add admin/reports/ directory
-e2c52800b68d7556a9c2ac6e3bc2bd1fa40071f1 mm/damon/sysfs: add reports/producers/ directory
-51c2eb644135126789b2fc81c4a6069a8f339388 mm/damon/sysfs: add producers/nr_producers file
-024c966782022113d5f7d2d23211abb0e315cf21 mm/damon/sysfs: implement report producer directory
-ac070893a32b36b1127a9e3db3441ead04b34f8e mm/damon/sysfs: implement report producer type and state files
-2b01fd61f1c4dbabd303bffdee6b2d9bc6fd3d57 Docs/mm/damon/design: update for report system
-1206f43f91f607a8b08e05ac9653b11cf91cf882 Docs/admin-guide/mm/damon/usage: update for report producer sysfs
-92ed8a910d6c9ddd7c8f3c864d6967141ead524e Docs/ABI/damon: update for report producer sysfs files
-3a1b1785e81b9b4e543e9b2570df066a241386df mm/damon/core: introduce DAMON_FILTER_TYPE_REPORT_MADE
-fd257fb3cf24b3e0eacbce86b0aa6b69fc181df6 mm/damon/core: introduce damon_report_exist()
-42aa88540ae491f78c8f8c4cf745faaa2e8a391a mm/damon/paddr: support REPORT_MADE type probe filter
-17cfa465378d3feee834be9714bc03cff55dc8c8 mm/damon/sysfs: add filter_report_type file under probe filter directory
-1008988d60506d2af6c04d3361dcf6de47ac95a2 mm/damon/sysfs: support REPORT_MADE type probe filter setup
-7b2501b01ad751ef5c6a44ad65781a2c5c584bb3 Docs/mm/damon/design: update for report_made probe filter type
-7f7856c6936ee3e3e95f138a8f0b696e73bffd4a Docs/admin-guide/mm/damon/usage: update for REPORT_MADE probe filter
-9d677e342df0e7c8f3aadacbaf2db18a75633696 Docs/ABI/damon: update for REPORT_MADE probe filter
-0f0e95a4cfa0581e78c750bb8de1ce94c1067463 mm/damon/api: introduce user_report report type
-50385eac1627c27fe4c288f16deb5a91ac2d6c95 mm/damon/sysfs: add user_report support for report type input
-ae73f82688e4bb9655c79b4ce2e48a103e67d610 mm/damon/sysfs: implement report producer addr_{start,end} files
-dd3be226d3bb346b54d8bac5a508fbd2700fa53a mm/damon/sysfs: implement submit command for report producer
-b4ea64eaacdfc4893187112ce64e6c1664edd5dc selftests/damon/sysfs.sh: add basic tests for admin/reports/
-9d621fe27ab17a3a7f82cc0725656c0791ee7148 Docs/mm/damon/design: update for user report support
-01eaab7a399053526c731ad715a5b3e6a47a3c42 Docs/admin-guide/mm/damon/usage: update for user_report report support
-c2ff5e3c4253c3d5f3b4fce78f223b5b0ce24d49 Docs/ABI/damon: update for user_report report support
-6d6b33cf5f4c13e136d948aef89cfc2ef7fc12dd xen/privcmd: convert mmap hook to mmap_prepare
-79a82d8c21b9b35aae4c4bfd9d0e60784c10c8dd KVM: PPC: Book3S: convert spapr TCE mmap hook to mmap_prepare
-f71031ff9e9abc5adf61a875740c6c6f6fd22655 mshv_vtl: convert mmap hooks to mmap_prepare
-76708fd6f260a287583c2286fcecb79b41489046 x86/sgx: convert vepc mmap hook to mmap_prepare
-c6b36ed48420d4773b42613020e372da99759b73 udf: convert mmap hook to mmap_prepare
-8a3331e0278174fecf9b357a2bb58ee8a86c2d43 xen: convert xenstore interface mmap hooks to mmap_prepare
-2a62f9f74ea97067c5031e873dd8a8be968e803d soc: aspeed: convert LPC and P2A control mmap hooks to mmap_prepare
-c5a421233b866d122e763d1d6ea3c17d957a8b9c soc: qcom: rmtfs_mem: convert mmap hook to mmap_prepare
-16c55b986ff94507379baedef01509837f02f96b tee: convert shm mmap hook to mmap_prepare
-0092ebc6e3e587faa33bb4809d69c698127c2866 misc: bcm-vk: convert mmap hook to mmap_prepare
-61eefa7904d3fc505195927b1bf1f987ca1a5d31 ptp: vmclock: convert mmap hook to mmap_prepare
-97c67e8f3b1ca9a36b3d8633419d5ceeadc7eea7 vhost-vdpa: convert mmap hook to mmap_prepare
-6bef76f918a95d9c80cca0a04813b73b02102942 mm/vmalloc: avoid false sharing with drain_vmap_work
-919d7470ca548575018b366f4c096eb433f94a47 mm/vmpressure: exclude costly-order reclaim from socket pressure accounting
-a4b4411341842b05440968265ad04187b3b707d6 userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings
-e7d5777762b933d80840e7b1ad54f6e107d0b98c userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD
-0d93f8d00a0e959ee214c2fd871cbdd36e62c6ca fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect
-8b4cb364c77f8891caad19c0607e197cdb8c6624 fs/proc/task_mmu: write-protect device-private THPs in PAGEMAP_SCAN
-cf2daa4d83ac16dad99bb2bae230d26f28c97248 mm/huge_memory: build the moved huge zero PMD from the destination VMA
-ebbde4a5af78b40b8060daa533a9e35b7dd1077b mm/mremap: resolve uffd state when the context is dropped, not during the move
-90555d22a4366d88241d9e8c17078f164f7a505e mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan
-5998f356be792d33bfe5f590ceade1c5035747b3 mm/vma: error out on invalid bounds in unmapped_area_topdown()
-94a9347257dab1fcb0e2e4991e5e58ae24acf376 mm/vma: lock VMAs before taking mm_all_locks_mutex
-84837fd6fd730c9807edd99ff4c4bd2e5bf866e0 mm/vma: fix uncharge after failed stack relocation
-0c3dae6788182e4581c77741c7337d5005162b39 mm/mremap: apply the mmap() offset limits on expansion
-ee206935b5fa3e7a80b9e91663cc61c56045ff7d mm/mremap: respect guard gaps on in-place expansion
-851497fd260de7756f6da0209eb7880aea8248d8 mm/vma: make brk mappings non-executable under MDWE
-309fb4a7f88bd4583ad7e14e2902bb55a7d91a23 selftests/mm: uffd-wp-mremap: skip unsupported shmem and hugetlb cases
-0405c02662a71385de077b986ed295cded12c709 selftests/mm: uffd-unit-tests: filter required features per memory type
-5a6d2c5cbe207df3305101eb8610206738524e87 Documentation/userfaultfd: document RWP behavior when the PTE is dropped
-8febe67307986578a07a5e5cfe1a7df741573f55 tools/mm/page_owner_sort: fix slab allocator labelling
-ff59e7605f4f6147d79c410b021de7c3785e8006 fs/proc/task_mmu: reset walk_end before each pagemap walk
-1f587c6f6177f190df3fed24cc983bf8c2fff4f0 selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry
-0eb8cf9997e3fe994b092f5650e422041cbc16c5 mm/damon/sysfs: define damon_sysfs_cmd_name type and array
-f035dd7f97b6d6d28429f0af93ed944cc37ced02 mm/damon/sysfs: use damon_sysfs_cmd_names in state_store()
-2caff66c954d6128a555d530e24d2a7e0bbba12d mm/damon/sysfs: use damon_sysfs_cmd_names in state_show()
-c56b12f08aa6d3212faf9bad59c779285fe6f656 mm/damon/sysfs: remove damon_sysfs_cmd_strs and NR_DAMON_SYSFS_CMDS
-53e41cdf8dac443318399e9d8af7bf12254a3a95 mm/damon/Kconfig: update for features other than access monitoring
-5cec605fea52c1dd0bba3da42e60da281eaddcfd mm/damon/Kconfig: clarify kunit scope of kunit configs
-b722ea06d36296600f12495efb5ec4214eff108a mm/damon/vaddr: advance migration attempt in folio level for filter out
-8a6f23e2895f812ca0f57769296acfd096db57b7 mm/damon/vaddr: use damos->last_applied for migrate action
-24f534c5e10c49f8f78deb27b1824f7c6b2eddf2 mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action
-29803d8fd88fd2332d4067595912255014170334 mm/damon/sysfs-schemes: drop redundant and racy zero target_value check
-0aeaa66181c7f220bd0d42746339e8f6c9433868 selftests/damon/damos_apply_interval: remove unused variables
-f1072f3244ec0b7dcf36b9b58ac22122814d4a39 selftests/damon: remove unused imports of sys and time modules
-e7e756da2a391ca9f2a47246af4698ddcb39f7ad mm/damon: update file intro comments to call DAMON just DAMON
-083e90c7d41e6bcae9684f7b44184af58e4021c0 mm/mlock: make a zero length request a no-op whatever the alignment
-3f5e598f224bf507355adf90d6ffa39ba34be74f mm/mlock: reject ranges that cannot be represented
-b0cfb63c05d482864907166fae0f28b6d5895389 selftests/mm: test mlock() and munlock() range normalisation
-07399eb3ff20fc6c35ce689a09f99af12beb3aa2 selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode
-07a45178222db6f1c52c6f098263a8fb235ee949 mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()
-37dd4ae3615850fc0b38380afd136b5938ea3ded tools/mm: page-types: flush pending idle bitmap bits after walking
-c953929fc33c3196170dc5e1cbc6289f52d2034f zram: do not modify cont sysfs store buffers
-147c9a4929095e481767213a74a57a41dd202d65 mm/page_owner: document shell usage of page_owner filters
-2f6ab2b9c090ca12b0488b03625cf44148278b69 mm/memcontrol: expose anon and file reclaim statistics in memory.stat
-86e1c5e150be50cd246526251bda6efa422d438a mm/readahead: read folio order limits under the invalidate lock
-61aa9ae096345cc58290ea5d91effa3be93e5cc0 kfence: use a nofault store to zero the guard page
-e1a41d3e7d1a601111b8bfe4d3593a4ff057898f fs/proc/task_mmu: read the PMD once in smaps_pmd_entry()
-8cfa6ac38c60404e696b431723c2eb299fb682d9 fs/proc/task_mmu: don't read young/dirty from a non-present PMD in smaps
-ba4e9cec75252011d8730478c83c6d149493d866 fs/proc/task_mmu: account device-private PMDs as present in smaps
-243440ae2bfe024aed10c8de009b98f64c4bb370 mm/filemap: avoid retrying faults on uffd-wp markers
-21e4c81ea24deb34e6ec61edfe62854506b713ea mm/filemap: update the folio order range atomically
-1502bae1134d24b4bee0646f540897d5344bef64 mm/userfaultfd: account memory allocated for unmap events
-5ff4950f038c8dee8235aeb46dc14eef6cd6bc8d mm/userfaultfd: drop fork context reference outside event_wqh.lock
-4fb92e6552028543c28325803f2dd8bdc3147a66 zram: avoid rollback UAF in zcomp_cpu_up_prepare()
-85f468bf509b2c4a84a2a52b81866a30f65b5e56 zram: publish streams under lock in zcomp_cpu_up_prepare()
-b5d2c4d2ecef42ab3b8ff0c6abaa3916c5ba4626 mm/huge_memory: set memcg_data before a split page leaves the folio
-991926848ce807ef7497b769451657160d7328b9 mm/page_owner: also check PageTail before reading memcg_data
-182bc8498f0acb6b5a3f89223483101c974d935f mm/bpf: always flush memcg stats when explicitly requested
-3934dec45904e2361fe64f549b926effcf25e4df mm: vmscan: fix inverted free page check in allow_direct_reclaim()
-b4ff73b87d1d7ada2114ea3d528d70ab1d891af2 coda: never point a file's f_mapping at a container's mapping
-e6b664dc32a5fe5c4c689e960afa4604ed87cdc8 mm/madvise: don't declare OOM for MADV_WILLNEED swapin
-aa6ed8fbac74f8c01e0c64b9535c5a98eea7db35 mm/mprotect: fix unpaired notifier start at address 0
-1e8e7d80e0b119d35de6ced7829b693a3242e2df fs/proc/task_mmu: write-protect only with ptrace attach
-1b34ddeb657326db7d3ffb126bc729fd3a012a4b mm/secretmem: keep locked memory accounting until inode eviction
-610f66d25b0f0f5e26a74c1868512465f18838da mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()
-83e6c9229610f62df5bfd73c2fd513493a2880fe zram: allocate comp only if it is supported
-1462194e4914b247bc564fb9cc4ad201c903cd9b zram: validate level before allocation in zstd_setup_params()
-2d47eac35502a62499f9d8cc2409cd22a31d0fcd zram: defer wb_ctl allocation in writeback_store()
-c5d1072447fc22b18e75b8c011bb41b7fd1e4bed zram: remove out label in recompress_store()
-3573c6b5f295d8b304f5a575f9ef84d934d7f521 zram: create debugfs dir after register_blkdev() in zram_init()
-8b292abb478158fda2a966adec4d59113eaba190 zram: respect 80-cols limit in zram_meta_alloc()
-43a563e0cf6d9edaaf64a1e7193e47903648c3ad zram: rename mark_idle() to mark_slots_idle()
-f875eab506ff0b125d7ccf6b97da25281302b834 mm/hugetlb_vmemmap: remove the vmemmap savings boot message
-f26a1e73d7df07d2ad519d263fc09bbec4e8c44c mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers
-8ab1ea3d9f25e81d5699883c414e126d8f8c90da mm/hugetlb_vmemmap: drop the redundant hstate argument
-e776f58f15a11a137010d5113535db7839e3d0e8 mm/hugetlb_vmemmap: open-code free_vmemmap_page()
-b8b5f9d5e4bec83ab037e1703ed9da176e417d40 mm/hugetlb_vmemmap: drop obsolete restore refcount warning
-c86b51d64e33e4fb09e341cdc74b86a563cb032e mm/vmemmap-optimization: centralize the vmemmap optimization support check
-76b34c408a0e0ad79bfcdec901a5ae3c52ce8dc4 mm/secretmem: disable memfd_secret() if secretmem_init() fails
-ab5fa3e8cb8743536d143840350a7421901096c7 mm/mglru: remove the unused scan_control argument of isolate_folio()
-b6291798c2c51738af874717013a7262db7557d4 mm/maccess: check nmi_uaccess_okay() in user nofault helpers
-539411d24603733fd93b719618c3f52a021b1bbe mm/cma: fix handling of free ranges that cross 4G for multi-range areas
-35e6415306b9e522abc930ebf925b98a10f56b46 selftests/damon/sysfs_memcg_path_leak: use common check_dependencies()
-15ca64b243e4a787d630206b01ceec09a5e6d1af mm/damon/reclaim: use age_ms filter for min_age
-b5bfa4df5180aafd99786488d0d564d49eedf4da mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
-2c9d1e1309105594d3d888b48fe03b0293b289b2 mm: kmemleak: do not hex dump objects once free tracking has stopped
-5871d58de5fa5c168ca346ff081f42613d8cedd6 mm: kmemleak: annotate the lockless accesses to the enable flags
-68c54c7a791659b17b599ebc2df6ea5cd7b47934 mm/damon/core: expose damon_has_probe_weights()
-1615ace7fbc6909d29ee9cacdaad75ea3beb4ee4 mm/damon/ops-common: use probe hits weighted sum in damon_hot_score()
-93098195926c85895baa5138bc099d2c803d9ace mm: use softleaf_migration_mkreadable() in change_protection()
-28d7e604b7ea386fd70f35af942cfbd4c9c4f31d userfaultfd: write-lock the VMA before clearing its uffd state
-0ad8063650aad555b52df369f2ca2e74d2a08de8 userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty
-98ba8e8e94eae8480643690a222d0d57f0667fa7 userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty
-08b21c1a66e75a0f779471de2fe650933646fc1c selftests/mm: free the test context when uffd_test_ctx_init() fails
-45c2c84569741f9736dcd31aaa536b82ca1ef44b selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2
-63e39ca32c039d57f1b8c7947eb2db6d8cbcb044 lib/test_hmm: hold devmem_lock in dmirror_fops_release()
-48f4f4396c314d73efd49cd1a0fb7e0f7f10238f lib/test_hmm: serialize chunk removal with migration
-258d9f0d7d31d4318ac9bcbc8851f1bfe881bc1f mm/hugetlb: stop hashing address_space pointers for fault mutexes
-53d61df87451f5d50435d7908631a0176402c7f3 mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests
-a22f54ad20e136b9bd703b2024e81d882b304962 mm/damon/core: apply damos core filter in __damos_valid_target()
-e5bbbfc3c0b68396650f1ae7d905b5732dfcc43c mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible
-2c45e71a0a8cf773a23a58c67c413504b81b08af mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()
-a2efe67c8f39d7bca89988ba0cc4f91d3f60bcb4 memcg: add NMI stat deltas before marking the css updated
-4dda8539d12d8c6346ab589a42456f951d6ade67 memcg: make memcg_uncharge_kmem() NMI safe
-200e40ea76ffa02daa85f0c785351043a9be6547 mm: memcg: fix zero throttle delay on 32-bit kernels
-5aa7bed737d99e75b22ac09fd9ce57ef196ec899 mm: memcg: fix memory.high throttle lost to u64 overflow
-2237d762549c021c5bf9dddf6af73a8cafd8df1c mm: list_lru: index per-memcg lists by memory CSS ID
-ac1205d68ca3a139637512ac1181e388b1cd6f32 mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus
-63f6d28b36edbe2ee9036209e697c6c274bac94b mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker
-769ffbcb9e5b47bd0eb7a6ea2931bdb1402a0d67 mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB
-be22089ce267e8d56d476b9b7f9877e4a3d32052 mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit
-b6ac13ac0d9fee040d989adfd4a2c6f6b5ebef5b hugetlbfs: don't update i_size and ctime when fallocate() is interrupted
-ce14df7b5777fce3c2708a78948f038feb1800e4 mm/memory-failure: fix races when handling free HugeTLB folios
-28185a6a9248e1e0311ecfdc94f7608d38c76270 mm/memory-failure: don't leave a filtered HugeTLB page poisoned
-56a2d3257a3640989bef0de5b72e19b6c71e6afb mm: list_lru: fix XArray node leak at destroy
-c265c9821d0e1a47330f9f7bebf9c359c1345ecb mm: list_lru: charge per-memcg lists and XArray nodes
-b682c70a092330803f7774332501b6e51060876c selftests/mm: check mprotect return values in soft-dirty test
-2df5677c2197e7594a4ec6eada3ac2458faba8d8 hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()
-b144fa215e2a9e66342fa6c226c59be003bf7360 mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h
-26fe2e17a528ff42d611a9a5e2700353b6f06b83 xen/grant-table: reject compound pages in xen_page_foreign
-322afd4163321dff0411c09670364b3e26e129f8 mm/vmemmap-optimization: track optimization state in shared vmemmap pages
-17a68ea90cba61cbe7e02b6a2dd180ce12cfaec5 mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized
-ca7dad39549f6ee8ab248a35c2f4b306f64202eb mm/vma: fix mk_vma_flags() failing to constant-fold
-0ecd3fbf8223626097f6bb0d4c8c86cd7215fc54 mm/vma: ensure constant-folding of VMA flag operations
-f2ebef8b61d4772627720bc8ddccc9bf1c565942 mm/damon/paddr: skip non-LRU folios as a whole in pageout
-c0212590eb0808096f70b122c444fc6fb5ce085a mm/damon/core: skip apply_probes() when no probes are installed
-55732b355519c8d9a042d82264897432ffdb6300 selftests/damon/damos_quota: skip the last sample when counting exceeds
-a312666ab6fecfaf4a2411ae6816709ad025f5b2 mm/damon/tests/core-kunit: add test for damon_call()
-fe3c648d84bf4ed80d29e7ee415ae2cee81977d0 mm/mmap: free gathered pages before MMF_OOM_SKIP
-b9e3d05412499d6c0eca7695922c0dc67a28b1f6 mm: cachestat: count each page only once
-f1330aeef07540d5b9cc4347bd771e04f1cba6ca mm: cachestat: restart the walk after each entry
-e794163f49053947a48ec1afc190a3667588240e percpu: fix contig hints that are too low
-4ccb2b0d3da3d186fff5503694bf290acf39a322 percpu: search the whole reserved chunk
-b71982d08e1e18aa9a0f3b64b8f088c6b54b741e percpu: queue the balance work on an unbound workqueue
-3057f532d9b85b9776901eceb58265521a211718 mm/memcontrol: drop unused vmscan tracepoint include
-a288934430fd835e80a95a4d9436b1da92feb1dc mm/vmscan: move vmscan tracepoints to a local header
-bb60fda0e0187133996253da47c5fd4c2222f741 mm/vmscan: move struct scan_control to a dedicated header
-a285fe79dbf34929e5e8cb2dc426fbd2577f701b mm/vmscan: pass scan_control to the vmscan tracepoints
-95687eac46a7e67833d5719493346b9fdcdd6508 mm/mglru: add tracepoint for scan_folios()
-cfe6858f0284d2f0cab4bb29205b5c260e3d737a mm/mglru: add lruvec_gen_size() helper
-a079481c26f53b89d1cdf63d88a92fd3ddb0e780 mm/mglru: add tracepoint for aging
-82d5eb158e506658541c8bcf357360c239dc79d7 alloc_tag: add trace events for tracing allocations
-8c5abd1ab561311d70a853e909c6fec45eca7a82 alloc_tag: introduce IOCTLs to toggle allocation tracepoints
-48e7b858283a8bb8de33eaaba636c5d5a5c8c06a alloc_tag-introduce-ioctls-to-toggle-allocation-tracepoints-fix-fix
-945acf8eb137cd743c025389fa9188e8e972d6a4 alloc_tag: force inline the allocation tracing check
-bf52f80252785180a49f98fc3288a28e92890075 alloc_tag: add a flags field to allocinfo_filter
-1a4b90b1b8d59327db9ea0256b1c6151c46ff7b3 alloc_tag: extend allocinfo_filter to support tracing queries
-94a714ff9b3740d13a8a88b98f6238eafd9bd788 alloc_tag: add a test for trace state toggle and filtering
-3a14efb375ab6e7566bb6232a9e375fff27bcd5e mm/mglru: report evictable sizes per type
-922896d0ca596edfe30cc5a28362e2a7464a7ff9 mm/mglru: extract lruvec_populated_min_seq() helper
-d23c14a890baa590966fb5cccdbf0ac72487cc10 mm/mglru: reclaim from the oldest populated gen
-103f8b29978c75d45a0bec8f4ba4d119490ca218 mm/mglru: lift the forced protection of reclaimer
-0e535acf42802e8b94345469a2f23be830d8bfce mm/mglru: skip zones above reclaim_idx instead of rotating them
-90143ecb8fe2452ab72d98aa3ac9b8e41b7aa4a6 mm/mglru: return for unavailable anon reclaim earlier
-b91526ddbaf81daff19c107c85f62e009d893f4e mm/mglru: balance anon and file scan budget by refault rate
-6daad7ec826b150ed78478c96acab8334f0698f4 mm/mglru: lift youngest gen protection for higher priority
-168fbe2ed626c182518943b886b79cf78f0c28e7 mm/mglru: avoid placing rejected folios below populated gen
-4e616ba2be3f6b01471cb18fdf73cfa5ab6de7cf mm/mglru: run aging when pages are rare outside the youngest gen
-b1fb56907352020a20602e2c0c566c07be16ef3c mm/mglru: run aging when one type is drained
-8984ca505ccae3bf0d742ad582912a6027c30bd9 fix-mm-mglru-Run-aging-when-one-type-is-drained.patch
-3a57c74c6742beee2a94515605ad797ce51064d4 mm/mglru: restrict eviction accounting to eligible zones
-d0a4d4deff1a27318390307f98405fd95956a113 mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq
-fb7073eeff1d0a16751b7a59bdaeb84d47153fbd mm/mglru: avoid prolonged anon reclaim with swappiness=200
-31de11d10e72c30a6efb96ba475e8908e9cbaf39 mm/mglru: make swappiness=1 file reclaim more aggressive
-b1dbde7ad6964b71cd96c9deb763ed1ecea3644f mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation
-300ed3c5da21b233a8655b6ef437847b52760657 mm/filemap: convert fault and readahead logic to use vma_flags_t
-1801fd30c5a1705309c6a671627027491d456404 mm/madvise: convert madvise_vma_behavior() to use vma_flags_t
-4e5acb842fbb29a44dec8bdeaf5c3e02367faa0e mm: convert miscellaneous VMA flag tests to use vma_flags_t
-cb8c84a3deb03a2a401d807876cbf27c85324608 fs/proc/task_mmu: convert VMA flag tests to use vma_flags_t
-d27e9e4bb59ca68a0f5fa2bacf99149bb2f97ed5 fs/coredump: convert vma_dump_size() to use vma_flags_t
-031ca913ec478192e5c5e9a9c403a4460a2968ed uprobes: convert VMA flag tests to use vma_flags_t
-ace18339e6d582e6909f7197bdc9c966149afca9 perf: convert VMA flag tests to use vma_flags_t
-84a3f6633cb609b0e60fdb9ed3c62767282ee27d apparmor: convert VMA flag tests to use vma_flags_t
-3d46ed03f3ffa14b00be05aa65440022868dd05f ima: convert VMA flag tests to use vma_flags_t
-cc6f20d1901d1e2bce829cc01ebebfacbacf3c48 ipe: convert VMA flag tests to use vma_flags_t
-a38150f4f5a8133b97b4bea5079a7d65d4849b8d mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
-dfe750a326d4c6df89404b18ab90c5eced60d2e3 mm/vmscan: scope freeze writeback skip to the reclaim target
-50eb7e574dca28b8076c04e259f7c2b262ecd026 mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix
-9de2001d9b8efdb9ec9482685ad711b95c631b72 mm/mglru: pass a seq range to lru_gen_add_folio()
-97fbc26151bc11edc295fcc430533a7a45564985 mm/mglru: deactivate anon folios into the oldest generation
-c40a737e336a6323bc4eb74fb927e1e9b5bc7bd3 mm/hmm: refuse secretmem VMAs in hmm_range_fault()
-1691a2d571b1181d9862c29f016897a2c347cb43 mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix
-16d50ac0db049a1b60fe257e358100ecebfb98a5 mm/mglru: count all generations as evictable
-1dacdcce0d073fa10cdd7d1970240de4287356d2 mm/mglru: test PG_lru before taking a folio reference
-12d2f146b72ba8bf4ab54c6facd4ab6fd8273e3e mm/mglru: report root reclaim to memory.pressure_level
-aa77295ff97de4e300b8b18c83165ae48ce47bc0 mm/hugetlb: restore the reservation if vma_needs_reservation() fails
-cedb8d722e0d0b16a47e29fd1208acb7b48e29dd mm/hugetlb: restore the reservation when racing with another reservation
-6d90b0804b66c89a97cfd4a0c4aee9d2ee53e52b mm/hugetlb: return the reservation to the subpool on error
-b7092bf6227c5ccb2281cbcd8476b9c0c8760607 mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()
-e3524aca0c92bf34f57210a1c80870b20021eac8 mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking
-7a651244ba2e669a39a3c8db7a58887a42619fda mm/hugetlb: always mark new page cache folios migratable
-37422207ce54afd2398d9d8eb9102ad792aa8d27 mm/memfd: mark new hugetlb folios migratable
-e661e2d1a1c3a2e7aa5bf9a46964839014b87c50 mm/hugetlb: free surplus folios of other nodes on free
-590eede7555cf2b71aa6bf5b8e642087b82ca646 mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it
-38a3e78f02fe6424a6bcefece8f7684972cdb8be mm/hugetlb: fix truncated copy result in UFFDIO_COPY
-57ae878b98bd2d6c8bbdd84aa751db3a7ab5c0e2 fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs
-8e37a3656b6302c5fa0889a28ee4c65b61abfab6 hugetlbfs: fix integer overflow when punching holes
-35738e860107af75a217036ed36b53d51cc69d46 hugetlbfs: don't zero poisoned pages in a hole punch
-dbdc95f8394c4baa87e3be81adf2626cd0d34939 hugetlbfs: fix deadlock between hole punching and memory failure
-e310064e0c627bbeb01040a34f329d95bd425884 hugetlbfs: don't overflow the pseudo VMA address in fallocate()
-a178ddb9b1fb7447d1a576cd80e5a7e9f159b63b hugetlbfs: don't overflow the end of the unmap range on 32-bit
-e04c5bc9ef8d933586b69652c2b864e101a4c4c8 hugetlbfs: recheck the vma range after the lock wait
-062dc7f6d8d48362dd230f9219744f0df0a142eb mm/hugetlb: don't zap non-present entries when unmapping a folio
-165eb41f123c7598d4ed819215e9b4f79313d1ca mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON
-ab56632f3781bc2be1f6da85a469f9ddec26c55d hugetlbfs: seal SHM_HUGETLB files against growth
-444ec41bb1abbaed180602d14dcb2e9cc91fbeed hugetlbfs: zero all hugetlbfs-specific fields of new inodes
-60b2dd9a26a2dcfee437500d7f2aff80c1c86961 mm/rmap: don't fail unmapping hugetlb folios from private VMAs
-549f374829bbbf5d19b644400a04c1d559a6813c mm/hugetlb: only check PMD table sharing for PMD-sized folios
-fb90f8ee1f63209403242de49d2afbdd5f78484b mm/migrate: check hugetlb PMD sharing in move_pages()
-8b2243619e88ae69efb6e7d2fe3c566ab206dc63 mm/hugetlb: don't share page tables of a VMA during mprotect()
-c2ecbb94613f4dcdc79b1ead068103c13952b25e mm/hugetlb: don't unshare PMDs without PMD table sharing
-d3fddf7b79d494ffffc760deee9005e324b3a005 mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails
-dc85a6ad3b36c6af2e2f186f6fc552b3a1bf327c mm/hugetlb: count migration entries at fork and unmap
-cf0400a08bedc30e9d925d4db4a7d91246099c1b mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared
-1e987bea2fdbd50f9a4323397b4e04ee7b0280bb mm/hugetlb_cgroup: track in-use folios per cgroup
-3edec0cf33e762e0fef183f2cc2ebe873eab00c1 mm/hugetlb_cgroup: charge faults to mm->owner
-37ef76a69f0087d774d1febaa41304e3f790cf45 mm/hugetlb: resolve protnone faults without a uffd bit
-98c1bda68f1188b5f738e5aab8dc605d0b8d530b mm: memcg: always move nr_pages on reparenting for all zones
-a4d6a70af98aaca18f69a599a926eff060d9f2f9 mm/memcontrol: allow update of LRU statistic without holding LRU lock
-2a4c4f0bd04a69bdeef60b16d11c6a0b85addcd3 mm/memcontrol: avoid potential counter leak when reparenting local stats
-dc50db62c0e5648e8320438ac3397befb962ae4d mm/memcg: add folio-based lruvec live helper
-8853cfb7a8487afc1d6449e60868d0be991ba161 mm/mglru: rename the generation offset in lru_gen_folio_seq()
-e2cd3087bb530412ebb00c1e92741920970eeae9 mm/mglru: make generation page counters atomic
-05f9f6fd82325b4883813dd800df3f7f7454509c mm/mglru: skip the flags cmpxchg when nothing changes
-255ed68b3267368b44bd3bfdd7659d642f18e683 mm/mglru: frequency guided workingset promotion (MGLRU-FG)
-c934e80c8e54470a0680005e39ae2ff5b380a98e mm/mglru: make folio lru referenced times count a generic API
-cf9503f4b29795666c01008b03034733742c8163 mm/mglru: move add/del LRU size accounting out of lru_gen_update_size()
-8c9719a2c7b12de99ddc6634de1639a9850bb0ef mm/mglru, gup: mark folios referenced via a fast helper
-78d4f27e19872663f1d1d6b93fa27e780d1e7487 mm/mglru, smaps: convert to LRU refs based operations for MGLRU
-89f58a9886389f2395db910000094abaadb6dda0 mm/damon: convert to LRU refs based operations for MGLRU
-bc4ec4b33dd77392278193c322f8d8f0c9f0ebc8 mm/khugepaged: convert to LRU refs based operations for MGLRU
-2e95ada4b11c0d7d0563555ae91c555b30e47dd8 mm/madvise: adapt for LRU refs based operations for MGLRU
-9f09b2fedbf72f1f5f7939e50856cbd86a040bf6 mm: factor out folio_mark_accessed_vma()
-da6a2e234fed7236b846cfc0ddbe2b3b6efdf084 mm/huge_memory: mark folio as accessed more accurately on split
-99bab4c00a0df95f0293e77517d6f0cf7a16de9b mm/mglru: make PG_workingset helpers work based on folio LRU refs
-c30dfeb604fed34bc51f1e2f547945c2070acb08 mm/mglru: folio LRU refs based active/inactive number accounting
-78da1b40481b2ecd14acffb3e140c99c4c07ac30 mm/mglru: make folio_inc_lru_refs lruvec lockless
-52c7a1c6d8d123e9bca7f181ea4c6a95c35920f7 include/linux/rculist_nulls: add hlist_nulls_add_behind_last_rcu()
-e9bd7201f53edab667b0823e7a25c6deae31e7b0 mm/vmscan: move code to lru_gen_{add,del}_memcg()
-f7dcbc394a06da9fcf26da2359f35c584bb2ee2b mm/mglru: cache the last memcg node, make tail insertion constant time
-42bb7cacd6ca927ae0a3af19a8565316b8b36ebe mm/mglru: avoid redundant rotations of young memcgs
-345652d5ae88c8db7fa08e1890a9ab251bd77675 mm/mglru: reschedule between memcg reclaim attempts
-184c86de3195959ec076459551ca6246c52c2e40 mm/hugetlb: serialize subpool release with folio reserve restoration
-33197452073eab54563c44ab283c2f13485483e5 mm/mglru: fix the outdated can_swap field of the aging command
-f8f1e8321a5fc919922f22eed5ee574afb291975 fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch
-4af8c79c8cce18095ea5b97d6914792ea2f4d4d4 mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()
-08973f067ad9a060e882c4ad666d6820f190c492 mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure
-a352e2e9b149ae941e1eb39d4eb8e3f40115042e lib/test_vmalloc: check vrealloc page counts and data ranges
-7f98576935782f70bd4e8d25a6e84f521cbc9b76 mm/execmem: make sure freed memory is removed from busy_areas
-9a61d561d80eec95728169967f5f4531755f1e41 selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions
-a27a29f7cbf05abf195deeaa7583dba7bd452a96 mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap
-c5a59ec98de8c7bcbc95381d35f5176366978850 mm/hugetlb: use vma_test() for reservation flag checks
-b2874aeeca73759b8480b785e9f309c1e2cd1d6f mm/sparse-vmemmap: use page-table constructors for runtime tables
-db78b2a3aa9456f76e6a40897ace303e834eabfc mm/sparse-vmemmap: align page-table helpers with core MM
-48d86fe3e2cce07b6dffc28372b5804e2a2d9525 mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate
-d2205e140bb65257ac4330ec8e8cda078154186a mm/sparse-vmemmap: support PMD mappings spanning sections
-40f3234e28992076093d9191c6db53151b4bc905 powerpc/mm: remove radix-specific vmemmap PMD overrides
-c920caa470e0a705e5957bb433c93009d981202c powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix
-1e08e2fd923b266c122acf702e90887a85b6d818 powerpc/mm: fix uninitialized ZONE_DEVICE struct pages with PMDs
-6962380cb34d9dcaec5180be12516dfc24007989 powerpc/mm: reuse generic HVO vmemmap population
-bdfd830645466a1dce3e4e628132e6d3476bda08 percpu: skip sidelined slot in pcpu_balance_populated()
-2920a7c751f093ca3f215afdfe9e796831333fda selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-3c5916b2bf7be7f5113cfae5f18338ffe2d9e6ac selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-763005df8702bf7cd9965f1ff10f0033a5369e6a selftests/mm: restore hidden hugetlb reservation scenarios
-a3b964215acb2856dd2db8cbec303bcb79280ded selftests/mm: fix and enable the multiple cgroups hugetlb tests
-77a09d5f91a036daa2be4fe4d9ae2bf450f440a3 mm/mglru: prefetch the previous folio in scan_folios()
-b609f731aba62878e0d7077f9fe88c7acebac2f6 mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
-98f30421e3b6747a422ebe28b6800b9caf84127a mm: zswap: add folio_memcg_zswap_writeback_enabled()
-bc42ae8d280c910250cca7ce7b55101adaf6ef27 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
-88953aca5c3f5346bd97f3691b4ffd820689c89b mm/slab: do not check the cpuset if !allow_spin in get_from_any_partial()
-37db8cb4e1083473ca0a8d7c3f7987b65446e480 Merge branch 'slab/for-7.5/kmalloc_nolock' into slab/for-next
-f0e8b62eb4b7b75fc21dc51ab82fa6f44e31bef3 Merge branch 'slab/for-7.5/slab_tiny' into slab/for-next
-97afa07773be097f019aefe474d7a7f5ff58a3ea mm: shmem: exclude swapin-error markers from swap usage
-1a933536385c7ad4c18240a03385d8c0800b4fef mm: shmem: poison the full folio range on swapin error
-4f219eaecd02ec8c2f98d05be1a5587bc22b203b mm: shmem: retry swapin when the swap slot disappears
-affd6d6d03586e5185c54d5d2ce512492ef76cdf mm: shmem: avoid NULL pointer arithmetic for casefold flag
-d471daa94b59d6c855c1525a7d84b3e5c7182905 mm/mempolicy: use the untagged address for the home node VMA walk
-d9fdc612f85534213d7f8ff40eb33a0211e302d9 Merge branch 'for-next-fixes' into for-next
-8380d6da1ce3572d67c621403ea2f443c990ab89 Merge branch 'balloon-7.5.misc' into for-next
-85ec50a9089c40ad040fdc1059cec1aea8b0868c Merge branch 'core-7.5.access' into for-next
-1eb038cd54084cd595172944c446a80153f175cc Merge branch 'core-7.5.folded' into for-next
-46b88e4c39ce579ca06b5c69c8d6eeb89e9c6994 Merge branch 'core-7.5.misc' into for-next
-e59c30202a076ef163af7a1c5b647d52660956d7 Merge branch 'gup-7.5.misc' into for-next
-43219d8b94d82bf27e399edfdb4e96726173b530 Merge branch 'gup-7.5.ptebatch' into for-next
-2a45e865813522b7cdc48634ca71f5cfc268aca9 Merge branch 'ksm-7.5.misc' into for-next
-06a14972af8016c10e60505efce138fb48ad6438 Merge branch 'memhp-7.5.misc' into for-next
-9d8bc7f9362e5306d615591502013a5284257a05 Merge branch 'mempolicy-7.5.misc' into for-next
-074e1e0f8d454385b61c467ecde720b7118cf95e Merge branch 'mempolicy-7.5.shared_policy_limit' into for-next
-df3533a9790dbb8de271147ff43d61994fed5f98 Merge branch 'migrate-7.5.misc' into for-next
-4b1ef6f17f19116b933f3b2bfc6b1f8ef646418f Merge branch 'rmap-7.5.misc' into for-next
-a14977c5a8c15766887c08eb463686834d5475ac Merge branch 'shmem-7.5.misc' into for-next
-5c05274b2f45e48d714ffe012533f104d3d67d5f Merge branch 'thp-7.5.misc' into for-next
-91894f9870478b19e620ed1f47e98a5490bd6831 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next-fixes into for-next-fixes
-e95016ac7813e189c299b172281987089a3c8f74 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-f606fd0b2a67e15b83dad952b7d895d04ba1b5cb Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-3a96c87602e4523e2de3c6903a0f271fbc3886b5 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/page_alloc.git page_alloc/for-next into for-next
-e5440e899fbfd86213af27a1a3613988fa6a82cb Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/slab.git slab/for-next into for-next
-23cfb41799f7264bcda364e063084492e3216b8b Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memblock.git for-next into for-next
-31b60949ea71eecadbf8d8b4b85e788afe480be5 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
-05ed582c49aaaeb12ff4fae6c02938a3c1f82896 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-new into for-test
-da23e182e6a803ccba376cf2f248bb2d48ada419 Fixups
-
---===============8739456389244532403==--
+--===============8615911586874672682==--
