@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4347168394513372561=="
+Content-Type: multipart/mixed; boundary="===============8796904151597742864=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:00 -0000
-Message-Id: <179686722081.3709653.16425124117064560372@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:04 -0000
+Message-Id: <179686722447.3709881.17866361168516793633@gitolite.kernel.org>
 
---===============4347168394513372561==
+--===============8796904151597742864==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,21 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-7.0-2
-    old: 5ff17c9f418b75cccc1c5f58ce056cecd8bba7a2
-    new: 990ee5b489f3ddd52e11909b20f624c41955f060
-    log: revlist-5ff17c9f418b-990ee5b489f3.txt
+  - ref: refs/heads/kernel-6.12/nfsd-vfs-7.0-rc1.atomic_open
+    old: df10572c8c34e200171ff06852678593714745a5
+    new: 405371fbaf5140a22c2705a57f07345b2a99d48f
+    log: revlist-df10572c8c34-405371fbaf51.txt
 
---===============4347168394513372561==
+--===============8796904151597742864==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5ff17c9f418b-990ee5b489f3.txt
+Content-Disposition: attachment; filename=revlist-df10572c8c34-405371fbaf51.txt
 
-22d29967e7e87b77835a46198fd774bec000b843 memory: tegra: fix device_node leak in tegra186_mc_probe_device()
-a317bbbbe7ed0e1a19e6f098f6fbd363d9c89499 irqchip/gic-v4: Clear the domain and fwnode pointers after freeing them
-bc6ada40e4742be533039dd2cd7bd8f9cae7a7f4 irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure
-2dc94fdd2c3ccfb1b894b721ff97b2662e10b3c1 reset: scmi: Set the device for the reset controller
 82e3214346337c9094fefb2406c900b842bdee66 irqchip/gic-v4: Use a separate lockdep class for vPE doorbell IRQs
 bb4376862d1cb4b50a9de76f50fb9aa467797e05 drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
 63fdd9fed03cf4d2d6cef039520477dd1cfb439d selftests: drivers/s390x: Select uvdevice tests using the target architecture
@@ -1050,5 +1046,9 @@ b57b9c2eb8e53a6b69e17b39afa12d9a37473d6a NFSD: Add support for XDR decoding POSI
 da1f78cc2cbbeec3fee0d9d5384f6fe9b7d2d615 NFSD: Add POSIX ACL file attributes to SUPPATTR bitmasks
 88186660bfe69c3d6750581f8893986020463bf8 nfsd: report the requested maximum number of threads instead of number running
 990ee5b489f3ddd52e11909b20f624c41955f060 NFSD: Defer sub-object cleanup in export put callbacks
+4511e493f7e549d6bfba8a28241bd46e90757bfa VFS: move dentry_create() from fs/open.c to fs/namei.c
+68a10366c6a42ad032ffb6ac5a8f1a1c9c2e35e4 VFS: Prepare atomic_open() for dentry_create()
+8580ee58066e0c43653995785c23e505b932c983 VFS/knfsd: Teach dentry_create() to use atomic_open()
+405371fbaf5140a22c2705a57f07345b2a99d48f fs/namei: fix kernel-doc markup for dentry_create
 
---===============4347168394513372561==--
+--===============8796904151597742864==--
