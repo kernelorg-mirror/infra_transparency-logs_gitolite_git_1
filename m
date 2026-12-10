@@ -1,27 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 10 Dec 2026 21:44:48 -0000
-Message-Id: <179693908809.871553.17207585671229437007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 10 Dec 2026 21:45:12 -0000
+Message-Id: <179693911242.873381.15826324288683401274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 user: broonie
 changes:
-  - ref: refs/heads/for-linus
-    old: 494632a5e4f03af1aa7b1d0be9a3e38f6490243f
-    new: c187bb58a2ca5e15b9fa53c96d066958477224cf
-    log: |
-         c187bb58a2ca5e15b9fa53c96d066958477224cf ASoC: fsl_sai: Enter cache-only mode before disabling clocks
-         
   - ref: refs/heads/for-next
-    old: cb478268d364b8a7123469201193dcd479b8beda
-    new: 4db3a98cc4a83871c5cf8ad64f8af01c64815de0
+    old: 28245317915fca6083f029aa48891b4bf586fc2f
+    new: 10eb184050eeae1661a69eb59b8094633d1a9e94
     log: |
-         c187bb58a2ca5e15b9fa53c96d066958477224cf ASoC: fsl_sai: Enter cache-only mode before disabling clocks
-         114cf7a7116cfb552b1869941eacfd282fe04a8a Merge asoc-linus into asoc-next
-         4db3a98cc4a83871c5cf8ad64f8af01c64815de0 Merge asoc/for-7.5 into asoc-next
+         e73827450243c9142d17aea3e806e45116e0f629 spi: MAINTAINERS: Drop redundant spi list from drivers
+         fbbc46c3e54d835bd7315d45b366b85e21b03890 Merge spi-linus into spi-next
+         10eb184050eeae1661a69eb59b8094633d1a9e94 Merge spi/for-7.5 into spi-next
          
