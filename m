@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5204417171126791800=="
+Content-Type: multipart/mixed; boundary="===============5870289413377192857=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:42 -0000
-Message-Id: <179686720278.3708756.9800314917236229802@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:46 -0000
+Message-Id: <179686720675.3708937.3898948637384493926@gitolite.kernel.org>
 
---===============5204417171126791800==
+--===============5870289413377192857==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,49 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.18-3
-    old: 91b1b613d89160a776016e172e79d61b347c1898
-    new: 5b9056a3a93b96429680797b3a7db0e7fcc48078
-    log: revlist-91b1b613d891-5b9056a3a93b.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19
+    old: 33e965c0c0b0b0e494fdb8555b9846f7d00de84b
+    new: 8aaef1a5e66e25e726486984baa7f26c4fca7b94
+    log: revlist-33e965c0c0b0-8aaef1a5e66e.txt
 
---===============5204417171126791800==
+--===============5870289413377192857==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-91b1b613d891-5b9056a3a93b.txt
+Content-Disposition: attachment; filename=revlist-33e965c0c0b0-8aaef1a5e66e.txt
 
-542c8f5a25a794d17191ebdea5986894f5d439e4 mm/mmzone: read each zoneref slot once when filtering by nodemask
-0187938be2cd8801bbb42e659c319e6072175a00 mm/page_alloc: retry allocations that raced with a zonelist rebuild
-906e03edb197ffb54f85a72da9a18575d0c59b48 mm/hugetlb: retry the pool walk when the zonelist is rebuilt
-198b8f68acfba960618cbc9fba1a713369c08e12 kprobes: Fix error return and slot leak in __register_kprobe()
-ccf6f7712822d2527dc914081e8339214af2a921 page_alloc: allow migration of smaller hugepages during contig_alloc
-e95cdae2f27991bd1c7a2065f3b3fe5b09b83090 mm/page_alloc: retry alloc_contig_pages() when the zonelist is rebuilt
-ff62f86fba659abc179b21fc9f9a8416177287e0 mm/page_alloc: don't undo another isolation in alloc_contig_range
-4427486591056b051e559259874ef822412655c0 mm/page_alloc: remove the zone_spans_pfn() check from get_pfnblock_bitmap_bitidx()
-c3660448b1e65e0723e5e927dbd1e786285cebad Bluetooth: L2CAP: Only accept LE responses to outstanding requests
-aceda42f2d8fa20de3f8d4a5695f3d7dfdcfdea6 kprobes: Validate re-registration earlier in register_kretprobe()
-97791b32f0e259c7c9ac3c6705a3e3189951fd3c kprobes: Reduce preempt disable scope in check_kprobe_access_safe()
-af235c01d3fa099acc157a6aa35f2f4a9b5542b4 jump_label: Define guard() for jump_label_lock
-5576ba0c6a553abba8cba429513f1a9b2175a00e kprobes: Use guard() for external locks
-b2c3b6b59a7ae3134c516563856d1115f5a89a55 kprobes: Switch ftrace ops when adding probe with post_handler
-bb17cab40f3f52f1968eef9602b9bd9c0c497ac5 net: warn, if pf->create does not clear sock->sk on error
-b833eb5c9d03a5d541b0df1e0c2d0ce642cc63d5 socket: Print pf->create() when it does not clear sock->sk on failure.
-06b9dfa0dcb4415f37b76348f2c7446d53fe1a1d netfilter: nf_dup{4, 6}: Move duplication check to task_struct
-ce171e301eb0af403e886b2dbb61f82810483345 netfilter: nf_dup: preserve guard across NFQUEUE reinjection
-cfcfe84e31cfcfd28e98511de49f37d2345fc751 vsock: do not leave dangling sk pointer in vsock_create()
-e85e7a18e83bd629b342b8e6140ed7bb022fa330 cpufreq: Introduce policy->boost_supported flag
-2703e8577d38e99911bb1e87f7106e5fede20145 cpufreq: Avoid redundant target() calls for unchanged limits
-8b8506580092571963a0a37e776709b3742375c9 cpufreq: Fix updates of cached resolved frequency and index
-46860827fcc1c0f71f842ddb3d20227ee202bc5e sched_ext: Fix ops.enqueue/dispatch() calls before ops.cpu_online()
-43c3532c9e4fff735a4f7471612767d2f82eb522 Bluetooth: l2cap: defer conn param update to avoid conn->lock/hdev->lock inversion
-0f4a57e44c243bc7782686805df4d6caeca758a5 Revert "mm/hugetlb_vmemmap: fix incorrect vmemmap restore in rollback"
-58d30594a34ee9f9301493d04437cafc2816d041 selftests: net: reuseport_bpf_numa: include stdbool.h
-99ef6f58bdeadceb0ee2759870955995967a854d smb/client: Prevent error pointer dereference
-171b9e867e457d211075a3bb0c9fb4af402417f5 smb: client: validate descriptor headers before query result allocation
-1ae3ce311c158ca4bc2cfa7bc192b799550d13f7 dm cache: validate the discard block size before narrowing
-32ca96f32e3a063a3fce3f5382eaa5c99f1dde67 dm: fix use-after-free when dm_get_device() widens the open mode
-34361acc1d05783487c8d481053b7e76e261c906 dm: fail a REQ_PREFLUSH bio with data when its preflush fails
-45248248db163dc7c8b19c858d12642203967e91 iio: adc: ad7923: add the AD7927 to the SPI ID table
 4725d341cf284625414d925b6426fc1f9141a4f0 iio: temperature: hid-sensor-temperature: Use per-instance callbacks
 5b9a6f177d606afd13532bed6a0f7caef0325cda ACPI: PM: Avoid initializing power management for absent devices
 8501766f86c2e665bbf7b5ac8088daee45166a56 Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
@@ -1050,5 +1018,37 @@ ca015a5759ce821258836f03e09e06fee1240810 nfsd: Avoid strlen conflict in nfsd4_en
 cd9cb6c92c149e5a6e5222dd5902d0e9b5a1eb4b NFSD: Never cache a COMPOUND when the SEQUENCE operation fails
 9966f287a5ead7bfd9bb8fed7158cfe8ba50da21 nfsd: ensure SEQUENCE replay sends a valid reply.
 5b9056a3a93b96429680797b3a7db0e7fcc48078 Revert "SUNRPC: Make RPCSEC_GSS_KRB5 select CRYPTO instead of depending on it"
+3000fbcd25be8f3c58e49e1c3e23b638316a470f nfsd: switch the default for NFSD_LEGACY_CLIENT_TRACKING to "n"
+4c313a0ef5009385e129565118bda539f9495700 NFSD: Add array bounds-checking in nfsd_iter_read()
+3129add486e0164b8660f26f9ce7b56bf1ef0f1e nfsd: delete unreachable confusing code in nfs4_open_delegation()
+0e4c3f68c96a1cb7544df694d40a52383b0a3804 NFSD: Update comment documenting unsupported fattr4 attributes
+b710d7b4618264bbc32ffb63df1ce7d4e1fb5942 svcrdma: Increase the server's default RPC/RDMA credit grant
+9733f141305b570624400b684620f22681b3d4ff NFSD/blocklayout: Extract extent mapping from proc_layoutget
+7bdc77adb0a69934e421b28d80aeb2540acf422a NFSD/blocklayout: Introduce layout content structure
+eb76ac5c222e89b8e0d0f60dc2af4c569192960f NFSD/blocklayout: Support multiple extents per LAYOUTGET
+a4bc327108db68faa01c5c8f1c83480fd85b57c9 NFSD: Relocate the xdr_reserve_space_vec() call site
+f0010722060b4d8805397a42c81ac0e52c73b3ab NFSD: Implement NFSD_IO_DIRECT for NFS READ
+a225755f4e19cb54aa505d7ec2bcd736270790fe SUNRPC: Improve "fragment too large" warning
+0a0638132937fea79cd70ba8fbcfe163cd696ad7 NFSD: Add a subsystem policy document
+a3ac37b057785126315dee0484a5c0276e791ef6 NFS: nfsd-maintainer-entry-profile: Inline function name prefixes
+c62999f41708d42343ea18dc05b8ae5a59804f84 nfsd: stop pretending that we cache the SEQUENCE reply.
+4138d6d42514dacb93f5ae75cdd7b3aa0bfb4520 lib/crypto: md5: Add MD5 and HMAC-MD5 library functions
+fccd0092715d10950b46b74251288c476a9a49ed crypto: md5 - rename the shash ops to crypto_md5_*
+1f047183f57ce71ac134345684ba14e49d3c0990 nfsd: Use MD5 library instead of crypto_shash
+8c3c6992751211952052a0702a75abf92a739a8d MAINTAINERS: add a nfsd blocklayout reviewer
+fb51d6929f38602e0246b928534481791977792e lockd: don't allow locking on reexported NFSv2/3
+06051ef6f13b9b031fa1697f976600df7ad6d920 xdrgen: Generalize/harden pathname construction
+11cbbdea904cda9375cf04173aa434b7c909c45f xdrgen: Make the xdrgen script location-independent
+469b8b3c978904f0aff658f81b6e9f0d7c489a81 xdrgen: Fix the variable-length opaque field decoder template
+35c5de7902fbd8151fd9ca8a2df7ac49bed85b31 xdrgen: handle _XdrString in union encoder/decoder
+3a93ea4df0ef1f02ecbb2d3e3fa1d0a5ca251165 NFSD: don't start nfsd if sv_permsocks is empty
+472dc98bb5cfb21fc5aa30c6ae51b61058d38b02 xdrgen: Don't generate unnecessary semicolon
+ec8ffbc0df7bb3f2180339d8678187b714a7758a NFSD: Add trace point for SCSI fencing operation.
+89097075a2fe164217833bb22971870846f1f45f NFSD: Make FILE_SYNC WRITEs comply with spec
+610b5488d5c2cd705e0fd0f7834a3869249abbcf NFSD: Implement NFSD_IO_DIRECT for NFS WRITE
+ba64816684c8da3291d8a033897c25e3c07f525d NFSD: add Documentation/filesystems/nfs/nfsd-io-modes.rst
+982b96e7db2d32a61f0b83459d5f88000ce3183a NFSD: Add toctree entry for NFSD IO modes docs
+20825ec3a9032a6327f8d12f180197d2472ce07c NFSD: nfsd-io-modes: Wrap shell snippets in literal code blocks
+8aaef1a5e66e25e726486984baa7f26c4fca7b94 NFSD: nfsd-io-modes: Separate lists
 
---===============5204417171126791800==--
+--===============5870289413377192857==--
