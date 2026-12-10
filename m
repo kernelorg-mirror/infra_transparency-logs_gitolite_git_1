@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6726788288062482714=="
+Content-Type: multipart/mixed; boundary="===============2111723183503125609=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 04:22:11 -0000
-Message-Id: <179687653110.3886584.1230667029185570337@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 04:22:16 -0000
+Message-Id: <179687653607.3886815.17856938149016611489@gitolite.kernel.org>
 
---===============6726788288062482714==
+--===============2111723183503125609==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 1024e4de7c47b77762da978a0afdd7a38cfab44a
-    new: 94fcddd7fbd85c39db8529d472e9f47805765d65
-    log: revlist-1024e4de7c47-94fcddd7fbd8.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: bfffc6517b0a650b3cfd1ef83b09016bb839ca7f
+    new: b4ea2ab677b11ff873e027301a86e1aaf960d0a0
+    log: revlist-bfffc6517b0a-b4ea2ab677b1.txt
 
---===============6726788288062482714==
+--===============2111723183503125609==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1024e4de7c47-94fcddd7fbd8.txt
+Content-Disposition: attachment; filename=revlist-bfffc6517b0a-b4ea2ab677b1.txt
 
-f5ca786c02126c61aa030b16eb64b6820483c1e7 NFSD: don't recall a LOCALIO client's own delegations
-fa5b4eee1b3fca85e49930449f5800f1cf79d0cc NFS: tell nfsd which client a LOCALIO open is for
-b3c8f930259d821dccf1e68d134f70e0f1b8628a pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
-3fb69e1a0e6a20c72129beecafb32aa3ec5a2785 mm: move clearing the dropbehind flag of a found folio into a helper
-95af9c477c56550ab8b6850161eccf034de3c20c mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
-58533889afcd72cee2dabfb70f13a4a805f2fb6b mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
-34da305a58dc101f0e2303aaf4237d9c8b21a868 fs: let a DONTCACHE writer that syncs the range itself skip the kick
 035c072dbd059a884e3265b8b50480af8d0de094 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
 92c0b507664aebc120e8d48e84e85395d8a00739 mm: add folio_mark_dropbehind()
 eb70a756391dc0cfa6455f0372f3a7eec438cb57 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
@@ -1050,5 +1043,12 @@ f28925f3681ddf65ca81ea3de483a6623962aaaa NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 304de9a4cba5e611d12df0f3bd6e101ec8767de0 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 832a6b442b4d06edf2bd2ee27a56305e085a8609 AGENTS.md: the series regrouped and on v7.3-11
 94fcddd7fbd85c39db8529d472e9f47805765d65 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+55755b41feba475c5a5051c2ac18b6e64cf5be28 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+d8f0d31dde4ca49804ba68fecd3647ecfe08c813 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+a0a0d4327a557377dc09ce848172162fb44c45da NFS: allow nconnect up to 128
+1d3c7705ebdbbdbff1d0490c47c52fd0ea5a2e68 SUNRPC: hand a sent task from sending to pending without a requeue
+06fa2c746d21c1daea2a46b395d7ea734ed91755 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+74e2ef3c8b2071b1ed5153ea6236cee8e974bcf7 SUNRPC: make rpciod a per-CPU workqueue
+b4ea2ab677b11ff873e027301a86e1aaf960d0a0 nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============6726788288062482714==--
+--===============2111723183503125609==--
