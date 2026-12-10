@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7595003084225104994=="
+Content-Type: multipart/mixed; boundary="===============7472089619883230193=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:34 -0000
-Message-Id: <179686533444.3668646.11624419527182583132@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:37 -0000
+Message-Id: <179686533736.3668809.11002174220172265486@gitolite.kernel.org>
 
---===============7595003084225104994==
+--===============7472089619883230193==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4-2
-    old: 875f9ec95899584b8341e51f42a7914d571d3367
-    new: 27f02f4dc5d5ac0601981724a0f8394e7278015e
-    log: revlist-875f9ec95899-27f02f4dc5d5.txt
+  - ref: refs/heads/kernel-7.3/nfsd-7.4-3
+    old: 5b442e7073b44edef1fdf761906b476c5638bdbd
+    new: 908f525c5796a9b440de3e0054c43fc5c042f5f3
+    log: revlist-5b442e7073b4-908f525c5796.txt
 
---===============7595003084225104994==
+--===============7472089619883230193==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-875f9ec95899-27f02f4dc5d5.txt
+Content-Disposition: attachment; filename=revlist-5b442e7073b4-908f525c5796.txt
 
-8ae943719f4c697db76689335286d7911e58af74 firmware: arm_scmi: imx: Track copied syslog words
 3ce9522a96df1e18adda21a300045cfff682347e firmware: arm_scmi: imx: Validate MISC control response size
 e3869a66a7db1f7b95cf1501bb8ea04675e60c75 firmware: arm_scmi: Unregister notifier on enable failure
 eee20005a606d94bcb2310f02691aacf529eb867 firmware: arm_scmi: Free mailbox state on mapping failure
@@ -1050,5 +1049,6 @@ bc95a296cea28388415e5998b75cd4e1a1f71197 sunrpc: use sk_set_nospace() and sk_cle
 883d990ba932116058c0f721c02d16807b891d12 umh, treewide: Explicitly include linux/umh.h where needed
 bae4d6aa7aa5362b72e8f8ebc07fc6d5b00e6800 nfsd: unlock the locked parent after crossing a mount in CREATE
 27f02f4dc5d5ac0601981724a0f8394e7278015e NFSD: Check the entered export on a mount crossing
+908f525c5796a9b440de3e0054c43fc5c042f5f3 nfsd: don't block on a file lease while holding the parent lock
 
---===============7595003084225104994==--
+--===============7472089619883230193==--
