@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5870289413377192857=="
+Content-Type: multipart/mixed; boundary="===============5886934456970385286=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:46 -0000
-Message-Id: <179686720675.3708937.3898948637384493926@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:50 -0000
+Message-Id: <179686721027.3709121.5455787202227262987@gitolite.kernel.org>
 
---===============5870289413377192857==
+--===============5886934456970385286==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19
-    old: 33e965c0c0b0b0e494fdb8555b9846f7d00de84b
-    new: 8aaef1a5e66e25e726486984baa7f26c4fca7b94
-    log: revlist-33e965c0c0b0-8aaef1a5e66e.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-1
+    old: a2c7c655a39becc81ab023420a4c58cd58e0916f
+    new: aa1bfef9c183b45ee414ebd8593b288e14912882
+    log: revlist-a2c7c655a39b-aa1bfef9c183.txt
 
---===============5870289413377192857==
+--===============5886934456970385286==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-33e965c0c0b0-8aaef1a5e66e.txt
+Content-Disposition: attachment; filename=revlist-a2c7c655a39b-aa1bfef9c183.txt
 
-4725d341cf284625414d925b6426fc1f9141a4f0 iio: temperature: hid-sensor-temperature: Use per-instance callbacks
-5b9a6f177d606afd13532bed6a0f7caef0325cda ACPI: PM: Avoid initializing power management for absent devices
 8501766f86c2e665bbf7b5ac8088daee45166a56 Revert "ALSA: hda/realtek: Fix silent speaker on Higole F9B"
 e43d3dff2e1a567d9989ddea6c67bc3fe003a3d9 ovl: use wrapper ovl_revert_creds()
 1e41adb30cced32c76382be8c22b199bfcef03d8 ovl: make redirect/metacopy rejection consistent
@@ -1050,5 +1048,7 @@ ba64816684c8da3291d8a033897c25e3c07f525d NFSD: add Documentation/filesystems/nfs
 982b96e7db2d32a61f0b83459d5f88000ce3183a NFSD: Add toctree entry for NFSD IO modes docs
 20825ec3a9032a6327f8d12f180197d2472ce07c NFSD: nfsd-io-modes: Wrap shell snippets in literal code blocks
 8aaef1a5e66e25e726486984baa7f26c4fca7b94 NFSD: nfsd-io-modes: Separate lists
+875e90412355d81ddf1b4a0140b1befd56ad2127 nfsd: fix memory leak in nfsd_create_serv error paths
+aa1bfef9c183b45ee414ebd8593b288e14912882 NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
 
---===============5870289413377192857==--
+--===============5886934456970385286==--
