@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4072136358521444515=="
+Content-Type: multipart/mixed; boundary="===============6586089191065812454=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:43 -0000
-Message-Id: <179686714386.3705114.1583836870171421576@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:48 -0000
+Message-Id: <179686714864.3705326.3915781921711627359@gitolite.kernel.org>
 
---===============4072136358521444515==
+--===============6586089191065812454==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,40 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/xfs
-    old: 5fe1e6f93062a832abde1d6d2c5e18c2d4b8bf1b
-    new: 438e3ffe821de0c4f233ed966b885b44b8c175e7
-    log: revlist-5fe1e6f93062-438e3ffe821d.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.17-1
+    old: 4b4e200aa671ce2b803a6a45408619df11adc2dd
+    new: 5a0481e186386a267d8363df817006dcabb09442
+    log: revlist-4b4e200aa671-5a0481e18638.txt
 
---===============4072136358521444515==
+--===============6586089191065812454==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5fe1e6f93062-438e3ffe821d.txt
+Content-Disposition: attachment; filename=revlist-4b4e200aa671-5a0481e18638.txt
 
-729298d29dce52f39a188d4ceb956066eed910a9 comedi: vmk80xx: report failed transfers of the K8061
-fe664780a95063f1fe73dfa0a1b7f23109a21f14 iio: accel: adxl380: don't stay in standby on -EINVAL
-8969c16d647c26d976bc659d7cafa2bb43957831 iio: addac: ad74413r: fix the values of set_multiple
-8d032d2c07dc58bf748977b98e178157393ee215 iio: hid-sensors: fix a division by zero
-24555050238e0fc5c0f1940d5615fab9d9ef0241 iio: sx9310: use the data of the I2C table
-f0250dee313c255a4157e5f611691c0dc76479f6 misc: bcm-vk: fix DMA allocation memory leak
-73c9d2c120c19ba1d0c78b953a03941c61120b40 misc: ibmvmc: initialize HMC state before device registration
-05ade3d4267180576cd515c0801268a89c708e3e misc: vmw_vmci: wait for callbacks in event unsubscribe
-7bcd1981107f084f6341ec38c5132329b8f12459 serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud
-bc1bd225cf087fb1532f8aa101acb322b7faa8b0 serial: rda: free the interrupt on shutdown
-bafc3f6fb37459e8a2aba7498c8c0d69997eb669 serial: samsung: don't leak the tty on an RX IRQ
-40ea55b20970ed2117b89efcb13f22ec4fe04a97 serial: samsung: put the previous baud clock
-8fcf98ca9d6def09d5f49911641cf7bfb850580e tty: fix misapplied compat_ptr() in tty_compat_ioctl()
-9cb006f18cf288ef59709de52989857b1093468f USB: cdc-acm: fix NULL-deref on hangup
-1ea6830809980522dbd567fba14eff9f6c2a349a usb: pci-quirks: always assert xHCI OS ownership
-48cd1b9dc290c443bd3234b79e1e5b99aafea373 USB: serial: garmin_gps: fix deadlock on reset request
-b334404229260f3145e6e229c76289266985096e USB: serial: oti6858: fix the teardown order in close
-6995554f27b6bbb426f8c057997f53d9e8f20649 usb: typec: mux: fsa4480: Keep the USB 2.0 switch on in DP-only modes
-fb553b483ddb49fee3918d8a7352b6c63a41e8ca usb: typec: nb7vpq904m: Set client data in probe to avoid crash on remove
-7db90e451aa9716ab7cde3733ab37b73c5ac5e6d usb: uas: ignore UAS for ASMT135x bridges (174c:55aa)
-14acfeda31204c8e22d75707e543a21ec2a0573b usb: usbtest: prevent divide by zero in simple_io() with zero length
-1b98a6b2a8e03d101cd80248eceba98d324378fe usb: typec: ucsi: Set ucsi->connector before enabling notifications
-ef4d7c299e7c4d1e93df929a880d89f1e4e48db1 usb: xhci: disable the correct slot on alloc_dev failure
 2ef64b32ceb561e85d572ed2b7aaa45d36087f26 usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF
 bf132239a705c7d3672c3d7086ac911bac23ebf4 usb: gadget: f_midi: fix UAF race during IN request handling
 c4a785213a446aa2d24d05b94e40cda4d6f3ca89 usb: gadget: f_ncm: restart the TX timer if the TX freelist is empty
@@ -1044,11 +1021,34 @@ ae45e18aa77f470b0830b5f23645196034b7ac18 xfs: cleanup xfs_vn_getattr
 c63c4f8022893d116e8237cf0be53ed5c0a3df13 xfs: report the correct read/write dio alignment for reflinked inodes
 b55003535c52e489a7d051177908964421495cc7 xfs: report larger dio alignment for COW inodes
 8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2 mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
-3f417af501a408a28ceb98cbc760093ff6278481 xfs: apply rt extent alignment constraints to CoW extsize hint
-82e128ccff5ef4ee3712253cb7dc71ad04fcee10 xfs: rearrange code in xfs_inode_item_precommit
-93ac1eae3bc294c13e92a6116ac3ffd4cb51da73 xfs: rework datasync tracking and execution
-5a89edf0fd67b5868f25985467ed620b8a8fa254 xfs: eliminate lockdep false positives in xfs_attr_shortform_list
-97ae34f8031ac4ee47333f289bc34a6ae2abacdf xfs: avoid dquot buffer pin deadlock
-438e3ffe821de0c4f233ed966b885b44b8c175e7 xfs: remove unused trace event xfs_dqreclaim_dirty
+ce5ce0ce1f0a2a086ff7c96aa4c9879d6ee54428 NFSD: Offer write delegation for OPEN with OPEN4_SHARE_ACCESS_WRITE
+29af76230a362116c0f83b25bf63ca48cbb96554 NFSD: release read access of nfs4_file when a write delegation is returned
+8e044249b6e8c7d60f85765aadc79d38189b0a58 sunrpc: simplify xdr_init_encode_pages
+9a6acd20b20f967f1a3c66774f8d02cfd13041ac sunrpc: simplify xdr_partial_copy_from_skb
+1be28809f1495700dc1e99d7af01b8afd38da9d6 sunrpc: unexport csum_partial_copy_to_xdr
+fae8801af50b4bf967045b3882bbd553f367720a sunrpc: new tracepoints around svc thread wakeups
+1a241f9fd69b9d512c28f6fab2beadc9fbd56827 nfsd: Change the type of ek_fsidtype from int to u8 and use kstrtou8
+1981ff98371ecdbd16989fa00912ce72aa752f36 NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort
+9b5c8da0439304feff9094443bfa8bc3ddc1f65c NFSD: Remove the cap on number of operations per NFSv4 COMPOUND
+ef0329b5fcc2f7214221632ce2ffe9145864aea7 NFSD: Remove definition for trace_nfsd_file_unhash_and_queue
+625d0b8f80ac6630da781332bfb62018c852b180 NFSD: Remove definitions for unused trace_nfsd_file_lru trace points
+b0f21ab6a03803a847b8e3d8877bba8119d15dac NFSD: Remove definition for trace_nfsd_file_gc_recent
+79dab61769fe3487cdea350890fdeef733b5fdd4 NFSD: Remove definition for trace_nfsd_ctl_maxconn
+5b3352e596fe2047561c8ca7cce458f266985aef NFSD: Clean up kdoc for nfsd_file_put_local()
+0fb447c0cdad93c4dd47e7dcac9a5405eb74deda NFSD: Clean up kdoc for nfsd_open_local_fh()
+3d0d22feefd613e47734e1503ab375db7bc5aa31 NFSD: Use vfs_iocb_iter_read()
+c26e004a3dacbe05dabd44079763aeed8daa96c6 NFSD: Use vfs_iocb_iter_write()
+a7a0b5c490cdd3562a00ec2d6305654b1d7900ea NFSD: Avoid multiple -Wflex-array-member-not-at-end warnings
+4fde3f232a8ee429b3fe972b6dc8e2483a6353ab Revert "NFSD: Force all NFSv4.2 COPY requests to be synchronous"
+b5fd7a34482be6bf5913c190a329249481e11a44 NFSD: Access a knfsd_fh's fsid by pointer
+e036bc631154d4d07b74518fa272c85a4433380b NFSD: Simplify struct knfsd_fh
+0a87485e1af3b9036f47a02b46ff447c26808629 sunrpc: fix handling of unknown auth status codes
+263eb44aabae64fa58d3550819b187f6d335a314 sunrpc: remove SVC_SYSERR
+aaf0ea6f3257c204bc2fdd00b404380a4914375d sunrpc: reset rq_accept_statp when starting a new RPC
+c868687c32918bdf79cb6eb4accb7cf7e0afc4c8 sunrpc: return better error in svcauth_gss_accept() on alloc failure
+54d2485ed50e67ae7ba1bb76d5ab6e774a49bd32 sunrpc: rearrange struct svc_rqst for fewer cachelines
+b2c701604147fd6737355c602b0fb9f0beb2bf05 sunrpc: make svc_tcp_sendmsg() take a signed sentp pointer
+14098f50757d649807ef48ab6b7060961d6e864c nfsd: don't set the ctime on delegated atime updates
+5a0481e186386a267d8363df817006dcabb09442 nfsd: avoid ref leak in nfsd_open_local_fh()
 
---===============4072136358521444515==--
+--===============6586089191065812454==--
