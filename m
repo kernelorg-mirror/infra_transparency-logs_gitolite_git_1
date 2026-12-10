@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1999266795045691029=="
+Content-Type: multipart/mixed; boundary="===============1964026219204707319=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 10 Dec 2026 13:50:47 -0000
-Message-Id: <179691064777.334374.3464209814095942922@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 13:50:50 -0000
+Message-Id: <179691065079.334560.11519298648526468632@gitolite.kernel.org>
 
---===============1999266795045691029==
+--===============1964026219204707319==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: aa1f7f6a5da9729b48d6d915d6eb50399760696b
     new: d8a224506c16f8b1f3ccb01c8608d94a7fb65da1
     log: revlist-aa1f7f6a5da9-d8a224506c16.txt
 
---===============1999266795045691029==
+--===============1964026219204707319==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796910641 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796910650 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1796910641-23b13dfaf064e0f58167fdaf878d2e636ef285a0
+nonce 1796910649-c8d7fad6ee1ac395536a5efbc638055f26c6dd19
 
-aa1f7f6a5da9729b48d6d915d6eb50399760696b d8a224506c16f8b1f3ccb01c8608d94a7fb65da1 refs/heads/char-misc-next
+aa1f7f6a5da9729b48d6d915d6eb50399760696b d8a224506c16f8b1f3ccb01c8608d94a7fb65da1 refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsarjEbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+PpkQAMnLUheWnKcW9kF/feXE
-azgzVNffFCkXgMIoICODCHrcQA2yHlkqVO8RNCp5zpaN6a3fWJUdm+iCGi+as+XH
-6DR4Ev85tfD+UaTyUVt2Wwnvb55Frxz51K0LsVIYha7619OIrkN4TUUX1abhqqiI
-SGwB1QK1wXb4sATkrTm+fTCKw7ublitJCjU0LI/0TQvvd9iqBtsRcQLsNj7jHKQ1
-NtzldVi98ARx2nvMA7tkgKPox1vnLqj0f5bUitofDzPlqV9spe3XbWyZR6YBzB52
-VfwhZ6YlQH/V0Z+h4FSa3lY/XSiryLmlnU6IbRA7RGQBR6JoKtrhrozFjSEyTIbM
-l2EyuBjoqJgSU2eBxyU16Je3jb3TXsaFvizD3AWOcEO5YA9I5a5Oej+EEKRxasLp
-WAhD1YuHxSPw8OEZdJMOErpiMBYzn15riMKKNrz6Sfn8rdTdlId8awDSKZ3YQqQE
-7sYA92JGBUgHeSJ3eWZ+Pv64Lqsw1tSBNH2QlDtQ436Nr/flvybqI9z0yrF/i/Mz
-qwu8h5vaRXdqsp/33vXBqh0uRmYNj4Lc0L8A4NdelN81VYshOYwdWZyT2ozbHX5N
-h4U6Yfkm5AzE9zR98LigE1bKjsTxY1+2ZsgiUwjOBbMi4tkXlYKoDofvDlEdirPZ
-ZxaPd0KECCeq6yNL3RSux9Ww
-=56Du
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsarjobHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+9K4QAK7i6GcnE8vKrMfcQ8O5
+JWtEoM0Hc6WSIFyv/o/Nb9E7o9S5hrlrOQxAx0vkcn78GE+ur4Hq3UH8BszJeRE8
+v5tnepSmadVD+LDMrfW5mZ6n5pd7UL4t6+iVcA6nCf9QBXdRnLjnzS34zH/aHgnO
+Sg1lEXFHG6GNqDvmMpSiMXsqoXCQo8qbqQPF99QzCLSRp8dpEvv7pIkds+Gy5XOu
+UMTQntSqo/23tilCQuzDTCjRiJM1W0LW4Cmm9qp5HPV4vUZhculQG1scFZ6fIgwy
+vbKCblaGPPA6CvPCdNKfqdIgqhNXgMoWY34zTlGLWIhac53MD+v2Q+QIsDn2ugO2
+3uyI2lJHBMtTvTkvWY97Tb17U1wvlqwV0sQuO+p61sk8Blr+S4uFFB9WqEiyn/P+
+1XDF7Eu7gyu6gFxs/tq0TIMMyUd4/n4io9D9GH7yZPIluiUG86jss266bLVt4Nmb
+PWkGKm85f956Bb0KOMaiVV+7ZVOKp7x9v+xaGXuUoN8hff8596siogobaytO290v
+if6mAw72LaQ8Js2OqKizQVZJfvfNSzlUMKEEMHyhxwJgEwDyHFBh0GcNCZYfVZCl
+E8uPRMdjPwLNLR0DNU1uxVZIGqjk25TN+KlKYeCN69Ka0IGkd7+GZDfAxj4xkaQV
+sGsOUs8Fpy0kpX/IZmilIL2V
+=zxSm
 -----END PGP SIGNATURE-----
 
---===============1999266795045691029==
+--===============1964026219204707319==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -927,4 +927,4 @@ c7d01c40d2c58851c4e06a73dc4e04bc5741cc12 peci: Add support for PECI CC 0x83 retr
 7c55e8735a85dfa43fb1627678ca7b28d567b6e4 peci: cpu: Add Intel Granite Rapids support
 d8a224506c16f8b1f3ccb01c8608d94a7fb65da1 Merge tag 'peci-next-7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/iwi/linux into char-misc-next
 
---===============1999266795045691029==--
+--===============1964026219204707319==--
