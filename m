@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8767859617969589128=="
+Content-Type: multipart/mixed; boundary="===============8389697936819925370=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:34 -0000
-Message-Id: <179686713440.3704712.2974862028510941422@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:39 -0000
+Message-Id: <179686713920.3704945.10278711173483489913@gitolite.kernel.org>
 
---===============8767859617969589128==
+--===============8389697936819925370==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,44 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-thru-nfs-for-6.17-1
-    old: c4ee5263a78503617a8959f7483ebaa586281c22
-    new: d2569ba6352573c2d4899e90437d4d73c8a3486e
-    log: revlist-c4ee5263a785-d2569ba63525.txt
+  - ref: refs/heads/kernel-6.12/dontcache
+    old: 4dae35995b9ea3ae4eb5c849ed584f872ac04730
+    new: 8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2
+    log: revlist-4dae35995b9e-8d6aa0fa1ed1.txt
 
---===============8767859617969589128==
+--===============8389697936819925370==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c4ee5263a785-d2569ba63525.txt
+Content-Disposition: attachment; filename=revlist-4dae35995b9e-8d6aa0fa1ed1.txt
 
-00954aa66791f1e40f3f877ef2b570df0c0fd988 dm log userspace: drop the device reference on error
-46170cf6bf08a04ccea5ef1a869e1f41b487c29d dm: avoid double-dropping the zone reset submission reference
-447eaa8f5c870e44c44a5e179497c79d693c8bf2 dm: Reject table setup after queue or disk teardown
-fff4550558441274d0d5fb5c5d2cd0e2f27ced40 dm cache: reject kcopyd client destory if it setup failed
-c93c0282f0cc2b97b443731b278e14b9d2cea5e4 dm crypt: fix use of uninitialized percpu_counter in ctr error path
-4bd198db209c70c4f89e9243df9b34db413e73de dm mpath: fix buffer overflow in parse_hw_handler()
-8fdcc618bd1c8e85d51b3f83d76ac4c1315e5bff dm mpath: cap queue_if_no_path_timeout_secs
-0229a10e3e89a14e209643015e6da0f09be40f8e dm thin: avoid wrapping no_space_timeout
-57b11b31d9a5453b87eac5c305b4c29e6047d80d dm-sysfs: fix misbehavior if kobject_init_and_add fails
-c7b93a7a7d87979a59f9b050bae0baa0f3cf7a49 dm-verity: don't restart or panic on errors during system shutdown
-98140bddd5ac7647fa6537dd912d6155db8e9594 dm persistent data: test return value of node_copy
-a7bc55e6b2dc8119749e2a360b3da73d50d8ab2d dm persistent data: don't ignore writeback errors
-bfd2dd730629938245eee61c5d561cb740395f88 dm persistent data: don't leak bufio buffer if find_leaf fails
-4e7d218bee0201216aab43823d9d010177e8e3ee dm snapshot: fix discard_granularity unit in snapshot_io_hints
-96d30f5f69cd04fd4279cc49eb70383e010a187f dm snapshot: split discards on chunk boundaries
-4a02cc97d87a3c2eb7c37ac6ea7e8ef8e8fc0344 dm snapshot: fix discard writing into the next COW chunk
-f5f03db60648c5fcede3f280e6b108b47c049622 dm zoned: back off when reclaim cannot make progress
-2d15a7484f36605d1d9e4519ddf2877de7f39d53 dm zoned: do not reclaim a random zone into another random zone
-dac89d0a94ef1630c5c942840bc79ecae9bccdb5 dm-cache: fix NULL pointer dereference on open failure
-8637005020b6bbbecc289645a2499c383d257785 dm-cache: fix ending a cursor that never began
-e754c0e6f609758d6c8bb3eef131d792b01641d0 dm-crypt: reject integrity_key_size with non-authenc AEAD ciphers
-6eef2b2b0f6f8ea5b2988f932ad7fe2c279a85de dm-crypt: defer async write submission to write thread
-10366fea7e24e405874f68f3d9c3b72d4fb888fa dm-integrity: don't recalculate with HMAC because of a dirty bitmap
-6b60c82ee5125f9e7088850fa290f1310a13951c dm-integrity: don't attempt to commit journal on disabled device
-3feb0cd0bb23a75d9ff5e727bbf7cf3841311444 dm-raid: bound array_position before indexing failed_devices
-abcf294055516f8e494c04b8731e569ee623be38 dm-raid: fix use-after-free in raid_dtr()
-f1341f858a055e7e2f512d1b1ddface0b3bd6898 dm-thin: fix data corruption if discard races with regular I/O
 f851d5c98cbf955b59abe67ca01e5936c3a12ba3 dm-thin: fix leak if __set_snapshot_details fails
 1a88baf788aae8b4355f8d79cf8612e7f1791091 dm-thin: fix parsing of feature arguments
 4aeaf5dcd8572b594a49729b5fe1236bf1f1aed7 vt: serialise the producers of the flip buffer
@@ -1050,5 +1023,32 @@ d9ce651276ffd96d038a27deb74014fbd802d42f nfs_localio: duplicate nfs_close_local_
 ab54bb59c700dfd4a45db713cf83911305b8ac32 NFSD: Avoid corruption of a referring call list
 b08959e59833ae55eda7330d471ff381e49ad7fb SUNRPC: Cleanup/fix initial rq_pages allocation
 d2569ba6352573c2d4899e90437d4d73c8a3486e sunrpc: fix loop in gss seqno cache
+c8ba3af1936f3ee05d6304d35b0af6f40dc110e4 mm/filemap: change filemap_create_folio() to take a struct kiocb
+f72348de792b9c0b3fc6707f58c0f9f32f7bfb5a mm/filemap: use page_cache_sync_ra() to kick off read-ahead
+d1539a86504a75a63a78afcc7b479e0d76c5ec6b mm/readahead: add folio allocation helper
+37a56c83704744314c146da3050909853943fd59 mm: add PG_dropbehind folio flag
+5217357b65c5652b3e387ce7d25eb617e532feee mm/readahead: add readahead_control->dropbehind member
+5ad1f41dddf16d6ccef72238cc552b21e91e0ac6 mm/truncate: add folio_unmap_invalidate() helper
+0867c4c4a7a90af4dd5e72be9469cc8e60c29c32 fs: add RWF_DONTCACHE iocb and FOP_DONTCACHE file_operations flag
+69d56dd2ffc651c315453de30a76785417ec6844 mm/filemap: add read support for RWF_DONTCACHE
+3b8e9aa47d114806a607f16c0cbddc005f5a3413 mm/filemap: drop streaming/uncached pages when writeback completes
+cf11f3e95307f71fe3ed863c612ce9d0fdba8821 mm/filemap: add filemap_fdatawrite_range_kick() helper
+4e0db46af71def2a057f8ad9233135a3c6072187 mm: call filemap_fdatawrite_range_kick() after IOCB_DONTCACHE issue
+0ab6bb6886e94fd93895fdc5399ce61441db58c2 mm: add FGP_DONTCACHE folio creation flag
+cb404e12974335ebb3074fd4f5c8fa0485685d48 iomap: make buffered writes work with RWF_DONTCACHE
+61bcbd110768ba86cbd2c45a00e169a1050060c5 xfs: flag as supporting FOP_DONTCACHE
+9bd6f27523bacc1b354260307f5decca5f711225 Disable FOP_DONTCACHE for now due to bugs
+447f9268bd62f2b8523da1e04931aca5a082c1c3 mm/filemap: gate dropbehind invalidate on folio !dirty && !writeback
+e8860e63ddf4f344668071a8801ddcc704b3503f mm/filemap: use filemap_end_dropbehind() for read invalidation
+4da4ca28b3172927c4a5020ec0bcf235e0b62bcc Revert "Disable FOP_DONTCACHE for now due to bugs"
+ab2a482fbe3742da67c97662a0315c2dd50f3140 mm/filemap: unify read/write dropbehind naming
+0f3c1250efb2f9d75d66a7d5052c915b1d7f3227 mm/filemap: unify dropbehind flag testing and clearing
+4a5d45d37f766f77195411854e686a07010e5c6b iomap: don't lose folio dropbehind state for overwrites
+c80d8036f0dbac240fc7c5e4b653e1623e3c4630 fs: reformat the statx definition
+fd58f6533b4d34b600d2ce8aeeea0ad69e7deae9 fs: add STATX_DIO_READ_ALIGN
+ae45e18aa77f470b0830b5f23645196034b7ac18 xfs: cleanup xfs_vn_getattr
+c63c4f8022893d116e8237cf0be53ed5c0a3df13 xfs: report the correct read/write dio alignment for reflinked inodes
+b55003535c52e489a7d051177908964421495cc7 xfs: report larger dio alignment for COW inodes
+8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2 mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
 
---===============8767859617969589128==--
+--===============8389697936819925370==--
