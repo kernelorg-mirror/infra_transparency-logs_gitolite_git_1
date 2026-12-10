@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0383839829465753387=="
+Content-Type: multipart/mixed; boundary="===============3380570874775840566=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:14:54 -0000
-Message-Id: <179686529479.3664090.4258461595666875896@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:14:58 -0000
+Message-Id: <179686529827.3664316.14294048807082549911@gitolite.kernel.org>
 
---===============0383839829465753387==
+--===============3380570874775840566==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/configs
-    old: b10d0df5995ebf183a3ae594260b851e02f08b81
-    new: 25a90b75e18edafaed7d401b0b4dfa8c5bbea9ab
-    log: revlist-b10d0df5995e-25a90b75e18e.txt
+  - ref: refs/heads/kernel-7.3/block-DIO-alignment-fixes
+    old: 1ac740823f307a9f03061425ddc9eedd3b2cd171
+    new: 880a22625cbb6c2d3fcf2c37156f4ec20ee81b58
+    log: revlist-1ac740823f30-880a22625cbb.txt
 
---===============0383839829465753387==
+--===============3380570874775840566==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b10d0df5995e-25a90b75e18e.txt
+Content-Disposition: attachment; filename=revlist-1ac740823f30-880a22625cbb.txt
 
 4fc0daa162b489b7bcea64808154b666dbd35d88 sched/fair: Use guard in sched_group_set_idle()
 e0e92c81be2af7cd02f457990d227bd35403520b sched/fair: Make cfs_rq::idle the sum of ancestor tg::idle
@@ -770,33 +770,9 @@ ff88209edcf98af7cf02d7b65025f81729961ad9 userfaultfd: validate the whole range b
 5c986616994475d0e5f56f22dfddd2fadcd2c07b Linux 7.3.8
 08d38188136bad1d244e4d1d1c95f3f8e94b4383 Merge tag 'v7.3.8' into kernel-7.3/baseline
 57abc21fc8b7703c234a04175be4c0efdf4c65fc kernel-7.3.8-0
-7f45da22b9a0a8c6cf80a8f28a6780f11f4d732a redhat: various "fixes" to allow building ARK kernel on EL8 buildhost
-8b6869837f03864e4436cff5275397a17d078907 redhat: reenable 'with_tools' now that tools compilation is fixed for el8
-4e499c507f6238024a06d710d3cc1ef041f1fb25 redhat: fix EL8 build so that it generates symvers.gz
-c287026b48b2f445fa2ae75f141acaec43c891f6 redhat: add tools-tracing-rtla-fix-el8-compiler-errors.patch
-057814abcd3914b7e63757c087fbcc1288d91299 redhat: various hacks to get kernel.spec.template compatible with EL8
-3131f3df572e46a6ff8d4d10609b96315467bf16 redhat/kernel.spec: fix kernel_meta_package
-0c8216eb2501f7fd836ce2dfb93307fea906d93a redhat/kernel.spec: for .el8 verify that gettid() is missing
-643748d8a9a20583bf7a21fe2ecf024ecac88c80 redhat/configs: enable CONFIG_MLX4 for x86_64 only
-15ea870f14b5359e97f1be37ad02c63942b60f81 redhat/configs: turn off CONFIG_PSI_DEFAULT_DISABLED
-3e3960c2552ef88cbe60426cc3d540624f50aefd redhat/configs: enable CONFIG_LATENCYTOP
-230824144a13765c543b959e7a99917bd2e2dd1e redhat/configs: switch THP default from always to madvise
-19b2253ee2307f10fc8927be95170d2316fddd97 redhat/configs: disable CONFIG_NFS_FSCACHE
-ae4b297ee265fb429e51cf55e7a8614a898fd727 redhat/configs: disable CONFIG_NFS_V4_0
-071594f9ec5327462287a00f7b2945ea4effba38 redhat/configs: disable CONFIG_NFSD_V4_POSIX_ACLS
-9e92158cb5b84c57192d1c57c63569e702ca355e tools: fix libcpupower Python bindings build to use python3-config
-c5b2655fb8c89336adccb557ea8fb69ab050aff0 redhat: disable building rt-64k on arm; re-enable building debug kernels
-3c71cf6c6f8c1a3678d27b400dce05bac922d67a redhat/configs: disable rxrpc and AFS which depends on it
-f1a98ba7fc8b12467e97791213c6cec51527f064 Revert "[redhat] configs: Compress UEFI/PE kernels with zstd"
-6d1a225d854e779fbe00698f2192869663085962 redhat/configs: sign modules with RSA, not ML-DSA-87
-937a7540533ffc168966f48126a0ba71e2b391da redhat/configs: remove all s390 config infra
-5cd7013728a04eaeffa4c22f8e48a6a78305a384 kernel.spec: remove all s390 files and enablement
-156966230cd52b1f7269f6c9ccbffcabd3140d78 kernel.spec: relax --with tools BuildRequires for libtraceevent-devel
-4f9025d7b48ca58338c8548afe50800f766aca3b redhat: build the aarch64 rhel config with 16K pages too
-87090b3c1f69d6b737c3fd6e618e70d9658f99ac redhat/configs: enable PNFS_BLOCK_LAYOUT and PNFS_SCSI_LAYOUT
-2e1d508d77188b66f497ad82850bacca979b0185 redhat/configs: remove all riscv config infra
-bca8778f771006bf4e9d5942403ebab63ddd3c6d kernel.spec: remove all riscv files and enablement
-c302c84a72126904cd447ec10937ec2359217381 Add new config items needed for 7.3.7
-25a90b75e18edafaed7d401b0b4dfa8c5bbea9ab configs: leave the NFSD state and SUNRPC XDR KUnit tests unset
+5906f5eb1bd9f829fafbaa08470a1485e039f94c brd: iterate the bio by byte position, not bi_sector
+a5697bc8723090be22a6d76966e3798e5da1ff7d zram: handle sub-page bvec segments without corrupting data
+4ea726601e4bd4affac3cd236142e849f0e383e4 null_blk: keep each memory-backed copy within one block
+880a22625cbb6c2d3fcf2c37156f4ec20ee81b58 dm-delay: do not round a short delay up to the next timer tick
 
---===============0383839829465753387==--
+--===============3380570874775840566==--
