@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0699050495003245885=="
+Content-Type: multipart/mixed; boundary="===============7595003084225104994=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:15:31 -0000
-Message-Id: <179686533151.3668494.477175106539121472@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:15:34 -0000
+Message-Id: <179686533444.3668646.11624419527182583132@gitolite.kernel.org>
 
---===============0699050495003245885==
+--===============7595003084225104994==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4-1
-    old: 286aba4cbef331b9743f2f0325fd0beb07a15c0b
-    new: bae4d6aa7aa5362b72e8f8ebc07fc6d5b00e6800
-    log: revlist-286aba4cbef3-bae4d6aa7aa5.txt
+  - ref: refs/heads/kernel-7.3/nfsd-7.4-2
+    old: 875f9ec95899584b8341e51f42a7914d571d3367
+    new: 27f02f4dc5d5ac0601981724a0f8394e7278015e
+    log: revlist-875f9ec95899-27f02f4dc5d5.txt
 
---===============0699050495003245885==
+--===============7595003084225104994==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-286aba4cbef3-bae4d6aa7aa5.txt
+Content-Disposition: attachment; filename=revlist-875f9ec95899-27f02f4dc5d5.txt
 
-1a951ffdbaff849c3fb48f311efff08132eb3c76 HID: vivaldi: avoid redundant feature report reads per usage
 8ae943719f4c697db76689335286d7911e58af74 firmware: arm_scmi: imx: Track copied syslog words
 3ce9522a96df1e18adda21a300045cfff682347e firmware: arm_scmi: imx: Validate MISC control response size
 e3869a66a7db1f7b95cf1501bb8ea04675e60c75 firmware: arm_scmi: Unregister notifier on enable failure
@@ -1050,5 +1049,6 @@ a2dcd38e2f4798746792ed6182e499224fd0d15d net: add sk_set_nospace() and sk_clear_
 bc95a296cea28388415e5998b75cd4e1a1f71197 sunrpc: use sk_set_nospace() and sk_clear_nospace()
 883d990ba932116058c0f721c02d16807b891d12 umh, treewide: Explicitly include linux/umh.h where needed
 bae4d6aa7aa5362b72e8f8ebc07fc6d5b00e6800 nfsd: unlock the locked parent after crossing a mount in CREATE
+27f02f4dc5d5ac0601981724a0f8394e7278015e NFSD: Check the entered export on a mount crossing
 
---===============0699050495003245885==--
+--===============7595003084225104994==--
