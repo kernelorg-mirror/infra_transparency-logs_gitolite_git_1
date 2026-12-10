@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4592892849547545303=="
+Content-Type: multipart/mixed; boundary="===============2603761750556255055=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:47:29 -0000
-Message-Id: <179686724934.3711335.5823175478850455179@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:47:32 -0000
+Message-Id: <179686725296.3711527.17485412495851475501@gitolite.kernel.org>
 
---===============4592892849547545303==
+--===============2603761750556255055==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,31 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-testing-canary
-    old: 0558f9f60a4e0ac3c25ea08ab418cde70521cf72
-    new: 606d4ce9ad9d27b1e9b885a1e5cbe0789132824a
-    log: revlist-0558f9f60a4e-606d4ce9ad9d.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache
+    old: 34ed30a2086038e7072d074f2396f19128221384
+    new: 4d8c506a6be8469b9c6c44aa876a4235fbb4193e
+    log: revlist-34ed30a20860-4d8c506a6be8.txt
 
---===============4592892849547545303==
+--===============2603761750556255055==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0558f9f60a4e-606d4ce9ad9d.txt
+Content-Disposition: attachment; filename=revlist-34ed30a20860-4d8c506a6be8.txt
 
-6bba756f06ea2587f57d0662fca374688c0034e3 net/mlx5: E-Switch, skip vport change work for disabled vports
-efd0da00900131420e4d4132597b55133e43b8f9 ice: use global queue index in TC to-queue offload
-f8ba2a0a4c42fd8b13516f0e7b0b60776d41ea74 ice: allow reading the last byte of the NVM and Shadow RAM regions
-56b8ad28f6b3f2fc18d7f8654f4d5126c31c3e78 ALSA: hda: intel: Release i915 power also when delayed probe fails
-77bf08e4669b26a715b609752d6aff08803df068 tools/bootconfig: Use the registered global tracing parameter names
-6fc81e879a013af1fd9582ac6a57e6cd0be10fb2 tun: complete the zerocopy buffer of packets consumed by XDP
-947c6896a6e8eff49aced2c37bc5f117ca48dc3f tools: gpio-hammer: Accept the maximum number of line offsets
-3dea5586944ad70b50b5cafefb4ededac1e6a13d tools: gpio: Preserve device listing errors in lsgpio
-b5489680e9f591afebb2c00736a151a56353b2b2 tools: gpio: Return success after monitoring requested events
-0de51f8d1a31467bada2c09e05fbef0bbbfdc72d s390/cert_store: Allocate keyring with link restriction
-55122892afe0263ae4bc488cd1a704fac3433716 s390/cert_store: Only allow the kernel to create cert_store_key keys
-e21d2a2cfb426d247c45c73d623247cfc5f31f48 chardev: GPIO common access methods: repair non-kernel-doc comment
-591c91ba753240cbc669beec6bd00d561c2a8b2e tun: flush uc and mc addresses in TUNSETLINK
-66e02b2290386f80a99463941b851a5a12c2809b btrfs: send: fix missing hole punching during incremental send
 ee0b0f99dd980087f698b0d4bfcdf4e340f404f4 btrfs: send: fix invalid access to inline extents in clone_range()
 7b1219d81dc4f37e2c61ebc5e9b9cd169a6f5ac5 btrfs: wait for a grace period before freeing a new device
 7aa52274138ecca6c9bc5ada97b6239dd7f5f2ca ASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params
@@ -1050,5 +1036,19 @@ b22286f0735cb8e913c1cfde5bb835b774b27ad0 svcrdma: set WQ_HIGHPRI flag for the sv
 3eebb1436e40893b419bf5ce81e3c650ac94d6d3 NFSD: don't recall a LOCALIO client's own delegations
 92b0a82fbe632c2ffbed3c1acd3ed4b481699717 NFS: tell nfsd which client a LOCALIO open is for
 606d4ce9ad9d27b1e9b885a1e5cbe0789132824a pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+10d39a61dec06d5ec50495f689901df3ee93620a filemap: Add a helper for filesystems implementing dropbehind
+61a6851821196cdfb4799922c8a891465c743e9d mm: rename filemap_fdatawrite_range_kick to filemap_flush_range
+1088b14fe8e784ad7292fefc73a7a57ffe5ac28b mm: track DONTCACHE dirty pages per bdi_writeback
+1339b954656a0e28e955d1fbeb16fe46d20b188e mm: kick writeback flusher for IOCB_DONTCACHE with targeted dirty tracking
+c96ad6ac5720198b1349c7008065d7994f6bc74b mm: move clearing the dropbehind flag of a found folio into a helper
+4ae0761ad3adb086101aad18a0b0c25ea3ae937b mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+e7c7f5fda26439472a2e1b8e529d8442c9289744 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+cac968bae8c0937d3c49c8ce9c92ce03121b62af fs: let a DONTCACHE writer that syncs the range itself skip the kick
+6943840025e5216e17cb2b58840205e2124b1056 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+1a425a2d23ccd16567392720f9abbccfd0aa1342 mm: add folio_mark_dropbehind()
+e979651c85787fb5f0c911549d12bd34ca5bf82d iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+5ae53140852d9c9669f425318e762a6f5d8d4942 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+53a2d2be97f20c571598acf9945ef5af410f4481 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+4d8c506a6be8469b9c6c44aa876a4235fbb4193e nfsd: fetch direct I/O alignment for files handed to the filecache
 
---===============4592892849547545303==--
+--===============2603761750556255055==--
