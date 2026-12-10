@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8389697936819925370=="
+Content-Type: multipart/mixed; boundary="===============4072136358521444515=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:39 -0000
-Message-Id: <179686713920.3704945.10278711173483489913@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:43 -0000
+Message-Id: <179686714386.3705114.1583836870171421576@gitolite.kernel.org>
 
---===============8389697936819925370==
+--===============4072136358521444515==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/dontcache
-    old: 4dae35995b9ea3ae4eb5c849ed584f872ac04730
-    new: 8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2
-    log: revlist-4dae35995b9e-8d6aa0fa1ed1.txt
+  - ref: refs/heads/kernel-6.12/xfs
+    old: 5fe1e6f93062a832abde1d6d2c5e18c2d4b8bf1b
+    new: 438e3ffe821de0c4f233ed966b885b44b8c175e7
+    log: revlist-5fe1e6f93062-438e3ffe821d.txt
 
---===============8389697936819925370==
+--===============4072136358521444515==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4dae35995b9e-8d6aa0fa1ed1.txt
+Content-Disposition: attachment; filename=revlist-5fe1e6f93062-438e3ffe821d.txt
 
-f851d5c98cbf955b59abe67ca01e5936c3a12ba3 dm-thin: fix leak if __set_snapshot_details fails
-1a88baf788aae8b4355f8d79cf8612e7f1791091 dm-thin: fix parsing of feature arguments
-4aeaf5dcd8572b594a49729b5fe1236bf1f1aed7 vt: serialise the producers of the flip buffer
-ac77de7ad108150315183d5c8d263867f54a2dba comedi: addi_apci_1500: fix clearing of the gate enable
-e12810354c0955ea94ac2b6ad579a0768fe38d7a comedi: ni_660x: don't poll without a DMA channel
-35f0f15dd94c1827c65f6bc7af2650c44b24510d comedi: ni_tio: Fix overflow of the clock period
 729298d29dce52f39a188d4ceb956066eed910a9 comedi: vmk80xx: report failed transfers of the K8061
 fe664780a95063f1fe73dfa0a1b7f23109a21f14 iio: accel: adxl380: don't stay in standby on -EINVAL
 8969c16d647c26d976bc659d7cafa2bb43957831 iio: addac: ad74413r: fix the values of set_multiple
@@ -1050,5 +1044,11 @@ ae45e18aa77f470b0830b5f23645196034b7ac18 xfs: cleanup xfs_vn_getattr
 c63c4f8022893d116e8237cf0be53ed5c0a3df13 xfs: report the correct read/write dio alignment for reflinked inodes
 b55003535c52e489a7d051177908964421495cc7 xfs: report larger dio alignment for COW inodes
 8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2 mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
+3f417af501a408a28ceb98cbc760093ff6278481 xfs: apply rt extent alignment constraints to CoW extsize hint
+82e128ccff5ef4ee3712253cb7dc71ad04fcee10 xfs: rearrange code in xfs_inode_item_precommit
+93ac1eae3bc294c13e92a6116ac3ffd4cb51da73 xfs: rework datasync tracking and execution
+5a89edf0fd67b5868f25985467ed620b8a8fa254 xfs: eliminate lockdep false positives in xfs_attr_shortform_list
+97ae34f8031ac4ee47333f289bc34a6ae2abacdf xfs: avoid dquot buffer pin deadlock
+438e3ffe821de0c4f233ed966b885b44b8c175e7 xfs: remove unused trace event xfs_dqreclaim_dirty
 
---===============8389697936819925370==--
+--===============4072136358521444515==--
