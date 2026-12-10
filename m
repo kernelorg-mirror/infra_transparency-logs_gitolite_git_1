@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9039568676789004165=="
+Content-Type: multipart/mixed; boundary="===============1203618183638909699=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:46:53 -0000
-Message-Id: <179686721376.3709293.611823568608660991@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:46:57 -0000
+Message-Id: <179686721709.3709467.5173849376071805727@gitolite.kernel.org>
 
---===============9039568676789004165==
+--===============1203618183638909699==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-2
-    old: 1822492d41b35a755217ddf912124ebdd2b5856e
-    new: 33d3beca5478cd2a811332868497d62f9eaabf56
-    log: revlist-1822492d41b3-33d3beca5478.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-3
+    old: 05bc528d07b18b16492d8092cb1fbfde744feb05
+    new: 32a6ec6364ccabf158456e47bfdb38bec2845010
+    log: revlist-05bc528d07b1-32a6ec6364cc.txt
 
---===============9039568676789004165==
+--===============1203618183638909699==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1822492d41b3-33d3beca5478.txt
+Content-Disposition: attachment; filename=revlist-05bc528d07b1-32a6ec6364cc.txt
 
-1e41adb30cced32c76382be8c22b199bfcef03d8 ovl: make redirect/metacopy rejection consistent
 93488939785582e8e50df6f5520a1cf07246f761 ovl: refactor ovl_lookup()
 f925b58fe2f8f14fec1a6a7ac0323ddabad5fb0f ovl: do not read the flags of a put upper dentry in lookup
 dc9e890148e3fd64073e0f8f5fdc2d8b0e9d5ebc ovl: fix leak of lowerdata redirect on ovl_get_inode() failure
@@ -1050,5 +1049,6 @@ ba64816684c8da3291d8a033897c25e3c07f525d NFSD: add Documentation/filesystems/nfs
 aa1bfef9c183b45ee414ebd8593b288e14912882 NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
 3f677d273724314a042ab579ebf7f746516ab6a5 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
 33d3beca5478cd2a811332868497d62f9eaabf56 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
+32a6ec6364ccabf158456e47bfdb38bec2845010 NFSD: net ref data still needs to be freed even if net hasn't startup
 
---===============9039568676789004165==--
+--===============1203618183638909699==--
