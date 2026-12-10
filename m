@@ -1,56 +1,28 @@
-Content-Type: multipart/mixed; boundary="===============1955593937609764859=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 10 Dec 2026 12:50:38 -0000
-Message-Id: <179690703837.269684.8147812744959038970@gitolite.kernel.org>
-
---===============1955593937609764859==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 10 Dec 2026 12:52:02 -0000
+Message-Id: <179690712284.270839.6757542110532425225@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: 11088209b4c01ece6085bc4deaadfef8037f9e6d
-    new: ed916a29b6382722153ff1445b10a78db77f1319
+  - ref: refs/heads/for-next
+    old: 78a4edebf8e51891c211b421251dce884503c531
+    new: deac1c2b94af4c8f0487a52eb107d01410195c66
     log: |
-         ed916a29b6382722153ff1445b10a78db77f1319 drop duplicate patch
+         39fc148050c727b631028058e5228717b6201812 ASoC: dt-bindings: nau8810: Add MCLK clock
+         76f1de02af571bf8b947294d7072a33c5421252e ASoC: nau8810: move nau8810_set_sysclk()
+         2e8f24a2cce81bdda4d61d809ab6bd460527c91f ASoC: nau8810: set NAU8810_REFIMP_80K only once
+         0febc36bdb9fe459242cea0c79bc00491fdf7af5 ASoC: nau8810: Lower debug print priority
+         28f9d67a08a8ed13cb66b331574ca3d6cb2b5e1a ASoC: nau8810: Do not configure the PLL if freq_out is zero
+         2835f9b62e91914b66b6d2c08326d2bfaacbffe1 ASoC: nau8810: Don't reconfigure PLL to the same values
+         04618f0ed2b1692b593f281e54d4714ac89ab459 ASoC: nau8810: add MCLK support
+         d0bf481efb6c67452f89f0cf9db9f2c011aa269d ASoC: nau8810: add MCLK support
+         0d5c9a04ccb369a03c54a70ad6214bfafb15c827 Merge asoc-linus into asoc-next
+         deac1c2b94af4c8f0487a52eb107d01410195c66 Merge asoc/for-7.5 into asoc-next
          
-
---===============1955593937609764859==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796907034 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1796907034-abe4bc8dba2260ede1e6cf4d9764cfd3863cf34c
-
-11088209b4c01ece6085bc4deaadfef8037f9e6d ed916a29b6382722153ff1445b10a78db77f1319 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsaoBobHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+DsEP/17MrDlTZlPx13Fk5p9p
-QE4InhL0MGwksyqtcyYIGlGVCA8rUbELKlWIrn/r1CajbXZ0LcB5/unqfcEF5XIf
-vPXwaIn9GxIssDVw7vY3VAwqIGUT7IlNh9Skj6Q9+RGYpMu2Szk8VRnXYP0IwjM5
-1SYDzfUe6VRzGFYhEf09qegMXirxr7ET56/o2jhSiEiX4qtc7FMQ6RneLnaYnxRz
-FbAFllrX04HivFbTe2NNJEX2WYJYUEtJldzmgnqY/dOrWt9JqMfKg6UYM1SjK4Nm
-IwX+ZsR8zVJocwe8rqey6gW1aDac/KrTfK2dvYgKXID1vfOXRdT0IZcvbN6WA1av
-/V3bpBeX8YOGxGqqe4toxrP5gXFrF9SLmYES8DRPH3bfAi/QiZohoyr0Ij52Lyy/
-br+WRb4FzIskXWA7cqUDwY4l5hpcleRQuTE7v075ek67YZnMEaOx/gGK/4SkZUpG
-9QDpHdO6ecWbH1mDwB2K87kH465ah14c3+lp/TstNCHFsqV7SzSQdmp9ikrhHRCD
-ukLNblHRvkJtocqC1Meb1WBewG/4UswX/EjJvTwtSlTS7ehpF1cN2NE9gVmylZrw
-4Q60wFCJI2nr2yq1CJ/1xs9U9P9mYtSfCSosUoAHQa8IeyvyvGzpnSzx/QlJirbd
-PEhvT7KZt4h9ZP2Rezdwkfle
-=lv+1
------END PGP SIGNATURE-----
-
---===============1955593937609764859==--
