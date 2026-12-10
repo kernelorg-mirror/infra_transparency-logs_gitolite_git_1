@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Thu, 10 Dec 2026 00:30:44 -0000
-Message-Id: <179686264461.3614766.18303469555238850289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bmc/linux
+Date: Thu, 10 Dec 2026 00:31:18 -0000
+Message-Id: <179686267880.3615174.18272526709412871666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pci/pci
-user: helgaas
+repo: pub/scm/linux/kernel/git/bmc/linux
+user: arj
 changes:
-  - ref: refs/heads/mps
-    old: 95a03ac17f49ea601dcbb8d8f469208834b0aead
-    new: f38b964586a5f66781624f4840f4871f39c0091e
+  - ref: refs/heads/aspeed/arm/dt
+    old: 98fe59a45ea7538b995a232ffb35f7d85b61184f
+    new: 5b5aef54019395591f2dd98b2fd60c947b8840b1
     log: |
-         f38b964586a5f66781624f4840f4871f39c0091e PCI: Update saved Max Read Request Size in pcie_set_readrq()
+         5b5aef54019395591f2dd98b2fd60c947b8840b1 ARM: dts: aspeed: g6: Add missing uart nodes
          
