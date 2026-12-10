@@ -1,465 +1,506 @@
-Content-Type: multipart/mixed; boundary="===============6969255774162370046=="
+Content-Type: multipart/mixed; boundary="===============5895658239436959649=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 10 Dec 2026 10:48:26 -0000
-Message-Id: <179689970693.118822.5560976516130049826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 10 Dec 2026 10:53:59 -0000
+Message-Id: <179690003921.123764.6789102925364776735@gitolite.kernel.org>
 
---===============6969255774162370046==
+--===============5895658239436959649==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
-    old: 9bdf19a2c2479b79c9d11a5390d793f57287cd12
-    new: cf8d283d5db69d013f68d308a08494e48075f6a6
-    log: revlist-9bdf19a2c247-cf8d283d5db6.txt
+  - ref: refs/heads/linux-6.1.y
+    old: d3d62e781f1df74888dd00bea0eb52b4e6923f84
+    new: 06c436a160d47831b7e3a5fe9f29a6a3c41b160b
+    log: revlist-d3d62e781f1d-06c436a160d4.txt
 
---===============6969255774162370046==
+--===============5895658239436959649==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-9bdf19a2c247-cf8d283d5db6.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-c752394249f8334d146d3f0cb7797fc4c1cb0beb wifi: ath12k: store station pointer only in dp_peer
-02121aa4a0127fa87c137b11fdabebc8512f8cc9 wifi: ath12k: move is_authorized flag to ath12k_sta
-8211010c0c6d17dc5214cdc1e03f00a341015f24 wifi: ath12k: Add EHT capabilities to scan probe frame
-e74e01146eaa2764d3a89a296f535b03904d5a48 wifi: wil6210: Replace %pK with %p
-48166d60f0c7f874196a5a02d9b13f2f07193f7c wifi: ath10k: sdio: Use pm_sleep_ptr instead of #ifdef CONFIG_PM_SLEEP
-b93cf212206154dc4ef73ef2ec2da7cf9c40cb50 wifi: ath9k: return an error from a failed multi-register read
-498e911ada9c9cf47a3a955fc1b346209b25e028 wifi: ath9k_htc: fix the byte count of a full RMW buffer flush
-5ee78539988f3f3910558640cad6f0e049cfe24a wifi: ath9k_htc: refuse a command that fills whole USB packets
-9477a8b3e552648ffb1b5716697dc5852548f081 wifi: ath9k: stop a failed register read from opening the RX filter
-4c4a19d3a181bb25e21cc4bd1b6c707aa5aeba86 wifi: ath9k: clear the PHY error filter when a spectral scan is disabled
-107b9b50077cab2ce3070914ff34abf68d2d7564 wifi: ath9k: count spectral samples in the driver's own RX stats
-519850bff38c9dd41be0d42afc03c24228d111ba wifi: ath9k_htc: pass CRC-tagged spectral samples to the FFT parser
-7b14c8f4a9615579b09cbcdc4515b65ae6124753 wifi: ath9k_htc: derive the PHY error filter bits from software state
-75bc725cd92b2b4dfa76850ce5983aacb52d894c dt-bindings: wireless: ath12k: allow calibration variant for WCN7850
-70f43c2c73df0e769995990a7b330ee56f0e1fdd wifi: ath11k: don't select ATH_COMMON
-a3ddbb45768717b5c9f923489387cf55c838d1ad wifi: ar5523: don't select ATH_COMMON
-c76f73c36343f041adee1d0875fc7f3597d00443 wifi: rtw88: sdio: copy RX status after updating the frequency
-f65d7df159a2db5587b659c08db7032739718af9 wifi: rtw88: pci: preserve the RX ring DMA address on cleanup
-83ca360e85280ecaf0ded1b84d184a2839fea20f wifi: rtw88: sdio: reject oversized RX packets
-1cca8775c2e5b453b8312c7f67ad0ea77d77175b wifi: rtw88: 8723b: don't set channel_invalid in query_phy_status()
-f7c98e720cad19d3bcf9b2d90956ef5ea1657227 wifi: rtl8xxxu: isolate the USB register buffer from CPU state
-1d72d0db9111c31024e9c019949810bc577f9826 wifi: rtw88: 8723b: avoid converting RX SNR twice
-c3ae9e68e138001a9bc5935ef081993b0313e557 wifi: rtw88: 8703b: avoid converting RX SNR twice
-b0435910e47da9bdab55d175bb8fd35a7bd29bd2 wifi: rtw88: 8822b: Relax ETSI EDCCA threshold on 2.4 GHz
-58729ada8f5d435bf6d960015e55f9b4c68aae6d wifi: rtlwifi: correct unit of center_freq as KHZ passing to freq_reg_info()
-a0756232e960accd076760a8b3b5403f7e1d9d47 wifi: rtw88: usb: Download the reserved page synchronously
-72fa55807619199b9ef9122f3eae3ecee8fb7414 wifi: rtw88: usb: drop RX frames received before the device is started
-b60ee9891e400eeae64053716a8e839e2f6d137c wifi: rtw88: allow key removal when the CAM table is full
-cc595477e6f8d9f22d2601831a3936446ccdbcbf wifi: rtw89: debug: return the error when a read handler fails
-ec2baa4c93179ccbe1ebd49b149aace8dde92f55 wifi: rtw88: Pass the physical map to the read_efuse chip op
-51abe866522fab1e8344e56742868cf6a6c87b5e wifi: rtw88: 8723b: Read the package type from efuse
-10d1312f2f19da4c9eb29d5f98b927b36b05d2dd wifi: rtw88: 8723b: Read the chip variant from efuse
-b490cf696ff715abf5c84f69b02b989ea49052d2 wifi: rtw88: 8723b: always report a single spatial stream
-19dfe646d18f912369d5cf16afd348a9c15486b6 wifi: rtl818x: rtl8180: reject RX frames longer than MAX_RX_SIZE
-6ac7db1cea433674b62a856f65163e6cf9a1c239 wifi: rtw88: pci: wake the TX queues after restart_hw and interface up
-62e69ef4556749a367212336b12be4b528968594 wifi: rtw88: usb: don't report the aggregation buffer as a frame
-04c9984187228904f222681661c50db3f0c50b71 wifi: rtw88: pci: Add DMI quirk for HP Laptop 15s-fr5xxx
-9ab490b8bd5233d33c9e1196a1f967326db51466 wifi: ath10k: Add Loic Poulain as maintainer
-8a2640239052145072d1ee53d014b4a544b011b9 wifi: ath12k: rename m3_mem_region to ath12k_fw_mem_region
-5c8eab13e391aaabd5a1ad58f3ee4bb10ce7573e wifi: ath12k: refactor m3 and aux_uc firmware memory handling
-9e397dde5ae409494203732a2c3195c03b44dc2a wifi: nxpwifi: add P2P mode configuration command
-599fd2cdcc96873906c0a9dc01b28e0d8cbce9e8 wifi: nxpwifi: add P2P interface combinations and frame handling
-99df6d2bd9943550c87b7ac7d3bb65019afbc70a wifi: nxpwifi: enable P2P interface creation and role switching
-d866eeb11be24c7bd6fabfd7da158ca8c16bbbab wifi: ath10k: Drop unused qmi_elem_info arrays
-9e15ccad0877c4a748bf2b817811a23f2d71bd92 wifi: ath11k: Reject short management RX frames
-cb1c171e3210d99d0fd5dceff24360e2bd04029e wifi: ath9k: don't read past short WMI command responses
-ad6bdd5f9030dbcf29a67f40ccdb3fa57afecff5 wifi: ath9k: drop WMI command responses when no command is pending
-e49c1be5860334976e485777b97991aae9b4e8c7 wifi: ath12k: fix wrong register read for RU start index of 80_3 segment
-42da6a0777de4ebd6a4841c324e6e53dca8a5850 dt-bindings: net: wireless: Add QCN6432
-7a694970c901406b2d308bd49cc6b62655795196 wifi: ath12k: Refactor PCI operations and MSI config structure
-7b6c88854744df5b407b6e992cf105b8c73bee63 wifi: ath12k: Add hardware parameter for QCN6432
-d4be9943adb7c04cea4f9a20c2b084be73acf15a wifi: ath12k: Add hardware ring mask for QCN6432
-907079526eab4b5cce13d0521ce104e6a9f4019a wifi: ath12k: add hardware registers for QCN6432
-ea97a091f2462e05a6501a3bd352404d9590b274 wifi: ath12k: move multi MSI vector flag to ath12k_dev_flags
-9b5a7ca569c98cca3e94eb8484d69d32df71ca00 wifi: ath12k: Add hybrid_bus_type in ath12k_hw_params
-7f83e54fb9ebdc5cf2468b8f0c0fcacc4efdba0d wifi: ath12k: Add hif operation support for QCN6432
-e67dbfad7a497ba62ebbd3be2d989f699cc3f7a5 wifi: ath12k: add support for unified data-region memory allocation
-e40bb1f7504dccd2342c877ca605aa8f55f26833 wifi: ath12k: move MSI config to pci.c
-b9bc9ef941bd40efa7503aa37b16bd515ea3b965 wifi: ath12k: Add platform MSI support for CE
-4efe1e0f689496268f74854515c0f211f5a579f1 wifi: ath12k: Enable MSI interrupt support for DP interrupt
-206da6eab6748d7989094c3babf320da60f9fa45 wifi: ath12k: use CMEM write for PPT on hybrid bus devices
-3f5a096554996ace4bdba9b942600d2906a942b7 wifi: ath12k: store and use MSI data per CE and DP interrupt group for QCN6432
-9b4353d61a6dbc4a9c72831df2379979311a7911 wifi: ath12k: Derive QMI service instance ID per protection domain
-4342c7914e4cb181051524b43a297fafc2f7a9c9 wifi: ath12k: Resolve userPD ID per device
-ffa3eaf61775cb2239d22a138aafd2ba03374515 wifi: ath12k: Add QCN6432 AHB support
-30cd6ad81f234ee01dc67b1d1166db94078edad5 wifi: ath12k: Fix potential SRNG configuration leak on init failure
-d0fbb39d65dc9dcb4175fa6b23e473dec3670f4d wifi: ath12k: remove duplicate ucast_ra_only assignment in dp_peer_create
-d709315edda1fe0742e1178a6085e1db69416af3 wifi: ath12k: fix potential OOB access due to unverified hardware link id
-43c38c0b197818dd40082adf4348f8ea75fad338 wifi: ath12k: skip hw link id match for devices without hw link id support
-a83edfa5f4942b61aa4f268830a214cc79d41b9c wifi: ath12k: rename ath12k_dp_peer::hw_links to link_id_map
-6a87f77b0e83dbbf3e4de6c5433b91890f6cea60 wifi: ath12k: rename ath12k_dp_link_peer::hw_link_id to drv_link_id
-19e67969fe60006503d90fa6f5112f7194e65a59 wifi: ath12k: rename ath12k_skb_rxcb::hw_link_id to drv_link_id
-97be8e94bda1545424ab6e169683934e97528c56 wifi: ath12k: derive device id without drv_link_id for single device group
-33022996c0388876a5f2a484b25014b61c63e415 wifi: ath12k: add support for HTT_T2H_MSG_TYPE_PEER_EXTENDED event
-71d642bf03856723b1c16757471d7873e561d4c8 wifi: ath12k: allocate logical link id on host when firmware does not report it
-050f149c9ec26dc9f90c83940fb6561a06b3203b wifi: ath12k: derive REO RX drv_link_id per device via HAL ops
-1828f610802dc5aa9ac0eb40477a806cb02215c6 wifi: ath12k: derive WBM RX drv_link_id per device via HAL ops
-9347a4fc49f3cba3e458e4a9a3fb26e364af2b54 wifi: ath12k: use link_id_map to resolve RX link id for all devices
-9b4da51a7d78365d920a10791ff216608239892d wifi: ath12k: Fix HE BA mode configuration for AP mode
-ff4c7359e310744a7abe53cf66d921fa2969eb19 wifi: ath12k: Extend BA buffer size to 1024 for EHT capable links
-85ef46b9f514f7199b5499f39c4b8ce6f74b8cf0 wifi: rtw88: usb: stop RX work before unregistering hardware
-e1744a3a4e210986a78c308488b1503f103160bd wifi: rtw89: enable low-latency power-save optimization for RTL8852B/RTL8852BT
-e25702b576595c49bcbe7b9b99df7ef114399203 wifi: rtw89: avoid premature power save entry for buffered traffic
-27c7643765e4a731b7c4576e19a254e2ecbccd51 wifi: rtw89: add firmware-assisted regulatory domain learning
-61a5eb87b2d9b4d5e353780b781cf691f39ba9e1 wifi: rtw89: debug: support to disable regd learn
-f8534946346ef1d5a9899b933013d7438d6a0dc8 wifi: ath12k: fix QCOM_RPROC_COMMON dependency
-73a497783302bde2ac94286aeb4ed665f720d242 wifi: ath12k: add GENERIC_MSI_IRQ dependency
-1be6c8d3027d4a421dc46b93a89a196c61945614 wifi: ath12k: use str_enable_disable() in mac.c
-af6f1a396cfc477924d84815c5896d3638f16fbf wifi: ath10k: add hw_params for Atheros QCA9377-7
-19c6698804318844fbcdde2d591db86ee20474f6 .mailmap: add entries for P Praneesh
-93e1a48e9a6fc95b107952682b890c223021d040 .mailmap: add entries for Karthikeyan Periyasamy
-4016f6c3149e7e3faccc1654db6a3030c069383a .mailmap: add entries for Tamizh Chelvam Raja
-7d868b6bc6477baf5f3c2f6c0468604ca28989c3 wifi: rtw89: coex: add a notify entry for dynamic MLO RF-path switch
-e3b3a9c1a56c4c7d998c027d5832152acf7a5246 wifi: rtw89: pci: reclaim TXBD before fully draining
-894ed2ab89cf10830e92447ca66f95d0b5b0e663 wifi: rtw89: 8922d: use efuse bias for CCK RX gain
-223a1fbc392ddb5ad4f0c2dfec49f9d15400d114 wifi: rtw89: 8922d: set CFR clip threshold while setting channel
-476dffb75cfe9e85ca54ec69f9f591515f8a63f7 wifi: rtw89: 8922d: correct thermal trim range to -16~+16 programmed in efuse
-a6f038c9753d5157ca38228c7351903b27d471db wifi: rtw89: introduce bitmap of supported bands to deal with quirks
-6c0f828b904de5a107084b5d38abc6bda7f8fcc5 wifi: rtw89: get default channel based on supported bands
-d747973e3d9118f2bf84351841275d8c3a8715a1 wifi: rtw89: fix band assignment in rtw89_core_update_rx_freq_from_ie()
-3c2ae2983e44963aa468bf44ab68110257e6fa47 wifi: rtw89: Update sequence for MLO link switch
-487162d8a9a28ea191a74f5e03d57e0b1f5c2f02 wifi: rtw89: 8922d: enable dynamic antenna gain
-fb51e39dfaea5b5990e783e53c657534a37987d6 wifi: rtw89: phy: fix antenna gain unit in debug output
-3f2238709f5d67d967c414e65a49ef22138bf43d wifi: rtw88: clear RTW_FLAG_RESTARTING on stop and start failure
-b719e9bced9313c54476a25e03ddfbb17cbfef73 wifi: rtw88: skip already reset station in rtw_sta_remove()
-27fdc67865bd04e9e312bff557193ad30ae549b5 wifi: rtw88: ps: trigger firmware recovery only after consecutive LPS leave failures on PCI
-154d3668b645ad196fe922f371eb9c26f1f61c5b wifi: rtw89: set RA init rate level when the station RSSI is known
-4de83750b9ac26b95cfe7d36b1658923560e7b88 wifi: rtw89: update PN state only from correctly decrypted frames
-432441d951ca2802e4db002eae1a9a5a558c8646 wifi: rtw88: fix skb leak in hw_scan probe request length check
-badf4c3c7679871a50cff1150f66e63187201757 wifi: rtw89: acpi: skip _DSM when there is no ACPI companion
-2fc87b00daf2850032ec1fed7687e1cba4e19995 wifi: rtw88: sdio: Handle allocation and read errors in rtw_sdio_rxfifo_recv
-07eb79021ca55a388fe1bde5b29d33b1772bd1da wifi: rtw88: sdio: Track running state and cancel TX worker on stop
-a468dc94161afa06d53373dd81e13dbe95565fd4 wifi: rtw88: sdio: Fix unhandled RX request interrupt storm
-6f51fced1eaf7e1fe16707c058d1db4d7bfbf0fa wifi: rtw88: sdio: Split rtw_sdio_rx_isr into 8051 and 3081 variants
-0bdc579dbfc251a6b6838ee9459b6771b948c617 wifi: rtw88: program the beacon interval
-47c09d08ee369d718e8e199e118925bed112b9b2 mailmap: add entry for Jie Zhang
-5da95faa8f8a40dbc6b9a4d3651b567e7ad64139 mailmap: add entry for Kang Yang
-f015ea27f6e8b41518efc83cebaed9316ccb09db .mailmap: add entries for Wenmeng Liu
-48ca4dad0aa29bdea82be87a9a865ee28faf7fe1 .mailmap: add entries for Shazad Hussain
-dc9bb276b40fa4026fb7028460b8a90738b46ee5 .mailmap: add entry for Harshitha Prem
-61a81c3b80b538ce8e1f5c54621d522cf2827e30 .mailmap: add entry for Sarika Sharma
-46a4a5ab3b8d71af76dc34695e7da4f40763ee1b .mailmap: add entries for Prashanth K
-92039549ef78238754c07801e4f3561153ba64d6 .mailmap: add entry for Yu Zhang(Yuriy)
-fdab2deb2cfa276389b8445af540f4f2f0861881 mailmap: add entry for Sumit Kumar
-a682859874922e91edee45d0039c162fc962bc55 .mailmap: add entry for Wei Zhang
-f8e9c050583bee4c7634ae46587aa7be3346caba .mailmap: add entries for Jie Gan
-4506e667586b1a4ed49e3cafd6ffe9eb3ed40be5 mailmap: add entry for Chunkai Deng
-ac66eb7717e7fbfbcf9f25268c650f2291d83d3d .mailmap: add entries for Yingying Tang
-1983b40acfcb3c3464b291c85977290a785bcfdc .mailmap: Add entry for Vignesh Viswanathan
-5a231d5251ec179a8168433170d9c5c2f7ce37b3 wifi: mm81x: don't rewrite MCS0 rate entries to MCS10
-8c14cc17f099b053bd7d7fe03d7e9384c2f6f149 wifi: mm81x: mmrc: don't credit failed frames as successes
-5b6563f9c7aa57e6cfa062b9bbf547a4f41bf1c5 wifi: mm81x: mmrc: update evidence only for processed rates
-f8db8817e9579a89282fb6fc6e5f75a4a02c45be wifi: mm81x: mmrc: widen attempts field to hold firmware retry counts
-99d51f9720bfd78fc6bed41b3dec4b3c74fb9068 wifi: mm81x: mmrc: precompute lookaround candidates once per cycle
-933f60d9a5cca2294aae56f3b00cab7e0daf51e7 wifi: mm81x: mmrc: cap the third retry rate at MCS4
-26b8215987af7ef0499bc07cf9559c30014b8911 wifi: mm81x: use the default mac80211 TCP pacing shift
-fd0668599abd0061868daa2040ac2ede92797de1 wifi: mm81x: use guard(rcu)() over scoped_guard()
-0ad77dcecb8123fca2ff08b8e7a8b82338f295d1 wifi: mm81x: use the BCF size advertised by the firmware
-f06a8264db42d45571a80a3633c6fc8a42fd4b52 wifi: mm81x: support v57 firmware
-d2052934c6b755a4f1cf78fd0b6b46afdc0b9af4 wifi: mm81x: drop probe requests received off channel
-50145401ec8bd744f482d67ec8afe7e5498608ca wifi: mm81x: validate packet length in mm81x_yaps_read_pkt()
-cd4335a9a41f6c44b27f26e3d1a8d6a52a6c8873 wifi: mm81x: validate response length in mm81x_cmd_resp_process()
-ca84bddd1fe19c1701e1faf78476d2d1b7ac6b4f wifi: rtw89: 8852au: Add support for Mercusys MA72XH
-2c95e03cb794c49027e2b241b4f4fe8482b7915d wifi: rtw89: 8922d: add DTP for thermal protection
-770ac3b1bfb167faf8bd369ba9ebce334313e41e wifi: rtw88: debug: explicitly cast to u8 for %02x format in rtw_debugfs_get_tx_pwr_tbl()
-3e303ccc30f2b21bfb208a12c2dbd52f9a6989d0 wifi: rtw89: read the beacon header from the skb data
-2edf54bca623b56642017502eda3058d8147a5df wifi: rtw88: find an associated station without allocating
-0202cb50fe9fba862bd1cbc8079b56c9b29a2c4f wifi: rtw89: avoid NULL vif dereference in rtw89_ops_tx()
-260247bfbc5ba536ab889eb04e31aa3b990ac2bc wifi: rtw89: handle negative rate index for injected frames
-e07c9af7bbc877a819f11750eb899b4abe271aeb wifi: rtw89: restore channel when leaving idle on non-chanctx devices
-4175fc84dbe9680c7a4ab18aa7fa48b7e3bdede1 wifi: rtw89: avoid reading seq_ctrl on control frames
-92608bb5f14f4c6f18c987055c5dfd51771ea51d wifi: rtw89: honor ASSIGN_SEQ, retries, and NO_ACK for injected frames
-931e49022fb6210496824af9f62e1b5d02f10645 wifi: rtlwifi: Fix octal 024 typo in P2P_PS_OFFLOAD H2C command IDs
-50b9e3778de946ae98e0e8c42564d9d3fa08a9b5 wifi: rtl8xxxu: honour the rate of injected frames on gen1 chips
-b2ccb6a04761da41d441e571fa9e66ba7d14b7f3 wifi: rtl8xxxu: honour the retry count of injected frames on gen1 chips
-30f5119c965e7984a2aa245c03037d77b7e3e96c wifi: rtl8xxxu: honour the bandwidth of injected frames on gen1 chips
-badd0de986606d38dda9e75db1b3f4720cfe5e13 wifi: rtl8xxxu: don't report frames sent without ACK as acked
-8b29fd95e2d3cb80564eb7cb34248b844422ba1e wifi: rtl8xxxu: report real TX status on RTL8188CU/RTL8192CU
-680136148021ca3ed8987d93b616a67c7f2a3f81 wifi: mm81x: kill the bulk URB when the wait is interrupted
-a0aa7094746b5d30d84e75e8a664353205ebf5b5 wifi: mm81x: report a failed command urb to the caller
-69421bb9838e7aa9f2f1e98e8850fe1be976cc4d wifi: mt76: bypass DPD on a scan channel while a monitor is active
-39a5d83c67088b639e6ae3744c22b798145ea4e7 wifi: mt76: mt7603: validate MCU response length
-60ec1b9e43c9f9560635b4b173b40b7bdefb0b0f wifi: mt76: mt7915: validate MCU response lengths
-2bda9c02b36bf92b545cb08e2513e386ffb7c8ed wifi: mt76: mt7915: validate MURU statistics response
-c3ce7000752a2b976bcc749386b53bbd351e3193 wifi: mt76: mt7915: validate EEPROM response length
-7e1bc0d5f4d729d47882df3aa1c06c235bcfb6ab wifi: mt76: mt7915: validate free-block response length
-8b6c1457bf0fd535e4c8af75605c33c15c2c4e19 wifi: mt76: mt7915: validate channel MIB response length
-ddac69679ef1be8f83b843d8d0b70099d32371cc wifi: mt76: mt7915: validate RX rate response length
-b72f202e6088087504138988de4e0e34e9d8e3bb wifi: mt76: mt7915: validate WED TX statistics response
-a55d72d87ab26104b933863d647e673ff3aa8eec wifi: mt76: mt7915: validate RF register response length
-0a6306210e902d4475f267bfe7dc192b3859642f wifi: mt76: mt76x02: keep A-MSDU subframe buffers at even addresses
-63b371c18f7e04445ce3aeb4c74293c9eb8efc78 wifi: mt76: mt76x02: sync the group key PN before a restart
-04834525b621c5978017e8dadde8ebc81d9de68d wifi: mt76: fix NULL dereference reading napi_threaded in debugfs
-fe8f2272f999278a1fbd37e690e0fa355569458e wifi: mt76: mt7925: deduplicate MLD support code in mt7925_mac_link_sta_add
-e17b1e2613000e657e864a7e58135badbc9addb2 wifi: mt76: mt7925: do not reset WPDMA before stopping NAPI on reset
-51dd31986812efec1cc114a99dff968bd7b8d1fd wifi: mt76: mt7996: clamp VHT/HE beamforming NSS
-a0ba1d3fd6434792871ebc61a36ca74faff77401 wifi: mt76: mt7996: clamp EHT beamforming NSS
-7b4b54ddfce74f47c901d958e8a4d9c62926a946 wifi: mt76: mt7921: validate MCU response lengths
-854bdf65808627c77e48491dc5b3c7ce4bede082 wifi: mt76: mt7921: validate EEPROM response length
-f64bc5d652ec82e81cbfc025da81706796cc96de wifi: mt76: mt7921: validate TX power response length
-bf1db5b9044e9d6b58f3e7bce737065f71c0b490 wifi: mt76: mt7921: validate testmode query response
-07c17e11b32ead56c547dbb672d93a3a028691d8 wifi: mt76: mt7925: validate MCU response lengths
-3e8aece3a21c460603b87fc403d84e22d1a89476 wifi: mt76: mt7925: validate register query response
-681c44e088dd0c8bab4d215ea8b343d1a6cb09ec wifi: mt76: mt7925: validate EEPROM response length
-121407e006f7074678a3d586c2c02692bc10498b wifi: mt76: mt7925: validate temperature response length
-2e43d7564cc02ac591274f7033a45785e5c95cf4 wifi: mt76: mt7925: validate TX power response length
-309ef3303ee5730ce03e7d5e1e4671e00f288572 wifi: mt76: mt7925: validate radio status response
-3b32d9b1bbc9f4300b32a87ab1aaf7d714859e6c wifi: mt76: mt792x: bound firmware release-info parsing
-efa92becf380662f2790cc1b874e8ec86b2d1034 wifi: mt76: mt7996: validate MCU response lengths
-5794f03bbcc6ff4cc0e1c4e23deba943a8f71071 wifi: mt76: mt7996: validate EEPROM response lengths
-86926bda263fc7045e39d6f799b912d04714a18c wifi: mt76: mt7996: validate free-block response length
-cda7018c8aaff98d67496217c2b43f75ad6e0700 wifi: mt76: mt7996: validate channel MIB response length
-87b1f44fbda3eef29fbb3c7e119ee36ae4cfe7d7 wifi: mt76: mt7996: validate temperature response length
-9d7153fd3527e03a5b7fecb7335c1e24c28127ca wifi: mt76: mt7996: validate RF register response length
-d412cb45872099b3eb98e4f27bfecb8a425cfdfc wifi: mt76: mt76x02: keep stations registered during watchdog recovery
-cad67c92c6d62f9934b9a294546dbbd6948ea66f wifi: mt76: honour the more-data flag when releasing buffered frames
-5f24fc66c1152fa3548e3839845fc57afc0e17ff wifi: mt76: mt76x02: serialise wcid drop mask updates
-332def634293d5492026d0a7da8ca3fade336998 wifi: mt76: mt76x02: clear the wcid drop mask for all powersave responses
-84dae8d7e89845786be59069313594ea7fddbe08 wifi: mt76: mt7996: stop radios after add failure
-06e780f7eb70b869b097a69aa10cd80784f5e2fe wifi: mt76: mt7921: validate CLC event length
-ddebaf47369698d7350b582a6d95dbe6dfd56f54 wifi: mt76: mt7921: validate NIC capability TLV payload lengths
-9a330b6040ec46e332d6468ab75b356ff714c15b wifi: mt76: mt7925: validate NIC capability TLV lengths
-54051eda9944871983a7be911bd1a3989bec0be4 wifi: mt76: mt7925: free the MCU event when linearising fails
-97782bfb90a41099b6183221931e180baf1b6540 wifi: mt76: mt7996: validate radar, thermal and WED RRO event lengths
-9ecc1b12d7b0eb5162f94fda8f495271fd1b1b1e wifi: mt76: connac: validate the RAM firmware region table
-0d4f571681f2a37b75eda348295c2aa078522a1b wifi: mt76: mt7996: validate the RAM firmware region table
-b4d7313530a0add335eb589e2b723c67273a62af wifi: mt76: mt7925: validate CLC firmware regions and records
-b9fa007dd80bae40bdb3f8df98476210a48cfe13 wifi: mt76: connac: validate the ROM patch section table
-95a9d20b16e040c7d99cde2be15e749405303b03 wifi: mt76: mt7996: validate the ROM patch section table
-93d546628e9ec7ece8919b2c3558ae7b7b476a58 wifi: mt76: mt792x: use mt76_connac2_fw_check()
-67b34762f292e12cb2f1931fa785b29493dc9c2f wifi: mt76: mt7996: take the link of an 802.3 frame from its station
-ae56188e1a6bc83f183561c9382ee733f7677854 wifi: mt76: mt7996: do not update beacons while CSA is active
-57cefa4b12ffeed670b29ba5d3a50d84e314203c wifi: mt76: mt7996: only remove a BMC STA_REC that was added
-a46c4c164903f5a9aee7eb9877f7faab60dfa14a wifi: mt76: mt7996: pass the puncturing bitmap to the firmware
-55989e99c0d29c4dece94c1d8e3006c1e48ab72a wifi: mt76: abort a scan when the chanctx changes
-aff6e7d4036811c4c8c5c99426c9df2512c88a5b wifi: mt76: set the channel again when the chanctx puncturing changes
-fb0e70e992dc262b826df6f104079a5ea1d1569c wifi: mt76: mt7996: advertise preamble puncturing support
-32e8b2105c0a92cdd41b42100aea7561871511db wifi: mt76: mt7996: keep scan and ROC links out of the MLD group
-d86d733346470bc2d1f3616b4438c47996c3f542 wifi: mt76: mt7996: factor the vif link teardown out of remove_interface
-586cc87a867fdc161be06067c0c731e4f8315586 wifi: mt76: mt7996: destroy station links before the MLD group is freed
-a6b6be67d23bfe23f626602dbf0208007f73ad13 wifi: mt76: mt7996: send MLD link operations for an AP MLD only
-bbb4eb75314a77795db649d48334dfcadd92f97d wifi: mt76: mt7996: set up a vif link again on another radio
-81849666aa1e6175e47b2ec00707a1a885de9243 wifi: mt76: mt7996: describe an MLD peer with the PEER_MLD command
-4f1d5f0e0811bb04b32ded0abd5d16515dd8d63c wifi: mt76: mt7915: honour the valid flag in efuse block reads
-34917f2dc52e111e67748a741e2a8ae7c83a340f wifi: mt76: mt7996: skip MLD address translation for encap offload frames
-8e8898ba4b26b260e52aa0f6890dc9c447741aa9 wifi: mt76: mt7921: honour the valid flag in efuse block reads
-9d2d7ad8e8f196db86200ef0e2887c5fd03164a8 wifi: mt76: mt7915: upload the CSA beacon only once
-105ba26659e93ac73823698145e2588269174a18 wifi: mt76: read the chanctx of a link once
-659171d19308481cb3550ce169e87ebe8d637dd5 wifi: mt76: restart the beacon monitor of a link that gets a chanctx again
-5268b329997e3060fbea40c7cab64b390ba37733 wifi: mt76: publish the beacon monitor interval after its timestamp
-2e2620c80e31bfa40402fcc8baf03bf5193fbc2f wifi: mt76: mt7996: keep rx header translation off while a monitor runs
-6cdde6547c3f939ffcebbd1bf00c0460463c3e8d wifi: mt76: mt7996: apply monitor mode again after a full reset
-4ecd51d8eb3acd55453fffc129bc0777685f9739 wifi: mt76: check the RX PN of an MLD peer once per peer
-e07ca60be4debf252d480be89a44a02ef3b58f70 wifi: mt76: mt7996: send no MLD_SETUP when station links only go away
-51a6489e9cc710fe4127cb38fc761d22485bd860 wifi: mt76: mt7996: keep a unicast management frame on its MLO link
-35887533148842a0b1e7a9a60d8569f6fcd33d0f wifi: mt76: mt7615: skip MT_TXD5_TX_STATUS_HOST for group frames
-aff9a18ec657faeb7678412d0f5f214f90c58b67 wifi: mt76: sdio: Fix possible data race when dequeuing skb
-9c1a4ee4fa22ce456d12f2c6e9b0ba188144ec91 wifi: mt76: mt7925: zero the whole testmode command buffer
-d665b45de1aae6c83ce8b200e02cbaa5d0a42f9e wifi: mt76: mt7925: report an error for an unknown testmode query id
-99675d4647bd0c0088669ddaf1f57c7e8b12abb2 wifi: mt76: mt7925: accept testmode replies shorter than the buffer
-c726c4bafc06e843c9437ff31dd77b0338fa7736 wifi: mt76: mt7925: skip WoW ctrl for unassociated stations
-c5e22045ee3327e55fbf99b12880289e97266025 wifi: mt76: mt7921: quiesce work before unregistering
-b0d32d743934340ba9b37a9ee59a0686f7ad3f51 wifi: mt76: mt7921: drain PCIe activity before freeing queues
-b94d101969161d8cc4e83b4b6ac8f7ae4a26ca72 wifi: mt76: mt7921: disable SDIO work before bus teardown
-bf9493ce214b954b69c97ef0ed00b668ab677e23 wifi: mt76: mt7925: drop probe frames received on a foreign channel
-4e1e7e0ec5d02ee52d4459078ab93264a9e71d64 wifi: mt76: mt7925: bound the TX lifetime of P2P mgmt frames
-2c8a581a4bc86edfb65dc01a679dbf0865f1b1d6 wifi: mt76: mt7925: give every P2P interface a BMC wcid of its own
-754411907ff08c40ef029d0af2bf218db13e9b41 wifi: mt76: mt7925: harden the ROC channel-grant handshake
-7abcb7ffe0361668e0560faecb5b21d1440d7f48 wifi: mt76: mt7925: describe the real chandef in ROC requests
-e3861ae25e8f1b2894b0a8813b34ec80cbdbc1c6 wifi: mt76: mt7925: request the channel before programming a GO BSS
-c3583c90f04bd43ab6a5a1ae850036d578234cd7 wifi: mt76: mt7925: inject the deauth for an aging-timeout SAP event
-e3d20c524f17925bced4b87f1795755d34686d7b wifi: mt76: mt7925: track BSS absence and drop stale GO probe responses
-2d7fa43373799fec15ac836efc49396409844493 wifi: mt76: mt7925: send the common scan IEs and size the request
-77d6dad2010ff67b737f9681cc77c3a7ab147a10 wifi: mt76: connac: bound the scan IEs in mt76_connac_mcu_hw_scan()
-ba19a2575b87af57b01d48413352f92efd7921be wifi: mt76: flush a partial rx A-MSDU when its station is removed
-19a3b5aa6d459ac4ac6e9d9b0259c9aa4e99e8df wifi: mt76: free a partial rx A-MSDU when the phy is unregistered
-682ac27b6f4d36d8473713e078b83510c07e084d wifi: mt76: mt792x: drop redundant MCU restart before firmware download
-5351d184dc682fc2eecd09307f94a6a0dc17acb7 wifi: mt76: mt7925: add 5.9G channel list and last batch size for sar update
-dc5e1320955ebd642dad4a25a17463e0e4131c25 wifi: mt76: mt7925: program the fixed rate table via MCU on MT7928
-1758794c5aff3a36910e454f5cfcf128b212d31a wifi: mt76: clamp channel power to the s8 range
-80382f0fc0beba14afb8e234292ba9453c6caa04 wifi: mt76: mt7663s: don't advertise random MAC address scans
-b2b6f4ef738e5e75bf831b023dc4fa6ad0ea8aa9 wifi: mt76: mt7615: wait while Bluetooth downloads the MT7663 patch
-4c035f568cd451bc1755bddba37b0baead4eeda2 wifi: mt76: sdio: use CMD52 to mask and unmask the interrupt
-2a28e132666a9d225ffedaa7fc629df04fdcc663 wifi: mt76: mt7663s: use RX enhance mode
-fd1f1056e87e8ce9df10f4959577d666fec5efcd wifi: mt76: mt76x02: only read QoS control for QoS data frames
-101f944cd2b738bd527f72221e1f6a428d9772c8 wifi: mt76: mt7603: track consecutive failed PSE resets
-9deadfdea2110cf74a88b201d86c9f58fefabb48 wifi: mt76: mt7603: avoid deadlock on failed channel config
-e2bd7b8dc202cdb3964368d97ab0161ab5e52623 wifi: mt76: mt7925: add NAN low power event control on suspend/resume
-e05c775e9dbc4348a08d4bf861acc76471b6180b Merge tag 'nxpwifi-next-2026-11-06' of https://github.com/nxp-upstream/nxpwifi-next
-981b1373ea2c7a0d35112e34ed85ace6b08fc432 dt-bindings: net: wireless: brcm,bcm4329-fmac: Describe the MAC address
-d87b05dc6c03ce4df566a684d417319ba68587a6 wifi: brcmfmac: use a 200 ms power save timeout by default
-dab5da625c6c682d4d2e8f2654c4a23a6626c824 wifi: brcmfmac: pcie: restore FEM control pin mode on Apple BCM43602
-d9d67d79c0ad1978bc63b1a7469bcc75671aca95 wifi: brcmfmac: pcie: Make antenna SKU check optional for Apple boards with BCM4364/3
-58f60664f007ebb9056cbcbd38ad61077db60de5 wifi: mac80211: initialize result for empty NAN function list
-ae13aa2ec885382149abc4999bdad9497e9be2b6 wifi: brcmfmac: msgbuf: count tx status only for the current flowring
-0e4715215f39335e5d689ba1116051c3bb957bf2 Merge tag 'ath-next-20261118' of git://git.kernel.org/pub/scm/linux/kernel/git/ath/ath
-b1def937543e90fa0a001c5aab2f52d013fc4d3c MAINTAINERS: mark purelifi pflxlc driver orphan
-247125c11449913eec54ada985284dbc667d5dac wifi: mac80211: reject zero or oversized fq_quantum in aqm debugfs
-09cf601bfd52923321a36f2cdcf31edf9612b752 Merge tag 'rtw-next-2026-11-23' of https://github.com/pkshih/rtw
-18d0bedbb5f0538396cb7f763ed9cd1dd69c5b23 MAINTAINERS: wifi: add git tree for mm81x driver
-7bc5814b44eca900ae812ac4679f47b85c67abf6 wifi: mac80211: use constant-time comparison for AES-SIV MAC
-5dd758985db8789453528687bf8e7561dfb37c6b wifi: mt76: mt7925: implement NAN key management MCU command
-286a02f1669055beefd067ddd0c041f119ab6894 wifi: mt76: mt7925: add per-peer RX IGTK/BIGTK and RX GTK WTBLs
-804e61dc07775eff59c01ecc14e9f5a2c647f3e7 wifi: mt76: mt7925: implement mt7925_nan_set_key for NAN security
-6eabaedef343b6a9a42342efa90e1a8ebe679ad2 wifi: mt76: mt7925: install NAN BIP keys standalone in sta_key_tlv
-e533a167a56dd4492d7261ba4ebb9b43e123cd37 wifi: mt76: mt7925: assign the interface WTBL to the NAN management TXQ
-621358e63fa72e2b1f2159164e14a18e5cef8e1e wifi: mt76: mt7925: do not deactivate shared NAN BSS on peer STA removal
-808c1980155322546d5fb168a552dcd7b4dbeec9 wifi: mt76: gate NAN unicast mgmt by peer availability via STA queues
-eb5641868a92deee9362149fc8d5bcb5d516b79d wifi: mt76: mt7925: disable NAN again if the PHY setting update fails
-d1cc9fc3a7e1ef532bca50b79bec28c34308a52c wifi: mt76: mt7925: hold NAN mgmt TX to the discovery window
-50fafcec4495743ced3b670ddf5f35b38d40e0b4 wifi: mt76: mt7925: double the retry budget for NAN unicast management
-3035c9def6b5de775e0185b0f68fcf2b57477516 wifi: mt76: mt7925: let TX status of DW-held NAN frames outlive the DW period
-ea6dafce3d07a5f8c029885a982067611b4ad580 wifi: mt76: mt7925: defer the NAN joined-cluster event out of NAN_START
-fa2086aa8f0f1f4b0534cd97cdd1888de90d75a8 wifi: mt76: mt7925: steer NAN handshake frames by committed-bitmap state
-200948696e57c6e1e7878d856cc99225112d7ed7 wifi: mt76: mt7925: disable only the RX NAPI instances that exist
-2d24b729b944ad54673b775d370b166fe192c64a wifi: mt76: mt7925: stop queueing resets once the device is being removed
-e7ecf2cf55cef022c03dd5c8a710ce809a352853 wifi: mt76: mt7925: bound the lifetime of NAN unicast management frames
-80f388ac4dd486615b986dc1cd2069e1fbcd7b51 wifi: mt76: mt7925: always deliver the joined-cluster event through the deferred work
-039e17dff50ee77054c6012737185029bee8025d wifi: mt76: mt792x: allow three channels in the NAN combination
-a74407a4f53d097479a6f7d45dc658effbaffbf2 wifi: mt76: don't pin undrainable PS stations in the tx scheduler
-648ca0f96c5e3cbd6335c6c9ca1ba9a5b8ce4950 wifi: mt76: mt7996: return a negative error for a firmware status
-6c0769d8778fbcd1f2b5bacb867ff2ca050242e9 wifi: mt76: mt7996: use the default timeout for STA_REC and BSS_INFO
-6180d76130e8dda81c75f4ac13f714ac4f7eb275 wifi: mt76: mt7915: use the default timeout for STA_REC and BSS_INFO
-43c74f07c359cc69f369eb2343344035a048e0ac wifi: mt76: delete only the RX NAPIs that were added
-52abcb2f85f0e2bd2893561e828d23bbd18051c7 wifi: mt76: mt7996: report radar on the channel context of its band
-f8ef9aa30ae2b4d2ccaa12f6374238b8f10c300b wifi: mt76: mt7996: stop WED before the DMA reset of a full reset
-ac3a610447dd3c3d4b24e1f3c30853470a49d001 wifi: mt76: skip the radiotap TLVs in mt76_skb_get_hdr()
-95429c0b4766cd93e03efc76705d0c8108edcedc wifi: mt76: find the first A-MSDU subframe behind the radiotap data
-88fcbcd10a6fd4dfd3f7d9f257b6e4a94c4597d8 wifi: mt76: mark all but the last subframe of an A-MSDU chain
-ef17597d2818461db417996681c58e8d251749ba wifi: mt76: mt7996: set qos_ctl of a frame that hardware reordered
-324b9465db2a01a149682fd9af01705e95626683 wifi: mt76: check the PN of a BA session frame at its release
-b3decf9ee0171ca5c8432e216924d48092ce0ece wifi: mt76: check the RX PN of CCMP-256, GCMP and GCMP-256 keys
-c693ce64cb302f1898b1b559353212d0e768c39e wifi: mt76: connac: return a negative error for a firmware status
-7a55a6fcf5f27155fedfa68f0b47b83fe416469c wifi: mt76: guard the tx_list of every phy with one lock
-40e3c85382426e4eb7d531ccc75ece820fc4a996 wifi: mt76: keep an unpublished wcid off the TX and poll lists
-391bd47b05cbf9bd594dd93b0fed641b5cd1d875 wifi: mt76: mt7925: do not take iflist_mtx under the mutex
-7b8fd6e00fc8ed4d073c11902e3c912c366a2619 wifi: mt76: mt7925: take each polled link under sta_poll_lock
-00e839871bcfbf642bfb440b4610f9fd51dd45a5 wifi: mt76: mt7615: take each polled station under sta_poll_lock
-7c43340c2eb5008db5ca2b2fb0670b66062913d2 wifi: mt76: mt7996: limit the SKU TX power to the current channel
-87f26e70e8e919c10a63a6094b5f57069318375a wifi: mt76: use the link struct of a primary station link other than 0
-085ca2fb8fb778b99358dcd3a00907c9d83633c9 wifi: mt76: refuse a scan or ROC on a radio during a channel switch
-99436d11eca488ed1a866ca96a3da9f09178948a wifi: mt76: mt7996: keep RX running on a monitor with fcsfail
-5b65afb53177f838acdc0abca9b24a4c5d98b10e wifi: mt76: look up the BA session of a BlockAckReq on the primary link
-1c5ed3eb68a973fafa200576e22634479b1a5b3e wifi: mt76: free a replayed 802.3 frame with all its subframes
-7dc1193de4d86a88cbd2b02b5db0f6df192679c6 wifi: mt76: keep one remain-on-channel request per interface
-6f7c79409a94a9062e33694dbc5f082197be488b wifi: mt76: mt7996: install station keys on a link without chanctx
-b254fc1131d7c3d49d4113ac9890892ffb089065 wifi: mt76: keep mac_work running when a ROC request fails
-181e2f5f524ec24596d2d5828570f1bfe249ff2c wifi: mt76: keep mac_work running when a chanctx switch fails
-c3ce743bf8abe1fd218ff6ddb493b9c68f661248 wifi: mt76: mt7925: install pairwise keys on station links added later
-cfba872bdf1432183d7b5cfe3592690735cad139 wifi: mt76: wait for a ROC completion in progress on cancel
-361e79eeecd2d73097184ae57b12435ea6bcad33 wifi: mt76: mt7925: keep the MLD record until the last link is removed
-7cbf4e82d391585f3c3fe27f91cc4bb080fd5f86 wifi: mt76: mt7996: read a new MIB baseline after the firmware reload
-91d0efe78ec7fafef031751ef54fdcbc35669a47 wifi: mt76: mt7915: read a new MIB baseline after the firmware reload
-06824fe9517ad268c17e5bd877baba29618c6fd4 wifi: mt76: mt7921: skip the ND offload update of a vif not in the driver
-02c9f493dc2ffc1b583b74ddbdd4b31682afceb7 wifi: mt76: mt7925: skip the ND offload update of a vif not in the driver
-61c9fd141d5a91724d3574d36323e18b13d4b790 wifi: mt76: take the remaining wcids off the phy tx_list at reset
-34f854c270bd0018967deaa73e9290ad36b6363e wifi: mt76: take the remaining wcids off sta_poll_list at reset
-71cfd17b7df0d596388aaa62d783c2ff8b7c95a2 wifi: mt76: mt7915: take the remaining stations off sta_rc_list at reset
-efd1094398fa76b103ae0ab1387066f163f88049 wifi: mt76: mt7996: list only published links on sta_rc_list
-d0123ad828904a8f0357025e7759adf2e46fb202 wifi: mt76: mt7996: take the remaining links off sta_rc_list at reset
-4e5527e37e3334dc0594f275748d93ee53ac101f wifi: mt76: mt7915: take the TWT flows of a removed station off twt_list
-ad86644bd4455039624eba8cd770f10115f7bc51 wifi: mt76: mt7996: take the TWT flows of a removed station off twt_list
-149350a7275f5aa8b3f471458421eaa8334e5ef5 wifi: mt76: mt7915: drop the TWT agreements at a full reset
-55b4af9af8e920bcf7676d0658a48e3967a38763 wifi: mt76: mt7996: drop the TWT agreements at a full reset
-e235f9ed2bb44bee99987a70a51b5a02d54be6ee wifi: mt76: mt7915: read twt_list under the mutex in twt_stats
-9ef4b7ac2410a82e71a601c8557b4f65f1da1fad wifi: mt76: mt7996: read twt_list under the mutex in twt_stats
-28f5fd43cdd7d70136e3a26925ae396174cef918 wifi: mt76: mt7915: publish the global wcid again after a full reset
-86bdc72a6df1f717caa98159ca522cc8047b77a1 wifi: mt76: mt7996: publish the global wcid again after a full reset
-c06997b7ece3421da224967edfc43ce9a39bb14d wifi: mt76: mt7925: keep the antenna mask across a firmware reload
-e49c7f428e77c097b60867d76b097775aa011b77 wifi: mt76: mt7925: remove mt7925_mcu_del_dev()
-dfb2656db9c08f3073ea3104445a8182d8ceec65 wifi: mt76: mt7921: keep the antenna mask across a firmware reload
-aa0e0d249b05d1779a55c275c66e502d4e7f9802 wifi: mt76: mt792x: flush frames that still wait for the TX worker
-0e075d02ef0987f11136eb3ae995c39f0dba26f0 wifi: mt76: mt7925: send the deauth of an MLD station on its AC queue
-be0e0a0937073be4aac7bf6f7eed3a009f4337af wifi: mt76: allow LEDs with only brightness_set_blocking
-79afd76dc3d7beb33cdd94b75d8491a5f37ab05e wifi: mt76: mt7925: add LED support for USB adapters
-ff18eecf2f2d4119b8e809ce2b8a49af22c19159 wifi: mt76: mt7996: check the RX WCID before using its station link
-bd9716279bbc1e41ec386ec1633f844bcd8dcca2 wifi: mt76: mt7925: fix mt7925_reverse_frag0_hdr_trans() for MLO
-1aa2a1cd587d155282f13fa2f10e83d5ef68a6f6 wifi: mt76: connac: use wcid_to_sta() when dequeuing PM frames
-36172dabfd8eb79a6af35309e7ca5f4ee8df59cf wifi: mt76: mt7915: fix clock leak in mt798x_wmac_init()
-cf3431c67e6d658e99ff25ff1c3945693242e1b8 wifi: mt76: mt7921u: Don't reset the USB device on probe
-d0c6b653364709036c535c2337638d41d12e1aed wifi: mt76: mt7925: free the vif links when all links go
-a8db9983d5aafa9c18e236aeb28db2b6e4f95783 wifi: mt76: mt7925: free removed vif links after an RCU grace period
-995a21af17a0fe3f897ad02da20b9468d27a2a5b wifi: mt76: remove a replayed station from the driver before the add
-67bdb8b3577630b8884949635d98cdf4ce446510 wifi: mt76: mt7925: run the reset link replay under the wiphy lock
-fc648cfc69044add04dce7b88b086b820209f526 wifi: mt76: mt7925: take the mutex before the link_info_changed lookup
-7fca40627dd2d1d4e5fc23c3611bd5b01f6fc8a8 wifi: mt76: mt7925: hold the mutex for the link lookup in conf_tx
-c7d0d7e84aacfff260a0a92c9b2c0b792316ab6d wifi: mt76: mt7925: skip a polled link without a station
-b194a78187b9d311d26c8019992c23b406a90494 wifi: mt76: mt7925: skip a link without a link conf in the MLO PS update
-c3365c3e779ea6233cf820828e914a2d54309116 wifi: mt76: mt7925: restore the beacon filter when monitor mode ends
-eae84fef2b5b423e650dc400b174820230274af8 wifi: mt76: usb: do not park the TX worker again under MT76_RESET
-870e1e1b10c6d61c700532552420c288e6734d4a wifi: mt76: mt7925: keep the default link in the active links
-a2913e257fa6163d3c568bb7a7bc544bd0539508 wifi: mt76: mt7925: read the monitor state under the mutex for deep sleep
-888fcc4f1924b9ed168a7b837b6f4da9997ab49f wifi: mt76: clear roc_link before the ROC link is freed
-30c385ea4dd1a11e89c114e3174b07ee7b142f33 wifi: mt76: mt792x: handle all interfaces of a channel context
-9f781db76ca549b2d1277592a5191e52eba0e68f wifi: mt76: mt792x: set up the sniffer when a monitor gets its channel
-891d63837d72787bf7ac65c9f93af7455947f5f5 wifi: mt76: buffer Disassociation frames for stations in power save
-d62ee1ff6ca62a275517bab14dd5ed9971986d5c wifi: mt76: mt7921: read the monitor state under the mutex for deep sleep
-82fdd9329af7e008862d37c8801475dbb41b5bec wifi: mt76: mt7925: wake the device to unassign a channel context
-39fe98d32d2444029273a18f640249d510cd1396 wifi: mt76: mt7996: keep the firmware log settings across a reload
-9a2a720b7b27bd58e4c29452e0bf80c851ff6d77 wifi: mt76: mt7915: keep the firmware log settings across a reload
-21ca9722a150714f99eaeca58f2b910945c39927 wifi: mt76: simplify power calculation for mt7603 and mt7615
-4fb7940cd8dc016d02ddd1f6ba0e9f671c12aad5 wifi: mt76: connac: remove useless tx_power calculation
-082af689570d9e7f1a6346dbc81a2eca293f695f wifi: mt76: mt7996: name a new secondary link to the firmware first
-d6a29745b821180c903d7106338ee2fe2b6fa239 wifi: mt76: add a helper to point the TXQs of a station at a wcid
-03f88ac6ea4855b4f762840cefd3c0140c9cdf69 wifi: mt76: mt7925: move the default link to a remaining link
-3dcc334db8f94d38bb415a99916a23fabafd25ee wifi: mt76: mt7925: keep the deflink wcid index until station removal
-733bd1dc228aeba074d794f2aa5c3a2dc187e4dc wifi: mt76: mt792x: look up the TX links under RCU
-624bdc5f59b0042b08f8e59743e292e0a3c3025c wifi: mt76: mt7925: read the links under RCU in the IPv6 notifier
-9a19930d529dfff02517870c11786bdf07e36013 wifi: mt76: mt7925: abort a ROC on the BSS that requested it
-5c6df86edb2ccde06a699cf26b44f28423f20aec wifi: mt76: mt7925: take the link conf of a removed link from old[]
-7f1752f77d619506c91b4e9db888fadfe9a6968d wifi: mt76: mt7925: send the MLO ROC only for a station vif
-06df3855681008cea671d2b9b027f90d52e5431f wifi: mt76: mt7996: send the Beacon rate table again after a full reset
-d4e3161cbc39d3693f6427e81282bb21245c7249 wifi: mt76: mt7996: restore the operating channel after an L1 SER
-f66cfc3c81402e2abed23159bdc3ed0f68fedf5b wifi: mt76: reset the DFS state of a phy at a full reset
-5f21f345695c8b788dd9be783dbd49b3df19c963 wifi: mt76: mt7996: abort a background CAC at a full reset
-6913e64a058ac3d9dcc42760e2d033b18df93276 wifi: mt76: mt7915: abort a background CAC at a full reset
-5cf338ffd244a3a659b93914bf79cfcb4ef723e1 wifi: mt76: mt7996: clear the airtime counts with the WTBL counters
-e2ef9c1053fb2415a9e829aee771626eb2be811a wifi: mt76: mt7996: drop the host WTBL write of a fixed GI
-15f8dc41b42b632d9261a47050cad1a91c5e068d wifi: mt76: mt7925: don't reset the USB device on probe
-4de50f6dc72cba63ee34472bbbe24be968bc32b6 wifi: mt76: mt7921: truncate the MTCL config to u8 explicitly
-32141bbcfc30695219a4bede6ef129e66247ff81 wifi: mt76: mt7925: undo the BSS of a failed interface add
-ac7501a056d30e723f393f0369676011b44d9c66 wifi: mt76: mt7915: read the PS sync state of mt7986 and mt7981
-13b455cb2b7e3685e91c84b42bb62f6b1b0e9e62 wifi: mt76: mt7915: leave the BIP check of a group frame to mac80211
-323f9566a530036388f9e34d1e76e3039fd238ef wifi: mt76: mt7921: leave the BIP check of a group frame to mac80211
-c0dd1ef61384d4e762c9c838e70f5f4ef85532c0 wifi: mt76: mt7925: leave the BIP check of a group frame to mac80211
-32984f4775b64d8d8fa04cfb8ff640b13fde15b2 wifi: mt76: mt7615: leave the BIP check of a group frame to mac80211
-04f55e79adf1bccc34756b867c82569181864117 wifi: mt76: mt7925: use wcid_to_sta() in mt7925_mac_write_txwi_8023()
-26c3b58a39d0ddf049d203209b7b07d7d9d2a454 wifi: mt76: log the firmware status of a failed MCU command
-b13d5e90b1c464a79f20bf819a7281c58031a842 wifi: mt76: mt7996: clear the ADM counters only in the airtime poll
-e45974d9f9f785692ebc6f80b15dd7906e37a837 wifi: mt76: mt7915: send mt7981 only the group units its firmware holds
-250ccdafa789290a8d237a0aa2b49342289c4183 wifi: mt76: take the DFS state from the off-channel flag
-451ad10115c594df8a0d841021a76e9ba2ebe530 wifi: mt76: read roc_phy and roc_link once without the mutex
-4803628b4754c4f72449c06ff5280732a08d4fc9 wifi: mt76: mt7996: add only the active links of a station MLD's peer
-1b714e39356eacf8df4ad26a5a266f54bcd0b6ba wifi: mt76: mt7996: resume the radar TX stop at an operating channel set
-c8f0e087e5571cba835d4e8f0cbc1a401eae33b7 wifi: mt76: mt7996: divide by the full TWT wake interval
-932dba95812542621123ca5ec564e7ea054237a1 wifi: mt76: mt7915: divide by the full TWT wake interval
-6948bad4e617832d718964c10a135b859472f676 wifi: mt76: mt7996: send the SRG bitmaps in one block per band
-4def2ae1d881a62b47aa297862493a2a35754923 wifi: mt76: connac: set the band of an RX block ack scoreboard reset
-db7b148cbc398008e68030d166f481f7ca147a4e wifi: mt76: mt7915: reset the CCA statistics of band 1 on mt7916
-4ba328f0a246c7b355b4bd9493fe5d2c0266b3ea wifi: mt76: mt7603: remove dead WEP handling code
-7aeb79f160089fe6f279d4fa7cd6d5d68c6a45f3 wifi: mac80211_hwsim: drain address lookup users before radio removal
-923fba07c85576d7e304996e3bcfbcecc9d6aed3 wifi: mm81x: stop using linux/gpio.h
-37a1bccbb9e0aebd8513519fee31b87a0f2f80cc Merge tag 'mm81x-next-2026-11-25' of https://github.com/MorseMicro/linux-wireless
-d5fa78c1078fd9cbf1dfdcc47f16f25d4f734f98 Merge tag 'mt76-next-2026-11-24' of https://github.com/nbd168/wireless
-34f648115a14ca4ecff88c29dc0c13cb104cf296 wifi: brcmfmac: turn off TX beamforming on Apple BCM4364
-fb7048faf4105c357db16088aeece488aecd5680 wifi: brcmfmac: leave the AP 4-way handshake to the host on Apple chips
-fd20bb0a2e3e31e0d5c5af2f0c23214ef1db97fb wifi: qtnfmac: remove the driver
-6714849f2ccdf6cd3f77158b3b91dffc078f78c0 wifi: brcmsmac: embed bandstate arrays instead of separate allocation
-1006fda1ba1b7be8696be8d6ef6dad29cad9f524 wifi: brcmsmac: embed modulecb array instead of separate allocation
-c29b0767f539b3e0e8516a2133f4c348f211d773 wifi: brcmsmac: embed macstat_snapshot in brcms_core
-eddcbbe869f5af7625fc1b647a8effde377b1be9 wifi: brcmsmac: embed default_bss in brcms_c_info
-2bdbf2dd4d759b6283325a3e1a172628fe5b7fed wifi: brcmsmac: embed brcms_protection in brcms_c_info
-b5593763ad677d0e531396edb97310d526a02b40 wifi: brcmsmac: embed brcms_core in brcms_c_info
-59b2054f5e1d7f845a07df1504977a05a0c34e8a wifi: brcmsmac: embed brcms_bss_cfg in brcms_c_info
-cf8d283d5db69d013f68d308a08494e48075f6a6 Merge tag 'wireless-next-2026-12-03' of https://git.kernel.org/pub/scm/linux/kernel/git/wireless/wireless-next
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796900035 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/linux-stable-rc.git
+nonce 1796900034-7fe3e39db2dd470795d37fba0d9a7bc56ebd4fa1
 
---===============6969255774162370046==--
+d3d62e781f1df74888dd00bea0eb52b4e6923f84 06c436a160d47831b7e3a5fe9f29a6a3c41b160b refs/heads/linux-6.1.y
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsahMMbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+yoYQANAl8mh0SN8aI9wA3Opb
+jQi6s/GMPg7HpwScp3tFoskK94WzA46qWwx65DrBTbaBrt0UsVumWGD7/dD9EmTl
+g2T9DXvnpZ92sG0KjoIkc30Sj5wrb+So8SW9PyKCbzGE5iEzcuYd0hoZskyOuOMV
+SwZBpn/anhyB+d7J6s84In6qJW5Fv7/nfUX9zupPW+C0RAQxAptK3rn+0I08n4es
+7W0qnXqdrBwNsLA3V9BTjHtwMJ/9UUh2BPxoDZyFWEkm5N3cgbwsaCh3cH8QHRwF
+OFl6AkYkwZTX3MNldfLPEZfLOnEV6f0Y3Pv9MDaQWwzpG5KZ4Fm9GT2ZzzXcr4Ft
+gCmzTNKWZ1vzF7fLNz7KZYb7URCny/YJhuQVPa6bQbfvNvk1aGFjY+rRMb2sOIXT
+hUA9ge0g74qEZBYqdeWGfbckYrCirhU6YUXPe+aCpLXvCPWyXFjjw7j29d1N5UIL
+vZfm+cBAG6pxcQiFGMoCe8MqoNLw+goR4GCu+JUDaw35I+VhGqGHwiMmQgqaHMSv
+7gAkuQHa5e6kIzo9fMALb+tNZ2QUX2w0QefqGQeZU3GKLEIpi4TIaggm8zeSRnUy
+NCMJv6tyvk6/AHJtIwT5RW2TPLA6oossWgfCq6M4p+N3ROTMAwxgRbEvk8teIel3
+D8XaCoaD7P1336A6Gay0gusE
+=0k0p
+-----END PGP SIGNATURE-----
+
+--===============5895658239436959649==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-d3d62e781f1d-06c436a160d4.txt
+
+d0162956b105a06998047fa001e7999e932479b5 nvme: reject invalid reconnect_delay sysfs values
+45eb78d23a0d7563489eece5543453d3e74c212e drm/amdgpu: clear the entire mapping when partially unmapping
+4de076888faba6c8d45a3a567220e5ac5e977f8f nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
+ddd78e5a6c2d020f6c38ffd7a18e4c6bc3a2893c gve: fix RX page refcount overflow from INT_MAX pagecnt_bias
+02a0306e97f0a90d21815a76c0ce4ea87cb47b25 drm/amd/display: Hold the VRR vblank reference only on active CRTCs
+14f51b9d394192355203478d4c263ab46d1ae0a8 nvmet: lock config semaphore when accessing DH-HMAC-CHAP key
+ae16bee31bf6981fb44ae395d1114fe577ae6042 arm64: avoid executing padding bytes during kexec / hibernation
+40362d1919ed38d25cddf3b6d7c0d316e33d393d arm64: kexec: use a typed entry to fix kCFI oops
+2aa2002fb70607337692cffe88613a84a172d75d ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM
+b9c7e14e37f49cd9db553af5302c1ad3cfae6fc7 cpufreq: Consolidate some code in cpufreq_online()
+d823acf91de04a96094a37fa65945b821374933a cpufreq: Split cpufreq_online()
+7f3380a6cc91092e9dded099dec99dff08522fd1 cpufreq: Add and use cpufreq policy locking guards
+f28fe34ae42c033bf78711595d80860e7862f97f cpufreq: Skip inactive policies in cpufreq_driver_target()
+ec4b33f597ade378cee00bd5e195e057fc6c251b drm/vc4: Hold a runtime PM reference while allocating the binner BO
+801e3e0c539b66328e657dcdb7fac9b54ff9ffe9 dma: swiotlb: Round restricted DMA pool size down to IO_TLB_SEGSIZE
+c72bda931331504fab1418b8e6275f8d809f30b6 dma-pool: remove a __maybe_unused label in atomic_pool_expand
+3503566e274b2d140caec5fb3aa8860c796a415e dma-pool: fix page leak in atomic_pool_expand() cleanup
+5f5f3749d0631c07933658a0e6a4a8de0f32fafa dma-pool: release CMA pages on atomic_pool_expand() error path
+128c1827d6b0ba7e73dac405e70bbf3da699b7e8 fbcon: Avoid cancel_delayed_work_sync() in atomic context
+f0bf46b117417dcad84eb79e25a43f93e9d1738f fgraph: Allocate shadow stacks inline with GFP_NOWAIT
+a79dc372c7ade0a1409d2c69886fe9ad619aa0d3 gpio: mlxbf2: Disable interrupts around the chip lock in direction ops
+93c9596debe7205d0250ec3dd7160a399a7a22d9 drm/syncobj: Limit the number of handles and use kvmalloc for user-sized arrays
+83c9501f5d8ae50f25c1b38ce2bd019e883923bd drm/amd/display: Keep FreeSync flip timing across plane resets
+cad446fb8765db48556a45c9f245c700af4aa3ad drm/vc4: Drop BO usecnt before releasing the old FB
+a943391e7b3569583cdcadee2c7c8008c87ab7fb drm/vmwgfx: Fix frame-size warning in vmw_mksstat_add_ioctl
+8469e20ad87894028a585747be3e6210ccffce9f drm/vmwgfx: bound MKSSTAT lengths before rounding to pages
+e970c827c8af0fea4edfb56fb74a8c47795cff38 drm/vmwgfx: validate backup buffer size in command buffer processing
+093a90e1361e0cf37a4f6d17a19972ee93f21405 drm/vmwgfx: close TOCTOU on guest_memory_bo in surface reference ioctl
+c403029000497bc8dfad6a9457ac85843d4ec161 i40e: fix freeing of TX rings on RX allocation failure
+11e3cf47c896e97781867f4465840cbd06e53859 i40e: avoid resetting BQL state when freeing temporary Tx rings in set_ringparam
+b19abf2abd02f637d686fae2f762dde15456a319 riscv: Fix SR_SUM leakage across context switches
+8179b67c1df9f9703cc6ed7a26b8bd72d2ed45dd virtiofs: fix use-after-free of fs->tag on device removal
+5f5a192cdffda055f2509860ec9d65167ebe8cd8 tracing/filters: Dynamically allocate filter_pred.regex
+8dace7136e27790a6358fc8d9ed85863ae00c085 tracing/filters: Treat zero-length dynamic strings as empty
+70143b49aaa3a72d5a3197f2e7145d7dba03f205 drm/vmwgfx: log MOB limits outside the manager spinlock
+6e81d0cce73ba59ecbafcbac3d8387d76a4ae124 KVM: arm64: vgic-its: Stop the VM when handling MOVALL
+6207d2468c6cee0b3acd53b9d58702098b389fb7 KVM: arm64: vgic-its: Bound PINTID during ITE table restore
+d7b27b61cd808449b3d0e5bb11077fe78a85384e irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
+d159d31203ca5d16121a096dbd2c4d7c19ec5f64 KVM: arm64: vgic-its: Add signal checks in scan_its_table()
+1678d6cd6f97c80dc07000418529b76ea95ac94a KVM: arm64: vgic: Linearise AP list pruning process
+d1a330f81d6a741c9317e59e44abcbfa552f6dea smb: client: fail SMB2 responses with a bad signature
+fe4a28f917e3fd0f2507c8a22e53bd8b2c39c421 smb: client: fix busy dentry and inode on unmount from late oplock break
+0538e85cf10756857dcc63f14c6968ba357bc80a mm/khugepaged: don't map folios that are not uptodate in MADV_COLLAPSE
+8c89ff2b4d4271518d94ddc0f91efc2f8ca27a56 libperf cpumap: Add for_each_cpu() that skips the "any CPU" case
+2ec28e1c36f370c156bcf7c1d37f6fdf582afc5b perf record: Reject CPU indices equal to the mask size
+2e13d6ac7890b50054200e85b34d72d63e20e2b0 RDMA/mlx5: Skip vport context query on FW without ib_virt support
+2d51c3fdc969d8c59f86278fe118f4752fae9a48 selinux: check MAP_SHARED_VALIDATE mappings as shared
+548c023c3946c9c759e2b858ad6c943b874f8656 scsi: ufs: core: Introduce ufshcd_rpm_resume_and_get() helper
+8dfd6e929884757054d3fbefd470d6ea9b19d627 tracing/user_events: Don't free an event that a dynamic event still references
+06d378fb1a4a097b1c9153a92b69538042eef9a5 tracing: Do not allow user events to add a system name
+4487344694c6de3d64e91c714673af7a070d9b43 tracing: Drop the synthetic event ref when clearing hist triggers
+a0b5637248e121c12c68aeb6323f6da19dca7461 mm: fix shmem THP counters on migration
+e0e2c3ad65688bc1d62ee70069325a6935177a1a mm/migrate: move NR_FILE_THPS on cross-node migration
+9dcc233f897a513f14558ea461a6162a607647bd io_uring/net: don't copy msg_name on a recvmsg retry
+8d1d2555647acf23c3a31cf46ab277282e94fd40 io_uring/tctx: add separate lock for list of tctx's in ctx
+3d5f361acc2607669e5f179c7cd7064fbd0fa6b6 io_uring: free the task context after a grace period
+4e730439113c2643bcba51eb765317baf9f5bf82 io_uring: free the ring after a grace period
+9e6a5e7bb2b0d3b5840f17034af484b9c5ab0f4b io_uring/filetable: don't install O_PATH files
+2b5adefe933ea4fb4d9c043d321b46e859544d77 io_uring: make ctx->timeout_lock a raw spinlock
+adc4b395af18c65cbf4e20ad0e4501a572001bd2 io_uring/timeout: flush timeouts outside of the timeout lock
+0691e6a8fae8f97e6b9a2a966678e0962cd16413 io_uring/cancel: always walk links under timeout_lock
+1cddb97c0b0147a7e0929f8c638965935663efc1 io_uring/net: restore the cmsg buffer on recvmsg retry
+5e208b8344cffb81cb068f916161e694f623b0b4 ntfs3: fix OOB write in attr_wof_frame_info()
+fb22bcd0b37dfb20de02bd4ee22f7405d9cc9ce5 btrfs: fix barrier usage in btrfs_record_root_in_trans()
+fcc466085cebdb91f736e2ca98f657930e1fd8d3 drm/vc4: Rebuild the V3D interrupt mask on every power transition
+a7facf4b37ace78c171262358e7e53b03608f4f9 drm/vmwgfx: reserve cursor MOBs before unpinning them
+9b61603aacccf3595c6e49d710e9dfcddd940516 hwmon: (nct6775) Fix target temp and tolerance for NCT6106/6116/6126
+ba85768d29644b4715f10a6a9ca7fedaa9d4e0ce ipvs: skip cport 0 connections in ip_vs_conn_out_get()
+2154202b9ee2be51ca6f059db7946d09cb4bbeb3 ring-buffer: Do not check si_mem_available() before deferred init completes
+077541fe2d095dfa95d8e56a1ac6a971d6408a44 riscv: mm: reserve the DTB before scanning reserved memory
+0bac833566bc6ea5b10e47118ae6acc65702192b nvme: avoid wrapping admin_timeout and io_timeout
+89009a64b293c7e771c8c1110f68422b130cf5e6 smb: client: fix busy dentry on unmount from persistent handle reopen
+91d864e265236a97e785d364c496019bf04094bb tracing/filters: Fix false success return in process_system_preds()
+e9876b1e77c9d19a19bf3e0dd4c17f7382a4dd7c tracing/filters: Fix MATCH_END_ONLY regex matching for fixed-size strings
+a265cc7033843092923da6136c067f437a8fca72 net: stmmac: drop the rest of the frame when napi_build_skb() fails
+02762e718e18782583a7b8c916436b0c78956dfd KEYS: trusted: TEE: Synchronize session lifetime
+3c5fc4da4e51945b72b67be9eb165e028944aa6f vhost: reject used ring batches larger than the ring
+dfb78c2f17f6a3a1b294df70ea4dd33a63562790 ntfs3: initialize err in attr_wof_frame_info
+275a186a4b952354a76e8a30dc0c7d12fa1b96ba Revert "drm/vc4: Rebuild the V3D interrupt mask on every power transition"
+7b3f3a2aed2c214874f539bdb04b623696e3ca28 bootconfig: Avoid out-of-bounds pointer arithmetic in xbc_snprint_cmdline_filter()
+6c7c98781fe655da7031e3f7250fb862d728d96b bootconfig: Fix xbc_node_compose_key_after() for value nodes
+d4e29f3631907bf294cf94fee49f212883757bb2 bootconfig: Fix xbc_verify_tree() to check subkeys of valued keys
+b8726d9d5e0abef93bd5eafaeb27038357d35e15 bootconfig: Free the initrd memory used by bootconfig
+5e508ec5fc9d712722c76fccfc1c31c70ec54604 tools/bootconfig: Reject short reads of configuration data
+cf5b0db9167741e99a8605c1c455366d24ce4076 tools/bootconfig: Report initrd append failures
+9311bfe631719584d6ea47a00b2e75f38fbda9b2 tls: set the copy cursor before cloning plaintext
+b1fbb139a5d38cabe15ed482b92f04a0a2e72cc1 tipc: restore write readiness when a socket's group goes away
+5aa1e9d91278b007cb764fce666da9ca0e39bcc2 tcp: fix shift-out-of-bounds in inet_csk_rto_backoff()
+4a7c72fec5badef166a27fc0ac8e5570e7a0bffd phonet: fix use-after-free in can_respond()
+f873b903d44640e1382c91128dc7106923c8116a ocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()
+6a06ff92e5498fdeec61f21e8a541bc6311a91ec nvmet-fc: clear the DMA address of the fod that failed mapping
+c419b8ddcf87de7da1439580850c960a33b97111 nvmet-tcp: reserve connect header digest and align PDUs
+9de61a3b3b6b716d7b9f4066a168e9b6958d0487 nvmet: validate the LBA format count of a passthrough namespace
+36c7b87508e9261668190e4e85a870f1e0ebb718 net/x25: inherit the listening socket's security label on accept
+59d49a826931572eea2a0c231a26f3eb68e69b48 net: af_key: fix use-after-free in dump_sp() on policy migrate
+4136303c094e2e9813de6bc1c510b71d7f312081 net: dsa: mv88e6xxx: do not override PHYIDs on external MDIO
+9cb83f1b638ddfa7fcb4c2d0b981fc6b123f5925 net: gso: cow head on tcp fraglist fallback to skb_segment
+612170994fa3e9b129edd5dbb3e4de4f1bdc5cca net: openvswitch: make transport checksums writable
+b041c67ab718616815f6c40f2255138a36842b4d net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
+61771c7cae9ee7dcd0cc73f8e900f723e3a902db net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
+c9645129a6b312a8c7f3164ec6a27725e2959b18 net: zero the tail of ha->addr when allocating address list entries
+a024f64ccf5bb5c95173c68b71c6fb1b74609bda net/sched: sch_teql: unshare the header before writing and fix retry strip
+60208c922275569c24c081645727221d297bdb7d net/sched: act_csum: reject over-long packets before adding the offset
+a072b3c5215bff6fb1c8195dd3fd281924e493f4 fork: clear p->mm when copy_process() fails
+76c79547f7c7e756fc7fe0c6cf25098c21eaeb31 hugetlbfs: fix integer overflow in fallocate()
+e09569f352e6aab5b461126e1487633d97572308 USB: cdc-acm: add control line state quirk for Telit QCX216 modems
+a387edc48ca4ec345e0fe1d55d86aa189dcaa50f USB: cdc-acm: refuse writes after disconnect
+beb831d783ac314e98e6ae1991dbd0c978b38aeb usbip: vudc: free the unlink item if the send fails
+dc15080bffbd9c38085cb426f94a96cf9db63ec2 usbip: clear actual_length after a failed receive
+7d0e4cf2d6f19fa78ca83233c756e35867863041 kernfs: recheck of->released after acquiring the active reference
+7f3c1a7e3aa15e0983a77f9a89232c674add7979 user: don't let a chrooted task join a user namespace
+6ddf6aae7e3834926d96fcef11a23c0823159c78 inet: release newly acquired port on inet_csk_listen_start() hash error
+db91c355f8194102d037a4b742a1bc140966b605 kcm: reject TLS on attached TCP sockets
+d4198cd73f21cb7a6fb2499b9631d3dd9f4d327a l2tp: reject short IPv6 address attributes
+f358167be504e3eb9d29a7546dbeff06153b8a50 Bluetooth: RFCOMM: serialize RFCOMM_CONNINFO dlc->session dereference
+8c3cd777c597aabc74a19b383cca2e20d5471bc0 ASoC: amd: yc: Add DMI quirk for MSI Crosshair A16 HX D8WGKG
+ba8cac183ccba8322e0be4e16837aff800bbfa39 ASoC: nau8822: reprogram PLL after it has been disabled
+62487f613ded04cb105808a4c0262f6b7f7d3691 futex: Don't check lock_ptr of an unqueued requeue-PI waiter
+95f61fc525a0d7e8dfd3b0b6b695a5557bb13c64 xfrm: serialize SA activation with state deletion
+070a0182a3cd0e480c657ff0c4b2266b93646a0b xfrm: keep old state references until migration deletion completes
+99eb50e395fcff665d4d2ae4c33377c3c155c1bf xfrm: account XFRMA_MARK in xfrm_sa_len()
+b2f46fa495fb116de9e23e05773d4c697251a9c3 xfrm: replay: Fix late packet handling with ESN crypto offload
+9334085dab8be9ce784696c70cd4e2a9b97103f4 tools/virtio/virtio-trace: fix swapped read/write label in path error
+aa9d9f2bc9704d5adf4c95ceb261b333bd755837 tools/virtio/virtio_test: advance next_reset by reset_n, not completed
+9d096b270db208fd09b1a68d52dec5634d9ea69a virtio_console: defer HVC polling out of the virtqueue callback
+451948782d33b158a3e21cdf8d90cfdb8edd8580 virtio_balloon: factor out virtballoon_quiesce()
+f6a6f5f5b5fe5dfa14feacfdd2f32aa25f0857d8 virtio_balloon: drain update works on probe error paths
+28076deee601afa7d291528306bd97c1907b3cb8 mtd: rawnand: samsung: fix pages_per_eraseblock calculation
+3e83e3ace6dbdddd7acbed7103907ac3a3627c97 nvme-pci: handle the missed doorbell write due to passthrough req
+8cf6f38b62628033e3c24b471684ce753323d221 drm/mediatek: mtk_hdmi: Improve the secure output bit toggle
+2dc1dac6a2c07c88f5ab6a88a0c364ebccd40899 Bluetooth: hci_sync: Don't make a periodic advertising set connectable
+b88a2f6706a710c7ed4e9263eaeb473bdba6f9e0 Bluetooth: hci_sync: invoke destroy callbacks outside lock
+1cd3613b9ea8eafa362bf7166e5297defb2fdadf Bluetooth: hci_sync: Write the default page timeout to the controller
+8b1436ab20c357739d293128c55354acbdafd479 Bluetooth: RFCOMM: Fix slab-use-after-free in rfcomm_dev_add()
+b61a1aa2932015cb7f56f64a4c70a3cbbc5dba07 Bluetooth: RFCOMM: hold port reference during TTY registration
+3173db4f3bba1e6aef336580d01724014eab982c Bluetooth: RFCOMM: Hold the listener across child unlink
+a3c879675f4d25c3137f313c6d7669b84adef5f3 Bluetooth: RFCOMM: Close the socket before transferring its DLC
+43b2c42c18fe8f9d4924e276e9f33e58eeb01d54 Bluetooth: SMP: Check the key size against le_min_key_size
+7a7a9c295c9987294e210d2a53c37bee15327a61 pinctrl: meson: meson8: fix I2S pin group names
+2e9054a6a26ccc8b2580e79beb3019d8395aa1a0 btrfs: fix anon_dev leak when snapshot creation races with a root read
+d0217d0050574f5a33bb2d1a2ff2f3260a09a1f7 btrfs: fix double free of anon_dev in btrfs_get_root_ref() on -EEXIST
+40803f42417f3960dd4eb92f3e1e51a86d6345ac btrfs: tracepoints: fix wrong order when printing extent map type
+eeb7492971fbfa2b13cfc0f6b0b01ef4626729d3 ext4: don't use the kiocb after a direct read was queued
+e5135766b26a33946cb80eaadf073a5c1d6885f2 net: marvell: prestera: Fix skb leak on error in prestera_rxtx_xmit()
+3ca61ca4478a9af7b230b393de9a477fc7b20c3f net/mlx5: E-Switch, Fix offloaded nf flowtable rules never being hit
+1e23438a12103f4f80223cd6474de484ba1183be ieee802154: 6lowpan: validate fragment offset against datagram size
+c396848ddb3be1b316deb0fc8bb6fca0b242f1fa tipc: compute the rekeying delay without wrapping
+4a76a0ccedfab8e41f88a4417d679cc3ce893e00 ipv6: reject released nexthop object routes in ip6_dst_check()
+13eca3609893323f95ce27444789facce043bd5d net/mlx5: fix a stack over-read in the QP debugfs
+781b2a98a53416d30c7a46d40fa50d3fe7bf2838 tcp: only release congestion control if it has been initialized
+7a62a5918e1321b76a2dff8abc8b5649f8093d96 tcp: fix CA module refcount underflow in tcp_v4_syn_recv_sock()
+bf3353b585500762aeab932bf4ebb5ba3da81cbe net/sched: fq_pie: clear memory_usage and flow backlog in fq_pie_reset()
+fc30aca9ae359a582d07e0bc0e3b903dc405015c gpio: loongson: Fix potential use-after-free on unbind
+03d57a624d33ff2d9db09d893979d1ae54240680 gpio: xlp: Unregister the GPIO chip on unbind
+1424dc9070438d18321147140d53e34fc043e844 net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
+1a5b505b47db613183815d204c5852c5c3005895 net/ncsi: bound channel walks by a valid Channel Count
+a2b7b84ef2f917377f529280c740693af12795f2 virtio_ring: reject a split ring size that is not a power of two again
+fc2509de3a7ef019b59a4075e0fa164cf28e09b0 nvmet-fc: put queue ref after FCP IOD cleanup
+e9e280cfd8c9430921a6ebeadbb433bd7f6ef5d7 nvme-tcp: fix use of a released socket in nvme_tcp_poll()
+fcfd37f6f9a635a760dd3c67455388dad0bd7eb7 nvme-auth: validate DH value length when reusing a group
+7454b5693a851787c8ef4d5db13377b71f1f7793 nvme-fc: initialize result on transport failure
+1e8683da7f12683797deb6fba6b0c5acfe7b5d00 netfilter: nft_synproxy: only handle pure SYN and ACK packets
+62ec1df7448cd71012e707747ab97a3f942aaaf2 netfilter: synproxy: fix double tsoff application in server ACK TSecr
+27e60c4c71513fcd40737afe59c80dee6ebfec5b watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops
+47180e0e86de6df077757721fe4165a374469054 net: mlx4_en: report the actual RX classification rule count
+9afde5f6a2920b2eb58e2227986936a232361a59 ALSA: hda/realtek: Restore headset mic COEF and restart HP JD on init
+4a605460d61fc9d47a87b8a44905ff60bd1ddb90 can: j1939: return 0 instead of user value in j1939_sk_setsockopt_flag()
+4bc441e228de876067d2c9a75c8e2bce005c4366 watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
+374327af446e97c605b1dbe51650b9f1dac31ff3 watchdog: max77620: Set .owner = THIS_MODULE in watchdog_ops
+88090f2809ac7517f7d347afa1fe3cc4212edb2e watchdog: meson_gxbb_wdt: Set .owner = THIS_MODULE in watchdog_ops
+9a59875635f9cb36abfc562a8469034260d81dd0 tipc: require a NUL-terminated media name
+72729642ae8889b973163ade915b27860e36cbcc sctp: keep the port of a bound socket when adding an address fails
+99f7b30b75e80dfe21a70b5c1673c840d05a847c tipc: initialize the whole connect retry delay
+94ef290170a09f85ec78a601e56267f7c1e17759 xsk: keep the charged page count when pinning a umem fails
+a60166182f0bb8ad06c10bcec7c3ef7d7f1e2718 vlan: drop the promisc/allmulti references on the real device on delete
+7ed8fb399d4b5fc3708097b91aaa530c2369026f tipc: free the tunnel packets when failover tunnelling stops early
+464016354991f7689cb5300e0386bab4b3277ee3 tap: do not take consumer_lock in tap_sock_destruct()
+a22623e00d0729dc3769504657acc7a505ac7e06 net/mlx5: Remove redundant max_sfs check and field from struct mlx5_sf_dev_table
+701be87ac3aa3648229900f6b54b58a0e67af46e net/mlx5: Fix left shift overflow calculating sf_bar_length
+0779ad98900aa9d7db3c897bc966a1371822392c drm/bridge: lt9611uxc: read the flash back in read mode
+f096fb76bda29041eb335c269317b61a3a45cae9 drm/bridge: lt9611uxc: report a failed firmware update as a failure
+9afbcaef26e1e7bd0545293b5cfd465e388b2eef drm/mediatek: dsi: Don't let a signal cut the IRQ wait short
+ad5d1418252cbc7178b6b467a340efa97c1c0232 drm/mediatek: dp: Use devm variant of drm_bridge_add()
+8b6cfabb444063d7b0f3f6d463c692a4e46500f7 drm/mediatek: dp: Add .wait_hpd_asserted() for AUX bus
+eab38269aef82c55a66eab4fed5fd6438e325172 drm/mediatek: dp: Unregister child devices on probe failure
+241eb763f028e74013d94767d378991c5a966b70 drm/mediatek: dsi: return tx_len for write transfers in mtk_dsi_host_transfer()
+2002ca37bb9e3e8d42346f15a48e3988c9a70a64 tcp: fix spurious RST when SYN_RECV race is lost
+0bda16f47d23f97f10b7eb538047b608f61a83d6 ipv6: advance the serial after rebalancing in fib6_ifup and fib6_ifdown
+e143a784763dc07a4245ab2c7fee5853f61b617e tcp: set TCP_SYNCNT locklessly
+f3a1d99dd6b671e3a29693b0f5bd8b8c1b98ec3e tcp: set TCP_USER_TIMEOUT locklessly
+b92fecb5c84407b4a306a5887f9bedb228339f57 tcp: add tcp_sock_set_maxseg
+d04d6555f29d2cee50a4bef99e607886492cfe73 tcp: annotate data-races around tp->rx_opt.user_mss
+8c818127babb6aa645ab9360775e059b9ca75241 bpf: Use the checked TCP header length in the syncookie helpers
+2afd457bee74b2cc86faf9f9558548264a47ffe6 tcp_metrics: fix zero snd_cwnd_clamp from a half updated entry
+1abdb608462be06b1a054aaf1364cea1f4f8427c nvme-hwmon: clamp threshold input before Kelvin conversion
+41121e9b2fafa80f375be2897cd83d65b31f0ea0 bpf: Reject raw tracepoint links on coming modules
+4174ce921b612cc9c9f849982754d8712cfbfd2f bpf: Fix stale skb->csum in bpf_redirect_neigh()
+efb0cf200b0481e26ed1445caed38ac845153c17 9p: fix kernel-doc warning for enum p9_session_flags
+9b0fe8c705146150d93925ed3df9606d77e32ec7 9p: fall back to the normal open path for non-regular files
+832d82ca8b8a361a12ee8fa35f9a38a3342e1be6 wifi: ath10k: Stop unanswered temperature reads
+6fc2359b93ad8eedfbbb6fc7ae2120ce53ce4514 btrfs: fix fiemap merging compressed extents
+57917858ae4464650f733a8425283ff92f6e8002 ptp: vclock: preserve missing hardware timestamps
+b6311666d288fedff34376dc600fc350970720b6 bpf: Clamp the trace length before the skip test in stackid_init()
+b486adbb3a0c754408d32c787d24623ede85f8f3 bpf: Require prog fd or capability for cgroup detach
+b58406030c070abb3b7b8773fe7fa9e9b9924344 bpf, cgroup: Keep the skb network offset signed
+8ec500b3bd6263bb26e7262444b5c6d41c1ee5b4 bpf: Set a dst for test runs of lwt_in progs
+207117aac623bb421460b2801c0159a4f05a9796 bpf: Don't let lwt_in progs call into IPv6 when it is disabled
+b7bbd3157325b1d20e49a6c0302350f7cbc7ca54 ASoC: tas2770: Configure transmit clock edge when setting DAI format
+9cf4f1bfd7e2daf683353f3c0aa5516a0effbd4c ipv6: fix fib6 walker UAF on NLM_F_REPLACE
+4891f9a2d977646a707c5d08fe9e5c1f8fad0c0c ata: libata-eh: Retry non-NCQ commands when their sense data asks for it
+fd2a0cea9dab1dadbc2ca070c3c955742f0b4d60 net: stmmac: take ownership of saved RX state at poll entry
+5ac524a904390267f513fc07e5fe316651b42a62 net: stmmac: drop multi-buffer frames in XDP mode
+f1b91de60be379e97deb8c1cb6b8b57aa5b4520d net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
+cb5d5b9dd1b8b5585b26c0e33273167723a14920 net: stmmac: fix XDP RX buffer DMA sync length
+5bfecfea6a7133711129be4d3f3b7e0be9e09112 vdpa: invalidate DMA mappings before releasing memory
+84a929eed5f3de7f8610162490bc609cfd28fd71 vhost-vdpa: drop the parent's vq callback before the call fd is released
+fcdcb5415a1e19b70fcd58141774f8eaa1be1834 virtio-blk: clamp max_segments to virtqueue ring size
+85106363ea9caa40b2f4f239710ad50fbed88639 Bluetooth: hci_core: Fix queuing rx_work while workqueue is drained
+db658dd0fca1b28cecfcc9d95d688796d5565907 Bluetooth: hci_sync: Copy the LE accept list under hdev->lock
+8acff6cd510cea1d6ccfdd4f5197a2d8d9405aef Bluetooth: SMP: Protect link keys during LTK derivation
+d2876a73b2161c5e84540a0f171ac47cc8594522 Bluetooth: SMP: Protect LTK encryption with RCU
+be58e64ad23fdc4e86395e7543235d4405567612 Bluetooth: validate retained LE Create CIS command length
+4fd64d74a8f439732c02ffe073f1356a1e885619 Bluetooth: validate retained LE Set CIG Parameters command length
+4f81e118d03807706c2c201c2deddcf3a90e7545 vhost-scsi: do not count PI bytes in the data length
+93af40b8c0f6cac2ca448e0bdb86a9b0e5456dc0 vhost-vdpa: initialize state before publishing cdev
+70bf6baab199f7eb821fe5e7e0f3dc07267256c7 blk-mq: reset queue state on scheduler teardown
+bcb71140890d8d3137391d2c084df1daad0e19cb block: report the correct discard alignment in sysfs
+18f9fded7ee96c05f9623df156a2e46a4dc0530d virtio_blk: freeze the virtqueue layout at probe time
+8f67a9be46c581a558b90112a737720074ea3ed1 can: dev: can_tdc_fill_info(): don't read automatic TDCV if interface is down
+c9b7795e8c18654cba5e184f561eefca79c78895 ipmr, ip6mr: queue netlink route queries out of band
+fcbfbeb7f8b161c693ce30d52063b4f726e2aca3 nvmet-auth: keep the old keys if the new ones fail
+19a2661146c80e63b877fbb2868108dd0f15be01 ASoC: rockchip_i2s: select REGMAP_MMIO
+dbd8b1135dcee17151df2e171629ce19e8afd651 ASoC: rockchip_i2s_tdm: select REGMAP_MMIO
+5901c9a869b023e051a27542456e4b9b4ea519a8 ASoC: rockchip_pdm: select REGMAP_MMIO
+c25963b3cc175d74e8c9b66f101da35b244fe75a ASoC: rockchip_spdif: select REGMAP_MMIO
+c46157c6dbc322e3805a3e1d1bfd0875c0a94abd ipv6: Flush rt->from in rt6_uncached_list_flush_dev().
+eceb946846ebee3d50b84fe863055e66abf04ed6 tcp: ipv6: do not read ireq->pktopts from tcp_v6_send_synack()
+dfa443b2ba7ca5b2a40ec0b9def317ca56a13710 bonding: fix missing down path on speed/duplex failure after FAIL->UP
+2a80c2d414ed5f50592a6a44536abb4826d2f4a6 tcp: initialize send sequence numbers before deferring TFO
+cfde6412adaf361d3759b5ed1b7be6dffbf07627 initrd: flush deferred fput() before mounting root
+fa4b8ebb40287a8de9752edc1087d40f53140aaf iov_iter: take an unsigned long segment count in import_iovec()
+c9812b421136abe26d9b360a0490edf6b2146dfd fs: reject negative offsets for SEEK_DATA and SEEK_HOLE in default_llseek()
+2dcfdc179985c1cdfe0fdecf916f15c66a5ee373 sched/deadline: Fix this_bw on class change of a dying task
+cce27723e7675757446d4a043bbdafc27e7c98bd perf: Fix racy update of cpc->hrtimer_interval
+53f527c9b3e7525203b8f1bd7c129c8127aa5feb ata: libata-scsi: do not accept subpage code FFh in MODE SELECT
+a9c6c2005e3abffe141bef4ab2158889c2946c5e ata: libata-scsi: fix MODE SELECT field pointer for unsupported subpages
+ceacfad3146e6dca0a31e5754cd8f954f896342c ata: libata-scsi: pass the whole mode page to the MODE SELECT handlers
+2a35fd431467f6fe96c2e68008fc391b2d379d17 gpiolib: fix GPIO descriptor leak in gpiod_get_array()
+b3ec79599d8f3f281d508304a70b3597c7b21c60 gpiolib: fix fast-path cancellation in gpiod_get_array()
+ee3cb9126cdde991113d32ffa0d2ce9595cabed6 ASoC: soc-core: copy the DAI link names into the card
+236eb56828f8062b645541381128068506b783ba btrfs: zoned: fix possible UAF in wait_eb_writebacks()
+e7f9f52a64e68b8d2de9b438411ff26c5aad1b15 btrfs: zoned: don't wait for ordered extents in do_zone_finish()
+d1a6fff513742e3c15de9841c65444accbfa793a btrfs: zstd: prevent leak of workspace below maximum level
+a7a92db01debb5a61660683f65fc59ae195e74f2 ublk: publish a new device by its id only once it is set up
+fb8b35f710e474be1afd5519f26f9999e1447411 net: skbuff: preserve fclone lifetime when freeing stolen heads
+5cc08d36114440c2f2b80c3a46ded32d5e6c2d9a af_unix: Convert unsigned long to u64 for GC.
+61b80eaacd5c817045797fe154a63c61410896a1 ovl: release the upperdir/workdir in-use locks before the umount sync
+a5faf47fa0d2586e4bddd738d99871a83cf0ae9e cgroup/cpuset: Protect current->mems_allowed read in cpuset_fork()
+e57bd55c2ce63fb19a1542e11cef9da2e6586ba3 NFSv4: remember that the server may send CB_NOTIFY_LOCK
+bf4ded077f3bdbf58d694096c1e142214a6ca75e net: Segment CHECKSUM_UNNECESSARY GSO skbs other than fraglist
+7adfd46e827304b4785a9fe422ee0436b1037a1c net: skbuff: uncharge trimmed zerocopy frags on error
+62a7c5b14b0f51cf34f3f73ba1f30a5f3f6dc820 tcp: do not resurrect a former listener with SO_ATTACH_REUSEPORT_[CE]BPF
+ddf8a4197e2ac120214c011924aa338e40a63509 tcp: Clear DEFER_CONNECT before tcp_connect() and in tcp_abort().
+3cc24a0e7243f5f259586ea5c63a036cf05bbda9 tcp: Drop any segments if DEFER_CONNECT is set.
+e4e9a55a91a708ec650bf0be105a2540f3b9eeb2 net/mlx5e: Fix false WARN_ON_ONCE in flow steering cleanup on RX init failure
+587c13650a93d1627f82625276abbc1252d2a7f8 tls: Break the connection after a burst of empty data records
+2d0018c5830c5fdd49653a4e7d6a6e298de58c54 tls: Consume empty data records in tls_sw_splice_read()
+9a8b7692b6189c8fac76782df7c3e5461d7b1c1d KEYS: Expand key->{datalen,quotalen} to unsigned int
+62269c3754c32702f6561af125e69126ab99de14 ALSA: hda/realtek: Fix the Dell XPS 8940 headset microphone
+33552f262d31168339e94de1cc3acec201e63ef2 kprobes: Fix double free and NULL deref in unregister_kretprobes()
+abdde8fc50eaccf5fdb5d761c752baeb94fd0a61 mm/mmzone: read each zoneref slot once when filtering by nodemask
+63e3c17a665476acb4477f2547af8843992015af net/smc: fix lgr/lnk lifetime vs diag reader race
+8de3e49a04dc731e06a83a2e2e47f98ebb3b9bef net/smc: fix link group ownership in handshake abort
+b2ab5557b217986c0dbcb16b846c8131c1341728 arm64: errata: Add Cortex-A715/A720 AMU core counter workaround
+d37d7065848971c2291b293f42f081dc41437d53 spi: tegra210-quad: Unmap DMA buffers on transfer timeout
+f59e8aef8df1c292d50210a0d9a83e72a1950945 hwmon: (pmbus/mp2975) Get vout fault limits dynamically
+c2e82fbfdd414df73b7b7be800f04094b7907d42 wifi: cfg80211: preserve mesh A-MSDU lengths when adding mesh headers
+e9181fbb41134a4c2cfb4396ded27049dff874ab smb: client: don't block dying tasks waiting for writeback on fsync
+5950037ee57cbd75538e931b110511b471c1fe2d smb: client: fix out-of-bounds read in dfs_parse_target_referral()
+290bc41e3fa4c9f20bf8ca25980c34223c81b432 dm: Reject table setup after queue or disk teardown
+aca313ca3d81604a42e79f1afe252c433049e492 mei: me: add ice lake point LP iTouch DID
+70129cd5e1094e168c7fd0dfb53500acdf072702 usb: xhci: disable the correct slot on alloc_dev failure
+cfcfa2bb2c8a8ea888442d9cf41dd94765b58c18 iio: inv_sensors: prevent timestamps going back in time in transitions
+444cdbce76599e383b194a4a084f5683f24d3bd0 mm/page_alloc: cleanup flag vars in alloc_pages_bulk_noprof()
+0b132d6b1ee610123d098b2b8fbd0277423bdd9a mm/page_alloc: apply per-task GFP context in bulk allocator
+615e86092e00f43e337bdc516adb9c3c4f05a833 NFS: avoid spurious warning of lost lock that is being unlocked.
+19240304242db150679a6e04b3195444d1dd4c90 NFSv4: wake blocking lock waiters when a delegated lock is released
+aaaba0e06f5079c256818a6aa99a87e22db5cc3d firmware: arm_scmi: Update ARM_SCMI_HAVE_TRANSPORT rationale
+186e800a81ea7302bff5e18560f818706d98d437 irqchip/gic-v3: Select HAVE_ARM_SMCCC_DISCOVERY only on arm64
+1f4390e8af10f3638392fa1dd21da93e5350e33e scsi: lpfc: Fix race conditions in ELS retry handling
+eec26a14fd9c9c322ae57aba3790cd8b024dd203 scsi: ch: Remove the minor from ch_index_idr after device_destroy()
+79883f069ff73e0d7621f26ddc1197565a2b318a Bluetooth: L2CAP: Use a reserved ident for L2CAP_LE_CREDITS
+ac86c496eb77247ea1670c7c1b0188e25fdefb9e Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
+21530e0c0ab5c64bd00f0789814dd5ef7f32a8ea Bluetooth: hci_event: Validate sent command length in LE Set Ext Adv Enable
+8f8a39d26280e6fbd266fd9a9e95502b1c7f60d3 Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags
+e2b67bd78197fe4c009aa38bf83d6ebb7ef56a63 Bluetooth: hci_sync: Fix remaining advertising instance UAFs
+765cb3b376087692c2000167363a13becdbc3bfa scsi: pm8001: Offset hardware queue index for MSI-X pre-vector
+5f675096397a276e60b94278f83686b4b0c8e8de net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state
+90c07e90d1838ea70f9db90ade178a571f40906d af_packet: avoid waiting for TPACKET_V3 copies at retirement
+41cc3e371419acadea8ec791e49ed176d4f9d859 net: clear skb->mac_len in skb_unset_mac_header()
+c57822dee70ad81b00f6ce872eb41faf9f05d5d9 scsi: ufs-mediatek: Use devm_regulator_get() for the va09 regulator
+486271a393bd0faef57c22d25871634219b15ab2 tun: complete the zerocopy buffer of packets consumed by XDP
+c4c3374024d16f2e91a6392ed276211d82574d67 btrfs: send: fix missing hole punching during incremental send
+49ab681d2b7e35c4029e1a5e843592231e8be097 ASoC: fsl_asrc_dma: release DMA channels on repeated hw_params
+53106034c50ed773e79223ed525e861a3b995f08 btrfs: remove devid kobject when deleting a missing device
+888dff18b9c68cea518eec1d2da4741bffce4340 btrfs: fix race between concurrent sync direct IO writes
+6d94763aaba716142a912dc1427222d2526cd1b0 btrfs: zstd: fix UAF due to race between putting workspace and reclaim
+effa4f93d9e2c76590e7605c9dbb7a97e8f02897 btrfs: fiemap: deal with inline extent in fiemap_find_last_extent_offset()
+b451bc37391cee3ac234681abbad80a7316f99d3 btrfs: fix double release of space when cloning compressed inline extent
+85b79a37f6f90f8e9ebcd2e4a1c1bf1618357fef btrfs: abort transaction on failure to update inode after hole punching
+abecc49899fcb8c14fef1465381a134ec4473ca6 efi: xen: Implement memory descriptor lookup based on hypercall
+d802805f5955c580fe96b1dea45a8f53dfe17e4b efi: Apply allowlist to EFI configuration tables when running under Xen
+3085a69b41f4120ac80580eb30bef3c143568ed8 x86/efi: skip memattr table on kexec boot
+076841e82b5e42885aa7b031d21847c30e6ac81d x86/efi: Disregard the INITRD and MEMATTR config tables after kexec
+06872cf96a6f569035a63e803dbfd29170fb114c efi/tpm: Allocate the event log from EFI loader data again
+90981da8a7131da99ffc098b94f64ec362fb8e45 net: dsa: b53: move writing ARL entries into their own functions
+4c967e191d273947522ce6dd775462ec2febee3a net: dsa: b53: clear stale state when creating an ARL entry
+33c7a008a524ca6e31ac4211ea41975613b1314d net: dsa: b53: fix mirror destination and source state tracking
+2006087ed744b6b4e30e1963ee5cd5e856e33a7c ipv4: fix conntrack defrag forwarding after ip_frag_reinit()
+ca5fbf29c8c4a40fdc848f203f567de24aaed502 tun: bound the NAPI receive queue
+6c0b69bdd64f099daaa8eb182c2647d0a8822124 gpiolib: fix inverted trace values in gpiod_get_array_value()
+11d854d044596d9701e8f120ea8e2bb1f5477945 net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
+dbbe6cb5a88fb7e7d376cfaa534ab9e1f4baff13 bpf: Check that an extension fits the hook of its target
+dff03166273726b7ac0005f527fb5d493a72d528 bpf: Take the attach type of the target for tail calls of an extension
+8ed04fd463f782c806161316887a3a62b24e16d3 bpf: Reserve cookie and ip in the trampoline for tail calls
+afa32492d54aed0d8491f852c7c1e890bb0fb6e5 bpf: Check the attach type when a cgroup link gets another program
+a5af1eaa86c0f86153c442efa870a69147596f11 bpf: Give syscall programs without CAP_PERFMON the base helpers only
+c057050d26a634e45ea92c56558e8cb99aecc955 bpf: Limit reads of variables of the kernel
+8a5664c56140bbaba9b639b613c659528779fea4 io_uring/io-wq: apply the current cpuset to new workers
+00060b1928c10d207218463d5fb8831cca6aa0f8 xfrm: state: exact mark/mask match for SPI-keyed control-plane SA lookups
+68183be753ef4e31f370278ce5d5bcef69dd38b8 9p: do not store the create fid on special files
+8d31d92a2db7d37183a04f6640bdf8522c2b19f2 vdpa_sim: serialize IOTLB updates with dataplane access
+72d8fa0ea7cd2a3ffcc4bf91b8aade925b080d46 Bluetooth: L2CAP: Hold incoming data until encryption key size is known
+6aad9121013283218dd939bde638a83e4cb0374b Bluetooth: MGMT: Fix discovery stuck after a failed Stop Discovery
+f74bb1d7b5436f9a729c3994ef2084d47f148f90 virtio_ring: use shadow flags when detaching split descriptors
+5b2d8ca5d4fd41a5a797e38d43f3d92685b7be61 nvme-loop: delete the controller if a reset fails
+bb7eb1707baff23f9f83fa5629acb7aa2b5d487d ALSA: hda/realtek: Fix mute and mic-mute LEDs for HP OmniBook 7
+6f1f7e0a38a79d7b24ee9cdff3a7ebcf1975fedf wifi: mac80211: abort chanswitch when leaving an IBSS
+39ba08cf82213a7050cc42dbc7c1983d49f1a461 net: gro: invalidate frag0 after a pull
+eb2c2dd665ad743cef6b99ac881d9d94e7bdaa6c arm64: errata: Extend the workaround for broken AMEVCNTR01 counter
+8916f12f70c8b2f5e04458a50713de0fda7b0765 smb: client: fix double conversion of DFS path in setup_dfs_ref()
+bc1caf6266abf0c706ad6b1be9ee76cfd0287204 smb: client: don't write back through O_DIRECT handles
+9e2b7e081fea4560f6a793e44009d9e41e5d2b9e bpf: Require CAP_PERFMON to read pinned maps with special fields
+81275590592350a97d2ed697f1ec87d249294525 bpf: Require CAP_PERFMON for the dump of all storages of sockets
+0cd01471dfcb2762d82748495ca7fa9311fe7a5f bpf: Take a neighbour of the L3 master in bpf_redirect_neigh()
+bdbcccec3e71adc2dc354fca791eb3d86575e886 bpf, sockmap: Keep the parser and sk_data_ready in sync
+d85231177242508d79ec4211d08beb499d3d9685 tcp: fix negative sk_forward_alloc after MSG_ZEROCOPY append
+2e0d1c517e9a3e7521b4db8bbb2965a94f0c611b perf: Fix sigtrap for software events
+21f5504d24cc5f3e69f353b0be476311549a0736 block: fix BLKSECDISCARD zero-length range causing page cache invalidation
+3eeff44f0471be9e1d5c89e3524569453da669ae drm/i915/psr: Re-arm PSR after flush
+898092e99949b2c119e60bbf7685db7fcbffa96b drm/i915/psr: Clear CFF state on flip flush
+fd124c9b449d0c283061fa6e9409eda5ce7fa46c drm/amdgpu: release the IMU firmware with the other GFX microcode
+abfc93959a18f39b52533f9e0286058f44bd8a7d drm/amdgpu: unwind module init on failure
+d923c76bc6e00bc6aedfc87b1d073b57f639f235 drm/amdkfd: Don't reuse a VRAM page that is still referenced
+94b28f037ba2bfaa9aaa09370bb69b74ef3142eb drm/amdkfd: keep the DMA addresses of a range intact if splitting fails
+880c4748d05994af3f73b5bbbe6f724dde66a645 drm/amdkfd: wait for the queue quiesce in concurrent SVM evictions
+5de961826531ad22f154b4674b1dc15514cfda9b drm/vc4: Look up the async page flip fence before committing the flip
+a002e8df84e0283a40ce5a702b498f88202e7c11 fuse: clear the old EOF tail before writeback-cache writes
+44d5b98c9680b17aeb575e8761ac0961bff0cd90 hwmon: (dell-smm) Reject a fan_max that the BIOS cannot take
+db801c162c0258160f6827fe817f1939e2ba7e95 ipv6: mcast: use skb_set_transport_header_careful() in ipv6_mc_check_exthdrs()
+4f87127007225c8e1b86abffe90fba3ab364f81a mm/memfd: handle GUP pins more reliably when write-sealing
+8dc6fa050116d337781553b027a8b0e46aa544c6 mm/mmu_gather: flush pending references early before the folio limit
+7956c1049bb4a03048d9596b703647b34eed2423 ocfs2: fix kernel BUG in ocfs2_page_mkwrite() when write_end fails
+27b228837f1f231029074ef38be97cc294862e7e sctp: use skb_set_transport_header_careful() in sctp_v6_err()
+ba14893e096e9916fca10530b2080d7843b42760 udp: use skb_set_transport_header_careful() in __udp6_lib_err_encap()
+b13eef779227e94b915d08fbc58f796d175349b0 userfaultfd: clear uffd state in child PTEs if uffd is released during fork
+4b798f20acff8be9dad6da82d991f7395d70eda0 net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr()
+25f942fba4dcd2b67626b3719b66520cfec06ab2 nvmet: zero the entire Get Log Page transfer buffer
+eb5afd692c2cd9323c87b44767e6fc29f787c557 scsi: ufs: bsg: Abort ufs_bsg_request() when runtime resume fails
+e28657e487cbff88518c41ae1de2bb9e722a4f29 scsi: ufs: hwmon, debugfs: Propagate runtime PM resume errors
+d4e35a26e917d6198c8dec624352e10b7509dbb7 scsi: ufs: sysfs: Propagate runtime PM resume errors
+464cced6673a68fce3ba48a1d74a83da38aa03f2 ALSA: usb-audio: Don't queue playback URBs after stop
+a1b7fe6fc284aa7e37cf66c004c3026cc0e962e2 ALSA: timer: Protect the slave instance flags with the timer lock
+6d259697d140625b7aee873693d411a5c3b188a2 ipvs: fix problems during connection deletion
+448fe351389054eb3e49616442f2d3b637906be7 ipvs: avoid stack overflow from recursive connection expiration
+9292add0b21707ce38f34b32a607995a5dcd43fa Revert "selftests/bpf: Update tests for new ct zone opts for nf_conntrack kfuncs"
+9902d61a737f229dab6b9eccb4147051e411b82b Input: elan_i2c - release firmware on the too-small error path
+29efecc5173c135c816f0e1c4091b8cd234fa4ae wifi: mac80211: fix use-after-free when MLO link setup is rolled back
+3d1a8018bc8d493635aaed5fab4a2eaa8abdaadc usb: gadget: f_tcm: Track BOT command kref
+412b9cd8971c4030f8c1bd1a3fd0bb9743b0c5ac xfrm: hold net_device reference under RCU in bundle creation
+b9e68cef12c89b361a4429c2a92520deb12d64fe HID: logitech-hidpp: Check bounds when deleting force-feedback effects
+70077e2d80e96767ecfd32bbf4009ef0ef2dfdf4 Revert "ACPI: PM: Avoid initializing power management for absent devices"
+efb9cd4fc16b2519160123142d6e288199da8fc1 Revert "ACPI: scan: Stop calling acpi_bus_init_power() early"
+b7f873de70f72197a6a6853b95851e1db78a4df5 kbuild: refactor cc-option-yn, cc-disable-warning, rust-option-yn macros
+cca6f01d8f912439135a3f354de36340b956a4f8 Make 'cc-option' work correctly for the -Wno-xyzzy pattern
+91b796f05de0226b8467e6ac71526088eb68bf3f gve: Fix race between stats query and queue reconfig
+c873f40d868e6cfae7c7d3ba8bc55f27b9fd63e1 gve: Fix backward stats when interface goes down or configuration is adjusted
+0099054a82ed2e666cc006b62f6ede472f3b83f1 gve: Fix link flap after ethtool ops
+68639a561d23f6795c9d6e46f89934ebb4df494b net: starfire: fix ioaddr sign-extension causing ioremap() failure
+110cd8808288adfb5f218575f3163d6b1dbaf963 NFSD: Retransmit callbacks after client reconnects
+10912d406c576e6b560c17e169eed2d2d4f5e885 nfsd: prepare nfsd4_cb_sequence_done() for error handling rework
+9d31b82a4e25add3bd7cb51be3b13b6b6612411c nfsd: lift NFSv4.0 handling out of nfsd4_cb_sequence_done()
+449fd2a00e9e718bdcf8bba801c2b6d7c8cab9e5 nfsd: only check RPC_SIGNALLED() when restarting rpc_task
+9719265e3650972c881bf7647e25ec8e8eed8fc2 nfsd: prevent callback tasks running concurrently
+3e9acd148e33e0427e93af2523c039b738e92fef nfsd: move cb_need_restart flag into cb_flags
+e0ce472674f4be799a363c741ac3bd689ffedd64 nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown
+80da9bd119ff1147c6e335d4c3777bf92ea1dc07 nfsd: clear CALLBACK_RUNNING on failed delegation recall queue
+ec2f50b2448016538d44ec794b89fa27d707643f xen/events: take xenbus device reference for events
+4066ec275ab6bf7d8848a0f1e9ad2e8dc9fa8de4 xen/blkback: avoid freeing xenbus-device before end of use
+a8857bcc14ceb1d39954c29b2adb7e8dbddf7046 xen/pciback: fix config space access validation
+34ec56d488f9cc952ee504fd69310e377dd98be7 xen-netback: serialise multicast filter list updates across queues
+3ddb1c9746dc4189a72f8967a87e2904f390aa53 xen-netback: reset the hash configuration when the control ring goes away
+9df7597e87e31d2f06e16cc26be36f652768ab29 xen-netfront: unregister the XDP rxq before destroying its page_pool
+1077665a49e4f089a24a6191c07702e8e3da5fd7 tracing: Fix crash on lseek of recursed_functions file in WRONLY mode
+5707cebd3900e80651e234997e3cec97a72e2c7d tracing/histograms: Reject non-string fields for synthetic string fields
+025a77598569ecaf46e0fc85583a11b32a043264 tracing/filters: Fix glob matching on zero size string fields
+01521254adbf006534e12ece50b22ddd70453857 scsi: target: core: Disable protection processing for zero-block transfers
+1466e1f81974afb3d7c76f7e2e2ff3c85b7da55a usb: storage: shuttle_usbat: set the ATA sector size at device init
+d9db2073364f1dcacb057315996489f7dfd95324 cgroup: Fix divide error on long fractions in cgroup_parse_float()
+ef5b0631e3c3b3ce1185e1d533e47e699bee0305 xfrm: esp: reset outer TCP GSO metadata on espintcp input
+fe433806ea54bd4210a4170f839386af6c5c5249 netfilter: xt_IDLETIMER: restrict to init_net
+1d14781ab40ebdfaab60d3dbf183a06e440f6de7 netfilter: conntrack: wait for RCU readers before freeing the hash
+04c00c50e324e1564e4710bf0afc33dc6bc38939 netfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack
+fb9ed8427780e5082c97d15e494889f9a373dd24 netfilter: conntrack: prevent helper extension relocation
+3f60e8a5270ce909566b6aa892f3f5ab83cfb3a5 xfrm/compat: pass on the translated length of a socket policy
+5efeb47ab6ee70b4de23679ac6c3f3f120b1c280 x86/fpu: Bail early from guest XFD update if XFD isn't supported
+476cd3e899bd6fae540d0077f9d80bc40a6bbb14 x86/CPU: Fix FPDSS on Hygon
+0a8e163214334df7142305b39c29dd3d7452e959 mptcp: clear inet_opt in the child of an IPv6 listener
+67fec474455fcc18e937705de5a48f48e9ec206d mptcp: do not use a raised snd_wnd for the send window
+33afa8d2a8e64081ea2d7ed1b2c91bc12a2adeea mptcp: don't send a FIN before the pending data on fallback
+be25c333f221b88c4ebef5a041747451225fb2d2 mptcp: initialize drop_req in subflow_init_req()
+78408314ce89352889394cf2c5e0d55104ec1f52 mptcp: push pending data after a sendmsg copy fault
+5c24fef748338b662a817211bc3b9eca7197cbaa watchdog: npcm: Enable clock before checking running state in probe
+5680dd0b1b35e6ce7430f7374f8ce3a6323561c5 watchdog: sbsa: Evaluate MediaTek WS0 workaround after IRQ fallback
+5ec8f75a3fee9f4f3806dff4104995265ff351fd watchdog: sp805: re-enable the clock in the restart handler
+1f160db87b7611b6fd4a38a9880578afd9800d4e parisc: Let RCU watch interrupts taken from idle
+14cb4d4588c0042ab5703499ca512434cfdeb1bd dt-bindings: watchdog: arm,sp805: reference the PrimeCell binding
+e1412bc9524646ff136104fafa00924a9fa333f5 usb: dwc2: gadget: fix off-by-one in ep_from_windex bounds check
+32b1a86614d2f627d0fc17351498d00ab7703775 usb: gadget: u_ether: Protect dev->gadget access with dev->lock
+c8959bbde4b2ecfbd74ec749dfe312622577338e usb: gadget: pch_udc: don't call pch_udc_remove() from the probe error path
+8fb4ea3cf77b9cfedd8c0d8a926e0850b6ecde0d USB: gadget: Fix UAF in gadgetfs_fill_super()
+af48ceeb5ff0c5a6911e83d1a953cdc00c3917f0 usb-storage: add usb_stor_bulk_transfer_buf_timeout()
+d60f66493ea83c7a663ce1e052e9573cac8584b3 usb-storage: ene_ub6250: don't let the card-type probe hang forever
+68b637e84f186e9d72a7a4bda231bba33c88c776 usb-storage: onetouch: Fix potential use-after-free on input failure
+b0ddbaa4e0dcdb5254a98fbc3816ef1d8a034b56 usb: dwc2: wa for isoc packet tx fifo flush at periodic frame boundary
+7b84eb1f8f342542703db87f78fa496362487748 usb: dwc2: wait for the TT clear in endpoint_disable
+bd5f8f479e8159a32d700c8f017ca8c9c55271bf usb: dwc3-am62: shut down refclk on remove
+3636e477f82873e2cbefde8995afc82d312369ee usb: gadget: bdc: the resume callback is optional
+fcf653dc575accb95595c5de668327891781f3a4 usb: gadget: snps_udc_plat: lock out the interrupt
+01e2a7d0f24e73a1e81abc38017d2ff44a7bc783 usb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock
+ef46b69ad845800a53f9d3c3746377ca655309d1 usb: isp1760: wait for the TT clear in endpoint_disable
+034ec04d1b13ae0a174aeaf0decaed464eedb620 usb: renesas_usbhs: link URBs with interrupts disabled
+a9c6da8ff2ad02237e297b31ce4c4dc9253ebd2d usb: typec: ucsi: acpi: Add DMI quirk for Dell XPS platforms
+4ff80c43344c4e18a7c990f0343080ecefcaabfd Revert "USB: cdc-acm: refuse writes after disconnect"
+06c436a160d47831b7e3a5fe9f29a6a3c41b160b Linux 6.1.195-rc1
+
+--===============5895658239436959649==--
