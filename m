@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8004877548715374131=="
+Content-Type: multipart/mixed; boundary="===============3729150427220274179=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 10 Dec 2026 01:45:52 -0000
-Message-Id: <179686715280.3705628.768133371259415669@gitolite.kernel.org>
+Date: Thu, 10 Dec 2026 01:45:57 -0000
+Message-Id: <179686715722.3706039.13279273067323482392@gitolite.kernel.org>
 
---===============8004877548715374131==
+--===============3729150427220274179==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,74 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.17-3
-    old: b39915b3b4ddc0d8af467747254b0d6e5f6d351a
-    new: 01c22da5d70ee68a3d48a850232b2e8698f9240f
-    log: revlist-b39915b3b4dd-01c22da5d70e.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.18-3
+    old: 76258ff19fc13ba8350fbfa7095b71ce6c9ee159
+    new: ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019
+    log: revlist-76258ff19fc1-ffb4a6147b0c.txt
 
---===============8004877548715374131==
+--===============3729150427220274179==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b39915b3b4dd-01c22da5d70e.txt
+Content-Disposition: attachment; filename=revlist-76258ff19fc1-ffb4a6147b0c.txt
 
-ac8ccc417f0347e825d74eb55b85bf4d8ffe267a iio: dac: mcp4725: Update the cached DAC value only on success
-1b99242f0d00470363776a6eddf5606ae42308cf iio: gyro: bmg160: reject duplicate event disable
-55da411eb0d63657d1fee349e55199ffd68f3536 iio: hid-sensor: Fix scale for magnetic north heading
-78a3530064f57bb3e8ca41ba976e287fe9021ccd iio: hid-sensors: fix fractional part for unit exponents -7 and -8
-8d8f85ac7ff4f8454e3a8ad34c669a8cb22bff35 iio: humidity: am2315: fix negative temperature decoding
-848f7eb07bbf2794a335c4a071ba6758e24f3003 iio: imu: inv_icm42600: fix parsing of all FIFO frames for odr change
-f598e5943b339274483f301d66a97b0ccc414f97 iio: imu: inv_mpu6050: fix magnetometer scale of Y and Z axes
-e85635dbe0eda03588527543083c6b89c7904a6c iio: imu: kmx61: reject duplicate event disable
-c08c19fcd24b9d02dcbcf5db54210ade1189b942 iio: light: tsl2591: don't divide by zero
-3b9a580b8fc504faf9fef6f3398a59703092a0b1 iio: light: vcnl4035: Fix reversed ALS mode bit
-8aaaaef43bc223d22dcaff2f0e464c19f3db85d1 iio: magnetometer: mmc35240: leave cache-only mode before the cache sync
-94fee0c03180fa86411f755b53e7abffd6a14e4d iio: proximity: sx9324: fix out-of-bounds read of scan period table
-7b6657e90c9bee46f962f439557fd1f1989a4999 iio: temperature: mlx90614: Fix dual channel probe condition check
-76db68c23c728adaa35ac47dc16b2ca51a5c1bb9 iio: trigger: free the trigger ID after device_del()
-0ee790d688606c5afae55afd083f5264e0d489d4 iio: trigger: Return an error when the trigger has no free irq
-0b5b7546a7f5c0f8806d213dd3991fe4b358c97d fou: reserve headroom before pushing the encap header
-c057b81a17edfc39a2128ef01fd31a77159626c6 blk-mq: take quiesce_lock when removing a queue from the tag set
-02dd1e81c13c7445c249612a924ec087351127be accel/ivpu: Defer recovery until probe completes
-760f7504fc80f4ce2f19150042ce44fbf5beee3e sctp: fix skb_over_panic when adding addresses with a pending delete of another family
-8684fcb836ab3df327b3d59cca8e570aa6bf3e08 nvme: fix deadlock on nvme_subsystems_lock in nvme_init_subsystem()
-f2e4b0ecb3971cff430bfdc46a9019cec658b342 tcp: fix NULL pointer dereference when restarting a Fast Open listener
-7ec7c4ae35812820f58580325acbfe2c237637c3 powerpc/watchdog: disable watchdog when watchdog_thresh=0
-6f76d60056317e12366b72ebd524311855a67081 9p: fix memory leak in v9fs_init_fs_context error path
-31a19f4592933a511ba8434835e25040926b9e70 9p: fix access mode flags being ORed instead of replaced
-6376c076095c9e843af869c4f05c2156f3051580 9p: fix privport option setting wrong RDMA field
-53680d587b84a64eda0737b71987fcda275bccd6 tcp: Set unhashed_state in inet_twsk_hashdance_schedule().
-a66eec7c2104b8d0e4114e8261b4916483d98a1d radix-tree: add missing cleanup.h
-7bb3e8104d14f60902b1708663687fee52c03784 power: sequencing: qcom-wcn: fix bluetooth-wifi copypasta for WCN6855
-86333a2fe375e7d1a190442f141d68f4203337db cpufreq: Preserve global boost state on failed updates
-774c491610ff4d24049ff9eef18fa66cd9a55a38 bootconfig: Trim unquoted values at end of file
-fa3ff5a9ce6f5ada4510bda0d8b891018a0be4b7 Linux 6.12.120
-f1f29cabfed4f4e1f2f54b5417b687d7be4f10d6 net: ipv6: keep room for the mac header in dst_dev_overhead()
-09dfada312f8067031c1b752bdc1e0007aa43fb7 virtgpu: don't reset on shutdown
-e91652f25b142ac9e917e4e418fc2d4a7ba42639 virtio: add virtio_device_shutdown() helper
-22adb8a05a88c59794b489d597034f19d5a58c3e virtio_balloon: factor out virtballoon_quiesce()
-bf10a77a03a022f6eaecf568aa8d6c2ede889bf0 virtio_balloon: quiesce balloon work before device shutdown
-0ef291e9629a7c48078c534fc745c1859fbb1cc6 mm/page_alloc: snapshot the preferred zone against shrink rebuilds
-0c5ebe840bc2733daec238c44fba4d975bf1ddf7 pidfd: restrict task access ioctls to the caller's pid namespace
-7f599ef564ae910a4f785a8dfff501debca9fa45 net/smc: fix link group ownership in handshake abort
-4646f0d1420426bef8779dd73f305033d1e79b08 net/mlx5e: Fix queue stats access to queues without stats
-9d3b50c1ae0837d657de694d8a899d9ef77794de tcp: do not coalesce segments after FIN
-e40e986dfc13d2c99087758d4dbf198d405b84ed tcp: fastopen: note that a child socket was created
-f9b04b09fdbf522455b6a75c2ee927266a9459d9 tcp: fix request_sock use-after-free during Fast Open accept()
-b7cbb656d61eef9d302ff45b62ad49560a75085b net: gro: invalidate frag0 after a pull
-494904ff3c5de85c30f72f4699cf77ee93ec1331 wifi: mac80211: fix use-after-free on TTLM disconnect
-e761e2295f5b43c98700fb93cb3def244f42e342 dm: fix infinite loop in dm_blk_do_report_zones()
-8fa3d2ac14fa3b40ddea8803f9eb546b8b79c8dc iio: common: scmi_sensors: fix truncating 64-bit divisions
-8d4007054b3167c3d58e71aacc3a4a632553cebd iio: proximity: sx9500: ignore event config writes that don't change state
-8307eece95208abbd9a87bc5d8acb934dfe01d2c iio: imu: inv_mpu6050: fix swapped accel and gyro startup times
-30b0e2b2335ec9a05a3eb27c24ff2df842907c34 mmc: jz4740: Remove the host before resetting the controller
-f2a0303d7993e99bf55626f4742d4b8104b4982a ALSA: hda: Fix [codec] ID matching in patch files for IDs with bit 31 set
-530ab6e302d5ab507553a1ede34481c352536698 kprobes: Adopt guard() and scoped_guard()
-d70df5a1f49b1f0bd5635c0fb09388abd58c8996 mmc: omap: synchronize clock timer before disabling fclk
-b03b99ddebb0823c55de5de0bfa844f0a099f422 mmc: sunxi: Use devm_mmc_alloc_host() helper
-611d1137e03dbfa0cd2e68ca9d332cf0f946cff1 mmc: sunxi: fix clock and runtime PM leaks on probe failure
-dc69fd3fbd13b9382911b1b7bbd2e97857c8e54d errseq: eliminate special limitation for macro MAX_ERRNO
-38252a71d72f7abc46fdbffd1255b4ddac85882e errseq: don't let errseq_check_and_advance() hide later errors
 a01ae7ed3f8f3607bbbb2225e1020e36519b4470 xsk: defer software checksum until the skb is complete
 66ee4e8418ada4dc8a4ac6d8b564a7a3791dd662 cpufreq: Improve suspend-resume synchronization
 8af5330ce2be6f9ddd1243ebe72f83d94c95c150 tpm: flush timeout work outside buffer_mutex to avoid deadlock
@@ -1050,5 +993,62 @@ bf815136eda49e6bd413624aace3cc23a7a4bfad NFSv4.2: Protect copy offload and clone
 cd6e90bdb7757004b716a564ab2fbcca2c84ad3a NFS: Fix the marking of the folio as up to date
 71810cfd51b9691c4af89973bf06544fd6cb7c07 Revert "SUNRPC: Don't allow waiting for exiting tasks"
 01c22da5d70ee68a3d48a850232b2e8698f9240f nfs/localio: restore creds before releasing pageio data
+860a2ae10dd11cb67e3b70e76384bb1167d9fddf block: check for valid bio while splitting
+2bc626ee6b5cf16464124e34f960dd123c1d7121 block: add size alignment to bio_iov_iter_get_pages
+4d4c3aa4ff68dddec64a7aee52c037b6dbb49017 block: align the bio after building it
+bccb0865a24d7507585ab7f4bb6baf3d78940db4 block: simplify direct io validity check
+2b5171a6a1840e3e75d69614534743bdaceca06c iomap: simplify direct io validity check
+4bd1dbe2422fe1941b5937864db827cd48acf60f block: remove bdev_iter_is_aligned
+0859c1f5e938ccedc6d69bdf6274c03167da35dd iov_iter: remove iov_iter_is_aligned
+f0121be13583ff710127edef3e3cc2049862571e nfs: add tracepoints to nfs_file_read() and nfs_file_write()
+a531d6ef6ff4e46622359d9ac4318810ab8fe520 nfs: new tracepoints around write handling
+435f8dcc3deedf78389fab9a1a0570d302ee4fd3 nfs: more in-depth tracing of writepage events
+45e778ea9bd52702b91b2a75a6d64907d0d1572b nfs: add tracepoints to nfs_writepages()
+856e7aafc327b6e518079abc902e882929d31373 nfs: cleanup tracepoint declarations
+302986a23c054fd9146d4ee7ff59b827fb5fd7ba sunrpc: remove dfprintk_cont() and dfprintk_rcu_cont()
+63b663c867695a0cc133aeb6c6598259d03d69f6 sunrpc: add a Kconfig option to redirect dfprintk() output to trace buffer
+01915c80274e52be5bfcb81fbbd14f855d916f62 NFSv4: fix "prefered"->"preferred"
+767a12fb722a183427137d788f5c0f8724b99fbe NFS: Remove rpcbind cleanup for NFSv4.0 callback
+b81ec72aa846fa1752cec8b1068ecd68e226c7b7 SUNRPC: Move the svc_rpcb_cleanup() call sites
+817aa27c3c5552ce3964c31f64b3b25f4570e4af nfs: remove NFS_WBACK_BUSY()
+54719a23cc246b38333dd4f73ab416e77685b851 SUNRPC: Remove redundant __GFP_NOWARN
+37b5e6513ca3903303aa8c65277c005e0c548360 NFS: Update readdir to use a scratch folio
+72dc3c6a871cae6ebbce41e4d5b13b511548df04 NFS: Update getacl to use xdr_set_scratch_folio()
+ea0514d97df2c4f555ef5bcad7bfabc08221e64e NFS: Update listxattr to use xdr_set_scratch_folio()
+d894ec80e134fe85c84b3b8d9510fe20db579807 NFS: Update the blocklayout to use xdr_set_scratch_folio()
+5b49166f1a890c418e6b8725e0133e41383c38c3 NFS: Update the filelayout to use xdr_set_scratch_folio()
+10d17a7d7118a64158fe761bfb17ff65a5a15552 NFS: Update the flexfilelayout driver to use xdr_set_scratch_folio()
+6866e30cdcadc688b58f48412a62f5bfe41e6fb3 SUNRPC: Update gssx_accept_sec_context() to use xdr_set_scratch_folio()
+003d91f976c341e6df94823961b8810776ffdb8b sunrpc: unexport rpc_malloc() and rpc_free()
+ace881b42462a398eb3c92be91cd7f1f4f2208ef NFSD: filecache: add STATX_DIOALIGN and STATX_DIO_READ_ALIGN support
+0a25f9889a12dc474aaa6cf36711023590e495e7 nfs/localio: make trace_nfs_local_open_fh more useful
+612db3c79a14465ce58288a16b0cd6f85a372a81 nfs/localio: avoid issuing misaligned IO using O_DIRECT
+99757a125aedad2d38db5635a4fc1d51bca5daa1 nfs/localio: refactor iocb and iov_iter_bvec initialization
+a4b3551fcc42843ea3e82c8ce7d21d9850ea50d9 nfs/localio: refactor iocb initialization
+45a8afdb39c7d7537b7beb4ec62fe89b0c35c945 nfs/localio: add proper O_DIRECT support for READ and WRITE
+24e0707381f7dadac345eccaada23bdd66493d10 nfs/localio: add tracepoints for misaligned DIO READ and WRITE support
+cb0ea3ff3825e8d43f72690e5483060a31e54fa5 NFS: add basic STATX_DIOALIGN and STATX_DIO_READ_ALIGN support
+f90a5ccde375284e889f537c6bed17550d136ca1 Add CONFIG_SUNRPC_DEBUG_TRACE=n to default config
+83b8c243a863a6d1263b98959aa78493a71141bb NFSv4/flexfiles: Use ds_commit_idx when marking a write commit
+44a2186d072e6ee6df3111d1798e197717a48b18 NFSv4/flexfiles: Update low level helper functions to be DS stripe aware.
+5acd8f0f4ec0826ef093f2fb460eb8aff6d0349b NFSv4/flexfiles: Read path updates for striped layouts
+af911c9b943c07d6aacb8ff18063dbbd47b0f3b2 NFSv4/flexfiles: Commit path updates for striped layouts
+c4e5e40586c1027291c0de9c102b611a751c6aa9 NFSv4/flexfiles: Write path updates for striped layouts
+044cb5849ea6dabd0f1792121febb2c3a367c520 NFSv4/flexfiles: Update layout stats & error paths for striped layouts
+63f1b6b28a8120ab7ec4729a29260b6f96fc5aaf NFSv4/flexfiles: Add support for striped layouts
+9ee918c6de65951bc46996378bf3149bc2a5eea9 pnfs: Fix TLS logic in _nfs4_pnfs_v3_ds_connect()
+6f0a8ab0de2fe215583b9e0d087d08deb8bdbbd7 NFS: Check the TLS certificate fields in nfs_match_client()
+df6981b202298ae84477da4bb8680f17dfc0c83e nfs/localio: remove unecessary ENOTBLK handling in DIO WRITE support
+7e5aecd3d4bc94cb70a580e3197d21869121f4db nfs/localio: add refcounting for each iocb IO associated with NFS pgio header
+5d32f5d09cb6773d95e71e7a57dd207785cf6ff2 nfs/localio: backfill missing partial read support for misaligned DIO
+5ccc13535f561278a9ba8d8b19ae3c0e613e059c nfs/localio: Ensure DIO WRITE's IO on stable storage upon completion
+c2ffab3b9b6701ae262bfe65ae8a3965284507e7 nfs/localio: do not issue misaligned DIO out-of-order
+2680d7c07498421d9df49d47ce1fa31fa6883949 9p: simplify v9fs_vfs_atomic_open()
+3b49ed61c42c1a0b9a368ff5bd0f657583535c08 9p: simplify v9fs_vfs_atomic_open_dotl()
+8851b6059977665884232c7359a690f607b7dd1d simplify cifs_atomic_open()
+3bbc77865450f091eb5b67d183b2cd0a2b278c66 simplify vboxsf_dir_atomic_open()
+4610aeb46edcdc7a724f6c7b557e9f3a4f7f0f2d simplify fuse_atomic_open()
+7ab52d4e926d262c0c99806e180744cd3ae22aea simplify gfs2_atomic_open()
+ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019 slightly simplify nfs_atomic_open()
 
---===============8004877548715374131==--
+--===============3729150427220274179==--
