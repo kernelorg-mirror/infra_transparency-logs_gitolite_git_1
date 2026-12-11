@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 11 Dec 2026 01:55:08 -0000
-Message-Id: <179695410848.992539.17904888068487426356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Fri, 11 Dec 2026 01:58:50 -0000
+Message-Id: <179695433068.993066.13210526587215279225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/jic23/iio
+user: jic23
 changes:
-  - ref: refs/heads/main
-    old: 43eabdd61f5f1a823fdc66a80947f0b71f43b5cc
-    new: 212af7b54ef5a6030c3ca9573e601688fc4ba4a6
+  - ref: refs/heads/togreg
+    old: fe5ad0373b7440ad4f10f0a1ed7965f285902930
+    new: d0ac0ed03397698072d7b3b146b75cef734b70f9
     log: |
-         ac919d500772302aab88f1ff3d76460a771afc8f rtw89: 8852c: update fw to v0.27.138.3
-         212af7b54ef5a6030c3ca9573e601688fc4ba4a6 Merge branch 'main' into 'main'
+         42102727b013e7ee6cdf655482c8238e2a3c935f iio: adc: add cros_ec_pwrmon driver
+         d0ac0ed03397698072d7b3b146b75cef734b70f9 mfd: cros_ec: Load cros_ec_pwrmon on supported ECs
          
