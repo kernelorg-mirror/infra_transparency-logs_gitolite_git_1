@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0246194176412847214=="
+Content-Type: multipart/mixed; boundary="===============7030620015666589669=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 11 Dec 2026 01:30:49 -0000
-Message-Id: <179695264923.980637.13554334900203613830@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 01:31:04 -0000
+Message-Id: <179695266432.980727.13892535121805085029@gitolite.kernel.org>
 
---===============0246194176412847214==
+--===============7030620015666589669==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/canary
+  - ref: refs/tags/v7.3.8-24.canary
     old: 1318c1712fed372da33dc6bb34e236310f3c6a1b
     new: 6715ebb3fa87f7df1c3a657975b83a7a56fee310
     log: revlist-1318c1712fed-6715ebb3fa87.txt
 
---===============0246194176412847214==
+--===============7030620015666589669==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -66,4 +66,4 @@ f6786bb81198611148881098bf370da3c3c6047e Merge branch 'kernel-7.3/xfs-IOLOCK-NFS
 efc6dc64bc88a986f84baf8c7f78d757e235f5b8 Merge branch 'kernel-7.3/NFS-NFSD-XFS-IO500-ior-hard-canary' into kernel-7.3/canary
 6715ebb3fa87f7df1c3a657975b83a7a56fee310 Merge branch 'kernel-7.3/changelog-canary' into kernel-7.3/canary
 
---===============0246194176412847214==--
+--===============7030620015666589669==--
