@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 11 Dec 2026 16:20:43 -0000
-Message-Id: <179700604335.1466498.1579782196554465234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Fri, 11 Dec 2026 16:20:50 -0000
+Message-Id: <179700605076.1466583.4111761044802838583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/xiang/erofs
+user: xiang
 changes:
-  - ref: refs/heads/main
-    old: 7c05ce42a238516b7cc1de48e51ee95121c8f96b
-    new: 955ca0b401dab19d19d88a1a66ec8fde4e04feb8
+  - ref: refs/heads/dev-test
+    old: 4e611d21e00fd94d07e1d60afddc5b2491ba4111
+    new: 51b40f711670c3487e399aa9ea1ff2ba1496bf0d
     log: |
-         955ca0b401dab19d19d88a1a66ec8fde4e04feb8 net: qrtr: ns: reject BYE from local sockets
+         51b40f711670c3487e399aa9ea1ff2ba1496bf0d erofs: remove dead device tag fallback
          
