@@ -1,27 +1,46 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Fri, 11 Dec 2026 12:34:07 -0000
-Message-Id: <179699244736.1346408.11973372223804812441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iommu/linux
+Date: Fri, 11 Dec 2026 12:37:33 -0000
+Message-Id: <179699265385.1348466.4182522551884666139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mips/linux
-user: tsbogend
+repo: pub/scm/linux/kernel/git/iommu/linux
+user: joro
 changes:
-  - ref: refs/heads/mips-next
-    old: 4429d5a164f65068032a5030e595c4d48dc51076
-    new: 6db33d71bbb2f4c6e379c2291ae7640bf58ef09a
+  - ref: refs/heads/core
+    old: 42758f3ed9641ee0bb54f98582ef1b137831d58e
+    new: a51667ca3cd6905d9a7b4eee35331c51e94d8e04
     log: |
-         07aabbc2ffa990921138f1d2041adb62bf50548f MIPS: Use SC_BEQZ in the futex and sysmips ll/sc loops
-         d2b679d9eeb45cd78e60ae53052fd6accaf692c8 MIPS: Select the R10000 LL/SC workaround at boot
-         6ab6005d033502945df12549a4192a06aacc2474 MIPS: SGI-IP27: Report all CPUs to the R10000 LL/SC workaround
-         8468ff357b96702e00e32b3857f5d780bf679ecc MIPS: tlbex: Follow the boot-time R10000 LL/SC choice
-         8bcf396b86398cb31392077b692e495f9be7dfae bpf, mips: Follow the boot-time R10000 LL/SC choice
-         dd13fde4aa022967a99d217f3ff669305f9e3d34 MIPS: c-r4k: Flush the cache error vector before writing it uncached
-         9f87cffc9085323c4175f5d066e3b9c3240e2202 MIPS: tlb-r4k: Only apply 'ntlb' option to VTLB
-         ea532e4fb44bbe6f4a55c196f086518977557d46 MIPS: kexec: Fix kexec on 32-bit non-EVA systems with HIGHMEM
-         6db33d71bbb2f4c6e379c2291ae7640bf58ef09a MIPS: Ingenic: Allow assembler reordering in the XBurst secondary entry
+         413c5bae70a74b05371cdf087456b0ee8689fac8 iommu/dma: Skip iova_to_phys() on unmap when unneeded
+         a51667ca3cd6905d9a7b4eee35331c51e94d8e04 iommu: Hold group references across bus_iommu_probe()
+         
+  - ref: refs/heads/master
+    old: b7c5a37f96f4789a69d6d2612961a244237e2fb7
+    new: 8b95a5aee7c57766753684ab02bf77cd3b8d5c49
+    log: |
+         14ebf8fcf1216b3634518a1c73eed9dcd2c82dcb iommu/amd: Reclaim only the IOMMU logs owned by the SNP firmware
+         3969a88262cf86976797737ebdec07f6192badc1 iommu/amd: Remove the RMP lookup and PSMASH from IOMMU page reclaim
+         413c5bae70a74b05371cdf087456b0ee8689fac8 iommu/dma: Skip iova_to_phys() on unmap when unneeded
+         a51667ca3cd6905d9a7b4eee35331c51e94d8e04 iommu: Hold group references across bus_iommu_probe()
+         2b5c030ae26f04b77c2f2d557f8f035f8ffd3cd2 crypto/ccp: Complete SNP shutdown cleanup if IOMMU reclaim fails
+         18886e37a23d08adfacb383a618e9d95f60eb180 iommu/amd: Don't force identity mode for dGPUs with a ROM BAR
+         7f24f90d33af11cfde15927efcb5b8caec742dd1 iommu/amd: Don't force identity mode for GPU VFs
+         8b95a5aee7c57766753684ab02bf77cd3b8d5c49 Merge branches 'allwinner/sun50i', 'apple/dart', 'fsl/pamu', 'hyper-v', 'mediatek', 'qualcomm/msm', 'renesas/ipmmu', 'rockchip', 'samsung/exynos', 'riscv', 'virtio', 'intel/vt-d', 'amd/amd-vi' and 'core' into next
+         
+  - ref: refs/heads/next
+    old: b7c5a37f96f4789a69d6d2612961a244237e2fb7
+    new: 8b95a5aee7c57766753684ab02bf77cd3b8d5c49
+    log: |
+         14ebf8fcf1216b3634518a1c73eed9dcd2c82dcb iommu/amd: Reclaim only the IOMMU logs owned by the SNP firmware
+         3969a88262cf86976797737ebdec07f6192badc1 iommu/amd: Remove the RMP lookup and PSMASH from IOMMU page reclaim
+         413c5bae70a74b05371cdf087456b0ee8689fac8 iommu/dma: Skip iova_to_phys() on unmap when unneeded
+         a51667ca3cd6905d9a7b4eee35331c51e94d8e04 iommu: Hold group references across bus_iommu_probe()
+         2b5c030ae26f04b77c2f2d557f8f035f8ffd3cd2 crypto/ccp: Complete SNP shutdown cleanup if IOMMU reclaim fails
+         18886e37a23d08adfacb383a618e9d95f60eb180 iommu/amd: Don't force identity mode for dGPUs with a ROM BAR
+         7f24f90d33af11cfde15927efcb5b8caec742dd1 iommu/amd: Don't force identity mode for GPU VFs
+         8b95a5aee7c57766753684ab02bf77cd3b8d5c49 Merge branches 'allwinner/sun50i', 'apple/dart', 'fsl/pamu', 'hyper-v', 'mediatek', 'qualcomm/msm', 'renesas/ipmmu', 'rockchip', 'samsung/exynos', 'riscv', 'virtio', 'intel/vt-d', 'amd/amd-vi' and 'core' into next
          
