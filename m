@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7604038764304518095=="
+Content-Type: multipart/mixed; boundary="===============6512365902285365595=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Fri, 11 Dec 2026 22:08:34 -0000
-Message-Id: <179702691488.1633115.5637733442972434510@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 22:08:40 -0000
+Message-Id: <179702692097.1633197.14565905206131737618@gitolite.kernel.org>
 
---===============7604038764304518095==
+--===============6512365902285365595==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40
     new: 035e8551018552be3eb2fd78c886a0f09d24363e
     log: revlist-08d0d57c8b4e-035e85510185.txt
 
---===============7604038764304518095==
+--===============6512365902285365595==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -517,4 +517,4 @@ e5868cdc60f78420eca34ee2e3529de776d26250 MAINTAINERS: Stepping down from ieee802
 efdbb34b132a64ed5e29efe72c5c11e63a1dce7a Merge branch 'macvlan-macsec-fix-double-free-of-conntrack-extensions-by-clones'
 035e8551018552be3eb2fd78c886a0f09d24363e macvlan: reset conntrack on broadcast delivery
 
---===============7604038764304518095==--
+--===============6512365902285365595==--
