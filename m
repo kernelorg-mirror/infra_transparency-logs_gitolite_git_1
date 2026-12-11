@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7102206576321528751=="
+Content-Type: multipart/mixed; boundary="===============2459423147368960554=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 11 Dec 2026 00:18:20 -0000
-Message-Id: <179694830002.946523.16232530994550224358@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 00:19:49 -0000
+Message-Id: <179694838927.946671.11259790434871943742@gitolite.kernel.org>
 
---===============7102206576321528751==
+--===============2459423147368960554==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/chanwoo/linux
 user: chanwoo
 changes:
-  - ref: refs/heads/devfreq-fixes
-    old: 8d3ae59288f1e7d58d76558a6ee96d533bc5019f
+  - ref: refs/heads/devfreq-testing
+    old: 829648e15a1504ac10532b853c341ffceac234d1
     new: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    log: revlist-8d3ae59288f1-292ac9b693fa.txt
+    log: revlist-829648e15a15-292ac9b693fa.txt
 
---===============7102206576321528751==
+--===============2459423147368960554==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8d3ae59288f1-292ac9b693fa.txt
+Content-Disposition: attachment; filename=revlist-829648e15a15-292ac9b693fa.txt
 
 9627baed418bf1200a5ec7309958f620d6e3d318 ext4: check multi-block overlap on left traversal in add_system_zone()
 fe3d20e702a8905ecd91716614f04771dd9cf3e4 ext4: enable full feature coverage in fs/ext4/.kunitconfig
@@ -1051,4 +1051,4 @@ bb8d40b86d3f662f4ada53fcc36853d0f879821a Merge tag 'sched-urgent-2026-12-06' of 
 530b1298053f061019cf07dc73e77ddd1448e96d Merge tag 'trace-v7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 292ac9b693fa0ccb541abb54c60a8507507ce364 Linux 7.4-rc6
 
---===============7102206576321528751==--
+--===============2459423147368960554==--
