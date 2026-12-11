@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 11 Dec 2026 14:18:25 -0000
-Message-Id: <179699870598.1395036.3335993942826839325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 11 Dec 2026 14:18:48 -0000
+Message-Id: <179699872871.1395153.8794132222033239019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
-user: groeck
+repo: pub/scm/linux/kernel/git/wsa/linux
+user: wsa
 changes:
-  - ref: refs/heads/watchdog
-    old: 3ecc88fe847a0f06e85b544ccc50d619254983b4
-    new: 08569b1a0aff7c6b1fee91a94482099b293b136d
+  - ref: refs/heads/i2c/for-andi
+    old: 8fb2977f8f0d551412b31319375f3cc6bcdf5168
+    new: 40b27c87ed95f87586738e218ad08d71a34c5f7c
     log: |
-         dbece9ccb781cf8414d41c04046ff3cf367ad5d5 watchdog: dw_wdt: Guard shared IRQ handler during system suspend and resume
-         0161945c64b04b824e84245bae0c1767e3493520 watchdog: imx2_wdt: request the pretimeout IRQ with the clock enabled
-         62d7bde5363b4b7c0b4a1284662e3a4324c453f6 watchdog: aspeed: bound the pretimeout before scaling it
-         08569b1a0aff7c6b1fee91a94482099b293b136d watchdog: aspeed: bound the timeout before programming the reload value
+         62d82fa1a98b44f42a2c23843ce51b2b0db7918d i2c: acpi: Limit DLL0945 100 kHz quirk to Dell Precision 5560 and XPS 15 9510
+         d1d8cfa55b35905c4b98f2c0b982d88667d94d0f dt-bindings: i2c: qcom-cci: Document SM8350 compatible
+         e2f541e294a34f06a297a59f481355c33c838198 dt-bindings: i2c: qcom-cci: Document SM8150 compatible
+         40b27c87ed95f87586738e218ad08d71a34c5f7c dt-bindings: i2c: qcom,i2c-cci: Add Hawi compatible
          
