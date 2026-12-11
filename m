@@ -1,26 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============5155777326236363291=="
+Content-Type: multipart/mixed; boundary="===============2028985592785607464=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Fri, 11 Dec 2026 02:20:43 -0000
-Message-Id: <179695564345.1005393.9883319162729659952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Fri, 11 Dec 2026 02:22:43 -0000
+Message-Id: <179695576384.1005672.17241288411317680795@gitolite.kernel.org>
 
---===============5155777326236363291==
+--===============2028985592785607464==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/damon-for-next-fixes
+  - ref: refs/heads/for-next-fixes
     old: e21b5c5165dc94314fe074c43afb43b059eb168f
     new: a885d5467254490a5a8232e05784eb2a18826061
     log: revlist-e21b5c5165dc-a885d5467254.txt
 
---===============5155777326236363291==
+--===============2028985592785607464==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ cbde54e5ea81270aadfb43e7d218b46e29cc2919 mm/damon/paddr: prevent address wrap in
 7ae166818dad959c968a58055664fb36b4db70a7 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
 a885d5467254490a5a8232e05784eb2a18826061 mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
 
---===============5155777326236363291==--
+--===============2028985592785607464==--
