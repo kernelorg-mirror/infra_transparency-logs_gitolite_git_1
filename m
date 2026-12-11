@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1815656821306992328=="
+Content-Type: multipart/mixed; boundary="===============3073825977047305835=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Fri, 11 Dec 2026 16:25:27 -0000
-Message-Id: <179700632754.1470987.16853426162233110167@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 16:25:29 -0000
+Message-Id: <179700632900.1471072.14349182786506595831@gitolite.kernel.org>
 
---===============1815656821306992328==
+--===============3073825977047305835==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 69273d082939cdff44b16df0448725da96415dee
-    new: 4c0a6ba4032362f1949e83fdf882d2d288379080
-    log: revlist-69273d082939-4c0a6ba40323.txt
+  - ref: refs/heads/mm-unstable
+    old: 65d3f40242fb4fe895681d992c413336cf2ff910
+    new: 596355856fa1c93be4a1f962f1a51e8de3b2f4be
+    log: revlist-65d3f40242fb-596355856fa1.txt
 
---===============1815656821306992328==
+--===============3073825977047305835==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-69273d082939-4c0a6ba40323.txt
+Content-Disposition: attachment; filename=revlist-65d3f40242fb-596355856fa1.txt
 
 b499c7184157e53de1da4e213d6a084ec3149f99 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
 44d56d5e27d380d89fb4d6695d23a0796d4328d0 mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
@@ -279,13 +279,5 @@ e9ddd38ef9c947c1b544207e1765d958d1505b4c powerpc/mm: reuse generic HVO vmemmap p
 6708030df73740af2897a7a408698a8a59a18cb0 powerpc/mm/radix: map only the requested vmemmap range with base pages
 fc5d3678e0d5f63452f0e292b0cfb7d96a8b5ce8 mm: make mm_count an atomic_long_t
 596355856fa1c93be4a1f962f1a51e8de3b2f4be percpu: skip sidelined slot in pcpu_balance_populated()
-4de47d1e21a36ed6afc57800a0d41b252bcc6f0f selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-e92984febd4770c409e53326d6100cf01c3c29d7 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-ce65c7e79dc7d94975d94699635439ea411a4d47 selftests/mm: restore hidden hugetlb reservation scenarios
-e463875bc32f7ee24fb2680017d3e109eaa0b291 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-abdfa9e238633cc2443a23a572835a0f0025a2c5 mm/mglru: prefetch the previous folio in scan_folios()
-d469afbce457e2b3777a96ee36496aa3bcf389e5 mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
-6abb8a743450456a47be387626d39e22103cb525 mm: zswap: add folio_memcg_zswap_writeback_enabled()
-4c0a6ba4032362f1949e83fdf882d2d288379080 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
 
---===============1815656821306992328==--
+--===============3073825977047305835==--
