@@ -1,43 +1,19 @@
-Content-Type: multipart/mixed; boundary="===============6768137648538373723=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Fri, 11 Dec 2026 16:41:10 -0000
-Message-Id: <179700727083.1484698.11970826947663926390@gitolite.kernel.org>
-
---===============6768137648538373723==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 11 Dec 2026 16:44:45 -0000
+Message-Id: <179700748544.1486006.8876097089616899459@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mkl/linux-can
-user: mkl
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/netdev/net
+user: pabeni
 changes:
-  - ref: refs/tags/linux-can-fixes-for-7.4-20261211
-    old: 0000000000000000000000000000000000000000
-    new: 9cddef353336bdf50554ffd85e73fc5836bacdce
-
---===============6768137648538373723==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher Marc Kleine-Budde <mkl@pengutronix.de> 1797007267 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can.git
-nonce 1797007266-d318a31f8fe0400470aca3c9bd92f40da82e0349
-
-0000000000000000000000000000000000000000 9cddef353336bdf50554ffd85e73fc5836bacdce refs/tags/linux-can-fixes-for-7.4-20261211
------BEGIN PGP SIGNATURE-----
-
-iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaxwnoxMcbWtsQHBlbmd1
-dHJvbml4LmRlAAoJEMw6ZPquma3SI4gA+gPyxVC7obs70TrmbbF1gokar54WAMrb
-zAyb6ro87t8MAQDo3kuex0aKU38aKl28iIdfEACyjhP71eWI3ibQg5szBw==
-=i79M
------END PGP SIGNATURE-----
-
---===============6768137648538373723==--
+  - ref: refs/heads/main
+    old: e5868cdc60f78420eca34ee2e3529de776d26250
+    new: 936040a7930ac9e61fa3c478ef2f117ac20b11d0
+    log: |
+         936040a7930ac9e61fa3c478ef2f117ac20b11d0 tools: ynl-gen: share the policy of ops that take the same attributes
+         
