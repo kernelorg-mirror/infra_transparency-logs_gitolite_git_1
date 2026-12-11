@@ -1,23 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Fri, 11 Dec 2026 23:05:12 -0000
-Message-Id: <179703031255.1665065.12961004644473297103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Fri, 11 Dec 2026 23:05:47 -0000
+Message-Id: <179703034727.1665188.718610487333275695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: andrii
 changes:
-  - ref: refs/heads/main-pending
-    old: 543e57bae3befa8fa7b1a5d694817e63b84f34a2
-    new: 5a868e04d9d86e1d25a70baa97258357c15253b4
+  - ref: refs/heads/master
+    old: 36fee2c5bd2e3ad9fa29d6b24857406be7d0b12d
+    new: b9eda3cb2f5ba5b518ca8cf4700ea827401bba24
     log: |
-         72d21027f9e10cf9ece403c4bac8c6543e0f109e wifi: wcn36xx: validate HAL message length in rx callback
-         5a868e04d9d86e1d25a70baa97258357c15253b4 Merge branch 'pending' into main-pending
+         e68173096e9d914d13858bceda204db8c16a287f libbpf: Fix integer matching in CO-RE relocations
+         552516b40240a0c571a2327a596f6e2cf14b5b4a selftests/bpf: Cover CO-RE integer type differences
+         b9eda3cb2f5ba5b518ca8cf4700ea827401bba24 Merge branch 'libbpf-fix-co-re-integer-type-matching'
          
-  - ref: refs/tags/ath-pending-202612112251
-    old: 0000000000000000000000000000000000000000
-    new: 5a868e04d9d86e1d25a70baa97258357c15253b4
