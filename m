@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Fri, 11 Dec 2026 14:10:20 -0000
-Message-Id: <179699822013.1389723.3250558075246976715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 11 Dec 2026 14:10:33 -0000
+Message-Id: <179699823383.1389824.11348919597427970482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/qcom/linux
-user: andersson
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: groeck
 changes:
-  - ref: refs/heads/for-next
-    old: c30acd7babea23d8e291a9d28691777dda63a754
-    new: dc2d6e47916c9ded8832613c755d301835af70b2
+  - ref: refs/heads/hwmon-next
+    old: cae3ab0f40e84120855ade87ac4d8aacaf95006e
+    new: 53b265030828a363851a1b40413a92170b3f83c2
     log: |
-         f7d8239eb155e913506043f3bc2113e0939a4855 Revert "arm64: dts: qcom: sdm845-lg-judyln: Add display panel"
-         dc2d6e47916c9ded8832613c755d301835af70b2 Merge branches 'arm32-for-7.5', 'arm64-defconfig-for-7.5', 'arm64-for-7.5', 'clk-fixes-for-7.4', 'clk-for-7.5', 'drivers-fixes-for-7.4' and 'drivers-for-7.5' into for-next
+         43d1154fb204783de4c910a54fe3a51f5e80f133 MAINTAINERS: Add myself as reviewer of the coretemp driver
+         53b265030828a363851a1b40413a92170b3f83c2 MAINTAINERS: Add Aveline Noir as coretemp maintainer
          
