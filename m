@@ -1,43 +1,31 @@
-Content-Type: multipart/mixed; boundary="===============6223166804755855144=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Fri, 11 Dec 2026 16:34:40 -0000
-Message-Id: <179700688022.1477876.10168136971005836678@gitolite.kernel.org>
-
---===============6223166804755855144==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/network/iproute2/iproute2-next
+Date: Fri, 11 Dec 2026 16:35:14 -0000
+Message-Id: <179700691495.1479951.1466397094723438014@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
-user: mkl
-git_push_cert_status: E
+repo: pub/scm/network/iproute2/iproute2-next
+user: dsahern
 changes:
-  - ref: refs/tags/linux-can-next-for-7.5-20261211
-    old: 0000000000000000000000000000000000000000
-    new: 3350c79d3e5768ab376ef6e6f43afa9e63945b97
-
---===============6223166804755855144==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher Marc Kleine-Budde <mkl@pengutronix.de> 1797006875 +0100
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can-next.git
-nonce 1797006873-807086fbf877d5da32873aeb82484109ad7afbeb
-
-0000000000000000000000000000000000000000 3350c79d3e5768ab376ef6e6f43afa9e63945b97 refs/tags/linux-can-next-for-7.5-20261211
------BEGIN PGP SIGNATURE-----
-
-iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaxwmGxMcbWtsQHBlbmd1
-dHJvbml4LmRlAAoJEMw6ZPquma3S7BIA/229BkBBB6XwrjFYNEQ+bE41IGdryTGH
-EWhbOeCG8LeTAP4q/ffJqayPlDe4pVjE6hN4u44rL5Fz+QxYxXVNCMtbCg==
-=NnIA
------END PGP SIGNATURE-----
-
---===============6223166804755855144==--
+  - ref: refs/heads/main
+    old: 8896374620bfb9e2f30194f1aeab620f34826682
+    new: 4ee530bac4ab98fdd6edc0bad151aa28074a1265
+    log: |
+         6dbff5fdf6c1596e633e7053865ba7d6da9f9d2a ip xfrm: check the AEAD and auth-trunc payload before the key copy
+         872591e6a53cfe87da73d3227a363ccfcee8a871 ip xfrm: bound the anti-replay ESN bitmap by the attribute's length
+         6819f87611365d2f70d2ee259ec7946ff53da388 ip xfrm: bound the security context by the attribute's length
+         4ee530bac4ab98fdd6edc0bad151aa28074a1265 Merge branch 'check-reply-len' into next
+         
+  - ref: refs/heads/master
+    old: 8896374620bfb9e2f30194f1aeab620f34826682
+    new: 4ee530bac4ab98fdd6edc0bad151aa28074a1265
+    log: |
+         6dbff5fdf6c1596e633e7053865ba7d6da9f9d2a ip xfrm: check the AEAD and auth-trunc payload before the key copy
+         872591e6a53cfe87da73d3227a363ccfcee8a871 ip xfrm: bound the anti-replay ESN bitmap by the attribute's length
+         6819f87611365d2f70d2ee259ec7946ff53da388 ip xfrm: bound the security context by the attribute's length
+         4ee530bac4ab98fdd6edc0bad151aa28074a1265 Merge branch 'check-reply-len' into next
+         
