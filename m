@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gclement/mvebu
-Date: Fri, 11 Dec 2026 14:51:44 -0000
-Message-Id: <179700070402.1417957.3438138507152842399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/slab
+Date: Fri, 11 Dec 2026 14:52:23 -0000
+Message-Id: <179700074341.1418359.14963828284928389473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gclement/mvebu
-user: gclement
+repo: pub/scm/linux/kernel/git/mm/slab
+user: harry
 changes:
-  - ref: refs/tags/mvebu-dt64-7.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 010189abe2d052452a2ed61b51163a707e29b902
+  - ref: refs/heads/slab/for-7.5/misc
+    old: 4eee01b1742414277e0b4ff1049f2402bdddfd54
+    new: 824b31ef9a72eda4787c1b573e5fc13502476eab
+    log: |
+         824b31ef9a72eda4787c1b573e5fc13502476eab mm/slub: copy only the requested size in kvrealloc()
+         
