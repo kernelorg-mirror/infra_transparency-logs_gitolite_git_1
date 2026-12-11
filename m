@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Fri, 11 Dec 2026 20:53:29 -0000
-Message-Id: <179702240912.1598818.6093169932542632770@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Fri, 11 Dec 2026 21:06:09 -0000
+Message-Id: <179702316908.1604871.16446875188040564682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: aschofie
 changes:
-  - ref: refs/heads/master
-    old: e3959e4f33bad7ffe66236e80199bf4112a2a3dc
-    new: b293de4fa8343b6a23c87b7511ddb98d5e47c5f6
+  - ref: refs/heads/libnvdimm-for-next
+    old: 2af19cbcdb3e5473b7a3cd1f6be5a0bb60a35377
+    new: 01cd4a8c05a0be2830f0fb95d31b3bd0ed238319
     log: |
-         b293de4fa8343b6a23c87b7511ddb98d5e47c5f6 foo
+         01cd4a8c05a0be2830f0fb95d31b3bd0ed238319 dax/bus: Fix Device DAX range alignment validation
          
