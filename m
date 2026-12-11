@@ -1,104 +1,104 @@
-Content-Type: multipart/mixed; boundary="===============6170647447634679183=="
+Content-Type: multipart/mixed; boundary="===============0379108835696836752=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 11 Dec 2026 12:39:51 -0000
-Message-Id: <179699279181.1348809.6691315581761708383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 11 Dec 2026 12:50:57 -0000
+Message-Id: <179699345797.1354930.18088520580702102308@gitolite.kernel.org>
 
---===============6170647447634679183==
+--===============0379108835696836752==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/snitzer/linux
+user: snitzer
 changes:
-  - ref: refs/heads/char-misc-next
-    old: d8a224506c16f8b1f3ccb01c8608d94a7fb65da1
-    new: 7abac79fd92f44fac0cbd743507c646918d9051e
-    log: revlist-d8a224506c16-7abac79fd92f.txt
+  - ref: refs/heads/kernel-7.3/10M-IOPS-canary
+    old: db4810a78773c96b215df3cefb10c8cac6bb95b9
+    new: e8755303d3256c1c00257e6c9cec8be03f644076
+    log: revlist-db4810a78773-e8755303d325.txt
 
---===============6170647447634679183==
+--===============0379108835696836752==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-db4810a78773-e8755303d325.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796992790 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1796992791-71c9619f763bdd0e5bd5942dd9d3c42c5a24666c
+57fc10fd37dbb032c56244943d88d4288418729a NFSD_TCP_WRITE_ZEROCOPY: the KUnit plan for the 10M-IOPS canary
+6f1a0876b8e7fa14093a3898d758d41c9fee146c NFS: drop the fake-file cases of the O_DSYNC direct write result
+f5a84369aed90792e020ef34ccc44a8f7c151207 NFS: stop exposing nfs_direct_write_wait() for the KUnit suites
+2116f7a511ff6b1925ab8d79af018cb0d6e3e71a NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: an O_DSYNC write on a real mount
+9f02e10847914c1d9e74f60328a2050601329e41 NFSv4.1: mark the long slot table KUnit cases slow
+086acf0d6978fe9877b8a591623e21490f69c1c6 rx_loan: mark the carve-wait KUnit case slow
+af0ed7f711ba0cd7fc9cd3dc8be25cfc49e23b43 SUNRPC: warn once when a receive record cannot be exchanged
+13ea3f3fd0132b816448f6719cfe17e901d0a99a nfs/localio: test the fragment split against block-aligned ends
+1eda524c08c837efc335d18c389a3628d3d2539f NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: run 2, 15 failing cases
+3d5b7eba33aac7851c85432325db15d3936daf61 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: keep kunit loaded between modules
+4ba098f7219cc78f28cd642b1592a15eb5a96750 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: probe the receive save failure
+5e1c9832800b72f717903d6f6a24ed6b7cb0765e SUNRPC: size an rqst's TCP receive table as its connection's
+ffa876754879599577b851a7bae41248315859f1 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: the receive table size mismatch
+dfaf409824d3a17abfc330fc68312dbf97c63c87 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: the next boot checks the fix
+fb44b413da283db24abae53e5265207ef368fb5f NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: fill the export to 4 KiB
+88799a080985aa4112d9a9aae558a636d11e978b NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: the receive fix checked
+3987d5b3eb7bf8351881f708687de15b9a7ed99d NFSv4.1: mark two more slot table KUnit cases slow
+b1595de496a493c594d41c7c67253693b8490040 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: run 3, the same failures and one
+5de381a4bc3bb155cd748c7d3a5cd4f07ccad5ea SUNRPC: expose svc_alloc_arg() for the KUnit suites
+d641745f2f845381938bae070a787ba9a0e0772c SUNRPC: test the copied WRITE placement on a real svc_rqst
+87b3a2c9eeb9536ec3b9887e4a32810cb776e074 SUNRPC: empty a stopped record before freeing the real test request
+0d0098836b7dea8e5264cfd1f63b7fc5c02a3873 SUNRPC: drop the past-arena case of the WRITE placement test
+fcabd99c0a86e4100545250c86d1d9b616dc204f SUNRPC: check the over-budget case's taint only if the suite set it
+e1a16808a42b7db7f198c4a834e2f8a718a53ecb NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: svcsock-rx passes on a real rqst
+be48e8eed7dbabce5a36ba1d9327d0ea950f6664 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: batch 1 took the host down
+b2d7ec7820b2cbba2640dfb066262eafc25cf04f SUNRPC: move five svcsock receive cases to a real svc_rqst
+614f69c7ca52cdd28041bbe4298285683ac653a9 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: step 3, batch A
+e2192912e560c3f960495e8b8549524d5e3f2478 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: svcsock-one.sh runs the suite alone
+f3a634f332285d4938a3be4998ac0a8aa2a0a43f SUNRPC: move five more svcsock receive cases to a real svc_rqst
+8a35ad817cce18d1a80dcb6ae4ea8134e0a95268 SUNRPC: move a third batch of svcsock receive cases to a real svc_rqst
+93f8adebba587c443b398ee28e862025a4397e4f SUNRPC: keep the outer-close fault case on the hand-built svc_rqst
+d5f469ae6f685bc54b33dd8e0c6615e6df43d6dc NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: why batch C took the host down
+467b65b592f4749c01d6c135a66b49731c2b25f0 SUNRPC: move the third svcsock batch back to the hand-built rqst
+d7181270c10cc3ae1c4adb1af5587c8ee1a81c65 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: batch C's third crash
+d21b6d130db1a22a7137289ed1abf0fd47abc30f SUNRPC: move the mid-page joint gate case to a real svc_rqst
+31199739d67301d7abf4dabd5e8a01140ec8a694 SUNRPC: move the actor split case to a real svc_rqst
+69b9d55a4c30118f89b81fa13f1a94e896c2eb82 SUNRPC: move the prefix-then-loan case to a real svc_rqst
+0dfb5d212896f4817da8ae362af9a12cf8af59e2 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: batch C one case at a time
+d243eeeb0da0ced4b870c50eb78aa212b018963b SUNRPC: move five bounce cases to a real svc_rqst
+a6c4cd2028df55aa611e7eb7bdef639399a425ef SUNRPC: move five more receive cases to a real svc_rqst
+f64cdac6efab64e96bb231fc09b726a478c68f96 SUNRPC: move the collapsed-credit case to a real svc_rqst
+ef6897ceaa9a4e0c452ebd4f7e415b9129527bbd NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: batches D to F, what is left
+6068fc915e907079f3c9a9c5a91e5d950842967a SUNRPC: free the real fixture's connection state as it is at teardown
+e4118a329de19879d4e67fd3cfee4646aa24c68f SUNRPC: take the svcsock suite's second requests from svc_rqst_alloc()
+162fba5cb7a22ebb83d42d4d29b045051f6dbff8 SUNRPC: refill the park-loaned case's request with svc_alloc_arg()
+1b9ee90afe2dec68c6337f81780722041f8d9066 SUNRPC: refill the spare cases' request with svc_alloc_arg()
+e0400a9937a1d91c50df81c58234f98d74653be9 SUNRPC: size the 1 MiB MTU 9000 loan case with a real service
+e3cccbcd14a1fdd7cea6dfabd039e78486b0e141 SUNRPC: test one fragment past capacity on the smallest real request
+42c9b448b808d6dc31666d05e23bdadf9d325f46 SUNRPC: run the empty-socket receive cases on a real service
+a8c97423c6c22e0b9ce7c95d6f6a81acc237c8e8 SUNRPC: size the region share cases with real services
+9030fdfa96b0fe8c49a8e055a4fafbfccd69dd43 SUNRPC: run the outer-close fault cases on a real service's pool
+83c5c3f8c4175c001011f608656fdf7dd77b8af1 SUNRPC: run the socket-owned clear case on a real svc_rqst
+d3819fb3e5d7f5518c3080bac8b265a8b5d4d047 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: 16 of the 18 reworked
+195a5e336026568f20f2df562e2b37d558e37c83 SUNRPC: build the region cases on a real service and svc_rqst
+d3f118b9abf465c5c43aa73fc0d91b2b3b1ec0f2 SUNRPC: rescale the many-connections share case for R of ten pages
+7a358eaadf878bfa6bffbad66da6e3f8caec09db SUNRPC: drop the svcsock suite's hand-built svc_rqst
+800e690e0803d21e4e8713e13386baf4d10b2789 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: no hand-built request left
+bad3aadfb49b9582fbd40b664dc49ab8e3a53f12 SUNRPC: skip the xprt fail_nth cases without CONFIG_FAILSLAB
+90d343bf44b3d8a8b6111a02038e644c81ff60a5 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: kunit-one.sh runs one test module
+6b21f9a2057bd86e543890772d3cdfc4ddff00a7 NFSD: test the WRITE split and placement against block-aligned ends
+a8baed63c2226a0a21e5034a15596698fee7c5b3 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: kunit-one.sh, dependencies quiet
+5c6213c8ee070038c58dc48dae34bad4846ea112 NFSD: skip the q35 session replay case when nfsd is not up
+27d0621cd3c44dfa4b3eb22988642db9bd6cafba NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: nfsd up for nfsd4_bvec_kunit
+cfad796f0ab55f88d5c9f3db805098574bf8ca25 NFSD: give the rtc LRU test file blocks of its alignment unit
+8cf86813450416e5b2b7f8c039fd4eb28ceceb23 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: nfsd-suite.sh runs nfsd.ko suites
+96d0b8bfc37fec63830b64cd9adf27e79ef9428a nfsd: set NFSD_NET_UP in the KUnit state helpers for the KUnit suites
+aecd673f9e37b8fcff299275770c98f9f709c2c1 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: the other failing suites fixed
+bad55d8c82e74540de0f022e40b27800b4256c65 NFSv4.1: check a FAST take against the T it picked under
+81a7603caa6448d2482ab11df95b22dec1a50cc4 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: slot_top_lowest_tend_test fixed
+d469c6031049e03d0caebe47a1b7685172b92014 NFSv4.1: move the slot table's KUnit suites to a module of their own
+2be0f66546c4a92ccbcdfd8ba74a8f794d2643d6 configs: enable the NFSv4.1 slot table KUnit tests
+7e0ffb0dcde4fb6d63bae2b8086b00beabdc4b1b NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: the slot table's suites on their own
+b77b38b929add0ae04e4e799a16c7cff33e1d8cb NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: both modules pass after the split
+e8755303d3256c1c00257e6c9cec8be03f644076 NFSD_TCP_WRITE_ZEROCOPY: kunit-10m: c10m rebuilt with every fix
 
-d8a224506c16f8b1f3ccb01c8608d94a7fb65da1 7abac79fd92f44fac0cbd743507c646918d9051e refs/heads/char-misc-next
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsb7xYbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+GnMQALFN0exIV3T62oq6tJm9
-AhrDT5dXrCOnve725pqIZN7f8K8nTz7FGG4hBAqS4kP9JOcRRhs5P1CE7KLoXD2A
-ns/9eksD7csTOrjEx0E6jm3x2rfNpiBrO2m7Eap6cX/ryKATkxKxkFqLbechwuk2
-WrhPOEs9WifRDDitDIuf3bsEm2jKv7+CsFNPWo2mJC1kkm53V3fznFZQeyfmfxxR
-fF9sJE0KddShP5F4XQtggNRwi534oUXBoqZUT+23OQtuVL8zycL3Aju56wqReflP
-juisBLQqAq0j9XRJi83jxCug/h1UB9uTiux9TKzJcRI3zwSvVa3CAvsFYOu1UX5k
-xcCrGObXbfDsrUuYOm3UtFSXAsvNi/COsn48HWUkIgX578akUAMp6HOFL4GnQ+8l
-f6Z3u87MS0rg0X0ytYXlA1Mom4MsWKcKMMmTr0iS3GnVNdcDYEJrHKdk+0yFtMyj
-maJROczFq1LuvD45Q07yWU5OGwh3dvuXIIGRyVxPH0gXeN0cwpl3SUfM+kEOZM+A
-fSYB93lfrMGMoaBLsxTG9heVQL/MolMwYEocTMyBvoOWqIhMgw9QNo+ugCEFzWBt
-mFgpcMu0ud6tIn/04R7V3JprXPBXSqi0nddYj+Md8sRdztHmKLG561XCSIYk2XB8
-+6mjKxSttD5BLK65cXL6ZN8w
-=PYF1
------END PGP SIGNATURE-----
-
---===============6170647447634679183==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d8a224506c16-7abac79fd92f.txt
-
-12a10a6b0bc16ce0c52b88f5c58430fe6a3a0c6d counter: Allow 32-bit tasks to use the character device
-cfd4c04ef6abceaad377af65b56621405d850eb4 counter: rz-mtu3-cnt: put runtime PM ref if counter init fails
-0c3f91c5716c0ef8aa9d98d9bb0f61ce45096cb2 fpga: altera-freeze-bridge: clear all illegal request bits
-3cb1e3b95090d21b157cbd11fc163534e86bc751 fpga: altera-cvp: Add Agilex5 CVP credit register support
-1478eda5f0fb9fccb20ccbb33d0dbc78bc73237a fpga: altera-hps2fpga: Fix reset control leak
-3978b72c1570b0bf60968a06b16659b3847b7793 counter: ti-eqep: Fix runtime PM leak on probe failure
-0fdd4e1bdaa9084785280ce233fd3ddab04ff9cc tools/counter: Reject invalid watch fields before narrowing
-a5b2340d3eb73534baaea908fdee823f6373d0c3 extcon: max14577: Use named initializers for the platform_device_id array
-e56ee871851acbd30e102594200bd4abe472300e extcon: rtk-type-c: fix IRQ request and release
-9c40d8ec8dbde3c938b432bbe35e29a3ce4bd9a1 extcon: rt8973: Drop unused driver data
-78b867193db2871323f41d055ad748db60d671c5 extcon: Use named initializers for arrays of i2c_device_data
-6c803d5544b08e63519eed0c9200989f72a8ed89 extcon: max77843: convert to module_platform_driver()
-924dfde91f9ae455bb8982c863e432a02b07731b dt-bindings: extcon: tusb320: add SGM7220 fallback compatible
-a978ecc98044f97a570b6caae0122cd0d2d92f26 extcon: ptn5150: fix fwnode reference leak in ptn5150_i2c_probe()
-a71f3829cba03e37e07ca930c7a10f66328e7df9 iio: buffer: hold a reference while DMA-BUF is attached
-2e981359ba788e74e174f1be94c6155f91c6da62 iio: adc: ltc2471: Fix LTC2473 differential offset
-9ed00673a1de5c7d185dc6760c7e5cd8b6babb0f iio: dac: adi-axi-dac: fix swapped arguments in axi_dac_set_sample_rate()
-8216720104691ac8c85363ef11f654b0ca7605a7 iio: light: vcnl4035: Fix swapped raw channel readings
-550e9a0b767af095a0a26186d61d8a205be76f3e iio: cros_ec: Use platform sensor_num to unregister FIFO callback
-08bdc7c8e1eff1369e1c84ec9a26f89cfb21aabd iio: buffer: let the block keep its DMA fence
-f22fd080b6f174753b9aadf650b287ca70016bbe iio: imu: inv_mpu6050: don't disable the IRQ under lock
-d3953941e9d1a33d61730a1aeec230153999c45f iio: buffer: fix bounce buffer use-after-free on unregister
-8fb20cdf9c86789df6d61840488065c0da621ce8 iio: trigger: free hrtimer and loop triggers on configfs release
-f589a59caebb3f32bf633b20db2b715f44e80910 iio: light: tsl2591: Prevent infinite recursion on threshold boundaries
-d0b9c390bccd86104298f2a41156bcdcab047204 dt-bindings: mfd: mxs-lradc: Fix interrupt order
-8e1b55df76817e2bc726213d2b3ff002cb169954 iio: adc: mxs-lradc: Fix trigger use-after-free on removal
-f1de377baa0ce76c3da1f456ac9453fc5d6c81d6 iio: imu: st_lsm6dsx: set ts_sensitivity on parts without freq_fine
-7b9c4d1c895f3c90f09868f11e7ad1ce6a94c2aa iio: dac: rohm-bd79703: Fix full-scale voltages
-b3acf607cc73aad5d30c121306c3ea056efec857 iio: adc: rzg2l_adc: Add fwnode_xlate() callback
-8f05818b837ff96b6712b2756e4b2eae0632cb09 iio: buffer: use cached timestamp offset in demux
-2e487e3aa709fb360cdf4636ed461d118df5671f iio: accel: adxl313: Prevent FIFO buffer overflow in adxl313_fifo_transfer()
-01e6a992ff58cda4e8cbd8f53f55ac6a3e3dc504 iio: accel: adxl313: Reject sub-base ODR codes in adxl313_read_raw()
-3a9f093b8c5ceecad2102baaf0f2cb2317322bfb iio: adc: pac1934: Fix custom attribute allocation and channel bounds
-4b80aeae372fc85e908cf3a823e06b145f419fb7 iio: light: bh1745: fix 16-bit register accesses
-2491ffb7ce9661fca8ecd40c74dd3e0e8dcef646 iio: trigger: fix use-after-free in current_trigger_store() on concurrent writers
-23c47e17ad8c18057f17be2a5beeccde9b5ca112 iio: common: ssp_sensors: Use __packed instead of __packed__
-c5cc8c44b7ae514f1620dbf09e30619bdff6d357 extcon: ptn5150: Avoid IRQ vs probe race and drop mutex
-e77c69234c439cba63244d88d65e0bd9bef1aa31 extcon: ptn5150: Make CON_DET configurable
-42a695c36d357c437ecfdd2e6e82b14a056d4c7b dt-bindings: extcon: ptn5150: Document CON_DET enable
-2393c5f7d2099130164490a9938cb9ce91af0c28 Merge tag 'counter-fixes-for-7.4' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/wbg/counter into char-misc-next
-1792b1773b4595a5dde082451a48bf32f20d47aa Merge tag 'fpga-for-7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/fpga/linux-fpga into char-misc-next
-1314fbaeaef3f769351cbbd65195241b9f7af0f9 Merge tag 'extcon-next-for-7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/chanwoo/extcon into char-misc-next
-7abac79fd92f44fac0cbd743507c646918d9051e Merge tag 'iio-fixes-for-7.4b' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/jic23/iio into char-misc-next
-
---===============6170647447634679183==--
+--===============0379108835696836752==--
