@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/spmi/linux
-Date: Fri, 11 Dec 2026 09:52:30 -0000
-Message-Id: <179698275037.1212851.17092171200988887794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglozar/linux
+Date: Fri, 11 Dec 2026 09:56:42 -0000
+Message-Id: <179698300268.1214931.621419529401376131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/spmi/linux
-user: abelvesa
+repo: pub/scm/linux/kernel/git/tglozar/linux
+user: tglozar
 changes:
-  - ref: refs/heads/master
-    old: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    new: 6628e7d4c6b25c8d18f1345e3a20d21829aae7e4
+  - ref: refs/tags/rtla-v7.5
+    old: 0000000000000000000000000000000000000000
+    new: 750896f238cc010f89c44a553ac858d4f61ac614
