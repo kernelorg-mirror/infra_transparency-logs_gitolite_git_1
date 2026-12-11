@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Fri, 11 Dec 2026 11:17:19 -0000
-Message-Id: <179698783945.1311606.3188112282832181511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
+Date: Fri, 11 Dec 2026 11:18:15 -0000
+Message-Id: <179698789586.1311754.18253504878625298846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/andi.shyti/linux
+user: andi.shyti
 changes:
-  - ref: refs/heads/ntfs-next
-    old: 4c99144c5e44ef57c3f620b0e0451f6e61780800
-    new: a2fdeb4b6dd8cf64eb5450d53e8cbdd90c370b34
+  - ref: refs/heads/i2c/i2c
+    old: 3fd2656776ffb21646500b078a8c307cc47034ce
+    new: b3dd9391bd1e7e00e7cfcc1aa3c825307d928836
     log: |
-         0494c3128a7a8df6928ae4805e922469da986705 ntfs: zero the old end-of-file folio before a write extends the file
-         a2fdeb4b6dd8cf64eb5450d53e8cbdd90c370b34 ntfs: zero the old EOF folio in truncate, fallocate and stream writes
+         87783d9e6ac70c3354b4a44384bb204ddb41ca78 dt-bindings: i2c: qcom-cci: document qcom,sc8180x-cci
+         b3dd9391bd1e7e00e7cfcc1aa3c825307d928836 arm64: dts: qcom: sc8180x: add CCI nodes
          
