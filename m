@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5623468026104276813=="
+Content-Type: multipart/mixed; boundary="===============2302111395480909044=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/next-queue
-Date: Fri, 11 Dec 2026 23:02:35 -0000
-Message-Id: <179703015577.1662980.3005232267679843208@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 23:02:39 -0000
+Message-Id: <179703015904.1663059.5873808162013773327@gitolite.kernel.org>
 
---===============5623468026104276813==
+--===============2302111395480909044==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/next-queue
 user: tnguy
 changes:
-  - ref: refs/heads/40GbE
+  - ref: refs/heads/100GbE
     old: 71a58f7ebc7cdd7a9aa4de60749280058e1044a7
     new: 82560a7ce5dd73a01856b11124e81fd868e7bf54
     log: revlist-71a58f7ebc7c-82560a7ce5dd.txt
 
---===============5623468026104276813==
+--===============2302111395480909044==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -936,4 +936,4 @@ d31e18fa8b7cac0a268c52581ea2a83c574c33cb Merge branch 'ipv6-keep-fib6-node-seria
 5d669861e77eb8edb5436d1aadafd969ae94c968 net: ethernet: mtk_wed: fix double free with mtk_wed_free_rx_buffer
 82560a7ce5dd73a01856b11124e81fd868e7bf54 net: stmmac: update dev->mtu before reopening interface on MTU change
 
---===============5623468026104276813==--
+--===============2302111395480909044==--
