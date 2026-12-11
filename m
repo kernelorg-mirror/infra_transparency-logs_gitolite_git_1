@@ -1,296 +1,244 @@
-Content-Type: multipart/mixed; boundary="===============0680310031640603286=="
+Content-Type: multipart/mixed; boundary="===============8916129275969978190=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 11 Dec 2026 22:49:43 -0000
-Message-Id: <179702938301.1651365.11824924097452624417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Fri, 11 Dec 2026 22:49:49 -0000
+Message-Id: <179702938926.1651802.4845982682596512456@gitolite.kernel.org>
 
---===============0680310031640603286==
+--===============8916129275969978190==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/sparse/sparse
-user: bvanassche
+repo: pub/scm/linux/kernel/git/axboe/linux
+user: axboe
 changes:
   - ref: refs/heads/master
-    old: 0d159c10fe7d2c1478a399b8f842757a8ba4b87b
-    new: 56b9aef7e92602dceb11a8d9e4f17026405edb79
-    log: revlist-0d159c10fe7d-56b9aef7e926.txt
+    old: b3b75d4f18c4fe2f2be3cb718095483d46330808
+    new: 4ec72f133408234710423aa2978cb6645137ea93
+    log: revlist-b3b75d4f18c4-4ec72f133408.txt
 
---===============0680310031640603286==
+--===============8916129275969978190==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0d159c10fe7d-56b9aef7e926.txt
+Content-Disposition: attachment; filename=revlist-b3b75d4f18c4-4ec72f133408.txt
 
-7a2b249c5bf5ae47d0fb2ec0f1649895c382fd05 parse: Bind function parameters in prototype scope
-df0092b6de7d380343b86a3a5af650cc5168c74f show-parse: Handle missing symbols and error types safely
-abe6bce4b25e61405ab44b2880d68dce478d42a0 parse: Save and restore enclosing function context around nested functions
-4884ba93fcdb81da98f46b778831e07de7cfbec3 parse: Do not mark nested or auto block functions as MOD_EXTERN
-3f58fcbf26d799d4ae7f3070fb7c5fc1b7cd56fd evaluate: Fix a buffer overflow in type_difference()
-8d09169b86449e262951fb802a864977f81c3fa7 compile-i386: Fix storage and symbol lifetime management
-3e1629f673aa339d560d7be0d0d4e1290d265e0c compile-i386: Handle string-initialized arrays in emit_array()
-ef286ae03a766d8d4d9d685c6de2dcbc8d7ef334 compile-i386: Deduplicate tentative definitions per translation unit
-bfa0b2b45356563dd1a2f589a6d62a5962eb901c compile-i386: Emit global data storage for address-initialized pointers
-11e8792da77ce6279bf4b3ab553ea7be501eee7b compile-i386: Emit wide-string storage for local string expressions
-9a51c20ae5d08e92549b478e0358eda381150180 compile-i386: Emit .rodata targets for string-initialized pointers
-7611cb24b87e887ef5aa88b971b69523f5ee60cd compile-i386: Recognize bitwise integer casts as address-preserving
-d4cd5df30d704a3addb37eceba2067361695a5a4 compile-i386: Emit .rodata storage for __func__ pointer initializers
-6b157d9c7ad0e57b2bbc2f009542f01942653537 compile-i386: Fix switch break targets and empty switches
-272084254a992555da7f8edb934bf67b312f377a compile-i386: Avoid reusing busy or wrong-class cached registers
-ec8a47359e63c072c648dc11e0d2617b15135c6e compile-i386: Guard against NULL storage and invalid lvalues
-488b5dc5e651de83c719abef247e4ac81b308edf compile-i386: Reuse condition storage for GNU Elvis expressions
-0a4b4fb1d725b5937e6343037303f5dea855d1cc compile-i386: Warn instead of aborting on nested array initializers
-9efe6dc9c35e23388c92d1c1057fd55a1b96a5d0 compile-i386: Handle non-standard scalar widths and stack slot sizes
-47a9785322881d776c29faf17079eaeed2fda70f compile-i386: Add chunked multi-word copies and wide STOR_VALUE
-a93219693466e2b9d98daf53c7f952d2a54e3231 compile-i386: Evaluate constant ops in scalar initializers
-8be78f48a407d9d1b7f782eb6e6ff66e732ac927 compile-i386: Guard emit_regular_preop() against invalid address-of
-b07703cdc7a53faa623ddfd5508d168008aa7463 compile-i386: Fix narrow register moves, immediates, and cache invalidation
-eae2e206a8ac85f51048322e21ad6190aaf2692e compile-i386: Propagate expression types through codegen ops
-271a942ccf4fbeb95d9c666dc4773dabaf5263fd compile-i386: Track symbol types on storage and widen 64-bit casts
-35001227ce692cd0f17cbb4d7b346d481bb869c3 compile-i386: Support 64-bit and 128-bit unary preops
-a636ea248e30f4d49e01d7549b12db431b9f7e4d compile-i386: Support 64-bit and 128-bit switch statements
-12691e3807e0aa274095aee883fd169520229d9c compile-i386: Allocate stack slots for mutable and aliased local variables
-99a239db538f1ce8f9b476ddca559d8f8a47bbaa compile-i386: Emit 32-bit sequences for 64-bit mul, div, and inc/dec
-4a6a4a09a191768afa1b6e53075f2ac34eb19557 compile-i386: Support 64-bit EDX:EAX calls and returns
-91162f9e2cbe163f9729ed6411cc59113bb1d522 compile-i386: Support 64-bit and 128-bit pointer dereferences
-0fa50bf30bd8283ae2224612b8443da95c8cab09 compile-i386: Emit 32-bit sequences for 64-bit binary operations
-d90cd987775232e7be042ec2920a3095c9ef6e1f compile-i386: Fix stack argument layout, evaluation order, and wide args
-1c736ff818d0bf08e05b1ed75ade4f9436e57798 compile-i386: Fix indirect pointer loads, stores, and inc/dec
-7863b81d6582d90db49a4373efe89b700d2776e6 compile-i386: Implement SysV sret returns for aggregates and >64-bit types
-b7bc169d5f713136cca6390515f271de9e779201 compile-i386: Support EXPR_SLICE and wide/unaligned bitfield extraction
-7c0855a8a0fe246241e535c9a875bece0ee73b5d compile-i386: Scale pointer inc/dec and clamp _Bool inc/dec
-11f566fecf4b7cc0436c5cd7720a26a63ee58c79 compile-i386: Support casts, ranges, and padding in emit_array()
-1a9718a560c9623268cf446b7a75a7ca219def9a compile-i386: Call through dereferenced function pointers directly
-e713c76a26b1cfb8956eb978e91cb51668c4325b compile-i386: Support return statements inside inlined functions
-191e8b6704712bb61d68610e954abe36ba93ebc3 compile-i386: Emit symbol addresses instead of values for EXPR_SYMBOL
-eb14a07233f53e6fbf555302a588af948cfe3431 builtin: Mark noreturn builtins with MOD_NORETURN
-0e691e1ca835a60094777774000fb74853c45c36 expression: Parse float and double literals in their own precision
-677523c3980a6f7249ca87b4e2fdff0238333295 compile-i386: Use condition expression type in emit_conditional_test()
-5b3b3f937b751ffa6e94f59f97c5c2f09866b0e5 compile-i386: Use 32-bit registers and 64-bit halves in select
-2b96a79bc05dd841b3b4d45bd3d2e45cebff746a compile-i386: Fix 32-bit subtraction operand order and unsigned mul
-36a0a9de491137875bb9ff742666291f926fc50a compile-i386: Support 32-bit %cl shifts and 64-bit shldl/shrdl shifts
-d8eb16606215ba2d719650fc318150de24994f31 compile-i386: Test all words of >32-bit conditions in branches and loops
-0af8163a6abfb694101e13a72ac332010699e088 compile-i386: Fix signed 32-bit and 64-bit division and modulo
-d9d2a937712c4bbf7e10e6253ace4bdac9e7ab56 compile-i386: Support 64-bit and 128-bit comparisons
-dc8317ab16b254b99b14378035ac569e40377a33 compile-i386: Flush register cache at merge labels and function calls
-5856d956d1f3778a55384ef6b1e48a03edb3698e compile-i386: Support 128-bit binary arithmetic and bitwise ops
-134551985eb6163d35fcbebe4354fbd7d6cb4521 compile-i386: Implement short-circuiting logical && and ||
-a5c1be68217cd3bc2bd706cf3575625a2d5061b8 compile-i386: Support compound assignments
-6c8cb9a7cb06c7b20462df800ef7f16f7a074740 expand: Guard recursive function expansion with sym->expanding
-5737d7e229ac09aa889cf58ff3464bb5a935bb4a inline: Do not report inline functions defined without 'inline'
-d5b150d01a1dd12f9fa785d41ceddc140cf8061c compile-i386: Deduplicate tentative global and static array definitions
-132bb4dcbbf83f9f60752c769a25121c4ab307a1 tokenize: Remove unused idents counter
-b2638a11934747565626095887f551aa08c26c44 symbol: Propagate base properties to restricted and fouled types
-5a8a3533e4c27f6668e10491cd640d38afd8d725 tokenize: Fix off-by-one stream bounds checks
-3297cecb43a98324c9b8f737df98e80315a96b7f evaluate: Use the target width for restricted compound bitwise ops
-ca8a7783290b40fff76887f42ef80fcbefc4f050 symbol: Filter earlier-TU symbols in lookup_symbol()
-0566a1990895481e2edfd87c38910f6fdec732a1 evaluate: Record union-switch steps on initializer entries
-21decd44b835b71c7d08e6bf20bae8f38a80461c expand: Preserve specification order for overlapping initializers
-a16199b3d3987aed030acf0b930033a321ce9e56 linearize: Handle unsorted, range, and union-switch initializers
-01ce9cb8d3eb3021efc7b2c03dfe5d3d675372f3 evaluate: Accept compatible unprototyped function types
-68b857549a3e74b234d3fd5302201633c2f97a80 pre-process: Deduplicate #pragma once headers by device and inode
-e66139f81b467c9f31219274abfd44f0efa9f859 evaluate: Use unqualified types for compound assignment conversions
-59ec5bfab112dacec0ac66aee93b823c3f28d854 compile-i386: Support bitfield loads and stores through lvalues
-59796890b7674e5144484bbd0afac5fa7e71133c symbol: Inherit the address space of redeclared objects
-eddd6d51616120c64b42f8a5cb2fb54d11445b9d lib: Show the include chain again in each translation unit
-b60f4961b234de47e4ed8d51c585e68c6e8bbf15 symbol: Guard examine_anonymous_member() against cyclic structs
-e113f9cbd0ffe0cd88bc80387e86ea45f597f9d0 evaluate: Guard find_identifier() against cyclic anonymous members
-62278479ecbde201281d2196006d24bb713b9774 parse: Defer marking tags defined until after post-definition attributes
-daaeef61ff787ae9aab9236ab54d5fb2a69d9fa6 symbol: Use 'void *' as the type of typeof((void *)0)
-50975243391d988ed889a4daab712ff3eab34607 expand: Fix false "Initializer entry defined twice" warnings
-81dc6cb3cb4c741c7c951eaeb24834b3e2c06e06 expand: Recurse into nested aggregates in default_initializer()
-d9dfa03a6ca2981701d6cbfe6897ce64a1530ab3 expand: Track active union members in constant initializer lookups
-94ae388a6f83804b787b7bada99829bb39215b63 linearize: Record final active unions for nested initializer overrides
-ce354e0fab2295225b9dd2ed95ef3301f7d2cb9f expand: Memoize initializer expansion in constant_symbol_value()
-27a8c697cae09b3baf44e11e91c9c122b94022ca evaluate: Promote K&R float parameters to double in prototypes and ABI
-6c37bb8e35d75408ed6e9c4b4dc6c786d239804a evaluate: Form composite prototypes for unprototyped and K&R functions
-b43f40ca265aadd9dd7656b247594c2c966ba503 symbol: Allow re-examination of types referencing undefined tags
-7cf41bebd9b9f218582dbe5c028b312f9c47d442 evaluate: Track unevaluated contexts and defer layout freezing
-54eb0ae32daefa9fd0a989b6d4e9b20e0acd7b3d evaluate, symbol: Guard VLA sizing against cyclic sizeof dimensions
-b3fa3156a0a15a44c802b1086e09267e927693fc evaluate: Check duplicate declarations in block scope
-8dd2369ba655566aabd2ba4f8d9bfe7a6fb8e45a evaluate, symbol: Clone uneval_decl ASTs during unevaluated probes
-c12b1adc4e33f9ce09d79409371857112a7c3145 evaluate: Clone types during unevaluated probe AST cloning
-6e0963c3c2f48aea720ea0d72c99b8540e4ba113 symbol: Probe array dimensions conservatively in unevaluated contexts
-7d71c97faf910617ae6f320ca0fffd4a282caf4d show-parse: Suppress diagnostics and clone array sizes in do_show_type()
-4bd294e9de87ce5f88037c688fbdc6bec6f7b3dd evaluate: Capture VLA freezes and suppress duplicate probe diagnostics
-f21e809c468370259a3b47c77d75f31ec83b42a0 symbol: Avoid union bit_size wraparound and diagnose >=256 MiB overflow
-e80df223f1b42ff936665ac001a9ed1ef6fe4a6f inline: Always duplicate AST nodes when copying inline bodies
-29c29c854ab9c6e2699e26d90171ff040604e9dd builtin: Align built-in function prototypes with GCC and Clang
-23289c8d1497b8c2fbfe566462fd52e4e726694f parse: Do not apply function attributes to returned function pointers
-18b4223787e71273f2b2ff6807e65423fa751100 evaluate: Allow function attributes on later declarations
-fc43d9322fc5a438225a80c04f947945d7efab24 sparse-llvm: Isolate multi-TU static functions and upgrade K&R decls
-246e70f16eb6f1393108ed46aaa7ffc5f86e2120 expand: Suppress duplicate override warnings during conservative probes
-5aa7b77f53875a7b3757990df40f25384cdbd01d expression: Clear value_hi, value_neg, and taint on EXPR_VALUE rewrite
-ba69aede5fdb00408858a2f272469ca9d3a9893f builtin: Avoid premature layout freezes in unevaluated builtins
-438e636cdc5b88725bffd52144916850cd0109fc expand: Invalidate cached probe_initializer and probe unevaluated clones
-91576e7144b84b4f48098d91bf4d167bc2756a84 parse: Preserve typedef alignment and packed state across declarators
-e9bb40c76d75fbf2d4bd4b8de10cdc57eb4a74b7 inline: Duplicate function-scope local struct and union tags
-7281a9a733f9a47ed0e88e282b4422ae4015b9db evaluate: Track and replay preamble symbol and type accesses per TU
-18721a30057d413298849558d67064e8b80432fc evaluate: Track and replay direct preamble inline calls per TU
-8d9f9e7b254927d4c51081d1457d8c3db8a811b6 parse: Track context-dependent types and expressions
-aa60f1f230f6d22bd2e308713f88aef910786bb7 parse: Check declarations that are not definitions for conflicts
-df65c8a0c5b1689f761c55c5ffcb3ebdc8ee8986 symbol: Extract link_declaration() from check_declaration()
-a4da40c4ac80028bb05e04cb277818b1b455a66f symbol: Preserve -include preamble static declarations across TUs
-de03309ce4afa647b156e6f58cb13dc6604b776d symbol: Isolate non-preamble inline declarations in file scope across TUs
-a1f04af06052e48c3d61c8ad456763f943a23bb6 symbol: Forward access_symbol() to non-static current-TU inline definitions
-8ceced108f67a97eedc63ff4ee94f8c53d81fa16 expand: Inline calls through a non-inline static redeclaration
-2af4a1b76f9c376a2f76647b4d66ead72ed5479a backends: Skip emitting inline-only function definitions
-9f332ff76494556133bc5b86bbf9b1e1a9b6082c inline: Reject inlining definitions from earlier translation units
-16b580b275c4d326507af671e96bbd1a976f2945 expand: Emit inline functions that are only needed during expansion
-0ac55cd8c1990bf8b8f526f5e975c2092071b2b4 symbol: Do not foul or integer-promote _BitInt restricted types
-facdb461b49889c715271be73e92040cb5d783f4 evaluate: Use C usual arithmetic conversions for bitwise compares
-2c4e5f087e86d27cd75d172f59cf9b36ebe976fb bitwise: Allow constant ordered compares for signed restricted types
-b9f3de955dbf7605d0f4f3b7c431ffb7e0aa2e24 symbol: Use the psABI alignment of _BitInt(N) on i386 and arm64
-ba24afbc69fd841cc20d5f91cf9cd6aeb7e66f6d symbol: Use 32-bit limbs for _BitInt(65..96) on i386
-2c80dbc1995b461b9b4fce5c68677b5f289796a2 compile-i386: Emit symbol and string pointer initializers in emit_array()
-8b8042fe7541db84e9c98d3239b38b564f18bc22 compile-i386: Emit the members of arrays of structures and unions
-039f95b406eff3f0c56669d1c3464f4373a9ea97 compile-i386: Initialize automatic objects from initializer lists
-36a0bb347178583cc0ac8940258ba55dc90b9fbb compile-i386: Support comma expressions
-3879161b9cc7757aee8a120b658432c064569831 compile-i386: Emit static compound literals used in initializers
-9a34331b2282c55a80397ca73da1faf75c376b00 compile-i386: Give multi-TU static symbols unique names
-8dbb97d77ccbb660511d68f912eb144693689e1d compile-i386: Emit global structure and union objects as data
-1b0e705a89c8c1cf3ea946aa8c3d958280eedaf9 compile-i386: Emit function-local static structures as static data
-c0296337e9c39f03d6c252f041f89a7f98fb7a81 ieee754: Add portable IEEE 754 binary128 rounding and encoding helpers
-166cc38c9c908939863145a6a275103254f0e539 compile-i386: Emit floating-point static data
-904b4a29bdb1c4c442169ae4e661f439ba97b7fb compile-i386: Implement computed gotos and label values
-579c658319ead9d034305efe9457f05d49a1e724 compile-i386: Warn instead of emitting bogus inline asm
-fcc7567ffe25c98e5b99bd401a3e2aacaf99717b symbol: Decay array and function parameters in examine_node_type()
-d988abb56103581515c0b2baaf01601c2b86fcb0 expand: Fold constant floating-point conditions
-a2de71fffead1ae085dc3bc28675bf80fbc5180f symbol: Recognize typeof() function declarations in inline predicates
-c9e4d12824ebb43ea175e01ce56c347e949b6fc3 compile-i386: Merge tentative definitions of all translation units
-e60acbf22bb4a343132bf4a9a7ce14cbd7cc3fe0 tokenize: Guard init_stream() against 14-bit pos.stream overflow
-462d8ef578799622086ee7474ec564e2163977bb evaluate: Isolate has_error around evaluate_replayed_symbols()
-caf451368ac1b6782200b9b534b19782614d65f0 test-dissect: NUL-terminate mode string in show_mode()
-674474ad7d69a1f591c2da7b77eb36cec04d32ee dissect: Handle EXPR_IMPLIED_CAST expressions
-f21ee3f7cd84dec4c69c3fa420fef6a1c624586a parse: Record closing brace position in function definition endpos
-fe967a9e4a51e98311cbf7a29c484c57cd9f3894 symbol: Check extern declarations in different blocks for conflicts
-9cc12e3abee9dd8da7979fc33d73c8c240c6594e evaluate: Promote narrow enumeration K&R parameters to int
-184045b2f1a74f60034c7c1cf42cf18c273e4b4d symbol, evaluate, sparse-llvm: Prepare deferred typeof resolution
-bff4ccdc97c52c269024d1da77393f9a7a5a1ca7 evaluate, symbol: Promote narrow integer K&R parameters to int
-453289bc1ac0a856332a5226316936bd3572708b parse: Preserve narrow integer K&R parameter types in function bodies
-dc2a868301e9e64c7b698d57d520c21de4ff8882 dissect: Handle deferred SYM_TYPEOF, typeof_mode, and typeof cycles
-cf8d25eef6b154a8834e3b64812e21121a363974 dissect: Guard report_implicit() against cyclic struct containment
-83987e8b6bf4cc1a9b370c6b879497878ab9a356 dissect: Guard __lookup_member() against cyclic anonymous members
-e15a81b85b24558e28d43cf3386429e66471ff08 evaluate: Use stripped target type for fouled restricted compound ops
-7d732af9d79bc6a3054f3803120837b4f3f6f83a symbol: Use the psABI alignment of __int128
-133c0113f0efb7d3e766f0cbc78c4a3155416492 sparse-llvm: Resolve block-scope function declarations in get_fn_value()
-f4f0e0b61bcada0fe513215586bd7e156a66b375 sparse-llvm: Terminate blocks without a branch with unreachable
-ec953c3fb1b33bac29c3527f465960136b0fdd67 sparse-llvm: Reuse prior globals and upgrade tentative arrays
-2ccec7b1f58b4230ec82370f874a457d1f7da1ae sparse-llvm: Keep static globals isolated across translation units
-f607f4ff96975daaf90db2d1bf5dee368c02dc7b sparse-llvm: Ignore OP_CONTEXT instructions
-b1ec2a1b8f254eb7da99d3edded63a8d63694c98 sparse-llvm: Fall back to i32 for incomplete forward-declared enums
-fa96b261604d3c1460a27f489a29458bcc921012 sparse-llvm: Convert integer operands to pointers in calc_memop_addr()
-b5456742233ffb5f206092f26bca44c88fde5306 sparse-llvm: Fix sym_array_type() for flexible arrays and _Bool
-c79e00c460ae4bc15bc79123c7eeb4f899c274ed parse: Reject typeof() function declarations in for-loop initializers
-3ad64575572c2d0c088e63acc059a12c5a615d0b lib: Reset show_info before emitting unsuppressed warnings
-5101dedd598d26b107d6735985e6efecbd7ad70d evaluate: Do not warn about undeclared extern gnu_inline functions
-4d28cc34f2a0c6a3795d39bb837ead1e8d4953fb inline: Copy local SYM_RESTRICT, SYM_TYPEOF base, and decayed_array types
-63aca87c6fffb62946dcf929ff971fe8ff0030b0 evaluate: Guard evaluate_expression() against re-entrant evaluation
-8174a0e0b2f54e14343c7d6a0a701c25c8bf2da3 evaluate: Add deferred typeof duplicate and block-extern check queue
-7f4827dd11e96fd3f38e5f7ec2b24de6dc7101e2 evaluate: Emit promoted inline external definitions
-4af43ec8e4d41d5df09aa1eff2eddc540f1da2c1 lib: Clear ERROR_CURR_PHASE at the end of the evaluation phase
-15d791ef02eef646366b0e45f0834bfa110385ed lib: Report tentative definitions with a never completed type
-65a34e619cf084e281bf121853ab57b2ba98978f sparse-llvm: Use i8 element type in calc_gep()
-bd48d865796660381c395d2cc97bc83a050da16f sparse-llvm: Emit preamble static objects once per translation unit
-f008a5e91d69018d2b13890a23f38eb2763da1bd expand: Expand the callee expression of indirect calls
-6b6beee68b4e3d9488e695e015a745fecb6e4773 sparse-llvm: Fix calls through a returned function pointer
-a9f20d2bb519c349b2268d1c5a5a2876e9fc0f97 parse: Extract declarator helpers from external_declaration()
-2c7b6558f734feda286f07a074e49876dd161ead parse: Defer examining nested typeof(type-name) until evaluation
-129c273f4cb6e27556f1d62a44073a4dc9637ab3 parse, symbol: Follow deferred typeof(type-name) in is_function_type_decl()
-061762c0da6c02d8e35c60328b6fca9e15719013 parse: Defer typeof() for unprototyped params and __auto_type / auto
-e884d7e677e3b8f0b5dc373f96ceceb513185534 parse: Validate all comma declarators in external_declaration()
-8d1d7a0eaee0a9d8ffdf93866a995fb0de98b7db sparse-llvm: Guard global data initializers against cycles and fallbacks
-05c9a7ec1765d14bac38b5ff908d26e7627f3117 evaluate: Guard has_invalid_constexpr_qualifiers() against cyclic types
-a3b15234ac4b781a8291505cd0cbd6694765c0e2 symbol: Diagnose structs and unions that contain themselves
-31a01592b5e534d907e3b27f54a9799a43d56833 sparse-llvm: Instantiate preamble local statics per translation unit
-a7dbdbeb183df236b164dfaa231010ad5ec101b3 sparse-llvm: Emit referenced preamble static functions per translation unit
-d6776660fcfb291433d11b87a80f3672c185b8bc linearize: Defer preamble static inline functions with TU callees
-0234bbcf26010c5133b90af46ab2839f3ef3d343 lib: Clear ERROR_CURR_PHASE before expanding and linearizing a symbol
-281a54ebf64fe986561b5a0bd184d90fa9f912d7 compile: Emit -include preamble static objects and functions per TU
-67e0639f2342745c51caf645f25e0db277899dcb utils: Guard xvasprintf() against NULL format and vsnprintf() error
-cafc3c440b9a5cd2ef0feb6adf3436261fdb6ff8 utils: Share heap and arena printf helpers via alloc_vprintf()
-b37339f010c7f9aa6c2e097d43ea62dd4c51ccb0 compile-i386: Dynamically format assembler strings and comments
-791344ed5a8fd4a697cee9ba0780b56efedc4a40 parse: Do not apply a declarator mode attribute to later declarators
-40b788f475e33315d7133dbdbdd419c571eb2dd4 sparse-llvm: Support struct constant initializers and bitfield layout
-2db32a3d4327588d1ac4ec6e9ce602c50174298f sparse-llvm: Give anonymous compound literals private linkage
-b41be917888365021310454bba97058aaf15fa2c sparse-llvm: Handle bitwise and fouled integer types
-af9de96a059dbdb2750aa12c8fd2f3cb6ddf113f builtin: Accept integer deltas for pointer atomic add/sub builtins
-f73b3d858787aaf4432fab0dd24a77bb0b32c8e6 sparse-llvm: Support calls to polymorphic builtins
-3e3ef201a651c502f2f881da6a7436bab5427979 sparse-llvm: Complete forward-declared structs and unions after preamble
-40f1da4853dc87cbce6970ae1875b2b82443b518 sparse-llvm: Exit with non-zero status on expand and linearize errors
-f1372e72df39c87785575274a95aa0c6b8a3c301 sparse-llvm: Sign-extend narrow signed _BitInt constants
-eb21947123323fff610703f9b156802587751102 sparse-llvm: Support integer types wider than 64 bits
-c30c62509d428b03f574c2d3af3eaa995a32ac7e sparse-llvm: Fix calls through explicitly dereferenced function pointers
-d3abb31cf949ec53fc0f8e5754d6ad442f847dbd sparse-llvm: Handle void, non-scalar, and pointer operands safely
-5890787ec4261d5225e80f337eada5c3419dae1b sparse-llvm: Support non-power-of-two byte integer bit widths
-6f16309a95e3d9eff43d0a38ccb50d25cee19150 sparse-llvm: Exit with non-zero status if module verification fails
-b25b067eeec8e939ec2cce16361c24c5a68a89bf parse: Prevent nested functions from evicting file-scope symbols
-1a59cd1bef05df4ce2d0d464e81561ce772b89be parse: Widen alignas_specifier() alignment variable to long long
-2ad68233cba0cb6811bf455ea504f2e9436f77ab expand: Fix strided range and base-offset initializer overlap checks
-f2a0f0acb2b0d48e1df69553a2f2a5c6d42683f4 lib: Reset has_error at the start of each translation unit
-1974bcc18ffe84eb34225950aaded045fc9d5308 evaluate: Emit TU inline callees of preamble static functions and objects
-9b7c6954b4d617a367d37193d1f638741fb75b1b lib: Preserve prior error suppression across -include preamble
-11e5e10b1496faf8ea6654f187d8e90a031e66eb sparse-llvm: Extend implicitly widened operands per their signedness
-e8264d9576592123029f7ecf53a7288ec55cc0b8 linearize, llvm: Support 128-bit and huge-range switch cases
-31ec26417697e98939e12f0fa43cb448d166e926 sparse-llvm: Compare actual LLVM integer widths in output_op_cast()
-068bf989943ff41a7be374a8ba505d5110d49834 builtin: Replay raw unevaluated builtin arguments on tag re-examination
-2cb159e00bca9d89c344e759a76cf286dc27d152 expand: Fold negative-to-unsigned >64-bit casts in constant expressions
-14d25c139aceed6b181ffcaf3b307e90b60b40c0 expand: Fold floating-point division by zero
-64d895cde9a19c1df8fd1ac9a6ddde006712c3ef sparse-llvm: Support _Float128 and extended long double types
-b3328821f01850aa7e8ea24c6c70f90ac899aa4a sparse-llvm: Use fcmp une for floating-point conditions in bool_value()
-76821efc47b10d64a97a62815a4250c1a1b225c4 cse: Use portable OP_SETFVAL hashing and format-tag comparison
-bda266617f8b87cc5eca94ab23499f52d6623d81 sparse-llvm: Handle OP_ZEXT and OP_TRUNC integer-to-pointer casts
-6bc5249f3bda0700c0645d1b1cf1a60cbae4760a sparse-llvm: Sign-extend OP_SEXT integer-to-pointer casts
-84f7b996cde9135def3b21346932d4f9529dcad2 utils: Add xcalloc() and replace unguarded calloc() calls
-28689237e771132688a6d922276862aebef1791f expand: Avoid signed overflow and huge offsets in expand_dereference()
-6847e3a47b69cfd99b764678392b854158861b8c evaluate: Use effective_int_width() in evaluate_ptr_add()
-8b37129cf4e6b040b2435571a756e2348c6d81f8 sparse-llvm: Store OP_PHISOURCE values on the phisrc target
-f62f5bd69f0c400d5ad27b5a49a7d36af5eb573d sparse-llvm: Handle label-address blocks pruned from CFG
-a4b38b915b4227dc9449367ef7ee76ed38eb82b5 builtin: Ignore dead subexpressions in expr_has_call_or_stmt()
-2f1c55011b7ff9e8d371f9a34a6935970bd4ea3f expand, ieee754, backends: Preserve IEEE 754 binary128 precision
-95aa7a763199e90ccffa03e938335fe93acb709b ieee754, expand, backends: Fold IBM double-double values precisely
-1bcbfe8c0ae2a0b4ae49901abdb9d320b6fa6e3d expand: Fold floating-point operations by format instead of by rank
-ea14053cb311d56f8a21dd77a87f5bcc06727810 dissect: Report -include symbols like main file symbols
-65bac088fe415827d3b20b3dda9c19aaffb99615 sparse-llvm: Use insn_symbol_type() in output_op_load()
-e266cc77ceae0b53980ff3844f415b8d6f7dbeee symbol: Preserve explicit attributes in typeof_unwrap_target()
-f7878a142931b6bde1afe3632eb0adcdb7b6e4eb builtin: Do not copy pointee qualifiers onto __nocast atomic wrapper
-b06d6654b4b53440175b7f112c6fde1ac96949c3 inline: Pin local tags referenced by unreplaced declarations
-2cfbcec494d1ae6f86b5a07e11e6e33b135d5d0f inline: Clone anonymous compound literals and remap dereference types
-4764c48cd4326bfe1eec873d44038636888837d3 ctags: Ignore unhandled symbol and namespace kinds
-64abcdda0ce671c7771d21916d2d557f5ad3f6b2 compile-i386: Ignore FP sign bits in conditions and zero comparisons
-fefb3cb2db8ccd1971ea76a51a4ddd4555e69edb compile-i386: Skip padding word in 128-bit x87 _Bool normalization
-f02188c0f8015d7528c6a613d288f2cb10a3f9f8 compile-i386: Normalize sub-container _BitInt values and arithmetic
-dce6fa6c3f7b8b3001497757789862b54d04912f compile-i386: Normalize values converted by forced casts to _Bool
-e50afcff4564edd3759fd982f73f95555b1b9f69 expand: Fix -Wcast-truncate checks for _BitInt(65..128) casts
-e946b18940b113d3071834177be75aab15b9e4ca expand: Suppress -Wcast-truncate on unfouling restricted casts
-b9b0ca51fa21b450b96be1f3edcbe052c96e6417 sparse-llvm: Convert scalarized union operands via alloca casts
-de1203a8874d57fda72e18b42ddd3ce27dcf7e59 sparse-llvm: Unwrap single-element aggregate values for scalar ops
-ddc17e753815261d5d4a6789248e7c1767931b60 linearize, simplify, cse: Handle sub-container _BitInt(N) casts
-487b6068657a6da25e69e858903cef5787370e45 simplify, linearize, cse: Preserve condition and compare itype
-749c0971cd24af55eff439715b21de1fac4286df simplify: Avoid signed overflow in simplify_compare_constant()
-8695826171ad3840dec91902937e8a5ce7d92183 tokenize: Restrict pre-C23 single-quote digit separators
-665f0182a42e58b7ec7657946329ba7c523c9acf parse: Parse GNU __attribute__ statements in substatements and blocks
-32afe51dcdbe70fe79bfc1218cf116917b0c6479 expand: Reject non-zero offsets from scalar constexpr objects
-8c3dc5cb19458dad6ff2877ca381ccb216d259d3 c23: Fix constexpr qualifier and variably modified type checks
-74bc066220d9ed9e86d2cd7178260214ede60213 evaluate: Check constexpr integer and float representability by format
-2c135f99d74008b36b39de70fa36cd3a55e65fc7 parse, symbol: Support [[]] attributes on array declarators
-7fba813a384c21a78843e75e1896e5fb36063ac4 parse: Only consume [[]] attributes in function declarators
-c1764e0ca0c9818a25b0058ed1795ec2d4bd98bd parse: Propagate mode and force attributes after declarator identifier
-571cb830766ee9e4c0446944d9612f1a9638d578 parse: Recover cleanly from malformed C23 label attributes
-6b7cee37f44eeee2b86cee696d7aabc0445f6f5d parse: Only consume GNU attributes in handle_label_attributes()
-d7d03bd3ce8866b37a284613d96afc5e9a9b6905 inline, evaluate: Share static compound literals across inline call sites
-a9d18db767e31730331872137f264e0dfadd186c sparse-llvm, compile-i386: Alias shared preamble static compound literals
-ae8bdca8e2a972e4bb43780f0607039b6bd9a2f6 expand, ieee754: Fold constant float casts to 65..128-bit integers
-ace8259ebea4c8b9ea3406ea3e4d5a339191c875 sparse: Use effective width in check_cast_instruction()
-95ed150bee727ef0c2879962bd0812c11e0837e9 expand: Check signed >64-bit integer unary minus overflow
-f3734997bd60babe6664d82cf5f650d7aa288c95 expand: Check operand width for 128-bit logical negation
-b9329a1b6f35ff3bfaa905e318c9e7068c9b1ac9 expand: Fold wide negative casts in expand_expression_cost_conservative()
-7e6d16d6e58f7e084b24d96c178896625cb8c518 symbol, parse: Allow __attribute__((aligned(N))) to reduce alignment
-8f8dc6ce017bacc30c2e41fff7f2a8254b2c2a82 ctags: Mark every examined symbol visited
-56b9aef7e92602dceb11a8d9e4f17026405edb79 tokenize: Widen stream hash table to 1024 buckets
+a06ba9d002b09160f99b19996ea244726765811a tee: optee: allocate a bitmap for all valid notification keys
+e4284bb8eb05d78cd1d79f618bd4c931d9ad33d5 tee: shm: don't warn on an oversized page array in register_shm_helper()
+12f2ff98369b3b1072e8ceb98f3bdc13154304bd tee: fix page count in register_shm_helper() error path
+5f1bad1c10cbd008a6b2042cc4cb486f6b2e29e2 tee: qcomtee: user: check the parameter count from the supplicant
+7990c024226030b7ecf424f8ed8bd0f1aca22e17 soc: qcom: rpmh-rsc: Update CMD_MSGID_LEN to 4 bytes for read request
+99c8bf54fb62f458b4bd69fc7b42c6d344d16758 arm64: dts: qcom: talos: Make the ADSP remote heap no-map
+689dfffc33af9f74cd42a69f948fb5ca7b5a44a5 arm64: dts: qcom: agatti: Make the ADSP remote heap no-map
+0848803d3508bcc5ebce717e049e3b0066059037 arm64: dts: qcom: kodiak: Make the ADSP remote heap no-map
+bcd702e52ae0a480b3f24f8838aedb1ee1ec25cb arm64: dts: qcom: glymur: Make the ADSP remote heap no-map
+c5e78d1c30a53ca7130223c2c742c8840a8c9970 arm64: dts: qcom: sm8250: Make the ADSP remote heap no-map
+730aae8cf388064ea5ff8df5293019f53a7422dc arm64: dts: qcom: sm8750: Make the ADSP remote heap no-map
+59cfafdd42611fe446c400e692814f8acaed8021 arm64: dts: qcom: glymur: Fix fastrpc compute-cb reg values for cdsp
+67b58fac77db8d2653e53266f62964cba96397fb arm64: dts: qcom: ipq6018: Drop undocumented 'qcom,ipq6018-wcss-pil'
+c44eef6401b625f292f51e854e5a829e2e6748e1 firmware: qcom: pas_tee: handle a NULL resource table
+76313284b6a34ae7fde7ce18f815d25bdb1f5e62 tee: avoid accessing dma-buf shared memory after put
+4b00d3b2f84324af9732d663cf0d228a074a37b1 firmware: stratix10-svc: Use proper atomic to fix possible double free
+168fca2ee5e60e649b3d476e451f7833633a1455 arm64: tegra: Add regulator for Jetson AGX Thor thermal sensor
+17c5a5ee525da79ab1ca0a5b92190a0587604643 arm64: tegra: Add regulator for Jetson AGX Thor system EEPROM
+f87ba646efb4afd159a418c43b0d95062eaae1f5 arm64: tegra: Add regulator for Jetson AGX Thor module EEPROM
+a82c87eb29238b34241dddd301ffa4d53c217f1b arm64: tegra: Fix address translation on Tegra264
+191d37c5b8a4b993e1b2278d85ce543f70ddb51d arm64: tegra: Fix memory size unit in comment
+774378e27b7bd24875cf16f1cb3ac50888ed7716 arm64: tegra: Remove PCI ranges from VISION chiplet
+c6935858d13498f24b305aff53bd1123da6a8671 soc/tegra: pmc: Support nested PMC power domains
+3035f4f2eb1e2dce011c333e81097424a2023f5f Merge branch 'for-7.4/soc-fixes' into for-7.4/arm64/dt-fixes
+4521950c3ce2d0370f442eba8d5ee3316991856a arm64: tegra: Make the NVDEC power domain a subdomain of NVJPG on Tegra210
+277f222cf565a408c604a3aa6b6b152eec2e6b60 Merge tag 'svc_fix_for_v7.4' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/dinguyen/linux into char-misc-linus
+cd5d89d85f7564f9af7e33bd05fb494508e50e2f fuse: fix fuse_create_open() error path
+379d5b31878d9b258abdccccdd8e21e831448439 arm64: dts: ti: k3-am69-aquila-dev: Keep DP_PWR always enabled
+1e9f76839b196718c48c2429b859c5c39fe21e94 arm64: dts: ti: k3-am69-aquila-clover: Keep DP_PWR always enabled
+01f65cb131916c2928782b17d41fbbd6c06e7d2c arm64: dts: ti: k3-am625-var-som: Correct missing space
+566085204d669ed4bd0d8d230b10f94f963e2481 arm64: dts: ti: k3-j722s-evm: Fix USB2.0_MUX_SEL hog polarity for Type-C
+8ba5d858f3477d70ac5da09b7b887e79f5fa6cea arm64: tegra: Override ethernet FIFO sizes on Tegra194
+85f055e32e9fdb2059a281d2898666c442f839b7 misc: fastrpc: fix NULL rpdev dereference when session alloc fails
+3679721130657e2efd060b459e939cb070c375d3 misc: fastrpc: fix init ordering race in rpmsg probe
+e8ac43ce9e5e4e700ae6ecb627c631ae44a0f0e2 misc: fastrpc: remove dead context drain in fastrpc_user_free()
+5cb8f2410bee3fe47bb152d0878cfce0ed716930 misc: fastrpc: drop the DSP-response reference on channel removal
+28b1f55cba430c0a73e57bcff71cf1dabd511332 misc: fastrpc: fix context leak and hang on signal-interrupted invoke
+f116b7202308edfe857ce95e9de5f806fbb6448e misc: fastrpc: avoid duplicate DMA mappings in fastrpc_create_maps()
+7187db20e64b4413f1faba73d81fb3963a4ebea5 rust_binder: report EINVAL for unknown handles
+861ecc8c78417e3104f3206f1bed82bf461cf591 rust_binder: treat ESRCH as BR_DEAD_REPLY instead of BR_FAILED_REPLY
+5ebc1e7ee2e906e93bba17e74de264f92819e348 rust_binder: make work items of a deleted node a no-op
+f19e5829337a6fe5a7628581c70318997d82360d rust_binder: validate handle in get_node_info_from_ref()
+b8c17faca445929c3c5218ffc371c11ef89faf3e rust_binder: read u64 pointer in BC_FREE_BUFFER
+fdb387a46ff62d49b7039071cc3749e1eaa62281 rust_binder: clamp write_read buffer sizes to usize::MAX
+c66120d823fc0d39e54e4191704fb18236422730 rust_binder: reject transaction sizes exceeding usize::MAX
+b426d7e0314b379b45669e169ac52aa9a2fbc142 rust_binder: align scatter-gather buffers to u64
+89f33682b2c34b12b3a7a549ba94a808f0c7c98d rust_binder: use u64 for node and handle reference counts
+e214556a001aa4c5b4e6597acb20a3007e6a763d usb: xhci: Fix ep0 maxpacket update on enabled slots
+7d692f99a9e918867c6d8b273608ef426fd715c2 xhci: check for halted host before accessing virt devices in xhci_check_args()
+2249ae4ff9bda7eb7ed6899c2a5cac53db40b2d8 xhci: Give back URB under lock in xhci_urb_dequeue()
+1894b7bc3024accc95adc83cd07df576ddecd391 xhci: Fix reporting incorrect supported speeds in roothub BOS descriptor
+425f5e122911bb28dbeb4cdfe3b513ea24efa689 xhci: sideband: avoid use-after-free of stale virt device pointer
+b40b739367e87f7758be421c64edb09bd9137b5b xhci: sideband: check virt device under xhci lock when stopping endpoints
+972454cf4ecb645ab411c15d3e9809cd72877065 usb: xhci: tegra: Fix missing semi-colon
+dfc1860a283ceb44abe1a2b7b98a3047dad5bc0e usb: xhci: Demote isoch buffer overrun message to debug level
+a8e5706313d8bb3bce0aadd7ccf675cf16f8c34d xhci: fix use-after-free for errors mid TD on empty halted rings
+3a8ea89f018971d8b595ebf61022871d991a0299 xhci: fix NULL pointer dereference of rhub_port in xhci_urb_enqueue()
+6a03553ffeb58e618b8938b11f59b8c8729f278c tee: shm: sync DMA memory for the device before it is lent
+e97963853647730d1bfa170afd95c30a683b6f02 usb: gadget: uvc: fix oops on a premature STREAMON
+f71224d54dde7448e81932b0b1d1a054367787b0 slimbus: messaging: hold lock until transaction is completed
+177918ccb90a468fd9b0890b507990278851a03c slimbus: qcom-ngd-ctrl: Fix potential DMA buffer leaks on teardown
+9ebb9064ed8d9532e0f47d2799e6b89c7f2874d7 nvmem: layouts: onie-tlv: check both field header and value bounds
+93d898d682dd0e514dde9ed3af95b0cd81fa1574 nvmem: core: validate DT cell bits before allocating the name
+9ac1ad9f9554c88ddfddb29f268387a4314575f9 nvmem: retain the provider node until device release
+d759798a716ffb504e024b545158d74ade6ddb4b nvmem: drain keepout and cell post-processing accesses
+cd6984bf99b3448ce9f016c31eb5fcea62931319 nvmem: exclude disconnected providers from callback admission
+33747691a4bf6d7caf2bb8e5568984dcc1a41ae9 nvmem: release write protection when the provider disconnects
+ba4b6b9b589e60f7e5d39f03b7bd2636781fbf45 nvmem: airoha-smc-efuses: Fix the SMC function ID for eFuse read
+b7fda3af3d58f99f17b1d4503945f6174b6ae93d nvmem: imx-ocotp-scu: assign nvmem_cell_info::raw_len
+ae35ac13e1a527e9daae791598cbb1c11e0026f9 nvmem: core: reject reads and writes beyond the device size
+7d30099b8b784aa9c4b6505317ebd0c45c0bf57a nvmem: sprd: fix out-of-bounds read in sprd_efuse_read()
+d2aa638ce2187b0bf32a7027316b3c1701885d53 misc: fastrpc: make put_work scheduling lock-free
+699fe2b4c55beea9c9a1e98cd429212eeee1fc36 tty: reset ldisc to N_TTY on reopen after hangup
+4b47b2c660a698c8b4982bd883d4d0cf81760184 USB: quirks: add USB_QUIRK_NO_LPM for ELECOM DEFT Pro TrackBall
+1b37aebf5f22ee350fc9ae94c8e3f0394dc0972f USB: quirks: add DEVICE_QUALIFIER quirk for Mobapad C2 Lite gamepad
+791019eeea1114bbe2554b2fadcac0dec4e6efe3 usb: core: quirks: Skip device qualifier for BEITONG BTP-PG01A
+5940f76c05c4cef02f4c36f3920d22a6c2114a78 usb: core: Add quirk for Gigabyte Aorus Waterforce X II AIO coolers
+273ff735fa91261ad3229552dfb3b9578234ca64 USB: quirks: add NO_LPM for Kingston DataTraveler Duo
+4edb1f316c7a1eb56e0ede5bf01360ee7e670231 usb: typec: ucsi: acpi: Add quirk for ASUS ROG Zephyrus Duo 16 GX650PI
+ef03f7df332f785baa98714b0565688693ca2ab2 USB: core: Add RESET_RESUME quirk for Keychron Ultra-Link 8K receiver
+07d35b715db577f9e75cfef337686f2757b7d185 usb: core: quirks: add quirks for Kinesis Advantage keyboard and hub
+37e473bce2c908ad276cd1d3ce0e2aba42db2f3a usb: quirks: add WINDOWS_CONFIG_REQ_SIZE for Razer BlackShark V3
+bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a usb: core: Add quirk for HyperX Cloud III S Wireless dongle
+5bd1507e726887d82629fb7653c63d61bf7405a6 USB: cdc-acm: Add MISSING_CAP_BRK quirk for the CH347F
+9479d2eba502d4fe3d895a155bde5cec2ee783fb usb: cdc-acm: Restore CAP_BRK functionality to CH9102
+776fae6cb47633b4b718322a421a88d0755120b8 usb: typec: ucsi: Leave the mux to the altmode driver for alt mode partners
+9d8f8d4d28261bd122afa458d5fabd3323b94c79 usb: core: hcd: Skip PHY rollback on failed autoresume
+9c50cfb39a4b73ba5eba4ec822d46bb1f2f84d88 usb: hcd: Cancel BH giveback works on removal
+3a2706d3880d5b4d693ae45741746e8d958a0f69 MAINTAINERS: Add entry for the TI USB PD controller driver
+8e6abce7f32e9ef6b4300f461cdc004a8997d93e MAINTAINERS: Make Xu Yang the ChipIdea USB maintainer
+98788edf99e93e41b27810673142dd57e2b3741e vt: modify a constant prefix that looks like a ReST target
+e1b6fcb8ddf14115ead153671dc02e1e7027a64d thermal: intel: hfi: Pass byte size to alloc_pages_exact() and free_pages_exact()
+38c09e6e349a059cace68d65ff83f840e7951a95 thermal: int3400: Clean up ODVP attributes after unregistering thermal zone
+31c91301ab1b102861bc7e7ee422d88fa246b483 MAINTAINERS: Move myself to reviewer for Cadence USB3 DRD driver
+c810a7d641c5daea788fd1e6e88cd9ca6d393006 soc/tegra: pmc: Fix NULL pointer dereference in powergate debugfs file
+6d26ab8551001ce0e6b9f8e916c4847226e76234 ALSA: hda/realtek: Fix mute LEDs on HP 255 G10 Notebook PC
+78fe71a32ccefb0196fcb640fed41707fdaeb9ad gpiolib: fix kfree() of an error pointer in for_each_hwgpio_in_range()
+0c19b9aaa1344cc79766d4cb97ce5688f191c087 Documentation: gpio: virtuser: list the accepted direction values
+948b5510768d82e9578ffcc7ecd1817c42c665a4 ata: libata-core: Quirk INTEL SSDSC2KB480G8 max_sectors
+75220eba33990c7acf3c66c8035384adedf64bc5 Documentation: embargoed-hardware-issues: remove Konrad from the document
+394e1d6c5edeb9c48c7e550202c732763c061ccd ASoC: qcom: audioreach: Fix payload_size in audioreach_shmem_set_media_format()
+5310547c148b0c4e41ead05a40b86a1c4096e3ab ASoC: tas2783-sdw: restore the stereo split when no SDCA function data
+7b4ed0780799da82954a6d9bf3bff72b5a5a495b fuse: allow O_DIRECT opens of dax inodes
+2e87cc2132349d42f5745ef1a41fa85787526a0e fuse: don't invalidate page cache of dax inodes on create
+19a98978259e6b447d1eb2eaba35d897762b4ab5 fuse: don't truncate under a shared inode lock in fuse_direct_IO()
+0c3202996b79d2c9fa55e95cc821cee1b37df3df fuse: fix readdir cache size overflow on 32-bit
+371f750935ea62b0476cd74a4416262700d5696c fuse: reject FUSE_NOTIFY_STORE on a DAX inode
+3c8dc614fb628cdc5e1ed142f4ef21d0897981f8 fuse: make readdir requests big enough for the largest dirent
+cda267e7df97736c5fc2287ffce9a39cc4e8b3ea selftests/fuse: test listing directories with long names
+fc4ad17583311d0d2ff2941790724813a83e75c6 virtiofs: fix lost wakeup on a full virtqueue
+74dc246d03885123395dd253c27841b5be10d09d virtiofs: fix potential unmount or device removal hang due to stuck FORGETs
+d3e252b5370cea1359a5c8ea660e59d29e7d4e70 Documentation: note that fuse request timeouts do not apply to virtiofs
+af26326fe13156b7352d6fb31300322703f7d276 virtiofs: fix DAX range leak on unmount
+959a8564989d77efc339d929dc0ffce1c65800d0 virtiofs: don't abort DAX removemapping on allocation failure
+bf1dd4fbe5b9da9f339202a17bfc42eb164799a6 virtiofs: retry request submission from the worker on -ENOMEM
+f40abd54ccdf2c31e272aada583105e815eeb3e5 fuse: don't take a lookup count on the root inode
+19b83abcff62ebe2e32d8c1ff512ceabf7fafbe7 virtiofs: fix forget leak on submount unmount
+74e187b2b0027275a49eb66bb4d05ba50909b0c5 fuse: add FUSE_IS_EXTMAP_DAX() helper
+846c8076334f9b3da56a0c2e1e5e48f69a5976b6 ASoC: amd: yc: Add DMI entry for Acer Extensa 215-23
+8f1bba281f24198caac5a399ac1525aa43b884ae ASoC: amd: Add ACP ACPI flag override for MECHREVO WUJIE
+139d63d72ddaaa066d0e811080aeda26daf597e6 ASoC: amd: Add ES9356 SoundWire support for ACP70
+afbec6a234f06c4a6aba3858a6ae513fe842bce2 ASoC: es9356: Fix jack detection on MECHREVO WUJIE
+d1f454ac37bec1b355b020c49df028651b908f04 ASoC: Add audio support for MECHREVO WUJIE 14SAG
+2a959c01b692c56c95867f252dbc8ffec5e2f769 io_uring/dma-buf: release the I/O context before the target file
+75e4f38f2c961954a8b125e7985213e9ff69e349 ASoC: dt-bindings: sun4i-i2s: Add Allwinner A733 compatible
+afb974df932a19453a21866f7b536ddbbf780b5e ASoC: dt-bindings: sun50i-h6-dmic: Add Allwinner A733 compatible
+435848f23dfb106bbb48e0f6351e6d43e74b2350 Merge tag 'qtee-fix-for-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/jenswi/linux-tee into arm/fixes
+0f33b455ba8b1fca44a345df66145a70158c7f4f Merge tag 'qcom-drivers-fixes-for-7.4' of https://git.kernel.org/pub/scm/linux/kernel/git/qcom/linux into arm/fixes
+d60beea5799b1c1e1ab266e357a6ecbe3bd20bb0 Merge tag 'qcom-arm64-fixes-for-7.4' of https://git.kernel.org/pub/scm/linux/kernel/git/qcom/linux into arm/fixes
+b723dbb723f914eedffc7b1a97bcf0e36c36e4b6 Merge tag 'tee-fix-for-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/jenswi/linux-tee into arm/fixes
+05ba20cabde6688f23dc75761c591f715464d198 Merge tag 'tee-fix2-for-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/jenswi/linux-tee into arm/fixes
+60c084c2f6b32256828d318178e2919cd5178206 Merge tag 'tee-fix3-for-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/jenswi/linux-tee into arm/fixes
+7f38fc5fc44ece9e7ac79d9e6f7d139315f89b4d Merge tag 'tee-fix4-for-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/jenswi/linux-tee into arm/fixes
+682df3c6bf63ba2d400d4def7684e58f5a5484fe Merge tag 'optee-fix-for-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/jenswi/linux-tee into arm/fixes
+dd590dea30fb33bf016ad1302e56cccce515f946 serial: rp2: remove ports on IRQ request failure in probe
+36a24da143782e640e9ab17f2919a9ba29df809d tty: serial: sh-sci: set the RSCI RX FIFO trigger to half the FIFO on T2H
+e838ead8982961643fd913add77826d87014d3ee tty: serial: sh-sci: set the RSCI RX FIFO trigger to half the FIFO on G3E
+9af3fc0f7ea64aeb53e17959d3249c6ff5ce6cfc tty: serial: sh-sci: set the RSCI RX FIFO trigger to half the FIFO on G3L
+627cd316a87bc3565058d8fdec33cc1274827f92 ALSA: usb-audio: Skip controls of UAC2/3 mixer units with short bitmap
+a128cbe5598c25039597e476aca8d35b067c6601 gpio: mxs: Fix potential stale handler on probe failure
+87b551de7fee53b79a2cd3bc2c4747a582cd00ed fuse: don't clear the rhashtable key of a removed backing
+5239774dd7d2a51721c8fc4c72d9592ab6dfeeb5 fuse: reject zero backing ID in FUSE_NOTIFY_BACKING_MAP
+60631425f8ac1730e70c94978e1a68442a4147ef fuse: check for zero 64 bit backing ID on open
+22767ac8b0a55a17e2fa50ea463c2b14e78872d1 fuse: refuse kernel-internal files as passthrough backing files
+3dc8e38d1bf0989a671f936fe9f4c5ab78df41ce ASoC: rt712-sdca: extend settling time in PLL2 clock patch
+29993a4d8c8d0338246ffd01e99e40221fa64d9e ASoC: tas2783-sdw: only split the stereo stream when the amps share a link
+13af0fe8022a9cf906af214600e885f3bf9e9676 nvme-pci: add NVME_QUIRK_DMAPOOL_ALIGN_512 for Micron 2200
+fcf0f6e4347a7e4e9f794bba6cc8c3440a2af49e tracing: Do not cache the event across trace_pipe splice calls
+ecd11d50eec4353d33418390e145363dc22414b0 fuse: don't allow changing the size of a DAX inode
+be6f9dd13d2f000ba9f19a66a09cc1abe3980eab fuse: don't allow server side copy into a DAX inode
+94adc04eb6a46c2d56ceda9d74c03f451ed18846 fuse: don't allow FOPEN_DIRECT_IO on a DAX inode
+8a578fc474fc74d3934a67ecbaaf81e22b2554f4 thermal: intel: hfi: Guard against uninitialised hfi_instance on allocation failure
+156ed6289399ee91c6db229db151ef510292df04 Documentation: fuse: document extent map passthrough
+e93088bd28c79c86290ea1c6e8460cf67aa09001 ALSA: hda/realtek: Fix incorrect fixup definitions in alc269
+c79cbc470fe20824274229622b02061c1e506fcb ALSA: hda/realtek: Enable mute LED on HP Pavilion Gaming 15 dk-2xxx
+c60131b775b56b770cd7704210aaf788cc2020f3 dt-bindings: gpio: pl061: add Ambarella CV75 variant
+b7ec917b515d0d3cdafc248d7b823b408ee1181c gpio: cdev: fix memory leak in lineinfo_changed_notify
+a316cba8eb36442d3a7a9d077cae2ff0d23d5942 fuse: fix stale @dax kernel-doc for struct fuse_conn::vdax
+8edce2e7f1d290d35a51655346ac688586626085 gpio: arizona: Fix firmware node reference count underflow
+50bba14282a4310dee292d6d915454bac4a94825 gpio: tps6586x: Fix firmware node reference count underflow
+00fdbd466ed9d96d7e4b3443cf616e222118bc34 gpio: tps65910: Fix firmware node reference count underflow
+c34e9d5ef37bc50fd37dbb4667c6314140ce8336 gpio: twl6040: Fix firmware node reference count underflow
+6c1b116560b1173598d32418526df872fc77c861 gpio: wm831x: Fix firmware node reference count underflow
+f4ee27857a15981315d22368eada361cc21a988e gpio: cros-ec: Fix firmware node reference count underflow
+ad0efeeaea17057249a7fd126df141115fbcba2d gpio: mpsse: return -ENODEV when the USB interface is gone
+8b666b6a7c6e70e22665ab082c5f7b1a15680def gpio: mvebu: use a raw-locked regmap on Armada 7K/8K too
+9615e6b160d0a9d9f826bb155795b101a4ebd897 gpio: mvebu: restore suspend-time irq masks under gc->lock
+e0c5493e4b3963d56077859f1c3bfcf915a8f185 gpio: mvebu: don't re-mask irqs unmasked during early resume
+5576f17a4cca87864ec975492e442e1636b7d743 gpio: mvebu: don't request the PWM GPIO under a spinlock
+7808026a0a3e5236f216e1cf41e665484632cf48 gpio: mvebu: report the PWM line's own enable bit
+e78236a3cada1e34587aa9bc6e31130b91827ef5 gpio: cadence: Restore irqsave locking for the generic chip lock
+e30e5c4df9f941079acbb8e1450c0b607cb8c507 ALSA: hda/realtek: Add quirk for HP ProBook 455 G8 mute LED
+8e6f678dfd09b0f3d3feb72830af556877760fb5 PCI: dw-rockchip: Clear stale link down interrupt before unmasking it
+3bb8ef7119298ae3e24cc787d719dd79b60546e1 ASoC: tas2781: Fix wrong config count used in fw header parsing
+bef2ad76e3cbe449b9ba956ffebb0eb7215e2a16 tracepoint: Defer static call switching for faultable tracepoints
+8a2245e89bc0a3178e90e7aee8b7b2816bf042b1 MAINTAINERS: remove bounced email from nvme-fc
+bde71e1d3d0548474616697e2dc1869451e4b48d tracing: Order var_set against the variable value in tracing_map
+b788bedeca21f1566725849096fee77164c8db51 PCI/sysfs: Fix pci_write_legacy_io() lockdown checking
+a559f93c571944445902b4da4e08ddf7c4f94e3b tracing: Sync and disable fsnotify_work before removing trace instance
+bdaa32b0ed9d832ef27486d3ddd6599503003c0e io_uring/bpf-ops: only let the registering link unregister
+3d72601e0d97ef248b589ca9cd01ca6571526b01 tracing/probes: Fix race between probe execution and event file removal
+7ca3bd50b02eea46fbddd25d15a26af039bd1240 tracing/probes: Guard kprobe and fprobe dispatchers with tracepoint_srcu
+62d1a212ba11f2223397cbb093dfe0cd3a62ef39 Merge tag 'asoc-fix-v7.4-rc6' of https://git.kernel.org/pub/scm/linux/kernel/git/broonie/sound into for-linus
+baaa4f9067f4281d3c54ddd9fe960cab411a9343 ALSA: usb-audio: Add QUIRK_FLAG_GET_SAMPLE_RATE for Razer Kiyo X
+d6d13c617d694beea9f5b00b1395bb466533b0ed ALSA: usb-audio: Babyface Pro: keep the mixer value out of the index bits
+9ba31d002f5ff411bc6cb167c319bebd63f6c1fd io_uring/sqpoll: report an RCU Tasks quiescent state from the SQPOLL loop
+493c207696962f0914aadeaf14ae6e423f34bfce io_uring/net: recheck buffer exhaustion after bundled receives
+8ef67db2781e3722441d2a7f26dd7440365198fb zloop: fix NULL pointer dereference when restoring a device
+dd8500db342b66cad6ff2becfef4325b0459d635 Merge tag 'nvme-7.4-2026-12-10' of git://git.infradead.org/nvme into block-7.4
+ffe0f6f3e264b2b1893b02b6568d1192833b651d ALSA: core: seq: Fix race at SNDRV_SEQ_IOCTL_SET_QUEUE_TIMER ioctl
+44a441dbb431a9a15f5ed4e6ed6f6269d66b59b4 ALSA: hda/realtek: Enable mic-mute LED on HP OmniBook X 16-bg0xxx
+975beab5e8945bfbfc0b824c210a19293f2fba1b media: videobuf2: Attach deduplicated DMA-buf using maximum plane length
+53cd6d2839785e258b207927de350c82f28a8a51 media: videobuf2: Fix dma_buf reference leak on __prepare_dmabuf() error path
+14424c3f2a05b3186174705dbbdd6f9eee7796c2 ring-buffer: Let the reader spin on head page update
+a7d4471f85bf2a01dc6f1c21c6eef79014b7c75d tracing: Mark TRACE_SYSTEM_STRING as __maybe_unused
+b24e8943f90105a06677ab3c187ee8f93a4f2183 io_uring/rsrc: don't coalesce folios that don't fit in a bvec
+2621baa8892ebe155d4415122678eb0d515a1e35 Merge tag 'tegra-for-7.4-soc-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tegra/linux into arm/fixes
+091e0cda18d0e4570974aad4715e4d9e5ff3c74c Merge tag 'tegra-for-7.4-arm64-dt-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tegra/linux into arm/fixes
+e1c8aef0acdc7c42230b55286bb0c5aebd3403be Merge tag 'ti-k3-dt-fixes-for-v7.4' of https://git.kernel.org/pub/scm/linux/kernel/git/ti/linux into arm/fixes
+3d2181855c9afbde630e876f204a0ad8038fe676 Revert "arm64: enable HAVE_SHARED_GPIOS for all ARM64 platforms"
+062d1f2c1539c983ab7422c9e8b9b9eeb41d5cb6 Merge tag 'ata-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/libata/linux
+b577f9e6ca038a4785eefa85cb485ef3316c85e6 Merge tag 'sound-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound
+413d9c0d768deda43cefd1ba0d46bf2452a607d1 Merge tag 'gpio-fixes-for-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/brgl/linux
+dca8b0f27b470ee69dce16b85489cc47de721865 Merge tag 'trace-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
+3f761cd67111a493baad50186d4661134858afe9 Merge tag 'usb-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb
+609b219015c0351c774ad3057ea26766a0ae0315 Merge tag 'tty-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty
+c283b6cbdd9cc1c8e658d629297abf7a8a309273 Merge tag 'char-misc-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc
+2e364d6ea4d3597b9c4220cc8b2728ff8a04f189 Merge tag 'thermal-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/rafael/linux-pm
+80c9866ee460b253a89d97bb726e3d711b219d6b Merge tag 'soc-fixes-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc
+0ddb4dbd5ec9ca6bb74d2b820531c14dcd40dbf0 Merge tag 'fuse-fixes-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/mszeredi/fuse
+591bf4d52209be4dec32fcbc573f2467e21adde5 Merge tag 'media/v7.4-1' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media
+f6e920828dab9ea0fedd8ed91cd9a1d22c68e10a Merge tag 'io_uring-7.4-20261210' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
+03b7d7c0643bfc79f56f3b94ba170b808d483b79 Merge tag 'block-7.4-20261210' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux
+4ec72f133408234710423aa2978cb6645137ea93 Merge tag 'pci-v7.4-fixes-2' of git://git.kernel.org/pub/scm/linux/kernel/git/pci/pci
 
---===============0680310031640603286==--
+--===============8916129275969978190==--
