@@ -1,14 +1,14 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/a.hindborg/configfs
-Date: Fri, 11 Dec 2026 12:25:32 -0000
-Message-Id: <179699193224.1343503.14851590165951103803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/a.hindborg/linux
+Date: Fri, 11 Dec 2026 12:26:04 -0000
+Message-Id: <179699196417.1343644.3971021789889821861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/a.hindborg/configfs
+repo: pub/scm/linux/kernel/git/a.hindborg/linux
 user: a.hindborg
 changes:
   - ref: refs/tags/rust-configfs-for-v7.5-rc1
