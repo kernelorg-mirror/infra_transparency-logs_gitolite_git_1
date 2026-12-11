@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/linux-fbdev
-Date: Fri, 11 Dec 2026 19:06:46 -0000
-Message-Id: <179701600630.1554802.1457918547604792288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
+Date: Fri, 11 Dec 2026 19:45:06 -0000
+Message-Id: <179701830639.1571004.7574938653111786828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/deller/linux-fbdev
-user: deller
+repo: pub/scm/linux/kernel/git/cel/linux
+user: cel
 changes:
-  - ref: refs/heads/for-next
-    old: 6bec73c21184575fcb0276e29d84b9740950f46f
-    new: 7071f6eee4ff520a9bb94a16770db7c9a7dfcc45
+  - ref: refs/heads/nfsd-testing
+    old: b28607530b0ea073d0df50b3fb084ee4e99ffda6
+    new: 0bc8ef41ffb5b2bec5d7f9740c1bb07788c25429
     log: |
-         e99f0d0e5fa57a2e45c0bae00055d08629ebb3be fbdev: viafb: fix some display mode entries
-         7071f6eee4ff520a9bb94a16770db7c9a7dfcc45 fbdev: viafb: add low-level display modes for IGA1
+         1275e3bd2c6b597c95900507657d12d86065c832 NFSD: Leave room for a third bitmap word in (N)VERIFY
+         0bc8ef41ffb5b2bec5d7f9740c1bb07788c25429 NFSD: Reject mode_umask in GETATTR, READDIR, and (N)VERIFY
          
