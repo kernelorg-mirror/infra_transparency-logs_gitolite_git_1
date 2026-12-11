@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 11 Dec 2026 12:23:34 -0000
-Message-Id: <179699181402.1341586.4780811019009186342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/a.hindborg/configfs
+Date: Fri, 11 Dec 2026 12:25:32 -0000
+Message-Id: <179699193224.1343503.14851590165951103803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wsa/linux
-user: wsa
+repo: pub/scm/linux/kernel/git/a.hindborg/configfs
+user: a.hindborg
 changes:
-  - ref: refs/heads/renesas/x5h/wwdt-experimental
-    old: 2ce95005662dcfe1e78a4fc8f232cd35494e3b77
-    new: 6f237cd007c6b859a1f8ad5f4ea7ca8e7b54ca12
-    log: |
-         6f237cd007c6b859a1f8ad5f4ea7ca8e7b54ca12 [TEST] arm64: dts: renesas: ironhide: Enable WWDTs
-         
+  - ref: refs/tags/rust-configfs-for-v7.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 3165ebd6ca1957aa22fcef0a90e9a88517c00811
