@@ -1,26 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Fri, 11 Dec 2026 16:21:18 -0000
-Message-Id: <179700607837.1466791.11557213270721963122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 11 Dec 2026 16:23:16 -0000
+Message-Id: <179700619662.1467762.3568933298652648728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: pabeni
 changes:
-  - ref: refs/heads/for-7.5/block
-    old: 107866d58005cc114a17d67e10131c1ca3461479
-    new: 945b30814fc95f5c30ab4d3527dc9892f7392f5d
+  - ref: refs/heads/main
+    old: 955ca0b401dab19d19d88a1a66ec8fde4e04feb8
+    new: 36c60eb4eb0dd1fcedaa0e426dab71eb4321345e
     log: |
-         945b30814fc95f5c30ab4d3527dc9892f7392f5d MAINTAINERS: update my email address
-         
-  - ref: refs/heads/for-next
-    old: 88c23284f798947e5e8f3e7cbde930394a63c8e4
-    new: 4726302ef0c1e088292e7eb2dffce70b9247fccc
-    log: |
-         945b30814fc95f5c30ab4d3527dc9892f7392f5d MAINTAINERS: update my email address
-         4726302ef0c1e088292e7eb2dffce70b9247fccc Merge branch 'for-7.5/block' into for-next
+         36c60eb4eb0dd1fcedaa0e426dab71eb4321345e netdevsim: fix use-after-free of skb in nsim_napi_rx()
          
