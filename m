@@ -1,19 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/remoteproc/linux
-Date: Fri, 11 Dec 2026 14:21:15 -0000
-Message-Id: <179699887564.1397413.11644392276655733784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 11 Dec 2026 14:22:39 -0000
+Message-Id: <179699895912.1397598.2539179010860655492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/remoteproc/linux
-user: mjp
+repo: pub/scm/linux/kernel/git/s390/linux
+user: agordeev
 changes:
-  - ref: refs/heads/rproc-next
-    old: f0b8b552134c31c5db25adcbf92d3f4b6f6aec3e
-    new: 0879f07d6dc80f2a4dd4248f13f3f2b755b4f5c4
+  - ref: refs/heads/features
+    old: d60a5fc09092a79cbfc293226facc0e32f7f23b5
+    new: f0d60f0cc06c4a76cd5fde569309619f7b5a9c77
     log: |
-         0879f07d6dc80f2a4dd4248f13f3f2b755b4f5c4 dt-bindings: remoteproc: ti,keystone-rproc: Convert to DT schema
+         724793e164eab555c3bd0a654a0dd7420f04ac9b s390/boot: Parse boolean parameters like the kernel
+         ad9739eb37730d6087e213bbb7e78fc24b8d94b0 s390/boot: Stop parsing the command line at "--"
+         caec40f96b8cb2b2f6b560ad1c37c9ea1e728307 s390/boot: Treat dashes and underscores alike in parameter names
+         e78d0a8529755daad4380edf9079914e804c1e24 s390/boot: Map the identity map with 4K pages for debug_pagealloc
+         f0d60f0cc06c4a76cd5fde569309619f7b5a9c77 Merge branch 'gen-set_memory' into features
          
