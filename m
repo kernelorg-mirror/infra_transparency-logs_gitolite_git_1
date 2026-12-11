@@ -1,40 +1,19 @@
-Content-Type: multipart/mixed; boundary="===============2469848238987349211=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 11 Dec 2026 22:35:49 -0000
-Message-Id: <179702854964.1646480.2843614618696547209@gitolite.kernel.org>
-
---===============2469848238987349211==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Fri, 11 Dec 2026 22:43:43 -0000
+Message-Id: <179702902304.1648873.7662878127781940508@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: willemb
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/main
-    old: 8e83fbacef4cdef05dbd4033469fee6b43d50022
-    new: 82560a7ce5dd73a01856b11124e81fd868e7bf54
-    log: revlist-8e83fbacef4c-82560a7ce5dd.txt
-
---===============2469848238987349211==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8e83fbacef4c-82560a7ce5dd.txt
-
-98b33adc2d4a54f5ac58e84f28e3337839d354ab net: lapb: drop lapb_list_lock before waiting for users
-ef48b3a43cb68085053f2bd4e83d33f32ab887a4 net: lapbether: bound the receive queue
-eb1715772e7bacf02319e925d324b78659fd1f19 net: lapb: don't transmit lapbeth frames under lapb->lock
-6dbe9d501cfa45a8a3e49cc3001f279e671d10f8 Merge branch 'net-lapb-fix-lock-cycles-between-lapb-and-lapbeth'
-869f6ef3deffb5e39fcd5aaa35de9d228ed4a498 sfc: clear efx->xdp_tx_queues after freeing in efx_remove_channels()
-84c2377be889b5adfa6df8529dc6c70baefa90eb ipv6: stamp the default route node with a fresh serial on link failure
-c1e75c1847f84bdd6991d474d15b0688b9c9b853 ipv6: allocate the flush serial under each table's lock
-d31e18fa8b7cac0a268c52581ea2a83c574c33cb Merge branch 'ipv6-keep-fib6-node-serials-from-going-backwards'
-5d669861e77eb8edb5436d1aadafd969ae94c968 net: ethernet: mtk_wed: fix double free with mtk_wed_free_rx_buffer
-82560a7ce5dd73a01856b11124e81fd868e7bf54 net: stmmac: update dev->mtu before reopening interface on MTU change
-
---===============2469848238987349211==--
+  - ref: refs/heads/pending
+    old: 218133f7f3419ae534c382e99a6e4f62d84700d5
+    new: 72d21027f9e10cf9ece403c4bac8c6543e0f109e
+    log: |
+         72d21027f9e10cf9ece403c4bac8c6543e0f109e wifi: wcn36xx: validate HAL message length in rx callback
+         
