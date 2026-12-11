@@ -1,24 +1,43 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Fri, 11 Dec 2026 16:39:27 -0000
-Message-Id: <179700716797.1482005.8823663418860814369@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============6768137648538373723=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Fri, 11 Dec 2026 16:41:10 -0000
+Message-Id: <179700727083.1484698.11970826947663926390@gitolite.kernel.org>
+
+--===============6768137648538373723==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hid/hid
-user: jikos
+repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: mkl
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next
-    old: b1ce1c1ab5785b18313344adfd549dbbda476496
-    new: 96b028626c0c2389e8ef4afabfbaf79071a8fdfe
-    log: |
-         ee7afa59e94ce9877aa3e3d0c1d507316b614042 HID: mcp2221: Lock GPIO request preparation
-         20f1df6440ff8fb3ba754e38b673ea1ee19a9cf9 HID: mcp2221: Use the direction field for high GPIO outputs
-         96b028626c0c2389e8ef4afabfbaf79071a8fdfe Merge branch 'for-7.5/mcp2221' into for-next
-         
-  - ref: refs/heads/for-7.5/mcp2221
+  - ref: refs/tags/linux-can-fixes-for-7.4-20261211
     old: 0000000000000000000000000000000000000000
-    new: 20f1df6440ff8fb3ba754e38b673ea1ee19a9cf9
+    new: 9cddef353336bdf50554ffd85e73fc5836bacdce
+
+--===============6768137648538373723==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1797007267 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can.git
+nonce 1797007266-d318a31f8fe0400470aca3c9bd92f40da82e0349
+
+0000000000000000000000000000000000000000 9cddef353336bdf50554ffd85e73fc5836bacdce refs/tags/linux-can-fixes-for-7.4-20261211
+-----BEGIN PGP SIGNATURE-----
+
+iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCaxwnoxMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3SI4gA+gPyxVC7obs70TrmbbF1gokar54WAMrb
+zAyb6ro87t8MAQDo3kuex0aKU38aKl28iIdfEACyjhP71eWI3ibQg5szBw==
+=i79M
+-----END PGP SIGNATURE-----
+
+--===============6768137648538373723==--
