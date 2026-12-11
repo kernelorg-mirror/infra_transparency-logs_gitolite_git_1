@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Fri, 11 Dec 2026 20:42:42 -0000
-Message-Id: <179702176205.1594597.10680904597048699196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Fri, 11 Dec 2026 20:53:29 -0000
+Message-Id: <179702240912.1598818.6093169932542632770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
-user: linusw
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/b4/ux500-hash-fixes
-    old: 94bef08fecbd3a3e16d724065ca61c2809aabcda
-    new: 5c334c2f361a09ee711e45878abb75decb788c6f
+  - ref: refs/heads/master
+    old: e3959e4f33bad7ffe66236e80199bf4112a2a3dc
+    new: b293de4fa8343b6a23c87b7511ddb98d5e47c5f6
     log: |
-         38dc24423236b13502ca67ce3ed6eaf22be810c7 Fix the HASH1 peripheral clock
-         5c334c2f361a09ee711e45878abb75decb788c6f ARM: dts: ux500: Use the HASH1 peripheral clock for HASH1
+         b293de4fa8343b6a23c87b7511ddb98d5e47c5f6 foo
          
