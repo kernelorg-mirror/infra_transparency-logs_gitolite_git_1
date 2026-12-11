@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 11 Dec 2026 22:19:30 -0000
-Message-Id: <179702757019.1637674.3079988368021598433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
+Date: Fri, 11 Dec 2026 22:21:22 -0000
+Message-Id: <179702768212.1639602.7388212079358410618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-user: agruen
+repo: pub/scm/linux/kernel/git/pci/pci
+user: helgaas
 changes:
-  - ref: refs/heads/for-next
-    old: ef50a22287de3b29f1b28ad52eaa1e8cfaf4fbbf
-    new: 8d870a9d33bb073e92a7b0ce8bfd9a91ef8de015
+  - ref: refs/heads/enumeration
+    old: d93019062e37fe4840923e40c0655e24cd7f994f
+    new: e5574b95c6b28914064450e95aff7922ca7920d4
     log: |
-         8d870a9d33bb073e92a7b0ce8bfd9a91ef8de015 gfs2: validate lf_depth against inode depth in get_leaf()
+         f71063b694d384bd8dde2e7804f1a69ec0acc41a PCI: Update saved MRRS in pcie_set_readrq()
+         6b42d0f80c90384ec7e0a4e8136d5a7ad1cab9a2 PCI: meson: Remove dangerous MPS configuration
+         e5574b95c6b28914064450e95aff7922ca7920d4 PCI: meson: Rename meson_size_to_payload() to meson_size_to_mrrs()
          
