@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
-Date: Fri, 11 Dec 2026 06:08:57 -0000
-Message-Id: <179696933779.1119140.6932145844708263290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
+Date: Fri, 11 Dec 2026 06:26:39 -0000
+Message-Id: <179697039912.1127296.9522170873280993678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/mm
-user: akpm
+repo: pub/scm/linux/kernel/git/libata/linux
+user: cassel
 changes:
-  - ref: refs/tags/mm-everything-2026-12-11-05-46
+  - ref: refs/tags/ata-7.4-rc7
     old: 0000000000000000000000000000000000000000
-    new: 766bbc1c03c4f9c5e4a20a68d8788cf39f10ff49
-  - ref: refs/tags/mm-everything-2026-12-11-06-07
-    old: 0000000000000000000000000000000000000000
-    new: a7e1d567b825506d63f4ef366fa38051e519a38c
+    new: 039ec02e4429052276ef3305a51b536e058d4fdd
