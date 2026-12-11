@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Fri, 11 Dec 2026 19:02:30 -0000
-Message-Id: <179701575099.1552681.17983365165323376568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/lsm
+Date: Fri, 11 Dec 2026 19:02:36 -0000
+Message-Id: <179701575664.1552757.1126209410998515812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+repo: pub/scm/linux/kernel/git/pcmoore/lsm
 user: pcmoore
 changes:
-  - ref: refs/tags/selinux-pr-20261211
+  - ref: refs/tags/lsm-pr-20261211
     old: 0000000000000000000000000000000000000000
-    new: c33c823e47647642ff106f61fa765f5af52ace47
+    new: a259eef1fd9ce8961aee1ae9bc4f085b211744bc
