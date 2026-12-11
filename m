@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0511635364332884875=="
+Content-Type: multipart/mixed; boundary="===============0171825217571299897=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 11 Dec 2026 14:38:27 -0000
-Message-Id: <179699990709.1407272.13676950623317624073@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 14:41:38 -0000
+Message-Id: <179700009841.1410848.9039743465608354808@gitolite.kernel.org>
 
---===============0511635364332884875==
+--===============0171825217571299897==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,57 +17,45 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/usb-testing
-    old: f069943431322dfa15dabcf62e3f9407e2d53eb3
-    new: 65f15df4d9b423366c3cdaf380eebc1a891190bb
-    log: revlist-f06994343132-65f15df4d9b4.txt
+    old: 65f15df4d9b423366c3cdaf380eebc1a891190bb
+    new: 1bacb021a2ffd1a1a1a660b4251d7ec0e13ab682
+    log: |
+         de98a80dc7068859a2bd876fd1c897da7581eac6 usb: gadget: f_tcm: Free data buffer on read queue failure
+         cbed160071761ce4cb4338994d1367d991332263 usb: typec: tcpci_rt1711h: unmask alerts before registering the port
+         387d08efb1b4b49c7206eef6fe8c1c8c829e46e3 usb: typec: tipd: do not fail probe on a connect() error in polling mode
+         8613773c8155eb61eebe69c673712090c644bc2a usb: typec: ucsi: gaokun: Return connector numbers from refresh
+         a054493debb6a7e674ceafbdde44265d7f50d669 usb: typec: ucsi: gaokun: Validate port updates before acknowledging them
+         1bacb021a2ffd1a1a1a660b4251d7ec0e13ab682 usb: typec: ucsi: gaokun: Defer missing USB events per connector
+         
 
---===============0511635364332884875==
+--===============0171825217571299897==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1796999901 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797000093 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1796999901-60c73403f84f3942cb98b6aab9643443aa1607c3
+nonce 1797000092-4f13391ff75d07cfa3623d117bef9f532ea8964a
 
-f069943431322dfa15dabcf62e3f9407e2d53eb3 65f15df4d9b423366c3cdaf380eebc1a891190bb refs/heads/usb-testing
+65f15df4d9b423366c3cdaf380eebc1a891190bb 1bacb021a2ffd1a1a1a660b4251d7ec0e13ab682 refs/heads/usb-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmscCt0bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+67gP/1PRPaf76y6RLqmFHMy+
-9xfvFrjafYmaPvQnyFBF+RS8nNNwUi5YJyeFR/UmJPXum0oCaBI6I9tUyIbGaZha
-zhuaoIg13qLgBCXPyQ9Nvx/RczlqDwT9tUno1LNAFv87OnKEJuR2jfEVgAYLP/bF
-Hn/2ilRTkOaONDJcb0/+sX5trUquo6AL1qWCyyw4yAnWUP5zhf5GS98eOX6xs5h4
-0eb7e+1VUVjrZ37cGRPD21xyldJVx2xmETPBQo2WESsM1xVKugHAWLX7GKzAp5bp
-iVpKWYkswaS+C1bGAbKT2G0sTagmcJaChaljIcpWu4ol3nIcyuBaw723pHIy0Xz9
-42lKYhW4hxmNeiHtjE6XfjH7A2LjmKzLelVmVZ8h/hj8IHTsQ5MNkFdPu13n15sG
-81k4hyaLamV1qgJUslIfn37irOJOmAUBGYvS8Qw52TQYUIKISdqdWlqFgKIKgnWj
-kIjFtWY5qOX0/sYPwwt+JUaUDtszy5qYys/HdM4JLxDb5DAxQHS64DJDDyl8T7vx
-G9nVykCSgIUYsSVUoA/SAcxaMBYIJWz6y1ulYdl7LCtTfYz2QmAYcjRcNE1zDjb/
-KsYpffyA0K0/BS8Mkln9ZfYhRSBBPzCuI8gYp7ZD5o+5uA0X6j10BZunPUVRgvsb
-eHbDfVI7fDHe/tzxlQTBZTmJ
-=jc58
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmscC50bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+eSAQAJbRq/YaGWwAOAVnqRWD
+M7p7YiEr7zIokdcvo8mB70elkYM4y21byoqcgqvuPjQQuZAS3eugWv4JFKaE0KOq
+p80J088lZFs4nUnhT3oTWQUJgegrExCuP62MvQqGzR1n97UnKoVIjgCujlH8FFQH
+Or955tizQ9o0sy+iOed9vcr4IZd4uUh90KlXp/HnfqvFfOyfSJbyHMRRiDsSr5aR
+97ZCla2cXBh+rsjCRSNuiB+jjldd3Yb7S5tKcKhZrhOldDTb60W0PX+yiRqwv85N
+LqXC9RPkNVbX74CCecZpKC31Mpj97PYIO+wb87o++DAs9T6+57z7qdvpDBfH6zjI
+mj6O63H/4f34loAifCSVdXuarwJnLeJ+Av6xabAoylnclRa+YKZUYd5zOe4l3MWU
+4z56NVFDX/u9/E04pzC/04wXKQ/KvEz1ASiAAUKiqEJ9fIEhJBtPThMNmVdP2U/D
+ZJIaVTelgBOxLKfC8O1uFR1tUb8uVqr66lMS8GQi1gMr3lbON4EKKbIuHPP6wpPc
+WJCHSpptswarS4fdmDWVhrFmg6+kDO5PKVd49BP6O/FYeeCDVoBk+40p1UAIsghU
+4ByvB4Vs8Lt4C2sW9gOSaW+a0WQDWeVmfAHMyAxubbhaZ+JBOZHTIc5Qk0yh0PCU
+WngAdXNUQgJgLm9rR68FnU3W
+=JInd
 -----END PGP SIGNATURE-----
 
---===============0511635364332884875==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f06994343132-65f15df4d9b4.txt
-
-7acd7454a85cb00952d958c9bb6a966496b54647 usb: typec: tcpm: Clear pps_data in tcpm_reset_port()
-26297184b432db6dea52c2bf57fc945bb7e11235 usb: typec: ucsi: Defer cros_ec_ucsi probe until EC is registered
-70e2d8d27d1a879000c137e36d268106766d9664 usb: chipidea: use IS_REACHABLE() for CONFIG_USB_OTG_FSM guards
-e99b7c4bfe3791ebc5e5c7557aff55f6dbb79177 usb: typec: tcpm: restart DRP toggling on Ra/Open in TOGGLING
-4a1287033d19f995a8ad3693a40daede5717e4b6 usb: typec: ucsi: Ignore PD capabilities not starting with vSafe5V
-4e79c2b9cb40f013ea7d8e2213e1f60b0e10782c usb: typec: tcpm/tcpci_maxim: report BC1.2 current limit
-69441000b02fdb691fa3cfa1d92292e7d67859cc usb: gadget: f_mass_storage: don't hold opts->lock across unregister_gadget_item()
-9e849380e3f87393d956ea59a0896576daf2aff6 usb: musb: mediatek: Release the usb_phy before unregistering it
-53236cbf84f02e12e596da8c9a1f494c158a670d usb: musb: fix double put of gadget device on setup failure
-57a67f442275931ad54aa2ffc609b397ae75c04c usb: gadget: u_os_desc: fix heap overflow in usb_ext_prop_put_name()
-ba41ab8822cfdd9a9ee1c4e5772a7c4ea5cfc4bd USB: core: quirks: Add RESET_RESUME quirk for MSI Claw
-65f15df4d9b423366c3cdaf380eebc1a891190bb usb: gadget: configfs: treat UNICODE_MULTI properties as Unicode
-
---===============0511635364332884875==--
+--===============0171825217571299897==--
