@@ -1,56 +1,44 @@
-Content-Type: multipart/mixed; boundary="===============2380401068260984888=="
+Content-Type: multipart/mixed; boundary="===============2347258137599146849=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 11 Dec 2026 18:02:21 -0000
-Message-Id: <179701214134.1525467.9441407553240303403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 11 Dec 2026 18:10:24 -0000
+Message-Id: <179701262442.1529759.3813669599662086812@gitolite.kernel.org>
 
---===============2380401068260984888==
+--===============2347258137599146849==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/rdma/rdma
+user: jgg
 changes:
-  - ref: refs/heads/usb-testing
-    old: a1f45e36f1d44ef168c3eb4f5713ea08211bf74a
-    new: 07c25043b233834ee0c407f41875161f4fea1bb6
-    log: |
-         07c25043b233834ee0c407f41875161f4fea1bb6 xhci: dbc: advance transfer ring dequeue pointer
-         
+  - ref: refs/heads/for-next
+    old: 2813277c2da4f8fd3d25520aa4d6191512b21f72
+    new: 54d968ac9ab784aa537ba93b7732b1010904700e
+    log: revlist-2813277c2da4-54d968ac9ab7.txt
 
---===============2380401068260984888==
+--===============2347258137599146849==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-2813277c2da4-54d968ac9ab7.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797012136 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797012135-38f2c153d78c79fa67b7376cce5e387db2d4c5c2
+75064cfd05ab584e6795b013467f2a6ee96f31b8 RDMA/efa: Report 300Gbps link speed
+13e388363b4d25e52119e5b079c46a4c0f665137 RDMA/rxe: Fix lost send task wakeup when throttling on in-flight skbs
+076a44c11c94b3350e7a96f33d595f4e6ae45e46 RDMA/cm: Const qualify {ucma,iwcm}_ctl_table
+d2855e5f3a2953931d7895fd778a5c4f8447aef6 RDMA/bnxt_re: Allocate SRQ SWQ before creating HW SRQ
+1f66a6e3715b0d7cd4d4cb73b3a1f93a60916ad7 RDMA/erdma: Check ib_umem_find_best_pgsz() return value in erdma_mem_init()
+5268e24db57eb739247be8a0195c43913e91ae29 RDMA/erdma: Validate user CQ buffer length in erdma_init_user_cq()
+c7f13edcc08f61e0a32b824b01bb7554098308fe RDMA/erdma: Reserve QP XArray slot before publishing QP
+4b3d0b1d36e7a56e6fe2275b3f282e9462cad0d2 RDMA/qedr: Fix double dma_free_coherent() in qedr_alloc_pbl_tbl()
+fc96cadebb2fe9387e8a187d3497ace345651887 RDMA/qedr: Preserve error code in qedr_create_user_qp()
+c6750d5eb04e6caa608afff7991eb77c9d60071c RDMA/irdma: Clear pbl_allocated after freeing PBLE on registration error
+81b2d5b686a8b78e8c297b6617b65304b1d161a9 RDMA/irdma: Do not set affinity hint when request_irq() fails
+3fd44d39e056cc37dbc12e8ec5b46fb038e16915 RDMA/irdma: Do not flush WQEs when a RoCE QP is moved to SQD
+6535307da64b78ef8a99aa0c2b7d3f7c221c637f RDMA/irdma: Generate IB_EVENT_QP_LAST_WQE_REACHED on error transition
+54d968ac9ab784aa537ba93b7732b1010904700e RDMA/irdma: Fix PBLE size overflow
 
-a1f45e36f1d44ef168c3eb4f5713ea08211bf74a 07c25043b233834ee0c407f41875161f4fea1bb6 refs/heads/usb-testing
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmscOqgbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+SPIP/3z2ktbHhInW14pA63Nq
-Ynzg2z3RHb8lR6gClRAaZdJrftswznMeE8PqGdpGrQMjfPMmh0Xq/3cCNGBiK+QF
-mZ8P+Ttmap7xAXd8gqnG2XacV3Hsls2Yd9RJqFHb3LAO20XquNWzYrbfXOEGFd4f
-ph2jo4vbVyAtAPBEPDk/m6ciiWYBHkL0MSGO+E8pTeo9tCsiBqUVQatJUivYS3co
-KmXUO1aWjHsB7Gh5FrlYiUg/tgYxbHJvlO63QPqYfTPQ/LZAUhI32DnkUHBhgcR9
-3LAyBLtPNgTPXzAkXQ/FP5c2ZeY81wEFa6ecGb7Ub4ZPVxhDISObCCzm8zA44siC
-pOOQktCR4z3jfRJL1Dh6wv5g5I+E31xQE7DmdHiHTfFbEoH7+Zn17Fc9PPUlToRc
-5DJ9qs6zN4x0YjRE+iGcZ/94iP2XelzUan/LaZF3T22zPD8oUesyVIHiCnZTR15n
-7vgGnyBWMoQgJHQhApip/wyTObXEI+DiG1T0eLgWq1XicgFsHG6Hbg1oTwiqcek1
-Rd/cMJGD2ugsnA1L/DckGTcZsn8YJNWa4kPnqTHBBz3QOwQO6+y/mlbdy2WtOmL9
-wqq8dWvKlKhntHPdbQTXJZSm3xjSZlILKi+X8xYDpfC+cFGQAEO9zchooyJXTMnM
-V4zAJ9zChW4BTzV2bbOstqR5
-=UqBx
------END PGP SIGNATURE-----
-
---===============2380401068260984888==--
+--===============2347258137599146849==--
