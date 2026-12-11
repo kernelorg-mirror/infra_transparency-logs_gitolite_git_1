@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4198380196493746502=="
+Content-Type: multipart/mixed; boundary="===============8746576372468518286=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 11 Dec 2026 10:23:45 -0000
-Message-Id: <179698462565.1286600.16163349494656261292@gitolite.kernel.org>
+Date: Fri, 11 Dec 2026 10:24:13 -0000
+Message-Id: <179698465302.1286758.12605384795675407268@gitolite.kernel.org>
 
---===============4198380196493746502==
+--===============8746576372468518286==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,50 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 0a6b0352b5e3c35c4267b7956f044decbb47647a
-    new: cbf4dd5bb725b3b95d8dd1da2a7972f440251218
-    log: revlist-0a6b0352b5e3-cbf4dd5bb725.txt
+    old: cbf4dd5bb725b3b95d8dd1da2a7972f440251218
+    new: 2d488b2acc590ae440ad14a2c72d12853c4488fa
+    log: revlist-cbf4dd5bb725-2d488b2acc59.txt
+  - ref: refs/heads/tip/urgent
+    old: 44618373b5197acb85930e9a2d8b0de93ed661f6
+    new: 9962c45859c5ec9ccc7b15ad38cdf515f6b113b6
+    log: revlist-44618373b519-9962c45859c5.txt
 
---===============4198380196493746502==
+--===============8746576372468518286==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-cbf4dd5bb725-2d488b2acc59.txt
+
+400d724a38eb55d3d42dda142f9ebde9c649f284 Merge branch into tip/master: 'locking/urgent'
+ba3ec40f218273a350cfa0a38362079e289fa190 Merge branch into tip/master: 'perf/urgent'
+9180ff2f33dd619fd98abd29814f973583a775f2 Merge branch into tip/master: 'sched/urgent'
+9962c45859c5ec9ccc7b15ad38cdf515f6b113b6 Merge branch into tip/master: 'x86/mm'
+0fde6983b2935129fab0ca5238e94af6e1ebc963 Merge branch into tip/master: 'core/merge'
+34476a7443988df2962799c2d4ccf93166dfa1c9 Merge branch into tip/master: 'timers/merge'
+24072d8892f685aee827b7a17e6be431ea3a5a63 Merge branch into tip/master: 'core/rseq'
+3c2d3525d5079dcddc6aaa883b02f1d121e3f2ac Merge branch into tip/master: 'irq/core'
+8147af0f684fb4e656ce74ee1d9e98ba87564c96 Merge branch into tip/master: 'irq/drivers'
+099173ea50b6b0ba84d1166fa090b7a2b05bb638 Merge branch into tip/master: 'irq/msi'
+6125124799fe0435d29468664f310c7e29d8c422 Merge branch into tip/master: 'locking/core'
+3d552fcfd97a898b304fe396d5580dfdef96d658 Merge branch into tip/master: 'locking/futex'
+fd4a5471f0c8aff4067712342ae4685fea02b8b3 Merge branch into tip/master: 'objtool/core'
+3ee1c5eb25a85277b86419edb992451c957f75ec Merge branch into tip/master: 'perf/core'
+a9d4cd7767a22a912df7e168e6ba0a0657c1870a Merge branch into tip/master: 'sched/core'
+118d8b160e1910c2733c652cd6ec90c196bb78be Merge branch into tip/master: 'timers/nohz'
+acbb0309958d1b09fb673b9d5d00d8a73bdae8e0 Merge branch into tip/master: 'timers/vdso'
+dd3c8b79714362d36d46395c8759ea865b4e168f Merge branch into tip/master: 'x86/apic'
+b3fd79614f5c6163efb8091d17cd203f54e78259 Merge branch into tip/master: 'x86/bugs'
+41c9b787dcd1f4ca94d041b505ddf594408ff186 Merge branch into tip/master: 'x86/cleanups'
+87e3c1fe391c8ce276f6182bb0198e39fef4f3a6 Merge branch into tip/master: 'x86/entry'
+72868ca20c9fdb5917471d22cbb7e14d8e94ce8f Merge branch into tip/master: 'x86/misc'
+20be576f2ccad67dd2484b11f9d0a7d05c1164a8 Merge branch into tip/master: 'x86/sev'
+2d488b2acc590ae440ad14a2c72d12853c4488fa Merge branch into tip/master: 'x86/tdx'
+
+--===============8746576372468518286==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-0a6b0352b5e3-cbf4dd5bb725.txt
+Content-Disposition: attachment; filename=revlist-44618373b519-9962c45859c5.txt
 
 29430956eb5720ab86a57cd1b6118eaa795bfdd5 batman-adv: clear skbuff timestamp on send
 ffcb3bbcfd1d94d0c4cfbb28d8997fddc573f680 wifi: nxpwifi: fix hex parsing in nxpwifi_parse_cal_cfg()
@@ -217,39 +252,15 @@ a4aecf38d4ea4e0aa15adea98e9b2c00c450e317 Merge tag 'nf-26-12-08' of git://git.ke
 d324476aac83cc11869aea08938078842a60dc63 Merge branch 'rtnetlink-build-full-rtnl_getlink-replies-in-one-rtnl-section-again'
 acd9eeed81f734009a5ef96724962f300a8ec525 Merge tag 'batadv-net-pullrequest-20261208' of https://git.open-mesh.org/batadv
 08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40 Merge tag 'wireless-2026-12-03' of https://git.kernel.org/pub/scm/linux/kernel/git/wireless/wireless
-2d1412481e70f36ad5697dbb51f88ef4f0050f3c irqchip/gic-v5: Reject SPIs not backed by an IRS
-9e963e570bcd46768e9715599ee2ff6a7b1e7586 irqchip/gic-v5: Only set IRS DPS when 1ofN routing is supported
-bfbb30cac87760e9587c28ab2595c180612614a5 irqchip/gic-v5: Serialise ITS invalidation commands
-da8c707bbf726a5e807c7b71f95f9b9a3f4afa36 irqchip/gic-v5: Use linear DT and ITT when L2 covers all IDs
-29001b4394084440d516f606dc665c972a4403fa irqchip/gic-v5: Honour ACPI ITS noncoherent flag
-3a67646db492b5866edebf16f260a74c42df2a91 irqchip/gic-v5: Use firmware node name in ITS warning
-c0ba6ad00c35bba95bfc668537c47f87c015630e irqchip/gic-v5: Invalidate ITS device cache before freeing ITT
-1d7d657a27a09fde8410f32942aeb79e8daa3d8a irqchip/gic-v5: Clean only the allocated linear device table size
-06960c6091887116b001de463a7610669f2feb96 irqchip/gic-v5: Release ITS MMIO region on DT probe failure
-967f573e53e626fcf75512d9ab69bfb9d24c8f65 irqchip/gic-v5: Retain the ITT when device invalidation times out
-6e7b16a7aa9fedc7a3890dc24f321d5118601227 irqchip/gic-v5: Clean a level 2 device table before making it valid
-f9e02dc675d0dfe1b524c272387510197bb5e444 irqchip/gic-v5: Invalidate the L1 DTE when allocating an L2 device table
-0ff77dc2f2ed090ee1c7de01c2b4e68f546f6fd7 irqchip/gic-v5: Serialise IRS synchronisation requests
 ecdd76e78d56d51bf195362dadf8860d861b0a35 Merge tag 'mm-core-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/mm/core
 15e8f9651c2027eaee7a0db01a8a219876f47287 Merge tag 's390-7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/s390/linux
 7da4f133091d83bfe59d83ba2f82a313e3713bfd Merge tag 'net-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
 17e6e84b2d0a9fe8d44fb3bf491cfea0729ebc19 Merge tag 'media/v7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media
 4f92b4eb53d9cd3f0ecc51983758621efbae9307 Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
 b3b75d4f18c4fe2f2be3cb718095483d46330808 Merge tag 'kbuild-fixes-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/kbuild/linux
-b6bcceba6e6dca018c840d65ed1fa59c90506ef6 x86/tdx/seamldr: Add a container structure for module images
-b42cc4a7109c4e1276be7ef03a6ff92152e6f92b x86/tdx/seamldr: Add helper for module limit
-3d5fe2fd6781a57c669e3c7ce32740ffa8fbbe52 x86/tdx/seamldr: Move to new loading ABI on old P-SEAMLDR
-4eec4035505fcaa5b70693785f6863d225409c3f x86/tdx/seamldr: Introduce SEAMLDR tail pages
-a6243966f772e7debebeb4f069bb416e269bce04 x86/tdx/seamldr: Rework structure assertions
-bb9bf1b7714178aafc78ef90f5e69deae0946baa x86/tdx/seamldr: Comprehend tail pages in module size limit calculation
-5d011e14738d11b0da23d2ea0e7f4476503282b1 x86/tdx/seamldr: Add tail page population for larger modules
-c8f3f57ccedc34594f0d9aaa37017d8c5ec1e623 x86/tdx/seamldr: Add space for tail pages
-67926fb3b251b291f65f12db6cbf936e33bd735f x86/tdx/seamldr: Support multiple sigstruct pages
-08e8af77aad1b83793f8297d0ac666057a784bf1 x86/tdx: Remove the early #VE handler
-4a928264064af1c7961ffe0b171aed7ae0bf53ef x86/tdx: Move port I/O definitions to a shared header
-65963893bd90ac2377a02af11d847fb97c8dbb83 x86/early_printk: Add earlyprintk=tdx to drive the UART with TDVMCALLs
-67aef1eab7294f1963129cbc3a9010d4afa5806e Merge branch 'linus'
-62b09fb4f4394acb283e11dc616f76ffa1f85dea Merge branch into tip/master: 'irq/drivers'
-cbf4dd5bb725b3b95d8dd1da2a7972f440251218 Merge branch into tip/master: 'x86/tdx'
+400d724a38eb55d3d42dda142f9ebde9c649f284 Merge branch into tip/master: 'locking/urgent'
+ba3ec40f218273a350cfa0a38362079e289fa190 Merge branch into tip/master: 'perf/urgent'
+9180ff2f33dd619fd98abd29814f973583a775f2 Merge branch into tip/master: 'sched/urgent'
+9962c45859c5ec9ccc7b15ad38cdf515f6b113b6 Merge branch into tip/master: 'x86/mm'
 
---===============4198380196493746502==--
+--===============8746576372468518286==--
