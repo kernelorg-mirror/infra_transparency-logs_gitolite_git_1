@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Sat, 12 Dec 2026 03:41:19 -0000
-Message-Id: <179704687984.1785600.8367815659907343098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/nsstress
+Date: Sat, 12 Dec 2026 03:42:22 -0000
+Message-Id: <179704694274.1785816.1837744663128079225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/jarkko/nsstress
+user: jarkko
 changes:
-  - ref: refs/heads/master
-    old: 32423747f8568c2e45e67cf92ab60726ccda589f
-    new: afca48880fd037ca7c9a254ffad148f3887820b4
+  - ref: refs/heads/main
+    old: 8453ea60e9a6268621325d805f14c52fa6f14e5d
+    new: 1f0dc342d26f82b45f0c5cfad666335f18995d3f
     log: |
-         afca48880fd037ca7c9a254ffad148f3887820b4 foo
+         1f0dc342d26f82b45f0c5cfad666335f18995d3f cargo: Update repository address
          
