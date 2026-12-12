@@ -1,21 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
-Date: Sat, 12 Dec 2026 01:20:17 -0000
-Message-Id: <179703841784.1724019.16439115917594174415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Sat, 12 Dec 2026 01:26:17 -0000
+Message-Id: <179703877737.1726247.10240957729807895512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/cel/linux
-user: cel
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/nfsd-testing
-    old: a469c66e910d2826eb8e5134e83a785622716ef2
-    new: 5d9c97c9246c279ff8ec28719a11d8c1b5c04ecf
+  - ref: refs/heads/main-pending
+    old: 27a0642b35211a522b01f83aeb954000cd963e74
+    new: 91ad980cd33e426bd077149741bff0a135cc0162
     log: |
-         5e1788c10eb1e3f37c9b4d61c6f0ef069cfffb2f SUNRPC: Send backchannel Calls through the server's TCP send path
-         e0431b2b7a07a31f975bec2ef3dacb7f40929682 SUNRPC: Implement flat combining for TCP socket sends
-         5d9c97c9246c279ff8ec28719a11d8c1b5c04ecf SUNRPC: Set MSG_MORE on all but the last record in a send batch
+         7bad7f258eaae4a5b27f30bff3932941dacf38be wifi: ath12k: report TX status for broadcast and multicast frames
+         91ad980cd33e426bd077149741bff0a135cc0162 Merge branch 'pending' into main-pending
          
+  - ref: refs/tags/ath-pending-202612120116
+    old: 0000000000000000000000000000000000000000
+    new: 91ad980cd33e426bd077149741bff0a135cc0162
