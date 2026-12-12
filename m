@@ -1,48 +1,45 @@
-Content-Type: multipart/mixed; boundary="===============9116212079099252462=="
+Content-Type: multipart/mixed; boundary="===============7625860606064602732=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 12 Dec 2026 23:46:13 -0000
-Message-Id: <179711917319.2364262.4340399109028634826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Sat, 12 Dec 2026 23:59:35 -0000
+Message-Id: <179711997541.2368664.10735573431177820850@gitolite.kernel.org>
 
---===============9116212079099252462==
+--===============7625860606064602732==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jic23/iio
-user: jic23
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: linusw
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 23c47e17ad8c18057f17be2a5beeccde9b5ca112
-    new: 440601bacbd62b066707d2ed517be311be9874d0
-    log: revlist-23c47e17ad8c-440601bacbd6.txt
+  - ref: refs/heads/b4/gemini-ethernet-fixes-3
+    old: 98d0ff8ead0db1575e1002f708aa137412face21
+    new: ebfc97531a9a73ff431d7e9716edce21b5f0c30f
+    log: revlist-98d0ff8ead0d-ebfc97531a9a.txt
 
---===============9116212079099252462==
+--===============7625860606064602732==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-23c47e17ad8c-440601bacbd6.txt
+Content-Disposition: attachment; filename=revlist-98d0ff8ead0d-ebfc97531a9a.txt
 
-68fa718567de57aab1d3b913db6eba9a00fcd552 iio: proximity: hx9023s: fix division by zero in set_samp_freq
-10f3489d035c571a4d639a4c40e762dcbcd478b5 iio: proximity: hx9023s: check the sampling frequency index
-0e398991d65b79b610737d69718c29828696caee iio: proximity: hx9023s: re-enable interrupts on resume for events
-65fa555fcf89ef032af365f284bf0b746e2c3a3a iio: proximity: hx9023s: reject out-of-range threshold values
-d89a67e70ec05c1b09b08655a45384fbe8c312f4 iio: proximity: hx9023s: reject out-of-range debounce values
-7694b59c145980e048a04159509654987b8fa08d iio: proximity: hx9023s: use plain division in get_samp_freq
-93ada65c7e7b9c5ae00f3bec0a4a4e03d6aef2fc iio: proximity: hx9023s: Validate firmware size and register count bounds
-40d1bf1a3ad0e4d40bce7c59cf2cf764a96da0fc iio: proximity: hx9023s: Wait for async firmware callback on probe failure or remove
-95e6afa571610adaf529feb0179120e62894f974 iio: hid-sensors: Limit the poll interval when powering on
-1faf26b549d2382d46d01c161425006493a734f5 iio: addac: ad74413r: Reject sub-ohm shunt resistor values that truncate to zero
-2e46a2cf4ec1d7f1a7612cd01b0cc42d1269254a iio: dac: mcp4821: Use spi_write_then_read() for DMA-safe SPI writes
-5e7a7d9031320c51bb5e86844357a6405f2c0b20 iio: adc: mcp3911: Use spi_write_then_read() for DMA-safe SPI writes
-f00cabd35f895687f355682e3e7b7328b996adde iio: light: tsl2583: load the defaults before registering
-3f935fb14a2b970076cb918d840d1f016f73771f iio: temperature: tmp006: fix out-of-bounds read of sampling_frequency
-9bf459015f67f9b459538ed43d497e572d232c65 iio: temperature: tmp007: fix out-of-bounds read of sampling_frequency
-fe5245cf0adb8f02a853b8092c2efa74ff2f2dd5 iio: light: cm3232: power down the sensor with a devm action
-30957d40d019aa0a8f00465de12d7ae004cb9918 iio: light: cm3232: serialize access to the cached command register
-440601bacbd62b066707d2ed517be311be9874d0 iio: light: cm3232: reject invalid calibscale values
+c596c8baa9f1703663faedd5709bd6d3bfb7b12f net: ethernet: cortina: Fix Gemini RX buffer management
+88c1be5b847a3392e51acc0348037b16cf89c7ee net: ethernet: cortina: Keep shared free queue parent-owned
+25946463de03f8bb5075183c2cf526b76bd693ef net: ethernet: cortina: Keep ports bound for shared IRQ
+d0c37b55e20786e2aaed0d534551881d5e474e02 net: ethernet: cortina: Drain free queue IRQ before resize
+e3c6acaaf8f4e3335d041582dede99293556a273 net: ethernet: cortina: Normalize free queue pointers on rebuild
+7102a2514682af0f087813bd51a4745b6710fd1e net: ethernet: cortina: Correct free queue DMA mappings
+23815520f9136939ae2c5ad8686a1a10ff6a4ec1 net: ethernet: cortina: Index free queue fragments with XArray
+77d28a4ff0d8ae1b670840ae51e44b715cc699b7 net: ethernet: cortina: Preserve in-flight free queue pages
+e38f9e0066cc66671ae0e7321e47799262938a0a net: ethernet: cortina: Rotate free queue page allocation
+a62979e3a74773dac5b49f17a0040327879eba7b net: ethernet: cortina: Recycle claimed free queue pages
+81f88ab301e4af519833b998348cf908c2a3aa8a net: ethernet: cortina: Separate RX buffer capacity from free queue size
+71171f0e818237f0e5e39fbdbd8f463216bbd646 net: ethernet: cortina: Validate RX fragment lengths
+62484c5bed41471ca6d36c3f5f85968444d2d73a net: ethernet: cortina: Account RX buffer size in truesize
+642992904dfb1a404e51ba0d5a638c124cff8a8e net: ethernet: cortina: Release partial RX frames on stop
+ebfc97531a9a73ff431d7e9716edce21b5f0c30f net: ethernet: cortina: Scale Gemini RX queues to system memory
 
---===============9116212079099252462==--
+--===============7625860606064602732==--
