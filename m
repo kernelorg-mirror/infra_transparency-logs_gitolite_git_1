@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2039628998685872506=="
+Content-Type: multipart/mixed; boundary="===============8765963016291482562=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sat, 12 Dec 2026 16:36:42 -0000
-Message-Id: <179709340257.2182994.9279125024560946761@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 16:36:44 -0000
+Message-Id: <179709340402.2183060.5264767965012240513@gitolite.kernel.org>
 
---===============2039628998685872506==
+--===============8765963016291482562==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-unstable
-    old: 596355856fa1c93be4a1f962f1a51e8de3b2f4be
-    new: 9598e09f9bf4e5985ec8d079b505fb1de7b47ef0
-    log: revlist-596355856fa1-9598e09f9bf4.txt
+  - ref: refs/heads/mm-stable
+    old: 45de66d0cbf9df9e17060bfae9ade4366eec55b9
+    new: 7e88edffe8d5810a4e2d64e6d46741918ce0ab80
+    log: revlist-45de66d0cbf9-7e88edffe8d5.txt
 
---===============2039628998685872506==
+--===============8765963016291482562==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-596355856fa1-9598e09f9bf4.txt
+Content-Disposition: attachment; filename=revlist-45de66d0cbf9-7e88edffe8d5.txt
 
 650e35b3d3565916a31b13e5e8ac1b2c6c59f9f4 tools/mm/page_owner_sort: fix slab allocator labelling
 36f28d81c3c02a847691c50ae9d85085fbcbe71e fs/proc/task_mmu: reset walk_end before each pagemap walk
@@ -130,163 +130,5 @@ e4f0d879afbe6f989bc78dfe560d7992f9c59527 hugetlbfs: fix stale i_mode in hugetlbf
 3a928f4c5b052e4d5bab0ee1d376426a9ff53778 selftests: cgroup: stop sending uninitialized stack memory in tcp_server()
 e7d46072537e95ddbae8d5477f286b8a3a52e6d0 selftests: cgroup: check the initial memory.current read in tcp_client()
 7e88edffe8d5810a4e2d64e6d46741918ce0ab80 selftests: cgroup: don't report success when socket() fails in tcp_client()
-a81ec15537ad02a22fe9df71e36daba5b784b01c mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
-3d63fc6a495aa084b5469ff66c7809067929eeb9 mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
-f3180720a085de2a22c8b7f43ad38e8a8a80f6e0 foo
-7044e5a183a303923d72c6c3a5931f25cc8dbeb5 mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
-c7357212f3a7533836d24cdabeb448a98f02cddf mm: kmemleak: do not hex dump objects once free tracking has stopped
-4a1c209fff4ebc17c2e877637e8b9d49160f96fb mm: kmemleak: annotate the lockless accesses to the enable flags
-7e83c840dcf532ae2756cf93b231eb3e469025ee Revert "mm: memcg: skip the RCU lock when the memcg is not dying"
-0337db80fce487a8bfc2bc5fec807995ba3efbda mm/vma: fix mk_vma_flags() failing to constant-fold
-d0ea817ea1dcd5b6343021ce26f9636896d94d9b mm/vma: ensure constant-folding of VMA flag operations
-f19a2eef65fdd9641c524a9af300a24027afc775 mm/damon/paddr: skip non-LRU folios as a whole in pageout
-8388d6390dfbc71c1d945da5888b042c2cc99a19 mm/damon/core: skip apply_probes() when no probes are installed
-e8c49f10a905ffc2ee00b9d80621febc75c6fe64 selftests/damon/damos_quota: skip the last sample when counting exceeds
-bb5583b696173cab988e469c64795623259e9e33 mm/damon/tests/core-kunit: add test for damon_call()
-a08865161d45fd5f6b7cbec6f487299a98a7725f mm/mmap: free gathered pages before MMF_OOM_SKIP
-beddd0358facc3927b6f0fd5126f3141222dbe13 mm: cachestat: count each page only once
-9aa3cc650864b7eefd3a773fa29fb24ab0639913 mm: cachestat: restart the walk after each entry
-cfab80982faadb013da2cc02bbb20582d321960d percpu: fix contig hints that are too low
-d117f38e47f9e7d3f318c0bf902ec092a98bd8ee percpu: search the whole reserved chunk
-43c9f48bd9f1003f266891f607745780443396a3 percpu: queue the balance work on an unbound workqueue
-9e8ae5f9d5e256d02f4eadedece370a008c58bc3 mm/memcontrol: drop unused vmscan tracepoint include
-72589c716a03f072ca6302a1229a66ec2e160ce5 mm/vmscan: move vmscan tracepoints to a local header
-19ae5e32a03793da3ae0ead385a72f79e826d7a6 mm/vmscan: move struct scan_control to a dedicated header
-8606f9747204311d2889f0ee756fd1d109cf60a8 mm/vmscan: pass scan_control to the vmscan tracepoints
-01f7b132ab0245dcbfc68ed141e60948c907cbba mm/mglru: add tracepoint for scan_folios()
-517562173287ad3f67ba8c10265c19ac6254d744 mm/mglru: add lruvec_gen_size() helper
-4bc4a9a75351f126015734d9eca51d37fc3429fc mm/mglru: add tracepoint for aging
-ef2a31b61a5bc679574894237288b16332392270 alloc_tag: add trace events for tracing allocations
-ce26b5be8c3fd04af4b4ec9fb1416becedcec7c6 alloc_tag: introduce IOCTLs to toggle allocation tracepoints
-3bafdf2ad6cd38c264f0889165f3d68f2fe0f6a2 alloc_tag-introduce-ioctls-to-toggle-allocation-tracepoints-fix-fix
-03908a9f6747b3e06829956331c7aba37f08f20d alloc_tag: force inline the allocation tracing check
-a3176272435c1b11b1872257cb2e6263fad053f2 alloc_tag: add a flags field to allocinfo_filter
-c77fb37b98adf6ea9197a1b07521b9bfb6ddd4d5 alloc_tag: extend allocinfo_filter to support tracing queries
-527818bf3eedb52d00f97764f62893130b8bcb65 alloc_tag: add a test for trace state toggle and filtering
-c9c2d40ff349084bb59bb0875408c0e6007856c2 mm/mglru: report evictable sizes per type
-c36a9ee9079be4c550a4b63d93ee92596d10cb16 mm/mglru: extract lruvec_populated_min_seq() helper
-e4177a5018ffc27ae0a7dae10f32cd94e38af1ac mm/mglru: reclaim from the oldest populated gen
-66b15cc6d8c9a2c0c4fa4e71937bbdedd73a300c mm/mglru: lift the forced protection of reclaimer
-692385466513a804b156166ca2077255558bca84 mm/mglru: skip zones above reclaim_idx instead of rotating them
-13b4d62dc4f6924d3a0a0aea07a9fa1b48914789 mm/mglru: return for unavailable anon reclaim earlier
-7518b2ef7adec3464f085f22d2c7712c6d7c0161 mm/mglru: balance anon and file scan budget by refault rate
-b1bad4f7cff2ad38d4d2b2d1b8ad2cfd9419f362 mm/mglru: lift youngest gen protection for higher priority
-f117bfbc00ed943fd32023bfaabf8ffa2704fb98 mm/mglru: avoid placing rejected folios below populated gen
-8e57259b3759e611e2cef715f482b1fedd45cb68 mm/mglru: run aging when pages are rare outside the youngest gen
-8c3e6e138203f40b1c74b99d83976564b453c91a mm/mglru: run aging when one type is drained
-a9b0c39dfd6ad17e0cdbddedac4f8df3a0d3def5 fix-mm-mglru-Run-aging-when-one-type-is-drained.patch
-a48755535203f394812a0b2bcfd3c022c59091e4 mm/mglru: restrict eviction accounting to eligible zones
-102d678cf0f1e5907554a325b33f0f5dc2aee73d mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq
-c93c7b30836cb7c56af123577054ba817d0b2f7c mm/mglru: avoid prolonged anon reclaim with swappiness=200
-85df788798d9249b6c7da5c06c66b6016659d0c3 mm/mglru: make swappiness=1 file reclaim more aggressive
-7a1b8d7bd8f0addab1102704c35ad3afcb3a15c7 mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation
-6b9f34fdae0d1f587df5bb705278e851a77b7b2d mm/filemap: convert fault and readahead logic to use vma_flags_t
-3840e40711d2deb8694960916990a9061a292002 mm/madvise: convert madvise_vma_behavior() to use vma_flags_t
-ddb297e275996a05ab2a523e8ce5f79bd99e49a7 mm: convert miscellaneous VMA flag tests to use vma_flags_t
-1ec0851ea05ae9c94391da3d2751f482fc3c9814 fs/proc/task_mmu: convert VMA flag tests to use vma_flags_t
-c1a743bee5c1b99158bab38949d085f63b1dfcc7 fs/coredump: convert vma_dump_size() to use vma_flags_t
-c1da516cb8409d45c86883950898de721eed1c1a uprobes: convert VMA flag tests to use vma_flags_t
-99e3d1a0d310c6f6baf6a79fa3c86de8b7b7ff59 perf: convert VMA flag tests to use vma_flags_t
-f9d306eba1b9ad1d0e486ca6fd3e97db802cc32e apparmor: convert VMA flag tests to use vma_flags_t
-55b678bafc00064bfca7d64a71bb345c5fbd5285 ima: convert VMA flag tests to use vma_flags_t
-43792daeba1648aa14d1ae9f24bfab4652f7058b ipe: convert VMA flag tests to use vma_flags_t
-2da2fcb798d670b4bc322f74f9494409b0c3019d mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze
-916a6eac5204baac411577f309227e8c4a6aefa0 mm/mglru: pass a seq range to lru_gen_add_folio()
-4bd9ac000e776d0bfa11c443b00d9c9f18e89a1b mm/mglru: deactivate anon folios into the oldest generation
-d595ed1f7e01de213029e935dc545dd756341fbc mm/hmm: refuse secretmem VMAs in hmm_range_fault()
-e8c872efbd169ed641ab4a33af695fdc3e81779e mm/mglru: count all generations as evictable
-72b313f138256c05728b932349addb653265cc41 mm/mglru: test PG_lru before taking a folio reference
-30f093192cab28b0272db4f3684c31c9a9004481 mm/mglru: report root reclaim to memory.pressure_level
-309d9ec6cbcfd3cde9995c68d62306bae16e2438 mm/hugetlb: restore the reservation if vma_needs_reservation() fails
-7b97dc53847cbe4c0d98ad93e3e4a72954bd82ed mm/hugetlb: restore the reservation when racing with another reservation
-aaced015509bc08ad61a4204f2ba4da9f9c06dab mm/hugetlb: return the reservation to the subpool on error
-f84ac2d8264dbb111382681a51554024a7a3aaac mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()
-8180bb55251003566e935dbd71ffbb17499719ef mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking
-6aa69ac9864e064dd62e0be8b9247428c9004585 mm/hugetlb: always mark new page cache folios migratable
-82312006199ba7adc237ac6bc8b72dedaf5da262 mm/memfd: mark new hugetlb folios migratable
-c66cbe5126e0c41ffc511e5076ed5e38853ac923 mm/hugetlb: free surplus folios of other nodes on free
-69484209c6156988453881e79440175bec7e035a mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it
-518389866447490f3205e0693cfe144c5cef3dc4 mm/hugetlb: fix truncated copy result in UFFDIO_COPY
-5c5a432729e265d3aae5392e032efdab06f750b5 fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs
-907f8028ac6b885f96b87869592ad6fb98897f8f hugetlbfs: fix integer overflow when punching holes
-f75e3f6fc2522ddcae87dc407642880b27c77ff0 hugetlbfs: don't zero poisoned pages in a hole punch
-c5582848851f1effdd05bb6e59fd6b3ab2a6480e hugetlbfs: fix deadlock between hole punching and memory failure
-c875be3cc13a66a3dc38b8d221ded0247f0c7eea hugetlbfs: don't overflow the pseudo VMA address in fallocate()
-1d4edd1c7e99c341f933555dc7dc8b4c4e86bef5 hugetlbfs: don't overflow the end of the unmap range on 32-bit
-7a8dc2e79137f760983961983ccc11eef1ee9ec9 hugetlbfs: recheck the vma range after the lock wait
-b9ba3a4e162abe028e5fc9d7e70842ebf97d0790 mm/hugetlb: don't zap non-present entries when unmapping a folio
-ee0a671accb62be3eb7d0e5a2ce818a1618d7219 mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON
-090eb0e405b148c990614a7b74e817d8996a8ae2 hugetlbfs: seal SHM_HUGETLB files against growth
-f20ce7d8a30bdf0746f447591838fe6dd55e3761 hugetlbfs: zero all hugetlbfs-specific fields of new inodes
-9fd3648cafcc9ba3b5c4d7847805b19a98543103 mm/rmap: don't fail unmapping hugetlb folios from private VMAs
-83fc98b613e5a8626abdd77c41d037b8a313e909 mm/hugetlb: only check PMD table sharing for PMD-sized folios
-209753a777eba4f0cb40261fcc2d93f2b883fb3f mm/migrate: check hugetlb PMD sharing in move_pages()
-27a08e2f37a7a275595070989ef2023342417644 mm/hugetlb: don't share page tables of a VMA during mprotect()
-61c9b4e00ab3af6e45b284bd6a8e38972b63e414 mm/hugetlb: don't unshare PMDs without PMD table sharing
-8d8428e932b0a050c093f043fd9090aae43839eb mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails
-d9d37bb4774b0de4e3cc376606bf18fce2be40d4 mm/hugetlb: count migration entries at fork and unmap
-5ea5f3fc705f959cb3d398b09b4e81d88d97724a mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared
-1b30aeb230a856992d388546e27560c68f509118 mm/hugetlb_cgroup: track in-use folios per cgroup
-ff18ba661d3f7904bcd0c37f8a9f214426b61e0e mm/hugetlb_cgroup: charge faults to mm->owner
-a57687ac65958ac1acbfc12c13570131cbb92408 mm/hugetlb: resolve protnone faults without a uffd bit
-d18f2057588a1ec2da073abaa74dfcc022750f8d mm: memcg: always move nr_pages on reparenting for all zones
-9cc0cd447571b21436fd83c1964b2208ea3240f2 mm/memcontrol: allow update of LRU statistic without holding LRU lock
-d022bee31478a649a79984abe7833a044c957e1b mm/memcontrol: avoid potential counter leak when reparenting local stats
-aaba0d728d635b52fdd13429ec2f88143498e05e mm/memcg: add folio-based lruvec live helper
-acf068878ce70ff7b91fab6a90b2c0cbae729709 mm/mglru: rename the generation offset in lru_gen_folio_seq()
-14cc54130e84e68d993ea33ff8fd9f5fcea9175b mm/mglru: make generation page counters atomic
-4c467a88a421fae1c3320970d459c6f7848ee14d mm/mglru: skip the flags cmpxchg when nothing changes
-e19e0b2c2c94114bffa1db4671dca88035a8d9f8 mm/mglru: frequency guided workingset promotion (MGLRU-FG)
-1fc1b71ef935e6255ee9ed4ecd5186bd935e93d9 mm/mglru: make folio lru referenced times count a generic API
-3730f8fb944a54bb223a8003b9036a816b86741e mm/mglru: move add/del LRU size accounting out of lru_gen_update_size()
-ad9640f7d0faf6019766c0ba8f73f1cfe22c3d73 mm/mglru, gup: mark folios referenced via a fast helper
-85f2bb99fcea06c0d2ea084552026da0468df544 mm/mglru, smaps: convert to LRU refs based operations for MGLRU
-f761fda583a15c2f98164beb60712ad060bd1c5d mm/damon: convert to LRU refs based operations for MGLRU
-ad9b1df67cf61b48ccc6ac09071187599b973407 mm/khugepaged: convert to LRU refs based operations for MGLRU
-4a1993dab25b7cbf41163f8745e30656d634fe5b mm/madvise: adapt for LRU refs based operations for MGLRU
-86c2e1f2c1fb94b406cbb3a0b2f1d6db81a3df33 mm: factor out folio_mark_accessed_vma()
-959d5e6e6d49e3d9dddfcc80953759701343d372 mm/huge_memory: mark folio as accessed more accurately on split
-b0b6cee5c20f7bc1c2a91b67fdef1647a653d212 mm/mglru: make PG_workingset helpers work based on folio LRU refs
-b4d145451e1412ae7ed338731eccdb5e67b3b465 mm/mglru: folio LRU refs based active/inactive number accounting
-2e014aeb4e4f40e2413baeed080a575f0d590ba4 mm/mglru: make folio_inc_lru_refs lruvec lockless
-c725b2c205beac9639cac214694ca91ffa755ed3 include/linux/rculist_nulls: add hlist_nulls_add_behind_last_rcu()
-ea6dedac479fa6bb8773448e02729a94d440e6a3 mm/vmscan: move code to lru_gen_{add,del}_memcg()
-b25046e731ca3466ee954533b0eaa8082673645a mm/mglru: cache the last memcg node, make tail insertion constant time
-4b02a136fa5c71923ebf27908e33db13cec9b573 mm/mglru: avoid redundant rotations of young memcgs
-3d5820767b529cbcd6102d93fa5f264064c367d4 mm/mglru: reschedule between memcg reclaim attempts
-55c5ffd51a5bfa8b281157388f59a75dfb548935 mm/hugetlb: serialize subpool release with folio reserve restoration
-f531aa35693839e4f193c3524f50ca15e7c0351b mm/mglru: fix the outdated can_swap field of the aging command
-e0afc390ab5de71bffb92c7653325723f2488646 fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch
-408c1fba27a7c1f7d51abbd536edbfa521961fef mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()
-a05760893369b93b61d5d2b23aee05c0c867d2d8 mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure
-6e65aa26cd2ced3054e1f3c4de4ed38d0d918171 lib/test_vmalloc: check vrealloc page counts and data ranges
-ed27fa53970da1062e871199871b0b32bbeacb4e mm/execmem: make sure freed memory is removed from busy_areas
-adb4b4cb30f08a4e9b3f337b48715912b0d0e084 selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions
-e8e0fdf5890016cbf2f3f81ccdb917cc94b96aa7 mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap
-bfb22f406cb76aa30c26e9532306878ca8837168 mm/sparse-vmemmap: use page-table constructors for runtime tables
-af03ad6cf5edf8d23084745dbb593ccf576c8966 mm/sparse-vmemmap: align page-table helpers with core MM
-8512db2ef8bdac9f23c25ed7818813f8c9aee6a0 mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate
-c9dfd44ed05342368bfd67e61a84e4c2d143d91f mm/sparse-vmemmap: support PMD mappings spanning sections
-0c6f85dc0ecaa17ae150788570f175e2185f79d2 powerpc/mm: remove radix-specific vmemmap PMD overrides
-085dcd6646f4e45ae57d2df9e4d87bb301529628 powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix
-b4911d87be3e233082350aba76285cd58c54c248 powerpc/mm: fix uninitialized ZONE_DEVICE struct pages with PMDs
-9fba7810bb6d3aa37baa7a2e4c624c40e6ff3c5b powerpc/mm: reuse generic HVO vmemmap population
-1858b350ae8de33529300254e3a1020f114b1b11 powerpc/mm/radix: map only the requested vmemmap range with base pages
-c391706b1b4f4d05fa92c8edc5c9551743e0e04c mm: make mm_count an atomic_long_t
-8ce290895cde6fa2986367ffbd30dd05d05137ba mm/mglru: prefetch the previous folio in scan_folios()
-93f5ddcc9c146dd403bd29052c8d84f970dd836b mm: zswap: rename mem_cgroup_zswap_writeback_enabled()
-cd45aa5c3b6dd6aa046ef7ad63eb19c734daee93 mm: zswap: add folio_memcg_zswap_writeback_enabled()
-eda7f66e3130a4920651a0fa574079b68b49eb86 mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()
-b21459911d238e612fe91824db61ca1ab231df21 alloc_tag: preserve the error when reserving a module tag area fails
-6dcd92cecf8e3f2f197937d5b7aee4d455919090 alloc_tag: do not leak module tag areas when removing them fails
-de3f2b1a7d139f746bd8f0d4df411b2aff0b613c mm/show_mem: avoid unsafe locking when reporting allocation profiling
-28ce7eb44a0b7d50a1a076bbf5f1fa8d4772747b mm/hugetlb_vmemmap: generalize the self-hosted vmemmap comment
-a2934140c98648a9a679c1a577892fc2cdd33c49 mm/hugetlb_vmemmap: rename vmemmap page list helpers
-a3a03dc6018549270d046fe00fd46bdbe1b48ef3 mm/hugetlb_vmemmap: rename vmemmap remap lock helpers
-bba03da538fb4dc4328a8af902dc60d7291aabc4 mm/vmemmap-optimization: move folio vmemmap remapping helpers
-0d14c3d907fad1bd629c52a36d7ff06895f8f27a mm/vmemmap-optimization: move common helpers out of sparse-vmemmap
-86b1de1278c9bd3aeb677c876e9fe555ac709481 mm/vmemmap-optimization: make vmemmap_shared_tail_page() static
-ce757dbedef7899bce6abb6fdede94ef6a73acb8 MAINTAINERS: add vmemmap optimization reviewers
-9598e09f9bf4e5985ec8d079b505fb1de7b47ef0 percpu: skip sidelined slot in pcpu_balance_populated()
 
---===============2039628998685872506==--
+--===============8765963016291482562==--
