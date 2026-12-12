@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7359488040891940097=="
+Content-Type: multipart/mixed; boundary="===============8581861433492586636=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sat, 12 Dec 2026 02:48:16 -0000
-Message-Id: <179704369637.1761889.2806104611422340013@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 02:48:20 -0000
+Message-Id: <179704370013.1761990.4363137655467785132@gitolite.kernel.org>
 
---===============7359488040891940097==
+--===============8581861433492586636==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bpf/bpf-next
 user: ast
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/for-next
     old: a529b3e3a518de3e0e1ffe141aeb13a4e724d219
     new: a66c4944f9205ef11d5ade34ea21a1717a4febef
     log: revlist-a529b3e3a518-a66c4944f920.txt
 
---===============7359488040891940097==
+--===============8581861433492586636==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -40,4 +40,4 @@ d8cc2bd7846ec283b50db7832166f5103a4b93c7 bpf: Fix the reason logged for a callba
 bc45d07706ff0bf0af4b409a15881684665643f9 bpf: Raise the limit of releases in a landing pad to 64
 a66c4944f9205ef11d5ade34ea21a1717a4febef Merge branch 'follow-ups-for-cancellations'
 
---===============7359488040891940097==--
+--===============8581861433492586636==--
