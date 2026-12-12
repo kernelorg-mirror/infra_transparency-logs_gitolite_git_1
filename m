@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
-Date: Sat, 12 Dec 2026 12:57:06 -0000
-Message-Id: <179708022645.2088862.8087649003708828188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Sat, 12 Dec 2026 13:23:47 -0000
+Message-Id: <179708182717.2099192.2372445126391755626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mani/mhi
-user: mani
+repo: pub/scm/linux/kernel/git/efi/efi
+user: ardb
 changes:
-  - ref: refs/tags/mhi-for-v7.5
-    old: 0000000000000000000000000000000000000000
-    new: 04d45500aa0bdcc5e1007e6f74456bc1fc99a62d
+  - ref: refs/heads/efi-zboot-metadata
+    old: 14334dfa869eb7d7cee1e44595d9896c5dede651
+    new: 7136b29d3abc333755fc8127fcf118f2bd173b7d
+    log: |
+         7136b29d3abc333755fc8127fcf118f2bd173b7d efi/zboot: Expose in-memory payload size in header
+         
