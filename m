@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/synthmerge
-Date: Sat, 12 Dec 2026 00:40:45 -0000
-Message-Id: <179703604546.1707147.9649281646326494269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 12 Dec 2026 00:42:24 -0000
+Message-Id: <179703614425.1707411.9917299115785497800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andrea/synthmerge
-user: andrea
+repo: pub/scm/linux/kernel/git/tip/tip
+user: tglx
 changes:
-  - ref: refs/heads/main
-    old: 2f75bf178358b5603a1c5dbc9cab57100360e54e
-    new: 233566cbf4d0b2f60fa5725c51dd8a06713aeacd
+  - ref: refs/heads/irq/drivers
+    old: 2204e3b351575f9afd192735f7fa7defbe48bf7b
+    new: 50116671ec4397e3d1cc6b90599b32afc8c2de33
     log: |
-         b44ee109aeb77399f5be50756e8bcab3a7240317 Remove default markers from synthllm to enforce explicit construction
-         574a7a41e8c7bf425f05713e23f5a472661d4b1d Rename BACKTICK to FENCE
-         d4f0a07a51a198157b1c942f9af9218fc90a7bb6 bench: skip AI consensus when only a single model is configured
-         6d764055d925f680be9138e87c9768a9128d0044 Handle models that emit an extra newline after the patched_code marker
-         39d9b604478ffdcc1148861916b4be35a39c5486 Fix training examples to avoid leading empty line
-         356bce3c98a8dc1f768e8ff5c40e5af5ac04941e Add Qwen4-35B-A3B benchmark results to README
-         233566cbf4d0b2f60fa5725c51dd8a06713aeacd version
+         096f601b6fd20840be35e39781302b27b29d5d35 irqchip/gic-v5: Move the ISTE/IST size helpers to the shared header
+         f5ad417ed6e4975a962f35bcf8e3d8ed807a8b2f irqchip/gic-v5: Replace the dead linear IST ID cap with a build-time check
+         367184b5b0e4809c8dbee31ad601c47d1c7df5f3 dt-bindings: interrupt-controller: Introduce toshiba,tc9564-msigen.yaml
+         50116671ec4397e3d1cc6b90599b32afc8c2de33 irqchip: Introduce TC9564 SoC MSIGEN support
          
