@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Sat, 12 Dec 2026 18:18:55 -0000
-Message-Id: <179709953579.2225758.6578283675220982473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/hkml
+Date: Sat, 12 Dec 2026 18:20:19 -0000
+Message-Id: <179709961911.2227664.14444517419614745920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/sj/hkml
+user: sj
 changes:
   - ref: refs/heads/master
-    old: 9044aee38832225843686f2ec884552454623044
-    new: c7116340c8ae8c3d0501f254000b8ab38b2de12c
+    old: 980bb693adad98f4be0eb7f8b5cedb2648a3e9e4
+    new: 0ecf53809fe477fbe9057be2365481eedb457b05
     log: |
-         4bdeceec30aa3a6a5f69b0331809ab56dd3c199e foo
-         c7116340c8ae8c3d0501f254000b8ab38b2de12c foo
+         14e5e7ee3a4f5d06ff81543ee3be978d2bb86a27 release_note: update for 1.7.0
+         0ecf53809fe477fbe9057be2365481eedb457b05 hkml_patch_format: add --send_in_reply_to option
          
