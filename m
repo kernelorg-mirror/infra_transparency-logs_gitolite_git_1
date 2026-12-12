@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6410484459503911216=="
+Content-Type: multipart/mixed; boundary="===============2039628998685872506=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sat, 12 Dec 2026 16:36:41 -0000
-Message-Id: <179709340108.2182898.4634698427456809788@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 16:36:42 -0000
+Message-Id: <179709340257.2182994.9279125024560946761@gitolite.kernel.org>
 
---===============6410484459503911216==
+--===============2039628998685872506==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 4c0a6ba4032362f1949e83fdf882d2d288379080
-    new: 1bfff9916632e78274678a161cd701e73af2957a
-    log: revlist-4c0a6ba40323-1bfff9916632.txt
+  - ref: refs/heads/mm-unstable
+    old: 596355856fa1c93be4a1f962f1a51e8de3b2f4be
+    new: 9598e09f9bf4e5985ec8d079b505fb1de7b47ef0
+    log: revlist-596355856fa1-9598e09f9bf4.txt
 
---===============6410484459503911216==
+--===============2039628998685872506==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4c0a6ba40323-1bfff9916632.txt
+Content-Disposition: attachment; filename=revlist-596355856fa1-9598e09f9bf4.txt
 
 650e35b3d3565916a31b13e5e8ac1b2c6c59f9f4 tools/mm/page_owner_sort: fix slab allocator labelling
 36f28d81c3c02a847691c50ae9d85085fbcbe71e fs/proc/task_mmu: reset walk_end before each pagemap walk
@@ -288,9 +288,5 @@ bba03da538fb4dc4328a8af902dc60d7291aabc4 mm/vmemmap-optimization: move folio vme
 86b1de1278c9bd3aeb677c876e9fe555ac709481 mm/vmemmap-optimization: make vmemmap_shared_tail_page() static
 ce757dbedef7899bce6abb6fdede94ef6a73acb8 MAINTAINERS: add vmemmap optimization reviewers
 9598e09f9bf4e5985ec8d079b505fb1de7b47ef0 percpu: skip sidelined slot in pcpu_balance_populated()
-9ea895adb2a87fa44e8e7b2c0ac98187fecea9b4 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-323b1189e4e242123e5480bb6e5047f99e838182 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-2f8b03763f0cdf6e0a42a08fbbf1f6e49d83b050 selftests/mm: restore hidden hugetlb reservation scenarios
-1bfff9916632e78274678a161cd701e73af2957a selftests/mm: fix and enable the multiple cgroups hugetlb tests
 
---===============6410484459503911216==--
+--===============2039628998685872506==--
