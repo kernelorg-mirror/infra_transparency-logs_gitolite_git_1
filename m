@@ -1,26 +1,27 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Sat, 12 Dec 2026 09:00:13 -0000
-Message-Id: <179706601375.1989336.16614421525745265526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/nsstress
+Date: Sat, 12 Dec 2026 09:06:30 -0000
+Message-Id: <179706639090.1991669.414626598059352395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/jarkko/nsstress
+user: jarkko
 changes:
-  - ref: refs/heads/master
-    old: 2c2cb7cff1703def90d1326954029677c906e278
-    new: cae4c91ade7b3b07db9a83b61289ce04491bbdda
+  - ref: refs/heads/main
+    old: e792d301df1f64e4974b30826655672f8153f812
+    new: 2bfdaef377c49dd5a61b0bd1956e73dce6f4c79a
     log: |
-         e78393497c985de970516e7628fec0420028917c foo
-         8258deb5e124d9b20ce49683f2353185db79660e foo
-         32c431a6dce2da0aa58a863f1b60a0de8acf19fd foo
-         29ab4337726e07f4b394d8fdc53c527ef96afa43 foo
-         bef467ce6b8277f90910c56c848ff31ad331eab4 foo
-         07124a8395b9ca842121d1d3901a1d7fadd68437 foo
-         6bc55844be0745f07f7d2c11ecb2770ed7c392c5 foo
-         cae4c91ade7b3b07db9a83b61289ce04491bbdda foo
+         c43f2c2a13a01a1cd2ee9c4cae4bd383e9e4e2ce cargo: Link glibc builds statically
+         75b66644838a18efb26835a8d9121747d191f13e process: Write each diagnostic with a single write
+         92cf50e492989861138d2137e32f824ac3324815 sandbox: Execute a fresh nsstress as the sandbox init
+         b540a5ed3b53e011d8f5da4c8a7bb220b409179b sandbox: Pass both sides of the ID mapping to Launcher::map()
+         0dfb3a6ffd333e7af2c273c5948063827b26553f process: Pass the reason of a child failure in its exit status
+         2eea3da4ac1727c49e09afb9eb8e3222a94440c0 workload: Compare sequential and pidfd application joins
+         b26a0cc364a2d672695dce08935ba320cb8b6655 workload: Run the browser in a flatpak-style sandbox
+         19e6da508d2e3b214cdca96580912f9e5ae70068 workload: Race the last batch with the instance stop
+         2bfdaef377c49dd5a61b0bd1956e73dce6f4c79a workload: Check that a renderer does not outlive the browser's init
          
