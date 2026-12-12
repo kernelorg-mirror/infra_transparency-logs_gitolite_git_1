@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bmc/linux
-Date: Sat, 12 Dec 2026 07:00:28 -0000
-Message-Id: <179705882898.1939096.11089104885229804083@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 07:09:52 -0000
+Message-Id: <179705939255.1941504.1806333766376672588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bmc/linux
 user: arj
 changes:
-  - ref: refs/tags/nuvoton-arm-7.5-devicetree-0
+  - ref: refs/tags/aspeed-7.5-maintainers-0
     old: 0000000000000000000000000000000000000000
-    new: 20929eacf3c150e470c95d6c4cf61f5531b61a7f
+    new: 3a29d19dfd9e1a88eba0bebe05d7ab574b8a0bcf
