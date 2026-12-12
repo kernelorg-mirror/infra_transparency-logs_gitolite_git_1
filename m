@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sat, 12 Dec 2026 03:03:46 -0000
-Message-Id: <179704462638.1768504.8706728573525596268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-assets
+Date: Sat, 12 Dec 2026 03:06:56 -0000
+Message-Id: <179704481632.1770549.16152456113384227353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
-user: ast
+repo: pub/scm/linux/kernel/git/jarkko/linux-assets
+user: jarkko
 changes:
-  - ref: refs/heads/for-next
-    old: a66c4944f9205ef11d5ade34ea21a1717a4febef
-    new: 54e3802a0d7f58b8f0c0a79a58d01814961da899
+  - ref: refs/heads/main
+    old: 48b1610f257030fc49d756e4dfd8501e928f1690
+    new: 668a84f8e6d038218d47f145a8250f06322e3f89
     log: |
-         64a7516ebb9e569fec0f8c7b4af239595da02e01 bpf: Recover from misaligned atomics on PTR_TO_MEM
-         54e3802a0d7f58b8f0c0a79a58d01814961da899 selftests/bpf: Test a misaligned atomic on PTR_TO_MEM
+         668a84f8e6d038218d47f145a8250f06322e3f89 Initial commit
          
