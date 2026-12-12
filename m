@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8181570319066439244=="
+Content-Type: multipart/mixed; boundary="===============8316117422601863597=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 12 Dec 2026 09:19:23 -0000
-Message-Id: <179706716341.1996527.16238334914998466751@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 09:19:50 -0000
+Message-Id: <179706719072.1996678.11607485988969538572@gitolite.kernel.org>
 
---===============8181570319066439244==
+--===============8316117422601863597==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,40 +16,49 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 2d488b2acc590ae440ad14a2c72d12853c4488fa
-    new: cddfd224f43165011732d2544d2c96c9f6df7f1b
-    log: revlist-2d488b2acc59-cddfd224f431.txt
+    old: cddfd224f43165011732d2544d2c96c9f6df7f1b
+    new: 848a202a881bb41763b072be6f5a1633309ac414
+    log: revlist-cddfd224f431-848a202a881b.txt
+  - ref: refs/heads/tip/urgent
+    old: 9962c45859c5ec9ccc7b15ad38cdf515f6b113b6
+    new: 6495ff39313df2a2b105771fd916c17d17f3930e
+    log: |
+         437b5408a1bb6ee5b4b2da552003cc001a8765a8 Merge branch into tip/master: 'locking/urgent'
+         07c92c37ec5a9e17c83fce5cd805a64707d8ab44 Merge branch into tip/master: 'perf/urgent'
+         b7afd15ceb11096fb8c9332dcb373760c8a965a0 Merge branch into tip/master: 'sched/urgent'
+         6495ff39313df2a2b105771fd916c17d17f3930e Merge branch into tip/master: 'x86/mm'
+         
 
---===============8181570319066439244==
+--===============8316117422601863597==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2d488b2acc59-cddfd224f431.txt
+Content-Disposition: attachment; filename=revlist-cddfd224f431-848a202a881b.txt
 
-8ccb784382f26f7df487332179037b56eb0ef058 x86/tdx/seamldr: Add a container structure for module images
-544cf4ef4a0c3911e1709ae54057fd79c0af8c05 x86/tdx/seamldr: Add helper for module limit
-f80a0ae14bea3ceeaa670333154f57004a9b4873 x86/tdx/seamldr: Move to new loading ABI on old P-SEAMLDR
-b33948c5dfb71b0b85bb129f1ed615efdfeb8376 x86/tdx/seamldr: Introduce SEAMLDR tail pages
-fcbd619da45e33c8e802cfc119dca5e207520294 x86/tdx/seamldr: Rework structure assertions
-393d0e71f817179718872a6322dbc144e351613c x86/tdx/seamldr: Comprehend tail pages in module size limit calculation
-553603c601c47a5ddfe6c9f6d7d518f28ef961f5 x86/tdx/seamldr: Add tail page population for larger modules
-00e3c4b998f59e65f92ff6bdfdcfbf3d6abf01de x86/tdx/seamldr: Add space for tail pages
-155637470419b8c5f8cee1561c34c3b3bd6a0de3 x86/tdx/seamldr: Support multiple sigstruct pages
-d08f234842259acb454d660e64655a30484b4d7b x86/tdx: Remove the early #VE handler
-a62b1bc3391a06087a33b9299c72ee35dbbf2e0f x86/tdx: Move port I/O definitions to a shared header
-6cde7747bc26c0a2c0597dc81fd64184737e7cd7 x86/early_printk: Add earlyprintk=tdx to drive the UART with TDVMCALLs
-096f601b6fd20840be35e39781302b27b29d5d35 irqchip/gic-v5: Move the ISTE/IST size helpers to the shared header
-f5ad417ed6e4975a962f35bcf8e3d8ed807a8b2f irqchip/gic-v5: Replace the dead linear IST ID cap with a build-time check
-367184b5b0e4809c8dbee31ad601c47d1c7df5f3 dt-bindings: interrupt-controller: Introduce toshiba,tc9564-msigen.yaml
-50116671ec4397e3d1cc6b90599b32afc8c2de33 irqchip: Introduce TC9564 SoC MSIGEN support
-f85207e65f0504bbf2bd3e5d7cbd5d06d2c0f8c1 x86/cpufeatures: Add missing CQM feature dependency
-dca84c06aebb3fa06234153a0020b108cf58944e x86/resctrl: Check if monitoring features are supported
-de912b49535ce05535e3506bc037de3a5a7ec29a x86/resctrl: Centralize monitoring feature enumeration
-6c3cae42dd6298756d53714f649331785674e178 x86/resctrl: Apply MBM quirk during feature enumeration
-be0954c007cb729c66922ca313d6a8f51a55b070 x86/resctrl: Delete resctrl_cpu_detect()
-4eda883fd24d2c663211d61c23f9daa8fc8ef98f x86/cpuid: Define Intel RDT enumeration leaves
-7a9862c7ff9a8b3f4773dfb5456df98eed79fb50 Merge branch into tip/master: 'x86/tdx'
-dca151ea90c8294935d4f1c8008daf301e152076 Merge branch into tip/master: 'irq/drivers'
-cddfd224f43165011732d2544d2c96c9f6df7f1b Merge branch into tip/master: 'x86/cache'
+437b5408a1bb6ee5b4b2da552003cc001a8765a8 Merge branch into tip/master: 'locking/urgent'
+07c92c37ec5a9e17c83fce5cd805a64707d8ab44 Merge branch into tip/master: 'perf/urgent'
+b7afd15ceb11096fb8c9332dcb373760c8a965a0 Merge branch into tip/master: 'sched/urgent'
+6495ff39313df2a2b105771fd916c17d17f3930e Merge branch into tip/master: 'x86/mm'
+7c6c8a078ee5baf1cee7b05d9feac2a93dbf1e93 Merge branch into tip/master: 'core/merge'
+d5c7ba23d07fa8ce7a4c41d1826fdf919d6ec89e Merge branch into tip/master: 'timers/merge'
+5ad872cc187fa98c015643d17a1f0a7d10b959be Merge branch into tip/master: 'core/rseq'
+36a627d38c970b9c6da3753fdbf5387c53afb3c4 Merge branch into tip/master: 'irq/core'
+0a1cf0e47ea53bf4cf6102eb043374d09d6618ef Merge branch into tip/master: 'irq/drivers'
+b5acf0b11fc7ddb543003129c97fc9f01c251bb2 Merge branch into tip/master: 'irq/msi'
+6059034775900126a77b5e7f42704931e181b843 Merge branch into tip/master: 'locking/core'
+87bb6f29313cfa27b305e669a42a66e339dd45c2 Merge branch into tip/master: 'locking/futex'
+6490254e410a6fb9e0be08ede5d7ea5bce99fb0b Merge branch into tip/master: 'objtool/core'
+15b2db33542402667ad511e687d248643e978abf Merge branch into tip/master: 'perf/core'
+ca7bbb197924cc2e8a8f0c009c43b908f44c7205 Merge branch into tip/master: 'sched/core'
+56afeac4878cf75736ab0dad59a28c9aede1f2f4 Merge branch into tip/master: 'timers/nohz'
+adfae166e593fdc92bb22cd17bb6916dda6dadac Merge branch into tip/master: 'timers/vdso'
+17983b4a081b1607a191666238de635824e5f0ef Merge branch into tip/master: 'x86/apic'
+a4a1391f60bf66ea35ce2f2e25a11a5fddc6f31b Merge branch into tip/master: 'x86/bugs'
+86a532599cb71d4ddce505801ec0f9fcce7dfa80 Merge branch into tip/master: 'x86/cache'
+673f4bd43985695ef2b176a8a4b3e72e6049834d Merge branch into tip/master: 'x86/cleanups'
+f89982b13a19be5ec364294c7e170d7adfa68d92 Merge branch into tip/master: 'x86/entry'
+06f2c22202fa615133ac2cf6c1ca67b53711ed56 Merge branch into tip/master: 'x86/misc'
+78f1158150833178f9ffef1b107308bc480dc71f Merge branch into tip/master: 'x86/sev'
+848a202a881bb41763b072be6f5a1633309ac414 Merge branch into tip/master: 'x86/tdx'
 
---===============8181570319066439244==--
+--===============8316117422601863597==--
