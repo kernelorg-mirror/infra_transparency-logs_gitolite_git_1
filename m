@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============7963489557270072947=="
+Content-Type: multipart/mixed; boundary="===============7957754488827814096=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sat, 12 Dec 2026 21:29:26 -0000
-Message-Id: <179711096612.2305079.3855848356272901261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Sat, 12 Dec 2026 21:30:30 -0000
+Message-Id: <179711103084.2306987.6998019256997846553@gitolite.kernel.org>
 
---===============7963489557270072947==
+--===============7957754488827814096==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: 368c8aaaef5e76664339c54d364cd65e0a1970b0
     log: revlist-c7e6e95444f8-368c8aaaef5e.txt
 
---===============7963489557270072947==
+--===============7957754488827814096==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -43,4 +43,4 @@ da4a6f99fd04a91f5e27b829668a726df8bbf376 sched/pelt: Avoid 32-bit overflow in ac
 b2b9d9a90507470ef5de629a96f9ec625c7c606a Merge tag 'perf-urgent-2026-12-12' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 368c8aaaef5e76664339c54d364cd65e0a1970b0 Merge tag 'sched-urgent-2026-12-12' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 
---===============7963489557270072947==--
+--===============7957754488827814096==--
