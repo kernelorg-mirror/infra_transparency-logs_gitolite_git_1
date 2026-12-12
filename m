@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2320077699304040335=="
+Content-Type: multipart/mixed; boundary="===============3170250005060190482=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sat, 12 Dec 2026 06:43:11 -0000
-Message-Id: <179705779148.1870572.6089609145097321373@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 06:43:13 -0000
+Message-Id: <179705779392.1870667.17729093417041458817@gitolite.kernel.org>
 
---===============2320077699304040335==
+--===============3170250005060190482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: a5c7b5040ddadb9a09143b4c142680beabc62dd9
     new: 66af32ff3e6d1819f7bacf669bb4dd38e21d942b
     log: revlist-a5c7b5040dda-66af32ff3e6d.txt
 
---===============2320077699304040335==
+--===============3170250005060190482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797057786 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797057793 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797057786-67026621738cea583116f0686366486b7e161dd8
+nonce 1797057793-24290288302a4718d270f34a62085831c8a4776a
 
-a5c7b5040ddadb9a09143b4c142680beabc62dd9 66af32ff3e6d1819f7bacf669bb4dd38e21d942b refs/heads/char-misc-next
+a5c7b5040ddadb9a09143b4c142680beabc62dd9 66af32ff3e6d1819f7bacf669bb4dd38e21d942b refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsc7PobHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+KzYQANK0UdrWqvwZIdQ6VjwG
-l/zH9c9B2w/qkfTbD+AyNmRKYIgxTyjfwHtgEA6qyNPe04OHRIOUMtM570WZen4t
-O/Fo/oRAKMSMc1wFaUzYt+k6ScGHQ0X04swDFQwuFuaa9LvyGCHICLWGsFJDMKrm
-kYMKR9nWKZkyK4e9ZNWagz7LylWh0gNsCwtKAaXpy5zk9eVLilEGc9PJ2LRHj0bW
-tWtnsGidXRwiKKizNZey7SHfJJXi4wB3zC5Rj5fZeXd5c7mNx8C8pKOyibUv5VhD
-gVmToZ+OQ9LaB+onbQUicOX0nxRyeAYA9Zd8ETwOABGS4Uxu4thyeVa83Al2OIwG
-3AKWC7zpLlsxLfI4Aq8Vvww6CYs07PPlMj++7OxvWawTpHAfOVbEhW2/TvRcsFbD
-I6K3EYK9EamMT8sCYnc+R0GBPdOnBkzbbrdwKVlC6HTKnEVL4Uo4f6hCX2vsrq/V
-O3FRvWotjQs+K3a9GU1+Mx9SnXcHrZjEXuHwF2hX/z7mRn1t9suo62vYSq1Y1WJJ
-ctWqicdAZ9genhdW5HCq1zmXip30NIoKDlcXgin4DHlZV4aRysC/a/4iReF2CNav
-jd988n3YSkSwSTfkixuKhMQDjMvd0jvauowOZ9B3RCH6KCb0N61tSDIXERV6SR/B
-0LQY+gPMZXlKYtCmCSoV0Lmy
-=jsgk
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsc7QEbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+q9MP/jrnZwNFtcTrTBBZG0LO
+/OWtDzvwQvb4IBr9fC5F827ILtYoOBYLPMHYh+Rqxg5ZjQsuXEhDrI0IFeZWRmzd
+QJbimTzfHzeJDufBdi2J+TQZTtmdnDxR2IK+vW9h2NiQZFzYTZSfTYOw+GJfNKGo
+5OAca06y831P3cwxvOzQXTrg9wB4/uMD3CN9/5mL/Gl38e01LyaWAyo8/dyIi3aP
+Zknobreku85zATHrF7w67Bp3fHmjXpiQmdZ4Z6ij5IMRNpGGykUuHLjj4D51vBd/
+Qrb66tjZYJ/uEgu2kPKPcJhgAkM/dvBDDHH+vDHkJv4O1odkb9SfkIRdgkopkZjk
+TuYOAn3tAS+5Ot3Q2SRfwayKtgLhq1RjvjNWqz+C0mq4uYoen3XcRKHAI5wNCqbJ
+wiAHCP5Agy+bdymD47bqu1jpv1UdDizJ4/vXRVPRK+4BOE0DjjKANXEKOKbVzSWv
+HAWNFLNlHAWaDJRpOD60mv9dAnB5BY1sGH09e63VyO9cBR/U+tKD1AYIEqi3i3bP
+BvPTW0pwEWpzwhAXcUQv3foAcDJPVZ8H8bTn5kwyjnaJ/QkNPFAOFUbgzFXDNfZk
+J3yP1ErZIDAzODYSVfA32smU7YWOmRxbR1QV0F5l3BYKDFzvqLwCvXa91Xvcc9NA
+gbwI4II40YpKqLNRL5rvkV5X
+=4pC3
 -----END PGP SIGNATURE-----
 
---===============2320077699304040335==
+--===============3170250005060190482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -79,4 +79,4 @@ b7d7462c7f973b65de511db6bebb99fb29946ed8 coresight: perf: End AUX output when an
 c6ce787f576b493595a65dfd80e74955fbb0d118 coresight: tpda: add missing MODULE_DEVICE_TABLE()
 66af32ff3e6d1819f7bacf669bb4dd38e21d942b Merge tag 'coresight-next-v7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/coresight/linux into char-misc-next
 
---===============2320077699304040335==--
+--===============3170250005060190482==--
