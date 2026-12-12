@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2515854520762035435=="
+Content-Type: multipart/mixed; boundary="===============3746900772859442344=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 12 Dec 2026 10:16:50 -0000
-Message-Id: <179707061004.2021701.3137051813388159267@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 10:17:14 -0000
+Message-Id: <179707063411.2022062.168575444997099881@gitolite.kernel.org>
 
---===============2515854520762035435==
+--===============3746900772859442344==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,51 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 848a202a881bb41763b072be6f5a1633309ac414
-    new: 98a681c68accf45d2a35a540b42d1428f329fa46
-    log: revlist-848a202a881b-98a681c68acc.txt
+    old: 98a681c68accf45d2a35a540b42d1428f329fa46
+    new: f7cdaaac05969a8ac81f83d6c54fb01b0ac69c62
+    log: revlist-98a681c68acc-f7cdaaac0596.txt
+  - ref: refs/heads/tip/urgent
+    old: 6495ff39313df2a2b105771fd916c17d17f3930e
+    new: 4b2e1d6aed1ae876b9a6593667d0858786e31648
+    log: revlist-6495ff39313d-4b2e1d6aed1a.txt
 
---===============2515854520762035435==
+--===============3746900772859442344==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-848a202a881b-98a681c68acc.txt
+Content-Disposition: attachment; filename=revlist-98a681c68acc-f7cdaaac0596.txt
+
+f4ca86e8512ed6010ab27563d360a1493c01acdb Merge branch into tip/master: 'locking/urgent'
+f7e760d93e3851a1cf66776b70a99fef55a59499 Merge branch into tip/master: 'perf/urgent'
+8d8cb842684bce8a29928f4519ac9b15c4e469a2 Merge branch into tip/master: 'sched/urgent'
+4b2e1d6aed1ae876b9a6593667d0858786e31648 Merge branch into tip/master: 'x86/mm'
+6fb2360f2a479e72334c00581fff7cf142e39ccd Merge branch into tip/master: 'core/merge'
+7a75ddf4315a1dafde7515e5e23a9da9c73b9040 Merge branch into tip/master: 'timers/merge'
+95b6c78ec9a45b88b84004e77b0bba803abffb7f Merge branch into tip/master: 'core/rseq'
+fdaca50998e87a158dc53d4c121113a1715d5145 Merge branch into tip/master: 'irq/core'
+a7c9463be4a7003482f6102153475d5350219978 Merge branch into tip/master: 'irq/drivers'
+e2fd897342ae9e2bb9649f7d466b5a9a37f62501 Merge branch into tip/master: 'irq/msi'
+c7bb79a71e288c0bb7a595a9743a4792796a92de Merge branch into tip/master: 'locking/core'
+c7886f7640059350e3328b7c7e4eaa0e540a11b9 Merge branch into tip/master: 'locking/futex'
+35791e06137205a9bc2da7c942a2161edd766960 Merge branch into tip/master: 'objtool/core'
+177212759d63eaecd0dd571ec2265604748e071d Merge branch into tip/master: 'perf/core'
+b5464a7648db5d508fef9441737091576ba2883f Merge branch into tip/master: 'sched/core'
+5bf0a35504fa0f7d2045fb84a70970815154e7ae Merge branch into tip/master: 'timers/nohz'
+51d112e8a497a8fb0d7f0c11547f412f113129db Merge branch into tip/master: 'timers/vdso'
+3f19281d37c032bfae1aee21a5c147acc14b6fbd Merge branch into tip/master: 'x86/apic'
+a01e026994cdeca6a4d311dd15c6c1003c358eee Merge branch into tip/master: 'x86/bugs'
+6cab7a61372fe37bafb4ee2989ab38316fe99e04 Merge branch into tip/master: 'x86/cache'
+89ce5c00fa5e9b69d54e4c9b003d7870903e7b49 Merge branch into tip/master: 'x86/cleanups'
+d4dc588e1f2dcec40868779f29e031b41409531b Merge branch into tip/master: 'x86/entry'
+9c8f7a13c5e00018e0920ddb4941edda69da7cff Merge branch into tip/master: 'x86/misc'
+2b76b36244a2f77766fa6c79a98d6d2416a11b6f Merge branch into tip/master: 'x86/sev'
+f7cdaaac05969a8ac81f83d6c54fb01b0ac69c62 Merge branch into tip/master: 'x86/tdx'
+
+--===============3746900772859442344==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-6495ff39313d-4b2e1d6aed1a.txt
 
 a06ba9d002b09160f99b19996ea244726765811a tee: optee: allocate a bitmap for all valid notification keys
 e4284bb8eb05d78cd1d79f618bd4c931d9ad33d5 tee: shm: don't warn on an oversized page array in register_shm_helper()
@@ -333,6 +369,9 @@ f6e920828dab9ea0fedd8ed91cd9a1d22c68e10a Merge tag 'io_uring-7.4-20261210' of gi
 9c5f627889ddf7b06431fb8ab99e35749466b193 Merge tag 'selinux-pr-20261211' of git://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/selinux
 a032b88320b592c08c10bd19ef08e08e811161f2 Merge tag 'drm-fixes-2026-12-12' of https://gitlab.freedesktop.org/drm/kernel
 c7e6e95444f8ce006354c276220cbcf1948d086a Merge tag 'ksmbd-for-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb
-98a681c68accf45d2a35a540b42d1428f329fa46 Merge branch 'linus'
+f4ca86e8512ed6010ab27563d360a1493c01acdb Merge branch into tip/master: 'locking/urgent'
+f7e760d93e3851a1cf66776b70a99fef55a59499 Merge branch into tip/master: 'perf/urgent'
+8d8cb842684bce8a29928f4519ac9b15c4e469a2 Merge branch into tip/master: 'sched/urgent'
+4b2e1d6aed1ae876b9a6593667d0858786e31648 Merge branch into tip/master: 'x86/mm'
 
---===============2515854520762035435==--
+--===============3746900772859442344==--
