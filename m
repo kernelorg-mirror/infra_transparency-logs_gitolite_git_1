@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0766591763625927908=="
+Content-Type: multipart/mixed; boundary="===============5398885031030530411=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sat, 12 Dec 2026 06:36:33 -0000
-Message-Id: <179705739364.1868159.11371690305332563321@gitolite.kernel.org>
+Date: Sat, 12 Dec 2026 06:36:36 -0000
+Message-Id: <179705739616.1868245.18193335662344592135@gitolite.kernel.org>
 
---===============0766591763625927908==
+--===============5398885031030530411==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: 64c5c62356c501766133ef244b6295b4e7a12fdd
     new: a5c7b5040ddadb9a09143b4c142680beabc62dd9
     log: revlist-64c5c62356c5-a5c7b5040dda.txt
 
---===============0766591763625927908==
+--===============5398885031030530411==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797057387 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797057395 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797057387-427775a25b5f65e6053802572f8747c4da11ab48
+nonce 1797057395-b3fa8154f25db6333a03ae380b141bed9a3230b4
 
-64c5c62356c501766133ef244b6295b4e7a12fdd a5c7b5040ddadb9a09143b4c142680beabc62dd9 refs/heads/char-misc-next
+64c5c62356c501766133ef244b6295b4e7a12fdd a5c7b5040ddadb9a09143b4c142680beabc62dd9 refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsc62sbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+aU8QAJnz+lcwt3Kgckt6MSVm
-Du//J/1xfYRoaAy+mUGEGHHmz5cljHH2QwynYcf57lRKsf/JgzPurq0heGZQdLA5
-pPmi5UlWhab+zEbcXIwB7oHVa0X8yUdaBe9Pj+OaHOeLtif9z23c+heCcSrR9c4w
-Xtst3fqI2t8EvwOXl4yvqfvdIPd1PD8drbNzAn/85kafctyx0gSnQB63MAL7updD
-qcn7ex31u/dLlNlFamtbAQ/GZWV39j3CQ6+QH+PFIsR34Lpf6w0LxMFek4dxaF0f
-+uOdldTDx6gF22xaQNfE+h4mXvUdbx0oVJ+2tw0nRscOcFmomFAAjR0egtRDQu+r
-252z9lGT0un/nRirvE0eBUHDWDyafoZXKWDlzjcbPF3kkMDbtbLYjJhAuyA9GU32
-IN4DpjXtzG1Vrfwzx2ShHsXnyx3vxgQDy4gD1txP6PBM/KqzR1wklJHtCwa6m2sm
-85yUBorUGEyaPS67BOM5VUIomM8/0cBZHUdTJEkTHbxp/EDpEtygpXyJmGrafdkt
-JESfh4iG/+pti/gytq+nb9BoRJ08ArHww2Cel9vnXESDb8FkeJN6lAv5gO7ekY0A
-ZEUfJ8o7DdEwLuZEnnodTcv8rmDtuCegl4+JdUe+/EX+ssvSeft90FyVPE3Ticen
-RrCKcXU47IS/vUDH6Yr40cZj
-=CNR+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsc63MbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+LIAP/0zELiwfhFQ7pf0FCDYS
+irciximKXDNztTqAFrAaK5+qZJ09tzDVqFbK5j2Eq3MHdDtw0585EYpHzWpo6LNr
+GG/l/pHTRVBOkhAGg9aiIetZrOts9ZVpE5PpO5Keg7ySFzHvq/T4aSk1CKjUwkuf
+bsp8bwPSN6SqWizIN+OskzxT8PXmFovLhVMuOvaIYDVCAw6En9/3O9IZ4nLzMhDj
+MJteUpu6LVKTwW0cxYq8w00J3SZi2XY9XKaswl0SaOrmLRegZPDk/ItXe4uJ7o8x
+Q0YOmlCSMjm0ANEyytsDE28Iwj3ZNmEJVU1qOLk1F65E1Dn475JNiZIpL2JH2tup
+kZRkg+XO3HS/UenxBU10TmymYyEG2yMOPUKXWSgbqYjveGq1Dwb+1UQbag2p532C
+zwGyjWYFEojnUZ8CEZL6v19hs+OFmAmZsjTbijTCtuzukVofBUuSQGhmn8PhrK+A
+B3uOsFUk2HA4y2+z4ZgtUyqgig1raFLD+chNfpHAD6fmV9Trhvpu47MX9PrZfThn
+K/0DscRfNq6T4pUOKak983ed+/69SjzxQdGf4XtjUOoY7H69i/Xz9rfSOAnqsFDX
+07WpOemazhSoJeBgJNJ+isufeb7noYCdKpoJcAMSD0zg2UFuJU64r+qOlO4dFSvB
+0zvB6MRjjkNCtNkrTgKDlBzn
+=fFjj
 -----END PGP SIGNATURE-----
 
---===============0766591763625927908==
+--===============5398885031030530411==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -646,4 +646,4 @@ fe5ad0373b7440ad4f10f0a1ed7965f285902930 iio: adc: ina2xx: Avoid negative sync p
 d0ac0ed03397698072d7b3b146b75cef734b70f9 mfd: cros_ec: Load cros_ec_pwrmon on supported ECs
 a5c7b5040ddadb9a09143b4c142680beabc62dd9 Merge tag 'iio-for-7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/jic23/iio into char-misc-next
 
---===============0766591763625927908==--
+--===============5398885031030530411==--
