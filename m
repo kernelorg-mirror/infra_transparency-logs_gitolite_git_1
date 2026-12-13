@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5035855571787219443=="
+Content-Type: multipart/mixed; boundary="===============6838912353832276206=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 13 Dec 2026 08:21:57 -0000
-Message-Id: <179715011720.2575811.17283139425126072750@gitolite.kernel.org>
+Date: Sun, 13 Dec 2026 08:22:22 -0000
+Message-Id: <179715014235.2576021.7813451672298407645@gitolite.kernel.org>
 
---===============5035855571787219443==
+--===============6838912353832276206==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,48 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: f7cdaaac05969a8ac81f83d6c54fb01b0ac69c62
-    new: a7a2275e7539c180001713fd42e5b913f72b04d6
-    log: revlist-f7cdaaac0596-a7a2275e7539.txt
+    old: a7a2275e7539c180001713fd42e5b913f72b04d6
+    new: 2ad1a4fa0dfc0e66277625d135338b1f1f7f88db
+    log: revlist-a7a2275e7539-2ad1a4fa0dfc.txt
+  - ref: refs/heads/tip/urgent
+    old: 4b2e1d6aed1ae876b9a6593667d0858786e31648
+    new: e41ea187030824c6edc95e43a76f909e2deafd3f
+    log: revlist-4b2e1d6aed1a-e41ea1870308.txt
 
---===============5035855571787219443==
+--===============6838912353832276206==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f7cdaaac0596-a7a2275e7539.txt
+Content-Disposition: attachment; filename=revlist-a7a2275e7539-2ad1a4fa0dfc.txt
+
+e41ea187030824c6edc95e43a76f909e2deafd3f Merge branch into tip/master: 'x86/mm'
+2290374b933bc6d86b04b9d44f9894ccd1cc0f4a Merge branch into tip/master: 'core/merge'
+0e47b97b2c00af049da95e4a3be1878e9bc631b6 Merge branch into tip/master: 'timers/merge'
+d5a40098d221d82a9b6763df12829bc6f3d4a71a Merge branch into tip/master: 'core/rseq'
+a78d1c1e4ff60396e0aaff494f4b58a277d991a4 Merge branch into tip/master: 'irq/core'
+96db3b7d5795cf32cd8eeabd18a8cc6fffb6b7ee Merge branch into tip/master: 'irq/drivers'
+2609f86e56c731f3309bc5909d590c7eda2129bb Merge branch into tip/master: 'irq/msi'
+c6dcac869d30220c515f2e560dd29bd77694d215 Merge branch into tip/master: 'locking/core'
+d0cca101642b8027fea6d3586e340c400fea1c4a Merge branch into tip/master: 'locking/futex'
+b806138d4e127c8b5010440734742b29ff879dda Merge branch into tip/master: 'objtool/core'
+68a1fbc8405c14a0e1028386ded39b90a56c7fee Merge branch into tip/master: 'perf/core'
+541f804c41bb2ff098d527e56acb4202fe0679f8 Merge branch into tip/master: 'sched/core'
+18abb33c74069f85c776d192f9903f527b9ac5dd Merge branch into tip/master: 'timers/nohz'
+1863196e7a76c5aa3699b4d4134a4501b9a4b24f Merge branch into tip/master: 'timers/vdso'
+085a56bcea05c79e3706d05b8e04a82c36368673 Merge branch into tip/master: 'x86/apic'
+7c99653fc406e81beee00d287241ceed000a8c5c Merge branch into tip/master: 'x86/bugs'
+ff08b7d08bfaccd9729092224e0cf319029bcd7c Merge branch into tip/master: 'x86/cache'
+318822c48a87ed954744ec36637cd74d05ffdc37 Merge branch into tip/master: 'x86/cleanups'
+70391ce9236c70be8f4d91da0d6725936af5faa0 Merge branch into tip/master: 'x86/entry'
+59e7b894851dc730c10dbfaea3ea0dd52f0be195 Merge branch into tip/master: 'x86/misc'
+3c06e6a701397cd60bbb12fa263ba25a4902ab56 Merge branch into tip/master: 'x86/sev'
+2ad1a4fa0dfc0e66277625d135338b1f1f7f88db Merge branch into tip/master: 'x86/tdx'
+
+--===============6838912353832276206==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-4b2e1d6aed1a-e41ea1870308.txt
 
 1fcebcdcf1f2110800fe2b2dac5d8ca59448caf4 docs: ABI: power: rt9471: Fix invalid inline emphasis
 49f19c982f9aa802b9a2139e08d90a884a782f79 docs: ABI: power: rt9471: Add newline for paragraphs
@@ -80,6 +113,6 @@ b2b9d9a90507470ef5de629a96f9ec625c7c606a Merge tag 'perf-urgent-2026-12-12' of g
 c732d962dffb0f8f5b2f42f55221cbd3fef41da0 Merge tag 'spi-fix-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/broonie/spi
 e910bdd446db9cc35a444ecfd0f288fb66ea5b0f Merge tag 'for-v7.4-rc' of git://git.kernel.org/pub/scm/linux/kernel/git/sre/linux-power-supply
 09a36f3815fa2b8b490d085bd52abe1817fe9b25 Merge tag 'for-7.4-rc6-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux
-a7a2275e7539c180001713fd42e5b913f72b04d6 Merge branch 'linus'
+e41ea187030824c6edc95e43a76f909e2deafd3f Merge branch into tip/master: 'x86/mm'
 
---===============5035855571787219443==--
+--===============6838912353832276206==--
