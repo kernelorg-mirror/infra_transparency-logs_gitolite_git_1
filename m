@@ -1,42 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Sun, 13 Dec 2026 16:38:51 -0000
-Message-Id: <179717993181.2782241.14430773649304115063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
+Date: Sun, 13 Dec 2026 16:59:09 -0000
+Message-Id: <179718114902.2790605.9114407992364367461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/cel/linux
+user: cel
 changes:
-  - ref: refs/heads/staging/for-next
-    old: a1d39af90008e0415c95622774464e10fb81fcb0
-    new: a8859f64dc336bfd75d2bd23e428e9345338af24
+  - ref: refs/heads/nfsd-testing
+    old: 5d9c97c9246c279ff8ec28719a11d8c1b5c04ecf
+    new: af10466d5ad65b2db6a0b4c6d7a6fa33e30dca92
     log: |
-         9f73ab298a070b9e729c0194ce5d807eca53334b Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-         7bd994d91eabb16e8d1d351284185bd74799b1a0 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git for-linus into for-next
-         7a622d3956b248c2a29b7696a725a409991dc571 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-         2c280f1e0ab836cc3e5113e1d5749208a0fd490c Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/page_alloc.git page_alloc/for-next into for-next
-         bb5621ee93111e93832d446084b4f098b58caf26 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
-         a8859f64dc336bfd75d2bd23e428e9345338af24 Fixups
-         
-  - ref: refs/heads/staging/for-next-fixes
-    old: 3a314881d2d6fabf86cea1f162404c46df714333
-    new: 9f73ab298a070b9e729c0194ce5d807eca53334b
-    log: |
-         9f73ab298a070b9e729c0194ce5d807eca53334b Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-         
-  - ref: refs/heads/staging/for-test
-    old: 3c0d7931971c006af4767f20e85fa309f18f71d7
-    new: 68784161be9b7c5c6e1be441163f41ef137c9477
-    log: |
-         9f73ab298a070b9e729c0194ce5d807eca53334b Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-         7bd994d91eabb16e8d1d351284185bd74799b1a0 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git for-linus into for-next
-         7a622d3956b248c2a29b7696a725a409991dc571 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-         2c280f1e0ab836cc3e5113e1d5749208a0fd490c Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/page_alloc.git page_alloc/for-next into for-next
-         bb5621ee93111e93832d446084b4f098b58caf26 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
-         5c0e1e8a9b6bdb94774c81baffc50e64a4ebc1f2 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-new into for-test
-         68784161be9b7c5c6e1be441163f41ef137c9477 Fixups
+         305b38831e512a804165605822b6489bc161e531 NFSD: Don't pass pr_ops status codes to nfserrno()
+         390422992d16958969b27e780ed62f04cd0617a8 NFSD: Do not WARN when a cached reply exceeds the session limit
+         af10466d5ad65b2db6a0b4c6d7a6fa33e30dca92 SUNRPC: Consume the integrity header on deferred GSS Calls
          
