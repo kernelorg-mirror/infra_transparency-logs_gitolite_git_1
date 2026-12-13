@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1969714104304192993=="
+Content-Type: multipart/mixed; boundary="===============3669547885405969437=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sun, 13 Dec 2026 17:05:22 -0000
-Message-Id: <179718152247.2794792.7461583023814309831@gitolite.kernel.org>
+Date: Sun, 13 Dec 2026 17:05:23 -0000
+Message-Id: <179718152397.2794860.9332754574956467325@gitolite.kernel.org>
 
---===============1969714104304192993==
+--===============3669547885405969437==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 1bfff9916632e78274678a161cd701e73af2957a
-    new: 91c799b464eac06d46db68f7c03fa1d05ee49e72
-    log: revlist-1bfff9916632-91c799b464ea.txt
+  - ref: refs/heads/mm-unstable
+    old: 9598e09f9bf4e5985ec8d079b505fb1de7b47ef0
+    new: cf28bc2e77ef567ce79c395bb73526ad16d5f81a
+    log: revlist-9598e09f9bf4-cf28bc2e77ef.txt
 
---===============1969714104304192993==
+--===============3669547885405969437==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1bfff9916632-91c799b464ea.txt
+Content-Disposition: attachment; filename=revlist-9598e09f9bf4-cf28bc2e77ef.txt
 
 f1d14e5be4d5951f20184007e66e423bb08a031d mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
 ca06d1acbdbfb42ed3dbd0b8269ba4207fd8a64b mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
@@ -182,25 +182,5 @@ cb38452fa37bd5c761b70fb6f17989ab98f3e4e2 mm/vmemmap-optimization: make vmemmap_s
 5bdfbf9538959b2f57878237cf8cb11936994552 MAINTAINERS: add vmemmap optimization reviewers
 c19c7d7f48000332a8d1c4ac9cb93a7eba36f4fb powerpc/mm/radix: map only the requested vmemmap range with base pages
 cf28bc2e77ef567ce79c395bb73526ad16d5f81a percpu: skip sidelined slot in pcpu_balance_populated()
-e089c416d25207da89c151d2ed8c19034ba9b990 userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect
-0d7944fbd669afaa3e93ab011bd2326d7fbdc230 userfaultfd: don't wait on a missing entry for a write-protect fault
-5aba97c262720bd695773bf9edbe6c245ea8bd97 userfaultfd: don't wait on a missing entry for an RWP fault
-4f979109d7dc5af9862f702ecc4ab148012aa8e0 selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker
-5f5e18b41a3bee559522cfd09212a05fbe303941 userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker
-c5ab32fa9c0c9598de45b1ba05023800d50e8bdd mm/zsmalloc: pin the module once its movable_ops are registered
-5ce1a4b4e94b942ae2a8ed1ac5d5e47aebe4647b mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages
-d487a430e828d4c400c060dedb7a1288a30bc387 mm/mempolicy: mbind: don't test pages against a relative nodemask
-4ff8df27a84698442816f7fef2ff6afd13759ecd mm: make page-table allocation orders generally available
-7f35e5e45ab50fab89f590a027318bf1a9ec8cce mm/sparse-vmemmap: honor page-table allocation orders
-c88f01d8338cac018531de0fcf3441e9989534be mm/kasan: honor page-table allocation orders
-a3d99f4db23168179e505c8d201f40e7f56b90b1 s390/vmemmap: Use the generic vmemmap population
-3ddff56791fbc02dc40d1f5e05ee7723fc1c21a2 mm/hugetlb_vmemmap: add hooks for live kernel page table replacements
-36af03c1bc170e2e36a2555d88f51a7d4e73ecb0 s390/pageattr: add helpers to replace kernel page table entries
-9a32a93c2eced9b2890b8df54d1152c3f29cc01c s390: re-enable ARCH_WANT_OPTIMIZE_HUGETLB_VMEMMAP
-d34d03ab54bf871a6cce968bd3de50a6eb0bbb0a selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-b5ce349fe8b160a077d8b6b80b22d676f4c4574a selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-85dcd91332aa9f5d81ff0c6413fad8bd8b6263a3 selftests/mm: restore hidden hugetlb reservation scenarios
-a89667c3ff04febb9699a385ed9d0c4e4b3bb858 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-91c799b464eac06d46db68f7c03fa1d05ee49e72 alloc_tag: do not remove /proc/allocinfo with the codetag lock held
 
---===============1969714104304192993==--
+--===============3669547885405969437==--
