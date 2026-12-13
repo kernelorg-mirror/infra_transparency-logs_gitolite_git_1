@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Sun, 13 Dec 2026 23:36:46 -0000
-Message-Id: <179720500627.2981091.10650198951521978194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 13 Dec 2026 23:37:12 -0000
+Message-Id: <179720503224.2981202.15411290543517650044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-user: agruen
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: groeck
 changes:
-  - ref: refs/heads/for-next
-    old: 8d870a9d33bb073e92a7b0ce8bfd9a91ef8de015
-    new: c09d6d901b3e36276bfc605435cf34b3fc84621d
+  - ref: refs/heads/hwmon-next
+    old: a8bf1c5dd63109987586c108e0702e6e6868eddf
+    new: 912abfdbb5a94413758371488dbcc66a8caabd78
     log: |
-         c09d6d901b3e36276bfc605435cf34b3fc84621d gfs2: validate lf_depth against inode depth in get_leaf()
+         912abfdbb5a94413758371488dbcc66a8caabd78 hwmon: Add Razer PWM PC Fan Controller driver
          
