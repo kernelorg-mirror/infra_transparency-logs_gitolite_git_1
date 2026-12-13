@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4148444439576010297=="
+Content-Type: multipart/mixed; boundary="===============1022974938434413430=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 13 Dec 2026 10:55:12 -0000
-Message-Id: <179715931279.2639973.6191929985654271451@gitolite.kernel.org>
+Date: Sun, 13 Dec 2026 10:55:24 -0000
+Message-Id: <179715932426.2640047.15960008657522146142@gitolite.kernel.org>
 
---===============4148444439576010297==
+--===============1022974938434413430==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,77 +16,47 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 75220eba33990c7acf3c66c8035384adedf64bc5
-    new: c283b6cbdd9cc1c8e658d629297abf7a8a309273
-    log: revlist-75220eba3399-c283b6cbdd9c.txt
+  - ref: refs/heads/char-misc-next
+    old: abf7d1bda549c8333df9c9f9832ba70a4305c294
+    new: 335f57f6d7738985f404cc437a90fd602d6212d3
+    log: revlist-abf7d1bda549-335f57f6d773.txt
 
---===============4148444439576010297==
+--===============1022974938434413430==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797159312 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797159319 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797159311-bc3a73645729ab33bb0b3f659a9afb2a6aee1143
+nonce 1797159318-89bef7055f83fbc3c94a02155edfd220d90e55c3
 
-75220eba33990c7acf3c66c8035384adedf64bc5 c283b6cbdd9cc1c8e658d629297abf7a8a309273 refs/heads/char-misc-linus
+abf7d1bda549c8333df9c9f9832ba70a4305c294 335f57f6d7738985f404cc437a90fd602d6212d3 refs/heads/char-misc-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmseeZAbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+iDMQAMtjUp1+PzBfbfT+OmjG
-FEAqII3oolDysvLoMl+qIDWbqMvxtezMCiIACBOilDUwpPmhGp/RHz/T+G2aIdOz
-u/sk3s2F65D3dcHJ/xSj6Lbfo0fuUbhw/+jd+Huaz63ejwhIVLnpp0s7j5m/zirJ
-7D4Xlso0vSG7R970UCSqbcZXH3O8BXS/1ucgFSr9okovuq59JxYZFm4qtHoe4K4o
-uhAA62j/9ScH3ZjlX3/EE9np1oAnNeEvyV/PXe0n6NnglH5SUGt13VxlDgsiJSO1
-wbwluSOOQa/QThDfIXnlq9KDTOaNC9c7J7zLoxqGFZxFaFA738qdYco3LE/DAUgr
-soRYQDhMS89aI4Ig+89Yib6yG8g4Cd/ecv/PhxODVMBQNOgixbVu8BXXJubzl+Pk
-HBuLwRT/J7dsl7XMDcJXSmnvI067hKgnGGctAiplgvcNe4vhgTqchzbLZW0HMO/Z
-o5o+OnpYAGcbXH5WE31BdEVYAy9CeHTU6DV7JRqPZhrykQZks27LwjAUDVifxaop
-6gmmWViamK8jBX8JyLMLN/XDym+4FaDMtW/lByWkwjm0bRzhTWMWvTnO/KK/BeSg
-jYRYsL7TBc6EggqswWYslZkxX+5KLNx2F8vPYJ0oAp4Wg8e5q1iSsiOOu48JPSJE
-8eLvXcp+OejqBshlqJTblZpK
-=QUDB
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmseeZcbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0EMP/3ukIagoPZXFjPdvxNYN
+mhS83kg6AuY69dBGyOEBmLSn8PSY0Ufw16W/vGwX9j2fqqDk3nNF6JzPzoOwr3Xe
+FoxsQxkw9iENbnmoEuczJ/Xy2CTGvh/A1EPfJKs7M4aA0ZW+qy248+PMSJ+Gjt7Y
+YB7pyG//vVIEHckXJCbdgApUxgrE7U94n41eW76X2Zur/ZYlc4cpu/PXTQnFpOiq
+iQ+Y5y+gHxvfZrkOGklT15xskwJO33Pr7e/j24ErYJCVTmXGFdAH+BBIciM79Nqy
+NpfdfAE0UwpAvGnsilNWZpOjb8zLCzQsUcChl4+MKJybiiM96LcI3kloB1Ne1tJF
+fgfKCT8KWIzCmBW6GQf0KWw++sAoPhtrx1RMoZsajv9bFr3DyMhjZH6PQZPlX5WF
+aRuw1yQvWefP9ves3bxg7DLc/b3B4vdL4mIN1UPuPT1BQelWQytD6qm9Y0M5Yr5G
+uSV5mhfT147wAqbASNqjHN2NrBIUeitwiu4hK+Cia9aYieEI0iXKYGi1s8DnLofn
++tJcq5orCMFWEAl1OmyMa1e9kgVNG2ZPH24G8uyF724qDreOnY9NXDEmywB2U8Uo
+TboY74kO0mk92cAqbtaiMUlhlmGMdx2ctRTkvtGv78xtDd/AJ9WxhDMQlgOhHLA0
+yr3s3LRkgX9MYzehlJF2Ii2L
+=jds6
 -----END PGP SIGNATURE-----
 
---===============4148444439576010297==
+--===============1022974938434413430==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-75220eba3399-c283b6cbdd9c.txt
+Content-Disposition: attachment; filename=revlist-abf7d1bda549-335f57f6d773.txt
 
-ef3e21c61baa74e39a49b75318bd4541562ec43f net/tcp-ao: fix reset key lookup for IPv4 segments on IPv6 listeners
-e3bbb4b00e98b341fc76ed15128f7e5bdc8aa9f1 Merge tag 'drm-xe-fixes-2026-11-25' of https://gitlab.freedesktop.org/drm/xe/kernel into drm-fixes
-4be084ac36f95f95e21a1e39207e87326967a73d scsi: ufs: ufs-sprd: Fix vdd-mphy regulator leak on probe failure and remove
-aceadbccd428fb8e6593b27a3091d961f80225d1 ext4: don't track metadata buffers on an inode during fast commit replay
-2bad4ba5bd4ed7075c7e874cd30c52e07a74c8cc Merge tag 'probes-fixes-v7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
-40212b29a6f718d4e7fb3275cede181cb8e137cf Merge tag 'for-7.4-rc4-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux
-25faec9ce61c01fb45abf812a222c5b43c3cd5c5 net: dpaa2-eth: fix objtool warning and logic bug
-6b4e5919526f89f85b2ab6541a824ad6aacf1df6 mac802154: avoid extra skb references in RX queues
-1e277fce233c1ff913d4f8662969809dc08957e7 ieee802154: register a device type for the wpan dev
-8f382e9fe920d612e1159b8309d14be3a675bce7 net: mac802154: fix race between slave_close() and in-flight async tx
-f89a03c1e1db40791665512cf0262fcae6f52560 mac802154: Cancel scan work synchronously during hardware teardown
-e509726660dd06ce107437aecf7c106c9d3fc1e7 xfrm: interface: drop non-IP packets before pskb_inet_may_pull()
-552253ba07f65a23689423aabede8e56bf1b64c0 net: xfrm: interface: restore dst_orig on every xfrm interface
-a914eda8aad70a9994a2ed326db4c09bc24dc101 xfrm: iptfs: make room before copying a continuation in reassembly
-092207b6f1b6da952d9fd71aa92a5215e20bc6c9 6lowpan: fix netdev_priv() type confusion in lowpan_event()
-1213df0bc5993e479706c5eba5830243d778f164 xfrm/compat: pass on the translated length of a socket policy
-680451326592b1c6e37197f6deaac34bd65f5d8a ieee802154: look up the wpan_phy dump ifindex in the caller's netns
-95f8663344549635ca33a5c7448139378f912ee8 mac802154: validate pinned interface before beacon transmission
-006dfe9c1d686698e76c72872dac22d3962a9ece ieee802154: keep the original error after a netns rollback
-b2c0ed45f1eabd449b569b0b8d9f1ab0b46164a2 mac802154: fix uninit-value in ieee802154_header_create()
-4022afee311607fcc7b18baa30c5fc4b03802bf1 mac802154: free a replaced child
-b6148aaa5eb5b9f5471cc215f37eafb1299afe1c mac802154: look up children by extended address
-8e324d767bdc5ab38b0e1e921e786ff9ea514188 ALSA: timer: Protect the slave instance flags with the timer lock
-ddea524e437eae0d5581482a90565b4c1e6d4b24 ALSA: pcm: oss: Refine slave hw_params after setting format
-285ca329ad4bfc32d0f383340c40a40c8157ac7c tls: don't hide a queued KeyUpdate from poll()
-d26b244cdec331b987ae2202ef23c92ab43a8afe selftests: tls: add a poll test for a queued KeyUpdate
-4ef60251fd9142ddce4b3236f3cb1ea2e4f3f1fa Merge branch 'tls-don-t-hide-a-queued-keyupdate-from-poll'
-686b8dbcedf8773dc505f9f315a0551c0bca70a3 tg3: Don't fail probe if 31-bit coherent DMA mask is unsupported
-70e57e1255e06fd7a22d45dd2bf854200fcbd575 tg3: Skip management FW version when APE firmware is not ready
-0323a427052447e2c41c650fc98a6c04bf417e5d tg3: Fix heap overflow in unbuffered NVRAM write path
 6fa8b41044484c3c59a28b3b380613ccc0e69d40 Merge branch 'tg3-bug-fixes'
 18817028301de963a3a25f6d7d652d1d3b79f570 arm64: fixmap: fix missing break-before-make in __set_fixmap()
 4ac4766e93f3873844ce4522d84c95e67f6dd2ad cgroup: Fix divide error on long fractions in cgroup_parse_float()
@@ -206,7 +176,22 @@ da4a53461d46577545bfc6533a2f039e3f525b14 bridge: mcast: Fix source list rollback
 dac0fab3a9dd36dfbae2d956176dd6a77e640ec8 mmc: core: clear MQRQ_XFER_SINGLE_BLOCK for new requests
 8dd87427ed90d53f4dc1787948a1124d5e219bc1 MAINTAINERS: Add Luca Ceresoli as bridge maintainer
 c4951075e3e0e94ec928f8bd71587840c8c5f806 mmc: core: Mark the end of a truncated scatterlist
+85f055e32e9fdb2059a281d2898666c442f839b7 misc: fastrpc: fix NULL rpdev dereference when session alloc fails
+3679721130657e2efd060b459e939cb070c375d3 misc: fastrpc: fix init ordering race in rpmsg probe
+e8ac43ce9e5e4e700ae6ecb627c631ae44a0f0e2 misc: fastrpc: remove dead context drain in fastrpc_user_free()
+5cb8f2410bee3fe47bb152d0878cfce0ed716930 misc: fastrpc: drop the DSP-response reference on channel removal
+28b1f55cba430c0a73e57bcff71cf1dabd511332 misc: fastrpc: fix context leak and hang on signal-interrupted invoke
+f116b7202308edfe857ce95e9de5f806fbb6448e misc: fastrpc: avoid duplicate DMA mappings in fastrpc_create_maps()
 28c026de19715af0cb170e067277bbfbd4e56c3e memstick: ms_block: fix double free in msb_ftl_initialize() error path
+7187db20e64b4413f1faba73d81fb3963a4ebea5 rust_binder: report EINVAL for unknown handles
+861ecc8c78417e3104f3206f1bed82bf461cf591 rust_binder: treat ESRCH as BR_DEAD_REPLY instead of BR_FAILED_REPLY
+5ebc1e7ee2e906e93bba17e74de264f92819e348 rust_binder: make work items of a deleted node a no-op
+f19e5829337a6fe5a7628581c70318997d82360d rust_binder: validate handle in get_node_info_from_ref()
+b8c17faca445929c3c5218ffc371c11ef89faf3e rust_binder: read u64 pointer in BC_FREE_BUFFER
+fdb387a46ff62d49b7039071cc3749e1eaa62281 rust_binder: clamp write_read buffer sizes to usize::MAX
+c66120d823fc0d39e54e4191704fb18236422730 rust_binder: reject transaction sizes exceeding usize::MAX
+b426d7e0314b379b45669e169ac52aa9a2fbc142 rust_binder: align scatter-gather buffers to u64
+89f33682b2c34b12b3a7a549ba94a808f0c7c98d rust_binder: use u64 for node and handle reference counts
 e950f467b8adbfb2f460d9b9454280cdbf597885 drm/ttm: Destroy the ttm_tt in ttm_bo_move_null() when it's no longer needed
 f904000c6cd503a7c81c6424dd6bbcccc4043bee mmc: mmci: do not count a data CRC error as a complete transfer
 ccb009260323af2b18b7b51cfcbd09938d7d7b97 mmc: mmci: stm32: release the delay block before enabling it
@@ -594,7 +579,20 @@ a7b1e45bed662a5b8292e3242129d76522de7dca dt-bindings: pinctrl: qcom,mdm9607-tlmm
 69623df21da0b0f429af1bdad8465c0f29346a91 drm/panel: raydium-rm68200: Set prepare_prev_first
 4b11f7eec892cbe1cf8cf45df3cfa6f16cd163e1 drm/bridge: lt9611uxc: read the flash back in read mode
 c8b47ff592436c2dabd8001c6a5e653f80a40e64 drm/bridge: lt9611uxc: report a failed firmware update as a failure
+f71224d54dde7448e81932b0b1d1a054367787b0 slimbus: messaging: hold lock until transaction is completed
+177918ccb90a468fd9b0890b507990278851a03c slimbus: qcom-ngd-ctrl: Fix potential DMA buffer leaks on teardown
+9ebb9064ed8d9532e0f47d2799e6b89c7f2874d7 nvmem: layouts: onie-tlv: check both field header and value bounds
+93d898d682dd0e514dde9ed3af95b0cd81fa1574 nvmem: core: validate DT cell bits before allocating the name
+9ac1ad9f9554c88ddfddb29f268387a4314575f9 nvmem: retain the provider node until device release
+d759798a716ffb504e024b545158d74ade6ddb4b nvmem: drain keepout and cell post-processing accesses
+cd6984bf99b3448ce9f016c31eb5fcea62931319 nvmem: exclude disconnected providers from callback admission
+33747691a4bf6d7caf2bb8e5568984dcc1a41ae9 nvmem: release write protection when the provider disconnects
+ba4b6b9b589e60f7e5d39f03b7bd2636781fbf45 nvmem: airoha-smc-efuses: Fix the SMC function ID for eFuse read
+b7fda3af3d58f99f17b1d4503945f6174b6ae93d nvmem: imx-ocotp-scu: assign nvmem_cell_info::raw_len
+ae35ac13e1a527e9daae791598cbb1c11e0026f9 nvmem: core: reject reads and writes beyond the device size
+7d30099b8b784aa9c4b6505317ebd0c45c0bf57a nvmem: sprd: fix out-of-bounds read in sprd_efuse_read()
 b6c8f45ed340f00bf2004d407cf7316fe3e24c48 pfcp: drop packets until the device is initialised
+d2aa638ce2187b0bf32a7027316b3c1701885d53 misc: fastrpc: make put_work scheduling lock-free
 4d6d0a4639a335df10598e6a4373299bc3f167c0 gpio: tc358762: fix reset gpio handling
 62c98fa70807dfdb5f75c714a879cea1ff5eed2c Merge tag 'linux-can-fixes-for-7.4-20261201' of git://git.kernel.org/pub/scm/linux/kernel/git/mkl/linux-can
 0f48b1d42710f417bfb005f776423cd740ca86b5 net: fix xfrm_state refcount underflow and leak in skb_ext COW
@@ -902,6 +900,7 @@ daf7d8b87efeff8241bcfb6115fdaae6bb6765e9 Merge branch 'tun-tap-fix-use-after-fre
 0c19b9aaa1344cc79766d4cb97ce5688f191c087 Documentation: gpio: virtuser: list the accepted direction values
 62a62abea3150f4ada4bda942e5b520a3c54dad1 net: ethernet: mtk_eth_soc: reset dma_addr for every RX
 948b5510768d82e9578ffcc7ecd1817c42c665a4 ata: libata-core: Quirk INTEL SSDSC2KB480G8 max_sectors
+75220eba33990c7acf3c66c8035384adedf64bc5 Documentation: embargoed-hardware-issues: remove Konrad from the document
 748d6366ed6bd93dd4e5d0023b285ecf056e9d04 net: reset the mac header in __dev_direct_xmit()
 67d7d9d30d976a1f72cdb993e1a19fedbcfc585e xsk: fill in header offsets for TX checksum offload
 654084d994427e8c77dad06a906f851b4c1759c3 Merge branch 'xsk-handle-two-header-issues'
@@ -1081,5 +1080,6 @@ dca8b0f27b470ee69dce16b85489cc47de721865 Merge tag 'trace-v7.4-rc6' of git://git
 3f761cd67111a493baad50186d4661134858afe9 Merge tag 'usb-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb
 609b219015c0351c774ad3057ea26766a0ae0315 Merge tag 'tty-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty
 c283b6cbdd9cc1c8e658d629297abf7a8a309273 Merge tag 'char-misc-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc
+335f57f6d7738985f404cc437a90fd602d6212d3 Merge commit c283b6cbdd9c ("Merge tag 'char-misc-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc") into char-misc-next
 
---===============4148444439576010297==--
+--===============1022974938434413430==--
