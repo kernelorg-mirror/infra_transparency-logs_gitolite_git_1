@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5501910487315826558=="
+Content-Type: multipart/mixed; boundary="===============7621336712474449763=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 13 Dec 2026 10:49:06 -0000
-Message-Id: <179715894671.2635711.9362561754117373479@gitolite.kernel.org>
+Date: Sun, 13 Dec 2026 10:49:09 -0000
+Message-Id: <179715894917.2635792.11027974205225937358@gitolite.kernel.org>
 
---===============5501910487315826558==
+--===============7621336712474449763==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: 8485e6d3095de76c17aecdc2019f8ecd732ac709
     new: abf7d1bda549c8333df9c9f9832ba70a4305c294
     log: revlist-8485e6d3095d-abf7d1bda549.txt
 
---===============5501910487315826558==
+--===============7621336712474449763==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797158941 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797158948 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797158941-14c3b5e636aa4d20f11023c8f25ffa82090f60b1
+nonce 1797158948-be586dc77bee5f44808f9fe4696cbd4ba806f8c8
 
-8485e6d3095de76c17aecdc2019f8ecd732ac709 abf7d1bda549c8333df9c9f9832ba70a4305c294 refs/heads/char-misc-next
+8485e6d3095de76c17aecdc2019f8ecd732ac709 abf7d1bda549c8333df9c9f9832ba70a4305c294 refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmseeB0bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+sQYP/1xMqApejL7b2u9cvN1X
-ViTAS7RJKFJjbZ1j6obUGaHNv/ynu3hUTOntuNRXSIq/YhcyRBXicyGVcZHO7OCX
-mPD2E+P9J22D3KCKdJ4wmSXle+3aEsHqa45udSTT6M4fJVnYrc2Nz+n9nFG0ydMc
-mQO+c/Z4FAijf34dWoPwJzb/ME0eHs7gNizR9xIihjn/PRfFAaMk3VDIAmRefoZU
-EwdiD39j3eQR88nZhtrLzoKbclufNcay/YLrIIAEkE+GBRe3UU+CPF0vs48K99I3
-5xhZ14avytS0t2iZfqMT8pURAKx3liWPVKmrKSIBQ6R5zZZDsRWf7kaVIV37B7Qs
-iYc7JTtiQeJuLCqtSNWYBqigmvaJE72rLrB9PTzeLh4H3O4kc3WRDzpIwpHZKrio
-b6lRQD9VI7fy5xwifeJa5wDfKhg+N5GUI7RegOpPjjPk/xPAlMUOroA8uB1Tmm2o
-k0qzDCQHLoYl4eD61mOkECT3OenQTQmZhvqC6IP/clA2JZLNio6/EADHvdap3FII
-R8H+XQDgMqBnoEawXF6QQ9EEdfeHNVHFXxYXSdDT4MpjCvNMP5YFGd1LDzMu+Dkn
-YzfyZW97LTdkeKD/+cAHQY34O2qUI/JPLaEeuFeRu0Oja07/6H7B9exxCdkzv161
-eBA6KBbBIA951pFvK6QSJKtV
-=ZdP7
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmseeCQbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+qTIP/AqbX6jR92lX/UJNEeRk
+cyNzIauipMQdsBjkoVxqsqt/RfnXaDDn0Tpyof4TUy9bR9GfugBlf2vh38LGh+2e
+0E2xjN7p62bQi7QEPr8CAROz6eIulSeD6J0CBYYEy03Li5c6f7f07AVp1O/p5Axi
+vKLb53/hS+nKiuFSeKO6MKZaxY21MB8YV+QjfLUatC2gIPSLyi1JhRoi2FvpmtgE
+lTScZ9naMAQ/7MQyT/kRzmaloGaTJju7k+5qWxfb27pvmpze6uLxXhQJfQumw8Gp
+Z5+0syKFMigou5qtTrKrHC49BnnlqvrsW2p32PKuIsbqC7ppxwj8qIzayL2HhkBF
+ZOTYJYUB7XLeYS286NX6BPj8ICKA4YZK1ZP4Z/+men76AVdIoeHYzyJAi9A/Kz2h
+fp715yETqk4XYH0FDaz8j9EYWKSXFLEUdid3YVVFCPKe796Y9uIJsZIuuImjSu9R
+9wzc40gK3qXzOfEO1hnLBv8+dd3BikWhFz3vNW9hWW/8L+fWDELc1j23qmHZWPyY
+m90iWpH/ZAzJnMRlHwFW45arvLL4D7wN3pDO1Hp/e9JI6oMLIbIHHAA9bKmTNnZV
+UhQA/FGpHGVH/BudtroJ2tF5hcf68Tge8e5dVVmtjIt8FXKTw+qgoF0gwFSVjF2Q
+Hvg0VdUVm1aNuHWk4Vas3hmF
+=izeK
 -----END PGP SIGNATURE-----
 
---===============5501910487315826558==
+--===============7621336712474449763==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -70,4 +70,4 @@ c1d8ed37bf1b82c83c10a390890609e1165bdca4 bus: mhi: host: pci_generic: Avoid grac
 2e0e254f096341899320821cfac61cb0a2f1e0ea bus: mhi: host: pci_generic: Use mhi_pm_suspend_force() for system suspend
 abf7d1bda549c8333df9c9f9832ba70a4305c294 Merge tag 'mhi-for-v7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/mani/mhi into char-misc-next
 
---===============5501910487315826558==--
+--===============7621336712474449763==--
