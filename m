@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Sun, 13 Dec 2026 22:09:12 -0000
-Message-Id: <179719975266.2943641.12616146386356734960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
+Date: Sun, 13 Dec 2026 22:27:32 -0000
+Message-Id: <179720085285.2951619.15335238944566482366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/i3c/linux
+user: abelloni
 changes:
-  - ref: refs/heads/master
-    old: efe0c648acea7c446a2d11cfcd90ed398642a4ed
-    new: 23a138ce5f0ac2b1c17951531e9dcdd1741216dd
+  - ref: refs/heads/i3c/next
+    old: 7e0cef0dcbe0c561f09e8bbb950617ac36fb7dcb
+    new: 4fdd9e7d00509d3916f005f1d465763627a60ec2
     log: |
-         f881d425f4caaa2f02ef997bc271aea2c183c39f foo
-         e4697e46bb6e7af89952b3a544c0a0cac1013f80 foo
-         55db47d530efd964708efb502acdcc9bc14db604 foo
-         23a138ce5f0ac2b1c17951531e9dcdd1741216dd foo
+         37b0e026729f811d03dd1c18fe0e360341af2739 i3c: master: Release fwnode reference of I2C boardinfo at unregistration
+         ef29720e223621011ee8cd184f95db541fe75324 i3c: master: Give I3C devices their own fwnode reference
+         c4bb0b3bc9c57b9c07160d6388d80d1b9706be4a i3c: renesas: Fix MDYAD(x) field length
+         9b818cb962f42492b49bb4d41a57139813615b23 i3c: dw: limit the DAT depth to DW_I3C_MAX_DEVS
+         545e1e531bab5c50af3f952e39ada7bee7d93338 i3c: renesas: Fix zero I2C SCL rate on pure I3C buses
+         a4e742e0dfd18131632ad700263975e2298f94c4 i3c: renesas: Drop comma after OF match table sentinel
+         4fdd9e7d00509d3916f005f1d465763627a60ec2 dt-bindings: i3c: renesas,i3c: Add RZ/G3L support
          
