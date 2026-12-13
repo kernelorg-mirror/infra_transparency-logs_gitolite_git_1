@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 13 Dec 2026 15:45:37 -0000
-Message-Id: <179717673703.2760525.1822405109183801907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/trace/linux-trace
+Date: Sun, 13 Dec 2026 15:54:02 -0000
+Message-Id: <179717724215.2762873.14892003107543664012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: pabeni
+repo: pub/scm/linux/kernel/git/trace/linux-trace
+user: mhiramat
 changes:
-  - ref: refs/heads/main
-    old: 091fd658d7b2db6de0536e994f9ad76f1dc40731
-    new: d18d88d15a68e0631edef720fdd6456758bdf7ae
+  - ref: refs/heads/bootconfig/fixes
+    old: 2676023f151e6dcec9c5cb7e5545543ac7d4bba3
+    new: 8a0224da5f808694b1fd0d00e26f0c8dcad179b5
     log: |
-         968c6a5a7d832ded607e56632f7e6cc101c6e142 idpf: Fix vport IRQ name leak on request failure
-         e2f982de55b0eeeb8df05412f39158c169ea99e2 idpf: ignore Tx timestamp replies once removal has started
-         4ab1095faaae0f63334423b8044727c6ac5808d7 idpf: ignore link events once removal has started
-         2d03acea61cb79ce97a2a3ea32f5f44695130b13 idpf: keep the mailbox up while tearing down vports on shutdown
-         a190340ae1fb379b6ff34d9501ead9316e8b9022 idpf: fix use-after-free in the PTP auxiliary worker
-         2d63b57b3d829555ae8f91c97364069d4a5d067a idpf: release PTP before freeing vports on the init task error path
-         d18d88d15a68e0631edef720fdd6456758bdf7ae Merge branch '200GbE' of git://git.kernel.org/pub/scm/linux/kernel/git/tnguy/net-queue
+         8a0224da5f808694b1fd0d00e26f0c8dcad179b5 tools/bootconfig: Makefile: Create destination directory
          
+  - ref: refs/tags/bootconfig-fixes-v7.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 451e36b0483e85c0a2150835d40aa314a7c102c1
