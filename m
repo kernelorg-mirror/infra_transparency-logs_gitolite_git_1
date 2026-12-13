@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1022974938434413430=="
+Content-Type: multipart/mixed; boundary="===============1655275852085518276=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 13 Dec 2026 10:55:24 -0000
-Message-Id: <179715932426.2640047.15960008657522146142@gitolite.kernel.org>
+Date: Sun, 13 Dec 2026 10:55:26 -0000
+Message-Id: <179715932698.2640127.15765828799432931962@gitolite.kernel.org>
 
---===============1022974938434413430==
+--===============1655275852085518276==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: abf7d1bda549c8333df9c9f9832ba70a4305c294
     new: 335f57f6d7738985f404cc437a90fd602d6212d3
     log: revlist-abf7d1bda549-335f57f6d773.txt
 
---===============1022974938434413430==
+--===============1655275852085518276==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797159319 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797159326 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797159318-89bef7055f83fbc3c94a02155edfd220d90e55c3
+nonce 1797159325-6c8fc5bcc3c3c1889a50c01fd4943bd709a557ce
 
-abf7d1bda549c8333df9c9f9832ba70a4305c294 335f57f6d7738985f404cc437a90fd602d6212d3 refs/heads/char-misc-next
+abf7d1bda549c8333df9c9f9832ba70a4305c294 335f57f6d7738985f404cc437a90fd602d6212d3 refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmseeZcbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0EMP/3ukIagoPZXFjPdvxNYN
-mhS83kg6AuY69dBGyOEBmLSn8PSY0Ufw16W/vGwX9j2fqqDk3nNF6JzPzoOwr3Xe
-FoxsQxkw9iENbnmoEuczJ/Xy2CTGvh/A1EPfJKs7M4aA0ZW+qy248+PMSJ+Gjt7Y
-YB7pyG//vVIEHckXJCbdgApUxgrE7U94n41eW76X2Zur/ZYlc4cpu/PXTQnFpOiq
-iQ+Y5y+gHxvfZrkOGklT15xskwJO33Pr7e/j24ErYJCVTmXGFdAH+BBIciM79Nqy
-NpfdfAE0UwpAvGnsilNWZpOjb8zLCzQsUcChl4+MKJybiiM96LcI3kloB1Ne1tJF
-fgfKCT8KWIzCmBW6GQf0KWw++sAoPhtrx1RMoZsajv9bFr3DyMhjZH6PQZPlX5WF
-aRuw1yQvWefP9ves3bxg7DLc/b3B4vdL4mIN1UPuPT1BQelWQytD6qm9Y0M5Yr5G
-uSV5mhfT147wAqbASNqjHN2NrBIUeitwiu4hK+Cia9aYieEI0iXKYGi1s8DnLofn
-+tJcq5orCMFWEAl1OmyMa1e9kgVNG2ZPH24G8uyF724qDreOnY9NXDEmywB2U8Uo
-TboY74kO0mk92cAqbtaiMUlhlmGMdx2ctRTkvtGv78xtDd/AJ9WxhDMQlgOhHLA0
-yr3s3LRkgX9MYzehlJF2Ii2L
-=jds6
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmseeZ4bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+VYsQALE6dNN1HUlOS2/ShpnQ
+/lxlWDyXWw9yJBYuLjInGGOAeiTGQNSubggdLapmD6wF/1RxbaE/bKC62W5yMNKm
+kvD1dhSUbvDpCewYWth4WLsNT1bt/Ss8FO1Qthza9jA4nwt3BEA67Qno+0YdAQXg
+oCEseLPDLejklfpeIVWZScvBX73+mALgEaQyadxhLKmsLJX6gLTWqoDetDhtP8+q
+wdTX6AUEjjeA9Viofow8BWWLLJbXih0Hx3ijKOa3vGm8s5M3b7OxxmjCQv1jriew
+vX8PlFbS7KX6ADt1kbkWVHIqK4z2weqQjSUWEAaNni6Q0GvOOnDH0WzhDOf9PDzE
+sjo9DpwQ8ufkq6G4RLRqozSMgGv/lh1DfAhEJ5HZa1+wOOtJkLjS0szNxzeb4wOk
+n378+Ye8vdtY+8elgVKF9+1zvFXkTl5gEco9Gb6PXx3KJ9f3M5g21hpG6Q69S4/5
+UpIg/8afzsu7ULK8f//1CksTxxmCBP7jtrZTCStzZwp4QrZThQ07fX+Mwrv/BRcs
+GLocQiUEMWSEsL51mGPp53HFkJeZKzxme5qXH39UQ4axihw3zhyfo5EfWJjm//rP
+FIqHZYnkc91LabA0Yxi3m/lZtD/D8+bK/hStLjSR508ALtCroV4SLUSDAhV1Dt38
+i67v5KVAKMnL0nLmqX5X/L6F
+=rb2+
 -----END PGP SIGNATURE-----
 
---===============1022974938434413430==
+--===============1655275852085518276==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1082,4 +1082,4 @@ dca8b0f27b470ee69dce16b85489cc47de721865 Merge tag 'trace-v7.4-rc6' of git://git
 c283b6cbdd9cc1c8e658d629297abf7a8a309273 Merge tag 'char-misc-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc
 335f57f6d7738985f404cc437a90fd602d6212d3 Merge commit c283b6cbdd9c ("Merge tag 'char-misc-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc") into char-misc-next
 
---===============1022974938434413430==--
+--===============1655275852085518276==--
