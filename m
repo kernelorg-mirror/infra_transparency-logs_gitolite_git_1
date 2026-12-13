@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8311999876117394149=="
+Content-Type: multipart/mixed; boundary="===============8962633749210854219=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Sun, 13 Dec 2026 14:34:58 -0000
-Message-Id: <179717249855.2729874.9101948953410345105@gitolite.kernel.org>
+Date: Sun, 13 Dec 2026 14:35:53 -0000
+Message-Id: <179717255306.2731678.14101770710878315167@gitolite.kernel.org>
 
---===============8311999876117394149==
+--===============8962633749210854219==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,46 +16,46 @@ repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
 user: krzk
 git_push_cert_status: Y
 changes:
-  - ref: refs/heads/mem-ctrl-next
-    old: 9e21906a85bdc79ede434a30ed77f5c42613065f
-    new: e9f1c2dc354b19bfa2809e8348bdadc935eb89b5
-    log: revlist-9e21906a85bd-e9f1c2dc354b.txt
+  - ref: refs/heads/for-next
+    old: 1cdd9004df826e4e06b935696dbb9da23cfd5787
+    new: b62731d8f7761379e3b194f37eaa9f0f6167a209
+    log: revlist-1cdd9004df82-b62731d8f776.txt
 
---===============8311999876117394149==
+--===============8962633749210854219==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher krzk@kernel.org 1797172496 +0100
+pusher krzk@kernel.org 1797172551 +0100
 pushee kernel.org:/pub/scm/linux/kernel/git/krzk/linux-mem-ctrl.git
-nonce 1797172495-a9a87b14aa37d9a4d41cd09dd47fd2ed0d6cad1a
+nonce 1797172550-208d1cb469fb99676a869f60323448e93e969869
 
-9e21906a85bdc79ede434a30ed77f5c42613065f e9f1c2dc354b19bfa2809e8348bdadc935eb89b5 refs/heads/mem-ctrl-next
+1cdd9004df826e4e06b935696dbb9da23cfd5787 b62731d8f7761379e3b194f37eaa9f0f6167a209 refs/heads/for-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmserRAQHGtyemtAa2Vy
-bmVsLm9yZwAKCRDBN2bmhouD1xGJD/0dFGrO49Kc9Msv7qLGa5cgaKB+LAZyEj6O
-1zh1d2+HJQIckzTOXbIKA4PpxjGkS8vFdq5JHiK86dBx4UvHd9DAXZ+ct4J2GKaZ
-lGpuDiP3y+jQnzzQeZ7XvNZbq/UNdeBavqeACRWEK7sFGp8zTVDfofC7bHBH0kM2
-6y3BqLFH9fBf+qVCeY16/x86kDqX6GGsLgF6FnNBzwGqp3L4MBgL4cpAOjSOUsxP
-KXYqj7e6CxNizSfK2ExPXgyRvZh6kB3R2gTp2qBPBS88nFlzDMVyiMaGyLNFlDIo
-OVYC+fB64wMHvooyI8lUj1ZhpCci05i57+WFhQ+Q5JhTIc1+PbB7xrIxUoyKvYvl
-Y0rVISQeYCzO/Lj2XakpNutmvbpwcl5QeZ0ftQI03Ds0J+xfm9M26qvux9/JkXC4
-egyvm+7Cg1At79abvd5JN7cS+46C75FQWMuTVahe95tuUwYeYmR5fGrLRpe1DnHa
-o1cBDsXQK9Eyw0yMv3ntTXK3oV84JQpTkFvICFFdDxchhsPGeyWTpcIruoDZs6w2
-e+qO2c24Eszw6PFGuP0/cIthV1dFfNzbxcSdSkZ/cSfsbhbOWSdbZq56p2zPVtml
-io6XAmevhHa8flCjc5+bQcPW8G+kqdhjYAv94+SiU++g8Hy4x1yO3VlrsveDuFiK
-8e6cqnU8xA==
-=3oXI
+iQJEBAABCgAuFiEE3dJiKD0RGyM7briowTdm5oaLg9cFAmserUcQHGtyemtAa2Vy
+bmVsLm9yZwAKCRDBN2bmhouD1wPED/97KzAPX3IEFDch6eAMmZvBu93x9jJ0p7//
+4P7rTFQ6qTwRQnfoejDtyuP/ckrQnGvPYIsgk4fxVu8iQ2juEcKROsFoUj/Mbgvv
+MqN2XrmBCAXld/vyrh4K9DmaQST/nwEgQfqyGJLl+A+E/B3Yc78dJqpC0kDi2Eqh
+yUESs1OzdW1Lw7vMA5V+gfG4CIY84/suhF0olTvv2h5UPicXpd6XSfl/9/X3uj0S
+J55CFciKXaqqPMo5OR16lOCwKVtS6ndynRYOfGNJl9JNnQ1r88+kA5wrmMc2+Hjz
+k+3u2ne1adRBcGuaaUpCfJdv/Cz/rUf0t0eW4JHb9UWWvzJg4bKwKhqrxX+SeKIl
+4pAPgSxuNEmG42MSZAqdPEBLhRhSeO39Ka52z2f5BNubdMdQF6/2Sg/kiBhMVtme
+i/Gqd3gmIyW7KW4HYtCdOaZvAMpEyXsgmzeBW5VkHhuKXbnsYgIgJwbjG0ou2QCW
+z0NOXCoMAeFXwGVaXTDzir9xfaP6ecrM+mqyMCpJS/dbwEKNz/02eCPW6JK2rjSW
+HkDY91MxLyVAnp4oSjYYPqQqPZJPHdip5RibiTrmtSYFmW0EyFiwimplfWjJ90ZK
+6ujs7tcXgGK7mDShmQzv1iw4j428L9n5GaQP2ikn+ymTUkuctloSof+fyftpuC+a
+PeAaYKMUmA==
+=bXcv
 -----END PGP SIGNATURE-----
 
---===============8311999876117394149==
+--===============8962633749210854219==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-9e21906a85bd-e9f1c2dc354b.txt
+Content-Disposition: attachment; filename=revlist-1cdd9004df82-b62731d8f776.txt
 
 5852cdf0006ff0f1d9a56f06197673d4e4270220 net/9p: fix typos in comments
 37dce65a0b4356d7ec289a5d09cece5db241c302 9p: use fc->net_ns for network namespace in RDMA and socket transports
@@ -1047,6 +1047,8 @@ e6f836ef7865fb454641febe080cf88a3c677186 Merge tag 'ata-7.4-rc2' of git://git.ke
 8a65162514fbad21a2c58ffed65f42b27e92b163 Merge tag 'driver-core-7.4-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/driver-core/driver-core
 e0d8e8de8bcb1ef7b749033b5af5518ba8df7bec Merge tag 'devm_kmalloc_obj-v7.4-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/kees/linux
 7475ea8b58616b33c04afb976cf0fbaad9dd63fb Linux 7.4-rc2
+99fd1353e1ae3fcb69681644680fe44c1936d80a Merge tag 'v7.4-rc2' into for-next
 e9f1c2dc354b19bfa2809e8348bdadc935eb89b5 Merge tag 'v7.4-rc2' into mem-ctrl-next
+b62731d8f7761379e3b194f37eaa9f0f6167a209 Merge branch 'mem-ctrl-next' into for-next
 
---===============8311999876117394149==--
+--===============8962633749210854219==--
