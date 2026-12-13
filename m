@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Sun, 13 Dec 2026 17:22:13 -0000
-Message-Id: <179718253397.2803524.4049693301752643213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 13 Dec 2026 17:29:45 -0000
+Message-Id: <179718298531.2805755.17833211540970813217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
-  - ref: refs/tags/mm-next-fixes-2026-12-13
-    old: 0000000000000000000000000000000000000000
-    new: 38b757496a5edcf5247c073522b15eb4e78ca2cc
-  - ref: refs/tags/mm-next-2026-12-13
-    old: 0000000000000000000000000000000000000000
-    new: bd2a0934553891b55b63c2153850faa1dce23f16
-  - ref: refs/tags/mm-test-2026-12-13
-    old: 0000000000000000000000000000000000000000
-    new: c9570af9d1ea446c70b407f5c8422f64c501035b
+  - ref: refs/heads/master
+    old: 9b23eebc5a2dcc7b14acaec93002e5f32512064f
+    new: 8ffe6d94d5f3574eba394d8b52f1499c09f4eb23
+    log: |
+         8ffe6d94d5f3574eba394d8b52f1499c09f4eb23 Fixes for all trees
+         
