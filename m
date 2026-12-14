@@ -1,20 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 14 Dec 2026 17:20:12 -0000
-Message-Id: <179726881267.3661875.12956834376606504899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 14 Dec 2026 17:20:25 -0000
+Message-Id: <179726882530.3661986.18150784102631226982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/linux/kernel/git/s390/linux
+user: agordeev
 changes:
-  - ref: refs/heads/i2c/i2c-next
-    old: b973fa13802e95ebaa05847ff05685ee9273f983
-    new: ed02edfd9e250f5e8616a35f8d0ef92d8da01947
+  - ref: refs/heads/for-next
+    old: ec4149350eedc06b20c41c6378da53dc5a1d9f19
+    new: 2a376bfcae7cc5789fad7b727abf70c099740d05
     log: |
-         79c87fd0ab2745f48922830fa24f804aa2ff5e8a i2c: cadence: Preserve control register settings when clearing slave FIFO
-         ed02edfd9e250f5e8616a35f8d0ef92d8da01947 Merge branch 'i2c/i2c-fixes' into i2c/i2c-next
+         1624c4127d3a9e846cd1fbf5afcfc48b90453461 s390/zcrypt: Put the opened zcdn device in zcrypt_release()
+         b84a8ccf9aba6cb7d8fb4312fdc58998ac0bf819 Merge branch 'cma-crash' into for-next
+         0dd3be7cd39c7b2d868844db375b2ba67d6a3560 Merge branch 'fixes' into for-next
+         2a376bfcae7cc5789fad7b727abf70c099740d05 Merge branch 'features' into for-next
          
