@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6229362765419035971=="
+Content-Type: multipart/mixed; boundary="===============1967219047860497865=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 14 Dec 2026 10:05:13 -0000
-Message-Id: <179724271354.3318425.8332509501308004602@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 10:06:37 -0000
+Message-Id: <179724279777.3318676.12207710630466366590@gitolite.kernel.org>
 
---===============6229362765419035971==
+--===============1967219047860497865==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,36 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/geert/linux-m68k
 user: geert
 changes:
-  - ref: refs/heads/for-next
-    old: 7e37d2f7b4a6b2a0be495755d604e50a66132f8b
-    new: 88f0641659a104c51424b96baece555d4c402d19
-    log: |
-         cbd3fa704e22e5c4b83605bb3404ba85a7b9e369 m68k: Add and use wrapper for FPU inline asm
-         5fa5c623491331bfceaa7a14dd4588d25ec66d45 m68k: Add and use defines for 68060 PCR register
-         fafe6f4bfbb52b47f1f8d0945f22ba2e43e255e2 m68k: Add helpers to read and write the 68060's PCR
-         5a7a51c91d8700782bf2aaa2381b3ebf8112e6c5 m68k: Show the 68060's PCR in /proc/cpuinfo
-         88f0641659a104c51424b96baece555d4c402d19 m68k: Handle all six syscall arguments in syscall_[gs]et_arguments()
-         
-  - ref: refs/heads/for-v7.5
-    old: 7e37d2f7b4a6b2a0be495755d604e50a66132f8b
-    new: 88f0641659a104c51424b96baece555d4c402d19
-    log: |
-         cbd3fa704e22e5c4b83605bb3404ba85a7b9e369 m68k: Add and use wrapper for FPU inline asm
-         5fa5c623491331bfceaa7a14dd4588d25ec66d45 m68k: Add and use defines for 68060 PCR register
-         fafe6f4bfbb52b47f1f8d0945f22ba2e43e255e2 m68k: Add helpers to read and write the 68060's PCR
-         5a7a51c91d8700782bf2aaa2381b3ebf8112e6c5 m68k: Show the 68060's PCR in /proc/cpuinfo
-         88f0641659a104c51424b96baece555d4c402d19 m68k: Handle all six syscall arguments in syscall_[gs]et_arguments()
-         
-  - ref: refs/heads/master
-    old: 49ae098fb83e7f2d3112994aa432a81f6f532378
-    new: 4d00c5326ed0515d611ec18551153f610a4b67eb
-    log: revlist-49ae098fb83e-4d00c5326ed0.txt
+  - ref: refs/heads/m68k-queue
+    old: 5b9e8b10f85d7e701375866d530324e34ecd8021
+    new: 4f4ac84469a4f4c189c75549add5b78fdb61a0f3
+    log: revlist-5b9e8b10f85d-4f4ac84469a4.txt
 
---===============6229362765419035971==
+--===============1967219047860497865==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-49ae098fb83e-4d00c5326ed0.txt
+Content-Disposition: attachment; filename=revlist-5b9e8b10f85d-4f4ac84469a4.txt
 
 29430956eb5720ab86a57cd1b6118eaa795bfdd5 batman-adv: clear skbuff timestamp on send
 a06ba9d002b09160f99b19996ea244726765811a tee: optee: allocate a bitmap for all valid notification keys
@@ -711,11 +691,26 @@ c967b865a59c17f94380695f066ed4d6fdc579ad Merge tag 'i2c-fixes-7.4-rc7' of git://
 ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
-c6ade92d3c75ca7b9b18c7a5aa6b1be53c406828 Merge tag 'v7.4-rc7'
-ae46596275d1ac05dc4b20bf6838315a51b3e8cf m68k: Add and use wrapper for FPU inline asm
-0410af9d9645be56d121d2806b564415d364a3bf m68k: Add and use defines for 68060 PCR register
-8cab6e1b5db3becaa932e168ba5bc0f26dd6e84f m68k: Add helpers to read and write the 68060's PCR
-3cf8d8e2d4c27c34417d7c9eb8abc54001d10c52 m68k: Show the 68060's PCR in /proc/cpuinfo
-4d00c5326ed0515d611ec18551153f610a4b67eb m68k: Handle all six syscall arguments in syscall_[gs]et_arguments()
+cfaed3aa5e91dd7a071e16f45f6c50c14b0875bf m68k: Handle put_user() faults more carefully
+822dcbba6b2270e5b6eb29024cd45b867718a4c4 m68k: atari: Reject bare switches parameter
+48289c21b9ee2f7bb9fe8356f923f2484a822e18 m68k: atari: Use strscpy() in atari_switches_setup()
+30adff97cef28298ec12db17c397b7e98cca314d m68k: amiga: Mark amiga_model as __initdata
+61465e5ed86fe2a18742eba7c134071f935f5572 m68k: amiga: Mark sine_data as __initconst
+71937832a99a7c95fc396d86ff0e0fbee4739472 m68k: amiga: Use clamp() in amiga_mksound()
+79b5449ca296d4f0b474add4d2725d834f4eb4cc m68k: irq: Fix irq numbering in m68k_setup_user_interrupt()
+9f4e68cdc395f87bd48bad3917fd5608d60c989b m68k: Preserve fixups during dead code elimination
+3e31746a419b71ba52ae39725241be5b2952f9ec m68k: Define m68k-specific syscalls with SYSCALL_DEFINEn()
+4030e24798a13941a7f9a2595b59155468bd841a m68k, bpf: Add initial BPF JIT compiler support
+fa6af4f0e448525f2f99e1109690efa8397e5d7e m68k: Bound writes in *_get_model() callbacks
+6091c0425cfa3d85fa6616f97664043ef6d0cc0f m68k: mm: Set min_low_pfn to the start of RAM
+4d5c869cf3cc393cc00751842affd7fbe14ed613 m68k: Use target specific temporary files
+4e09ee439958ecb5a6cddde00090ed7b4f311161 m68k: Add and use wrapper for FPU inline asm
+b35e539c46ee6d9d16297ce831b8609cd8225120 m68k: Add and use defines for 68060 PCR register
+28d1e0abe43cfc0683d7a5556fe5defbed0a8043 m68k: Add helpers to read and write the 68060's PCR
+0695af4a2fccaae3499a1326ea4f14c1001b1f94 m68k: Show the 68060's PCR in /proc/cpuinfo
+b3e021e55049b73bcf42f3fb102c1047f648b136 m68k: Handle all six syscall arguments in syscall_[gs]et_arguments()
+ed1640561b09603ed3a82b0b11745f6faf7fdf24 m68k: atari: usb: Add ISP1160 USB host controller support
+c6e6061953db0a26e3ab53fcc23eca214b1575d2 m68k: atari: Update Kconfig.bus help text
+4f4ac84469a4f4c189c75549add5b78fdb61a0f3 m68k: defconfig: Enable Atari EtherNAT and NetUSBee USB support
 
---===============6229362765419035971==--
+--===============1967219047860497865==--
