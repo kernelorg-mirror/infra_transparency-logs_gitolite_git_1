@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4812959634432694423=="
+Content-Type: multipart/mixed; boundary="===============2782670550484946709=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 14 Dec 2026 01:00:28 -0000
-Message-Id: <179721002870.3019512.2810108916016609961@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 01:00:30 -0000
+Message-Id: <179721003021.3019721.12820787648505080430@gitolite.kernel.org>
 
---===============4812959634432694423==
+--===============2782670550484946709==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 91c799b464eac06d46db68f7c03fa1d05ee49e72
-    new: 2a1bf643e45aca29e09262f0dcf2bad226ecc664
-    log: revlist-91c799b464ea-2a1bf643e45a.txt
+  - ref: refs/heads/mm-unstable
+    old: cf28bc2e77ef567ce79c395bb73526ad16d5f81a
+    new: 1c9340046806af8ad8f7c53b3d05eb4f9dbf8a14
+    log: revlist-cf28bc2e77ef-1c9340046806.txt
 
---===============4812959634432694423==
+--===============2782670550484946709==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-91c799b464ea-2a1bf643e45a.txt
+Content-Disposition: attachment; filename=revlist-cf28bc2e77ef-1c9340046806.txt
 
 5baedda95cf7d07d7bd3a8aaec1e0e28f2d52e54 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
 6f43c64589dfb799eca7abf7186d62c300ce9be2 mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
@@ -184,16 +184,5 @@ ec4343dd8bf9ce2a485aa30b2c98f6bcfa9e42e5 mm/vmemmap-optimization: make vmemmap_s
 3da51fcfa771f5a8a7fdef9bf54cf3e0fae75d9e mm/swap: remove unused swap_entry_order()
 871731b9f2a95ca9e70853b5483a9beb9bdd04b6 powerpc/mm/radix: map only the requested vmemmap range with base pages
 1c9340046806af8ad8f7c53b3d05eb4f9dbf8a14 percpu: skip sidelined slot in pcpu_balance_populated()
-bc2fe56fa65b5f213aeed13ddf8399e9ac3f311b userfaultfd: keep clean THPs clean in UFFDIO_MOVE
-83e9a5cd77080c861aba5fab794fa4ce8a149b8f userfaultfd: move write-protected holes like holes in UFFDIO_MOVE
-3f39e64d9f3be048ba759e404cb221a1f9d63e5e mm/zsmalloc: pin the module once its movable_ops are registered
-042cd4bfedf33a5d661ced90a279c72463585b35 mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages
-b91c01df50dbf2870863b3c8e518ca1d273ff384 mm/mempolicy: mbind: don't test pages against a relative nodemask
-0cb0cc796ba7940abce0f4ed4e0235989420e1ac mm/vmalloc: acquire init_mm write lock in vread_iter()
-ae238deedd03a3be393191e605cce95148687844 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-6f75b2130731b3a57b72ae72482bd409657e0361 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-467262b11371d807afcb86981801acf14330ac28 selftests/mm: restore hidden hugetlb reservation scenarios
-2c20b2d6fd1eeb742ce876a595c51236a9460938 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-2a1bf643e45aca29e09262f0dcf2bad226ecc664 alloc_tag: do not remove /proc/allocinfo with the codetag lock held
 
---===============4812959634432694423==--
+--===============2782670550484946709==--
