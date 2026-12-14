@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iommu/linux
-Date: Mon, 14 Dec 2026 18:10:41 -0000
-Message-Id: <179727184174.3692472.5635735890261562761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 14 Dec 2026 18:12:51 -0000
+Message-Id: <179727197110.3693149.17622950593900451398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iommu/linux
-user: joro
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulmck
 changes:
-  - ref: refs/heads/samsung/exynos
-    old: c772ff199033f42071251cf48ce822af277e43de
-    new: ff83426e5f57d28b7cbcc4ba81269403eb73263d
+  - ref: refs/heads/dev
+    old: 65c291f744e3fa220e5f010668e93b5270ebd467
+    new: 8465e76c854a466ba1b774a052f444abf59f0f93
     log: |
-         ff83426e5f57d28b7cbcc4ba81269403eb73263d iommu/exynos: Unmap freed LV2 tables in lv1set_section()
+         0a24b3acdef3e3aeeb6389ee236776dfb17ba8ba fixup! rcuscale: Parse batch information to compute ratio
+         8465e76c854a466ba1b774a052f444abf59f0f93 rcuscale: Add fake_async module parameter to ensure callbacks queued
          
-  - ref: refs/tags/v7.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 4349abc36a28204def69e83b241e1f9ba566a283
