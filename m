@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0228809132583426455=="
+Content-Type: multipart/mixed; boundary="===============0724352541590383537=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 14 Dec 2026 07:45:52 -0000
-Message-Id: <179723435267.3258208.6818025348755815093@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 07:45:55 -0000
+Message-Id: <179723435529.3258291.2416764788805730127@gitolite.kernel.org>
 
---===============0228809132583426455==
+--===============0724352541590383537==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-next
+  - ref: refs/heads/tty-testing
     old: 9fad79584d4dfea535eb3c43a83d2ed639a6537f
     new: c1bfad76b83cd66f588688f3bed274c497bd9677
     log: revlist-9fad79584d4d-c1bfad76b83c.txt
 
---===============0228809132583426455==
+--===============0724352541590383537==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797234347 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797234354 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1797234346-fc1f4c9fc1111cb922bede682661be3fdaf76ef6
+nonce 1797234354-c9bb39f772007ee26cbef514c6cd6593167b6faa
 
-9fad79584d4dfea535eb3c43a83d2ed639a6537f c1bfad76b83cd66f588688f3bed274c497bd9677 refs/heads/tty-next
+9fad79584d4dfea535eb3c43a83d2ed639a6537f c1bfad76b83cd66f588688f3bed274c497bd9677 refs/heads/tty-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfnqsbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+3JMP+wbKMxnNeDG8hihEA8X5
-JaJOZySsUAmRC8nrDVBY20QyCH3tH4bAYYX9jNLvL0Jdj9wQHMQzQ3wmQnlj0iin
-h1NQ+HUcMZXTolO84l9qCvJJ59N3Vmq7MoARtoU0esCFGQfaAvNZc8pHnMifZaCf
-Basw/7JuStv7CJe56SPZ10RPQOWkBg1yi3UFY6GS1zURlhhtcgwcnZDTQOqArsL1
-LJ1aKwC1vfhzWyNq2bFkIQzCdiIOqofA0S25wMO6hiosAA32lj3o4u5qN+HdnkZK
-z2pGhq12hFHkcXgjYmGGsDr3ayCSmjdfdhR9DGLr8NAd0YoalKW/QmjLpvG0Tx+j
-IY92wAnTURj05n2Q+eskDPJJokQuyGr65ZSOwVlqvl/8doilwjcjjddkUBCtfIuN
-HZLriQw1uLjbCVQVajhctmte038WhyOR4zm684zVmtHoeSfGfeCVR+B9aRXfzrAV
-lOvj4ny+cBr8B3PK+RCDqm0BBX8Zb//jFV5x4hqyQjjjZNrrsr9IJOiY6XXO4SlL
-H757psvrW2Qqs57Evs9S1pVQ3gP7Yr4LntWIaomF2aWr50npcCIUiFyLc05bO4VO
-G3VrcrIcPcDj/F2di12Gwg3JvUhpyZWGCXXTMN+Y38rwi0ogr1ExSMoTuV3CoYpK
-IM46qSNd/AWtKihr1Oqvu1sX
-=BWi7
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfnrIbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+wpIQAMbZ0SMQwfbWv9JjztW9
+LmPsswrujagC+VipUQf0qmIIuUmp9B/7QfknlhnXWt1MLnXn4QgZPLW5G0KRCjDW
+tlHNLS/+pdmyIm7PhFCdITx8reZkIYaToA4FamzHdVkOh0HkTc9BUegZbQf/PnqP
+X3aUUqEUU9EMV4OC87GfHjKo0XGpxgmkMY3Nqu1PEd8bRe38BYqOZnr8Qx4kHgsQ
+T7WwNNX+ZDIFfQ//CVM3hYI0IXnTo4qMV6jfArHWZQJJGOU/jn81gPJOKjSdkE5d
+7+mQqdP2H+lkPRWhQYf8J0nTSS8aWTKm5/osWPiryS4mxLNmrHVBp81b/rj90aw+
+/ecxlIVDLoSHzjTUnA8G+tYHAntohzYVVrihMY4Zj+iyD84H+OK+M31xQ76e/cXu
+quu4LeE2GMK+L7IFhFm51kIwcB6LlVU69p/KoRUF6cI9doC4fxMSo/SS3DkQ2rGL
+B0dHGtIZwALIPRRuzDkJ7Xe5tWA9pF5GqbaBsNo0G/+rru68hkbmQblCmK/+u39r
++e66EYeT1JUWWu8FIMCisMl/qFR0xSUY+RRpLRzbHk6YOVmRIZvg+dy177vchXrX
+fxNUL7A3u1URPIpdD1oYtSwv+icH2FGFPF1lWrDDJ1lVrkpCxO3WYf56rZrRAxmn
+1se+noqNjhdgVyRvKPgplN20
+=nknG
 -----END PGP SIGNATURE-----
 
---===============0228809132583426455==
+--===============0724352541590383537==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1082,4 +1082,4 @@ e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' o
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
 c1bfad76b83cd66f588688f3bed274c497bd9677 Merge tag 'v7.4-rc7' into tty-next
 
---===============0228809132583426455==--
+--===============0724352541590383537==--
