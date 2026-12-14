@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 14 Dec 2026 22:47:00 -0000
-Message-Id: <179728842046.3852284.8216872605271939607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Mon, 14 Dec 2026 22:48:14 -0000
+Message-Id: <179728849498.3852790.17850607862976110271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/i2c/i2c-next
-    old: 133e37f6046756490db87bd58326bcf54aed3bf1
-    new: 5ade4e1b30e209d5fedc6ddcb6d45a7c6977d3ab
+  - ref: refs/heads/main
+    old: 800d3797d7fa4be10ac3cac48677f749d004a2de
+    new: 2e977559afb8cddbf0d22e696b54e70da2d34069
     log: |
-         95b79af127deacc0ab70a0993375bdce71e030fd i2c: muxes: pca954x: fix cleanup ordering in pca954x_cleanup()
-         d4f750317ec2bee784c3ee64f598883b737ba622 i2c: muxes: pca954x: free parent IRQ before dismantling IRQ domain
-         92a20818cdded215818b20363f6b1b74b21ae00c i2c: rk3x: Do not sleep in atomic polling transfers
-         5ade4e1b30e209d5fedc6ddcb6d45a7c6977d3ab Merge branch 'i2c/i2c-fixes' into i2c/i2c-next
+         07bef03ac183424011014ae0186214326d68f415 wifi: ath12k: don't count a vdev restart as a started vdev
+         600d8a2af115c67cd425ca973cfec432fe87e055 Merge remote-tracking branch 'wireless/main'
+         fe9e36f0b37b1049019e1ef4dc6fbcf0efff1bd5 Merge remote-tracking branch 'wireless-next/main'
+         85f26ef124c607efddc8b4f6cfad5ba271cd18aa Merge branch 'ath-next'
+         ceeeb434e31ab05636e3d2a5fe687ac9e9317287 Merge remote-tracking branch 'mhi/mhi-next'
+         80b316da22a9758ed56592efe097ea3b271021ac Add localversion-wireless-testing-ath
+         2e977559afb8cddbf0d22e696b54e70da2d34069 drm/amd/display: use include guards instead of #pragma once in Core 2 headers
          
+  - ref: refs/tags/ath-202612142235
+    old: 0000000000000000000000000000000000000000
+    new: 2e977559afb8cddbf0d22e696b54e70da2d34069
