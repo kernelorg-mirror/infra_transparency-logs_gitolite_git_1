@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 14 Dec 2026 19:00:19 -0000
-Message-Id: <179727481948.3723821.8894574352076279857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Mon, 14 Dec 2026 19:00:26 -0000
+Message-Id: <179727482618.3723913.14013038231716851689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
-user: groeck
+repo: pub/scm/linux/security/vulns
+user: sashal
 changes:
-  - ref: refs/heads/watchdog
-    old: 1e8695a6f621a287927d96c57d7a3d5677c7138b
-    new: 88387e6152e90d4c8b06b67b2fa48cce66b8a252
+  - ref: refs/heads/master
+    old: 79dbbf30643ef57c4dc5acb49e840241be2407c8
+    new: bb690dc27a7de80a9feb0828dd37633bfc37a1c4
     log: |
-         88387e6152e90d4c8b06b67b2fa48cce66b8a252 watchdog: realtek_otto: do not sleep in the restart handler
+         bb690dc27a7de80a9feb0828dd37633bfc37a1c4 sasha: review 7.3.9
          
