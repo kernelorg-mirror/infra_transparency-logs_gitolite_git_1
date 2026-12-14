@@ -1,48 +1,78 @@
-Content-Type: multipart/mixed; boundary="===============7413574077174088218=="
+Content-Type: multipart/mixed; boundary="===============0130389625883055953=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 14 Dec 2026 13:18:32 -0000
-Message-Id: <179725431232.3527759.4379887471103479098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 14 Dec 2026 13:18:49 -0000
+Message-Id: <179725432918.3527867.11269047796850632661@gitolite.kernel.org>
 
---===============7413574077174088218==
+--===============0130389625883055953==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/wip/leon-for-next
-    old: 1d51d64fd95d2ae784474bb524241395dfa9935f
-    new: 54d968ac9ab784aa537ba93b7732b1010904700e
-    log: revlist-1d51d64fd95d-54d968ac9ab7.txt
+  - ref: refs/heads/char-misc-next
+    old: fda08e0e718d446ff637878cf3d32d46e6cf35e6
+    new: 72e9f5b1d67e0b230086d6004925adaf56e26268
+    log: revlist-fda08e0e718d-72e9f5b1d67e.txt
 
---===============7413574077174088218==
+--===============0130389625883055953==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1d51d64fd95d-54d968ac9ab7.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-f68d32d4b1baefc6c0fe45af4ca940ce8992d629 RDMA/rxe: Mask the SQ producer index read from user space
-25eff61a77b890dcd604e9e4d78c44768dce3bd8 RDMA/irdma: Clean up resources on cleanup_wq allocation failure
-3ac5d07d598bef75a159002960a734bfd77f17c8 RDMA/siw: Fix overflow in inline SGE length check
-2813277c2da4f8fd3d25520aa4d6191512b21f72 RDMA/erdma: Free common IRQ before destroying CMDQ and AEQ
-75064cfd05ab584e6795b013467f2a6ee96f31b8 RDMA/efa: Report 300Gbps link speed
-13e388363b4d25e52119e5b079c46a4c0f665137 RDMA/rxe: Fix lost send task wakeup when throttling on in-flight skbs
-076a44c11c94b3350e7a96f33d595f4e6ae45e46 RDMA/cm: Const qualify {ucma,iwcm}_ctl_table
-d2855e5f3a2953931d7895fd778a5c4f8447aef6 RDMA/bnxt_re: Allocate SRQ SWQ before creating HW SRQ
-1f66a6e3715b0d7cd4d4cb73b3a1f93a60916ad7 RDMA/erdma: Check ib_umem_find_best_pgsz() return value in erdma_mem_init()
-5268e24db57eb739247be8a0195c43913e91ae29 RDMA/erdma: Validate user CQ buffer length in erdma_init_user_cq()
-c7f13edcc08f61e0a32b824b01bb7554098308fe RDMA/erdma: Reserve QP XArray slot before publishing QP
-4b3d0b1d36e7a56e6fe2275b3f282e9462cad0d2 RDMA/qedr: Fix double dma_free_coherent() in qedr_alloc_pbl_tbl()
-fc96cadebb2fe9387e8a187d3497ace345651887 RDMA/qedr: Preserve error code in qedr_create_user_qp()
-c6750d5eb04e6caa608afff7991eb77c9d60071c RDMA/irdma: Clear pbl_allocated after freeing PBLE on registration error
-81b2d5b686a8b78e8c297b6617b65304b1d161a9 RDMA/irdma: Do not set affinity hint when request_irq() fails
-3fd44d39e056cc37dbc12e8ec5b46fb038e16915 RDMA/irdma: Do not flush WQEs when a RoCE QP is moved to SQD
-6535307da64b78ef8a99aa0c2b7d3f7c221c637f RDMA/irdma: Generate IB_EVENT_QP_LAST_WQE_REACHED on error transition
-54d968ac9ab784aa537ba93b7732b1010904700e RDMA/irdma: Fix PBLE size overflow
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797254323 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
+nonce 1797254322-393846e967c56e15ca8edca901b6c6d511ed4ad7
 
---===============7413574077174088218==--
+fda08e0e718d446ff637878cf3d32d46e6cf35e6 72e9f5b1d67e0b230086d6004925adaf56e26268 refs/heads/char-misc-next
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsf7LMbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+o+AP/2iSL4ly/GUxhRspjKzH
+6KGV3/tqLPFzdWrFfMlwLpGqIW2Qonn34j960S7u7jpZpfXKuDMXI9Qg+PW228mE
+J+I2BMjF1TPUDxGE8rJIN6OGWS8q6wxH2cC/33JPWIPhGz7xRDSvC+32N8Wq7G9J
+trFYpS9WzzOdSGHitMJptGwbDNe8/UjlaOoLKZTzxI2Cj0L8W5R5LHTDGLsWQ5hz
+gAkppdHzdUheCKHO8f/xjehsyhp/khOey9U83RYfUNximaMxo8nMwufbjPoE8h+8
+XVVNjzjzOHIfY8opaY5bnkAE+/1W3sSG5yYjy8ByCM/3bKh5LQrhbHm/qimcfq1e
+WMxyLXX+ZP5YknlrX4gW7c/dthYjzZF0ed4+UfhqzghQTzSztDsGfwmqAeYYgNtd
+NL3KKSRnlcARqWOZZo/V7z4u3rp5BfEq1wtmMz2wDtCKwD+1QvW8vFDS2Tyf0YjK
+uXQpbDFOMWVoygaFB183GLCG8v4ciSOjRpqbP6QWglGwXPj8kr3K0+jMf1SrNg+K
+DyauEDkksv8A5PkeEnu8vFGUpU10UlS5JALbbyn5Iy/LpvMalYzmJQCoOdvvdUI5
+YNXQwf1e6Mm9fYixjVBVDWgcKO1FjkhdgcTvvrQD/I9MeHNDhZ9j2XVQ0lcai3Rf
+rtB6/CUm3fFBxnZvtxcED0Ea
+=inXY
+-----END PGP SIGNATURE-----
+
+--===============0130389625883055953==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-fda08e0e718d-72e9f5b1d67e.txt
+
+9aba6e9d2092da7498b6943dd431340a762e091b interconnect: qcom: icc-rpm: skip duplicate SMD RPM node votes
+725b733975b5dc65bfe2596042f02d3b5a667b35 interconnect: mediatek: Assign .num_nodes before accessing .nodes
+61a5bfb2fc9dde5bf9ccdae6c86c056fd8f78e8a dt-bindings: interconnect: OSM L3: Add Halliday EPSS L3 compatible
+ff10ee84e454a28ec3967e25cd5fa04c95b2c4b6 dt-bindings: interconnect: document the RPMh Network-On-Chip interconnect in Halliday SoC
+9435b6e2555e07ca66c392da1c9a36bdd519b616 interconnect: qcom: Add Halliday interconnect provider driver
+e07af97510562f244b8d5f28072c187fb84d6846 Merge branch 'icc-halliday' into icc-next
+a5df41b7690cab6e0d1f1aae993ed2a0554718b6 dt-bindings: interconnect: qcom: Add SM7250 RPMh NoC
+bc96f7059840945d7091d0efb0e327aa03a5f7a6 interconnect: qcom: Add SM7250 interconnect provider driver
+5be274f184a43f058b2614faada2b13a8ae6c39c Merge branch 'icc-sm7250' into icc-next
+76c71ecf19bf221e3e0cfad783864caca28d045e interconnect: qcom: Consistently enable MSM8916, MSM8939 and SDX65
+5632186f2876e5db9f93ce7c60b1d3eb2103ca45 interconnect: qcom: Consistently handle MSM8953, MSM8976 and others
+25a4c3179d31f625bf4dbd315b6544879781feeb Merge branch 'qcom-kconfig-unify' into icc-next
+29087cfa60d2ecb03d52d82f007ab4e675797007 interconnect: qcom: Propagate BCM vote commit errors
+d849d6e3140bb626cebf5d5863705da781f6b243 interconnect: qcom: select REGMAP_MMIO for RPM and RPMh
+f546487179ba9c4c8b08fec0a1d6aa8fc3642682 interconnect: imx: Hold a device reference for main NoC QoS
+4a1eb268ff80d23373f122e416a3cac318933ed6 Merge branch 'icc-misc' into icc-next
+72e9f5b1d67e0b230086d6004925adaf56e26268 Merge tag 'icc-7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/djakov/icc into char-misc-next
+
+--===============0130389625883055953==--
