@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Mon, 14 Dec 2026 17:40:06 -0000
-Message-Id: <179727000646.3675198.5685412595595491139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 14 Dec 2026 17:44:00 -0000
+Message-Id: <179727024048.3675946.4044996464442482476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hyperv/linux
-user: hamza
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/hyperv-fixes
-    old: 35c5d5ba4410fcd61abc05df2103451822a79800
-    new: 68d04e92670ee627f139e8bb89db152b17a6ff3a
+  - ref: refs/heads/for-7.5
+    old: 69104a0c5c1b32a6add8b2a0f448f95fedfc2165
+    new: 839e7cf9738a01fca8caa4e4eff3c5b28ec3cdf9
     log: |
-         68d04e92670ee627f139e8bb89db152b17a6ff3a mshv_vtl: Recheck pending work with interrupts disabled
+         839e7cf9738a01fca8caa4e4eff3c5b28ec3cdf9 ASoC: sma1307: unregister component in i2c remove
          
