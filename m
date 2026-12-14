@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3684479699284790246=="
+Content-Type: multipart/mixed; boundary="===============6591844850585761548=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Mon, 14 Dec 2026 19:29:33 -0000
-Message-Id: <179727657343.3738835.11671439062240657061@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 19:29:39 -0000
+Message-Id: <179727657999.3738917.11282686496047558236@gitolite.kernel.org>
 
---===============3684479699284790246==
+--===============6591844850585761548==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 035e8551018552be3eb2fd78c886a0f09d24363e
     new: 548a0565220f0d095aa203f03f0c84dd33f5cebc
     log: revlist-035e85510185-548a0565220f.txt
 
---===============3684479699284790246==
+--===============6591844850585761548==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -45,4 +45,4 @@ e267516b77316e1964f156380341fa91f0dcd515 Merge tag 'linux-can-fixes-for-7.4-2026
 45bacdddb52a72fa32f4e46eb00b5f4219c46d97 net: x25: serialize route updates with device teardown
 548a0565220f0d095aa203f03f0c84dd33f5cebc xsk: Annotate the lockless accesses of cached_need_wakeup
 
---===============3684479699284790246==--
+--===============6591844850585761548==--
