@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4442486236662007154=="
+Content-Type: multipart/mixed; boundary="===============6632872022175713325=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/next-queue
-Date: Mon, 14 Dec 2026 21:12:32 -0000
-Message-Id: <179728275286.3798991.11010256089638183556@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 21:12:38 -0000
+Message-Id: <179728275880.3799069.5939225565125456026@gitolite.kernel.org>
 
---===============4442486236662007154==
+--===============6632872022175713325==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/next-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 82560a7ce5dd73a01856b11124e81fd868e7bf54
     new: 5522001ea087422dccd05018e1b7ec9dc1060cd7
     log: revlist-82560a7ce5dd-5522001ea087.txt
 
---===============4442486236662007154==
+--===============6632872022175713325==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -70,4 +70,4 @@ ee48742f2fc5605b43306d134084fc70a5a01553 net: dsa: sja1105: keep pin function on
 94ef0b4ef70c0da4d5054ece589cb5c9b2bd579c Merge branch 'net-dsa-sja1105-preserve-the-ptp_clk-pin-function-on-disable'
 5522001ea087422dccd05018e1b7ec9dc1060cd7 net: dsa: qca8k: Fix EEE_CTRL_LPI_EN bit definition
 
---===============4442486236662007154==--
+--===============6632872022175713325==--
