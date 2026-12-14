@@ -1,25 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 14 Dec 2026 20:07:27 -0000
-Message-Id: <179727884728.3760893.3814719749865531617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 14 Dec 2026 20:08:09 -0000
+Message-Id: <179727888924.3761107.16864843570470690291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/hid/hid
+user: jikos
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: f2f2231ce41d307b03745b08a1b8a2a7c2d83ff6
-    new: a1035c895f6c470da4c4f6ebe6eb8c1bdd11b95a
+  - ref: refs/heads/for-7.4/upstream-fixes
+    old: f062580e75926d2fe45ca730802f96aff0dbfb92
+    new: bc706a17a4b89efb8f61fa7cd53a3aa5259aee06
     log: |
-         a1035c895f6c470da4c4f6ebe6eb8c1bdd11b95a ASoC: tlv320aic32x4: Avoid storing stack pointers in static clock descriptor table
+         bc706a17a4b89efb8f61fa7cd53a3aa5259aee06 HID: fix brackets in comments
          
-  - ref: refs/heads/regulator-7.5
-    old: abbc1c46276c16246a089f4799b94814943902cc
-    new: be612bdccf3570b226d4a3b76c7601d79eea4022
+  - ref: refs/heads/for-next
+    old: dfcb3a9c0573f437752732b848143aa15fa7af29
+    new: cbd53fbd0578c223083318cd3e45bf0eef3d0c60
     log: |
-         be612bdccf3570b226d4a3b76c7601d79eea4022 regulator: tps65910: Fix OOB read and bit shift in external sleep config
+         bc706a17a4b89efb8f61fa7cd53a3aa5259aee06 HID: fix brackets in comments
+         cbd53fbd0578c223083318cd3e45bf0eef3d0c60 Merge branch 'for-7.4/upstream-fixes' into for-next
          
