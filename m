@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Mon, 14 Dec 2026 14:48:42 -0000
-Message-Id: <179725972239.3572003.7464974583131887212@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 14:48:50 -0000
+Message-Id: <179725973075.3572089.7633563457825674863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,8 +11,8 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ath/ath
 user: jjohnson
 changes:
-  - ref: refs/heads/ath-next
-    old: 3b39391ba07d70fe9ad7143d6fd42ccc40e95325
+  - ref: refs/heads/pending
+    old: 7bad7f258eaae4a5b27f30bff3932941dacf38be
     new: 08b74cea6b1234f1bd23f02424322b2c23ea2bcf
     log: |
          f48b2752d0ae136c2df327a95289e083b61c0401 wifi: ath12k: remove gfp parameter from internal dbring APIs
