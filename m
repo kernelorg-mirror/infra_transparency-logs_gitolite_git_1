@@ -1,20 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 14 Dec 2026 16:40:08 -0000
-Message-Id: <179726640898.3637950.5550030182133610651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Mon, 14 Dec 2026 16:46:27 -0000
+Message-Id: <179726678779.3642291.9564020228505240416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: 33949d59b5aa515059863f6cd0bf09854d06cbdc
-    new: e19d3541fba68f468f3de861fe10ab191c730e88
+  - ref: refs/heads/spi-7.5
+    old: 963e3eb6b78a1db28407792c51943c5edf6e0961
+    new: cd12ee2c7d95f0edcd3e2bf7eed8fd2d364e0cec
     log: |
-         c308228581d7b6bc2b861da94147eff1e9309cc0 amdgpu: DMCUB updates for various ASICs
-         e19d3541fba68f468f3de861fe10ab191c730e88 Merge branch 'amd-staging' into 'main'
+         bca07c2fedcefbf1b9c5235c08419fc305635d52 spi: dt-bindings: add ambarella,cv75-spi
+         eae7099f7fc9a8a7b055c038e07ea4cff29c2b18 spi: dw: mask the whole IMR on reset
+         3b2578433362bb1743a90bd30bc4dbd30727c4ba spi: dw: add Ambarella CV75 quirks
+         cd12ee2c7d95f0edcd3e2bf7eed8fd2d364e0cec spi: dw: add Ambarella CV75 quirks
          
