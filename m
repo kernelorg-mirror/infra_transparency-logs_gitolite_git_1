@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Mon, 14 Dec 2026 09:18:56 -0000
-Message-Id: <179723993677.3297231.17376954317512802063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
+Date: Mon, 14 Dec 2026 09:21:20 -0000
+Message-Id: <179724008018.3299236.1493502427355398075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/printk/linux
+user: pmladek
 changes:
-  - ref: refs/heads/master
-    old: 780afbbaa9ee521dac0eb94ee4bc5922652b5f07
-    new: 05c68d6a52b3624a2847d3cc01bd2c9a12ef40e7
+  - ref: refs/heads/for-7.5-trivial
+    old: 45c023fe378480faf650e5f1e7597896bfeb5f55
+    new: 825f7d0088b9771a3ac9f9db315a2e1b9243c2d2
     log: |
-         2fb08f2657b05ceb069eaf73747a5463936ba702 foo
-         05c68d6a52b3624a2847d3cc01bd2c9a12ef40e7 foo
+         0de3f94d12e1cb0a93f05709b211dbb7e02aab20 docs: filesystems: proc: Document the nbcon flag in /proc/consoles
+         825f7d0088b9771a3ac9f9db315a2e1b9243c2d2 docs: filesystems: proc: Clarify the p flag in /proc/consoles
          
