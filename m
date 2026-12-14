@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1062004907080356365=="
+Content-Type: multipart/mixed; boundary="===============5878003698894070268=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 14 Dec 2026 07:35:30 -0000
-Message-Id: <179723373017.3253253.14464313068962404328@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 07:35:34 -0000
+Message-Id: <179723373497.3253327.11627378743615930977@gitolite.kernel.org>
 
---===============1062004907080356365==
+--===============5878003698894070268==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,47 +16,76 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
-    old: fe6ff8d5d675c01793b9f051d16055dd4aa75244
+  - ref: refs/heads/usb-linus
+    old: 31c91301ab1b102861bc7e7ee422d88fa246b483
     new: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
-    log: revlist-fe6ff8d5d675-0c2bc7e77f8a.txt
+    log: revlist-31c91301ab1b-0c2bc7e77f8a.txt
 
---===============1062004907080356365==
+--===============5878003698894070268==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797233729 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797233734 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797233729-d0fcf4c6bd5b4a8b2af398241ba2b9b88431f08a
+nonce 1797233733-4a39946cb337e0d1760479eeebfc2de296c7710c
 
-fe6ff8d5d675c01793b9f051d16055dd4aa75244 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 refs/heads/main
+31c91301ab1b102861bc7e7ee422d88fa246b483 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 refs/heads/usb-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfnEEbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+xf8QALrKMeVnrg12UgT61dVh
-HhSMp2dnEmKf3vWKDJt5XSIejU6AdY0JZL89h7yfWrgNduwomPwxNZjf+H+jH2W0
-2gdnW95hsV5zIxaPBsAhGMx/z/E2tDqZt1wA4HMuPZlXiutHKFIaoOBPogPCFj/b
-Gcm7RzhrjzdqCNIKyxTyJ4bAyWuG5gFl1S7O5I01AZZaIPaQWuic+hUXpuTl7JQB
-4T/QpZHr1GHs5d2XLRUVmil1SdgjAmbtiGlzvWY+PeSLbt91rGRr3G7AFjlaO0gw
-Czh1ScUrdZ192XPeLpGnwZWYSA3S/mjGV2JsBjYOiDB2vTCayMP68th3CMPbBdIz
-9S/nk2wLq1JKurP4ffqPFaqqL2McSrNJ8ieqoB1jJGpQ0XeC8sBNEcLOiJ2sSkA8
-N5YtvVuhn7QowcHZ9lL+8MHxE2J62TQmovTxG9DciOeCiZtgxEE6nPPu/OpwPWiF
-F7WzOYJm5cgYAWpGbG0hjnrkhOtVluufWqYYer9FhkaR6H8Yi3OQ5mOCeTHlQAib
-4AErjzAxUvcuKmJrckAOZU4iGAj0JJGkVBP98vd5H9U2OV/2wuFruSFsQIvtnSX+
-+JwBKzkt//LAs7yWd+rYfpQDgXtkfo0vVF6EOaXaIyhaMCNVqyPmQ51dl2plv8h0
-Kd7tK2oLURIcOokNwkmSib5u
-=xmfw
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfnEYbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+tHIQAIbPQcRl8hUSyCKCtaWb
++xKj0vwdxbvOMoQtG4xhXTxgCllJKXObVsQNHUvwYBvZpEG/1IFfJBcf5ZcCDtMF
+Ss+I04BNlob/b41JUCTCT+K/S++2UdeYufBPJZ8H7S5QRyBBJdNp4m7x87zOBz9C
++0YJ1TxKQR+VW3dSTdYKIMcxHLpaT4YQi4JQm5iyRVMB14kHjM8S2dq5M9cZXpiD
+ZXFXS/7ohu1dQLqGNOSI/XgMLGKdIzMlzvCURpK6Ab0iTV/ADdrsC/sJ0YHl8W0o
+MC7ANI6oGcicvQldDxuprSQm1YEKqVnytmCmQV+2Dky2xSUh4LZl+Voi0XRVcEP1
+ncbzRy5bh5uVGKvXD5h+NOGAcbeubn5AEIfBF01Ee4riMCEUJEOeDUXKCKRI4HHe
+qjwxhayn/gMZ2rl8t4LZbKgk8dDsfhrxNquCxyz6ZEoJHXGlbMmCEIAqsoTwNxzc
+Ffh2VYa8hF66Z9XFu9GQJ4PRxjAFMSeDpV9zob82q7fWjeycqzIijopKI9BDLwcY
+V2iGGIAUTxV+7XivsVhMZoZ25yRMILydKQtHyyIpB3LrOt5s2obctr5QVl8ZMq5n
+FV2BPzD4B/BG5g+3CyjsK43Z3gy8SbmIswHVQ2SvRooYlpOfHmkIv9QhEc2jpPuF
+FF26AI5EkTeGG7thE5Ula3xF
+=8mzi
 -----END PGP SIGNATURE-----
 
---===============1062004907080356365==
+--===============5878003698894070268==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-fe6ff8d5d675-0c2bc7e77f8a.txt
+Content-Disposition: attachment; filename=revlist-31c91301ab1b-0c2bc7e77f8a.txt
 
+82ebdcc2716d4d21acdc61fbe76bd3368f645148 Input: stmfts - fix i2c_smbus_read_i2c_block_data() check in status sysfs
+853cdc5a9518cf7db444dff499ffcb530fe99560 Input: matrix_keypad - only stop and start active device across sleep
+22b19cf2f74af7e7135d2421b85c63b69bca3d3b Input: applespi - disable touchpad registration work on removal
+a9690d17841dd050820909073ff2900ffa2b482a kallsyms: Omit unnamed local symbols from System.map and kallsyms
+9efdefb098e568d077a0a6223b1de27aab44dcd1 netfilter: conntrack: prevent helper extension relocation
+9f841ee30156dbfa9c3f4430be49c0ec4a5da6b0 netfilter: xt_IDLETIMER: restrict to init_net
+62d0ccd038ec03544d10da71ce8115a252ca9d88 netfilter: synproxy: prevent unbounded recursion in transmit path
+46a9489976c3f23338e140608c0eb2db877d7df7 netfilter: conntrack: wait for RCU readers before freeing the hash
+0f281bc667fd465440be7fa67a448f62d717b3f4 power: supply: mt6360_charger: Set the input voltage limit in CHG_CTRL6
+c972b41fe1a548842a262f6ea2bc5efcf413c0a3 net/x25: inherit the listening socket's security label on accept
+a8710eac64316fc48f29eb3c2ae0746af2100e2e ipv6: fix ioam6_id_wide sysctl on 32-bit architectures
+9b1e32cdc7acff17d09e30bc1b238d389d309c07 smb: smbdirect: add smbdirect_socket_get() and smbdirect_socket_put()
+082c447bbf2b482e116c91af2883a606e91fadcc smb: client: return the real error from smbd_get_connection()
+1795908f6fe010fba1699299c49f190b1899d55f smb: client: change server->smbd_conn only under server->srv_lock
+ce81d702fe7ddd408317e86a2d18ad79de84e3d4 smb: client: pass server to smbd_get_parameters()
+c9a9e9f1684dfc5ee7a5d68fe58b4bf638d06995 smb: client: pass server to smbd_register_mr()
+34e616231b295ba71371d4dfcf47f677639e7597 smb: client: don't use server->smbd_conn without a reference or lock
+854aacaa2b294d940ec3aadd348c9d8d4e2f7fcd smb: client: don't use zero RDMA limits without a connection
+00f21240b7d35885ecc74437232e56523e04ad3f smb: client: use a counter for the nonce of encrypted messages
+2dc773eeace2600d16e788d788e9e3b5e5b39cef ipvlan: update port flags only after ipvlan_set_port_mode() succeeds
+ab65bae7b4d788b83dbe349ecc0b5dd7aa902b6f net: marvell: prestera: Fix skb leak on error in prestera_rxtx_xmit()
+a428e36d7c614bf147c0b02253bd071d21f3c910 net: openvswitch: make transport checksums writable
+1ca5a3b4c2350c7b5850d8c12cdb9bfad6f2c8ac sctp: pick the AUTH key by the data chunk type that is sent
+fad0d57b12f6979bc0127f0a4f704c6d7177ca78 ipv6: fix MSG_SPLICE_PAGES with a dst trailer in __ip6_append_data()
+0e88c65680e2d0afd0abc557d138aed52ed43593 kho: don't release incoming bootmem areas when kho_init() fails
+5b8a3f8fc1e81bf5ae4c77e8b644a5e6883466a0 kho: don't fail kho_init() when debugfs is disabled
+3ade1217e41d3006e87465174492b132bc044b77 KEYS: Return user session keyring on lookup
+fd7e96c6c90bb18c9b23f2bbfbbde4d89ac6d88a KEYS: Reject keyring creation with overridden credentials
+22b6d076cf9e6605457b45d714ec0d04cb2cec8e MAINTAINERS: Update I2C Designware driver maintainer
 11815f8f5b3200e209d495e796b0d600110bab53 hwmon: (pmbus/max34440): Do not treat ASCII MFR_REVISION as MAX34451ETNA6+
 3e9497e1bf0c4c8b7257ce4f749315ec5c81244b NFSD: Check the entered export on a mount crossing
 c559bc39238aa13b0722faf22518da862918cc2d ice: don't unintentionally switch to symmetric RSS hash
@@ -88,16 +117,6 @@ a4b78fd9dd7aea9fe5a4e471de883b81563fc3f8 memstick: ms_block: don't erase the old
 ff5b4dee2ef3622c3fe6ad0286923458343a7a7b memstick: core: Remove the host ID after device_del()
 3552d128d3d31c2102061e11cdac3468cf3bb592 memstick: r592: shut down the detect timer on removal
 b3aebfc62ab0efef6c57034ab635dec8b7b30663 memstick: rtsx_usb_ms: disable poll_card work on removal
-e214556a001aa4c5b4e6597acb20a3007e6a763d usb: xhci: Fix ep0 maxpacket update on enabled slots
-7d692f99a9e918867c6d8b273608ef426fd715c2 xhci: check for halted host before accessing virt devices in xhci_check_args()
-2249ae4ff9bda7eb7ed6899c2a5cac53db40b2d8 xhci: Give back URB under lock in xhci_urb_dequeue()
-1894b7bc3024accc95adc83cd07df576ddecd391 xhci: Fix reporting incorrect supported speeds in roothub BOS descriptor
-425f5e122911bb28dbeb4cdfe3b513ea24efa689 xhci: sideband: avoid use-after-free of stale virt device pointer
-b40b739367e87f7758be421c64edb09bd9137b5b xhci: sideband: check virt device under xhci lock when stopping endpoints
-972454cf4ecb645ab411c15d3e9809cd72877065 usb: xhci: tegra: Fix missing semi-colon
-dfc1860a283ceb44abe1a2b7b98a3047dad5bc0e usb: xhci: Demote isoch buffer overrun message to debug level
-a8e5706313d8bb3bce0aadd7ccf675cf16f8c34d xhci: fix use-after-free for errors mid TD on empty halted rings
-3a8ea89f018971d8b595ebf61022871d991a0299 xhci: fix NULL pointer dereference of rhub_port in xhci_urb_enqueue()
 ae0bb9b29ecb51f1524f2ad64a596b97362a610a mmc: add ISSI IS22TF128G to fixed secure erase time quirk
 4f34c36696bbafb7d3c94e1f6a562665dc791408 mmc: core: saturate erase timeout instead of overflowing
 2985af2da4aaf04e21b59e44612ac4c43fab7415 mmc: dw_mmc: Read clk-phase DT settings earlier
@@ -232,7 +251,6 @@ d07b26fe7c1c253b04aa4df4f89f4f3fb416df9e smb: client: fix -EACCES when creating 
 a302736c8c0a9311280ee6b354eb10776bf68f2d iomap: disable I/O polling when direct I/O must wait
 6a03553ffeb58e618b8938b11f59b8c8729f278c tee: shm: sync DMA memory for the device before it is lent
 c712df600d056cc35ef7621e43c8e12513bae886 net: hinic: Don't fail probe when firmware lacks rx-vlan-filter
-e97963853647730d1bfa170afd95c30a683b6f02 usb: gadget: uvc: fix oops on a premature STREAMON
 f3d1ce2b6ac3398b0fb33a58402f1ab20a95e0a9 Merge tag 'selinux-pr-20261130' of git://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/selinux
 cfd50f48288e3f4373ce3374e1febdeb63d81551 watchdog: bd96801_wdt: Set .owner = THIS_MODULE in watchdog_ops
 b00c038c67ae4b3ca4446f64fba32f9342748157 watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
@@ -471,26 +489,9 @@ d584cf22c5cf80c967fe143fe73aa85a2738a580 Merge kvm-7.4-rc6/kvm-arm64-urgent-fixe
 d82c92691a1e001ae75083f7d4eb9350d4a8ec27 Merge tag 'kvm-s390-master-7.4-3' of https://git.kernel.org/pub/scm/linux/kernel/git/kvms390/linux into HEAD
 f7d2a428108d90a4e3fdd2c4d7e4660e780855ff cgroup: Preserve sign for fractional input
 699fe2b4c55beea9c9a1e98cd429212eeee1fc36 tty: reset ldisc to N_TTY on reopen after hangup
-4b47b2c660a698c8b4982bd883d4d0cf81760184 USB: quirks: add USB_QUIRK_NO_LPM for ELECOM DEFT Pro TrackBall
-1b37aebf5f22ee350fc9ae94c8e3f0394dc0972f USB: quirks: add DEVICE_QUALIFIER quirk for Mobapad C2 Lite gamepad
-791019eeea1114bbe2554b2fadcac0dec4e6efe3 usb: core: quirks: Skip device qualifier for BEITONG BTP-PG01A
-5940f76c05c4cef02f4c36f3920d22a6c2114a78 usb: core: Add quirk for Gigabyte Aorus Waterforce X II AIO coolers
-273ff735fa91261ad3229552dfb3b9578234ca64 USB: quirks: add NO_LPM for Kingston DataTraveler Duo
-4edb1f316c7a1eb56e0ede5bf01360ee7e670231 usb: typec: ucsi: acpi: Add quirk for ASUS ROG Zephyrus Duo 16 GX650PI
-ef03f7df332f785baa98714b0565688693ca2ab2 USB: core: Add RESET_RESUME quirk for Keychron Ultra-Link 8K receiver
-07d35b715db577f9e75cfef337686f2757b7d185 usb: core: quirks: add quirks for Kinesis Advantage keyboard and hub
-37e473bce2c908ad276cd1d3ce0e2aba42db2f3a usb: quirks: add WINDOWS_CONFIG_REQ_SIZE for Razer BlackShark V3
-bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a usb: core: Add quirk for HyperX Cloud III S Wireless dongle
-5bd1507e726887d82629fb7653c63d61bf7405a6 USB: cdc-acm: Add MISSING_CAP_BRK quirk for the CH347F
-9479d2eba502d4fe3d895a155bde5cec2ee783fb usb: cdc-acm: Restore CAP_BRK functionality to CH9102
-776fae6cb47633b4b718322a421a88d0755120b8 usb: typec: ucsi: Leave the mux to the altmode driver for alt mode partners
-9d8f8d4d28261bd122afa458d5fabd3323b94c79 usb: core: hcd: Skip PHY rollback on failed autoresume
-9c50cfb39a4b73ba5eba4ec822d46bb1f2f84d88 usb: hcd: Cancel BH giveback works on removal
 fa213b4b77bbe032fd6b0ae8dc5bcce5531ef206 nvme: mask the status before checking for Host Identifier Inconsistent
 103d47f2e192d86e97f837ffeb9f6c94d68fcaa0 nvmet: read CRTO from the capability register
 d647c9807cc0b0d3ae6fc4258ee473bb326603a7 nvme-hwmon: clamp threshold input before Kelvin conversion
-3a2706d3880d5b4d693ae45741746e8d958a0f69 MAINTAINERS: Add entry for the TI USB PD controller driver
-8e6abce7f32e9ef6b4300f461cdc004a8997d93e MAINTAINERS: Make Xu Yang the ChipIdea USB maintainer
 98788edf99e93e41b27810673142dd57e2b3741e vt: modify a constant prefix that looks like a ReST target
 9125f5e11f5f22500bda18311a09df4a6b13665d Merge tag 'nvme-7.4-2026-12-03' of git://git.infradead.org/nvme into block-7.4
 737d492255e0cc77fed41d15bc2c2c7dd409becd watchdog: npcm: Enable clock before checking running state in probe
@@ -626,7 +627,6 @@ f675d60c148fd68d967d27270c79c75ad665d9c1 Merge tag 'bpf-fixes' of git://git.kern
 95bc0007c28c315f7dcbed6ece98617e31f7035f scsi: core: Resume the device before an SG_SCSI_RESET reset
 d14d00a5fea1ee2540be6a2238314b7ba1e41f86 Merge tag 'firewire-fixes-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/ieee1394/linux1394
 92ccee347c189ec26bc725c4d4813179c1870aaf MAINTAINERS: Add Björn Töpel as an AF_XDP reviewer
-31c91301ab1b102861bc7e7ee422d88fa246b483 MAINTAINERS: Move myself to reviewer for Cadence USB3 DRD driver
 71aad41ffe4e439baa2be47244f8f1be77e8a048 scsi: qla2xxx: Take the port from ISP control/status
 d1bf643f0e7e387cd83cca1628e672b38aac95d6 scsi: leapraid: Bound the phy index used to update card links
 a2966c7be52ff8f9833cb28ca82af908bef3cb92 vsock: only undo SS_CONNECTING when connect() fails
@@ -1082,4 +1082,4 @@ ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of gi
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
 
---===============1062004907080356365==--
+--===============5878003698894070268==--
