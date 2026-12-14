@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 14 Dec 2026 17:20:33 -0000
-Message-Id: <179726883313.3662103.4152731161479588147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 14 Dec 2026 17:22:17 -0000
+Message-Id: <179726893737.3662521.6142982760905034414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/s390/linux
-user: agordeev
+repo: pub/scm/git/git
+user: junio
 changes:
-  - ref: refs/heads/fixes
-    old: ba86e97e95bef022fc3a63a1abfed6c4d7599dac
-    new: 1624c4127d3a9e846cd1fbf5afcfc48b90453461
+  - ref: refs/heads/todo
+    old: 7923b97c975a6a206807996a6a0bc5cb147be21b
+    new: 5ca6ba5143fe9ed3613c7ffdcf58c0d2404d42cf
     log: |
-         1624c4127d3a9e846cd1fbf5afcfc48b90453461 s390/zcrypt: Put the opened zcdn device in zcrypt_release()
+         33b8b19bf83360018bc1af4b9f3000c56a415451 What's cooking (2026/12 #03)
+         5ca6ba5143fe9ed3613c7ffdcf58c0d2404d42cf Meta/cook: -d(iff) and -a(dd) options
          
