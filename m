@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2868225771777296587=="
+Content-Type: multipart/mixed; boundary="===============9145301439867322201=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
-Date: Mon, 14 Dec 2026 02:14:14 -0000
-Message-Id: <179721445434.3056531.2713498969644534561@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 02:14:54 -0000
+Message-Id: <179721449481.3056712.16938327254787159521@gitolite.kernel.org>
 
---===============2868225771777296587==
+--===============9145301439867322201==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/cel/linux
 user: cel
 changes:
-  - ref: refs/heads/nfsd-next
-    old: 73e7992fe523a85b9dc7de2e2dcd5f00636bb87f
-    new: 6753463c9840447944b42fc0415c085e9093db3a
-    log: revlist-73e7992fe523-6753463c9840.txt
+  - ref: refs/heads/nfsd-testing
+    old: af10466d5ad65b2db6a0b4c6d7a6fa33e30dca92
+    new: fc9a6c54c086f3531d014e171934b6c929299c70
+    log: revlist-af10466d5ad6-fc9a6c54c086.txt
 
---===============2868225771777296587==
+--===============9145301439867322201==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-73e7992fe523-6753463c9840.txt
+Content-Disposition: attachment; filename=revlist-af10466d5ad6-fc9a6c54c086.txt
 
 29430956eb5720ab86a57cd1b6118eaa795bfdd5 batman-adv: clear skbuff timestamp on send
 a06ba9d002b09160f99b19996ea244726765811a tee: optee: allocate a bitmap for all valid notification keys
@@ -896,5 +896,93 @@ d98383508f950039c6d3748c4c660c1988308573 SUNRPC: Send UDP replies from rq_bvec
 3669ff7a5b5057e0fe769dc104565e994b364ff6 SUNRPC: Add svc_rqst_set_arg_len()
 6047f012cd68e45efaa5050e982bdba2de72e6b0 SUNRPC: Move the receive bvec iterator setup out of svcsock
 6753463c9840447944b42fc0415c085e9093db3a SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+9e052ed93eac359cc851817178764f1bec4a9e12 SUNRPC: Reject add_xprt on a backchannel xprt_switch
+ea5e18b98eb18d0cbffa28ad731189379b413b5e svcrdma: drop the extra reference on the backchannel transport
+2b8ace5c1a11aac7460b1e055277a4a1dd431ab4 svcrdma: Hold a module reference for the backchannel transport
+9394a8d26fed7bf4171c8e6f34c8c449fae15ca1 svcrdma: Set xprt_class on the backchannel transport
+30c0e3512f8844e1d5cb369193b1d31eb5b491e3 SUNRPC: Set up the servername before the transport is created
+fc5f62a19a43297391877287f5ec46e2693beb0c NFSD: Check for a COMPOUND before reading nfsd4_compound_state
+e4698aedbd684d6e919edec280791f0278527439 NFSD: Move the spo_must_allow check out of check_security_flavor()
+ee6064afd208f96c22b5ddd6aaafa3752b63e273 NFSD: Reject a COPY whose source and destination are the same file
+a821ebae6d49f5d3bf5dce2ea7fb64b07ae01a8d NFSD: Reject layoutupdate extent counts that wrap the length check
+13275d42abf73f2e5f217903aaedb519af81289d NFSD: Allocate the layoutupdate extent array with kvzalloc_objs()
+2058b79763a194b09192ed908c621c9b8733e97f NFSD: Decode block and SCSI layoutupdates from a local xdr_stream
+3c3a0e21561bbade7c7785750fdd38dff3a72fa2 NFSD: Remove the svc_rqst argument from proc_layoutcommit
+c5b3e3e8030945ba2945813b09a3c299d60ad38a nfsd: only set RD_STATE in nfsd4_setattr() for sole TIME_DELEG_ACCESS
+00cc7c1eff8f08725c99fb99a50580a5df107c9c nfsd: only set NFSD_MAY_BYPASS_GSS for RPC_AUTH_UNIX in nlm_fopen()
+92e207e69816579e2ee61861ab4c8e710459ae61 NFSD: Move nfsd_break_layouts() to nfs4layouts.c
+1bc11021f873c357be571856dad034d5b6517b99 SUNRPC: copy the GSS init token with read_bytes_from_xdr_buf()
+6c87975646c3304545163d6ea37f41db09f4d077 SUNRPC: Do not read the socket once a TLS handshake is pending
+2b021538a6bf75c1b3a92b15643cd72f2fe4af2c SUNRPC: Check for the backchannel first in svcauth_tls_accept()
+f25bbf0e51e23095da8c1a077e8f7ad8e0565fe1 SUNRPC: Close the transport when a handshake finds a partial record
+8d38b1fdef3489d931360115b7626851347699df NFSD: Check xprtsec policy against the state at receive time
+cbfaa9d986d6c77633885c5ff5cf03ee4d28f4e4 SUNRPC: Drop replies to plaintext requests on a TLS transport
+29d0b82fde22cbca9ce3a014125426333656c107 SUNRPC: Discard plaintext records that follow an AUTH_TLS probe
+8200c1e67ab8d61b4fbe14babb36db8d2893e718 SUNRPC: Reject an AUTH_TLS probe within an existing TLS session
+4c6aca4990b884e4e5601c99cd8fb38f4564cc2a nfsd: don't hold inode_lock while waiting for a delegation in nfsd_setattr()
+41c9fc761251585ba7a1b609eaaae34382f3c476 nfsd: take freeze protection before updating delegation timestamps
+09def73c1b13b475b8e40bc313459af0f4b37cad nfsd: count a delegation in cl_delegs_in_recall only once
+39da29cc2b5de6b96f0f099245b5dad0441f1815 nfsd: don't grant write delegations to NFSv4.0 clients on CLAIM_PREVIOUS
+c57601b14e5598f8fe61a77dc56f7e4bae303c56 nfsd: set ctime when a SETATTR with delegated times changes other attributes
+62d5f43c49916c77154e21eb0258e29a56da6677 nfsd: pin the client while a GETATTR holds a conflicting delegation
+3b3d7eee23183ac4be81cce2bf8d798ee1410f79 nfsd: recall when a CB_GETATTR reply omits the size
+f3425fbe8142e80c43af96aceae5a1e4e52095bb nfsd: apply delegated times in a separate times-only setattr
+7be3cff38837c15c49a39b7fa099ad0dcb744da8 nfsd: grant a plain read delegation when timestamps are wanted on a read open
+d7c1266fad350d210fc4518db5e0cde45a693e74 nfsd: check fi_had_conflict under deleg_lock before hashing a delegation
+b27449dd4aa49bfe0347d60dfd5e322bbb1c5605 nfsd: take the write delegation grant stat before hashing
+24e087ed08e6dc64654911c537f48f5f2834ad28 nfsd: move ctime when CB_GETATTR applies a delegated mtime
+9d8c487be68ab6d4b2bc2fc958b4002678c124c5 nfsd: stop a block layout at the maximum file size
+c0dafca34db89a6a18c6a49eb53eb58446e3e7e6 NFSD: Cap the CREATE_SESSION slot count at the thread ceiling
+8d7286c4d852c9d50a0f6a13851ff865edc6a0cf NFSD: Remove the session slot shrinker
+0005f6d1fec7cccb6d269ca806861b6cbd034343 NFSD: Simplify the recall-grant slot check
+fd39558fa2dc65edf3cc21ecbea6a0dc2e141808 NFSD: Remove the global session list and slot counters
+7e3f09a9a6f518076fe12867173c1df2a2353d05 NFSD: Remove the dead session slot retirement code
+167afcd5497286481801516330c39247d80676eb SUNRPC: name a listener socket before publishing its transport
+22acf417bb1508f4f4921b3d91e1006117fc514b SUNRPC: read a new listener's port before publishing its transport
+5e8023e62aba5624143b1f694ff0b774476d3959 SUNRPC: refuse a stream socket that is not listening
+98919c23f6accbf604b9f500efb9692ed6461d2a SUNRPC: make XDR_QUADLEN() overflow-safe
+a9ea3b0fd8e1a394ae1d0b260ff90fa6837ae235 SUNRPC: Reject a GSS credential that does not lie in head[0]
+ad5ca23d31947abaf7a2dca29819f5d42b8556f5 SUNRPC: Reject a GSS privacy token header that does not lie in head[0]
+49416ae4b625d83f6258ae8b127ed392e0aafb6d SUNRPC: Add KUnit tests for svcauth_gss_decode_credbody()
+f0557be3e9e276e58a8c939c448672112f0184fb SUNRPC: Add KUnit tests for XDR_QUADLEN() overflow
+0ef9d5f0568307ddf34a0d594810ae6aa055e52f xdrgen: Emit a header guard that is a valid identifier
+c05ebb37201596b616cc036584d9f9b18e7781db xdrgen: Do not emit an empty enum of procedure numbers
+f3631b9214580a84f472366f312ac9dd51f053a5 xdrgen: Reject inline struct, enum and union types
+c03397981cb6f8f12e13e559c2287a37061b9f1d xdrgen: Discard pass-through lines
+3a73f41cb532b13c5c2ed655ba133bcb879550f9 xdrgen: Document that xdrgen discards % lines
+db40474676cb0f0f3c85ff5940176482200df591 xdrgen: Document where the grammar departs from RFC 4506
+9b65e49a6ffd8bca740edde26ea6b57b0bbcaa30 xdrgen: Correct the grammar file name in the README
+5c4ae29cd8343991b940cecc6306d4f42ab35d16 NFS: reject invalid decoded NFSACLs
+7ac123d910c21a7532e0a00af5e5e4f607980cb5 nfsd: reject LAYOUTGET on non-regular files
+ffc5f43f295d1a1ac324e2b5cfbd2af7ddcf3d95 nfsd: reject LAYOUTCOMMIT on non-regular files
+1e0c62d7fd85065c38df52dcebd347c12abfbd0a SUNRPC: preserve the XDR encode limit after truncation
+ec740537ad31d47228dbb2f2ce4ec7eb9acf4d5a NFSD: Keep an evicted NFSv4.0 openowner off close_lru
+aa243137eb7872053c4d456fee74d50ea5b78a78 nfsd: skip the owner check when CB_GETATTR applies delegated times
+88ccb3f3a16d8b9d5fe1ac8de209bf12ee682136 nfsd: report vetted delegated times in GETATTR replies
+85dcb5877b7deffe52dde037dddd7bb143c07466 nfsd: don't reapply unchanged CB_GETATTR times
+2ed139b7da8237145084a35abc5eac47dfe46b7e nfsd: check for unchanged CB_GETATTR times under the shared inode_lock
+700aded6de355476aba2ec8fd2752718f4c6c796 nfsd: apply delegated times from CB_GETATTR when change and size match
+cfec74e9ac02efc64f8728432c1c3fe511a03487 lockd: serialize server host->h_rpcclnt across rebind, async submit, and shutdown
+ef05be1bf76cac3ac96236906620b889a810726e NFSD: parse fsloc and secinfo export options without CONFIG_NFSD_V4
+b3f458c5b3935cbd0b3a0798a3799aaec11f8ca8 NFSD: Check for a NULL statp before using it in nfsd_cache_update()
+35662c67b2c33129e7f10d504411b384aab27e6b NFSD: Do not cache replies that carry page data
+ef7110198e46e4f6eb84cce17aacf28999fc8ea1 NFSD: Raise the DRC's maximum cached reply size to 512 bytes
+4b3cf588db7f4dbf39893e2fbfd51d3c51de27f0 SUNRPC: Advertise a larger RPCSEC_GSS sequence window
+e87b8f0aad60c2f4d0affac2aeb3cddebacac112 SUNRPC: discard RPCSEC_GSS reply placeholders on RPC errors
+990992fd2193832abdce85e0a45557b6a7c5cd2a NFSD: reject negative thread counts in threads-set
+20ff511a7fb3b891e32ede512c8bc92fa9e68f9f nfsd: truncate partial GETDEVICEINFO replies on encoding errors
+0d6dea6b9fefac6b99369cbce2a73d92b9d69692 SUNRPC: Add a Kconfig option for the legacy rpc.svcgssd upcall
+f0272ea96019462765f0088aed15286c58e510a5 nfsd: commit XDR scratch data in NFSv4.0 replay replies
+79b3014a4f2dd0d2cfa8bf5cb5a03cf5273cd8d1 nfsd: reject size changes on append-only files
+9e158a0ac060e69535bc4de85203d5fd6fc8fb11 NFSD: Advance rq_next_page after encoding a stateowner replay
+41157d154a15db1a59b40193fe27b4b3839b158f NFSD: Leave room for a third bitmap word in (N)VERIFY
+08ab191ae86bb3b85f0f9e6a27a0637dbfd2ccae svcrdma: Sync Receive buffers for the device before posting
+3aac88de90e220faa350ff24225ac93588dab129 NFSD: Reject mode_umask in GETATTR, READDIR, and (N)VERIFY
+ec2366eae8b0cea138082a1e549913bc307d0e4f SUNRPC: Send backchannel Calls through the server's TCP send path
+0fe145d0054fa71c5f352ea02961cf3439404537 SUNRPC: Implement flat combining for TCP socket sends
+3ad55090955171e196b720403e62abe650487108 SUNRPC: Set MSG_MORE on all but the last record in a send batch
+a96749674613bfe8246a5193553df7b0fe5ba089 NFSD: Don't pass pr_ops status codes to nfserrno()
+28af7cd8e76466f85530b39c35e7f3fde25a2ada NFSD: Do not WARN when a cached reply exceeds the session limit
+fc9a6c54c086f3531d014e171934b6c929299c70 SUNRPC: Consume the integrity header on deferred GSS Calls
 
---===============2868225771777296587==--
+--===============9145301439867322201==--
