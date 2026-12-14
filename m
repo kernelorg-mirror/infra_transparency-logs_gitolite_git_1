@@ -1,28 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Mon, 14 Dec 2026 22:48:14 -0000
-Message-Id: <179728849498.3852790.17850607862976110271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Mon, 14 Dec 2026 22:48:24 -0000
+Message-Id: <179728850406.3853168.11483330502971027934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/utils/grokmirror/grokmirror
+user: mricon
 changes:
-  - ref: refs/heads/main
-    old: 800d3797d7fa4be10ac3cac48677f749d004a2de
-    new: 2e977559afb8cddbf0d22e696b54e70da2d34069
+  - ref: refs/heads/master
+    old: 3b51f03193d2cacf63eae72b88f0a7f562b8e7ef
+    new: 3aa4b2dc96bea1ec35af3e2592cb15b96744a29f
     log: |
-         07bef03ac183424011014ae0186214326d68f415 wifi: ath12k: don't count a vdev restart as a started vdev
-         600d8a2af115c67cd425ca973cfec432fe87e055 Merge remote-tracking branch 'wireless/main'
-         fe9e36f0b37b1049019e1ef4dc6fbcf0efff1bd5 Merge remote-tracking branch 'wireless-next/main'
-         85f26ef124c607efddc8b4f6cfad5ba271cd18aa Merge branch 'ath-next'
-         ceeeb434e31ab05636e3d2a5fe687ac9e9317287 Merge remote-tracking branch 'mhi/mhi-next'
-         80b316da22a9758ed56592efe097ea3b271021ac Add localversion-wireless-testing-ath
-         2e977559afb8cddbf0d22e696b54e70da2d34069 drm/amd/display: use include guards instead of #pragma once in Core 2 headers
+         aad84d28783bd1feb08ba6d08b9e837419cd2cde Update ty to 1.4
+         37f40018b3aca640adc62207c4149dbdbf6b03c1 Drop mypy in favour of ty and pyright
+         3aa4b2dc96bea1ec35af3e2592cb15b96744a29f grok-manifest: optionally repair a HEAD that points at nothing
          
-  - ref: refs/tags/ath-202612142235
-    old: 0000000000000000000000000000000000000000
-    new: 2e977559afb8cddbf0d22e696b54e70da2d34069
