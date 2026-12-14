@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0130389625883055953=="
+Content-Type: multipart/mixed; boundary="===============6932849989816039566=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 14 Dec 2026 13:18:49 -0000
-Message-Id: <179725432918.3527867.11269047796850632661@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 13:18:52 -0000
+Message-Id: <179725433259.3527945.4052235883743897242@gitolite.kernel.org>
 
---===============0130389625883055953==
+--===============6932849989816039566==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: fda08e0e718d446ff637878cf3d32d46e6cf35e6
     new: 72e9f5b1d67e0b230086d6004925adaf56e26268
     log: revlist-fda08e0e718d-72e9f5b1d67e.txt
 
---===============0130389625883055953==
+--===============6932849989816039566==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797254323 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797254331 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797254322-393846e967c56e15ca8edca901b6c6d511ed4ad7
+nonce 1797254331-6e5595e78514138fcaecc1b8955c1df88e3a1e47
 
-fda08e0e718d446ff637878cf3d32d46e6cf35e6 72e9f5b1d67e0b230086d6004925adaf56e26268 refs/heads/char-misc-next
+fda08e0e718d446ff637878cf3d32d46e6cf35e6 72e9f5b1d67e0b230086d6004925adaf56e26268 refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsf7LMbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+o+AP/2iSL4ly/GUxhRspjKzH
-6KGV3/tqLPFzdWrFfMlwLpGqIW2Qonn34j960S7u7jpZpfXKuDMXI9Qg+PW228mE
-J+I2BMjF1TPUDxGE8rJIN6OGWS8q6wxH2cC/33JPWIPhGz7xRDSvC+32N8Wq7G9J
-trFYpS9WzzOdSGHitMJptGwbDNe8/UjlaOoLKZTzxI2Cj0L8W5R5LHTDGLsWQ5hz
-gAkppdHzdUheCKHO8f/xjehsyhp/khOey9U83RYfUNximaMxo8nMwufbjPoE8h+8
-XVVNjzjzOHIfY8opaY5bnkAE+/1W3sSG5yYjy8ByCM/3bKh5LQrhbHm/qimcfq1e
-WMxyLXX+ZP5YknlrX4gW7c/dthYjzZF0ed4+UfhqzghQTzSztDsGfwmqAeYYgNtd
-NL3KKSRnlcARqWOZZo/V7z4u3rp5BfEq1wtmMz2wDtCKwD+1QvW8vFDS2Tyf0YjK
-uXQpbDFOMWVoygaFB183GLCG8v4ciSOjRpqbP6QWglGwXPj8kr3K0+jMf1SrNg+K
-DyauEDkksv8A5PkeEnu8vFGUpU10UlS5JALbbyn5Iy/LpvMalYzmJQCoOdvvdUI5
-YNXQwf1e6Mm9fYixjVBVDWgcKO1FjkhdgcTvvrQD/I9MeHNDhZ9j2XVQ0lcai3Rf
-rtB6/CUm3fFBxnZvtxcED0Ea
-=inXY
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsf7LsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+mb0P/1J8+R/Aid31Yv+jBsIy
+2dI1l7iqBTaO7ZfzYQwhZxEgIPcxp0hu1GytKuox9PNkjie9XcAvEJsHbKe+d+uk
+GG6h6mqUqay0LefLZ1e/laJG0MKVYCS4VFBoT2hod0bam5NhcUmcAIS8o/d9GiWf
+i/tRYoF1tLdNzKmx3sIJ8zdaV7611tM4cFfSt0YbZH54heF3ipmotsYCQqrwqKQE
+hoSy+W8bsK8pOCA1vZPqjjOCvD6ntZix8GcdPq/aJvx8XbUlDkMI2gvCay/PC+Ms
+6Ncb0/Sdku4YFe1lpzyWeHzARxppMzNqp9wR3bqonB16IWbBnyYECIxLTTU5sF93
+c5LIiKHkBlHLN+/zJR3kyrcB1Zg05/+m8+5siudFwCuzQgSkWRkcDnbIiMQ5WPq+
+2qzZfjs0dJNaY+p8AmZCUtjBv/MUhOgmUzZW3TRTZYgJHvw/PJB3YgFcxp5y4rMG
+tzY/xqdcsmOQZUeOgpNcTxAG9J7QG+SexOI8bR7emxkWJ2qt9W8Eloqj4dOKyza8
+sjX6hAbdr9hlBTagvc2WdaIiJTZMHK2WzfqcHKXPHCzZQgCn/jdv0tREIFS3nU6M
+vF1l7F+3Pl0cUZ4kxbCkanuKLPNtoXuh1N8tV7S1P+tu0NjcusKboNpI/9IIIiPu
+Qm12Iy4+ox+H/Uw1KM1sA/aX
+=bc9p
 -----END PGP SIGNATURE-----
 
---===============0130389625883055953==
+--===============6932849989816039566==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -75,4 +75,4 @@ f546487179ba9c4c8b08fec0a1d6aa8fc3642682 interconnect: imx: Hold a device refere
 4a1eb268ff80d23373f122e416a3cac318933ed6 Merge branch 'icc-misc' into icc-next
 72e9f5b1d67e0b230086d6004925adaf56e26268 Merge tag 'icc-7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/djakov/icc into char-misc-next
 
---===============0130389625883055953==--
+--===============6932849989816039566==--
