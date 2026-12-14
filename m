@@ -1,26 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 14 Dec 2026 20:08:09 -0000
-Message-Id: <179727888924.3761107.16864843570470690291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 14 Dec 2026 20:10:01 -0000
+Message-Id: <179727900190.3761440.9108664415798800519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hid/hid
-user: jikos
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
-  - ref: refs/heads/for-7.4/upstream-fixes
-    old: f062580e75926d2fe45ca730802f96aff0dbfb92
-    new: bc706a17a4b89efb8f61fa7cd53a3aa5259aee06
+  - ref: refs/heads/master
+    old: a1e26e4ebc5c2da97d344fc8728c6293debd8f54
+    new: 1269d70a704e638581a79aa8a76d554325990cac
     log: |
-         bc706a17a4b89efb8f61fa7cd53a3aa5259aee06 HID: fix brackets in comments
-         
-  - ref: refs/heads/for-next
-    old: dfcb3a9c0573f437752732b848143aa15fa7af29
-    new: cbd53fbd0578c223083318cd3e45bf0eef3d0c60
-    log: |
-         bc706a17a4b89efb8f61fa7cd53a3aa5259aee06 HID: fix brackets in comments
-         cbd53fbd0578c223083318cd3e45bf0eef3d0c60 Merge branch 'for-7.4/upstream-fixes' into for-next
+         1269d70a704e638581a79aa8a76d554325990cac Fixes for all trees
          
