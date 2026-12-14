@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 14 Dec 2026 20:45:39 -0000
-Message-Id: <179728113980.3784619.16427581431779016497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Mon, 14 Dec 2026 20:50:25 -0000
+Message-Id: <179728142567.3787232.15687380170266846939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hid/hid
-user: jikos
+repo: pub/scm/linux/kernel/git/at91/linux
+user: claudiu.beznea
 changes:
-  - ref: refs/heads/for-7.4/upstream-fixes
-    old: 898bdf6496773c14e251cbf2fbaadc89ac2d5029
-    new: 41fff713a06b71630747c147a5d40d1b90cdebce
+  - ref: refs/heads/at91-next
+    old: fb6643d8b1cac9c4fa5478022d7b0b1d91307e30
+    new: 70e2b71b67d49404acb2def105c76f669be79106
     log: |
-         86386b6e4e6694f9f32cce21390a51fc3f565bc1 HID: intel-ish-hid: Reallocate the descriptor buffers for a longer response
-         41fff713a06b71630747c147a5d40d1b90cdebce HID: intel-ish-hid: Allocate hid_devices for MAX_HID_DEVICES entries
-         
-  - ref: refs/heads/for-next
-    old: 3d85ee4ae39d9b8a2299bb8ff2dd5e7d96877c6d
-    new: 8904c4efc91bbc1d80f86a095b3daa17079440d9
-    log: |
-         86386b6e4e6694f9f32cce21390a51fc3f565bc1 HID: intel-ish-hid: Reallocate the descriptor buffers for a longer response
-         41fff713a06b71630747c147a5d40d1b90cdebce HID: intel-ish-hid: Allocate hid_devices for MAX_HID_DEVICES entries
-         8904c4efc91bbc1d80f86a095b3daa17079440d9 Merge branch 'for-7.4/upstream-fixes' into for-next
+         215ba6848b4d564da38460779db7d754090a2356 ARM: dts: microchip: at91-kizbox3-hs: consolidate gpio-keys pinctrl
+         f1ac0d69c4a25dbe4eac162d6114faa5b620fe7f arm64: dts: microchip: lan969x: add fan controller
+         21a79dcaf7ca8f205aa25031068a9e5003ee29d3 Merge branch 'microchip-dt64' into at91-next
+         70e2b71b67d49404acb2def105c76f669be79106 Merge branch 'at91-dt' into at91-next
          
