@@ -1,61 +1,42 @@
-Content-Type: multipart/mixed; boundary="===============2157443147559777675=="
+Content-Type: multipart/mixed; boundary="===============2463929409026921321=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 14 Dec 2026 14:36:50 -0000
-Message-Id: <179725901019.3566960.10115205618101695248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
+Date: Mon, 14 Dec 2026 14:38:59 -0000
+Message-Id: <179725913927.3567229.9919418195716425547@gitolite.kernel.org>
 
---===============2157443147559777675==
+--===============2463929409026921321==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/tty
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
+user: jarkko
 changes:
-  - ref: refs/heads/tty-testing
-    old: 91c8a881b40825d5449737d9d74b7463c8a9bf60
-    new: 0b22803e403f4fc02b7001248d563aa6c3f601d1
-    log: |
-         0190e01c06e055e8431ce8ab1f57fcce5b1260ed serial: core: Add uart_console_port()
-         f0123330f2730aadaea0326544cd85855e6f3fa8 serial: core: Allocate a free line for UART_LINE_AUTO ports
-         6bd9c8afcc93222ce641ed57b10f8082f1eebeeb serial: vt8500: Look up console ports with uart_console_port()
-         57b6f76b4f4f40b7c0adb804993052168c0780a9 serial: vt8500: Drop the port index bitmap
-         ca5ac74816e3784b90b2f8fbd5c9fa6f65051f36 serial: vt8500: Use devm_clk_get_enabled()
-         0b22803e403f4fc02b7001248d563aa6c3f601d1 serial: vt8500: Handle uart_add_one_port() failure
-         
+  - ref: refs/heads/main
+    old: abaa709568e61739fa2c90cd5e83c4d26e149b0b
+    new: 356345084b96537965ba9e0cee8a83b60c722d00
+    log: revlist-abaa709568e6-356345084b96.txt
 
---===============2157443147559777675==
+--===============2463929409026921321==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-abaa709568e6-356345084b96.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797259004 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1797259004-d8862a31e6178633af4cfaa4c1fe51b1b846d6c4
+5a223ee7d926ec1994d446852eb5f3c662bca8fc packages/tpm2sh: Upgrade to v1.4.1
+f4c0efcb8ab2aa0db7570e714c6a011bb862cbe6 br2-external: Carry the Bubblewrap runfd series
+53139e7096b302367dea7a0bc7fa21c5c99fe312 br2-external: Carry the systemd runfd series
+ec2f972d644767c399413afa3cab273480e31ef9 br2-external: Carry the Podman runfd series
+6dc9c1e2088679e6120694946b3f694ddf303670 live: Use an unprivileged test login
+610bb5cd55a6cd340e8d75ef85022275464d9daa br2-external: Enable Wayland on both boards
+504902d8c4ea0e7abcfd5708608dfb9aca477c65 br2-external: Add an opt-in Chromium kiosk image
+56849470e690d71e8c67b6adf8dfa3b0440f0666 br2-external: Drop the userspace runfd patch stacks
+504dc9ed351f95ebde5841398d4ec432d81a7758 br2-external: Package nsstress 0.1.0 for both boards
+5a79980d0e520edd2c44fb2f1ddbb697a76ae257 br2-external: Update nsstress to 0.1.3
+3914fe937a019bcee2b8318dc35eedd1c272329e overlay: Drop the asymmetric test and rename the trusted key test
+356345084b96537965ba9e0cee8a83b60c722d00 br2-external: Install the runfd validator on runfd images
 
-91c8a881b40825d5449737d9d74b7463c8a9bf60 0b22803e403f4fc02b7001248d563aa6c3f601d1 refs/heads/tty-testing
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsf/vwbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+qyoP/0FGxBpWmroKvPyU9j03
-uPZF44Wws8SNbwMRH0JBKQxuo0cmmgrdE/BGWHcus/f/qq/lbZX2qtqa2DNm/9EN
-zdoe6a8OItB8SSqRRaktiq+TKiSY/Yq6fU6YyGZYOQ+1u9dqTjl1QBfvunmCLkVh
-HZ/9UjiGG1AArj3QE1Fuk9XKjFGfPPVghhF1g3b5i1tH1VGZ80tpTKvHg2UhV84c
-ht8fvgz1VilV08K7+rIgJnV2MelxfvaeQIWMPeP3WaZKBsqIkWAN6XqD2+YrvwJ9
-HmEwDJnqtXsbrYXh73cz6mmJBsVg5f/ue/VyiBNH/7lDxrhtbudiLmSgOYWzLp8e
-l9TZXHJ0y8tWtGFNcNnEMiOQ7p8OInH2MT7CameEc3jfimceXGlWty0i+Hc4OE23
-V9nxbvxhGggolPqQzJXcHLb9XToOP6h8Fawb4oNpy1Ij9FQTwMe0txgZ67pYOJXt
-ShU91E4BiW80djiKJ2Vw+ptVGjVX/WU0NXK/bZ1Cq9qnTf5alTP99LWasMSQAFD1
-mjDja6SqwLNU91GdGbYdyzpzoON1JsqgUaAc4f5C+9/AUbnslKMqHPu3jEZEHADP
-39WQSwkmhBVosW0GjbsIAMLVPmeQNn1cX5RtcKtzo0qqeD3AMbs3P42UyBCCHbJR
-wimb497dFlGHQ0LVHA6okBp/
-=n17r
------END PGP SIGNATURE-----
-
---===============2157443147559777675==--
+--===============2463929409026921321==--
