@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3706817349557327924=="
+Content-Type: multipart/mixed; boundary="===============0294649329876765328=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 14 Dec 2026 17:00:24 -0000
-Message-Id: <179726762429.3650325.1642975502995135344@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 17:00:25 -0000
+Message-Id: <179726762571.3650413.10670205893661366833@gitolite.kernel.org>
 
---===============3706817349557327924==
+--===============0294649329876765328==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: 2a1bf643e45aca29e09262f0dcf2bad226ecc664
-    new: c27a2b8918178edbb28c3ae5ed0317f10ce80295
-    log: revlist-2a1bf643e45a-c27a2b891817.txt
+  - ref: refs/heads/mm-unstable
+    old: 1c9340046806af8ad8f7c53b3d05eb4f9dbf8a14
+    new: 06d5d02207fc94884d7412056f4ae1e685d0d886
+    log: revlist-1c9340046806-06d5d02207fc.txt
 
---===============3706817349557327924==
+--===============0294649329876765328==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2a1bf643e45a-c27a2b891817.txt
+Content-Disposition: attachment; filename=revlist-1c9340046806-06d5d02207fc.txt
 
 b9ccfbbf4af7da483897ff7bb9dbb72c9038aae6 mm/damon/core: use pfns covered physical addresses for eligible_mem_bp
 dbd0f89cea3d2f33e1a1f0c0f18307e66f25093b mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()
@@ -196,16 +196,5 @@ e785dc0961588c507a34f0ceca9d1a54d6257aab mm/mglru: reparent without aging the pa
 eeb21d22a3e11a0247caac546558d1399e9e6e4d mm/mglru: reset the Bloom filter under mm_list->lock to avoid a memory leak
 0d7a6a588fc5b1044441562186bbaa102ea7f71c powerpc/mm/radix: map only the requested vmemmap range with base pages
 06d5d02207fc94884d7412056f4ae1e685d0d886 percpu: skip sidelined slot in pcpu_balance_populated()
-ce37fc5584c8a1755d7f06bf7490fe355518a147 userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect
-1634283a1a09d769808db93ef65f12310a41b266 userfaultfd: don't wait on a missing entry for a write-protect fault
-2571c66b13b93012ac7d5c643ea8e81ec132a8b6 userfaultfd: don't wait on a missing entry for an RWP fault
-a95e61e62d304673885d4e66347dc7508991710b selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker
-99ffc666d238fe85e1c4cfdebe421f6191af9eff userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker
-4fc3951ad1ccfb75296342dec18f2df127c18fbe tools/mm/thp_swap_allocator_test: Also print swapin counters
-816e2113d487a2c1cc2a0be3b6cc63671ea89e9d lib/test_xarray: fix lockdep splat in check_xa_root_offset()
-4e1145f51ead8d5663bbad9cf2fea19c4f576192 selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-7011b1df462766ff6ad3b12955b5c3de10516ba4 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-ac25c82a6937a70a2a9e59f609e61949ac754c98 selftests/mm: restore hidden hugetlb reservation scenarios
-c27a2b8918178edbb28c3ae5ed0317f10ce80295 selftests/mm: fix and enable the multiple cgroups hugetlb tests
 
---===============3706817349557327924==--
+--===============0294649329876765328==--
