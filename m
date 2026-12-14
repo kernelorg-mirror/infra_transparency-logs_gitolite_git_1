@@ -1,20 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 14 Dec 2026 18:30:46 -0000
-Message-Id: <179727304603.3704199.11757052081567050927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 14 Dec 2026 18:37:36 -0000
+Message-Id: <179727345602.3707968.7949768814295255551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
+repo: pub/scm/linux/kernel/git/broonie/spi
 user: broonie
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 27702ec9baefa04c222990d222aa77a410a4e79c
-    new: 5dc5485c0f9fddaf4b4cdce4e74c83f1118b7dea
+  - ref: refs/heads/for-7.5
+    old: 963e3eb6b78a1db28407792c51943c5edf6e0961
+    new: cd12ee2c7d95f0edcd3e2bf7eed8fd2d364e0cec
     log: |
-         4a2de344d2a135b9439e115f1e89f84b08dbd498 ASoC: codecs: wcd937x: Use gpiod_set_value_cansleep() for the reset GPIO
-         5dc5485c0f9fddaf4b4cdce4e74c83f1118b7dea ASoC: stm32: i2s: register mclk after the regmap
+         bca07c2fedcefbf1b9c5235c08419fc305635d52 spi: dt-bindings: add ambarella,cv75-spi
+         eae7099f7fc9a8a7b055c038e07ea4cff29c2b18 spi: dw: mask the whole IMR on reset
+         3b2578433362bb1743a90bd30bc4dbd30727c4ba spi: dw: add Ambarella CV75 quirks
+         cd12ee2c7d95f0edcd3e2bf7eed8fd2d364e0cec spi: dw: add Ambarella CV75 quirks
          
