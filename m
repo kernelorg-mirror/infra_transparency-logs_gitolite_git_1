@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8684062498466969407=="
+Content-Type: multipart/mixed; boundary="===============4729501888965207261=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 14 Dec 2026 05:53:26 -0000
-Message-Id: <179722760628.3148662.12719351529527000214@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 05:54:31 -0000
+Message-Id: <179722767187.3148825.8329630268421929882@gitolite.kernel.org>
 
---===============8684062498466969407==
+--===============4729501888965207261==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/xen/tip
 user: jgross
 changes:
-  - ref: refs/heads/master
-    old: 292ac9b693fa0ccb541abb54c60a8507507ce364
-    new: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
-    log: revlist-292ac9b693fa-0c2bc7e77f8a.txt
+  - ref: refs/heads/linux-next
+    old: 1c440400250c2c4fc493074e2ac9e0d7f30c67de
+    new: 8ad9434335a28a826943eed95420f99b19d69f98
+    log: revlist-1c440400250c-8ad9434335a2.txt
 
---===============8684062498466969407==
+--===============4729501888965207261==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-292ac9b693fa-0c2bc7e77f8a.txt
+Content-Disposition: attachment; filename=revlist-1c440400250c-8ad9434335a2.txt
 
 29430956eb5720ab86a57cd1b6118eaa795bfdd5 batman-adv: clear skbuff timestamp on send
 a06ba9d002b09160f99b19996ea244726765811a tee: optee: allocate a bitmap for all valid notification keys
@@ -691,5 +691,18 @@ c967b865a59c17f94380695f066ed4d6fdc579ad Merge tag 'i2c-fixes-7.4-rc7' of git://
 ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
+2b9c7520c0e00f5d01b49cdce87f55870fe372c3 xen/events: replace page allocator calls with k[mz]alloc()
+788c18368d537fa7dabbf25d65269c19f59df5ab xen-blkback: Remove statistics logging on console
+95f345a2a73565b52caee9e8dc1015c6a7b4b343 xen-blkback: move statistics data into sub-structure
+9b6d206ad1de900f150c30296aded5e196aea6a6 xen-blkback: make statistics data persistent across disconnect/connect
+20afe0914d948eda445c4f667d66ca6f4f5ad388 xen/swiotlb: Bounce mappings that cross the segment boundary
+b1af36cb23508b066256c2bb14e03c3f2f45ab6e xen/scsiback: disable the IRQ before draining in-flight requests
+982602331138846023b6431ca1f9ea08b4183e30 xen/blkback: Fix memory leak in xen_blkif_init()
+685554123e91ac288acf01230c2934e7036dfcc1 xen/pvcalls: return -EINTR from recvmsg when the wait is interrupted
+52606eb1987e3115c76244b71e415d31443f435a xen/events: Mark rebound IPI ports pending on resume
+fb47dbc9c8bd2270029adfbb9eded59712552324 xen-pciback: Hold the device lock when initializing seized devices late
+ddf0c1dce859470277031f6b5a8a9e00d0f47755 xen/pvcalls: use free_page() for sring in pvcalls_front_remove()
+113ddd8de96121a1f33ae6b8b090dd9fcd93e1ed xen/xenbus: make XEN_BUS_ID_SIZE large enough for 5-digit domids
+8ad9434335a28a826943eed95420f99b19d69f98 xen/privcmd: unregister xenstore notifier on init failure
 
---===============8684062498466969407==--
+--===============4729501888965207261==--
