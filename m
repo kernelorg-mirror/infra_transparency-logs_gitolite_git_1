@@ -1,30 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 14 Dec 2026 20:27:26 -0000
-Message-Id: <179728004615.3773068.1738740843448267463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 14 Dec 2026 20:30:04 -0000
+Message-Id: <179728020492.3774915.167918673864106223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-user: linusw
+repo: pub/scm/linux/kernel/git/hid/hid
+user: jikos
 changes:
-  - ref: refs/heads/devel
-    old: c0bfcf2e2b6af52df7b28ad3ba5b63b42cddba7d
-    new: 1762b328e8cc2d7a5cebb3162b47ebddb6ceada4
+  - ref: refs/heads/for-7.4/upstream-fixes
+    old: 702665abd16e47da12aca3b096d5eb372add484b
+    new: ed1abd7dd13b575317427bf055310c6c7e4d32ad
     log: |
-         6d866f999fc6291f2af96a0a4a36e61846305945 pinctrl: upboard: fix I2C pinmux-select set CPLD GPIO OUT not function mode
-         08870e889a4ec939c2e29b733df75ce7df5344bf pinctrl: upboard: rename a struct variable name adl-->upxadlp
-         1762b328e8cc2d7a5cebb3162b47ebddb6ceada4 pinctrl: upboard: add device id INTC1055 & INTC1057 & INTC105E based UP boards support
+         ed1abd7dd13b575317427bf055310c6c7e4d32ad HID: hid-sensor-hub: avoid lock inversion in sensor_hub_remove()
          
   - ref: refs/heads/for-next
-    old: 88af039582e5ac3100a9735a2e90270ffd20da98
-    new: 38ba73aad949426ab3dd618316e6f25cdec6651c
+    old: 2d6cea7c40cfdb48f7de1e3a0f7ace7799b449d6
+    new: 62ea30af50a01e9762d3b43796b5934549f553aa
     log: |
-         6d866f999fc6291f2af96a0a4a36e61846305945 pinctrl: upboard: fix I2C pinmux-select set CPLD GPIO OUT not function mode
-         08870e889a4ec939c2e29b733df75ce7df5344bf pinctrl: upboard: rename a struct variable name adl-->upxadlp
-         1762b328e8cc2d7a5cebb3162b47ebddb6ceada4 pinctrl: upboard: add device id INTC1055 & INTC1057 & INTC105E based UP boards support
-         38ba73aad949426ab3dd618316e6f25cdec6651c Merge branch 'devel' into for-next
+         ed1abd7dd13b575317427bf055310c6c7e4d32ad HID: hid-sensor-hub: avoid lock inversion in sensor_hub_remove()
+         62ea30af50a01e9762d3b43796b5934549f553aa Merge branch 'for-7.4/upstream-fixes' into for-next
          
