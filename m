@@ -1,78 +1,58 @@
-Content-Type: multipart/mixed; boundary="===============6932849989816039566=="
+Content-Type: multipart/mixed; boundary="===============5986951808574329745=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 14 Dec 2026 13:18:52 -0000
-Message-Id: <179725433259.3527945.4052235883743897242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Mon, 14 Dec 2026 13:21:49 -0000
+Message-Id: <179725450903.3529940.14091637546359270148@gitolite.kernel.org>
 
---===============6932849989816039566==
+--===============5986951808574329745==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/powerpc/linux
+user: maddy
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: fda08e0e718d446ff637878cf3d32d46e6cf35e6
-    new: 72e9f5b1d67e0b230086d6004925adaf56e26268
-    log: revlist-fda08e0e718d-72e9f5b1d67e.txt
+  - ref: refs/heads/next-test
+    old: 315f9a1cfc2b526fd48209ca7d1bea4cdc8e2398
+    new: 4aafa512fabaa72fcdd4ad30a3b301778ace1591
+    log: |
+         a7c161e1b165b281726b5d016b70318a8d478fba powerpc: remove dead 440SP code
+         4db0ccf57cab7e34694d26a346c5793a7586a1b1 powerpc: dts: turris1x.dts: Describe switch PHYs on the MDIO bus
+         c51088c7e925a64dedbe0b22ff6360385fcee86e macintosh: macio_asic: fix macio_add_one_device() kernel-doc
+         4aafa512fabaa72fcdd4ad30a3b301778ace1591 powerpc/pseries/iommu: Add check for iommu_pseries_alloc_group()
+         
 
---===============6932849989816039566==
+--===============5986951808574329745==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797254331 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797254331-6e5595e78514138fcaecc1b8955c1df88e3a1e47
+pusher Madhavan Srinivasan <maddy@linux.ibm.com> 1797254504 +0530
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/powerpc/linux
+nonce 1797254503-9ee367b0c3c0e5208b43de5debf898b8d62616e0
 
-fda08e0e718d446ff637878cf3d32d46e6cf35e6 72e9f5b1d67e0b230086d6004925adaf56e26268 refs/heads/char-misc-testing
+315f9a1cfc2b526fd48209ca7d1bea4cdc8e2398 4aafa512fabaa72fcdd4ad30a3b301778ace1591 refs/heads/next-test
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsf7LsbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+mb0P/1J8+R/Aid31Yv+jBsIy
-2dI1l7iqBTaO7ZfzYQwhZxEgIPcxp0hu1GytKuox9PNkjie9XcAvEJsHbKe+d+uk
-GG6h6mqUqay0LefLZ1e/laJG0MKVYCS4VFBoT2hod0bam5NhcUmcAIS8o/d9GiWf
-i/tRYoF1tLdNzKmx3sIJ8zdaV7611tM4cFfSt0YbZH54heF3ipmotsYCQqrwqKQE
-hoSy+W8bsK8pOCA1vZPqjjOCvD6ntZix8GcdPq/aJvx8XbUlDkMI2gvCay/PC+Ms
-6Ncb0/Sdku4YFe1lpzyWeHzARxppMzNqp9wR3bqonB16IWbBnyYECIxLTTU5sF93
-c5LIiKHkBlHLN+/zJR3kyrcB1Zg05/+m8+5siudFwCuzQgSkWRkcDnbIiMQ5WPq+
-2qzZfjs0dJNaY+p8AmZCUtjBv/MUhOgmUzZW3TRTZYgJHvw/PJB3YgFcxp5y4rMG
-tzY/xqdcsmOQZUeOgpNcTxAG9J7QG+SexOI8bR7emxkWJ2qt9W8Eloqj4dOKyza8
-sjX6hAbdr9hlBTagvc2WdaIiJTZMHK2WzfqcHKXPHCzZQgCn/jdv0tREIFS3nU6M
-vF1l7F+3Pl0cUZ4kxbCkanuKLPNtoXuh1N8tV7S1P+tu0NjcusKboNpI/9IIIiPu
-Qm12Iy4+ox+H/Uw1KM1sA/aX
-=bc9p
+iQIzBAABCgAdFiEEqX2DNAOgU8sBX3pRpnEsdPSHZJQFAmsf7WgACgkQpnEsdPSH
+ZJTR4A//eXSq9R3mtfMf0UQd8CB7/3T31AJcEZtdoMYqQoBum+k7IcZAtcjrMGeP
+jJypULIVlpSiRVZAxqPCTvQKNnXhTdJTkxQmuqPU7ftd8XPGZlsEHzFfvWmkUkM4
+qVjLhENx6ZUnPn8EHHXm71lCLieOwRIroJYj3McBK8zd42y15fCyxABb5zzmNUhw
+79EPMOVECt4YfV4Vm6BTpoR1Ol87p5Sik0UWmPRSazNHJb0lRmkssZ/dZTLmU6Wu
+B6aj9k/2El97rrODtjQD5zZzP2krUmQz/ftPNe1LvPiDklSYaCCFXgzedOX9jvWQ
+h2Wg/DcS6cZ3XabjF7Q12sYr916aNHRMRzeZdvyi4QqsyO3+E4ymPoQcceOIq7Ig
+Xbh36HrL3lL3bXkg8Vy5LGR7wZE3c2A/TRsKYbK7LU8Y5/fIWW/ffp1fyoGsgcrC
+kgPkJNkBFeBGJ1ehDsai2H3bYjmf8q0qdutXH1mibf7C5RJD6ihRbL36z3aR5Jp/
+cJI9qTiouq0+yGr7chWIreuJT5ylLF6Snv3mwaaosLQuNmGDUlQUq7kziZzrs/sb
++Oc9Xg5DNYrZFwXXtgH3f+jpKTg6RmV3KScIMZz7yR5X4IhhXfw/9eDqh5SSHI4Q
+5ocYuE3V2D4SI5YVTXOGvnRQroq9IOtFSBa3PnRFpQbITtnPa5Y=
+=33BZ
 -----END PGP SIGNATURE-----
 
---===============6932849989816039566==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fda08e0e718d-72e9f5b1d67e.txt
-
-9aba6e9d2092da7498b6943dd431340a762e091b interconnect: qcom: icc-rpm: skip duplicate SMD RPM node votes
-725b733975b5dc65bfe2596042f02d3b5a667b35 interconnect: mediatek: Assign .num_nodes before accessing .nodes
-61a5bfb2fc9dde5bf9ccdae6c86c056fd8f78e8a dt-bindings: interconnect: OSM L3: Add Halliday EPSS L3 compatible
-ff10ee84e454a28ec3967e25cd5fa04c95b2c4b6 dt-bindings: interconnect: document the RPMh Network-On-Chip interconnect in Halliday SoC
-9435b6e2555e07ca66c392da1c9a36bdd519b616 interconnect: qcom: Add Halliday interconnect provider driver
-e07af97510562f244b8d5f28072c187fb84d6846 Merge branch 'icc-halliday' into icc-next
-a5df41b7690cab6e0d1f1aae993ed2a0554718b6 dt-bindings: interconnect: qcom: Add SM7250 RPMh NoC
-bc96f7059840945d7091d0efb0e327aa03a5f7a6 interconnect: qcom: Add SM7250 interconnect provider driver
-5be274f184a43f058b2614faada2b13a8ae6c39c Merge branch 'icc-sm7250' into icc-next
-76c71ecf19bf221e3e0cfad783864caca28d045e interconnect: qcom: Consistently enable MSM8916, MSM8939 and SDX65
-5632186f2876e5db9f93ce7c60b1d3eb2103ca45 interconnect: qcom: Consistently handle MSM8953, MSM8976 and others
-25a4c3179d31f625bf4dbd315b6544879781feeb Merge branch 'qcom-kconfig-unify' into icc-next
-29087cfa60d2ecb03d52d82f007ab4e675797007 interconnect: qcom: Propagate BCM vote commit errors
-d849d6e3140bb626cebf5d5863705da781f6b243 interconnect: qcom: select REGMAP_MMIO for RPM and RPMh
-f546487179ba9c4c8b08fec0a1d6aa8fc3642682 interconnect: imx: Hold a device reference for main NoC QoS
-4a1eb268ff80d23373f122e416a3cac318933ed6 Merge branch 'icc-misc' into icc-next
-72e9f5b1d67e0b230086d6004925adaf56e26268 Merge tag 'icc-7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/djakov/icc into char-misc-next
-
---===============6932849989816039566==--
+--===============5986951808574329745==--
