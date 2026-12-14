@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8359829723597670253=="
+Content-Type: multipart/mixed; boundary="===============0275351739590636280=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 14 Dec 2026 09:43:05 -0000
-Message-Id: <179724138594.3307993.142120495431781842@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 09:43:09 -0000
+Message-Id: <179724138959.3308069.18006594198308857771@gitolite.kernel.org>
 
---===============8359829723597670253==
+--===============0275351739590636280==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-fixes
-    old: 05095bfe7562ed171e2b1154139dd70f3f63117f
-    new: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
-    log: revlist-05095bfe7562-0c2bc7e77f8a.txt
+  - ref: refs/heads/i2c/i2c-next
+    old: bf72315b0415cb55cd9b266c4e10950141c4fc9b
+    new: b973fa13802e95ebaa05847ff05685ee9273f983
+    log: revlist-bf72315b0415-b973fa13802e.txt
 
---===============8359829723597670253==
+--===============0275351739590636280==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-05095bfe7562-0c2bc7e77f8a.txt
+Content-Disposition: attachment; filename=revlist-bf72315b0415-b973fa13802e.txt
 
 29430956eb5720ab86a57cd1b6118eaa795bfdd5 batman-adv: clear skbuff timestamp on send
 a06ba9d002b09160f99b19996ea244726765811a tee: optee: allocate a bitmap for all valid notification keys
@@ -682,5 +682,6 @@ c967b865a59c17f94380695f066ed4d6fdc579ad Merge tag 'i2c-fixes-7.4-rc7' of git://
 ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
+b973fa13802e95ebaa05847ff05685ee9273f983 Merge branch 'i2c/i2c-fixes' into i2c/i2c-next
 
---===============8359829723597670253==--
+--===============0275351739590636280==--
