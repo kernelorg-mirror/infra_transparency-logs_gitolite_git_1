@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5056490813118881275=="
+Content-Type: multipart/mixed; boundary="===============2117319061377290655=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 14 Dec 2026 09:06:10 -0000
-Message-Id: <179723917035.3292538.6255801982777263983@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 09:06:34 -0000
+Message-Id: <179723919422.3292675.11350130606641649886@gitolite.kernel.org>
 
---===============5056490813118881275==
+--===============2117319061377290655==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,51 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 2ad1a4fa0dfc0e66277625d135338b1f1f7f88db
-    new: 190c808970122539a43e94b4035c2a12d99dbb92
-    log: revlist-2ad1a4fa0dfc-190c80897012.txt
+    old: 190c808970122539a43e94b4035c2a12d99dbb92
+    new: 7e22d14989b09b4db1f8dcc137c3a2c050be9301
+    log: revlist-190c80897012-7e22d14989b0.txt
+  - ref: refs/heads/tip/urgent
+    old: e41ea187030824c6edc95e43a76f909e2deafd3f
+    new: a7b27bc521aef0f3e772beb6ed8e07bba6ad6278
+    log: revlist-e41ea1870308-a7b27bc521ae.txt
+  - ref: refs/tags/v7.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 4349abc36a28204def69e83b241e1f9ba566a283
 
---===============5056490813118881275==
+--===============2117319061377290655==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2ad1a4fa0dfc-190c80897012.txt
+Content-Disposition: attachment; filename=revlist-190c80897012-7e22d14989b0.txt
+
+a7b27bc521aef0f3e772beb6ed8e07bba6ad6278 Merge branch into tip/master: 'x86/mm'
+c755fb7f74274f74bc1d621faefb08fd760f048b Merge branch into tip/master: 'core/merge'
+62dd92975def8b921ecc91907402140f4705e5ad Merge branch into tip/master: 'timers/merge'
+19b3a734af218033d8f60043b07a300530b62caa Merge branch into tip/master: 'core/rseq'
+fac20f02a0387b53676e0db8f2da6e6c6c9e8bf4 Merge branch into tip/master: 'irq/core'
+b027e76b88115eead84a4e48eee7cedbc3413816 Merge branch into tip/master: 'irq/drivers'
+dae54d9c430bfaa28a43823583c86ef9e01c0bf0 Merge branch into tip/master: 'irq/msi'
+5dc4ce5c6718787a8247bc9974b90e0cf61982e6 Merge branch into tip/master: 'locking/core'
+7b8a16288ff942129b30ac6702780092949b2df5 Merge branch into tip/master: 'locking/futex'
+653ba34b9d68780356e1e06bbe85b411adf61b23 Merge branch into tip/master: 'objtool/core'
+00fd8abdd61ebd0190415f86e135285f764bc6e5 Merge branch into tip/master: 'perf/core'
+9f398cb182042f70521e02d7fca742055d9a7f55 Merge branch into tip/master: 'sched/core'
+109e29a7e682269ed6cedf68f1433965445be281 Merge branch into tip/master: 'timers/nohz'
+9eba6a7fea54ba06434574860c470abd3cfc2a8e Merge branch into tip/master: 'timers/vdso'
+40fecd44c5425d3771f39ac06d57ff046fb8ee51 Merge branch into tip/master: 'x86/apic'
+5548045759cfa0a513099f522a453250b156eb13 Merge branch into tip/master: 'x86/bugs'
+be477d6b59eddfb714aa624c383d2bdd4f5dd954 Merge branch into tip/master: 'x86/cache'
+4292e9b13a480c20dfcf68873c2bea1001bc3619 Merge branch into tip/master: 'x86/cleanups'
+7a937fcfa9e4017bce34e6959a18a915754216d3 Merge branch into tip/master: 'x86/entry'
+9b80354ae2bed8350f26400392c027f66e1facf5 Merge branch into tip/master: 'x86/misc'
+3491446b9d9809ce4d7135d861d34f9bb3e1b7eb Merge branch into tip/master: 'x86/sev'
+7e22d14989b09b4db1f8dcc137c3a2c050be9301 Merge branch into tip/master: 'x86/tdx'
+
+--===============2117319061377290655==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-e41ea1870308-a7b27bc521ae.txt
 
 5c49f10c44a50c6dca6ba28ca1141e85525ea1f9 Input: stinger - zero-initialise driver state in stinger_connect()
 47d4cbbeb51254e809e0cfd358db2552f89d1d79 Input: axp20x-pek - skip IRQ handling during sleep without input device
@@ -80,6 +116,6 @@ c967b865a59c17f94380695f066ed4d6fdc579ad Merge tag 'i2c-fixes-7.4-rc7' of git://
 ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
-190c808970122539a43e94b4035c2a12d99dbb92 Merge branch 'linus'
+a7b27bc521aef0f3e772beb6ed8e07bba6ad6278 Merge branch into tip/master: 'x86/mm'
 
---===============5056490813118881275==--
+--===============2117319061377290655==--
