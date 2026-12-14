@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/remoteproc/linux
-Date: Mon, 14 Dec 2026 16:04:49 -0000
-Message-Id: <179726428911.3612592.16985227512074856209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 14 Dec 2026 16:08:12 -0000
+Message-Id: <179726449225.3615039.3364893972218961810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/remoteproc/linux
-user: mjp
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
-  - ref: refs/heads/for-next
-    old: 41bb219cf67ef1e130fe201b9ef2bbb2403384ef
-    new: aa8eb5d008f17cc4ad0d84ec2a8496cb4b6e8a59
+  - ref: refs/heads/master
+    old: 1636d813a6ee77f28ac205775afc099123816d5f
+    new: a1e26e4ebc5c2da97d344fc8728c6293debd8f54
     log: |
-         d5c34a01532e7e8b03e21892fe9cd5f8fa25dbf2 remoteproc: imx_rproc: Revert channel freeing order in imx_rproc_free_mbox
-         aa8eb5d008f17cc4ad0d84ec2a8496cb4b6e8a59 Merge branches 'rproc-next' and 'rpmsg-next' into for-next
+         a1e26e4ebc5c2da97d344fc8728c6293debd8f54 Fixes for all trees
          
