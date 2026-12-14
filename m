@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1998715525404074962=="
+Content-Type: multipart/mixed; boundary="===============0228809132583426455=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 14 Dec 2026 07:45:40 -0000
-Message-Id: <179723434047.3258130.10276108430140472541@gitolite.kernel.org>
+Date: Mon, 14 Dec 2026 07:45:52 -0000
+Message-Id: <179723435267.3258208.6818025348755815093@gitolite.kernel.org>
 
---===============1998715525404074962==
+--===============0228809132583426455==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,54 +16,47 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-linus
-    old: 9af3fc0f7ea64aeb53e17959d3249c6ff5ce6cfc
-    new: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
-    log: revlist-9af3fc0f7ea6-0c2bc7e77f8a.txt
+  - ref: refs/heads/tty-next
+    old: 9fad79584d4dfea535eb3c43a83d2ed639a6537f
+    new: c1bfad76b83cd66f588688f3bed274c497bd9677
+    log: revlist-9fad79584d4d-c1bfad76b83c.txt
 
---===============1998715525404074962==
+--===============0228809132583426455==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797234339 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797234347 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1797234339-19afec1e63f9a0e2b6e601b09ccf3735b897e4df
+nonce 1797234346-fc1f4c9fc1111cb922bede682661be3fdaf76ef6
 
-9af3fc0f7ea64aeb53e17959d3249c6ff5ce6cfc 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 refs/heads/tty-linus
+9fad79584d4dfea535eb3c43a83d2ed639a6537f c1bfad76b83cd66f588688f3bed274c497bd9677 refs/heads/tty-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfnqMbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+1RIP/iYbS1rVr2txoTAcftWp
-mgZNjp5HU6Skwxyn1BFhbESl9hYZjD6YwumxVm9K9mKC/4Mhk75AcXhMeEaH8x9W
-dgTJOCmC7WhTmj73i0YAq1KvfqFEonxfk9NtPMHCru8LTJHYzzME5O5Oe0OvPqrn
-UG8VgOgT1GVEPMAuSLkyXTy88/4bSDjp7McXB882p5zXtdQY7WlGeIw+R5iyp0Ys
-dRm1SK3Rtr6xO7HNGFJlv8D9o/JMUEG0AdiE0D7hQazb3cf6o4bPVy4k9qf4PUXr
-tyzI7LrR1yX4GGPzp7Eov/JNlYnEKGlNY28gKPiRQxSnYy6zDwFVc7vvTMLqJxc+
-Tu05IIJQdG6f1qbCFZIEQFH5nI/zl4xbOOL1DE5GTSIJ5NpcnH6ciuczeLemY5rj
-LgJ7Tldl2FnM0knGHY7kf5weG6cHmSZYnx69SR+CSohG5t/HpZL1YtzJQe1sXNmb
-bm0nA69Sl7RV8A5Xvqx9y0V45oJvx7upp6HETiI+qr9Hlbn8zfyigSkvxnI/EXSK
-dlPJ0iLyPzTQ+5hH2eTNJFt/iD53SAzSgNOL28zRRFOZ3Ns2M9fX1ypERB3tHbz7
-ubJrVfbh7CZMkHyqf4SFv6OhJE7+i0npRCa9xs2jUuN19XIqYLNn+dserXPo/aho
-b4mFsFCinfuPIizMixVHN52Z
-=OzaL
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfnqsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+3JMP+wbKMxnNeDG8hihEA8X5
+JaJOZySsUAmRC8nrDVBY20QyCH3tH4bAYYX9jNLvL0Jdj9wQHMQzQ3wmQnlj0iin
+h1NQ+HUcMZXTolO84l9qCvJJ59N3Vmq7MoARtoU0esCFGQfaAvNZc8pHnMifZaCf
+Basw/7JuStv7CJe56SPZ10RPQOWkBg1yi3UFY6GS1zURlhhtcgwcnZDTQOqArsL1
+LJ1aKwC1vfhzWyNq2bFkIQzCdiIOqofA0S25wMO6hiosAA32lj3o4u5qN+HdnkZK
+z2pGhq12hFHkcXgjYmGGsDr3ayCSmjdfdhR9DGLr8NAd0YoalKW/QmjLpvG0Tx+j
+IY92wAnTURj05n2Q+eskDPJJokQuyGr65ZSOwVlqvl/8doilwjcjjddkUBCtfIuN
+HZLriQw1uLjbCVQVajhctmte038WhyOR4zm684zVmtHoeSfGfeCVR+B9aRXfzrAV
+lOvj4ny+cBr8B3PK+RCDqm0BBX8Zb//jFV5x4hqyQjjjZNrrsr9IJOiY6XXO4SlL
+H757psvrW2Qqs57Evs9S1pVQ3gP7Yr4LntWIaomF2aWr50npcCIUiFyLc05bO4VO
+G3VrcrIcPcDj/F2di12Gwg3JvUhpyZWGCXXTMN+Y38rwi0ogr1ExSMoTuV3CoYpK
+IM46qSNd/AWtKihr1Oqvu1sX
+=BWi7
 -----END PGP SIGNATURE-----
 
---===============1998715525404074962==
+--===============0228809132583426455==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-9af3fc0f7ea6-0c2bc7e77f8a.txt
+Content-Disposition: attachment; filename=revlist-9fad79584d4d-c1bfad76b83c.txt
 
-fad0d57b12f6979bc0127f0a4f704c6d7177ca78 ipv6: fix MSG_SPLICE_PAGES with a dst trailer in __ip6_append_data()
-0e88c65680e2d0afd0abc557d138aed52ed43593 kho: don't release incoming bootmem areas when kho_init() fails
-5b8a3f8fc1e81bf5ae4c77e8b644a5e6883466a0 kho: don't fail kho_init() when debugfs is disabled
-3ade1217e41d3006e87465174492b132bc044b77 KEYS: Return user session keyring on lookup
-fd7e96c6c90bb18c9b23f2bbfbbde4d89ac6d88a KEYS: Reject keyring creation with overridden credentials
-22b6d076cf9e6605457b45d714ec0d04cb2cec8e MAINTAINERS: Update I2C Designware driver maintainer
-11815f8f5b3200e209d495e796b0d600110bab53 hwmon: (pmbus/max34440): Do not treat ASCII MFR_REVISION as MAX34451ETNA6+
 3e9497e1bf0c4c8b7257ce4f749315ec5c81244b NFSD: Check the entered export on a mount crossing
 c559bc39238aa13b0722faf22518da862918cc2d ice: don't unintentionally switch to symmetric RSS hash
 16ba42d2265d2f26ad0402009cd1a63969278fee iavf: don't unintentionally switch to symmetric RSS hash
@@ -476,6 +469,7 @@ ac59c6b3d27768be22c54422502bae5d156b56a1 Merge tag 'gpio-fixes-for-v7.4-rc6' of 
 d584cf22c5cf80c967fe143fe73aa85a2738a580 Merge kvm-7.4-rc6/kvm-arm64-urgent-fixes.bundle into kvm-20261202
 d82c92691a1e001ae75083f7d4eb9350d4a8ec27 Merge tag 'kvm-s390-master-7.4-3' of https://git.kernel.org/pub/scm/linux/kernel/git/kvms390/linux into HEAD
 f7d2a428108d90a4e3fdd2c4d7e4660e780855ff cgroup: Preserve sign for fractional input
+699fe2b4c55beea9c9a1e98cd429212eeee1fc36 tty: reset ldisc to N_TTY on reopen after hangup
 4b47b2c660a698c8b4982bd883d4d0cf81760184 USB: quirks: add USB_QUIRK_NO_LPM for ELECOM DEFT Pro TrackBall
 1b37aebf5f22ee350fc9ae94c8e3f0394dc0972f USB: quirks: add DEVICE_QUALIFIER quirk for Mobapad C2 Lite gamepad
 791019eeea1114bbe2554b2fadcac0dec4e6efe3 usb: core: quirks: Skip device qualifier for BEITONG BTP-PG01A
@@ -496,6 +490,7 @@ fa213b4b77bbe032fd6b0ae8dc5bcce5531ef206 nvme: mask the status before checking f
 d647c9807cc0b0d3ae6fc4258ee473bb326603a7 nvme-hwmon: clamp threshold input before Kelvin conversion
 3a2706d3880d5b4d693ae45741746e8d958a0f69 MAINTAINERS: Add entry for the TI USB PD controller driver
 8e6abce7f32e9ef6b4300f461cdc004a8997d93e MAINTAINERS: Make Xu Yang the ChipIdea USB maintainer
+98788edf99e93e41b27810673142dd57e2b3741e vt: modify a constant prefix that looks like a ReST target
 9125f5e11f5f22500bda18311a09df4a6b13665d Merge tag 'nvme-7.4-2026-12-03' of git://git.infradead.org/nvme into block-7.4
 737d492255e0cc77fed41d15bc2c2c7dd409becd watchdog: npcm: Enable clock before checking running state in probe
 f4bad0cee5aeeff5bfc515d8973d06279d050a82 watchdog: sbsa: Evaluate MediaTek WS0 workaround after IRQ fallback
@@ -759,6 +754,10 @@ fa381479d45d84171c19aa0d4ed7335030fe0c71 tls: avoid recursion in tls_rx_rec_wait
 39920e20d7e3adea0ae70955bd7984d7f54c9c16 tcp: Skip congestion control updates for the same instance
 92006eac8202bad8a1df6f6c81a3fe504e069cc9 crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths
 bfe0952fd05673193cf5fafab8c2e2c5899b9d69 lib/crypto: gf128hash: Link libgf128hash before libaes
+dd590dea30fb33bf016ad1302e56cccce515f946 serial: rp2: remove ports on IRQ request failure in probe
+36a24da143782e640e9ab17f2919a9ba29df809d tty: serial: sh-sci: set the RSCI RX FIFO trigger to half the FIFO on T2H
+e838ead8982961643fd913add77826d87014d3ee tty: serial: sh-sci: set the RSCI RX FIFO trigger to half the FIFO on G3E
+9af3fc0f7ea64aeb53e17959d3249c6ff5ce6cfc tty: serial: sh-sci: set the RSCI RX FIFO trigger to half the FIFO on G3L
 627cd316a87bc3565058d8fdec33cc1274827f92 ALSA: usb-audio: Skip controls of UAC2/3 mixer units with short bitmap
 876c9f9097e94af6d85b102d4b3487240c8aae5c drm/i915/backlight: Convert GOP PWM level to nits for VESA luminance
 d7125270506fc835861b11c289d2202fea9fc777 net/x25: release the route on a nonblocking connect
@@ -1081,5 +1080,6 @@ c967b865a59c17f94380695f066ed4d6fdc579ad Merge tag 'i2c-fixes-7.4-rc7' of git://
 ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
+c1bfad76b83cd66f588688f3bed274c497bd9677 Merge tag 'v7.4-rc7' into tty-next
 
---===============1998715525404074962==--
+--===============0228809132583426455==--
