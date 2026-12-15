@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1223399437949861924=="
+Content-Type: multipart/mixed; boundary="===============2411928891481937587=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 15 Dec 2026 20:51:17 -0000
-Message-Id: <179736787748.543009.10516801719878200871@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 20:52:44 -0000
+Message-Id: <179736796479.544272.15641395251862917324@gitolite.kernel.org>
 
---===============1223399437949861924==
+--===============2411928891481937587==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/sound
 user: broonie
 changes:
-  - ref: refs/heads/for-7.5
-    old: 243a6b62524d569ed134aee87afb8d25a66da042
-    new: 822f34b6506fa91bf943721487d75dc55693cfb7
-    log: revlist-243a6b62524d-822f34b6506f.txt
+  - ref: refs/heads/for-next
+    old: 31973b9a3c0189d1ba4dcebc0c0cf50df5940a52
+    new: 747ef863067916f50be23d21fa34bf63ec7c4ebf
+    log: revlist-31973b9a3c01-747ef8630679.txt
 
---===============1223399437949861924==
+--===============2411928891481937587==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-243a6b62524d-822f34b6506f.txt
+Content-Disposition: attachment; filename=revlist-31973b9a3c01-747ef8630679.txt
 
 67f3abdc30ae90c48ffd68679a07c827b54b7a90 ASoC: ma5311: don't use snd_soc_dpcm_mutex_lock()
 c6b9536f4ad2a99b4ac30c5e05f816282dd893d7 ASoC: soc-component: add soc_component_{to/from}_member()
@@ -51,5 +51,7 @@ b7d900e5eea3a9e2e7c8abc76a412161cd8cef10 ASoC: soc-card: move snd_soc_of_parse_a
 45c400cb6bb26d48a5497f37cfb3f76846d8ce2d ASoC: soc-card: move devm_snd_soc_register_card()
 7ab69980b4298d06c81a6e69981ae198020ff207 ASoC: move Card functions v2
 822f34b6506fa91bf943721487d75dc55693cfb7 ASoC: qcom: q6apm/q6prm: publish driver data with release semantics
+de36ee5040793bf4dd3d1c96b17450e3479d535d Merge asoc-linus into asoc-next
+747ef863067916f50be23d21fa34bf63ec7c4ebf Merge asoc/for-7.5 into asoc-next
 
---===============1223399437949861924==--
+--===============2411928891481937587==--
