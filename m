@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 15 Dec 2026 20:30:48 -0000
-Message-Id: <179736664882.516949.487319648993534433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Tue, 15 Dec 2026 20:32:27 -0000
+Message-Id: <179736674762.517397.15853523450865770098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
-user: deller
+repo: pub/scm/linux/kernel/git/tj/wq
+user: tj
 changes:
-  - ref: refs/heads/msqid64_ds_fixes
-    old: f761d530be5d861fd5ec0f473c4eeaae90bbea0a
-    new: e2386cac65bf6baf6b39c1fc524293d689f01e86
+  - ref: refs/heads/for-7.5
+    old: 48097d461700f11cb300460409a6d7128239f186
+    new: bf594461c00895643ca23a0356fe93ad527f2dba
     log: |
-         02526ffc0066fce08d7d3531245afdcf1018e940 xtensa: Use generic uapi/asm/msgbuf.h header file
-         22920d3389e4594f6c00b3c855edbe68987279bc sparc: Use generic uapi/asm/msgbuf.h header file
-         c8c6c705efb84715198b0920f71266ab43e52aef powerpc: Use generic uapi/asm/msgbuf.h header file
-         e2386cac65bf6baf6b39c1fc524293d689f01e86 mips: Use generic uapi/asm/msgbuf.h header file
+         057419d70375f570360e7073b67efb8219fdf994 tools/workqueue: emit valid JSON from wq_monitor.py
+         bf594461c00895643ca23a0356fe93ad527f2dba tools/workqueue: filter queues before collecting monitor stats
+         
+  - ref: refs/heads/for-next
+    old: 59b3753f37f6b057704cf6edc5e306f1f4d445a6
+    new: 3ac3aca749d3b241b1eec5a42c127af45d8a85b8
+    log: |
+         057419d70375f570360e7073b67efb8219fdf994 tools/workqueue: emit valid JSON from wq_monitor.py
+         bf594461c00895643ca23a0356fe93ad527f2dba tools/workqueue: filter queues before collecting monitor stats
+         3ac3aca749d3b241b1eec5a42c127af45d8a85b8 Merge branch 'for-7.5' into for-next
          
