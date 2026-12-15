@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 15 Dec 2026 20:01:11 -0000
-Message-Id: <179736487141.500901.5590733423265256908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Tue, 15 Dec 2026 20:01:48 -0000
+Message-Id: <179736490825.501045.8753196118132737745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
-user: deller
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/msqid64_ds_fixes
-    old: fed9cba2aee22c09e8daddb8936fe2c2b64f5940
-    new: f761d530be5d861fd5ec0f473c4eeaae90bbea0a
+  - ref: refs/heads/master
+    old: 94c62a89150fe4c35cef0208fc427a76e3cdec3f
+    new: 2f587bb39092041e918fa30cb7a77635fb87591e
     log: |
-         f761d530be5d861fd5ec0f473c4eeaae90bbea0a parisc: Use generic uapi/asm/msgbuf.h header file
+         8130bdd0de20b7dcd49a35aa88bfa7b435b7f862 foo
+         2f587bb39092041e918fa30cb7a77635fb87591e foo
          
