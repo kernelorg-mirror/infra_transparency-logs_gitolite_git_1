@@ -1,21 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 15 Dec 2026 13:57:32 -0000
-Message-Id: <179734305269.282610.17708300694684492764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Tue, 15 Dec 2026 14:01:16 -0000
+Message-Id: <179734327644.285041.1415401869797148173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/util-linux/util-linux
-user: kzak
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/master
-    old: d06ae2fbe3e8872147870c8bac712a3acbed76ac
-    new: 70cbc7d3f908390614dc09b70f9dda9a9f09b0f2
+  - ref: refs/heads/tpm2-policy
+    old: c5186a26f01aa4c9e6593c8aa0158e7ea05ad8d5
+    new: 7844bd901ebcffd66609faa4ec71836111407110
     log: |
-         0b251d4fb6158fc44d2f9514b892fcca572a6be6 utmpdump: parse undump input token by token
-         ccd06566575abad1d2a82b45029834bbecbd82a8 tests: (utmp) add utmpdump undump parser checks
-         70cbc7d3f908390614dc09b70f9dda9a9f09b0f2 Merge branch 'PR/utmpdump-undump-tokens' of https://github.com/karelzak/util-linux-work
+         159162f9f397e4b747f9a2ad7e5b8c964c91a18c KEYS: trusted: Support TPMKey PolicyOR branches
+         2c2b5546bd241446f52f468d1ecbd010dd3fd012 KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
+         985b222dfd1563d8c82924034cad56ecb13b1e5f docs: trusted-encrypted: Correct the TPMKey field descriptions
+         e3b83a15e5449826434e67fc7f0ac2302d0f885c docs: trusted-encrypted: Document TPMKey fields and hierarchy parents
+         7844bd901ebcffd66609faa4ec71836111407110 docs: trusted-encrypted: Describe embedded TPMKey policies
          
