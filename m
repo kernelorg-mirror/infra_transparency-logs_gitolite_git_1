@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Tue, 15 Dec 2026 02:41:28 -0000
-Message-Id: <179730248857.4045329.13795270017353542484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 15 Dec 2026 02:42:50 -0000
+Message-Id: <179730257088.4045735.11422389258440924712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ras/ras
-user: bp
+repo: pub/scm/linux/kernel/git/netdev/net
+user: willemb
 changes:
-  - ref: refs/heads/edac-for-next
-    old: ec68ef496d0e1c756006397ba09d035ad8eeae2b
-    new: 8f982ff78d5dde7e59f1d583ced008011cc67dbf
+  - ref: refs/heads/main
+    old: d473c03dba772d3e88a4f522dea2e954adaace0a
+    new: a6beb9999c18f98613e49465ff52132969d5f5e1
     log: |
-         3eed98dbd7234a075600a8afef95730dfb1fb58f EDAC/aspeed: Add AST2700 support
-         8f982ff78d5dde7e59f1d583ced008011cc67dbf Merge ras/edac-drivers-aspeed into for-next
+         5ba85acbb5775fcb30fc9d4bb864355988ae241a tcp: Fix MTU probe with zerocopy or devmem skb.
+         a6beb9999c18f98613e49465ff52132969d5f5e1 pppox: drop queued packets on channel handoff
          
