@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 15 Dec 2026 21:55:29 -0000
-Message-Id: <179737172941.616281.17896526392355327334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 15 Dec 2026 21:59:00 -0000
+Message-Id: <179737194010.617020.7906095691427588222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/regulator
-user: broonie
+repo: pub/scm/linux/kernel/git/wsa/linux
+user: wsa
 changes:
-  - ref: refs/heads/for-7.5
-    old: fa069e9439e36271fa30300fb9c001171fd05141
-    new: 2abadd9ecdca4457269d6712b61a34138c9c57aa
+  - ref: refs/heads/i2c/for-andi
+    old: 40b27c87ed95f87586738e218ad08d71a34c5f7c
+    new: 9d76d69940287e57484472df14cbe18e5883a7ca
     log: |
-         b2314f28c84efb7b79af867482bf59f2afc736c2 regulator: tps6594-regulator: Use dedicated handler for external regulator IRQs
-         20875918b9e1369de03403f083766752af33a0a3 regulator: tps6594-regulator: Bind IRQ resources to child platform device
-         2abadd9ecdca4457269d6712b61a34138c9c57aa regulator: tps6594-regulator: Fix external IRQ handler and devres binding
+         ca52573b5467c582ed5af6e7ba971a11d23e7619 i2c: rcar: release DMA channels in probe cleanup
+         9d76d69940287e57484472df14cbe18e5883a7ca dt-bindings: i2c: use inclusive language in macro name
          
