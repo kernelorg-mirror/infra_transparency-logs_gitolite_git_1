@@ -1,56 +1,57 @@
-Content-Type: multipart/mixed; boundary="===============4552672584871732160=="
+Content-Type: multipart/mixed; boundary="===============3865001036878352084=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 15 Dec 2026 06:56:27 -0000
-Message-Id: <179731778704.4176703.17061610037767980912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 15 Dec 2026 06:56:57 -0000
+Message-Id: <179731781723.4176838.884220651928592846@gitolite.kernel.org>
 
---===============4552672584871732160==
+--===============3865001036878352084==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
+repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/usb-testing
-    old: 42ab02b80f8c678e18288f84b6a72102b6ba8dfe
-    new: 12a5f08d2df0c4e1df118fd733ed913c05614003
+  - ref: refs/heads/tty-testing
+    old: 1f6a19a35427b9ef83de2dfb5b6e333aadca58d3
+    new: 64a2533d276e3799993c5591b1e657fb6b48c1f2
     log: |
-         12a5f08d2df0c4e1df118fd733ed913c05614003 usb: dwc3: Allow glue drivers to override all dwc3_properties
+         a01acb4493b719f527a7200d31fa020973d80676 tty: sysrq: Fix missing SYSRQ_ENABLE_DUMP mask on 'q' and 'd' keys
+         64a2533d276e3799993c5591b1e657fb6b48c1f2 serial: arc_uart: Use platform IRQ helper
          
 
---===============4552672584871732160==
+--===============3865001036878352084==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797317781 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797317781-b7a8b1e8b6f5439f3a0334cef411f324da4d5dcb
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797317812 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
+nonce 1797317812-7c59e086fb4b0c65974d446e09190387641b174f
 
-42ab02b80f8c678e18288f84b6a72102b6ba8dfe 12a5f08d2df0c4e1df118fd733ed913c05614003 refs/heads/usb-testing
+1f6a19a35427b9ef83de2dfb5b6e333aadca58d3 64a2533d276e3799993c5591b1e657fb6b48c1f2 refs/heads/tty-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg5JUbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+E+8QAJZ4XORN0l/FFqTszNh5
-qAECVFsoUIaut2agbmVYPHuGmCdcmc790d3mx4aEiTCCuZvcVqXCxafnV5RJEmrb
-9JfNtkGMK4e73IB099gk+yYFEUUs4sTU366UvzSZdj74E71voeVRkMtI5k63Klvn
-gDXCboBFusETpwIZfGvsVRQV0Vk906ETKR8DhVJjq3iZCvC2FE3Y7r/j1EtAo+Um
-m9DChZ8b+cl21kNxMMoUF4fv1AsUr6eCpHG6uoPiKY6w3pRa/969Q10o5nsDBU75
-c20T2QTIYIcmoCfCEpsJ0kW951aUtuaeW9lCH4laVZ7Y9SiCqAw6Ad+r2/uVH/IF
-XyfkNzI7Qt1Rs9RDtHAx0UV/UGTw+LBHn7kQAhKAETtiDNvtK/Z5a4JR9APeCM5M
-8n5++3UsE/R/0Ie2VhFGwAUHH9mdIBjG/3iRKv2hFzYI416i3S+PjUtOyMLtkaiq
-Nzhx0SFRiapexbYoxrnttkEoQ6mDKSYCwlBZOZyddGIaL4HwXlSPmOhuezWZS7C8
-/q81uBzE1o2C9jtZIqZ5iLd+sTmkSuIx5nSIOOMi6Ztcu8gvZsmukXjtS8p2y07G
-JO04U8gHvkugSYBY+ukTWkYUzx/DcnUSgz8nKow3WiKrnWYpBVm87Cm92mkDwuCe
-BZwQl7AHO+xMYa5BlI2B4GeH
-=QffN
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg5LQbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+DuUP/2e7t69c6Ql7v7wSpyDZ
+wSE+Pwaw1iT/DIH9Ai2tPbuYAQL0wtac1CdNtjjaf60VJB+1YiaIi0K8JdP5yySe
+iNPTMsGzha0TkL65AVPW8HPB9Op73g6992R7kjGisgvGtk3dvOcTNld7XAVL32pL
+SY39hso3dnp3E9MNuLsIPdu1D1ZcOzeWHE3TJdHNXc2I+DMB5qt9rgNXS3tClQBe
+pfUQk4o+RGZoa6wDFF1RMIcFBrEmT2eZLgcIP6FHaCuZfsLND6CXUhG1fiT6dLHY
+1nycvV8l1atQRlmJjTwkHxvyuwznKe7sqafXbHyeV+wQT8RqDKYAgrG1Nox5KjbG
+UoZ3i1XXdh/VjgofuSPvOL+NTIHYd6yApInaVksQPNE3pKL+1dOgkdJaN0Ze/qph
+rRPSFuUwKUyRGMdnYoWS0JAU3uDU0ernOUKfEzN8W2hJCfqmnRvKygC3EbAZygBq
+s0U/tugHiQ8topYxKru+E/wdJWqi4ELJOi59f1tz9Vk513/SdR1/hEKmnnTNEXtK
+2dKavcyBs6E92SR2xhU/vbvNXYSXMUmL3zSCE1oXOJTXgJr9HaGD1Lc9KEhMAgjl
+84RZvEWky1hAUzn12jRJZZ8jwHiJSvohmBiJVr47+Bg/iYWYJQud6R8BX/0qSEFw
+Ri+fk2N4F8OF2RZOWQ9L/500
+=V6ij
 -----END PGP SIGNATURE-----
 
---===============4552672584871732160==--
+--===============3865001036878352084==--
