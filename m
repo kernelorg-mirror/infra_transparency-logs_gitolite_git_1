@@ -1,22 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 15 Dec 2026 20:35:28 -0000
-Message-Id: <179736692870.519765.10123090011867072765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/liam/linux
+Date: Tue, 15 Dec 2026 20:36:51 -0000
+Message-Id: <179736701191.520101.551646625409370555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: sashal
+repo: pub/scm/linux/kernel/git/liam/linux
+user: liam
 changes:
-  - ref: refs/heads/master
-    old: 0927dffdfb3de372178963a7ea271da3c59edb50
-    new: a8fc978c624e151bac1edfbabfbf764a56969e42
+  - ref: refs/heads/dense_ulong_block6
+    old: fa6bb8b2ec4d2823cc09e9027040519bdc8d4928
+    new: 18a27c01b0f16b4cc6d9ee72f0b05af913725f2d
     log: |
-         923c634948276beb2fb76b2a97af72bf4919ce43 drop tegra-xudc patch that broke the build
-         b01d63f8191b24b95d36b2af965a4bd226cefe9c drop f_fs patch that broke the build
-         0e5276593678bc6968bad0eb6fef42cc3ac63d9c drop 3 net patches that broke the build
-         a8fc978c624e151bac1edfbabfbf764a56969e42 Fixes for all trees
+         cc0c50023dc461e8b0fa85b3f3ccbc0d6feb6cc8 maple_tree: use u16 meta.seq for RCU in-place leaf updates
+         0758306d77b4a4ee83861be414aa7d1a7a6c4df9 maple_tree: test RCU iteration, marks, and meta.seq leaf updates
+         8c0927f63a5038f394d4133099351ebdc8a8e93b scripts/gdb: update mapletree helper for dense, 32-bit, and deltas
+         18a27c01b0f16b4cc6d9ee72f0b05af913725f2d mm: index the VMA tree by page
+         
+  - ref: refs/heads/dense_ulong_rfc
+    old: fa6bb8b2ec4d2823cc09e9027040519bdc8d4928
+    new: 18a27c01b0f16b4cc6d9ee72f0b05af913725f2d
+    log: |
+         cc0c50023dc461e8b0fa85b3f3ccbc0d6feb6cc8 maple_tree: use u16 meta.seq for RCU in-place leaf updates
+         0758306d77b4a4ee83861be414aa7d1a7a6c4df9 maple_tree: test RCU iteration, marks, and meta.seq leaf updates
+         8c0927f63a5038f394d4133099351ebdc8a8e93b scripts/gdb: update mapletree helper for dense, 32-bit, and deltas
+         18a27c01b0f16b4cc6d9ee72f0b05af913725f2d mm: index the VMA tree by page
          
