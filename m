@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/xfstests-dev
-Date: Tue, 15 Dec 2026 10:48:02 -0000
-Message-Id: <179733168272.172086.2063589243508722914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Tue, 15 Dec 2026 10:55:25 -0000
+Message-Id: <179733212524.176874.12946090289454964990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/chao/xfstests-dev
-user: chao
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/heads/16k
-    old: 0000000000000000000000000000000000000000
-    new: fe0d57278826da3d2424e76fd4525a643fb2f10d
+  - ref: refs/heads/ntfs-next
+    old: b327e561ac1e6a63d6a718ea05534089d68a1534
+    new: 3b4890b2199980dbbe3455e2e6dbc4f79cc7413c
+    log: |
+         3b4890b2199980dbbe3455e2e6dbc4f79cc7413c ntfs: unmap the temporary MFT record before retrying extent lookup
+         
