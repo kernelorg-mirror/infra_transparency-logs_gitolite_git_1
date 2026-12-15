@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5679150644564871643=="
+Content-Type: multipart/mixed; boundary="===============1845682849216789501=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 15 Dec 2026 10:26:21 -0000
-Message-Id: <179733038142.161125.13697373574341963433@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 10:27:33 -0000
+Message-Id: <179733045356.161401.9251448171802112818@gitolite.kernel.org>
 
---===============5679150644564871643==
+--===============1845682849216789501==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,30 +16,31 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 7e22d14989b09b4db1f8dcc137c3a2c050be9301
-    new: bbc2e37a3f0e5a87267af5ca573e5f048ca0d3fe
-    log: revlist-7e22d14989b0-bbc2e37a3f0e.txt
+    old: bbc2e37a3f0e5a87267af5ca573e5f048ca0d3fe
+    new: 41d7e00a4bb0174e749d0a9dfaa2fc670c9e5e61
+    log: revlist-bbc2e37a3f0e-41d7e00a4bb0.txt
 
---===============5679150644564871643==
+--===============1845682849216789501==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7e22d14989b0-bbc2e37a3f0e.txt
+Content-Disposition: attachment; filename=revlist-bbc2e37a3f0e-41d7e00a4bb0.txt
 
-3b591299dc5aa054e0d5791010ae4aec00fc3c7d virtio_ring: add virtqueue_enable_cb_delayed_max
-94200c6ec30b190fe6b0867a93a3fe5b56b7f33a virtio_balloon: submit reported pages as individual buffers
-6008cf39a49b37c0bdacc91c892df9067c38301a vhost/net: Fix receive queue test in busy poll
-8ce544de43bf4fe732a9d45f1fbc98ef77b3a34a vdpa/mlx5: Bound the KLM count of the user MR
-a26b96820b36e81688631374f94a7077dafc21c5 vdpa/mlx5: Fix error cleanup when VQ setup fails in .dev_add
-a58dcd2348ca95acac3cf49a1e217ff83e78c81b vdpa/mlx5: Increase the maximum virtqueue size
-13fabb4426578993ab4b1947c30f62549a249894 vdpa/mlx5: Don't flush the workqueue under reslock
-cf7ce6432cb0c48d3c86c3bf017ce4757674a38f vduse: reject imports backed by VDUSE domain files
-f3e12529c8f662d5b29e82615b66fc86ed73997d vduse: don't set VM_IO on the domain file mapping
-49b8ffc7fffb8e7e6887055945ad7acb07de6d89 vduse: drop the stale v1 member from vduse_iotlb_entry_v2's doc
-bae294990b2e58def6427b01d6eab60407f912d2 vhost-vdpa: reject zero-size unmap
-bce99a83cb7e1165a2020bf8afcd1ea375d0ebcf vhost-vdpa: use vma_lookup() in vhost_vdpa_va_map()
-4d74498026f88e542cee8d8f95d6dacd8815e03c nvdimm: virtio_pmem: reset the device if nvdimm_bus_register() fails
-741be8d29b7ed4f9410ff8e70589e93b816f150a Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
-bbc2e37a3f0e5a87267af5ca573e5f048ca0d3fe Merge branch 'linus'
+e6f94d835f3a1df966681ae2daa27249192015ba rust: sync: Export lock::do_unlocked()
+806ec4adb028cdce6a1ca41a23f3087d0a7ed6bd selftests/bpf: Use the new NMI_BITS definition
+1e050a2339f610f3dba0533119cf2207d0a868f2 rust: sync: Make `GlobalLockedBy::as_ref` unavailable if T is not Sync
+9a47304ed696e0b56dafc5a590625d5a9949bd81 x86/microcode/intel: Fix missing Broadwell-X in old_microcode defines
+1220be88f8ec5a78ecc7367bbee4be82b76fa066 perf/core: Preserve the hardware index field for missing branch stacks
+89c272030b677ec2ce0c61030f825ef92312ab4a perf/core: Fix stuck rotate_disable on fork() inheritance error
+cc05e85ba2dd931b20c2b30ed3246e4bcc49fb29 perf/core: Fix missing namespace and cgroup sideband records
+5be101d64ca8a26a1f513e2f449a9c9fdcfa6750 perf/x86/intel/uncore: Fix use-after-free in uncore_type_exit()
+5b480997cabb9a192f1cfa0f0704efa92b4775c1 x86/alternatives: Keep text-poke batch sorted on insert
+4c9b06c05c84fdf413249e90a687a604a0508af6 x86/jump_label: Sync arch_jump_label_transform_queue() with batch limit
+09d9c14d842832d37903dde24dbfdc08acad938d jump_label: Add static_key_batch API
+efd7b1d2a32959c3a1d58e3c6b78379979c69d24 dyndbg: Batch static branch updates across queries
+98b4d9a1ea9e39beb76bd86bf779ceb13e60d5d3 dyndbg: Batch classmap param bit-changes
+8dcb75c3f8ad24d1d7b69dbe2210734bfa07c27c Merge branch into tip/master: 'perf/urgent'
+5a0a1ff815d4942d193e2697c7e8108577ad194a Merge branch into tip/master: 'locking/core'
+41d7e00a4bb0174e749d0a9dfaa2fc670c9e5e61 Merge branch into tip/master: 'x86/cpu'
 
---===============5679150644564871643==--
+--===============1845682849216789501==--
