@@ -1,27 +1,30 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Tue, 15 Dec 2026 14:05:28 -0000
-Message-Id: <179734352821.287709.3529650680474262257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 15 Dec 2026 14:07:12 -0000
+Message-Id: <179734363251.288096.11160026374370668779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/hid/hid
+user: jikos
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 1563d70f8960cf081f8e660ce16f0d81a23a687e
-    new: 31aad99eff07a4250bafac0bfaa6ad1cae8433f1
+  - ref: refs/heads/for-7.5/core
+    old: 138a654d6f049611f6f2265bd54f56fedd2a2b16
+    new: 79ca2991a99ccbc5c4a5e5e7b2fd0c65f2b6944e
     log: |
-         b15aeb325e02c63b0ad7936567c303899315bee9 ASoC: dt-bindings: add MR-NAVQ95 WM8962 compatible string
-         74082fff37951628050de4bfc6de5ca882c64d72 ASoC: fsl-asoc-card: handle MR-NAVQ95 quirk
-         31aad99eff07a4250bafac0bfaa6ad1cae8433f1 ASoC: fsl-asoc-card: add MR-NAVQ95 support
+         3b6ab0d9cb1e2f7947998acbf9e592d89c8b9352 HID: hidraw: don't block on later segments in readv()
+         f2342e35123d33324b10d9adf7ddafc2d93c480e HID: hidraw: don't drop reports for an empty read
+         79ca2991a99ccbc5c4a5e5e7b2fd0c65f2b6944e HID: hidraw, uhid: only split a read or write by segment for an iovec
          
-  - ref: refs/heads/regulator-7.5
-    old: 28a432c0ecf30c75895ea1ba1ef80aedbe8ba432
-    new: c4a85f69f630f58dde14534d82e24dba827c5fc1
+  - ref: refs/heads/for-next
+    old: c80ef22b98e8e34707f2748bbdaea4801cc6a300
+    new: 2659bdc13c31798f83d172cb930fd232f1223332
     log: |
-         c4a85f69f630f58dde14534d82e24dba827c5fc1 regulator: of: Guard against NULL device_node in of_regulator_bulk_get_all()
+         3b6ab0d9cb1e2f7947998acbf9e592d89c8b9352 HID: hidraw: don't block on later segments in readv()
+         f2342e35123d33324b10d9adf7ddafc2d93c480e HID: hidraw: don't drop reports for an empty read
+         79ca2991a99ccbc5c4a5e5e7b2fd0c65f2b6944e HID: hidraw, uhid: only split a read or write by segment for an iovec
+         2659bdc13c31798f83d172cb930fd232f1223332 Merge branch 'for-7.5/core' into for-next
          
