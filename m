@@ -1,58 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============8148844995451513965=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 15 Dec 2026 13:33:30 -0000
-Message-Id: <179734161032.268717.5180149057526554475@gitolite.kernel.org>
-
---===============8148844995451513965==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Tue, 15 Dec 2026 13:34:08 -0000
+Message-Id: <179734164894.268972.11447158680843856610@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/brgl/linux
+user: brgl
 changes:
-  - ref: refs/heads/master
-    old: bb62b94d096fda3c3051c50d26414177095ebaaf
-    new: 4584e8566d50580e41bb900c8f8568ca730c2446
+  - ref: refs/heads/gpio/for-current
+    old: 501d22d00db7762e8c80878100724622a0003d61
+    new: 9c028d8718fce795bfb9299bb040179a8b135af5
     log: |
-         5060ba330d0b061f8accdddf4899b8ae9197b6b1 6.12-stable patches
-         d3db72d7d521cce716b087dd72e36b9831530cb2 6.6-stable patches
-         4584e8566d50580e41bb900c8f8568ca730c2446 6.1-stable patches
+         1538059fcfef8b81de9595a6171172b83b818ffa gpio: grgpio: compare the irqmap size with the number of entries used
+         d001dd2545e790e3c193cd96899c611b7ac3ed53 gpio: grgpio: reject irqmap values outside the uirqs array
+         05a86b7a2153f94da495e48f5c57fa67c8a0039a gpio: davinci: Validate ngpio against MAX_REGS_BANKS in davinci_gpio_probe()
+         e0559bc121228b6b7265cbf0a7749589cbe2b6b6 gpiolib: acpi: Hold gpio_device reference in acpi_dev_gpio_irq_wake_get_by()
+         fac1f0836597cb01e19d061df455af23b647429d gpio: rockchip: Unregister gpiochip on pin-range lookup errors
+         90c87ac3faf17ce336bc6cde1da63409877113a3 gpiolib: Avoid undersized array bitmap in set fastpath
+         5d46fbd62334e90251ba94cde5c0032f06f6750c gpio: mpsse: Allocate DMA-safe buffer in mpsse_write()
+         9c028d8718fce795bfb9299bb040179a8b135af5 gpio: pcie-idio-24: Fix COS_ENABLE_RISING bit definition
          
-
---===============8148844995451513965==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797341609 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1797341608-92eb9b40c5d8f8e3d7108ef87e1b3b0387da2e74
-
-bb62b94d096fda3c3051c50d26414177095ebaaf 4584e8566d50580e41bb900c8f8568ca730c2446 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshQakbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+cKAP/AqiOHzwSzFB559vx68q
-6BAEKCXZWzX3+C8/0a+HYTEzx2nZMYv4sGyqxii3wPxS3bZ8g5Xb/LFdoP41B4fd
-qPBJ9g4tkWc7OpPd7X+FF0WS2AuB48eLNvj0PeYwRbgVyiy4rVH0VZNPeP5A6ZJ3
-DnPOY77CjYbGzIWEBcVQg9TA5xYrpLLwIbcc0iH8fsn23z9LTDDP+a2sPo7244zn
-6yU0M4+TnLixYyMzXgDtFhNFsel3yy7AdwdoskSOTWWPPTUxJfhiW37K7rHXWbM9
-flDDt/TsEaU2m58QM6GiGh/hpx4dsTn93fWJ9NaURDdhN37wHh34qYDg3D1WDKOn
-ubfMcItx1XiJdnlmml8QmEtqShzs8g1I6Nf27QX4Q3kH6/QL/dGY6K4UHybdk6Pb
-5XXaRnIxYTMnpjXAo+y8tvCV+uBxa/DinZ5RaH6/Jjpofkflu2nMwjH1l2MY2nzH
-2KtXirRWtDQMseOvrgyJgBKQLA9AVVgtYKWU18RLC7tGViu7oXkHO7dk64DuQGwc
-XqQPYF5RdzystpOvbFQ6BLx6x84V9seYgA1m9AP83IJ9rO+uNOKP3GwyrdHBIXxo
-brlNuIXehlfM91lbcBxExK7WDG2UtlHG14gWJdfTuzBUr/jz1IOE6nEmqJ9RB6sK
-odGSq6LnN+YcE879iRSm75Ch
-=Vzfy
------END PGP SIGNATURE-----
-
---===============8148844995451513965==--
