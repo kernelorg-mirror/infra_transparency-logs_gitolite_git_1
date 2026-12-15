@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
-Date: Tue, 15 Dec 2026 22:40:37 -0000
-Message-Id: <179737443776.643123.15013930529032444560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Tue, 15 Dec 2026 22:43:19 -0000
+Message-Id: <179737459958.643713.1908027814136574399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
 user: jarkko
 changes:
-  - ref: refs/heads/main
-    old: a012a83190b226d3041e0b6e334c08c100ce10ff
-    new: 791f716a3989f4b6a9d8401de0a857b6f2368af8
+  - ref: refs/heads/tpm2-policy
+    old: 99bcb69c126d46074c650395a0ee2ff75c954d66
+    new: 591590ef785aecb34a7bbd131bfa4cc49ecfda99
     log: |
-         49e7ee4d380c9d8210d02ce100732d2cc89da192 package: Update tpm2sh to 1.4.5
-         791f716a3989f4b6a9d8401de0a857b6f2368af8 tpmdd-test: Run the kernel selftests from tpmdd_test.sh
+         591590ef785aecb34a7bbd131bfa4cc49ecfda99 selftests: trusted-keys: Add kselftest
          
