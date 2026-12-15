@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools-next
-Date: Tue, 15 Dec 2026 19:09:12 -0000
-Message-Id: <179736175253.469019.13771325775317160183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vdubeyko/hfs
+Date: Tue, 15 Dec 2026 19:09:39 -0000
+Message-Id: <179736177927.469110.12092028524598022971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/perf/perf-tools-next
-user: namhyung
+repo: pub/scm/linux/kernel/git/vdubeyko/hfs
+user: vdubeyko
 changes:
-  - ref: refs/heads/perf-tools-next
-    old: a62bbc1d27d5a2c0a6814307f55ee82a865c416f
-    new: 8b2841121e9c8b4a69d4e2c2527a287c95ee7453
+  - ref: refs/heads/for-next
+    old: 2aae1c93feb1047d4685aed881accba26ba8b116
+    new: cc97fb737e4cdefd1bcbf66abbd3b3e5a1ccb4c8
     log: |
-         8b2841121e9c8b4a69d4e2c2527a287c95ee7453 libperf evlist: Update group leader and nr_members in perf_evlist__remove()
+         cc97fb737e4cdefd1bcbf66abbd3b3e5a1ccb4c8 hfsplus: enable cgroup writeback support
          
