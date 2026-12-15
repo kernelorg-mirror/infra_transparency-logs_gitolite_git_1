@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1253122456980352929=="
+Content-Type: multipart/mixed; boundary="===============4994345626478337146=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 15 Dec 2026 04:26:11 -0000
-Message-Id: <179730877176.4100035.18295378903817591811@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 04:26:15 -0000
+Message-Id: <179730877535.4100147.7168701757171218694@gitolite.kernel.org>
 
---===============1253122456980352929==
+--===============4994345626478337146==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bpf/bpf-next
 user: ast
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/for-next
     old: 54e3802a0d7f58b8f0c0a79a58d01814961da899
     new: 6e5c798392f3189a3e76e5cf52cb917460521052
     log: revlist-54e3802a0d7f-6e5c798392f3.txt
 
---===============1253122456980352929==
+--===============4994345626478337146==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -49,4 +49,4 @@ eeac4fabeb3c2b4d24f84202c5cc68e0019512ca resolve_btfids: Untag filesystem transa
 80ba0e17c2778579483747bf7591782a346ace1d resolve_btfids: Add more functions to the fmod_ret deny list
 6e5c798392f3189a3e76e5cf52cb917460521052 Merge branch 'resolve_btfids-untag-fmod_ret-targets-that-are-unsafe-to-skip'
 
---===============1253122456980352929==--
+--===============4994345626478337146==--
