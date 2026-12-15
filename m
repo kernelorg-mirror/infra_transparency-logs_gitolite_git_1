@@ -1,57 +1,61 @@
-Content-Type: multipart/mixed; boundary="===============3865001036878352084=="
+Content-Type: multipart/mixed; boundary="===============0836013625270280539=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 15 Dec 2026 06:56:57 -0000
-Message-Id: <179731781723.4176838.884220651928592846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 15 Dec 2026 07:13:42 -0000
+Message-Id: <179731882297.4184512.16608305504027326408@gitolite.kernel.org>
 
---===============3865001036878352084==
+--===============0836013625270280539==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/tty
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-testing
-    old: 1f6a19a35427b9ef83de2dfb5b6e333aadca58d3
-    new: 64a2533d276e3799993c5591b1e657fb6b48c1f2
+  - ref: refs/heads/char-misc-testing
+    old: 72e9f5b1d67e0b230086d6004925adaf56e26268
+    new: 5374570e61ed2b0ff8d39b5a55c2339a08313b1a
     log: |
-         a01acb4493b719f527a7200d31fa020973d80676 tty: sysrq: Fix missing SYSRQ_ENABLE_DUMP mask on 'q' and 'd' keys
-         64a2533d276e3799993c5591b1e657fb6b48c1f2 serial: arc_uart: Use platform IRQ helper
+         d332f49681567ba006c6d744425110a835bc2672 firmware: stratix10-svc: increase args array
+         6f7248f5c0f79e78a5883095871835fdea2f580b firmware: stratix10-svc: add FCS crypto-service commands for Agilex 5
+         582960514c4db8bfa04819558f7a75a6169d7edf firmware: socfpga-fcs: add Altera SoCFPGA FCS driver with SDOS feature
+         bd2fdb8f426b9dc773d55865b518b9ffabac9939 firmware: stratix10-svc: bound FPGA buffer claim polling
+         749f026d9275448157e858a418a2662154346b99 firmware: stratix10-svc: Keep the firmware node referenced during init
+         5374570e61ed2b0ff8d39b5a55c2339a08313b1a Merge tag 'socfpga_firmware_updates_for_v7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/dinguyen/linux into char-misc-next
          
 
---===============3865001036878352084==
+--===============0836013625270280539==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797317812 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1797317812-7c59e086fb4b0c65974d446e09190387641b174f
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797318817 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
+nonce 1797318817-dea4b80a3258048aaea6241ed2c77312a92506d7
 
-1f6a19a35427b9ef83de2dfb5b6e333aadca58d3 64a2533d276e3799993c5591b1e657fb6b48c1f2 refs/heads/tty-testing
+72e9f5b1d67e0b230086d6004925adaf56e26268 5374570e61ed2b0ff8d39b5a55c2339a08313b1a refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg5LQbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+DuUP/2e7t69c6Ql7v7wSpyDZ
-wSE+Pwaw1iT/DIH9Ai2tPbuYAQL0wtac1CdNtjjaf60VJB+1YiaIi0K8JdP5yySe
-iNPTMsGzha0TkL65AVPW8HPB9Op73g6992R7kjGisgvGtk3dvOcTNld7XAVL32pL
-SY39hso3dnp3E9MNuLsIPdu1D1ZcOzeWHE3TJdHNXc2I+DMB5qt9rgNXS3tClQBe
-pfUQk4o+RGZoa6wDFF1RMIcFBrEmT2eZLgcIP6FHaCuZfsLND6CXUhG1fiT6dLHY
-1nycvV8l1atQRlmJjTwkHxvyuwznKe7sqafXbHyeV+wQT8RqDKYAgrG1Nox5KjbG
-UoZ3i1XXdh/VjgofuSPvOL+NTIHYd6yApInaVksQPNE3pKL+1dOgkdJaN0Ze/qph
-rRPSFuUwKUyRGMdnYoWS0JAU3uDU0ernOUKfEzN8W2hJCfqmnRvKygC3EbAZygBq
-s0U/tugHiQ8topYxKru+E/wdJWqi4ELJOi59f1tz9Vk513/SdR1/hEKmnnTNEXtK
-2dKavcyBs6E92SR2xhU/vbvNXYSXMUmL3zSCE1oXOJTXgJr9HaGD1Lc9KEhMAgjl
-84RZvEWky1hAUzn12jRJZZ8jwHiJSvohmBiJVr47+Bg/iYWYJQud6R8BX/0qSEFw
-Ri+fk2N4F8OF2RZOWQ9L/500
-=V6ij
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg6KEbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0kEP/ic+nPPeiK8hS6fmDk4H
++swbqvJXgLzA1PUG7scSeluMndSD/Src3/wzyXrFXgqUKQBVoXXFBwOfYNEQdvO1
+exQpG+nxF3qRHveZAkAOSXNNnB5lBfJXSxkdVFn2NwHfGcaCOr6jZdgbQD9Y9+0f
+6UsankXDPN62w0rGkM8Lbyw1ifsRvA05m6nH2n6CSHpBJlNPRncPt49q8XMdIV3P
+qQuqbbuTUU3z7WSIi3Eg+NMtdXSgb7qCjfGTU4He+4q6l0/9m+w7oNPq9CEiccpg
+HZrBhaXq14mtRet4vap1IRe7yeeEaVUMGjUXxLxBpg3GQGO0T331Zr/SAtdKLxkz
+J1bQ0loEwdLofUfHb3fhL6CndygGRfM6mRYLNe3EbUVUOqBwaQ+rus1euNxtroRU
+0V9HL47aErF0br5mBViDZJG401BhfzD3+/q1ieAoSpp6ZDu9FpVH4IEAk0T65Trc
+Z5tlG0UOSdSCe2BxMah1XwHbatWJhxPF7PdoR33tjvbN2aL3RFVb7+GFEXWxbr4Y
+emcM5MWce0tniQ3J2HuDuQorMP38AvHH/sPSj6yAHTVnU02TVzq02gv9v9tjz4Ae
+6FAn6uFjGX8VHu2mdOuMfBhCcfqfkiucdMiADGNR/KzXSjIgsQWwSx+Fiy8XY5wT
+xDGUGmnzED2q2ObSCStGdC5g
+=hQJG
 -----END PGP SIGNATURE-----
 
---===============3865001036878352084==--
+--===============0836013625270280539==--
