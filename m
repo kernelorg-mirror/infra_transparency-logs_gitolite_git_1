@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
-Date: Tue, 15 Dec 2026 02:20:37 -0000
-Message-Id: <179730123748.4034938.17120406206521772999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Tue, 15 Dec 2026 02:40:18 -0000
+Message-Id: <179730241891.4044967.1200826089834217704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/damon-hack
-user: sj
+repo: pub/scm/linux/kernel/git/ras/ras
+user: bp
 changes:
-  - ref: refs/heads/master
-    old: ea489562ea02a6cdc60eae99813d02517cc0b761
-    new: 96f64ca3c99ea50c8a09c60009b38f7c8ca2480d
+  - ref: refs/heads/edac-drivers-aspeed
+    old: cbdb63e96c8100411498941bae4a6e272492d1ee
+    new: 3eed98dbd7234a075600a8afef95730dfb1fb58f
     log: |
-         96f64ca3c99ea50c8a09c60009b38f7c8ca2480d patches/next: for 7.6-rc1: reorder tags
+         3eed98dbd7234a075600a8afef95730dfb1fb58f EDAC/aspeed: Add AST2700 support
          
