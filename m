@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Tue, 15 Dec 2026 16:59:08 -0000
-Message-Id: <179735394811.399167.8418824354052547089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 15 Dec 2026 17:01:54 -0000
+Message-Id: <179735411483.401335.8066989134963073095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: maz
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: ed9f618537291c690ed5d550d7d4fc771b50d47c
-    new: d921301ff7c37946beb090fe99f83e9470539478
+  - ref: refs/heads/kvm-arm64/simplify-wfi
+    old: 332600560281ba11a9073c6bd8c5b1cf577ad12e
+    new: 20c032bb84da40c393d5859c9254f61d78276ee5
     log: |
-         d921301ff7c37946beb090fe99f83e9470539478 ASoC: tas2781: Remove redundant ppc3_mapping_table
+         20c032bb84da40c393d5859c9254f61d78276ee5 KVM: arm64: vgic: use a common KVM_REQ_RELOAD_GIC request
          
