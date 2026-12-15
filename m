@@ -1,24 +1,27 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 15 Dec 2026 14:04:49 -0000
-Message-Id: <179734348909.285851.11547687376967113156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Tue, 15 Dec 2026 14:05:28 -0000
+Message-Id: <179734352821.287709.3529650680474262257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tiwai/sound
-user: tiwai
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: c44fb3bc47f6e0f7757223134f0b8197b7043103
-    new: 9cb2ce66a17b79a83d720c07324dec7aaed8a61a
+  - ref: refs/heads/asoc-7.5
+    old: 1563d70f8960cf081f8e660ce16f0d81a23a687e
+    new: 31aad99eff07a4250bafac0bfaa6ad1cae8433f1
     log: |
-         c562d49fe0d958642f3d2ae696f17f1739b3bab0 ASoC: max98390: Move register definitions to include/sound
-         6af49746dad268636efca197ea0f6a78459a0eb6 ACPI/platform: Add MAX98390 to serial-multi-instantiate
-         b5c234bbfa23f3b07af40035af4766e4628305d3 ALSA: hda: Add MAX98390 side codec driver
-         62e82ea66077ee8d9c3b3a4311de7cc5c87497f1 ALSA: hda/realtek: Add MAX98390 fixup for Samsung Galaxy Book4 Pro 360
-         e1e553fc1fb67532fe38c48aae9d80851b041b8a ALSA: hda/realtek: Add MAX98390 fixup for Samsung Galaxy Book5 Pro
-         9cb2ce66a17b79a83d720c07324dec7aaed8a61a Merge branch 'for-next'
+         b15aeb325e02c63b0ad7936567c303899315bee9 ASoC: dt-bindings: add MR-NAVQ95 WM8962 compatible string
+         74082fff37951628050de4bfc6de5ca882c64d72 ASoC: fsl-asoc-card: handle MR-NAVQ95 quirk
+         31aad99eff07a4250bafac0bfaa6ad1cae8433f1 ASoC: fsl-asoc-card: add MR-NAVQ95 support
+         
+  - ref: refs/heads/regulator-7.5
+    old: 28a432c0ecf30c75895ea1ba1ef80aedbe8ba432
+    new: c4a85f69f630f58dde14534d82e24dba827c5fc1
+    log: |
+         c4a85f69f630f58dde14534d82e24dba827c5fc1 regulator: of: Guard against NULL device_node in of_regulator_bulk_get_all()
          
