@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============3059252942795908274=="
+Content-Type: multipart/mixed; boundary="===============6333744666708349056=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Tue, 15 Dec 2026 01:55:50 -0000
-Message-Id: <179729975005.4021418.3596297216571357833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Tue, 15 Dec 2026 01:56:50 -0000
+Message-Id: <179729981090.4021785.2966361216720690553@gitolite.kernel.org>
 
---===============3059252942795908274==
+--===============6333744666708349056==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: 741be8d29b7ed4f9410ff8e70589e93b816f150a
     log: revlist-0c2bc7e77f8a-741be8d29b7e.txt
 
---===============3059252942795908274==
+--===============6333744666708349056==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -41,4 +41,4 @@ bce99a83cb7e1165a2020bf8afcd1ea375d0ebcf vhost-vdpa: use vma_lookup() in vhost_v
 4d74498026f88e542cee8d8f95d6dacd8815e03c nvdimm: virtio_pmem: reset the device if nvdimm_bus_register() fails
 741be8d29b7ed4f9410ff8e70589e93b816f150a Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
 
---===============3059252942795908274==--
+--===============6333744666708349056==--
