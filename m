@@ -1,52 +1,28 @@
-Content-Type: multipart/mixed; boundary="===============4665203187504308758=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
-Date: Tue, 15 Dec 2026 13:40:10 -0000
-Message-Id: <179734201008.273631.1415424271709284754@gitolite.kernel.org>
-
---===============4665203187504308758==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 15 Dec 2026 13:44:25 -0000
+Message-Id: <179734226549.274509.4333881475943959463@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless-next
-user: jberg
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/for-next
-    old: 59b2054f5e1d7f845a07df1504977a05a0c34e8a
-    new: 0000000000000000000000000000000000000000
-
---===============4665203187504308758==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher 7BF9099A 1797342005 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
-nonce 1797342004-3b4af7983ab9d1c5c3f6a8acde03f18e21f4ef63
-
-59b2054f5e1d7f845a07df1504977a05a0c34e8a 0000000000000000000000000000000000000000 refs/heads/for-next
------BEGIN PGP SIGNATURE-----
-
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmshQzUACgkQ10qiO8sP
-aADOzg//ZTZ7Cicm0CqeTpOL5rZpCONqEnwCMv5sJj+KdtnvfkyUh9WKcVF6GhdQ
-JR5obAKnKgr6jta43BRGoYgKi+v80rYTX8AmCb1C9Bwmj0FI0NY53DnloGzNvgdl
-+8yVv7odQZFRr9cMOkZEpf8RmS/ll7w2ujKyIoWpceiQYq61iClU0+Nr/P/1ZW3r
-YsrxVMIWviNJXqmFuJgL7sS7rHUnS4rpl5ymGwxoi1wyMd3nlVdmXZZC8sJXUwHW
-K736nwAtDCk9WuUMwemMIK7t63CJCzNXMo5BM40qxD5JN/WFH1sY4ttYSw+8TXx/
-kNzIgxMfvMq/Pue0vFqMw4DKbfYmC32ToNkdFPHbsfGnE+KTSaNs8omCySY9JSlY
-TYFAC8Isg+DwSBLcehF/Sc621s8hPwgUPjhq7D+LJdmJKqMl64O6KZoEMr+sVfaQ
-rMup1q4wHYaGZb28tFhr2OJVxiyuW8npSMN7dEma6qDFcePwbBCgnskJ/JbEe4q7
-RpftnfzOVHizbfKYpsVaLADwQcbb1EnizrfWKQfHIjbDsWtiC4tZ7sEACYJaeYJH
-lcjEaPImLENWD6BQNf8wzoqcB7VodVHddGaooiHPLcPKmXOGi+KmOsIYFKpXarg/
-p39/zdWsHMNo4dEeSGM35Z+uSqo9XMZatrHcEc0qWwr91mB2eCE=
-=6anw
------END PGP SIGNATURE-----
-
---===============4665203187504308758==--
+  - ref: refs/heads/for-7.5
+    old: 16dd9248ee36de9b357551c4f8caa891968cb21c
+    new: 9fb5088d091690c07a636ea338ad58ca2245b311
+    log: |
+         c6bf25c6ef7946004945ddbeacc4fda091368b19 ASoC: codecs: max98373-sdw: Use devm_pm_runtime_enable()
+         022c6c0c5675ae860a0d5edf15de14a663d25e11 ASoC: codecs: rt1308-sdw: Use devm_pm_runtime_enable()
+         415a81a090e3001c24033a63183287edb83b1c6e ASoC: codecs: rt1316-sdw: Use devm_pm_runtime_enable()
+         da55346d84a0e5ef7262b094b38f040bb861a54e ASoC: codecs: rt1318-sdw: Use devm_pm_runtime_enable()
+         316632ceee099f56fefb87b0ca038af51dc57e9e ASoC: codecs: rt712-sdca-dmic: Use devm_pm_runtime_enable()
+         d7020d5b2ffce49d86e397c42c89d53ab62f3174 ASoC: codecs: rt715-sdca: Use devm_pm_runtime_enable()
+         ba6762de77123bf7748b52f819497417b595ff60 ASoC: codecs: rt715: Use devm_pm_runtime_enable()
+         4e06cb039cfb84aa8e9ba616877a77d4e1766897 ASoC: codecs: rt766-sdca: Use devm_pm_runtime_enable()
+         1fd507fda07080aa8a248d3eeda631c52cfaed57 ASoC: codecs: rt766-sdca: Remove redundant devm cleanup
+         9fb5088d091690c07a636ea338ad58ca2245b311 ASoC: codecs: Use devm_pm_runtime_enable() for SoundWire codecs
+         
