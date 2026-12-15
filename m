@@ -1,24 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Tue, 15 Dec 2026 12:08:57 -0000
-Message-Id: <179733653745.218240.7230929214211811823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 15 Dec 2026 12:09:58 -0000
+Message-Id: <179733659819.218434.14813028351493023403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: 9722a4b6ca771c28b191ae290b1f73289cbbe1f2
-    new: 694e8973901cfac0f611d7b1b27a804c03f2eb5b
+  - ref: refs/heads/for-7.5
+    old: 641c2feae748f85d9b8304d0a334fedc8ad21078
+    new: 16dd9248ee36de9b357551c4f8caa891968cb21c
     log: |
-         b8ccbee39463f9f531243f13e3188f362bb4a713 btf_encoder: Keep kfunc set addresses in 64 bits
-         3aaf49493cdc3eee0cde60bf1973a4169cb7e651 tests: Fall back to DWARF4 when readelf cannot read the DWARF5 fixture
-         aa807f34bb053f2afafd41eee6e7dcb18630e160 tests: Accept a stack parameter location
-         863072a3a63d5ff81fee3dbd3c98f01e205bc337 tests: Accept unavailable inline parameter locations on riscv64
-         a77621cd116db2969ae3fd2030f25e56e4a9fc69 tests: Only use a vmlinux that has DWARF
-         694e8973901cfac0f611d7b1b27a804c03f2eb5b tests: Wait for the encoding threads to start
+         27702ec9baefa04c222990d222aa77a410a4e79c ASoC: ops-test: Test snd_soc_limit_volume()
+         4a2de344d2a135b9439e115f1e89f84b08dbd498 ASoC: codecs: wcd937x: Use gpiod_set_value_cansleep() for the reset GPIO
+         5dc5485c0f9fddaf4b4cdce4e74c83f1118b7dea ASoC: stm32: i2s: register mclk after the regmap
+         bc185ed715e68b3daf1ee27ddb848f65d5616538 ASoC: max9860: Disable DVDDIO on runtime resume failure
+         0a1a2401759d51d1f49173cdd8ac78407d10bf20 ASoC: cs35l41: Factor out PLL setup
+         919a800f1844dca0c7b1497cb12c2f72f7834659 ASoC: cs35l41: Program PLL from DAI set_sysclk op
+         91b4a0991b5e6771255ee8252aa45d7f8ff30eaa ASoC: cs35l41: Skip PLL setup when PLL already runs
+         16dd9248ee36de9b357551c4f8caa891968cb21c ASoC: cs35l41: Program PLL from DAI set_sysclk op
          
