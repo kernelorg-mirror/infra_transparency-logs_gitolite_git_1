@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/liam/linux
-Date: Tue, 15 Dec 2026 20:36:51 -0000
-Message-Id: <179736701191.520101.551646625409370555@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 20:38:05 -0000
+Message-Id: <179736708598.520555.4378406894834120398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,24 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/liam/linux
 user: liam
 changes:
-  - ref: refs/heads/dense_ulong_block6
-    old: fa6bb8b2ec4d2823cc09e9027040519bdc8d4928
-    new: 18a27c01b0f16b4cc6d9ee72f0b05af913725f2d
-    log: |
-         cc0c50023dc461e8b0fa85b3f3ccbc0d6feb6cc8 maple_tree: use u16 meta.seq for RCU in-place leaf updates
-         0758306d77b4a4ee83861be414aa7d1a7a6c4df9 maple_tree: test RCU iteration, marks, and meta.seq leaf updates
-         8c0927f63a5038f394d4133099351ebdc8a8e93b scripts/gdb: update mapletree helper for dense, 32-bit, and deltas
-         18a27c01b0f16b4cc6d9ee72f0b05af913725f2d mm: index the VMA tree by page
-         
-  - ref: refs/heads/dense_ulong_rfc
-    old: fa6bb8b2ec4d2823cc09e9027040519bdc8d4928
-    new: 18a27c01b0f16b4cc6d9ee72f0b05af913725f2d
-    log: |
-         cc0c50023dc461e8b0fa85b3f3ccbc0d6feb6cc8 maple_tree: use u16 meta.seq for RCU in-place leaf updates
-         0758306d77b4a4ee83861be414aa7d1a7a6c4df9 maple_tree: test RCU iteration, marks, and meta.seq leaf updates
-         8c0927f63a5038f394d4133099351ebdc8a8e93b scripts/gdb: update mapletree helper for dense, 32-bit, and deltas
-         18a27c01b0f16b4cc6d9ee72f0b05af913725f2d mm: index the VMA tree by page
-         
+  - ref: refs/tags/dense_ulong-rfc
+    old: 0000000000000000000000000000000000000000
+    new: 0cf02a6edde2b399c030fe3a1a65197579ca919d
+  - ref: refs/tags/rfc-block1
+    old: 0000000000000000000000000000000000000000
+    new: 003521229d6884115973446b525faf4b5c56c92a
+  - ref: refs/tags/rfc-block2
+    old: 0000000000000000000000000000000000000000
+    new: 1c726632e9c1fbfb7e3edb509fa9f527c4932248
+  - ref: refs/tags/rfc-block3
+    old: 0000000000000000000000000000000000000000
+    new: 114565e09b80cbe9d02261bf79b426226ef6e7c9
+  - ref: refs/tags/rfc-block4
+    old: 0000000000000000000000000000000000000000
+    new: 1a6217b6b8ed5e2601036cf4e6f9ed0fd63378f7
+  - ref: refs/tags/rfc-block5
+    old: 0000000000000000000000000000000000000000
+    new: 5824622afc505507469db174c398c50a4522fe41
+  - ref: refs/tags/rfc-block6
+    old: 0000000000000000000000000000000000000000
+    new: f08cc0db3930e8b94c4aee2100be75c5bff87f78
