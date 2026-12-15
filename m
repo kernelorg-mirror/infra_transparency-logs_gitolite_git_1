@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 15 Dec 2026 11:29:21 -0000
-Message-Id: <179733416195.195382.11818091180580260246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 15 Dec 2026 11:38:34 -0000
+Message-Id: <179733471453.200719.18096052308762350913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/spi
-user: broonie
+repo: pub/scm/fs/xfs/xfs-linux
+user: cem
 changes:
-  - ref: refs/heads/for-next
-    old: 6c27463e11fc0fd0ee3b98a0b042bc3f5973e047
-    new: cc3f5e8a37218af49cd0dca09cd434620c33f14c
+  - ref: refs/heads/xfs-7.5-merge
+    old: 22d6f14a698a1c2d5cc96be523c466e928016272
+    new: 63fb2178865957c2e9e831f45f8760d3af1b2475
     log: |
-         fea2c41e45048bf8dac8f096374dde0c40363653 spi: nxp-fspi: Fix runtime PM usage counter leak in exec_op
-         93d3bd38a213c1644d3433386694fba2303a13ef Merge spi-linus into spi-next
-         cc3f5e8a37218af49cd0dca09cd434620c33f14c Merge spi/for-7.5 into spi-next
+         54bde6ff8f87c3a545e650899013c2aa76bb8d9b xfs: report if a log force flushed the device caches
+         63fb2178865957c2e9e831f45f8760d3af1b2475 xfs: flush device caches in syncfs to avoid data loss
          
