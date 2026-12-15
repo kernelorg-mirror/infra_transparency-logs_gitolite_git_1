@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6138358812298230886=="
+Content-Type: multipart/mixed; boundary="===============2428420263877416368=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 15 Dec 2026 04:12:45 -0000
-Message-Id: <179730796547.4091891.130151940812810403@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 04:12:49 -0000
+Message-Id: <179730796918.4091976.11415668068886286158@gitolite.kernel.org>
 
---===============6138358812298230886==
+--===============2428420263877416368==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,45 +16,45 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/mkp-scsi-queue
-    old: 62efcd140e4ec3aa89e9f2a04b3d1653d2c174fa
-    new: 43fbda596f2377aa2275e5dd7240ae8f53e0a895
-    log: revlist-62efcd140e4e-43fbda596f23.txt
+  - ref: refs/heads/7.5/scsi-queue
+    old: 4ff20abe28d65a0c52f0b280008fcfb93c3ee2b2
+    new: 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e
+    log: revlist-4ff20abe28d6-60a37fefc2cf.txt
 
---===============6138358812298230886==
+--===============2428420263877416368==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1797307963 -0500
+pusher 75C5DE3D 1797307967 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1797307963-b13cde04b82cb86d09fae18ae514a4f4533dcf7f
+nonce 1797307967-3afb21f75c87d27081543c9994098fcb07393bcb
 
-62efcd140e4ec3aa89e9f2a04b3d1653d2c174fa 43fbda596f2377aa2275e5dd7240ae8f53e0a895 refs/tags/mkp-scsi-queue
+4ff20abe28d65a0c52f0b280008fcfb93c3ee2b2 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e refs/heads/7.5/scsi-queue
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsgvjsACgkQ7ulgGnXF
-3j2egA/7BgawVNwIU7RStZsqV85rPTH21w8cbn5cEqModRNNxjifBasNZdQJH+BE
-wm4BnCfMFYlaF6wL/5mP6nAfQzn2DrozoA9X++GsY0U0cmW+kkBFb1t5nfPwte9a
-+xv5U7kKeAJNKg9IG+BUGu4oF/4VcMgxpuvT792jD/U21E7twYYWhMXQiYNqDT2n
-9hlGCZ4tGrxGD0z2JAhNlTtlN6fFBLeEWuZVMEBZA7HCQtUe1xN7VKNj+uUiR6iO
-6Dw3jgGqATmPi8lkonJLhmZI6pA/KRzklrnGCKtAF4/LySbCZ9bTbGy6QwKc8x9P
-SsJ7FE9tphcfug3lTKAPJpPniV3CPcQXUsGmTUlP+WCRUWSEJwS6Q+U7GPxVnNZm
-F4t/N6SrGwXFAEEPnf8KJSc8RYNE9P7pk3M992xGvOgsXy97IZ+EtqSyp5uUgd1w
-dSHkcFTTQTlhzo4B6It3eMlKxkMA7aNUK+x1sIymjDYY5Yzwpz8HtcwfwkAjTIGE
-uXiXnB0kmKx0nmFsMos2HLfSG87uZzlhVM9RNW/ojRhtbz+3+AzRv/jOCjyaWnpW
-VNX7cikv7xjo4FoTcEkMnSt3k6IkrAODhfTaJGc4dA1jagkiw2d65mYRlyhyOjdB
-5TWkX3hdYUD2m8MqbAJRyM4hRKmsUkZsczjFgieIhts307HIYTk=
-=FFvm
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsgvj8ACgkQ7ulgGnXF
+3j10oQ/9HTfPjJ4Chi6K93n9uQJEGH/0TV3Wb60N5fkmzj8V/YyzWz2vKQDpHNfP
+7zEZLkEW8SfMFgxH3fsOEAp1wOsTEnN0y4oWoHK7HcHKOpW7mCrh+fi4n9jeL1c6
++cGBgajHpy1+PDjvh9OgKeXEIOAYo8fWzRXu+Upr/df0eogrcLuywPRs6pZ/KjwG
+cZ5pbWSfb2ka2BSU8wIauyD8Yb9th0w+2qnEABdD6GDo1L4sOPujnV55AaZvuAaD
+Wbyyws/0gdrETxlodvX45CdgXTPbbkknX3gDNmL8mCYU+iNnX3tkrlP5JNnf3/Z6
+Z9E6+fl53rB8RGt/fSYTifrk2uTlbTAjakzlkCOutTXYdLIYsDTVnz3pcOTaCiUU
+AfoDS2dNuSoFB1FChnXiPA48/XOmpPxSxHiSTiUCGoVNlXdWFddFsOIZPC5ZmoTb
+JCKGoUQNihz2bgYrk7YgyCklz9gegompkYx+eBwH+YrQxKeVhulW9To0ijp8lbKj
+t7V5uLD3t5K2SI1CuILlggpZ6TXJZxsRb05GDFwg7uzojk1wbLI/NcRn3SrM0WNS
+uDb8xfP8GIdysK7JnytMQQIXyQFmrNGNP8l7AENL2ghDP2D5LFtC6yFY1fI29VlT
+J/TalvPg8pqd7KlQ6pLL4XbQghHSUZc+awV6NUVhTdBpTpod7uA=
+=zI3w
 -----END PGP SIGNATURE-----
 
---===============6138358812298230886==
+--===============2428420263877416368==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-62efcd140e4e-43fbda596f23.txt
+Content-Disposition: attachment; filename=revlist-4ff20abe28d6-60a37fefc2cf.txt
 
 9a2690eb4bbea8d7fbc3dfe478fca75fe956abb4 scsi: aic7xxx: Fix REQUEST SENSE allocation length on big-endian hosts
 696bdfc58975fbc70d2e2347a74e0b562e7e2494 scsi: aic7xxx: Use default settings on the SGI O2 onboard controllers
@@ -193,4 +193,4 @@ a803c02a2919216d816d73af1dc89d6cc6174e00 scsi: core: Drop redundant VPD size che
 72a3cf7801bf638a9a6a80ae3846f0a72523736d scsi: target: tmr: Print ref_task_tag as unsigned
 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e scsi: target: tmr: Fix inverted drain log message
 
---===============6138358812298230886==--
+--===============2428420263877416368==--
