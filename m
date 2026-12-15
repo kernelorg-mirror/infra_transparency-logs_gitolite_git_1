@@ -1,44 +1,23 @@
-Content-Type: multipart/mixed; boundary="===============3054639614898541211=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Tue, 15 Dec 2026 11:44:05 -0000
-Message-Id: <179733504549.203869.7025383291029108868@gitolite.kernel.org>
-
---===============3054639614898541211==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Tue, 15 Dec 2026 11:44:37 -0000
+Message-Id: <179733507758.204038.7667377587503130724@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/next/linux-next
-user: broonie
+repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: jack
 changes:
-  - ref: refs/heads/fs-current
-    old: 43236eac93332e4ff2f6c9979a4f989cd892ea6f
-    new: 741be8d29b7ed4f9410ff8e70589e93b816f150a
-    log: revlist-43236eac9333-741be8d29b7e.txt
-
---===============3054639614898541211==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-43236eac9333-741be8d29b7e.txt
-
-3b591299dc5aa054e0d5791010ae4aec00fc3c7d virtio_ring: add virtqueue_enable_cb_delayed_max
-94200c6ec30b190fe6b0867a93a3fe5b56b7f33a virtio_balloon: submit reported pages as individual buffers
-6008cf39a49b37c0bdacc91c892df9067c38301a vhost/net: Fix receive queue test in busy poll
-8ce544de43bf4fe732a9d45f1fbc98ef77b3a34a vdpa/mlx5: Bound the KLM count of the user MR
-a26b96820b36e81688631374f94a7077dafc21c5 vdpa/mlx5: Fix error cleanup when VQ setup fails in .dev_add
-a58dcd2348ca95acac3cf49a1e217ff83e78c81b vdpa/mlx5: Increase the maximum virtqueue size
-13fabb4426578993ab4b1947c30f62549a249894 vdpa/mlx5: Don't flush the workqueue under reslock
-cf7ce6432cb0c48d3c86c3bf017ce4757674a38f vduse: reject imports backed by VDUSE domain files
-f3e12529c8f662d5b29e82615b66fc86ed73997d vduse: don't set VM_IO on the domain file mapping
-49b8ffc7fffb8e7e6887055945ad7acb07de6d89 vduse: drop the stale v1 member from vduse_iotlb_entry_v2's doc
-bae294990b2e58def6427b01d6eab60407f912d2 vhost-vdpa: reject zero-size unmap
-bce99a83cb7e1165a2020bf8afcd1ea375d0ebcf vhost-vdpa: use vma_lookup() in vhost_vdpa_va_map()
-4d74498026f88e542cee8d8f95d6dacd8815e03c nvdimm: virtio_pmem: reset the device if nvdimm_bus_register() fails
-741be8d29b7ed4f9410ff8e70589e93b816f150a Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost
-
---===============3054639614898541211==--
+  - ref: refs/heads/for_next
+    old: 252f2aa6a113d1aee1a42bb87981e7e013631b08
+    new: 0f10bc964100c93ea96e38470227e71391493a00
+    log: |
+         9d8c27b59419ce0b85a7a4848e0be559dcb3d055 udf: Fix buffer head leak when LVID is corrupted
+         31b0df3f020ba20a7573091e39b1fd3d53bf4a8c Pull udf bh leak fix.
+         6f8082b0e8885d5f6db65e5f2cfacd1c8ce6a75a inotify: convert read to read_iter
+         dee713ef404d0b291309e98b0cac5197cc4fbbef fanotify: convert read and write to iter based ops
+         0f10bc964100c93ea96e38470227e71391493a00 Pull inotify & fanotify conversion to iter.
+         
