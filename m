@@ -1,52 +1,52 @@
-Content-Type: multipart/mixed; boundary="===============1673490141572418994=="
+Content-Type: multipart/mixed; boundary="===============4665203187504308758=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless
-Date: Tue, 15 Dec 2026 13:40:02 -0000
-Message-Id: <179734200233.271962.5312845753340467536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
+Date: Tue, 15 Dec 2026 13:40:10 -0000
+Message-Id: <179734201008.273631.1415424271709284754@gitolite.kernel.org>
 
---===============1673490141572418994==
+--===============4665203187504308758==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless
+repo: pub/scm/linux/kernel/git/wireless/wireless-next
 user: jberg
 git_push_cert_status: E
 changes:
   - ref: refs/heads/for-next
-    old: 2dcd468aff400f859d8e520e41814e7fd35e35aa
+    old: 59b2054f5e1d7f845a07df1504977a05a0c34e8a
     new: 0000000000000000000000000000000000000000
 
---===============1673490141572418994==
+--===============4665203187504308758==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 7BF9099A 1797341996 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless.git
-nonce 1797341996-d90c9d1df369d5181cd54264e5c8c34db8f8385b
+pusher 7BF9099A 1797342005 +0100
+pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
+nonce 1797342004-3b4af7983ab9d1c5c3f6a8acde03f18e21f4ef63
 
-2dcd468aff400f859d8e520e41814e7fd35e35aa 0000000000000000000000000000000000000000 refs/heads/for-next
+59b2054f5e1d7f845a07df1504977a05a0c34e8a 0000000000000000000000000000000000000000 refs/heads/for-next
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmshQywACgkQ10qiO8sP
-aADw8BAAi1tFSqis2VjLXZsPJzSB06v1Y4bch6vf4wCSeAhZCdcTxYTA5Ey49tlU
-tXs5XxTU/Zq76T7JiT6RL6PrDcQPE4MZG8vZ/5l0F6615ttBZKL/gW1z3qZJOepH
-BZk2hNTH+/SebLF6BmW2o5EWJUeep78RU1K9a3Xlcr98BnhamntUjkMyHUvg2Ldn
-nXHEY2JSwFscI8AYjD2hMSt1xPgtPs3BnVA/KrFVVG+8lf6+hVmivCRImJ09f6lS
-YIkqHPWAXHSvtswVSJMacWRpM4izP1DlhA6CCZ98bwql0ZDqShlqxzMZgo0sMDvY
-LR/8BOiX8b0tgy6x3cvN+zdkVR1GdaxG8DihpXZf04bYBcS+UaLB2im9vqTe0OCo
-yMiMTROuxHalp0Do9+xZypbC6+hoAVHa1dSAqAqUIsFyQVt9TTNaeaQzOiJumtRO
-0RIqo0njX8pL8/WN0ijWwCzEKVv498NHSiOF9f2u1B1B3dUWzLf+29EBGANv/xsI
-+G+ntz0WqFgmuIUxYxqMcNwSmPirZxDAEoAWZCD8jeYpJWckEU4QD+CtCXn1fCh7
-wriS/hitDVyXx59bv4veZusA1crJ8Y5oRlR0xGiF6ZVXDs+sV1/UrGclYNj1UKV3
-4Sl2BuerTqNVYcaMp6aOeNVC9cBjGEncAw9Rdo6qy68A4GAqQtI=
-=2ka5
+iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmshQzUACgkQ10qiO8sP
+aADOzg//ZTZ7Cicm0CqeTpOL5rZpCONqEnwCMv5sJj+KdtnvfkyUh9WKcVF6GhdQ
+JR5obAKnKgr6jta43BRGoYgKi+v80rYTX8AmCb1C9Bwmj0FI0NY53DnloGzNvgdl
++8yVv7odQZFRr9cMOkZEpf8RmS/ll7w2ujKyIoWpceiQYq61iClU0+Nr/P/1ZW3r
+YsrxVMIWviNJXqmFuJgL7sS7rHUnS4rpl5ymGwxoi1wyMd3nlVdmXZZC8sJXUwHW
+K736nwAtDCk9WuUMwemMIK7t63CJCzNXMo5BM40qxD5JN/WFH1sY4ttYSw+8TXx/
+kNzIgxMfvMq/Pue0vFqMw4DKbfYmC32ToNkdFPHbsfGnE+KTSaNs8omCySY9JSlY
+TYFAC8Isg+DwSBLcehF/Sc621s8hPwgUPjhq7D+LJdmJKqMl64O6KZoEMr+sVfaQ
+rMup1q4wHYaGZb28tFhr2OJVxiyuW8npSMN7dEma6qDFcePwbBCgnskJ/JbEe4q7
+RpftnfzOVHizbfKYpsVaLADwQcbb1EnizrfWKQfHIjbDsWtiC4tZ7sEACYJaeYJH
+lcjEaPImLENWD6BQNf8wzoqcB7VodVHddGaooiHPLcPKmXOGi+KmOsIYFKpXarg/
+p39/zdWsHMNo4dEeSGM35Z+uSqo9XMZatrHcEc0qWwr91mB2eCE=
+=6anw
 -----END PGP SIGNATURE-----
 
---===============1673490141572418994==--
+--===============4665203187504308758==--
