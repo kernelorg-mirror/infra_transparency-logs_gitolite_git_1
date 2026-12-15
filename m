@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7821145825589431624=="
+Content-Type: multipart/mixed; boundary="===============4552672584871732160=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 15 Dec 2026 06:56:01 -0000
-Message-Id: <179731776194.4176548.4701832371578944376@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 06:56:27 -0000
+Message-Id: <179731778704.4176703.17061610037767980912@gitolite.kernel.org>
 
---===============7821145825589431624==
+--===============4552672584871732160==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,38 +16,41 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/usb-7.4-rc7
-    old: a63407cbb69b6e226b6725f6c98ae086d9181eea
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/usb-testing
+    old: 42ab02b80f8c678e18288f84b6a72102b6ba8dfe
+    new: 12a5f08d2df0c4e1df118fd733ed913c05614003
+    log: |
+         12a5f08d2df0c4e1df118fd733ed913c05614003 usb: dwc3: Allow glue drivers to override all dwc3_properties
+         
 
---===============7821145825589431624==
+--===============4552672584871732160==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797317761 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797317781 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797317761-4dfb38c2e5850ca69df0e8e963416b9cb0234a66
+nonce 1797317781-b7a8b1e8b6f5439f3a0334cef411f324da4d5dcb
 
-a63407cbb69b6e226b6725f6c98ae086d9181eea 0000000000000000000000000000000000000000 refs/tags/usb-7.4-rc7
+42ab02b80f8c678e18288f84b6a72102b6ba8dfe 12a5f08d2df0c4e1df118fd733ed913c05614003 refs/heads/usb-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg5IEbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ch0P/1j9o9j2DAnRpaPGc5p1
-0W/dWERxJs3DoIuJnHgHWw5eZDsYXqa3f8iC2c7d3iqHViOJR4COGhhsDzOddyYY
-XUgsmmrCT3BJ2ip8Be+hUNosPmCgH7Ejm3wiN69Yh9g/sOUhLA+iIe2XqN2fInjB
-9QpXidRwDwLFK8UwVsCh6e0yTZXTq2F0Y8vVnTwtCGiXXMgZIRuWOR72+t5KNudL
-qxBIRiwsLercMibbretdJ3x4tJPdPzRWbmsTDkMnPLHg86BfxUf96TT3Gd0OjP+v
-8tIUsHZRM9UEgFoggASuo/9LWnf2Vo8NBSdWVr4BknvEacr/5I0FLYxMc+EM2XZS
-NT07j80UIEB8sd1QK/jm9orlkfsLaKpr45zpKWapDIyaGwrqcGBCUEC+47klDLKu
-ZUfXXN3YPZa6J+zmez1NeoZo0O9vPjm/FSSj2l3FyhKGsJwzKtPW6A+ZZVn3jzfw
-I9M5ijVbSdfLBqtNcbMOawow/33dGAs54V5U6+8ZoWeAu4P8WAxbAOfOxtqb/+ZC
-CMA0e3hqMIZ5XrCOK/EYZ/xdlUuKBHlgXdbMvXyz2Vg5AFENnyzC83VXoADVuCjl
-Nz5SeNgNs2kp3CLixdqBWPgIuOoD/Xm3/Jj5uNLBVaSQjh0T4b9vSo5vp+iVZePT
-ed8hxBMIs1PTYykar038963Z
-=s0QB
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg5JUbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+E+8QAJZ4XORN0l/FFqTszNh5
+qAECVFsoUIaut2agbmVYPHuGmCdcmc790d3mx4aEiTCCuZvcVqXCxafnV5RJEmrb
+9JfNtkGMK4e73IB099gk+yYFEUUs4sTU366UvzSZdj74E71voeVRkMtI5k63Klvn
+gDXCboBFusETpwIZfGvsVRQV0Vk906ETKR8DhVJjq3iZCvC2FE3Y7r/j1EtAo+Um
+m9DChZ8b+cl21kNxMMoUF4fv1AsUr6eCpHG6uoPiKY6w3pRa/969Q10o5nsDBU75
+c20T2QTIYIcmoCfCEpsJ0kW951aUtuaeW9lCH4laVZ7Y9SiCqAw6Ad+r2/uVH/IF
+XyfkNzI7Qt1Rs9RDtHAx0UV/UGTw+LBHn7kQAhKAETtiDNvtK/Z5a4JR9APeCM5M
+8n5++3UsE/R/0Ie2VhFGwAUHH9mdIBjG/3iRKv2hFzYI416i3S+PjUtOyMLtkaiq
+Nzhx0SFRiapexbYoxrnttkEoQ6mDKSYCwlBZOZyddGIaL4HwXlSPmOhuezWZS7C8
+/q81uBzE1o2C9jtZIqZ5iLd+sTmkSuIx5nSIOOMi6Ztcu8gvZsmukXjtS8p2y07G
+JO04U8gHvkugSYBY+ukTWkYUzx/DcnUSgz8nKow3WiKrnWYpBVm87Cm92mkDwuCe
+BZwQl7AHO+xMYa5BlI2B4GeH
+=QffN
 -----END PGP SIGNATURE-----
 
---===============7821145825589431624==--
+--===============4552672584871732160==--
