@@ -1,23 +1,43 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 15 Dec 2026 11:44:37 -0000
-Message-Id: <179733507758.204038.7667377587503130724@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============3089498857100318752=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 15 Dec 2026 11:45:21 -0000
+Message-Id: <179733512167.206008.7728627600380327047@gitolite.kernel.org>
+
+--===============3089498857100318752==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
-user: jack
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: mkl
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/for_next
-    old: 252f2aa6a113d1aee1a42bb87981e7e013631b08
-    new: 0f10bc964100c93ea96e38470227e71391493a00
-    log: |
-         9d8c27b59419ce0b85a7a4848e0be559dcb3d055 udf: Fix buffer head leak when LVID is corrupted
-         31b0df3f020ba20a7573091e39b1fd3d53bf4a8c Pull udf bh leak fix.
-         6f8082b0e8885d5f6db65e5f2cfacd1c8ce6a75a inotify: convert read to read_iter
-         dee713ef404d0b291309e98b0cac5197cc4fbbef fanotify: convert read and write to iter based ops
-         0f10bc964100c93ea96e38470227e71391493a00 Pull inotify & fanotify conversion to iter.
-         
+  - ref: refs/tags/linux-can-next-for-7.5-20261215
+    old: 0000000000000000000000000000000000000000
+    new: 4e1d6349230ba2a0f8b449195fd0c225d6b63c06
+
+--===============3089498857100318752==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1797335113 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can-next.git
+nonce 1797335112-3d7cd5936049a07ee6a1f499666252917f68d3bf
+
+0000000000000000000000000000000000000000 4e1d6349230ba2a0f8b449195fd0c225d6b63c06 refs/tags/linux-can-next-for-7.5-20261215
+-----BEGIN PGP SIGNATURE-----
+
+iIcEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCayEoSRMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3Spf0A+LufWqfwV3E/JUR8tBu+QM+rBHhQZd0B
+Wm5AHQClLz0A+NhJ1MFEK4ttPPEqCgW6klRHPjBLldvvdRZO/cF/gQI=
+=1Fvr
+-----END PGP SIGNATURE-----
+
+--===============3089498857100318752==--
