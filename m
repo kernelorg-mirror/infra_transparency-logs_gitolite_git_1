@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 15 Dec 2026 09:29:54 -0000
-Message-Id: <179732699445.130474.16746268976530342220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Tue, 15 Dec 2026 09:49:57 -0000
+Message-Id: <179732819701.140484.5483309952552482700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: xiang
 changes:
-  - ref: refs/heads/wip/leon-for-next
-    old: 015562850a487b21cf56ad2a20bbfa1ac1073e6c
-    new: 5c29a162aa5feee481edc58a0405ebacd7d38a47
+  - ref: refs/heads/experimental
+    old: 0538bc065ae05b2714dca9e9a13e26a04bfb48ad
+    new: 8d61630b5777ef078dfb0e67c51ea8a492f52591
     log: |
-         5c29a162aa5feee481edc58a0405ebacd7d38a47 RDMA/iwcm: Handle CLOSE before passive establishment
+         ba243f34bb6154ffd557b171b46452027dfb117f erofs-utils: lib: add qcow2 file-delta support
+         8d61630b5777ef078dfb0e67c51ea8a492f52591 erofs-utils: mkfs: support --no-discard
          
