@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7678873888575287152=="
+Content-Type: multipart/mixed; boundary="===============2770998995316217274=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 15 Dec 2026 10:16:53 -0000
-Message-Id: <179732981349.155718.185801176906718118@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 10:16:56 -0000
+Message-Id: <179732981612.155795.7245378940201636684@gitolite.kernel.org>
 
---===============7678873888575287152==
+--===============2770998995316217274==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
+  - ref: refs/heads/char-misc-linus
     old: c283b6cbdd9cc1c8e658d629297abf7a8a309273
     new: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
     log: revlist-c283b6cbdd9c-0c2bc7e77f8a.txt
 
---===============7678873888575287152==
+--===============2770998995316217274==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797329812 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797329815 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797329812-138c8154231940fbf864461f88d3c887cda8837f
+nonce 1797329815-7d3330664d8355c73fcb818a8c8809d17b5a15d0
 
-c283b6cbdd9cc1c8e658d629297abf7a8a309273 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 refs/heads/main
+c283b6cbdd9cc1c8e658d629297abf7a8a309273 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 refs/heads/char-misc-linus
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshE5QbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+7UQP/i0V0gBTaqBgcBxT/xn1
-kpzRBaJAZwh1nOkR6ENWE+WonwlZGtBse5sZBpDVPOS7kNMXQH2XwC6m2BR561v8
-EXWZdFIP2LJLlF7GlRpoQnmbSNbuIiM6ihTWWIIevChszunznZxaU3deemuPCrRP
-fvw+ckxeASJ2XmAr7rAq4ewHz88GkmH3kS1vkeEwNAC5W2bJqVkjZ3CqFm9fFT9p
-6sqiOR0Ew+cDwLwFZtRuxo4XWQL9z0jcsvxbBFioV9vXqzyBySO2oKmJSmduI1n8
-h2taqnH36l73PhlFye+10tdYYSRH2gz9QTNQ1GBaUhvFsrzbeJ3pqBnoQusm+A9M
-cr7bHAFOEjYlesJDNf+kCULGb2VmAmmTwvItEZzJnbXVqjsQNN0hSv9ksHvvoLod
-H7VKj4cn5rPgvOMks8484ue0PiSvi9iEPGdAYt40e1BdmZ6Ij4MLSBz1fxHDdgoa
-4vhvCXHtth71Io3vGg/vsvXLugeOCQ5NIuphiGoBrbKKeRlUP9OD3+NsDZ4z03BE
-FhtzQhnJvmPCapprWUntaUQytO2c5i6FwAN4sgORXGD9jJifnGBxcZanITduT7aL
-ma0c3M+Jm9CzBF+2Oq1mP28RBe62qne2N2U0E8XAtIfr0wc0OnocD/Nzr+yjqi/l
-CX6nC+Zb/cFpDs46U5r2gtWt
-=ZHX+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshE5cbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+oDYQAJcWFYE2B2P8D8BA4k5y
++qkisoJOrPvx6AGJCu47qCIV2Jp+TJbZUBO1JTmRJ+oD988dqYDQ0VSON3nVXGHC
+o4O5y0N/bi2sxO4gCVYCNQx0OSrDO3DAUbsYJq4zjNfXiNoS314uA6vgQfT20dj7
+c/LWxmSywtNXS3+g9PdqNsFgI0uoBm1NwtuZKC+Ei/Er6D5ymzis4Pbi+pXtsgjJ
+rMYVnWPgr94gbOXRYjDeihphd8SHhQ0CYAFau6BjgMIQHwjFgNp3jt+F51e4IKvA
+BIr5hmdq9wT9HdhqPybnOe51XRiHpmXEf1tqIR9yyGIMdEKjaxRNdI54CBWng6Be
+D0B4eawhnLmHbC8aL6R96XPOSwu02tktvNzJb1jgZlyZ1d4EkxQdYiDLEK7Af6Hp
++zuxVHcdDLfxnAAi5QX32GTpxlSZtCbJWDUPuearIXEkdgSaJ/UqCozTZQcYRXGZ
+zlIIAw4i+y2JV2UqwtA4LAVQDKXma7jUWcSQ/gfGSBm+/q0S2qO+JK4WAoRVacoI
+R82equS3pUSd2OOXwCXs8j0rG0KnbB2dWLPvFH4LIHJrn5wQVngKP+05AbRwI+iU
+ZrzfKHk4l/txKz70inpVXVo64zEKJ6GUJ39thevQLDK7BGEW9UCU9wsXGubHLSsU
+KougI6jINEJ+OVdStUub8T+h
+=KQyb
 -----END PGP SIGNATURE-----
 
---===============7678873888575287152==
+--===============2770998995316217274==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -364,4 +364,4 @@ ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of gi
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
 
---===============7678873888575287152==--
+--===============2770998995316217274==--
