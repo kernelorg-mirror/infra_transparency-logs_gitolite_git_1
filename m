@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7462300070275849837=="
+Content-Type: multipart/mixed; boundary="===============4404362048190033432=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
-Date: Tue, 15 Dec 2026 05:36:39 -0000
-Message-Id: <179731299937.4136000.12526871114700432906@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 05:37:32 -0000
+Message-Id: <179731305217.4136229.202430064108605272@gitolite.kernel.org>
 
---===============7462300070275849837==
+--===============4404362048190033432==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/libata/linux
 user: dlemoal
 changes:
-  - ref: refs/heads/for-7.5
+  - ref: refs/heads/for-next
     old: 9616503aee951c8d6bbfc357be0c1ab081ce75e5
     new: 8f8fd3e90c13bf49d47a8293348ed67164fe2102
     log: revlist-9616503aee95-8f8fd3e90c13.txt
 
---===============7462300070275849837==
+--===============4404362048190033432==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -40,4 +40,4 @@ a75daccbc2f2bbbf805480dd6d6bb6a30badd272 ata: pata_sis: read the LPC bridge revi
 a291857bd9e510a3b9d48e76f555c981ff263459 ata: libata-transport: avoid 32-bit overflow in ata_show_ering()
 8f8fd3e90c13bf49d47a8293348ed67164fe2102 ata: libata-core: Iterate all matching libata.force entries per device
 
---===============7462300070275849837==--
+--===============4404362048190033432==--
