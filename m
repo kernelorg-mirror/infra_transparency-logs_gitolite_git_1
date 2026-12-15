@@ -1,26 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Tue, 15 Dec 2026 18:22:27 -0000
-Message-Id: <179735894771.444778.15593772081739883382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Tue, 15 Dec 2026 18:28:55 -0000
+Message-Id: <179735933517.447543.7326778380670917371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/for-7.5/io_uring
-    old: 2340fc21310ab1507fb660a2b5b7eedb64527573
-    new: 0e4a3a67f86447fe52836c36ed3f5917f81a1780
+  - ref: refs/heads/master
+    old: 73d279877c314e8adc5f110f2b4e8cdbf0682078
+    new: 94c62a89150fe4c35cef0208fc427a76e3cdec3f
     log: |
-         0e4a3a67f86447fe52836c36ed3f5917f81a1780 io_uring/net: cap a non-bundle multishot recv per invocation
-         
-  - ref: refs/heads/for-next
-    old: de8bc37b3b3c208856973627be8f7805d952ec03
-    new: 475ef326cac71ead7ada5eb9b47ee7e172fe5cff
-    log: |
-         0e4a3a67f86447fe52836c36ed3f5917f81a1780 io_uring/net: cap a non-bundle multishot recv per invocation
-         475ef326cac71ead7ada5eb9b47ee7e172fe5cff Merge branch 'for-7.5/io_uring' into for-next
+         f3414112e2bd345c3c5dc8ebe55dd43095a97002 foo
+         47233c1a4d0a0f6d7d6db6e8a4fbb8c5009d2a83 foo
+         94c62a89150fe4c35cef0208fc427a76e3cdec3f foo
          
