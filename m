@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5709423653854799139=="
+Content-Type: multipart/mixed; boundary="===============1641792179333138052=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 15 Dec 2026 12:10:28 -0000
-Message-Id: <179733662886.221817.3118477897515993250@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 12:10:39 -0000
+Message-Id: <179733663988.222010.14087610887428832125@gitolite.kernel.org>
 
---===============5709423653854799139==
+--===============1641792179333138052==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/pinctrl/intel
 user: andy
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/review-andy
     old: 8e5ea87931e7d98626186d6ab6fed3bfa650d825
     new: 0a8c8dee28e57470ec2b3a54fa89e26171a7d42b
     log: revlist-8e5ea87931e7-0a8c8dee28e5.txt
 
---===============5709423653854799139==
+--===============1641792179333138052==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ ac1d1cecd309acff3dfef5cc780b0f32b7c4e193 pwm: lpss: Avoid truncating frequency i
 e6631ee957c4181c34ec2603a031bd5484ab1cbb leds: mlxcpld: Unify the close of the comment block
 0a8c8dee28e57470ec2b3a54fa89e26171a7d42b pinctrl: intel: Update the base clock for PWM
 
---===============5709423653854799139==--
+--===============1641792179333138052==--
