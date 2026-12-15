@@ -1,30 +1,30 @@
-Content-Type: multipart/mixed; boundary="===============5338415678130646656=="
+Content-Type: multipart/mixed; boundary="===============4798443003215854932=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 15 Dec 2026 23:54:46 -0000
-Message-Id: <179737888654.682963.737658387767002052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools
+Date: Tue, 15 Dec 2026 23:54:53 -0000
+Message-Id: <179737889347.683047.15138265982919151920@gitolite.kernel.org>
 
---===============5338415678130646656==
+--===============4798443003215854932==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/acme/linux
+repo: pub/scm/linux/kernel/git/perf/perf-tools
 user: acme
 changes:
-  - ref: refs/heads/tmp.perf-tools
-    old: 1c264cb18f718bd30f9763de2f0fc65ecc0073fb
+  - ref: refs/heads/perf-tools
+    old: 82838789646f9f5881dd1c8b3a3c960ee2a28772
     new: 545d727dd1579814da5539be83c1c7009815393a
-    log: revlist-1c264cb18f71-545d727dd157.txt
+    log: revlist-82838789646f-545d727dd157.txt
 
---===============5338415678130646656==
+--===============4798443003215854932==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-1c264cb18f71-545d727dd157.txt
+Content-Disposition: attachment; filename=revlist-82838789646f-545d727dd157.txt
 
 236c9d89ca546c554ba19ee5b2caa66ec236b0b1 drm/i915: Reject relocation writes to RO userptr
 409a09dd6990f2b97871045a86b2f0cf2ea29b7b gpio: mxc: Register syscore callbacks after the platform driver
@@ -1051,4 +1051,4 @@ e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' o
 74478aa929957afc311bb289ac91066e960ffcb3 tools arch x86: Sync the cpufeatures.h copy with the kernel sources
 545d727dd1579814da5539be83c1c7009815393a perf build: Do not use the mypy cache
 
---===============5338415678130646656==--
+--===============4798443003215854932==--
