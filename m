@@ -1,27 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Tue, 15 Dec 2026 14:14:31 -0000
-Message-Id: <179734407183.291404.5119871852246193431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 15 Dec 2026 14:15:08 -0000
+Message-Id: <179734410892.294493.1321619430599233479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/tpm2-policy
-    old: 7844bd901ebcffd66609faa4ec71836111407110
-    new: 195cefa7354963c89a504a1ef53d0f527b72b5ca
+  - ref: refs/heads/main
+    old: 366901dfea15a58f1a3e5764fa3291a706739554
+    new: 47f82709fc3e093d9c6aacf86b78cfd94cd362d4
     log: |
-         f81c365d4a3a59aa4de8140cd09aa9b6b5b667df KEYS: trusted: Verify embedded TPMKey policies
-         a3cca43f40c8db4904101673db8926b5de7547c0 KEYS: trusted: Decode TPMKey blobs before taking TPM operations
-         b40b71d70160216348c60c2e495eaedd0435b5a4 KEYS: trusted: Replay embedded TPMKey policies on unseal
-         3abb40d07fa145ab5013d1b6c4cce4f61c296c85 KEYS: trusted: Make room for larger TPMKey policies
-         7f4a53fbedf443830d359a34211acbb3855a879f KEYS: trusted: Support TPMKey PolicyOR branches
-         8e840275f58ec8c20a492df0eb9b4ac5408eb0e7 KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
-         428bdc10baa6ca7d3bd40b6c3f05436c700f5262 docs: trusted-encrypted: Correct the TPMKey field descriptions
-         ff630121c2d1f8bcc156761c610fc0f7e1bf3b46 docs: trusted-encrypted: Document TPMKey fields and hierarchy parents
-         195cefa7354963c89a504a1ef53d0f527b72b5ca docs: trusted-encrypted: Describe embedded TPMKey policies
+         94646b716e133b4d038d1508a48e2a10da07076a mediatek: mt8195: update SCP firmware to v2.0.30178
+         47f82709fc3e093d9c6aacf86b78cfd94cd362d4 Merge branch 'mt8195-scp-v2.0.30178' into 'main'
          
