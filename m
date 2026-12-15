@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5556654051044812908=="
+Content-Type: multipart/mixed; boundary="===============7122585716797715352=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 15 Dec 2026 10:14:52 -0000
-Message-Id: <179732969204.153507.15213574897097363626@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 10:14:54 -0000
+Message-Id: <179732969455.153594.13430635807698768026@gitolite.kernel.org>
 
---===============5556654051044812908==
+--===============7122585716797715352==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/usb-next
+  - ref: refs/heads/usb-testing
     old: 12a5f08d2df0c4e1df118fd733ed913c05614003
     new: 2061b1181c4c320b417c20efea8cdeb01d2c62d4
     log: revlist-12a5f08d2df0-2061b1181c4c.txt
 
---===============5556654051044812908==
+--===============7122585716797715352==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797329684 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797329693 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797329684-21653134336c78148669ae9a8bffbd0a2f5c0f6e
+nonce 1797329693-042bc2dc9e0b15fba1c9a517f9a0487d4fe2a66f
 
-12a5f08d2df0c4e1df118fd733ed913c05614003 2061b1181c4c320b417c20efea8cdeb01d2c62d4 refs/heads/usb-next
+12a5f08d2df0c4e1df118fd733ed913c05614003 2061b1181c4c320b417c20efea8cdeb01d2c62d4 refs/heads/usb-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshExQbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+tvUQAJQoEAHVpzivyveF0ODm
-JVvFnFS+EAq0h/2VOdCj0uEogGCkfe0kmqyL2crZrXib1zuiL47sC5mSSt7rMSHT
-Ahi1gsUdK0zG1dEh+IpPAH3xgn+EzXSDCWnI0rThjRoIK1TsFzOVlAwa53g9mWD/
-NveH3URJ2XrYe/rjB8nW6+vWCHquulqh3o2jefAMSSH2p82HYNEdmqL1r6kSnT8J
-lfT0p1xY1aGx/rnsK18rBF29E8jdVthy6K227kagDXWI9/gIDopaKajDL1mX98Nc
-RNvo0lmLA7dALdwrg0I41QnntJLnqDLNFDynqOFy2x5IYq01/Yuhl3A3x3hB/9iP
-MsMgqL8FPfUf+fnIYLU3nDTBWqLbtvzNekv3WvlbVkoiFyjHUOQt4bcSIZr8fiTP
-KZ3S/Vr1/FwRF+x6gbGZiF8my7N9aQ6GXK6dCJ5Xqo3LfVylXkGtJclDwDUcblt0
-qtUeFjnpQ3l9eUTA0Kx2Q5y5az+2jY9cVJ990SozjdHpl8p5PfieCHc1LxbACz4U
-IGWLwV3pEtAtTX3KHrnhwlmywuLXsl6kyE5PcHpcgku3N3kxysKZH31xcQsYbkHm
-DJ5HLS8m7LEVoUKNkkU9uJEzUxm/7GkenEmqTvxUPAiS8eWI8ol7VidOI8mRykkc
-nEF/oi4lLnYUt0UBOVUNjpWr
-=1YCA
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshEx0bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+CYUP+we5Xq13qIoHAtHFjMhg
+PlZm+Ny8R7AAjgCVHcMKC+UGwaSXTdzDzDhOQCLMPgTWHmOCbhwd6pS0U0B0bFVW
+HeX60KFdzqcXv170djHUo0PeiTmNaGODeGEEsDisOmfAKl7kz8zq7LxAKFLyYatZ
+lUbCMK8GlRIT9cVbjz2jITxXdbTgErX4UXu2Zbz9ejCx6sywoxjq0nXCRAd0k8qM
+hEXIjdILG9UN6IY9cm2Yqz9OKAuBe1Lm87CKNLSkC9kniuC9QbiQzkSnN4SDV3n4
+vpahSju5WUQTQ1k/tBxw1HxOKv6oLyx4nOfoB6KlnBY1l+XkUp+rtZ6WZO4kyGaE
+Avdf46R+Xegk2KiOk/nRa9nR8RwDhQN43prhBqlBVssuVEU/1ewOKffGi/KCBkM2
+8GJrr8P+f1UgzlhqG0D5K+iZtMVvDPGZLnX0Ct6/7HAge10gGY+Qa5kujSNQKSNN
+B/rAF+r+sm/EI8jwkv+K6WmQ+k11QVsEmOBe8eWcVNgKOS5MKhNfP1oxuVQJ0p7W
+UQfQDWh/VLMutBSbkliOKuEFBWyehW1CsXWIZbf4pyIYYioyiFNTCFgfoiUuu9of
+aXcBeBsT6WnQ33MeHg2I/ERlYAVqTJNtQJU8BxUkaUynimE3z/QancsRCwBTuDmK
+vMggRlzrYOteFmHdjPycUfss
+=Mjma
 -----END PGP SIGNATURE-----
 
---===============5556654051044812908==
+--===============7122585716797715352==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -96,4 +96,4 @@ b43fe638528469a2f95ec64e99efb2b325617eb5 thunderbolt: Decouple the waiting time 
 e0bc59811c86cfeacf85c25f794c5893504d4658 thunderbolt: Drop WARN_ON() in tb_disconnect_pci()
 2061b1181c4c320b417c20efea8cdeb01d2c62d4 Merge tag 'thunderbolt-for-v7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/westeri/thunderbolt into usb-next
 
---===============5556654051044812908==--
+--===============7122585716797715352==--
