@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4798443003215854932=="
+Content-Type: multipart/mixed; boundary="===============6570106766605923027=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools
-Date: Tue, 15 Dec 2026 23:54:53 -0000
-Message-Id: <179737889347.683047.15138265982919151920@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 23:54:58 -0000
+Message-Id: <179737889832.683173.10800878902525339256@gitolite.kernel.org>
 
---===============4798443003215854932==
+--===============6570106766605923027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/perf/perf-tools
 user: acme
 changes:
-  - ref: refs/heads/perf-tools
+  - ref: refs/heads/tmp.perf-tools
     old: 82838789646f9f5881dd1c8b3a3c960ee2a28772
     new: 545d727dd1579814da5539be83c1c7009815393a
     log: revlist-82838789646f-545d727dd157.txt
 
---===============4798443003215854932==
+--===============6570106766605923027==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' o
 74478aa929957afc311bb289ac91066e960ffcb3 tools arch x86: Sync the cpufeatures.h copy with the kernel sources
 545d727dd1579814da5539be83c1c7009815393a perf build: Do not use the mypy cache
 
---===============4798443003215854932==--
+--===============6570106766605923027==--
