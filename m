@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0836013625270280539=="
+Content-Type: multipart/mixed; boundary="===============5969223737154536807=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 15 Dec 2026 07:13:42 -0000
-Message-Id: <179731882297.4184512.16608305504027326408@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 07:15:59 -0000
+Message-Id: <179731895994.4186637.9374782453040767791@gitolite.kernel.org>
 
---===============0836013625270280539==
+--===============5969223737154536807==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,45 +17,44 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/char-misc-testing
-    old: 72e9f5b1d67e0b230086d6004925adaf56e26268
-    new: 5374570e61ed2b0ff8d39b5a55c2339a08313b1a
+    old: 5374570e61ed2b0ff8d39b5a55c2339a08313b1a
+    new: 5d3455ab37b5741c748099a3f7a6a1fa2f8c961e
     log: |
-         d332f49681567ba006c6d744425110a835bc2672 firmware: stratix10-svc: increase args array
-         6f7248f5c0f79e78a5883095871835fdea2f580b firmware: stratix10-svc: add FCS crypto-service commands for Agilex 5
-         582960514c4db8bfa04819558f7a75a6169d7edf firmware: socfpga-fcs: add Altera SoCFPGA FCS driver with SDOS feature
-         bd2fdb8f426b9dc773d55865b518b9ffabac9939 firmware: stratix10-svc: bound FPGA buffer claim polling
-         749f026d9275448157e858a418a2662154346b99 firmware: stratix10-svc: Keep the firmware node referenced during init
-         5374570e61ed2b0ff8d39b5a55c2339a08313b1a Merge tag 'socfpga_firmware_updates_for_v7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/dinguyen/linux into char-misc-next
+         8847bbf3adfc58076e71d4832c52cfd6def709f2 w1: fix spelling mistakes in comments across the subsystem
+         3ade61837e8e61420e37edb818abc9a6199fec6a w1: add a scheduling point to the slave search
+         c6c851e7499ebd075590a6c1ed1a707cf05f4058 w1: Let bus masters set the search count
+         e8bb5d130f2592632897aaa8e4e05a908a4847d6 w1: sgi_w1: Search the bus only once
+         5d3455ab37b5741c748099a3f7a6a1fa2f8c961e Merge tag 'w1-drv-7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/krzk/linux-w1 into char-misc-next
          
 
---===============0836013625270280539==
+--===============5969223737154536807==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797318817 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797318954 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797318817-dea4b80a3258048aaea6241ed2c77312a92506d7
+nonce 1797318954-329a33c7bf2e730ac4393d72e04ddb50a1bfd142
 
-72e9f5b1d67e0b230086d6004925adaf56e26268 5374570e61ed2b0ff8d39b5a55c2339a08313b1a refs/heads/char-misc-testing
+5374570e61ed2b0ff8d39b5a55c2339a08313b1a 5d3455ab37b5741c748099a3f7a6a1fa2f8c961e refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg6KEbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0kEP/ic+nPPeiK8hS6fmDk4H
-+swbqvJXgLzA1PUG7scSeluMndSD/Src3/wzyXrFXgqUKQBVoXXFBwOfYNEQdvO1
-exQpG+nxF3qRHveZAkAOSXNNnB5lBfJXSxkdVFn2NwHfGcaCOr6jZdgbQD9Y9+0f
-6UsankXDPN62w0rGkM8Lbyw1ifsRvA05m6nH2n6CSHpBJlNPRncPt49q8XMdIV3P
-qQuqbbuTUU3z7WSIi3Eg+NMtdXSgb7qCjfGTU4He+4q6l0/9m+w7oNPq9CEiccpg
-HZrBhaXq14mtRet4vap1IRe7yeeEaVUMGjUXxLxBpg3GQGO0T331Zr/SAtdKLxkz
-J1bQ0loEwdLofUfHb3fhL6CndygGRfM6mRYLNe3EbUVUOqBwaQ+rus1euNxtroRU
-0V9HL47aErF0br5mBViDZJG401BhfzD3+/q1ieAoSpp6ZDu9FpVH4IEAk0T65Trc
-Z5tlG0UOSdSCe2BxMah1XwHbatWJhxPF7PdoR33tjvbN2aL3RFVb7+GFEXWxbr4Y
-emcM5MWce0tniQ3J2HuDuQorMP38AvHH/sPSj6yAHTVnU02TVzq02gv9v9tjz4Ae
-6FAn6uFjGX8VHu2mdOuMfBhCcfqfkiucdMiADGNR/KzXSjIgsQWwSx+Fiy8XY5wT
-xDGUGmnzED2q2ObSCStGdC5g
-=hQJG
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsg6SobHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+B38QAMCQhBUZ4Pv357iDZ6c6
+017QlvBDxMABjnTj7BoJYAe+TG4gBQNCu113/QpfxtjUrkrwTCVoFPTpBLC3JDPy
+78Bp1Jb9luALFqC5DuviWc7JCMeym2Xd1uzrLXtCwh1Wv6mBXy8290bnf6iv/niD
+8wu0XlunSX87HKwmIA3iwNT9Ffr7zpOVIk6LzyBpeusq+egLjYZjwrr0BjoyTwEd
+JnGK+5URJ336216U31qXf4JhrBfPD4b3BY2d95y5IiKGvvUHk3ewf34yK0snqKOX
+PEnd640DioU6S+oUYJESbrS6Zb5L0FN2kDv0o31/Yc0Z7XDDq6bJmDbwTfEgLpw3
+KFOxmXVPU7L5qbW62cJriifD2Cvukw8++wmn/yQOoWXLVKWgsv9IHZM9QrfMHfE8
+UW4M45Y88I2e3NzEQ4Ny5l/2/qLkAfV4G+PBU5JDfNcuexPVgplyBuWPBvob4DPK
+uSnNi42JVZOxdhAXoBJAW7PlsQ8jwr56E770Kb2tTPS4OAIL/ivqtPB1QfJMbhR9
+MeVmkTn134TwI6xSOiVZPd1NvNEk0gLLIpMorABcH+eda3SOQbiyzXV9MRWgW/GD
+LjvARG0TLCrCxjdHpj8foNpqEe9kgVoqmr2rFnzjhyxzVYkAHdhce1Wg0M2mwBMS
+C0x7PcJHrhsolD/BJzVs0M3o
+=hIrC
 -----END PGP SIGNATURE-----
 
---===============0836013625270280539==--
+--===============5969223737154536807==--
