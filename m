@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3545058602837036813=="
+Content-Type: multipart/mixed; boundary="===============0749549123070456699=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 15 Dec 2026 10:17:07 -0000
-Message-Id: <179732982775.155948.2104626719764306045@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 10:17:10 -0000
+Message-Id: <179732983049.156029.14681571664434182522@gitolite.kernel.org>
 
---===============3545058602837036813==
+--===============0749549123070456699==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/char-misc
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/char-misc-next
+  - ref: refs/heads/char-misc-testing
     old: 5d3455ab37b5741c748099a3f7a6a1fa2f8c961e
     new: 40fd83f626c0b57f5efeca1106e612a72695a3a7
     log: revlist-5d3455ab37b5-40fd83f626c0.txt
 
---===============3545058602837036813==
+--===============0749549123070456699==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797329822 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797329829 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797329822-45565b155f702c01aee47c6c26ff1abf5ba4c8c2
+nonce 1797329829-bcc1c448741b0926548c713cf3884a04e6bceea4
 
-5d3455ab37b5741c748099a3f7a6a1fa2f8c961e 40fd83f626c0b57f5efeca1106e612a72695a3a7 refs/heads/char-misc-next
+5d3455ab37b5741c748099a3f7a6a1fa2f8c961e 40fd83f626c0b57f5efeca1106e612a72695a3a7 refs/heads/char-misc-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshE54bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+WCMP/2w8pmZARsZL2ttfGqY5
-D3GSg39U+6KmCdyBJJMBJ8ryU2K6ViYQlyLm+q63M0H8HLkCDPCezyNxhb0X0W9w
-Fr5C5Jpw3Ja++aZo/W3/8DzuuQm+Xy8L5wPikbGhHO+pI4LmMRFFKUzAJ3Sy3XKf
-dSm74Tgzf+vJKmonMiKLZpR+ojKx42F8FeywJQ/Eb1FkqgHbb4hRLFRYckDUGmk/
-PYK2P8bdTGLX2ZiHjJ1jw62vWLCA5PIAjNq3VFyTKVA9WyX35fHxLlc5rPS7DFjE
-wTFX1sEI0fD/gEQBVdrXVbJGMHmRDolYb9BoGUA0o23hbXk7sKv+xuLoLrHNlsxp
-9GpbXU/KJUY/O2Qd6876dYiCwjWRK/pZVxN2Krm3hqNno7PryfPyD6Dn64Om1Lxu
-CCffi4s5Tj154mF+tSiNb6kQrDWswFlFom4gYHwnk2XuU7u74eBC39U4A7KNINd/
-L5eYpCKNqGrRRep9gXl6r3Sd63KkRWn92TFJ5O5Avh+fecyZZD7jOQc1O2yienNr
-ok+AkIOMuXYwnVSJslrczuCforHpCNXqRWcbFRR2jNPnRleBFjhXrkt39m09zpvO
-TfsfraurnXu5XFNuqlEJz9i/uRAOwKZhJb4T08GBKc8TCqySOCjPmq+nU+uy3z5X
-tDjZJTWrv/BtXwC+Br6KyLyY
-=xItz
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshE6UbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+CP8P/1XfH5s/dlij2TDTThJt
+eOug1Cz7D75HCn1l+tBvyL2JIBtMn5l6I4E4WdTU1O4ga92J6mV4fqygIpZ7yRas
+D3QU5C8Mr0sREpZrr7HRWTFnsV3yEek7DlrxyYYctRLCS7V39tqqLm6mzdio7fyB
+LLCjtxjKEHkyJzDsmu3KB7S/iEwCJcqqllIQa9jPyJK20dtHmlQVVHPd8C7SR9Q6
+oWij5pj3KQfxjjitmYsx+FXE7qwbzfKz5lOsLtvA3FQ+n9VriEnxvlOhWUJFOOZ3
+r1HagP3Ph5yseogkxMwkwHWavyI24SQcuoXRxhbVwG0o+u0BbneEFY3ZgxK4NAq9
+u1VwdEw+juDMS6cphmDG9ITkaN7JSQDGEduHcvOsb2f2MrhGu216HiEO+gKvZCuu
+JrewbUc+0D615IlTzCn6UuRSPe8U2veskPftJsSY42A+G25a4/K8u5cDZSyrOM6+
+0eT7TwyMfzJjTDXuu7JMQ9mGDGMLkljJcWNrrhjRdNNPVhN54c2Ydc+pr5gFh7E6
+hJmSriRw0XlCugRYUb7x76W4oiK/aS0MAHyIWP6VBaw5sMjEXOaw1NYUbAp3yFFK
+4CYhbI5b0Ws4egs6uOofsZbuUKGgPkYCRpYpCFFXDUd6LTrNPQhfQOOqaGWp+1Ra
+tt9rjeBYhoj2nN/EqKcwTvt4
+=TCbx
 -----END PGP SIGNATURE-----
 
---===============3545058602837036813==
+--===============0749549123070456699==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -68,4 +68,4 @@ b05a50e2bd26eee7d30de307231ef5a80fb473e6 spmi: mtk-pmif: Convert RCS interrupt t
 f7e7b1765db0fa39dbbe4e64c8b9a1bbdc7b5756 MAINTAINERS: Update the SPMI subsystem git tree
 40fd83f626c0b57f5efeca1106e612a72695a3a7 Merge tag 'spmi-for-7.5' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/spmi/linux into char-misc-next
 
---===============3545058602837036813==--
+--===============0749549123070456699==--
