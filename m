@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8937268972629882517=="
+Content-Type: multipart/mixed; boundary="===============4410428011387185939=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 15 Dec 2026 04:12:57 -0000
-Message-Id: <179730797784.4092159.15873004640247932922@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 04:13:01 -0000
+Message-Id: <179730798142.4092245.7631529411344795979@gitolite.kernel.org>
 
---===============8937268972629882517==
+--===============4410428011387185939==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,45 +16,45 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/mkp-scsi-staging
-    old: e2876fe403c2d07ca8aca704a21c6b7f321e87d4
-    new: d333525d527c0e4743ce86a156734ce94c69f37f
-    log: revlist-e2876fe403c2-d333525d527c.txt
+  - ref: refs/heads/7.5/scsi-staging
+    old: 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e
+    new: e9eeb9739955a406775a13bea042ef1c34a7815c
+    log: revlist-60a37fefc2cf-e9eeb9739955.txt
 
---===============8937268972629882517==
+--===============4410428011387185939==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1797307976 -0500
+pusher 75C5DE3D 1797307979 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1797307975-9dfd2c77256be98e5578ec24ecff606546272259
+nonce 1797307979-2bb73d1a2e45e7077e657ad25f51ab88ace8bf4d
 
-e2876fe403c2d07ca8aca704a21c6b7f321e87d4 d333525d527c0e4743ce86a156734ce94c69f37f refs/tags/mkp-scsi-staging
+60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e e9eeb9739955a406775a13bea042ef1c34a7815c refs/heads/7.5/scsi-staging
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsgvkgACgkQ7ulgGnXF
-3j399xAArGm+ThHrnL9DYWO35+9yeNIyW+1gET8OXJXDfZr8u508dBER4kLdx7SJ
-ccjKz+4r1Ll8MpPVOImTWkFo+fjXAtiGWiU5sWnlgoIG0P3AkAL5z3DINeUhmNiU
-Bh/aPVW0cDPMldD99eSLa36eCKeIUZg3cmOhxHk3UPzJjQIx6AeAv4kwIq8ROPKy
-Qt+a26yeS0YJVU60zGvbYV+IW9zvf3jxclyamcwcj3bIAKUDhbbAAaSWoxqBxVc2
-5n8lXrTv0gi9a2qZWS3T2dsRAvQTzNQFy1vaowyd9HCPF3eLyYYQPvolDzO/zgez
-c0jZNCnWW7SJ1djBiOcrDYPlAdcHf43O4Kt2MLVd6Rl4iY0fLDKxXQDQc+7/0fGE
-a4ena7FPVdjz9VqJ8NLPM45oNpaqV6gopLwUG+HRTRz3oXAJkwXA2pLqNC3Acav4
-yce0aE/xfik3d6vcwccIaXaWkreO1C2GGBFg4Ojgq8HJ6IhlHeqVBiWkT9RxNvQR
-NMI6euaWBkNxyFHd+UjKhx/SJakk4DdmplnocTRbvULEee8upUIMRy4wJ+L+rJ+H
-I40nbhigNDW+hZ9rrRsYG6w1WXRHfuhRHsykapbQ8raplmBmyhcmtRZ1O2u7s0ub
-hVxZf6hzJqMtIo8ebltkS/AmFkRdzDtSQnNYxvhdRHGEuQz65co=
-=LnUe
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsgvksACgkQ7ulgGnXF
+3j3yIQ//c98eR0QmgQwB9hJUyQuIPJaTsXtAknSh5LIS0BL6YrmHgEawds2MgC+K
+7hOBQ32XF/WK8Iu3v33L6cdMviIU0NTMx01YjSmLH9UTrqlCTaLu9WNPooOs+bhw
+pw5VckwKmVlijaj7T5xevZqiKWs3D84U5hnJva1YqtxcLCEXciYP8EDAIhojmdFO
+cNGRCwJHRQmQXRgus/5njGRzK+qiYs60UpxsyoRDjq1uumPfsDNk2ObbMo+Q8y0u
+alounfxdiAI0ftSHJIwxRftTBwfirjc3h+PKppEVhyfLxf6Viwsx91d6ELNGIkX8
+pY8omMl5GgU9hjcKEtuhR7B+sIM7Fh8aykpBo1fxGtB7I9oRsx/Dl32fZYtK/D5t
+QWUiBYgyc37yWNlFmZfYgj5mExzevghABbborcW4O3ACSmHowa6L6b8Wh3TFEcxC
+6zpL0Y7aa2vssYE7sbOfcc/FeOz3k3p0O1fybV/rMKqkGiSReUrY437GtB8VladO
+pwSZXJfqGBhOXrsTWmCsJDEtnH+rbEmoFVEY+FB3VgP0G/eDM6dqRukrbhFrryb0
+aPuOoGRKDwOVb9Ae55RJVMwo1cG/dzO85MEFRNFx7itNciiNO4Iomxebrrem6cW5
+KLYqcy4Izs1p+xblBFf6PPsWySQWH0NKpXrSme6mCwZ7ilrhvkU=
+=G6Tx
 -----END PGP SIGNATURE-----
 
---===============8937268972629882517==
+--===============4410428011387185939==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e2876fe403c2-d333525d527c.txt
+Content-Disposition: attachment; filename=revlist-60a37fefc2cf-e9eeb9739955.txt
 
 7fc08654c45331ce49f2ab7338a72919dcd9dac8 scsi: ufs: core: Factor out TX EQTR FOM measurement helper
 fa21dd6d3ed137ef19a2845d3f8888e6dbc2f1ec scsi: ufs: core: Support multi-run FOM averaging during TX EQTR
@@ -79,4 +79,4 @@ f647264289c48e1a03a4e3c0899c3fb9a87420ed scsi: qla2xxx: Format SFP EEPROM vendor
 c247a08679f0bda7aa1b4f165803f49e8deb97ef scsi: qla2xxx: Fix stack buffer overflow in qla2xxx_print_sfp_info()
 e9eeb9739955a406775a13bea042ef1c34a7815c scsi: bnx2i: Copy isid_lo and isid_hi separately in bnx2i_process_login_resp()
 
---===============8937268972629882517==--
+--===============4410428011387185939==--
