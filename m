@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/deller/linux-fbdev
-Date: Tue, 15 Dec 2026 16:13:32 -0000
-Message-Id: <179735121263.373501.17496091964110130002@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 16:13:41 -0000
+Message-Id: <179735122160.373619.3553534161369565426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ repo: pub/scm/linux/kernel/git/deller/linux-fbdev
 user: deller
 changes:
   - ref: refs/heads/for-next
-    old: 04615eb517fef0ff36bde88b85920608d6ce30a0
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: abca4aa7b499dcb24a1bd73a8a9f036af784774f
