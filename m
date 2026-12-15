@@ -1,58 +1,55 @@
-Content-Type: multipart/mixed; boundary="===============7430912649702088579=="
+Content-Type: multipart/mixed; boundary="===============6997252848261659285=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 15 Dec 2026 12:53:18 -0000
-Message-Id: <179733919824.245425.4015603801543822753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/iw
+Date: Tue, 15 Dec 2026 12:53:36 -0000
+Message-Id: <179733921673.245562.18237870762172686257@gitolite.kernel.org>
 
---===============7430912649702088579==
+--===============6997252848261659285==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/jberg/iw
+user: jberg
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/master
-    old: 525b345b02129555149ed1439935456e581549e9
-    new: 99f498857544487ce156c92158f8e1f332030786
+  - ref: refs/heads/main
+    old: bd9f51c8ed72c7ef4586ee35783f15af3bea06d8
+    new: 974751d4fd466b91892826908866050baa62dc3c
     log: |
-         1b2c6a92c5fafc2c7587f38340aa743c9b5f4087 7.3-stable patches
-         b45a325919e734e02eca39f992b1910a9a57d6cb 6.18-stable patches
-         99f498857544487ce156c92158f8e1f332030786 6.12-stable patches
+         974751d4fd466b91892826908866050baa62dc3c iw: scan: fix crash and over-reads when printing EHT capabilities
          
 
---===============7430912649702088579==
+--===============6997252848261659285==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797339193 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1797339192-0a05ff8e80c8cbec1105e22d65c3e6d06935f508
+pusher 7BF9099A 1797339211 +0100
+pushee ssh+git://korg/pub/scm/linux/kernel/git/jberg/iw.git
+nonce 1797339211-c9d0ee91cabde6cef5539654d371788ba8687a96
 
-525b345b02129555149ed1439935456e581549e9 99f498857544487ce156c92158f8e1f332030786 refs/heads/master
+bd9f51c8ed72c7ef4586ee35783f15af3bea06d8 974751d4fd466b91892826908866050baa62dc3c refs/heads/main
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmshODkbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+RWwQAMG+KLmZXYXtPVNl35zf
-I7DWhOpOAJdAsWtJVk/G9UAirAHi6yti9Y/4aqJ7gGALPFVVQMuuyeO5EugM28nn
-Dcn7OdgNiCI+mtjzINj1YPeNKUT3OBTPweVad/6uwkNyx05ujxxCNnQ2JoCq3IFX
-thj6TxDR7lA11BZa/XDnOPzypfz57NPOoS16ZZGFAPz4AGw2fLPaF/QP8SvTiUIe
-Fxz1wOeIUe2CuSZ42hY5hdLtwQbk5alVeYQsRdA8fx/RGgObLC7YkLr/LmpztyBq
-HOtgv5NfTJmEaGFGyf9rTtgcUcCrChVBAKERTyK6RueblejEPWMXDWg8jkaI5rgw
-dK3cNlyag2tiXAbzHIkgfjPmDS0fjRclMBmdyUtmb2vqQLNbYRCKqrfXEkARKKIx
-EsNpstYZuQ5qRLv8ZdDUD2SOvJIjyBAzDhAnEg/lvP1S7G4+jkmzuHUhpJEP/rEk
-+MEDaYw31ZleInJF1/bofn7rUmahfpIQ+ld0hljtFJyKcoDBcz3eOzGVpxmiPfLU
-8ms0HtW8PhmaNIxqhX5bphlOETkrtlU5se0/u7WWSJSYZUJ+dndb8E5gFGiB1lXF
-0AS16ZMtOoeR1MrvGXnw8/TAwHk7poqgE5CbIWivj18L/a52hG8vG1vxG05urUKW
-niWKBJXp9fucdHegnwKmaikq
-=zHsT
+iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmshOEsACgkQ10qiO8sP
+aABpCg//UaOMkLk01yVZuqYWhu4OwMDEcrjmn3XI5xveekbGF2KMVLZCNv1MC/Zj
+74uktUxQN4edIRb+uoB6bZbD6/ctjBfRi4R41LBWojA1019NvNk/+fV/wJbaqv9g
++CsAncgy/W2VmJISMtcs4CcnrWxK8WT/rSc0dvq7hz4UJwtQ0UdVonyUrK1G8V5l
++2Sf0gcKgw4FyUdniftjqwDzif0CaLqPu1/z7JZmoMKCTP1GtlEm5X6fhtTI8tVJ
+ivVteURjIV9D+QELT5fzWLlUDbYYjF1Q4YpEgbBPVYANIZryX5F3PAICQ5mlsA1T
+EpUt6pIT4JursB8804ukkL+acHxB++xveX0oCXRM0Py+FZtIOEx45DjislYluLFt
+xbEO1V58Ar+4MxxkmQU8SHzKlo9jq3zzepNIJ/YiL6EI++KPhDbOb4f/yayoqqCr
+soTDXJ6OApKqbCgQmqXeirqlYqfawnVcU3C4aNvhAruaGH2GXANP277vU3vRhTYa
+IAAZAoISf56/kZ7aduxbY9AjAdORHHTqfUEKBHruNOrw8sO0ynLvuh8hLHxOSjdv
+CP9wOaGvlCH4Eby7oO+Z7A/WK7GgsiYPH0n52DBg1WvUDcO38/Ch3I6cpysvB5nu
+YoD00tg6gsOF9eUieEzKQE09w44SkT26nWqQME+COOI/J+q9/dI=
+=LjF0
 -----END PGP SIGNATURE-----
 
---===============7430912649702088579==--
+--===============6997252848261659285==--
