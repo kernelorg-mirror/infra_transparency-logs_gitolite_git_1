@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2428420263877416368=="
+Content-Type: multipart/mixed; boundary="===============8075163937663925016=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 15 Dec 2026 04:12:49 -0000
-Message-Id: <179730796918.4091976.11415668068886286158@gitolite.kernel.org>
+Date: Tue, 15 Dec 2026 04:12:52 -0000
+Message-Id: <179730797284.4092056.3812495450288229025@gitolite.kernel.org>
 
---===============2428420263877416368==
+--===============8075163937663925016==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,41 +16,41 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/7.5/scsi-queue
+  - ref: refs/heads/queue
     old: 4ff20abe28d65a0c52f0b280008fcfb93c3ee2b2
     new: 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e
     log: revlist-4ff20abe28d6-60a37fefc2cf.txt
 
---===============2428420263877416368==
+--===============8075163937663925016==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1797307967 -0500
+pusher 75C5DE3D 1797307971 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1797307967-3afb21f75c87d27081543c9994098fcb07393bcb
+nonce 1797307971-042309ec041f69c0ab80034c15e00babe7b77b7b
 
-4ff20abe28d65a0c52f0b280008fcfb93c3ee2b2 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e refs/heads/7.5/scsi-queue
+4ff20abe28d65a0c52f0b280008fcfb93c3ee2b2 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e refs/heads/queue
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsgvj8ACgkQ7ulgGnXF
-3j10oQ/9HTfPjJ4Chi6K93n9uQJEGH/0TV3Wb60N5fkmzj8V/YyzWz2vKQDpHNfP
-7zEZLkEW8SfMFgxH3fsOEAp1wOsTEnN0y4oWoHK7HcHKOpW7mCrh+fi4n9jeL1c6
-+cGBgajHpy1+PDjvh9OgKeXEIOAYo8fWzRXu+Upr/df0eogrcLuywPRs6pZ/KjwG
-cZ5pbWSfb2ka2BSU8wIauyD8Yb9th0w+2qnEABdD6GDo1L4sOPujnV55AaZvuAaD
-Wbyyws/0gdrETxlodvX45CdgXTPbbkknX3gDNmL8mCYU+iNnX3tkrlP5JNnf3/Z6
-Z9E6+fl53rB8RGt/fSYTifrk2uTlbTAjakzlkCOutTXYdLIYsDTVnz3pcOTaCiUU
-AfoDS2dNuSoFB1FChnXiPA48/XOmpPxSxHiSTiUCGoVNlXdWFddFsOIZPC5ZmoTb
-JCKGoUQNihz2bgYrk7YgyCklz9gegompkYx+eBwH+YrQxKeVhulW9To0ijp8lbKj
-t7V5uLD3t5K2SI1CuILlggpZ6TXJZxsRb05GDFwg7uzojk1wbLI/NcRn3SrM0WNS
-uDb8xfP8GIdysK7JnytMQQIXyQFmrNGNP8l7AENL2ghDP2D5LFtC6yFY1fI29VlT
-J/TalvPg8pqd7KlQ6pLL4XbQghHSUZc+awV6NUVhTdBpTpod7uA=
-=zI3w
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsgvkMACgkQ7ulgGnXF
+3j3zpw/+OUbVmq7B0uemAhUBHaHmRQSPH2D9CgFkD3PqJAGX1p+6Vi5FI0EI0C0j
+o8Y/P0hnPT68Ir6iDtbEwLbpywrhahO1SMJb40DnDd/1hXBJBriPkXpG169S5uGa
+yIw3YZ3Fr5lLooMS6M6ijY04Usx+Ym6JuHISMH86Sh3VioA1dvp8LGvCG2+Ai437
+SIv/svUuMXSoAJpGaBrsg/VVJiuW6z452wr/e9uQRbjq2AggU/owfasSdlGgLTMk
+j04A96klqzexRAkJDlVp4AbmGUUBedapTA9QZvS7W95yMMYJ9uRNY13kZEebUa4W
+yZLH9fi5+apLPVYdSTHN8IOnImVn4CjrAxiBmeFF5JoY6ksg1+4RkgoLS8gFWCP8
+J61U/r0mk0i2aGgl9xHZoSx3MJH+yoV23hsPvdVu1a+JAtyYp/nTqIeZAnNeYdcT
+bG0VkP7XhTB5x6rwhhqOgSC1Vnct7WqLZG9zmUpMr0bUiPozZpbl9kHxGiYFfnn6
+K9jnEcQDXW+yxTA8wAL/HsOMvLHi/54BcuThDfYQV8mrEGii+xxOl0DZFd1+K/4m
+SlEnDwgZc/HM5/rYft37Mp874YktbbzvHRStwcpXeaDiPfE/cigLP+o+uDiFY922
+T0GKLsQlExd3IZslxUSuP05mt206O14+cSa7R/gTsJDEr05r/aU=
+=/dOc
 -----END PGP SIGNATURE-----
 
---===============2428420263877416368==
+--===============8075163937663925016==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -193,4 +193,4 @@ a803c02a2919216d816d73af1dc89d6cc6174e00 scsi: core: Drop redundant VPD size che
 72a3cf7801bf638a9a6a80ae3846f0a72523736d scsi: target: tmr: Print ref_task_tag as unsigned
 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e scsi: target: tmr: Fix inverted drain log message
 
---===============2428420263877416368==--
+--===============8075163937663925016==--
