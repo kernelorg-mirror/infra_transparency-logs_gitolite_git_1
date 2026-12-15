@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/liburing
-Date: Tue, 15 Dec 2026 12:55:21 -0000
-Message-Id: <179733932152.247862.17109169221017124183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 15 Dec 2026 12:55:43 -0000
+Message-Id: <179733934362.248063.16192976187878609897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/liburing
-user: axboe
+repo: pub/scm/utils/util-linux/util-linux
+user: kzak
 changes:
   - ref: refs/heads/master
-    old: 9fe931bdba6e752ade760e897e6f9ec712b3a513
-    new: 3a57e74c8bc5dea560edb15381386c33aa1cfdba
+    old: 5a8d0dbac3c2176291e70737029fbe67e0bba196
+    new: 2bfdb8abfce43a0ad3fc58d919e48e6b3b48fbf2
     log: |
-         30dd1de4cc847c40efd123abc44409605bd9c866 include/io_uring.h: sync waitid multishot, cqe32, and rusage flags
-         4b6af8046d149e4ea7f4c83aa41ed6430178ca3f test/waitid-mshot: add multishot waitid test
-         c56cab027ab00f59d7d57a3db7dc57ae37c0e33c man: document multishot, CQE32, and rusage waitid flags
-         3a57e74c8bc5dea560edb15381386c33aa1cfdba Merge branch 'waitid-mshot'
+         2da66d02292698705060971d627bebed5099f5f0 meson: do not install chfn, chsh and newgrp setuid
+         15cbc7a1db54522f4282c81601a63f0dfd847450 meson: add makeinstall-setuid option
+         2bfdb8abfce43a0ad3fc58d919e48e6b3b48fbf2 Merge branch 'PR/meson-setuid-parity' of https://github.com/karelzak/util-linux-work
          
