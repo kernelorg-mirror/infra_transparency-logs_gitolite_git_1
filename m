@@ -1,23 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Tue, 15 Dec 2026 14:01:16 -0000
-Message-Id: <179734327644.285041.1415401869797148173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 15 Dec 2026 14:04:38 -0000
+Message-Id: <179734347851.285755.17800649654739807789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/tiwai/sound
+user: tiwai
 changes:
-  - ref: refs/heads/tpm2-policy
-    old: c5186a26f01aa4c9e6593c8aa0158e7ea05ad8d5
-    new: 7844bd901ebcffd66609faa4ec71836111407110
+  - ref: refs/heads/for-next
+    old: 600133174e861c97ce2ceaf1534d64c2f53d83b8
+    new: e1e553fc1fb67532fe38c48aae9d80851b041b8a
     log: |
-         159162f9f397e4b747f9a2ad7e5b8c964c91a18c KEYS: trusted: Support TPMKey PolicyOR branches
-         2c2b5546bd241446f52f468d1ecbd010dd3fd012 KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
-         985b222dfd1563d8c82924034cad56ecb13b1e5f docs: trusted-encrypted: Correct the TPMKey field descriptions
-         e3b83a15e5449826434e67fc7f0ac2302d0f885c docs: trusted-encrypted: Document TPMKey fields and hierarchy parents
-         7844bd901ebcffd66609faa4ec71836111407110 docs: trusted-encrypted: Describe embedded TPMKey policies
+         c562d49fe0d958642f3d2ae696f17f1739b3bab0 ASoC: max98390: Move register definitions to include/sound
+         6af49746dad268636efca197ea0f6a78459a0eb6 ACPI/platform: Add MAX98390 to serial-multi-instantiate
+         b5c234bbfa23f3b07af40035af4766e4628305d3 ALSA: hda: Add MAX98390 side codec driver
+         62e82ea66077ee8d9c3b3a4311de7cc5c87497f1 ALSA: hda/realtek: Add MAX98390 fixup for Samsung Galaxy Book4 Pro 360
+         e1e553fc1fb67532fe38c48aae9d80851b041b8a ALSA: hda/realtek: Add MAX98390 fixup for Samsung Galaxy Book5 Pro
          
