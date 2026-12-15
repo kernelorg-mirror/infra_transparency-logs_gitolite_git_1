@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
-Date: Tue, 15 Dec 2026 13:16:30 -0000
-Message-Id: <179734059048.259354.12083476947553015532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 15 Dec 2026 13:17:49 -0000
+Message-Id: <179734066987.259590.6911559488970336187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/smb
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/kvms390/linux
+user: frankja
 changes:
-  - ref: refs/heads/ksmbd-for-next
-    old: e1b1796d18bcdacd7cb229c7d5172b5645c47377
-    new: 9d42f13410d56c330a938865d0200a681f6f8f91
+  - ref: refs/tags/kvm-s390-master-7.4-5
+    old: 2c08439a30b2d6fc2a7f12d4f548b70936f4aad3
+    new: 0000000000000000000000000000000000000000
