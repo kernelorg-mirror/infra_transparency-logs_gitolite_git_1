@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0562417602860893742=="
+Content-Type: multipart/mixed; boundary="===============8808022596120851157=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:26 -0000
-Message-Id: <179745194609.1371796.148361425998836467@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:28 -0000
+Message-Id: <179745194857.1371963.9741746328747857071@gitolite.kernel.org>
 
---===============0562417602860893742==
+--===============8808022596120851157==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/dontcache
-    old: 8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2
-    new: 646fd33b89d792444029a23bf8c120bd32957a5e
-    log: revlist-8d6aa0fa1ed1-646fd33b89d7.txt
+  - ref: refs/heads/kernel-6.12/xfs
+    old: 438e3ffe821de0c4f233ed966b885b44b8c175e7
+    new: 35cd64801d3741afbac81636aa5f45989d6222fe
+    log: revlist-438e3ffe821d-35cd64801d37.txt
 
---===============0562417602860893742==
+--===============8808022596120851157==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8d6aa0fa1ed1-646fd33b89d7.txt
+Content-Disposition: attachment; filename=revlist-438e3ffe821d-35cd64801d37.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -994,5 +994,11 @@ dcbff18e15a8a9cb1f63e0e51f26919021b28cf1 mm/filemap: unify dropbehind flag testi
 48ea7650355acac5dc64ff8754f746e06723e7e0 xfs: report the correct read/write dio alignment for reflinked inodes
 525c778c6faf1b40fd32bd5fc1b5d4db23ca56e8 xfs: report larger dio alignment for COW inodes
 646fd33b89d792444029a23bf8c120bd32957a5e mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
+a46385c0aec6ccf20450812d4fe6b9dc0110a973 xfs: apply rt extent alignment constraints to CoW extsize hint
+ddfb313aec24c7a07386379c3e5f61ab29690f8b xfs: rearrange code in xfs_inode_item_precommit
+61dac97334db2edc7d57336fc8613c8d72c3a603 xfs: rework datasync tracking and execution
+6302466c1c74969717d617ef4c5d05bbe393e319 xfs: eliminate lockdep false positives in xfs_attr_shortform_list
+fec8202d76cc215e8d672d4db7fe886cf9dea795 xfs: avoid dquot buffer pin deadlock
+35cd64801d3741afbac81636aa5f45989d6222fe xfs: remove unused trace event xfs_dqreclaim_dirty
 
---===============0562417602860893742==--
+--===============8808022596120851157==--
