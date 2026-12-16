@@ -1,52 +1,46 @@
-Content-Type: multipart/mixed; boundary="===============5150934777448268721=="
+Content-Type: multipart/mixed; boundary="===============9061823412292177787=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
-Date: Wed, 16 Dec 2026 10:38:07 -0000
-Message-Id: <179741748784.1042994.7277063297477397057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 16 Dec 2026 10:52:57 -0000
+Message-Id: <179741837706.1050821.3067320902711952133@gitolite.kernel.org>
 
---===============5150934777448268721==
+--===============9061823412292177787==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless-next
-user: jberg
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/tags/wireless-next-2026-12-16
-    old: 0000000000000000000000000000000000000000
-    new: c83791ec1ad03a6c679715d9b02551e3fff58294
+  - ref: refs/heads/for-7.5
+    old: fb79f7e11a77d46cb97be507df0d39936180bbbd
+    new: 384242d09030477c0879ce68bf3c1a8736f886c7
+    log: revlist-fb79f7e11a77-384242d09030.txt
 
---===============5150934777448268721==
+--===============9061823412292177787==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-fb79f7e11a77-384242d09030.txt
 
-certificate version 0.1
-pusher 7BF9099A 1797417445 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
-nonce 1797417444-df8940fabe70575782dae15c051b3e4735dd072e
+e227ebf8716049bb879e8627da04014689ac9feb ASoC: mediatek: common: add memif and IRQ parameters
+aa6e997c1986e544fc583ae0ac2ee514ec967284 ASoC: mediatek: mt8188: drop channel number register write
+469f340fd66e771a06994903fb287ca93ac9ea8b ASoC: mediatek: mt8195: drop channel number register write
+58d9c852097926196e96b5a464043bc22892f2c1 ASoC: mediatek: mt8196: drop channel number register write
+fb9a44996cd450ab61ffa71a8a9ad373c2ecb0ab ASoC: mediatek: mt8901: add register definitions
+eb7a4de7dda1673fe5de17d2af87e27e13f0263b ASoC: mediatek: mt8901: add channel merge support
+9df07cc3c75b2baec8843c399fb928e4975109c5 ASoC: mediatek: mt8901: add memif and IRQ helpers
+d6c80bea1c059406aa65519fb5da762f42d11410 ASoC: mediatek: mt8901: add front-end DAIs
+ad954763bf5419199c3f1ea77c61a13c6980cc31 ASoC: mediatek: mt8901: add mixer controls, DAPM widgets and routes
+3b92a5949359907a8c45ef1e99f53442bde4fddf ASoC: mediatek: mt8901: add memif data, regmap and IRQ handling
+615182d19bd77a1cf8bd3c278f8a920d8479c036 ASoC: mediatek: mt8901: add SoundWire DAI
+7db4db1456864889f76f2b35ed475d561ea97fd5 ASoC: mediatek: mt8901: add probe
+1113b44d452f31c00e14c4f842aea508e3d7c3fc ASoC: mediatek: mt8901: add SoundWire legacy machine driver
+9547a11334607f297b03dec9a0a13e136f6f9402 ASoC: mediatek: mt8901: set the card SSID from the machine parameters
+14f6f99a6eceddae2c1e6d08ab37fdcaf475f2bb ASoC: mediatek: mt8901: add Kconfig and Makefile
+384242d09030477c0879ce68bf3c1a8736f886c7 ASoC: mediatek: add MT8901 audio support
 
-0000000000000000000000000000000000000000 c83791ec1ad03a6c679715d9b02551e3fff58294 refs/tags/wireless-next-2026-12-16
------BEGIN PGP SIGNATURE-----
-
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmsiaeUACgkQ10qiO8sP
-aABChg//VXTkpbIOnF4AeI4F3HmdHcLi0+di067WVYjRGclTzayIuYDpcs3inuYW
-cj+/0ULMwmudAiizSvrmgMVE++XT80KzQQ2LQNBFpQbzkEnr5iXnsrKCZnNtt+VY
-29Yx/6/Ngp28KJkw6nsQ5cKmTqfPbVayK62akT2d1MNQzdvoV0/RhJU8RUuf9u0S
-FCFO59gDkuS6+Pt+XoKj17lzp4aqTk373i4zxpuCCfLaBPmMBbl6l9xSL/4EQLrU
-0WV5YeZYX5sCqaRHbQbDj7IpsV+eFCTTOP4FBNd+dLi2giqVUkUwrYhkTkXA3IT6
-nqnY5Qmixj1Cz5Bec6d3HUC2sYouci63PBAZD6vod2Ag/H4sflAjAVgz1chtIxZR
-gORmFURaReen21Elrl2gMrx9UJ0S/9mPBib54daC1tTYOCD9h8czBTfTaeEJZOG9
-CWp6uEA3EtfFhpjVozX29fDw+WoZ9V7qiv8xzDx8sp8Osflth+8AiC1vnnceky9O
-b/YOoFVtxqCDRId9l9uZqn9lQlzWIFJZrasxYGxcDsSj+fYDmWx1oBoRX9M/RxW7
-Qm6Ep/o+sM0tUzQAvEDIrZueidUUXqC7msIr/arQ/stkJYmqh4DXp+/jrSkLvu5I
-ZJSfws99VpWLjU+Kqj1J1yxr4PJ9RVZ94xF61F/DlG6FINZdiYU=
-=tM4+
------END PGP SIGNATURE-----
-
---===============5150934777448268721==--
+--===============9061823412292177787==--
