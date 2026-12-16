@@ -1,41 +1,47 @@
-Content-Type: multipart/mixed; boundary="===============5147242090541937561=="
+Content-Type: multipart/mixed; boundary="===============1303965145570642987=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Wed, 16 Dec 2026 15:06:34 -0000
-Message-Id: <179743359476.1199533.4548588002583081056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/trace/linux-trace
+Date: Wed, 16 Dec 2026 15:07:49 -0000
+Message-Id: <179743366920.1199879.11058039465417908108@gitolite.kernel.org>
 
---===============5147242090541937561==
+--===============1303965145570642987==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/trace/linux-trace
+user: rostedt
 changes:
-  - ref: refs/heads/tpm2-policy
-    old: 6848f9a9a79af92b77fda9252ad815e730f4e625
-    new: 02f9ad69cfda1ce85d097a0f8c6da0e941ea694c
-    log: revlist-6848f9a9a79a-02f9ad69cfda.txt
+  - ref: refs/heads/for-next
+    old: c3fa30b545c9a80d28a5e61307b94a98965586b2
+    new: c1b0cb2fc005bb1825a0e0f628ba27dd7a974043
+    log: revlist-c3fa30b545c9-c1b0cb2fc005.txt
 
---===============5147242090541937561==
+--===============1303965145570642987==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6848f9a9a79a-02f9ad69cfda.txt
+Content-Disposition: attachment; filename=revlist-c3fa30b545c9-c1b0cb2fc005.txt
 
-da535b1373937e88761d28650a71b2428809f176 KEYS: trusted: Resolve TPMKey hierarchy parents
-269f4a8e6706e508255d99c53953ab4939468878 KEYS: trusted: Verify embedded TPMKey policies
-06108585404c8a2edf3a102e95a9ce97bd9aa37e KEYS: trusted: Decode TPMKey blobs before taking TPM operations
-bf9f09bee15e4a5ae51d82be12e29eab9f4ee472 KEYS: trusted: Replay embedded TPMKey policies on unseal
-3b5c05a3495f3bf059dee16ea588bbde3bc63832 KEYS: trusted: Make room for larger TPMKey policies
-0f9719116bbb7c1cdd087dc465a4479858eb250d KEYS: trusted: Support TPMKey PolicyOR branches
-61f5b6f0e3a6722c500f428ae5471d9ff6fb4f0e KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
-df682b7a85d114870ef082147d0ac9a18fe499c7 docs: trusted-encrypted: Correct the TPMKey field descriptions
-f430984832d70000152c652aa8f4979a571e9119 docs: trusted-encrypted: Document TPMKey fields and hierarchy parents
-47464a710456d5b9c58c1f7e5de6fc7c54d87c8f docs: trusted-encrypted: Describe embedded TPMKey policies
-02f9ad69cfda1ce85d097a0f8c6da0e941ea694c selftests: trusted-keys: Add kselftest
+ddac197d787f4a9b9928a4e932b82a23f53bd689 rtla/tests: Get rtla PID correctly when system shell is not bash
+00d31bab6a8b0162e059a7c83876638d14284bb3 rtla/timerlat: Lock the memory of the user-space threads
+f0e25589dae1bc73475ed40688db47cdc67721bd rtla: Handle SIGTERM during a run
+ffa7feea9c0575976a5fedb0bcd9a882274a304c rtla/timerlat_top: Trigger actions with --aa-only in BPF mode
+3fc4e55e57c271cc7dc4b025be5dbb5446418dba rtla/tests: Test --aa-only with actions
+83dc5bd974448ec8252183bcb20ab368cd9c6e3b rtla: Always reset stop tracing before starting instances
+1818f8f27b1dec3de06b59a5b9b98aaf0f8539eb rtla/tests: Pass non-match argument in check_with_osnoise_options()
+a3b0ecd75b4be7f21b68b1f87a8a856a361b701c rtla/tests: Test reset of osnoise stop tracing options
+5d44e09ac0d81634560bfe91346e6a434bc7e218 Merge bootconfig/for-next
+a226808c8cca56d3ea51a2f80c59d6d0e1fb772a Merge ftrace/for-next
+09f33ecacb1902ce5954e949453625806955a36a Merge latency/for-next
+b2ec6514d69866681bd8c780a97929d82c3298c5 Merge probes/for-next
+2c4a8c74f63184bf1af669773c44b5332914f9a6 Merge ring-buffer/for-next
+4b61b0eab6941492539dd380f121a8a718d13ebf Merge rv/for-next
+c024cfe818df072adc4c6c9ec00904389eea5f80 Merge tools/for-next
+c1578b481b37a7a5b9701e4c67123265c6959dfb Merge trace/for-next
+c1b0cb2fc005bb1825a0e0f628ba27dd7a974043 Merge user-events/for-next
 
---===============5147242090541937561==--
+--===============1303965145570642987==--
