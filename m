@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8825342292331692626=="
+Content-Type: multipart/mixed; boundary="===============0988198097730438482=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:22 -0000
-Message-Id: <179745362299.1393716.3611713771717091124@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:25 -0000
+Message-Id: <179745362571.1393971.7530411380124312660@gitolite.kernel.org>
 
---===============8825342292331692626==
+--===============0988198097730438482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4-1
-    old: bae4d6aa7aa5362b72e8f8ebc07fc6d5b00e6800
-    new: 862cc76bbac86713f323ed68ee216837fc9c6df3
-    log: revlist-bae4d6aa7aa5-862cc76bbac8.txt
+  - ref: refs/heads/kernel-7.3/nfsd-7.4-2
+    old: 27f02f4dc5d5ac0601981724a0f8394e7278015e
+    new: 748eca7578f5f0a44ea3515a6c6877a8c6f55d8f
+    log: revlist-27f02f4dc5d5-748eca7578f5.txt
 
---===============8825342292331692626==
+--===============0988198097730438482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-bae4d6aa7aa5-862cc76bbac8.txt
+Content-Disposition: attachment; filename=revlist-27f02f4dc5d5-748eca7578f5.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -874,5 +874,6 @@ f49e248ab225a45ddfed14299f98e51d801dec5a fs: port mnt_idmap() and file_mnt_idmap
 735eb02f5eb1e960b8e74bef017c14a98d4fe4e5 sunrpc: use sk_set_nospace() and sk_clear_nospace()
 845dd0a0d245992c4311bcc902eca4e3f8c5b38d umh, treewide: Explicitly include linux/umh.h where needed
 862cc76bbac86713f323ed68ee216837fc9c6df3 nfsd: unlock the locked parent after crossing a mount in CREATE
+748eca7578f5f0a44ea3515a6c6877a8c6f55d8f NFSD: Check the entered export on a mount crossing
 
---===============8825342292331692626==--
+--===============0988198097730438482==--
