@@ -1,60 +1,58 @@
-Content-Type: multipart/mixed; boundary="===============8011833783831531816=="
+Content-Type: multipart/mixed; boundary="===============8921101971494355538=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 16 Dec 2026 08:01:55 -0000
-Message-Id: <179740811535.959182.11514916907320856936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
+Date: Wed, 16 Dec 2026 08:04:11 -0000
+Message-Id: <179740825183.959793.16533508712429128398@gitolite.kernel.org>
 
---===============8011833783831531816==
+--===============8921101971494355538==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/wireless/wireless-next
+user: jberg
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/master
-    old: f5df6ce407c53b1f722374807b157b36e7c4e6a6
-    new: 8b2cc6c56b8f45a6b32a9ffe4c1d083906df5119
+  - ref: refs/heads/main
+    old: 6c17058df51333bde765894cdb421862187d8c9d
+    new: 7aee823b8369b8cbe799ce9bc5787c0b0c0d9f0e
     log: |
-         50c0984f0ac4136d49bbe725abfc856c1886872a 6.1-stable patches
-         d77c70678911983e2d513472e4fbbb7ddac69047 6.6-stable patches
-         3458752743921aa6223f6a05c456f1379fa9fa86 6.12-stable patches
-         06a973c3068f9846ac91a0079d584a54d92d272b 6.18-stable patches
-         8b2cc6c56b8f45a6b32a9ffe4c1d083906df5119 7.3-stable patches
+         4825ab6f6a9504c76be1acd1732102afe4e7da72 wifi: nxpwifi: add RF test mode support
+         84f2e6298cf1384c62f1b011e19b2411c5d378b6 wifi: nxpwifi: add RF test mode TX commands
+         070bda6dc1a1127ad5cce06aeb2b47c5107bd86a wifi: nxpwifi: add RF test mode HE trigger based TX commands
+         7aee823b8369b8cbe799ce9bc5787c0b0c0d9f0e Merge tag 'nxpwifi-next-20261216' of https://github.com/nxp-upstream/nxpwifi-next
          
 
---===============8011833783831531816==
+--===============8921101971494355538==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797408114 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1797408113-d6fa828d6a9d9cbb3252e5a92c3fde44fd9a418c
+pusher 7BF9099A 1797408206 +0100
+pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
+nonce 1797408206-b2c3bd54afcd5d45e028d17fd09e589a11cecbbd
 
-f5df6ce407c53b1f722374807b157b36e7c4e6a6 8b2cc6c56b8f45a6b32a9ffe4c1d083906df5119 refs/heads/master
+6c17058df51333bde765894cdb421862187d8c9d 7aee823b8369b8cbe799ce9bc5787c0b0c0d9f0e refs/heads/main
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsiRXIbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+HeYQAKTvv4umeDwEOyx2bqa6
-CywCtgUEreCobWyWFqoX+Gkb58cZSTAJ3VKHfr8WmKL70LERgLds0IAIrMwE/lEe
-jfxF/s7RwDOXCK9YB+ql6aGZFtMyWukGQ2lsjhPBN5Sh+/EsBcAtjPmkX5klxCk/
-i63MLg227F08laicB7HePYG/FAnwSffgKaEn4yA40Y7v16peEh+RIJwyqw8RB+YL
-fdwQhszY19K3Blph4fWWdXvXw7+41yOfQuXntwk9JHQ0oCXExLT60ygcA8AvbGRN
-M3aaOdJZrp7r7ryqjXknq0N500bMoB1b+ecj7Zvu57t0QU5SD/LjQ5nQKq6ix5nj
-RAOIZckZRySNAlYABKbvrVcx9pvFQ65KjZ9Q8KgbnQhWJhDWiPpaNHup+BodC0Be
-rkSzfRtLHofPD8IyBPvZncwGvZB4QV8XMedaiV4Bl6yMR3y9MwdOo6YT59zZlcPH
-O8p8A3QBVE0H3xVEUFdOIwW8K1Ku2rN6rGYtfvqD105gfWFXeg8O17tzdfkVS7qU
-7YN0d+6VwY0ZVknEnNerN4SE4LnaMlnUNC443onlrRNEE083BWBEzMwtXMZeLJjS
-8qykeXDACjB4qDlMlpBzOoxEl0NKrMdUxMbaQ1+x5+JhutmBShoy1DI7R8QRIpHV
-SDa2SDf04c3Q/tS5/F+8f2/3
-=lawK
+iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmsiRc4ACgkQ10qiO8sP
+aAApnA/+IQY+fJgYXRY3Y084WJt7frHpyNbsq75/6/tWXICA+Tod9xtXzi9VXUeS
+GOyyf2ryqNrqt9WExcv1jja/OZIKiJtD5KpwSuo5Mj0gkwRL6ntPbiZL+i4+eava
+3Wn+rHEF4pPAzmm3NkWOVM9l6+9EVVJMvPPv+SsvwDKMctA8PDKgxOtxQQG+70C2
+T3MgmMPgYI0iv/LfFoWkeR4hen9TbgeHaoElaGkuIEGmNmwBbvg6GarZ1As/GOBt
+Hj28MZf4ub85fodcNbdmNErv5LkB9bvwVgVZk6TSsJ/XihJ/x8R93kiaujLaa0bT
+JBwGdLWfUNI1ozIKzjyju6Wzw7M2QGEX18MCv/WQs+1hbYlUuJOr9EluKyZjTDCp
+xo/CaQaSj/SDkSW5XIUN4tiAv7kfe7T8TR0NCoAifhUmBnGckJ4y/zbqVJ3xiUni
+G1YS+D/ZorfwEVRFmlbLBaPbyxqEiOMSxVG8j10XoeQxl1Ni7UoQ3xFx/NwNR8Ye
+O5oZcmWHeX6Tkj6VXCkH+c0Hx5hYNOKePjhJQr1R4CaGU8YYaS8zyEckbi2fLkse
+fk3lGpXGu7Elgh1jVFAisESJlm7UYKvrOxLbUnTzPUj/uITU+tNBviWw2Q2rTMM0
+ZSlGWZPxJQl6Ij7P8iReRShrj3QvTzmnFdyY3JINGEU6p44/j+k=
+=c/bF
 -----END PGP SIGNATURE-----
 
---===============8011833783831531816==--
+--===============8921101971494355538==--
