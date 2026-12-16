@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5914379491826066671=="
+Content-Type: multipart/mixed; boundary="===============7002829662316763694=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 16 Dec 2026 03:07:12 -0000
-Message-Id: <179739043261.804066.5457903713927946198@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 03:07:14 -0000
+Message-Id: <179739043424.804160.9272719533847246839@gitolite.kernel.org>
 
---===============5914379491826066671==
+--===============7002829662316763694==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-new
-    old: c27a2b8918178edbb28c3ae5ed0317f10ce80295
-    new: 267e6d01715c43fa36bb8ce22a40f788f38b6e6b
-    log: revlist-c27a2b891817-267e6d01715c.txt
+  - ref: refs/heads/mm-unstable
+    old: 06d5d02207fc94884d7412056f4ae1e685d0d886
+    new: dc65416022d6df8ee393b8a190ac35a56a2bfd03
+    log: revlist-06d5d02207fc-dc65416022d6.txt
 
---===============5914379491826066671==
+--===============7002829662316763694==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c27a2b891817-267e6d01715c.txt
+Content-Disposition: attachment; filename=revlist-06d5d02207fc-dc65416022d6.txt
 
 ec0799e03db54970583bcd130e6104360c66d268 mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
 57aa5f9305c5a9e571050326d2e9f175c6c71924 mm: kmemleak: do not hex dump objects once free tracking has stopped
@@ -227,12 +227,5 @@ d5ff185afa343388bee5b85441a1d1aba2858b10 mm/mlock: cap mlock_count at 1 for batc
 2d548fde72564b3903584b8923021fb4fdff1d0a mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal
 d6bcdc38a1252cdee6dc81d46a908b31d36f42c7 mm: kmemleak: keep full physical address for OBJECT_PHYS objects
 dc65416022d6df8ee393b8a190ac35a56a2bfd03 percpu: skip sidelined slot in pcpu_balance_populated()
-0131c246d748c025c1dd8c2e9a1a49b167fa3f4b tools/mm/thp_swap_allocator_test: also print swapin counters
-1c290f7afdd6770e2292e96878f547c88c2ed871 lib/test_xarray: fix lockdep splat in check_xa_root_offset()
-8efde228f8e29902657c3b98929b27f11f8a559c selftests/mm: don't wait for a hugetlb reservation that is expected to fail
-edf06243349347c982329ff0798ca313b6c9bcd6 selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh
-9da365adf7872deda4b195326c5ca5b0e7fe4de5 selftests/mm: restore hidden hugetlb reservation scenarios
-1974a7555ce97d64edc454fd26c26bc7b8542503 selftests/mm: fix and enable the multiple cgroups hugetlb tests
-267e6d01715c43fa36bb8ce22a40f788f38b6e6b mm/mincore: use correct swap entry for large swapped out shmem folios
 
---===============5914379491826066671==--
+--===============7002829662316763694==--
