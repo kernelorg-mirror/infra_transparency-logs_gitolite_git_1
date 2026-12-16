@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8266334404267911112=="
+Content-Type: multipart/mixed; boundary="===============4578167430173802212=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:28 -0000
-Message-Id: <179745200819.1374353.15381845397639573238@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:30 -0000
+Message-Id: <179745201082.1374442.12112480532674342269@gitolite.kernel.org>
 
---===============8266334404267911112==
+--===============4578167430173802212==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,56 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-3
-    old: 32a6ec6364ccabf158456e47bfdb38bec2845010
-    new: 807747c992a370df3aa051f7fb03b47690829c32
-    log: revlist-32a6ec6364cc-807747c992a3.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-7.0-2
+    old: 990ee5b489f3ddd52e11909b20f624c41955f060
+    new: fe91f8081a9c1672bf1ceb2f8352c564c11a226a
+    log: revlist-990ee5b489f3-fe91f8081a9c.txt
 
---===============8266334404267911112==
+--===============4578167430173802212==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-32a6ec6364cc-807747c992a3.txt
+Content-Disposition: attachment; filename=revlist-990ee5b489f3-fe91f8081a9c.txt
 
-e47aff54c5419958dea4e844412aa9b443ac4e64 net/sched: sch_teql: unshare the header before writing and fix retry strip
-74c5700aebd97e3a0426cb9b1021271cdf97fea7 net/sched: act_csum: reject over-long packets before adding the offset
-5d703551925b722ef331ad27addbc1631e1ab05c fork: clear p->mm when copy_process() fails
-ff0247545f2b64063f168414ddfe95ee726c1796 hugetlbfs: fix integer overflow in fallocate()
-2917f342e99fc9333f36d2693c3d79b57a81d36d hugetlbfs: fix unmapping folios from private VMAs
-f55efada8e10705dc728eb53e26f6f5892542b90 mm/hugetlb: fix mremap() racing with page migration
-9deb297b2e06c466855d779873a0c557a4f1a8b2 mm/mmu_gather: delay rmap removal on UP as well
-a5f78ea74a077aeac399847dbcfff97fcc0ac617 mm: flush stale TLB entries before installing a CoW'ed folio
-16871ca09d1483d0fb00a813654571d64d5e6dd1 net: skbuff: limit folio refcount when splicing pages into skbs
-fbbd444ab732f28607fc61b2c18c47f987747522 USB: cdc-acm: add control line state quirk for Telit QCX216 modems
-2b23d89862b44766cec0f55c976e64e21837a6da USB: cdc-acm: refuse writes after disconnect
-33c5bdffe22f8e94c7935fc0a43f7907968197cf usbip: vudc: free the unlink item if the send fails
-5e4b1b9f17976d288d25eb72967410e782ad5488 usbip: clear actual_length after a failed receive
-53d41e060037862f2bd523c3b05d93514e6e4d3f ACPI: utils: Ignore leading root scope prefix in string _UID match
-1df51394f0c119d48d4b5e0a7d3b509fbe2825c3 kernfs: recheck of->released after acquiring the active reference
-01f6c1220f950547d571938be57c3fde28e776e6 user: don't let a chrooted task join a user namespace
-96f11c12b56b265b7970a6ae587664fd05f09d6b inet: release newly acquired port on inet_csk_listen_start() hash error
-0be9e276544ae1e708a5d48a63eebe44b756b8a5 kcm: reject TLS on attached TCP sockets
-5ac3b9772db1a52e0a2a9ec883f73382553ebe67 l2tp: reject short IPv6 address attributes
-ca655ae3a41af924ff4772bea5c2575974f25454 mptcp: pm: don't let listeners pin their netns
-3df9a149905ab373eb5f323bf8ba4c746d433ce8 selinux: initialize sport/dport in __ad_net_init()
-5fda5e28e4a8d17fa63eda3a0ec09afac4c2eace Bluetooth: RFCOMM: serialize RFCOMM_CONNINFO dlc->session dereference
-d5b84a594faaaa61b7f0797a78a5f574261ba909 ata: libata-core: Disable LPM on ADATA SU650 with firmware XD0R3C0F
-383169a53f9beb16af1ecce722117020dbdae1d6 ASoC: amd: yc: Add DMI quirk for MSI Crosshair A16 HX D8WGKG
-1bf26f782a02ab031ad4284995fe9da1abed5a61 ASoC: nau8822: reprogram PLL after it has been disabled
-17a586d2da5e731072c1ca61a45f51eb9407a7c7 futex: Don't check lock_ptr of an unqueued requeue-PI waiter
-590da51a8df35292321835c564616095b86356bc lsm: put the copy up creds when an LSM hook fails
-e8720fff644126678d1c0602766a8b6b3b8e7025 xfrm: serialize SA activation with state deletion
-b875230665ddec74f07aa95f69146f465040be9d xfrm: keep old state references until migration deletion completes
-4d1de7ad77fd266c2d321deac6cd35175d1bedc5 media: videobuf2: finish prepared buffers in VIDIOC_REMOVE_BUFS
-e16edc41bcf55dcdec5a7b4e69b0d95ac40dda39 xfrm: account XFRMA_MARK in xfrm_sa_len()
-90e457874c038ea320ee9b863cda0cef1070992b xfrm: replay: Fix late packet handling with ESN crypto offload
-5e6781b9a7436f969f4b5dc6df3bf423a0fcbf01 tools/virtio/virtio-trace: fix swapped read/write label in path error
-9896aa5bf7d404252b8803b7a121cfba33e46e67 tools/virtio/virtio_test: advance next_reset by reset_n, not completed
-d2e5ec5d7fa5e35393afdca23f863e9394b37b26 virtio_console: defer HVC polling out of the virtqueue callback
-e9cffce89e25b0d1524389fc3600de77f181a992 virtio_balloon: drain update works on probe error paths
-741a0e39c2c47e1045e9e1eae57033569342e46a mtd: rawnand: samsung: fix pages_per_eraseblock calculation
-86835ad76d3610dd1f09b51ea450f15547c9ab2d nvme-pci: handle the missed doorbell write due to passthrough req
-0582029cfcb2dd3613ec1b9dbafd76bc84b3fc71 drm/mediatek: mtk_hdmi: Improve the secure output bit toggle
 a0e6deb6120448b74b1c7f53fd37192370bd0e74 drm/mediatek: Simplify mtk_crtc allocation
 73024842a60be90756ea17299a3f2bdeb7901ba2 drm/mediatek: mtk_crtc: Look up connector routes in the CRTC's own mmsys
 d4200a270de97dfb7f99bbd3474aa4cdb7e41e8a drm/mediatek: mtk_crtc: Skip the empty connector route slot in destroy
@@ -1050,5 +1011,44 @@ dde53d7e90fc29f1994d8330ce0595d007fcc73b NFSD: nfsd-io-modes: Wrap shell snippet
 06e60860759e89b7f9318923c4765f32006e36f6 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
 399f827d843bc49b65cd34d89117e4d8e89089f7 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
 807747c992a370df3aa051f7fb03b47690829c32 NFSD: net ref data still needs to be freed even if net hasn't startup
+e3ce07dd82dcdc4488967f2d0f5e202019546218 NFSD: Clean up nfsd4_check_open_attributes()
+0247df1b1ca3df2b03b74caf65fa15a1edddb39e xdrgen: improve error reporting for invalid void declarations
+7dc983aab3a66dbedbab04ab7c2f3c8581e2d45e NFSD: Add instructions on how to deal with xdrgen files
+7694c65caee96fb8ea1b51faa388f7b55943cc84 xdrgen: Generate "if" instead of "switch" for boolean union enumerators
+f533de7f947944e68cba2d62d8b625ab9c9f71c1 locks: ensure vfs_test_lock() never returns FILE_LOCK_DEFERRED
+96128424f6e6aaed5903f94e3720972de79e36f6 nfsd: prefix notification in nfsd4_finalize_deleg_timestamps() with "nfsd: "
+1f59c13ddc037394e4e02e71b756a24069fa4f42 xdrgen: Emit the program number definition
+5507736a16e93260494b9f0aef17c74d8018b111 nfsd: use workqueue enable/disable APIs for v4_end_grace sync
+6c64829a992ff3b79942f828b0d00ceb1e94a81a xdrgen: Implement short (16-bit) integer types
+20b569c8401cc95ca807637af047bc7c44bceb56 NFSD: fix setting FMODE_NOCMTIME in nfs4_open_delegation
+6d08efd05eb6c2b4c2d85bfa94d7fc0ab1fafcf7 xdrgen: Remove inclusion of nlm4.h header
+28d687bfdddff51a51d7dca3c8b5f9bab2fa657b xdrgen: Improve parse error reporting
+171bac3b48c3666ba9100e1446d70fab43abe6fc xdrgen: Extend error reporting to AST transformation phase
+db302115bc0f7cbae5ed5870a2773952967d282d xdrgen: Emit a max_arg_sz macro
+bf605254350ad91cdcf9f23e7829127903f9ac65 xdrgen: Add enum value validation to generated decoders
+bbebc9ce2faa78caa4d8f88c2d7725ff2a76f79c sunrpc: split svc_set_num_threads() into two functions
+70b84707d7b09e5a13ded905b6ad623094fd7a19 sunrpc: remove special handling of NULL pool from svc_start/stop_kthreads()
+2f835125eddfa37c7ba96d42e83dcefd970c74dd sunrpc: track the max number of requested threads in a pool
+bc1af1b8db58bb8ccc93809b9f52ddacd3fd4824 sunrpc: introduce the concept of a minimum number of threads per pool
+ec9cb7c5f4fa9e9cd07e2d319e96ab5018a2a484 sunrpc: split new thread creation into a separate function
+9edc8363cf793be26de95b4807d06677d9821415 sunrpc: allow svc_recv() to return -ETIMEDOUT and -EBUSY
+b5d13e7560af90e51a46cdfba3db43ffd7be6e1a nfsd: adjust number of running nfsd threads based on activity
+d9627bfa14341962dea79649dc5ab1adcffdae16 nfsd: add controls to set the minimum number of threads per pool
+5a14503810b13231b6f2db5b67ccb507b69df5d7 nfsd: cancel async COPY operations when admin revokes filesystem state
+93bdd24e1a8a4c5e15a245c1d36aa89202af021a xdrgen: Implement pass-through lines in specifications
+4377fa0df700ff4a3cebc865c9f8f4a49df3fb76 NFSD: Add a Kconfig setting to enable support for NFSv4 POSIX ACLs
+f4ac2a78156265037ffc7aab3b874a1b7832a0c8 Add RPC language definition of NFSv4 POSIX ACL extension
+02729654a66323be74407256935abcc5d87de1bb NFSD: Add nfsd4_encode_fattr4_acl_trueform
+baa1f10f4bdf319e8aaf9419af5750a5c5ee7624 NFSD: Add nfsd4_encode_fattr4_acl_trueform_scope
+28a7cde6c961eab725d93d36dbe5c8697f766d5a NFSD: Add nfsd4_encode_fattr4_posix_default_acl
+b7d43f72f8934927b36adcb935b29605cc6adfee NFSD: Add nfsd4_encode_fattr4_posix_access_acl
+30c3e732b2a47aa18ac9e23a161315735e4a1dd3 NFSD: Do not allow NFSv4 (N)VERIFY to check POSIX ACL attributes
+0b3fe03d780a6e4dd30d62c669958a98fc0ba9fa NFSD: Refactor nfsd_setattr()'s ACL error reporting
+ca31d1c85e65768bfdb5e3cc911318be2a021ca9 NFSD: Add support for XDR decoding POSIX draft ACLs
+a75eff3912c2b42cd09914a6494ea24625d0fb5c NFSD: Add support for POSIX draft ACLs for file creation
+333cd50f057f47ba62a3a89e6242190f0e94cb0e NFSD: Add POSIX draft ACL support to the NFSv4 SETATTR operation
+e603b9339096907dfc4e2916ae1f0410063a0b76 NFSD: Add POSIX ACL file attributes to SUPPATTR bitmasks
+65863e3811c89da9e96125540b0c1dbd3d8d7678 nfsd: report the requested maximum number of threads instead of number running
+fe91f8081a9c1672bf1ceb2f8352c564c11a226a NFSD: Defer sub-object cleanup in export put callbacks
 
---===============8266334404267911112==--
+--===============4578167430173802212==--
