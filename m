@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2864270107331637113=="
+Content-Type: multipart/mixed; boundary="===============7937611980335704205=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:07 -0000
-Message-Id: <179745360763.1392990.11909905860893942378@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:10 -0000
+Message-Id: <179745361034.1393267.4939886675728368474@gitolite.kernel.org>
 
---===============2864270107331637113==
+--===============7937611980335704205==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/trond-nfs-next
-    old: b5df9aaeb20b1f346c7166171dd5406c353678a7
-    new: 1b4fad83ccf0b27695274daf5e39eb2656a8820b
-    log: revlist-b5df9aaeb20b-1b4fad83ccf0.txt
+  - ref: refs/heads/kernel-7.3/snitzer-nfs-fixes-canary
+    old: 3b14c9f27d98c74c2aaaebaf437057135c0e4da5
+    new: a88f6b3bd5696a3889f532685bf84d9eda13c6cd
+    log: revlist-3b14c9f27d98-a88f6b3bd569.txt
 
---===============2864270107331637113==
+--===============7937611980335704205==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b5df9aaeb20b-1b4fad83ccf0.txt
+Content-Disposition: attachment; filename=revlist-3b14c9f27d98-a88f6b3bd569.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -837,5 +837,6 @@ d5b3b8cf703cde4a16ef38873e4c2644675877d2 SUNRPC: Discard cached GSS sequence num
 bae2d6475d9711e718397febcb6b8dc021a188b3 NFS: accept the 'nosoftreval' mount option
 c8dac4df58021ee73413e7708ab3852efcf9bea7 pNFS/flexfiles: end a write when a signal interrupts the DS connect
 1b4fad83ccf0b27695274daf5e39eb2656a8820b NFS: don't release the open context from nfs_redirty_request()
+a88f6b3bd5696a3889f532685bf84d9eda13c6cd SUNRPC: Splice a request's pages into the TCP socket
 
---===============2864270107331637113==--
+--===============7937611980335704205==--
