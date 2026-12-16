@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 16 Dec 2026 18:19:11 -0000
-Message-Id: <179744515120.1310316.6289977297187937203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
+Date: Wed, 16 Dec 2026 18:35:24 -0000
+Message-Id: <179744612454.1319680.17719013027444667500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: kuba
+repo: pub/scm/linux/kernel/git/cel/linux
+user: cel
 changes:
-  - ref: refs/heads/main
-    old: 76f57bfa02b22ca807c238bdfd974e00675c18dc
-    new: b7b7a42a794cd3db87b993dd6ae806271a039263
+  - ref: refs/heads/nfsd-testing
+    old: 959f772d0364d4890e5b435e904774e0c7b743ed
+    new: 70b4a5412c602c818fd56003d094a852d819a629
     log: |
-         b7b7a42a794cd3db87b993dd6ae806271a039263 atm: Fix atm_dev reference leak on VCC close for built-in drivers
+         7909c427915416e8863c115528cb58f77515835c NFSD: Keep the server scope when changing the thread count
+         70b4a5412c602c818fd56003d094a852d819a629 NFSD: Reject netlink export replies without anonymous IDs
          
