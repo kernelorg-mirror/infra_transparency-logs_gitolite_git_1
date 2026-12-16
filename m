@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 16 Dec 2026 06:12:38 -0000
-Message-Id: <179740155811.903355.1118765409174982180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 16 Dec 2026 06:44:50 -0000
+Message-Id: <179740349032.918560.17289220987989915688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-user: agruen
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: oupton
 changes:
-  - ref: refs/heads/for-next
-    old: c09d6d901b3e36276bfc605435cf34b3fc84621d
-    new: 904f9e8be274215501714937d5b40ca2861b2a46
-    log: |
-         904f9e8be274215501714937d5b40ca2861b2a46 gfs2: Annotate lockless gl_state heuristic read in fast_to_acquire()
-         
+  - ref: refs/tags/kvmarm-7.5
+    old: be80d7d77d54aa752650f44bec2e6ab02dc95eb0
+    new: 0000000000000000000000000000000000000000
