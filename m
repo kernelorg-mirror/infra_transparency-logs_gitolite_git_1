@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2097256057506770324=="
+Content-Type: multipart/mixed; boundary="===============3244879183344125615=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:23 -0000
-Message-Id: <179745200326.1374164.15308603512886547618@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:25 -0000
+Message-Id: <179745200576.1374262.14185196430413577569@gitolite.kernel.org>
 
---===============2097256057506770324==
+--===============3244879183344125615==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-1
-    old: aa1bfef9c183b45ee414ebd8593b288e14912882
-    new: 7c3c170de86b80581c4bc1a9852e4855438095eb
-    log: revlist-aa1bfef9c183-7c3c170de86b.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-2
+    old: 33d3beca5478cd2a811332868497d62f9eaabf56
+    new: 399f827d843bc49b65cd34d89117e4d8e89089f7
+    log: revlist-33d3beca5478-399f827d843b.txt
 
---===============2097256057506770324==
+--===============3244879183344125615==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-aa1bfef9c183-7c3c170de86b.txt
+Content-Disposition: attachment; filename=revlist-33d3beca5478-399f827d843b.txt
 
-33cb8b6a4173181fa2ee37052515c2fcdb956e27 net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
-e3319b705da6913279d7168e914fb0dfcedea489 net: xfrm: interface: restore dst_orig on every xfrm interface
 bc79e25ec59084ad01c5651b6ebd937e93861829 net: zero the tail of ha->addr when allocating address list entries
 e47aff54c5419958dea4e844412aa9b443ac4e64 net/sched: sch_teql: unshare the header before writing and fix retry strip
 74c5700aebd97e3a0426cb9b1021271cdf97fea7 net/sched: act_csum: reject over-long packets before adding the offset
@@ -1050,5 +1048,7 @@ dde53d7e90fc29f1994d8330ce0595d007fcc73b NFSD: nfsd-io-modes: Wrap shell snippet
 90c28154067565de5ab20a80a48e8ce035fd6afb NFSD: nfsd-io-modes: Separate lists
 1d71ee391ce2077f80f515d931bf1fb65bddbc39 nfsd: fix memory leak in nfsd_create_serv error paths
 7c3c170de86b80581c4bc1a9852e4855438095eb NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
+06e60860759e89b7f9318923c4765f32006e36f6 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
+399f827d843bc49b65cd34d89117e4d8e89089f7 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
 
---===============2097256057506770324==--
+--===============3244879183344125615==--
