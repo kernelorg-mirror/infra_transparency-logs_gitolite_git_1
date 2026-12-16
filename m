@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7002829662316763694=="
+Content-Type: multipart/mixed; boundary="===============3421504625674696371=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 16 Dec 2026 03:07:14 -0000
-Message-Id: <179739043424.804160.9272719533847246839@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 03:07:15 -0000
+Message-Id: <179739043584.804264.12835976448981294776@gitolite.kernel.org>
 
---===============7002829662316763694==
+--===============3421504625674696371==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-unstable
-    old: 06d5d02207fc94884d7412056f4ae1e685d0d886
-    new: dc65416022d6df8ee393b8a190ac35a56a2bfd03
-    log: revlist-06d5d02207fc-dc65416022d6.txt
+  - ref: refs/heads/mm-stable
+    old: 7e88edffe8d5810a4e2d64e6d46741918ce0ab80
+    new: 68d9de88d78d51fdc175aef5cb7b8be61336bc86
+    log: revlist-7e88edffe8d5-68d9de88d78d.txt
 
---===============7002829662316763694==
+--===============3421504625674696371==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-06d5d02207fc-dc65416022d6.txt
+Content-Disposition: attachment; filename=revlist-7e88edffe8d5-68d9de88d78d.txt
 
 ec0799e03db54970583bcd130e6104360c66d268 mm: kmemleak: take kmemleak_lock in the disable-time object cleanup
 57aa5f9305c5a9e571050326d2e9f175c6c71924 mm: kmemleak: do not hex dump objects once free tracking has stopped
@@ -200,32 +200,5 @@ f381674e4563f9d281ba414e660103bfda97a9a2 MAINTAINERS: remove inactive VMA review
 3e8ef5579e5347ec7a15fe1eea57516de373ed42 mm/vmemmap-optimization: remove the single replacement page assumption
 78d2f14c6b12fa40fbcbc45c15a0bd57545363b5 mm: zswap: avoid OOM kills during zswap writeback
 68d9de88d78d51fdc175aef5cb7b8be61336bc86 selftests: cgroup: fix pipe fd leak in test_memcg_sock()
-74cd07ef95d2a759ada9a81505097ee9696bd70b foo
-ac29411f5cae7cf8a4ad35cd4ce2456dae5432fb mm/damon/paddr: skip non-LRU folios as a whole in pageout
-99870c9f888a120be3a16ae677c41895277ca444 mm/damon/core: skip apply_probes() when no probes are installed
-66258b12fffc28aa3493be9a0c41943433a85b2c selftests/damon/damos_quota: skip the last sample when counting exceeds
-e790e35acafdd9c5143df35a284146f61d3c9c71 mm/damon/tests/core-kunit: add test for damon_call()
-9fdbfc8485bae795e02d1bd54b57917fb630cbdf mm/vmalloc: acquire init_mm write lock in vread_iter()
-1ca4d2421b8d1940bf6b6748e328206d481a77fb mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization
-9aaf5d78a7e76111390e98c5396fb56fe12134cd Documentation/arch/powerpc: drop the vmemmap_dedup.rst document
-cec73a63e1d83d9c03ca4cd97753ed8604bafbb7 Documentation/mm: generalize vmemmap optimization documentation
-253c0946c734eb08c9362406837fb186f28b39c0 userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect
-1e8f04bdf2a823f66a844866e912f91e6338b78d userfaultfd: don't wait on a missing entry for a write-protect fault
-bb243c34186289b2498baf099ef899777b82096a userfaultfd: don't wait on a missing entry for an RWP fault
-07083d1fe36ca4eebef4fabde32c79cc26b7b0c2 userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker
-b23d8e9bde0bac117fa002e6231a405ac6ef6339 selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker
-8a3f3fd45a87d8df3beb57c51b3180e4fe500649 mm/vmalloc: acquire init_mm read lock in vread_iter()
-82d6cf0bd0481fbde267c819ccc687d845a93cea mm/mglru: fix a potential memory leak in reset_bloom_filter()
-60603d8456297dbee7fbf973348cd328e0cb9db3 mm: swap: do not try to swapin large folios on non-THP_SWAP configs
-0804aded86dc02f1da768d525b23811b0bbf006c mm/swap: update stale comments in get_swap_device()
-f61e988ea7d1e12a61faa23baf2663a52d11c654 memcg: mark the CSS_DYING read in memcg_is_dying() as a data race
-fb34b6f92b9cecc5863fcbd5f4c5e57d8c3b0d3a mm/mglru: account refaults regardless of the evicting memcg
-7270af27848e47c715a2e1ea193d249875149138 kasan: fix resampling of mempool page unpoisoning
-d5ff185afa343388bee5b85441a1d1aba2858b10 mm/mlock: cap mlock_count at 1 for batched mlocks
-9e45669c494395f57f261979f07113c41ebb92f5 mm/mlock: don't mlock ZONE_DEVICE folios
-92ddee666e4b931e7e693fc0a591371674d05621 mm/madvise: don't hold zapped pages over a uffd wait
-2d548fde72564b3903584b8923021fb4fdff1d0a mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal
-d6bcdc38a1252cdee6dc81d46a908b31d36f42c7 mm: kmemleak: keep full physical address for OBJECT_PHYS objects
-dc65416022d6df8ee393b8a190ac35a56a2bfd03 percpu: skip sidelined slot in pcpu_balance_populated()
 
---===============7002829662316763694==--
+--===============3421504625674696371==--
