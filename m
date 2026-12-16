@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8006522726511223279=="
+Content-Type: multipart/mixed; boundary="===============7154575541935620053=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 21:15:23 -0000
-Message-Id: <179745572313.1419606.15750181040076609214@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 21:15:25 -0000
+Message-Id: <179745572590.1419713.7409094172843278967@gitolite.kernel.org>
 
---===============8006522726511223279==
+--===============7154575541935620053==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/10M-IOPS-canary
-    old: 6ab62d4ec558e24bef04a66cfe028e88d16d1b14
-    new: 14e64c7a697f6131bdc856b05261253673b1026f
-    log: revlist-6ab62d4ec558-14e64c7a697f.txt
+  - ref: refs/heads/kernel-7.3/changelog-canary
+    old: 7718c52603a9edb392b335e8c0c90b5c1f4c87d4
+    new: 784562091760232cd1bcd87e6c6a26720e9f36b6
+    log: revlist-7718c52603a9-784562091760.txt
 
---===============8006522726511223279==
+--===============7154575541935620053==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6ab62d4ec558-14e64c7a697f.txt
+Content-Disposition: attachment; filename=revlist-7718c52603a9-784562091760.txt
 
-cf16795397e2e3f4b0a8dc662c0758521f3e147c NFSD: Lend a kept file handle's dentry without a reference
 726fae9ac74e88b13297204c312ed730133a38e1 NFSD: Set an nfsd_file's LRU flags in nfsd_file_put() only when clear
 d81fdd67359f8fbfbeed184187dd6c135be93abd NFSD: test the lent dentry in the export borrow KUnit suite
 ddd3c2acd11e99b4f6106a3cade939999484c492 NFSD_TCP_WRITE_ZEROCOPY: round 179, the READ's shared references
@@ -1050,5 +1049,6 @@ fae8f30521c71ffb6f5cd99c67809e68e824fa7c NFSD_TCP_WRITE_ZEROCOPY: round 268, pla
 a881fc732d896f37dd7a4807b0270a235490e295 NFSD_TCP_WRITE_ZEROCOPY: round 268, READ 83.10 PASS (t2-r2286); the waiting READs sit unread in the server's sockets
 b2c4388f239a5d33be198ee6fe286b59cd947100 configs: disable the canary's KUnit tests
 14e64c7a697f6131bdc856b05261253673b1026f configs: disable KUnit
+784562091760232cd1bcd87e6c6a26720e9f36b6 kernel-7.3.9-26.canary
 
---===============8006522726511223279==--
+--===============7154575541935620053==--
