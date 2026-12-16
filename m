@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0842703309816220974=="
+Content-Type: multipart/mixed; boundary="===============0580166893091891077=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:56 -0000
-Message-Id: <179745197686.1373118.11526632588044839378@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:59 -0000
+Message-Id: <179745197959.1373191.17284613632074665247@gitolite.kernel.org>
 
---===============0842703309816220974==
+--===============0580166893091891077==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-fixes-from-stable-baseline
-    old: 745e65e20c2e0c15db42bd6229556c33ef72d0ab
-    new: e3cb2c770ad7b71ff2d601e30d08ee54c827fc0d
-    log: revlist-745e65e20c2e-e3cb2c770ad7.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.3-fixes
+    old: e8946c12c8346bbc39f9b7729af0a6fcfbd248f8
+    new: a0e90f9119d66e6eb63b9a42cf46073d34982e63
+    log: revlist-e8946c12c834-a0e90f9119d6.txt
 
---===============0842703309816220974==
+--===============0580166893091891077==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-745e65e20c2e-e3cb2c770ad7.txt
+Content-Disposition: attachment; filename=revlist-e8946c12c834-a0e90f9119d6.txt
 
-17a586d2da5e731072c1ca61a45f51eb9407a7c7 futex: Don't check lock_ptr of an unqueued requeue-PI waiter
-590da51a8df35292321835c564616095b86356bc lsm: put the copy up creds when an LSM hook fails
 e8720fff644126678d1c0602766a8b6b3b8e7025 xfrm: serialize SA activation with state deletion
 b875230665ddec74f07aa95f69146f465040be9d xfrm: keep old state references until migration deletion completes
 4d1de7ad77fd266c2d321deac6cd35175d1bedc5 media: videobuf2: finish prepared buffers in VIDIOC_REMOVE_BUFS
@@ -1045,10 +1043,12 @@ c0077a66b563b804450dfeffd0d67f3305a48002 sunrpc: fix uninitialized xprt_create_a
 e1adacb7b5ba036c4adb7b0b9a693a57e345ace7 NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
 63a3fb21609d925b9efe0d1d536d753f199bb801 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
 72cce36b415d0c0bc95ec5d7de61f90e240e8f9c NFS: Use common error handling code in nfs_alloc_server()
-85f804a6b6fbd38d2c6dcdcde8eb9e9df9b356a1 NFS: Return a delegation the client fails to record
-db64d3997df883f838b3be62557e2194731562fe NFSv4/flexfiles: fix NULL dereference for NFSv4.0 data servers
-8db269b3534011e534e5dd01bc6ab3478d5f0690 NFS: update ctime for atime-only UTIME_NOW requests
-72f155765ae4a5755433ad02179f7b4133e9e4b7 xprtrdma: serialize unmap_sync with xprt_disconnect
-e3cb2c770ad7b71ff2d601e30d08ee54c827fc0d pNFS: avoid repeatedly cancelling I/O for the same lseg
+4d33f9764d785477c2678f425d7dae28e74c573c NFS: fix folio dereference before NULL check in nfs_inode_remove_request()
+1628fb1b028015fb792c75e1df5994bd43b383dc NFS: Fix delayed delegation return list handling
+4ee2f540c298343d6bd9753b06210e119a74429a NFS/localio: issue IO inline when not in a memory-reclaim context
+615965b739301f495274867706b10e2b14c622d5 NFS/localio: remove dead FLUSH_SYNC handling from nfs_local_commit
+c2763ec159f0bc016d250c62c6fa995b377776f3 NFS/localio: issue commit inline when not in a memory-reclaim context
+e5b4274ee994af65a941aa6dc256a2ab714ae399 NFS: fix delegation_hash_table leak when nfs4_server_common_setup() fails
+a0e90f9119d66e6eb63b9a42cf46073d34982e63 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
 
---===============0842703309816220974==--
+--===============0580166893091891077==--
