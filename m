@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6885377846962187027=="
+Content-Type: multipart/mixed; boundary="===============7800153816593861204=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:40 -0000
-Message-Id: <179745202087.1374820.9995066747460360534@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:43 -0000
+Message-Id: <179745202341.1374914.13718282116033508901@gitolite.kernel.org>
 
---===============6885377846962187027==
+--===============7800153816593861204==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,36 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.2
-    old: ae2e73f9baed5c1a597e1dde7e64a8bfb3e098aa
-    new: 4ab1dc43a079aa1099576ada078fe76b30ea2fec
-    log: revlist-ae2e73f9baed-4ab1dc43a079.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.3-fixes
+    old: 74088b26f50d62a0884e297b8e801a5c171d5abb
+    new: a21129b75595f42564c756c8b749258f7e01c70f
+    log: revlist-74088b26f50d-a21129b75595.txt
 
---===============6885377846962187027==
+--===============7800153816593861204==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ae2e73f9baed-4ab1dc43a079.txt
+Content-Disposition: attachment; filename=revlist-74088b26f50d-a21129b75595.txt
 
-646a0b42a872a0f63795421b5ddd8080250df747 gpio: sifive: Unregister the GPIO chip on unbind
-5d6f747fe3945ff0fb92a4a6fd015f6c56a7cd39 gpio: xlp: Unregister the GPIO chip on unbind
-53c885cd7976a7c4881c72cbc1ae31a052b35696 net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
-760a1e46195cc28af66a526353122ce7237213c8 net/ncsi: bound channel walks by a valid Channel Count
-42dbe884404c3237d5fd71e182195762b713d3a9 virtio_ring: reject a split ring size that is not a power of two again
-6fed54a412189ac72621a7fe0296bbc21f9395d1 nvmet-fc: put queue ref after FCP IOD cleanup
-f734c243bfe5eba24967febf5bd5940ce0869b91 nvme-tcp: fix use of a released socket in nvme_tcp_poll()
-a3c796c69bbbeb372201c0250381074fce9945f0 nvme-auth: validate DH value length when reusing a group
-bd4186ee60476020d0dd0f872cdbd06bf0a6b87f drm/panthor: Fix NULL pointer dereference in sync signal cleanup
-44b45d8f65af796adeba7b236fd84a44b7614b25 nvme-fc: initialize result on transport failure
-991f8396dc734dd5c955a91beb42d0feb94dc2d2 netfilter: nft_synproxy: only handle pure SYN and ACK packets
-543bfc3b97f60045e083b3201f65a0ac457585bd netfilter: synproxy: fix double tsoff application in server ACK TSecr
-f761e327d0f9f15814c92d8e07856839d07fcfcb netfilter: nf_tables: only disable tables on a dormant transition
-b1789b8e6666b14fd530899605a39b1fdc44ebbf watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops
-9ee02519a53058cc4ce09b3258c0ab91b8191595 net: mlx4_en: report the actual RX classification rule count
-1e3aec3b598a30805f0a4aef7a79662427d19062 bpf: Prevent reopening BPF token inodes
-7ca37163ed16eb80941a8df9d6ea2d908dec6ac4 ALSA: hda/realtek: Restore headset mic COEF and restart HP JD on init
-d46734e4707c6920a16f39dcd26d98fc1ca9d9e5 can: j1939: return 0 instead of user value in j1939_sk_setsockopt_flag()
-d20af5200d056b5115f64f3306662c8a7c590bfa iomap: disable I/O polling when direct I/O must wait
 aca97c17de39767f5dff1dbad60dbd3ebc938404 watchdog: bd96801_wdt: Set .owner = THIS_MODULE in watchdog_ops
 d52dd4eda44dc081222d05348b4a9d0b22c46800 watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
 3d8341a449e8cecf671aee95e1fa2cc517030a9c watchdog: max77620: Set .owner = THIS_MODULE in watchdog_ops
@@ -1050,5 +1031,24 @@ c83955087c3c01a7ffb45e72d7c8a2389fe76ac0 SUNRPC: Return an error from xdr_buf_to
 340e152b57623685f439065c79668c3de71b6db6 nfsd: fix dead ACL conflict guard in nfsd4_create
 d137b988350192c9ab118c97f9664491e5b2a051 nfsd: fix inverted cp_ttl check in async copy reaper
 4ab1dc43a079aa1099576ada078fe76b30ea2fec svcrdma: wake sq waiters when the transport closes
+08f02483f08d05847a30b59ff81338b0d2b1d395 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
+ba22a22daef56526939030d1db28869f3ce1079e nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
+05ecc73344ce33a1fa8491ceec0e5cec7d2aa09d nfsd: don't free session slots that are still in use
+91a21b2a6219d2b1a1301fb46169c251d2bc70cf nfsd: fix partial-write detection in nfsd_direct_write
+2b16378c159486ae6934684809a09fac00f2a429 nfsd: cap decoded POSIX ACL count to bound sort cost
+3cb074d7ed222bb2e2e90b6e15ac50b7633ecfa8 nfsd: release OPEN-decoded posix ACLs via op_release
+ed279479d6081164eb42a588ae76a7ff988abdfd nfsd: hold rcu across localio cmpxchg retry
+8446345d892fe68b03f9485d392d8edc52c9c5ce NFS/localio: fix ref leak on nfs_uuid_add_file failure
+71df21c548e388bbf4267e890f7b8992807753f4 nfsd: fix refcount leak in nfsd_file_lru_add on insertion failure
+f666a2a7809558d557db28be3b045747f8bdc2fe nfsd: fix fcache_disposal UAF by inlining dispose state into nfsd_net
+8b1ba2baab61bd1069068945855beb89b7fb3daf nfsd: close shrinker/GC/fsnotify vs per-net shutdown race in filecache
+3b9ea3835c4a8449bb8340416b9ceb0769a7fcd6 NFSD: fix up error returned by write_threads()
+bc3831583ee877c83b1985f4369f0bac3c52267b nfsd: fix null dereference in nfsd4_setattr for deleg timestamp attrs
+43fcf9f0c88a98835bd105cdb422b13d74c88556 nfsd: validate nseconds in TIME_DELEG decode paths
+25ee928aa3141b4e7cb181e4a420f87376d61a77 nfsd: fix FL_SLEEP being set unconditionally for all LOCK types
+cb12308eb1257c40567134d9a167cc92e2b8c14d nfsd: move nfsd_debugfs_init() after nfsd4_init_slabs() in init_nfsd()
+8a20aa7b4f012e2a6e9faa85eaf43c957414a01c NFSD: Prevent post-shutdown use-after-free in unlock_filesystem
+65ff9fe7f9184b5bada80eab4c15e26d7b76b786 nfsd: fix UAF in async copy cancel and shutdown
+a21129b75595f42564c756c8b749258f7e01c70f xdrgen: Add XDR width macros for short integer types
 
---===============6885377846962187027==--
+--===============7800153816593861204==--
