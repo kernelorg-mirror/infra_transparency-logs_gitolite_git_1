@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3380514226722427044=="
+Content-Type: multipart/mixed; boundary="===============6910816456427091063=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:47 -0000
-Message-Id: <179745364752.1394651.12824043861805373264@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:50 -0000
+Message-Id: <179745365034.1394714.7039079459480422945@gitolite.kernel.org>
 
---===============3380514226722427044==
+--===============6910816456427091063==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,27 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
-    old: b3c8f930259d821dccf1e68d134f70e0f1b8628a
-    new: 94f1925c5e3d41a3c8c02d9896053be5376f310b
-    log: revlist-b3c8f930259d-94f1925c5e3d.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 1fced3c88cfdc0c3e7a948262c4665472774f71c
+    new: 4625654e15d5e9e396a4e185bcb56b4f17190043
+    log: revlist-1fced3c88cfd-4625654e15d5.txt
 
---===============3380514226722427044==
+--===============6910816456427091063==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b3c8f930259d-94f1925c5e3d.txt
+Content-Disposition: attachment; filename=revlist-1fced3c88cfd-4625654e15d5.txt
 
-cb7797053e81c7e0a76c279991ddcf1d6c0d9f4c io_uring: close poll activation race when enabling rings
-da60a73b1c861cf969274a7b545b01a970af8b7b io_uring/cancel: arm local work wakeups only for submitter
-beacf0e49b4c77c3c10b7cb84e07546309ba68f1 io_uring/zcrx: don't sync dma-bufs
-f2205f9d71977ac712a9a9b3f30c63b9017e1433 io_uring: enforce task restrictions on blind MSG_RING
-3a2d4ec62fa840d78bffea9197b75dce67caf31e KVM: arm64: vgic-its: Stop the VM when handling MOVALL
-3154ba22df50a5a7c88d03e80e166b7e5e088134 KVM: arm64: vgic-its: Bound PINTID during ITE table restore
-5be2d3c55e440d3da64f5ca9788e8b773cb39fbc irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
-aad148ea6e90a28a3325173770916fb0e2294379 KVM: arm64: vgic-its: Add signal checks in scan_its_table()
-16c66d3dd43963d5470340053428db4379356c93 KVM: arm64: vgic: Linearise AP list pruning process
-3d679555a3207d3f6bca60acc6f35f951dc04b48 btrfs: fix barrier usage in btrfs_record_root_in_trans()
 7a38a29770339070e9a58e5fc5fd293888c3e4fb bootconfig: Avoid out-of-bounds pointer arithmetic in xbc_snprint_cmdline_filter()
 32a33d547447c6c7196cc2947e2d34935ed8ef81 bootconfig: Fix xbc_node_compose_key_after() for value nodes
 fccc894cdab7d8e89ddedbb284adb69e28a26c43 bootconfig: Fix xbc_verify_tree() to check subkeys of valued keys
@@ -1050,5 +1040,15 @@ a474d2637544a4eab949c5f8301e54f3a26e0d36 SUNRPC: Receive UDP datagrams into rq_p
 24bea210162d227852b7bb3d8e02e0509fac80dd NFSD: don't recall a LOCALIO client's own delegations
 b190d2131960ced579b34b202782afbbbcd49a26 NFS: tell nfsd which client a LOCALIO open is for
 94f1925c5e3d41a3c8c02d9896053be5376f310b pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+3b29f4f05f4b2eb835d0fc4d7bef55f34fe026d4 mm: move clearing the dropbehind flag of a found folio into a helper
+643a6668975dbf39528ed2fee213d27ea36aa40a mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+8ab8a66a1472b76c169fd0d402adcf18fe4b5792 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+5e7d712b43e4e684c05257e477b700b6ac14c24a fs: let a DONTCACHE writer that syncs the range itself skip the kick
+c7813253278f980a24148fdfab48e6893c3819d0 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+f56f399c3d7a954bac447e7af71765197b8a4e3f mm: add folio_mark_dropbehind()
+6f4680bff6bb153e3ac82a45033d9c4ad83b6474 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+d6dcfbbbf16719fd99e94cf23a834a0b9c16cebb mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+39be29819bfcc303efa776d897dae409049953b0 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+4625654e15d5e9e396a4e185bcb56b4f17190043 mm: serialize and batch the DONTCACHE_DELAYED trim
 
---===============3380514226722427044==--
+--===============6910816456427091063==--
