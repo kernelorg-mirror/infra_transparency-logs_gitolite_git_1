@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-Date: Wed, 16 Dec 2026 18:53:27 -0000
-Message-Id: <179744720798.1327856.6653159846123254241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Wed, 16 Dec 2026 18:58:30 -0000
+Message-Id: <179744751054.1330475.5854975286862506555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-user: jkacur
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/main
-    old: 4ac25b85c5363e90f2fda1988b0d5adb7ba19d24
-    new: 26e24d3d9188929bf3d4ac92f75f822f161f6574
+  - ref: refs/heads/tpm2-policy
+    old: c860d83404446948f936b2e5bb3fb43a2341ba26
+    new: 86b51c8440c60903dcdfd33da658f523e6794c2f
     log: |
-         26e24d3d9188929bf3d4ac92f75f822f161f6574 python-linux-procfs: Create python-linux-procfs v0.7.5
+         86b51c8440c60903dcdfd33da658f523e6794c2f selftests: trusted-keys: Add kselftest
          
-  - ref: refs/tags/v0.7.5
-    old: 0000000000000000000000000000000000000000
-    new: 21c1c51276a573dade71910b26da63cf8fce0bc9
