@@ -1,20 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 16 Dec 2026 14:13:32 -0000
-Message-Id: <179743041216.1161660.14118968529237758066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 16 Dec 2026 14:14:13 -0000
+Message-Id: <179743045370.1161933.13633843682769096827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/soc/soc
+user: arnd
 changes:
-  - ref: refs/heads/next
-    old: 694e8973901cfac0f611d7b1b27a804c03f2eb5b
-    new: 9ddfd95e111057c38f6862c601448324625d26e7
-    log: |
-         7173900b4b93fe66431acdb970a11e415c5bf253 dwarf_loader: Support in-memory return values for s390
-         9ddfd95e111057c38f6862c601448324625d26e7 tests: Add test for in-memory return values
-         
+  - ref: refs/heads/tegra/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: a2101b64218a2c7b17f6bdf79e2e23730e5a1244
