@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0396087258391738985=="
+Content-Type: multipart/mixed; boundary="===============0938721617047174935=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 16 Dec 2026 07:37:24 -0000
-Message-Id: <179740664417.946244.15662556085645710325@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 07:41:15 -0000
+Message-Id: <179740687585.948659.15742013228756206736@gitolite.kernel.org>
 
---===============0396087258391738985==
+--===============0938721617047174935==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,46 +16,46 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-next
-    old: 64a2533d276e3799993c5591b1e657fb6b48c1f2
-    new: 498ec8d0b5e06f17af21a177c9844680560b8c63
+  - ref: refs/heads/tty-testing
+    old: 8d0b3aabe3bd59d4ae740b8f8f3687cf2564aa48
+    new: c9d71c8cb21b7b227b736b28cb318867e0474f79
     log: |
-         0f63a26bcca581f0f1cdbf61ff0cde7d49fccf38 tty: vt_ioctl: use list_for_each_entry()
-         bf1e634c3d20f12cce2062c62f971cd19762e3e2 tty: introduce and use tty_kopen_finish()
-         2927ee109eabd7b3d774f3bfa4a0e7996bdad11b tty: rename tty_lock() & co. to tty_lock_ref() & co.
-         a147f302200b5c7833cc2e803f35173284b434f6 tty: introduce tty_lock() & co. without a reference, add a guard
-         d2fa8b78af692a7216bd08c554237eeef6a2cbd9 tty: use tty_lock() where no reference is needed
-         498ec8d0b5e06f17af21a177c9844680560b8c63 tty: make tty_lock_ref() & co. private, drop tty_lock_interruptible_ref()
+         115830351910224b5ad7e49fa865a8a364d88581 tty: pass the kiocb to the line discipline read and write ops
+         1d5bc25523159c44213d6264708a321c0aa37828 tty: turn the line discipline read op into a read_iter
+         ccfdf853afec8c3d6148f634301acdaa17437087 tty: honor IOCB_NOWAIT like O_NONBLOCK on read and write
+         351e9536e93ead6ea48e8ecf5c5f5462b91f55f6 tty: set FMODE_NOWAIT on tty files
+         cedc28239e0703e5965824b963fd03b07a6a6bfe tty: n_tty: don't fail IOCB_NOWAIT writes on signals
+         c9d71c8cb21b7b227b736b28cb318867e0474f79 selftests/tty: test that io_uring doesn't sleep on a pty
          
 
---===============0396087258391738985==
+--===============0938721617047174935==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797406639 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797406871 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1797406639-d3a7433f0ecf1116f9422bb7d7b0dc665af8295e
+nonce 1797406870-d9c8038ee308c3403306512ec00395d4bda59d01
 
-64a2533d276e3799993c5591b1e657fb6b48c1f2 498ec8d0b5e06f17af21a177c9844680560b8c63 refs/heads/tty-next
+8d0b3aabe3bd59d4ae740b8f8f3687cf2564aa48 c9d71c8cb21b7b227b736b28cb318867e0474f79 refs/heads/tty-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsiP68bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+82YP/1XUCn91K/kr8IJDnrdl
-QT01EI8+xGONqzqHSlJv6d8615d8Nw45OIhnZm4y6cI3leiHYArdKLmnsYQKZa0d
-KNBynWQaLn9VlRqDnIiuXxEPm55EwLFx43EZDdu6UaH2oPR7bEhvv04fP5gLwTI4
-aA2t1QksHdKCM2pAeFN0TltUiOiQKc0l8lyxAQyNf7w9ZiIDOYXPCZML9c/hjNN1
-lNuhfCthnTlITn6keeu6I1t1OCo4vxMq4/ldDJp3rIYRpfl2+ax5m4Sb2VXeGFFI
-uxeqSCIVAknRtUjQe/0CS/v5IN8X9zLe1aeD2LSVa6angeC554HsJnGGi8x9HO69
-amdu5JCAtivaaBy+jfLdwYk/XbeOqSmzl69tZYivP0gQylEsRsCOETYn51fHmqp8
-8IukotaSVI5d5yj/1T61L6Ih/0EksX5hcQfLBvCTgP0zx/pk5NuMCUhNOFv5aCwE
-cfKva8URZy+eiJKmgVCN9uGtzb5MKjn1KKngtP76P10IHzCsG5g+S3NJWBnY9F//
-jGcjAwiMt57AydZhSJ+5UROM+wtjSf6zx86/nf4AyQXpGDITOREDD6wk76Wjff2M
-W+X3Z9weXandIiufNxZALegWgQovdTQmhTOoPl9wobeCzMs0yPmb8E5lfR9RqHdM
-FqAhzYRu2OGtBWjur39CHEBq
-=SPZv
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsiQJcbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+D5sP/0uqUN1sOEgZGatGdfN+
+otUAzuWehkhKfroRNwhtvzC8ymhyxttVqq8HcZBFps/PjbmFRVhDKy/ZQs2gRTZ1
+S41I+jAaHWBW5fJ3pDqHOdOcz+FoMto/ktbpJgHBcYInefHnxxpqGPz6J0Fjg5F4
+hDZn+5kD4sycf2MkXpEHZRm9ofxiYxHLB5xj6jurmKnQiM+1IrQyiGkayNVAy/i0
+aVTxXy8qetJpsjev1MPfYOs8pefiXiDWxLfwN5t0n9gNrPSNNkVqH0QjYKVTbW6V
+jXSQQ4xLbCO4VRJZyjckudrYtCB552qfmgeCHILr7IENSPV69zQg8UjxYyW84LFc
+HXmGh5HrPiUt7Vlp9PsTUCupcohLZ6RfRIYSdy1JGK9dFhAp0UFZGU5o7WX+zdDG
+cgHGBMiOcip3mP7/Dj4bFESREaK4mqPKne07iAPqNAR9c8woJoJLBvOVOdObsNxr
+YOj46dGdZc7uYChgyIVuYwQqXCmq5i055rGPdEu9t0vXgh3017Lpdr8Ft85B5Jhl
+MlGVTk9e4fwEr/x31vjFcBTml36SjXkMHLW2QR8nQE2X30iCfhBvO1t478nFT9pS
+AvW3UGjT/m97hVUMnoZyBC8CTbeWsNyCaPxKNc/Byxzp+iVgWxRO8jywnF3w1oa2
+s+BWULiM46JeQEX2SzUGaP+H
+=rn43
 -----END PGP SIGNATURE-----
 
---===============0396087258391738985==--
+--===============0938721617047174935==--
