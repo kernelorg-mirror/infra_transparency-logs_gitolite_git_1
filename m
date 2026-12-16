@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1776896885479423505=="
+Content-Type: multipart/mixed; boundary="===============3380514226722427044=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:44 -0000
-Message-Id: <179745364450.1394500.3567235542436513280@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:47 -0000
+Message-Id: <179745364752.1394651.12824043861805373264@gitolite.kernel.org>
 
---===============1776896885479423505==
+--===============3380514226722427044==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: aecdd622fb4e7faf1f1b31db28a292a7b9e8d27e
-    new: a474d2637544a4eab949c5f8301e54f3a26e0d36
-    log: revlist-aecdd622fb4e-a474d2637544.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
+    old: b3c8f930259d821dccf1e68d134f70e0f1b8628a
+    new: 94f1925c5e3d41a3c8c02d9896053be5376f310b
+    log: revlist-b3c8f930259d-94f1925c5e3d.txt
 
---===============1776896885479423505==
+--===============3380514226722427044==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-aecdd622fb4e-a474d2637544.txt
+Content-Disposition: attachment; filename=revlist-b3c8f930259d-94f1925c5e3d.txt
 
-c38cbea56d0b42ecba7ffecdceeb223191fc2db4 io_uring/net: restore the cmsg buffer on recvmsg retry
-35e9d2de501fafcff1b038796a3635de343a0b72 io_uring/openclose: allow an empty path with O_EMPTYPATH
-988ff2c644f93b0fecda889a268537336190b85a io_uring/bpf-ops: validate loop_step before registration
 cb7797053e81c7e0a76c279991ddcf1d6c0d9f4c io_uring: close poll activation race when enabling rings
 da60a73b1c861cf969274a7b545b01a970af8b7b io_uring/cancel: arm local work wakeups only for submitter
 beacf0e49b4c77c3c10b7cb84e07546309ba68f1 io_uring/zcrx: don't sync dma-bufs
@@ -1050,5 +1047,8 @@ d3e35fbc181cde0f1f2c32c1945f7a60e99f2257 SUNRPC: Remove svc_sock::sk_bvec
 29aa6d0c1cc7e6bb15ca156f268a376fea7ff24d SUNRPC: Add svc_rqst_set_arg_len()
 c5e3ee8de2ff07ac7f872806043200e44a97c7f1 SUNRPC: Move the receive bvec iterator setup out of svcsock
 a474d2637544a4eab949c5f8301e54f3a26e0d36 SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+24bea210162d227852b7bb3d8e02e0509fac80dd NFSD: don't recall a LOCALIO client's own delegations
+b190d2131960ced579b34b202782afbbbcd49a26 NFS: tell nfsd which client a LOCALIO open is for
+94f1925c5e3d41a3c8c02d9896053be5376f310b pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 
---===============1776896885479423505==--
+--===============3380514226722427044==--
