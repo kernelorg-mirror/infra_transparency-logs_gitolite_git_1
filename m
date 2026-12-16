@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7740328113277704628=="
+Content-Type: multipart/mixed; boundary="===============6885377846962187027=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:38 -0000
-Message-Id: <179745201836.1374745.2942787358949671532@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:40 -0000
+Message-Id: <179745202087.1374820.9995066747460360534@gitolite.kernel.org>
 
---===============7740328113277704628==
+--===============6885377846962187027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,29 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.1-2
-    old: 719f644b5b3345857a6e0ff86b3a3ec07e26eace
-    new: 741476fa949f97e1e1a54c9944c64e4699a20f71
-    log: revlist-719f644b5b33-741476fa949f.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.2
+    old: ae2e73f9baed5c1a597e1dde7e64a8bfb3e098aa
+    new: 4ab1dc43a079aa1099576ada078fe76b30ea2fec
+    log: revlist-ae2e73f9baed-4ab1dc43a079.txt
 
---===============7740328113277704628==
+--===============6885377846962187027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-719f644b5b33-741476fa949f.txt
+Content-Disposition: attachment; filename=revlist-ae2e73f9baed-4ab1dc43a079.txt
 
-c0ece47c20b7fce26be35c2c61f292d759b96a15 ieee802154: 6lowpan: validate fragment offset against datagram size
-f98c674d1b5e8f232d0858ed965e79b987805a2b tipc: compute the rekeying delay without wrapping
-72c1a6484af67d07b1b5b38d18104179c15df1b4 gpio: mxc: Register syscore callbacks after the platform driver
-cdf159dd8d22e759f677ddd42a1b9a1874b7ffcc xfrm: Give GC list nodes their own storage
-8e3d94745800495307e3ac3d75d43c74742ea953 ipv6: reject released nexthop object routes in ip6_dst_check()
-86dbad417fa710f87cf13fc4219d03eb8b22e321 net/mlx5: fix a stack over-read in the QP debugfs
-32262a57c465dcd26c752d64fcbb9be3fb4d5e76 tcp: only release congestion control if it has been initialized
-ed8fd69b9daf33a7dc563e4d0f49c5d4d6820b2d tcp: fix CA module refcount underflow in tcp_v4_syn_recv_sock()
-a80b3e6e8c293b166a0642186a3e27477932516c net/sched: fq_pie: clear memory_usage and flow backlog in fq_pie_reset()
-b00a464d4855aa1fdb6690293f48dfaab1ee3f59 gpio: loongson: Fix potential use-after-free on unbind
-792a1d6f58f99415f4d2ab75bdd23a7999ab5436 gpio: generic: add new generic GPIO chip API
-267ab51a41319fcecfcc51ccf4609d6692ea6210 gpio: sifive: use new generic GPIO chip API
 646a0b42a872a0f63795421b5ddd8080250df747 gpio: sifive: Unregister the GPIO chip on unbind
 5d6f747fe3945ff0fb92a4a6fd015f6c56a7cd39 gpio: xlp: Unregister the GPIO chip on unbind
 53c885cd7976a7c4881c72cbc1ae31a052b35696 net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
@@ -1050,5 +1038,17 @@ fcee8a94960532a73b15f2c723f1c33f59399f17 nfsd: fix comment typo in nfs3xdr
 bd3bed914c3dffbc6ca44396cfb867ef780b030a sunrpc: start cache request seqno at 1 to fix netlink GET_REQS
 d922a56373e9b2e1268be726a4b70b941e4a2401 sunrpc: prevent out-of-bounds read in __cache_seq_start()
 741476fa949f97e1e1a54c9944c64e4699a20f71 NFSD: Report whether fh_key was actually updated
+6a83b10c351050168c15eabf0c0acd1b62c0b39b sunrpc: skip svc_xprt_enqueue when no work is pending
+9112dd97a4f5ac76bf5facf3d7b8f2acaa3fd69a sunrpc: skip svc_xprt_enqueue in svc_xprt_received when idle
+d8277aa76bdfebe7186c24c8c0a0275e4059488d sunrpc: skip svc_xprt_enqueue when transport is busy
+30e4bb657049f34e03d847669b1725690286e79a nfsd: move struct nfsd_genl_rqstp to nfsctl.c
+61cbe19ca26022dfc1c8f6a3e73d23b83a99139a NFSD: Increase the default max_block_size to 4MB
+b9a734b2f307295124fd2499816b647e92d2cdaa svcrdma: Release write chunk resources without re-queuing
+50eab624a6b4a3138e695ee310b810a34c66bd72 Revert "NFSD: Defer sub-object cleanup in export put callbacks"
+c83955087c3c01a7ffb45e72d7c8a2389fe76ac0 SUNRPC: Return an error from xdr_buf_to_bvec() on overflow
+79ac79b96ff0e4e83314d40402dda8419ac0ec3f sunrpc: harden rq_procinfo lifecycle to prevent double-free
+340e152b57623685f439065c79668c3de71b6db6 nfsd: fix dead ACL conflict guard in nfsd4_create
+d137b988350192c9ab118c97f9664491e5b2a051 nfsd: fix inverted cp_ttl check in async copy reaper
+4ab1dc43a079aa1099576ada078fe76b30ea2fec svcrdma: wake sq waiters when the transport closes
 
---===============7740328113277704628==--
+--===============6885377846962187027==--
