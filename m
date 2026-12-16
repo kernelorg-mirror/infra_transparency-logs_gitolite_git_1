@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1949547558112725482=="
+Content-Type: multipart/mixed; boundary="===============4957349777062829168=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 02:50:05 -0000
-Message-Id: <179738940587.795199.7244790849609982780@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 02:50:08 -0000
+Message-Id: <179738940833.795521.16672834430619352106@gitolite.kernel.org>
 
---===============1949547558112725482==
+--===============4957349777062829168==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-testing-canary
-    old: 606d4ce9ad9d27b1e9b885a1e5cbe0789132824a
-    new: f262c5152d73ecc29d48fbf1cc723bda19632de8
-    log: revlist-606d4ce9ad9d-f262c5152d73.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache
+    old: ee25373a114775858a963365ca2d2ecac519e55e
+    new: cd86dd7ef92f2d6a383ff2ec98ca5101f915de30
+    log: revlist-ee25373a1147-cd86dd7ef92f.txt
 
---===============1949547558112725482==
+--===============4957349777062829168==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-606d4ce9ad9d-f262c5152d73.txt
+Content-Disposition: attachment; filename=revlist-ee25373a1147-cd86dd7ef92f.txt
 
 2023f634c27d9b9cad5ab8fda9e6a23b8b26d306 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
 feeefcc0df79adc279b23b55256e229c27acedd7 nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
@@ -116,5 +116,17 @@ ae57c87691ee6cb8565703515ee861b8cbcd73f7 svcrdma: loosen sc_send_ctxts_depth cap
 a82227feea7b87ebe3fb9cf8d049887705e82b2e NFSD: don't recall a LOCALIO client's own delegations
 eee34801a4b9eecbaf554c7726fbd97f3579018b NFS: tell nfsd which client a LOCALIO open is for
 f262c5152d73ecc29d48fbf1cc723bda19632de8 pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+65ce112b06617c766e40fb3ea6c24ce4540cc4fd filemap: Add a helper for filesystems implementing dropbehind
+4ffd3ac5c3d61a1bf0ceffce02b94b83ee15b0ab mm: rename filemap_fdatawrite_range_kick to filemap_flush_range
+cd7bce71d0f39a54f8013bdd4225a412d3689d5b mm: track DONTCACHE dirty pages per bdi_writeback
+d20625f36517b2c668642568df82b0b55c6a163f mm: kick writeback flusher for IOCB_DONTCACHE with targeted dirty tracking
+f8ed0eb4e07f32e0d41c877bab85b80f683c90fe mm: move clearing the dropbehind flag of a found folio into a helper
+7d66f0f8a19b8fa9cab549c861f492687a2129c1 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+0d4ec49b948de9ea7f69f117fb6aeb926f8da3f1 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+25c3b2408098c8824e9f5e19338cb9b0efd6a072 mm: add folio_mark_dropbehind()
+7838c601398fe4f0d7166cf6410db42cd597260c iomap: keep a DONTCACHE edge folio until a write completes it
+c965086d8f89298efe333eb5d22e5326ea072f87 fs: let a DONTCACHE writer that syncs the range itself skip the kick
+085ec58c15dc452b4d787568e8aa2de85e75f39c NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+cd86dd7ef92f2d6a383ff2ec98ca5101f915de30 nfsd: fetch direct I/O alignment for files handed to the filecache
 
---===============1949547558112725482==--
+--===============4957349777062829168==--
