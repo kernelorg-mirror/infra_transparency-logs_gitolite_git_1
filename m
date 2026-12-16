@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1796733466344678925=="
+Content-Type: multipart/mixed; boundary="===============1275157532805182364=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:14 -0000
-Message-Id: <179745193494.1371310.2802836967446961621@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:17 -0000
+Message-Id: <179745193789.1371431.14277697674905996835@gitolite.kernel.org>
 
---===============1796733466344678925==
+--===============1275157532805182364==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/mm
-    old: 3b22d0be0aac101991b499a84d065c2e23cd66e4
-    new: 526cad199349fced0e3e117a23c5d294bffa9511
-    log: revlist-3b22d0be0aac-526cad199349.txt
+  - ref: refs/heads/kernel-6.12/net-ixgbe-E610-support
+    old: 0198b8ed11854d6cd8b6c3bd5ccd19947e5e21a3
+    new: 48fd9c3140f3835ee5a191fdb14e8cc3815bd038
+    log: revlist-0198b8ed1185-48fd9c3140f3.txt
 
---===============1796733466344678925==
+--===============1275157532805182364==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-3b22d0be0aac-526cad199349.txt
+Content-Disposition: attachment; filename=revlist-0198b8ed1185-48fd9c3140f3.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -677,10 +677,49 @@ a8945a3abdb92a53dac1f7ed039eb636ab671d46 Revert "nfsd: widen nfsd_genl_rqstp add
 cc63a337c26a64da781fb901af762ba5d5bb2b6b Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 84b5d3a22546e95026aeb8e80fa612e9090b1f58 Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 972bce198dc4daf78c1315c001b3f4d6ff993f47 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
-6774326a9344fd2fe01243a0dce796c6de0960e7 redhat/kernel.spec: fix kernel_meta_package
-ba30cbf749a8eb855bb3beecb2a46cffb91ba77a redhat/kernel.spec: for .el8 verify that gettid() is missing
-d9c9d8e3b3a2bce839ec5ca3ae676ffe2240065d filemap: filemap_read() should check that the offset is positive or zero
-672b46d92866868b68e3375a08d7d38298227034 mm/filemap: don't call folio_test_locked() without a reference in next_uptodate_folio()
-526cad199349fced0e3e117a23c5d294bffa9511 filemap: move prefaulting out of hot write path
+563cbe828c45c3cfa866bc4d2b8430131f499ad7 ixgbe: Break include dependency cycle
+90eff236b36b434660662e955423a9e30a7f2e68 ixgbe: Add support for E610 FW Admin Command Interface
+fd52f2ea2bf9ec74f215eacd8b878c3e6a9295fa ixgbe: Add support for E610 device capabilities detection
+9ebaf7d2a2db17dd3cbc6f3156af617760dcb6a6 ixgbe: Add link management support for E610 device
+836ec76172962beaa2fcd2635bd9b2377a80b389 ixgbe: Add support for NVM handling in E610 device
+3cb22d978afbf638363bd85a99a5fc48e2e70551 ixgbe: Add support for EEPROM dump in E610 device
+f3b29a039ef213a286fcc7e6b50e269d5969e28a ixgbe: Add ixgbe_x540 multiple header inclusion protection
+a979d2bc8f05afd174f658f1811eddce4271cf9b ixgbe: Clean up the E610 link management related code
+a154ad315039d3699498030637f5e3cf7321727d ixgbe: Enable link management in E610 device
+c320928eff8c4fa41466ece6331f93e27d33ba05 ixgbe: fix media cage present detection for E610 device
+7ec3311df240bb7006f1087acc2ab5eb26758025 ixgbe: add PTP support for E610 device
+01b7f6ee2a6fdd3bf219c8c9c9fc4c7997ae90b9 ixgbe: add support for thermal sensor event reception
+e28eb4165957c8c814aacace16a6498eec47cc53 ixgbe: fix media type detection for E610 device
+201a8b9b0dc6e0e44456cf21366113b32e7d55cd ixgbe: wrap netdev_priv() usage
+c6311beeeb7da9ced1566a9ad0fde201403d466c ixgbe: add initial devlink support
+4f6c278cf30253720bdc70c33ba5d745eef83b34 ixgbe: add handler for devlink .info_get()
+58dfca8331f26482902da7bd88a52cb992eb976f ixgbe: add E610 functions for acquiring flash data
+cc63ce068499e24c7c2e213208d5a82944541b45 ixgbe: read the OROM version information
+e0bf2db63ff8e6b22e6680a29d5256821ea6e73b ixgbe: read the netlist version information
+64e3093a206f9c50be3d4db401fa2daaa5044cae ixgbe: add .info_get extension specific for E610 devices
+890b30675e1ad64d23332ba52d3038f24b322cd9 ixgbe: add E610 functions getting PBA and FW ver info
+b527c2ce08703a7d2a62319ef22c2ce42675a1b4 ixgbe: extend .info_get() with stored versions
+cb62ea6162084ec86438145c4599db59cb88dc0e ixgbe: add device flash update via devlink
+bf693abb8027a3062c60992494650227706a55b7 ixgbe: add support for devlink reload
+cef9517b1dd4bfb720059bfdf926e6aa7afae22a ixgbe: add FW API version check
+8f922caa54b3d963b421304b069e79510cf2fed3 ixgbe: add E610 implementation of FW recovery mode
+bba796c9bcc8b5bfb1a9eadeb012999bb239bff3 ixgbe: add support for FW rollback mode
+80907dd4183d88a866f2c833b98a809fed2649df ixgbe: create E610 specific ethtool_ops structure
+d5d8e8d5053c83c31704b48c4727a41a95d70ac5 ixgbe: add support for ACPI WOL for E610
+8817909f0bb5d52590947a029363f2a2b37b26db ixgbe: apply different rules for setting FC on E610
+0eb2d72926274ae6bccf7c81032c1993b4ea1cf1 ixgbe: add E610 .set_phys_id() callback implementation
+a5d85663f9dfb5c6bff5d50ef50e2f1c63d34e69 ixgbe: devlink: add devlink region support for E610
+9050eaaf14a1f1607a9221d24dd6f4184f42e569 devlink: let driver opt out of automatic phys_port_name generation
+e1a64675a1c597b32b6ee71afd520d1d2589ec02 ixgbe: prevent from unwanted interface name changes
+d6adc04b116b84f39f0537d688bbf06858a0b159 ixgbe: fix ixgbe_orom_civd_info struct layout
+5cdd979ef18625540682dd522c29960266a00057 ixgbe: initialize aci.lock before it's used
+c0961f61cf510b4db6be2f877237627551088efd ixgbe: destroy aci.lock later within ixgbe_remove path
+3603a61751d10b7df594725c80c0aca2d21f66a1 ixgbe: add the 2.5G and 5G speeds in auto-negotiation for E610
+0022c8334ceda65ff1662062890ed257d9d051f1 ixgbe: reduce number of reads when getting OROM data
+301fceb5a534de20f122112ae5f733e9803c21e0 ixgbe: fix too early devlink_free() in ixgbe_remove()
+0ecd202464c8cfa807be93d7f184d532d54d5002 ixgbe: fix memory leak and use-after-free in ixgbe_recovery_probe()
+4688d97c1e648d13d8aa2defa9dbec824d43824d ixgbe: fix memory leaks in the ixgbe_recovery_probe() path
+c0ff361cd74ec2a67d42db0fb92cb3a465f1e291 ixgbe: don't initialize aci lock in ixgbe_recovery_probe()
+48fd9c3140f3835ee5a191fdb14e8cc3815bd038 ixgbe: stop re-reading flash on every get_drvinfo for e610
 
---===============1796733466344678925==--
+--===============1275157532805182364==--
