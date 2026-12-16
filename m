@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 16 Dec 2026 14:31:16 -0000
-Message-Id: <179743147618.1174429.2037938709290414320@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 14:32:30 -0000
+Message-Id: <179743155090.1174677.13730353033185927815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/soc/soc
 user: arnd
 changes:
-  - ref: refs/heads/tegra/firmware-drivers
+  - ref: refs/heads/geert/renesas-drivers
     old: 0000000000000000000000000000000000000000
-    new: cf747c0738cf704adaec5cefb3a5027c166f20f9
+    new: b047a1f76087a7ad7279351d3b31707eb0f94ae1
