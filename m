@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6656823473593724681=="
+Content-Type: multipart/mixed; boundary="===============4981112949849446091=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:31 -0000
-Message-Id: <179745195113.1372070.17916517153053308489@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:33 -0000
+Message-Id: <179745195366.1372172.4013045812824758456@gitolite.kernel.org>
 
---===============6656823473593724681==
+--===============4981112949849446091==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,28 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.17-1
-    old: 5a0481e186386a267d8363df817006dcabb09442
-    new: e5483615819153b734ab47daddb65aa820ab44a3
-    log: revlist-5a0481e18638-e54836158191.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.17-3
+    old: 01c22da5d70ee68a3d48a850232b2e8698f9240f
+    new: bc6eb549b3314e3edd75a4c0d2351bd74acdcb26
+    log: revlist-01c22da5d70e-bc6eb549b331.txt
 
---===============6656823473593724681==
+--===============4981112949849446091==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5a0481e18638-e54836158191.txt
+Content-Disposition: attachment; filename=revlist-01c22da5d70e-bc6eb549b331.txt
 
-8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
-689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
-9f65cb2b807a96c7dbd839e218cbd4b2d2ab3a36 gfs2/ocfs2: set FOP_ASYNC_LOCK
-d8da1e421dd48486d0ef639ffc4045da893e39e6 NLM/NFSD: Fix lock notifications for async-capable filesystems
-15824bb63a07303b7da35c4ff28789126825aa03 nfsd: fix FL_SLEEP being set unconditionally for all LOCK types
-21a5f89c394196184a4c8007ee38e89a76615245 drm/amdgpu: clear the entire mapping when partially unmapping
-2d7ef948611df92dd34f02667acda4912e7a40b6 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
-7f01d30bb6642cc66bf5663864f0cdeffb807208 gve: fix RX page refcount overflow from INT_MAX pagecnt_bias
-7ce3e20cb96718a8de9fdec01d402b7cdaaddce4 drm/amd/display: Hold the VRR vblank reference only on active CRTCs
-b8c6d75d0c28886be96f6a34499f5f2fcccace07 nvmet: synchronize DH-CHAP secret removal
-c46b652552e5d265124574d9bb526b0b9420db89 Revert "mm/page_owner: use memcg_data snapshot to avoid TOCTOU in print_page_owner_memcg()"
 e188973515403d952768befc8dc6210a2a4d1af8 drm/sched: Ensure stopped entity cannot be re-added to the run-queue
 6372e13f843471e1dace280cd374f9e865c26b38 ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM
 245dfb1e3ad2bc0549cb40f0085f69282320821c cpufreq: Consolidate some code in cpufreq_online()
@@ -1023,5 +1012,43 @@ a2813bf3edcd8eb516166216104380c8f79c2a46 sunrpc: reset rq_accept_statp when star
 ced6882a33d3ac8ae57bfe0b8414e2fc4427b9e2 sunrpc: make svc_tcp_sendmsg() take a signed sentp pointer
 b10dd29157943230435f60b369d14aa9426e9932 nfsd: don't set the ctime on delegated atime updates
 e5483615819153b734ab47daddb65aa820ab44a3 nfsd: avoid ref leak in nfsd_open_local_fh()
+18e45dbacad44f48a88241d6f44e10173d069f24 nfs: Add timecreate to nfs inode
+f8834510a57fee2f3d0d2ad61767949f064e4e6d NFS: Return the file btime in the statx results when appropriate
+27458c4ff1a6c52832a701c72b0f4ae1b6b87f3b nfs: use lock_two_nondirectories()
+68b2b7d1e09a9f4eeef5c50dfc80e40830db9271 pnfs: add pnfs_ds_connect trace point
+b398c4b4569a262af08398f854dbecaac6b25fa1 NFS: remove unused wpages field from struct nfs_server
+cfa802775425efb0890cbe0b5aad755d49c4f97b NFS: remove unused time_delta field from struct nfs_server
+e136b79c344f4b8ff8485f7e7f21de05127baa31 NFS: remove unused pnfs_ld_data field from struct nfs_server
+b405bc8053885505f02b3bdc8881d46306721983 nfs: add cache_validity to the nfs_inode_event tracepoints
+1063d65adbc8985fef5bbf305cc360352eb10fdb nfs: add a tracepoint to nfs_inode_detach_delegation_locked
+a052a37176f828afe0bf8e0a96ef802e64c0c592 nfs: new tracepoint in nfs_delegation_need_return
+6904ed9d59a222b731bec3afb360d537b68e1bed nfs: new tracepoint in match_stateid operation
+0ae2bec02672e83ee3b2e6f03fe52c8c1ed94d9a NFS: Allow folio migration for the case of mode == MIGRATE_SYNC
+2a66c66fb6c711102ec53c8fb44631e61de1388f NFS: support the kernel keyring for TLS
+0a2601acb3e1c4d9208d513c152c3ba88123e1cd nfs: create a kernel keyring
+1592200736764f29e1310b60c2ff5f625073e834 SUNRPC: Remove unused xdr functions
+c851cfa94e54faa6ed81f6ee7639df5aeb304044 NFS: Remove unused function nfs_umount
+062883c7797e463ebca588dccdce6dc72c58f038 pNFS: Fix extent encoding in block/scsi layout
+85e7feae9ef4f75745f926ae773c4c33cc87fb36 pNFS: Add prepare commit trace to block/scsi layout
+9ba1b1a5be4459aebea18587fd100fdc2c5893e8 NFS: pass struct nfs_client_initdata to nfs4_set_client
+99bd8c66ba693e46b33daa657ada425942595161 NFS: drop __exit from nfs_exit_keyring
+2a31bb12ca4b26124a9a18a47b5cf2813882d4c7 NFS: cleanup error handling in nfs4_server_common_setup
+f47238b018c81faf48cb34805be9a89db4a12502 NFS: cleanup nfs_inode_reclaim_delegation
+e43d2e7385d99773e1555e104154fa397fc8c714 NFS: move the delegation_watermark module parameter
+3f3c16d4bbeee62620fdda86dffad351ceab7cf2 NFS: track active delegations per-server
+1c175096a2649a8c83f4fa5671f27257cfcfa3f5 NFS: use a hash table for delegation lookup
+b5fa0da38cd41f29adaafd3866a485c3d612e038 NFS: Clean up pnfs_put_layout_hdr()/pnfs_destroy_layout_final()
+f231bc688dfaeee307c7c34b7f48246a1af87747 SUNRPC: Silence warnings about parameters not being described
+bf94efcdcd9fa0434a5b84cd86c723c36174cb87 nfs/localio: use read_seqbegin() rather than read_seqbegin_or_lock()
+b057893f76f299dda3fcd0af206a9e0ff13111b7 NFSv4: Remove duplicate lookups, capability probes and fsinfo calls
+55ff6e7ffbcba96c323ff5c2c3de3101b2556d83 NFS/localio: nfs_close_local_fh() fix check for file closed
+cdc37c48b64cd0a242b0e6dcc575db5847eee113 NFS/localio: nfs_uuid_put() fix races with nfs_open/close_local_fh()
+e16fea760e504dfca5b491de22f4b22e6ed6e289 NFS/localio: nfs_uuid_put() fix the wake up after unlinking the file
+61426f214c6d92e4dfd14d804648cb935d787528 nfs/localio: avoid bouncing LOCALIO if nfs_client_is_local()
+6a56af7a7ab2b20ce3ee687aa6564409f70c3ec5 NFS: Protect against 'eof page pollution'
+db173b72a6091b1d53d134601c7d340be63c2249 NFSv4.2: Protect copy offload and clone against 'eof page pollution'
+e837c6c5d22943747713ea60191d6fa1b7922dad NFS: Fix the marking of the folio as up to date
+7a149cabb845ff9cd8ac666b7b53f74382c7eb99 Revert "SUNRPC: Don't allow waiting for exiting tasks"
+bc6eb549b3314e3edd75a4c0d2351bd74acdcb26 nfs/localio: restore creds before releasing pageio data
 
---===============6656823473593724681==--
+--===============4981112949849446091==--
