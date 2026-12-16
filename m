@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7800153816593861204=="
+Content-Type: multipart/mixed; boundary="===============2665616832544925075=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:43 -0000
-Message-Id: <179745202341.1374914.13718282116033508901@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:45 -0000
+Message-Id: <179745202594.1375059.10992049018031504425@gitolite.kernel.org>
 
---===============7800153816593861204==
+--===============2665616832544925075==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.3-fixes
-    old: 74088b26f50d62a0884e297b8e801a5c171d5abb
-    new: a21129b75595f42564c756c8b749258f7e01c70f
-    log: revlist-74088b26f50d-a21129b75595.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.4-fixes
+    old: 1c656bbab957de51045490f3e0cb0d427fbab277
+    new: e94ff31365395f79309c8983c19999a4b7608edf
+    log: revlist-1c656bbab957-e94ff3136539.txt
 
---===============7800153816593861204==
+--===============2665616832544925075==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-74088b26f50d-a21129b75595.txt
+Content-Disposition: attachment; filename=revlist-1c656bbab957-e94ff3136539.txt
 
-aca97c17de39767f5dff1dbad60dbd3ebc938404 watchdog: bd96801_wdt: Set .owner = THIS_MODULE in watchdog_ops
-d52dd4eda44dc081222d05348b4a9d0b22c46800 watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
-3d8341a449e8cecf671aee95e1fa2cc517030a9c watchdog: max77620: Set .owner = THIS_MODULE in watchdog_ops
-a0430e197e28b3a09708fa583596afeeda4fad46 watchdog: meson_gxbb_wdt: Set .owner = THIS_MODULE in watchdog_ops
-447c4c2b2f04af668a1ecdba5abf232a8b4ca672 tipc: require a NUL-terminated media name
 5886d6ba355badd26c7e1a75f28a2548542ff21b net/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure
 5550acd92407354d23205a18eb01f7e3256ab851 sctp: keep the port of a bound socket when adding an address fails
 8286eb946b41a2806db8030ec9bef494467debc1 tipc: initialize the whole connect retry delay
@@ -1050,5 +1045,10 @@ cb12308eb1257c40567134d9a167cc92e2b8c14d nfsd: move nfsd_debugfs_init() after nf
 8a20aa7b4f012e2a6e9faa85eaf43c957414a01c NFSD: Prevent post-shutdown use-after-free in unlock_filesystem
 65ff9fe7f9184b5bada80eab4c15e26d7b76b786 nfsd: fix UAF in async copy cancel and shutdown
 a21129b75595f42564c756c8b749258f7e01c70f xdrgen: Add XDR width macros for short integer types
+a12140d6ef502d853a6a15c0d967718243a46a38 NFS: Move definition of enum nfs3_stable_how
+f9a5ed3c5305a4977c7b060e69af8bc6da74b679 NFSD: Replace nfsd_write()'s "stable" argument with "iocb_flags"
+188a216c00a63b6a53b89eb1587399c3b1b7b7f5 nfsd: fix race between client_info_show() and free_client()
+ae66bc47216d98196cbc4feb1baaa195a6ce2571 NFSD: Move version-specific ACCESS maps into per-version code
+e94ff31365395f79309c8983c19999a4b7608edf NFSD: Fix POSIX ACL leak in unexecuted NFSv4 COMPOUND operations
 
---===============7800153816593861204==--
+--===============2665616832544925075==--
