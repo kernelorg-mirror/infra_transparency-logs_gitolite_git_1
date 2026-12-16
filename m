@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8896267618664327381=="
+Content-Type: multipart/mixed; boundary="===============1949547558112725482=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 02:50:03 -0000
-Message-Id: <179738940342.794196.14382591153395071767@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 02:50:05 -0000
+Message-Id: <179738940587.795199.7244790849609982780@gitolite.kernel.org>
 
---===============8896267618664327381==
+--===============1949547558112725482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/fixes-from-stable-baseline
-    old: 0d5b8bbbce1d599bca0a98b5b3ed892f3274ba66
-    new: c56482dbd82a5f36a062868c3d4cf739b1b88544
-    log: revlist-0d5b8bbbce1d-c56482dbd82a.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary
+    old: 606d4ce9ad9d27b1e9b885a1e5cbe0789132824a
+    new: f262c5152d73ecc29d48fbf1cc723bda19632de8
+    log: revlist-606d4ce9ad9d-f262c5152d73.txt
 
---===============8896267618664327381==
+--===============1949547558112725482==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0d5b8bbbce1d-c56482dbd82a.txt
+Content-Disposition: attachment; filename=revlist-606d4ce9ad9d-f262c5152d73.txt
 
 2023f634c27d9b9cad5ab8fda9e6a23b8b26d306 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
 feeefcc0df79adc279b23b55256e229c27acedd7 nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
@@ -109,39 +109,12 @@ b94dc3a1ce5e64bf24453e791f56b3542d6f2cf2 NFSD: Place a word-unaligned direct REA
 d2490077958eb1107f4594cfa7160c49ee07c40a NFSD: Check machine credentials before expiring a client in DESTROY_CLIENTID
 f8ec70af8ed8d9489bc942dd1c61b5f48f12ca3b NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 2f99ebf168cd9902bf13f0b5b0f27aedb7761d56 NFSD: Verify the target directory last in nfsd_link()
-9e7173a01cdad1f552958d74f8633681737ed252 nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown
-decca3dfc2fd3e6fe5775c60cd655253d04f0cc2 nfsd: dedup nfs4_client_to_reclaim inserts
-ffd24a95fa4f7ff675134798265b402453ff276c nfsd: widen nfsd_genl_rqstp address fields to sockaddr_storage
-48443db463b89eedbab30c6f44b20198186a8bdd nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()
-b70c4861c119c9363c6d31154a407470f2caad05 nfsd: fix clock domain mismatch in clients_still_reclaiming()
-2c2b4707c68256832c4b0b271d540ac4cbfe9246 NFSD: Prevent client use-after-free during admin state revocation
-dad5c17f69b6dfb2497467e55cade2b5884ff596 NFSD: Prevent client use-after-free during delegation revoke
-6a05d5056c91372006d7d7b5f6d23fed80691321 NFSD: Guard admin state-revocation walks with NFSD_NET_UP
-97f54128ba941e8318dcf4e39d1a3d6c3410f935 NFSD: Consolidate the revocation-path client unpin
-ec7d4309230777f0cd252959ca507b3898851060 NFSD: Prevent client use-after-free during blocked-lock reaping
-816a16e9a24b1d2e753b71c577819df7aaeeb064 NFSD: Prevent client use-after-free during close_lru reaping
-4bdfb4d4428fbaf26618bc498c8b34d21b688f22 nfsd: fix stale s2s_cp_stateids IDR entry for async COPY
-7256bd2f12c2707969e3a92a29892ab1ec95da31 svcrdma: Clear sc_cm_id when ADDR_CHANGE replacement fails
-bbd1ad36fcddc2cb3adcc222f634382723c401de nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths
-6d0ae7f69d6878650f167569da6641ef19d3cc67 NFSD: Fix out-of-bounds read in the rpc_status dump
-3c61d70d83f019769fcf24d8e2ffa22664ab329c nfsd: defer setting NFSD4_CALLBACK_RUNNING in deleg_reaper
-f7f1f3c5ce3b41d0f7a8e52193fd3747a9e52cbc NFSD: Count the delegations held by each client
-96b23fef17f8363ce603b9d873672a2cec9bda6e NFSD: Send a meaningful CB_RECALL_ANY keep count
-84fd053b1a0349eace1c0af06c5e4bbcfc20bd47 nfsd: clear CALLBACK_RUNNING on failed delegation recall queue
-73dc9dbc2d571e004f2d240af2e1898b95352c93 NFSD: Map flex file layout IDs through the request's user namespace
-d53310b3c1a1b4172a8bb9a104a20a297d8e41d5 nfsd: convert nfsd_net boolean flags to unsigned long flags word
-ec07de3059667ef2a7610cc719b6c4ec5a06fecb nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update
-b4f1b18357c36135b57cf0c727954b64e2c00624 Merge branches 'kernel-6.12/improvements', 'kernel-6.12/mm' and 'kernel-6.12/block-DIO-alignment-fixes' into kernel-6.12/fixes-from-stable-baseline base
-925ec6b92b76846d69e6ac1f711a4c6f191f8a98 blk-mq: end the request if getting a keyslot fails
-86c0e2e6842c0d3448e3f4b5a8ad5046bf345d74 fs: rotate inodes whose page cache could not be dropped
-3474d1a9182edf6023888db09074b2711ce2d6bf mm/filemap: read mapping->a_ops->free_folio under i_lock
-283ff2c003790acc88e0328c8b1a1341e16a5a0a mm/shmem: make shmem_file() check the file's inode
-3d01709891c5e1bafce3ac5e459257204f4ba294 rcu/nocb: Remove unnecessary WakeOvfIsDeferred wake path
-fcc5bb31d520e9a4e84bd65e700b14828daf5939 rcu: fix shrink budget underflow in lazy_rcu_shrink_scan
-141bd7152675ba5865fff0899bdd9c18d9054802 mm/hugetlb: retry the pool walk when the zonelist is rebuilt
-b524916a955a1eaf8a58c5f426901409dc974c10 mm: limit pagecache folio refcount when mapping pages
-922f0f4197d46dee682fe6967753fca2e929b16b mm: limit pagecache folio refcount when splicing into pipes
-d97c3752e58be196a164c0ab1353126f018fb161 mm/mmu_gather: flush pending references early before the folio limit
-c56482dbd82a5f36a062868c3d4cf739b1b88544 mm/gup: limit pagecache folio refcount when grabbing references
+94fa92b6e95487641152f0fac68789abac2f4ef4 svcrdma: cap per-xprt sc_send_ctxts free list at sc_max_requests
+e597149be97e5669e53eca3ff60695b08968ce8f svcrdma: track sc_send_ctxts_depth at alloc/destroy and gate _get on it
+ae57c87691ee6cb8565703515ee861b8cbcd73f7 svcrdma: loosen sc_send_ctxts_depth cap to 4*sc_max_requests
+282c8637fb9495597fed32ca741c37dd61a78878 svcrdma: set WQ_HIGHPRI flag for the svcrdma_wq
+a82227feea7b87ebe3fb9cf8d049887705e82b2e NFSD: don't recall a LOCALIO client's own delegations
+eee34801a4b9eecbaf554c7726fbd97f3579018b NFS: tell nfsd which client a LOCALIO open is for
+f262c5152d73ecc29d48fbf1cc723bda19632de8 pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 
---===============8896267618664327381==--
+--===============1949547558112725482==--
