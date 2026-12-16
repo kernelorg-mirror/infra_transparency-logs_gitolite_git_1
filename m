@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4795304224708753630=="
+Content-Type: multipart/mixed; boundary="===============9057835363694688461=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:44 -0000
-Message-Id: <179745196426.1372625.14687613732199639546@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:46 -0000
+Message-Id: <179745196670.1372795.4977102374687475197@gitolite.kernel.org>
 
---===============4795304224708753630==
+--===============9057835363694688461==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-1
-    old: a4edfcb252c52f3ce43e3e08069e27f0bcc653f7
-    new: ebb45c77d1fe9ff021c9773f61a785cb5f18f198
-    log: revlist-a4edfcb252c5-ebb45c77d1fe.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
+    old: 2bd5da81a7d019e74decf742db2a29964f8d6cf5
+    new: 6b19a056ec3f3dc72fb6e01a1d46df558746d8e4
+    log: revlist-2bd5da81a7d0-6b19a056ec3f.txt
 
---===============4795304224708753630==
+--===============9057835363694688461==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a4edfcb252c5-ebb45c77d1fe.txt
+Content-Disposition: attachment; filename=revlist-2bd5da81a7d0-6b19a056ec3f.txt
 
-0052fe231f8389002079d3bd89e243d21743c05c net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
 33cb8b6a4173181fa2ee37052515c2fcdb956e27 net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
 e3319b705da6913279d7168e914fb0dfcedea489 net: xfrm: interface: restore dst_orig on every xfrm interface
 bc79e25ec59084ad01c5651b6ebd937e93861829 net: zero the tail of ha->addr when allocating address list entries
@@ -1050,5 +1049,6 @@ aaf0a650aab0ef70674e63b00b5b931a426f01bd NFSv4: limit lease period in nfs4_set_l
 c882c29f979feaf0c0f2e9a77a757432a401b537 sunrpc: rpc_debug and others are defined even if CONFIG_SUNRPC_DEBUG unset
 42d210fe3519a795f72d2a3d69450a0d367c641f SUNRPC: Change list definition method
 ebb45c77d1fe9ff021c9773f61a785cb5f18f198 nfs: nfs4proc: Convert comma to semicolon
+6b19a056ec3f3dc72fb6e01a1d46df558746d8e4 NFS: Fix NFS KConfig typos
 
---===============4795304224708753630==--
+--===============9057835363694688461==--
