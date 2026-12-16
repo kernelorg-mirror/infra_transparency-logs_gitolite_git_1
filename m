@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6900954893650599040=="
+Content-Type: multipart/mixed; boundary="===============1923098698821086328=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:36 -0000
-Message-Id: <179745195634.1372304.18078580058238460373@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:39 -0000
+Message-Id: <179745195902.1372430.7493186116994551183@gitolite.kernel.org>
 
---===============6900954893650599040==
+--===============1923098698821086328==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.18-3
-    old: ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019
-    new: 3e54c1271aa1aabff42ed73686aa84605027aa14
-    log: revlist-ffb4a6147b0c-3e54c1271aa1.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-1
+    old: fabb0a135f8f03c10a75dbf2d2df9e6ebc39c5f7
+    new: d71768559e5b42ef5413e9438b57759d7fd61a6e
+    log: revlist-fabb0a135f8f-d71768559e5b.txt
 
---===============6900954893650599040==
+--===============1923098698821086328==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ffb4a6147b0c-3e54c1271aa1.txt
+Content-Disposition: attachment; filename=revlist-fabb0a135f8f-d71768559e5b.txt
 
-48d319b1b4fa773b5bd63c5c70165a8f77139edd smb: client: do not let the server grow a write subrequest
-452e0dafe3529ba0266c0efd92df14f1f7bb29c9 smb: client: fail SMB2 responses with a bad signature
-2570204fc175ee613cb5b2c9b649a15fb0160326 smb: client: fix busy dentry and inode on unmount from late oplock break
-c72dd13f3dc637ddb5aad39b10ca07b4cd781896 ipv6: Implement limits on extension header parsing
-767154f1f3c99791b4a4afaf5ad67dfe78899ae6 ipv6: gro: limit the number of extension headers
-2d6f106adf627f10e2da2dfca331cab6be7d4033 io_uring/net: don't charge the folio offset to truesize for managed frags
-4dcce02dace7380957f05d66b51ef82ab6728ba3 io_uring/net: don't copy msg_name on a recvmsg retry
-5c93aeb2f56813db1941765009cfd5f3694e12c3 io_uring/kbuf: clear REQ_F_BL_NO_RECYCLE on buffer put
-effc52db2d9679e34799634b21413d86917cff4c io_uring/tctx: add separate lock for list of tctx's in ctx
-f8857701b0fcaea246959121ae1050c16efdd356 io_uring: free the task context after a grace period
-833e6c198d4b381af02f6b8f452598e96407a5f9 io_uring: free the ring after a grace period
-c0d38dfde9924dee992103627b58a5ed7c4a956c io_uring/filetable: don't install O_PATH files
-1da09528a7b01934758588fb64b14832079a93b1 io_uring: make ctx->timeout_lock a raw spinlock
-37a05a41040d1889403853ebe6a008818e85d744 io_uring/timeout: flush timeouts outside of the timeout lock
-51ab8eb192c533fa3a21874016202e449d5bbe5d io_uring/cancel: always walk links under timeout_lock
-d99891e3fdd95cd7c5f327b579f481e8a6585697 io_uring/net: don't count the buffers of a send bundle
-c56482cf0a2653454f24ab0970f0340262b3f7ce io_uring/net: restore the cmsg buffer on recvmsg retry
-bb3d6b967c5dff81d2b67b85d105803873c84aa7 io_uring_poll: kill the no longer necessary barrier after poll_wait()
-5de55a293eb10c8f281e3c5a6267998a77bb283a io_uring: close poll activation race when enabling rings
-0982f3c6c027b1c29253da37d401b9d72738987b io_uring/cancel: arm local work wakeups only for submitter
-f3ab3c2e6a08087676e1a9362b2e22f92263522f ntfs3: fix OOB write in attr_wof_frame_info()
-d1845881c3dc4c1fdf4f255db1303d02bb266810 btrfs: fix barrier usage in btrfs_record_root_in_trans()
 850bfbad8aee6eabea9aadf88aea59824dbc570f RDMA/irdma: avoid use-after-free in icrdma_remove
 5f8a059b9086a394b7b5f0abd98f09ba82d4e1cc drm/vc4: Rebuild the V3D interrupt mask on every power transition
 04ae756fe5dc5b6392d886a302fdbc1a9775b005 drm/vmwgfx: reserve cursor MOBs before unpinning them
@@ -1050,5 +1028,27 @@ b7ff3205a1ae92e3cb09aec1bd79ea9646a28bb5 simplify vboxsf_dir_atomic_open()
 c476e2a8f7a67143f33723595021f2acdd5eadf2 simplify fuse_atomic_open()
 2b6a557954e6a13e5acbaee6fa49b4afcef9b522 simplify gfs2_atomic_open()
 3e54c1271aa1aabff42ed73686aa84605027aa14 slightly simplify nfs_atomic_open()
+97ee5eb2d907509ab4d880b43c4a56b9fcb10efb fs/nfs: fix missing declaration of nfs_idmap_cache_timeout
+693d3227801438ffa3ec33d8fea1d469d9cfed79 Pass parent directory inode and expected name to ->d_revalidate()
+9930e56575caa09075d31f891aaed71030b6c110 afs_d_revalidate(): use stable name and parent inode passed by caller
+978a33fae3ba5312781fe96cee33473d64130407 ceph_d_revalidate(): use stable parent inode passed by caller
+7ab44f9d3d59ba3bfdb3f25e5772232292224646 ceph_d_revalidate(): propagate stable name down into request encoding
+6ccab32b526192c8c08c85b6085fbb28649e96e4 fscrypt_d_revalidate(): use stable parent inode passed by caller
+c3901b5d83a121ecb548307102c93a9bdfcfbc7e exfat_d_revalidate(): use stable parent inode passed by caller
+f8e3e7472a2275a82536e4c5bc354e6110cdacbd vfat_revalidate{,_ci}(): use stable parent inode passed by caller
+a7282979fb13649c8a828a2fbba6cf0e16f392dc fuse_dentry_revalidate(): use stable parent inode and name passed by caller
+27c282a6d4458d7ca472fd55237bcad4c7c345a3 gfs2_drevalidate(): use stable parent inode and name passed by caller
+85296cdf6bc8221fd6dec7ef293124146aea1c40 nfs{,4}_lookup_validate(): use stable parent inode passed by caller
+d2c119607a367c1205d0d281f31ab41dc20d38b5 nfs: fix ->d_revalidate() UAF on ->d_name accesses
+0f8723a8bd476e2a17cb556d793b20c0ad168c3d ocfs2_dentry_revalidate(): use stable parent inode and name passed by caller
+7798acb63144fee7eea8ba34e3981ff1b47e9a93 orangefs_d_revalidate(): use stable parent inode and name passed by caller
+80f8b554ee882a1f9aec25c416ea2ae35b5c5679 nfs: constify path argument of __vfs_getattr()
+6a3438a20e523ce742517582ed9f4d6ee67df111 NFSv4.1: pass transport for callback shutdown
+1e2d93a0894beca0f3a3ac1dd8c53e18d13c4fa1 SUNRPC: cleanup common code in backchannel request
+3872f801f0f511f2653524547ace628c26d0b3d2 SUNRPC: new helper function for stopping backchannel server
+0323866fe4f1d347cab02c415999042145d34d24 NFSv4.1: protect destroying and nullifying bc_serv structure
+439747e8761c7b87deb2f8d096e2f7282733b065 nfs/localio: fix regression due to out-of-order __put_cred
+49b9d40bf22c9a7778c8f4558a995b04d88acd58 nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
+d71768559e5b42ef5413e9438b57759d7fd61a6e nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
 
---===============6900954893650599040==--
+--===============1923098698821086328==--
