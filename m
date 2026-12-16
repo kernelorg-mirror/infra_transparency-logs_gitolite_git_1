@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/liam/linux
-Date: Wed, 16 Dec 2026 15:24:33 -0000
-Message-Id: <179743467358.1210504.15557856251485075752@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 15:24:48 -0000
+Message-Id: <179743468891.1210603.11260607009569803552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,19 +11,24 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/liam/linux
 user: liam
 changes:
-  - ref: refs/heads/dense_ulong_block6
-    old: 18a27c01b0f16b4cc6d9ee72f0b05af913725f2d
-    new: 4cae5a3ef2579c62cb30b9378a6f9ae545b5b8d8
-    log: |
-         1328f504f609551bf21b835880c703bd676c6139 maple_tree: specialise alloc-leaf prealloc stores and walk boundaries
-         8b84709e75af7adff670cf5a78739dacc91c9c7d scripts/gdb: update mapletree helper for dense, 32-bit, and deltas
-         4cae5a3ef2579c62cb30b9378a6f9ae545b5b8d8 mm: index the VMA tree by page
-         
-  - ref: refs/heads/dense_ulong_rfc
-    old: 18a27c01b0f16b4cc6d9ee72f0b05af913725f2d
-    new: 4cae5a3ef2579c62cb30b9378a6f9ae545b5b8d8
-    log: |
-         1328f504f609551bf21b835880c703bd676c6139 maple_tree: specialise alloc-leaf prealloc stores and walk boundaries
-         8b84709e75af7adff670cf5a78739dacc91c9c7d scripts/gdb: update mapletree helper for dense, 32-bit, and deltas
-         4cae5a3ef2579c62cb30b9378a6f9ae545b5b8d8 mm: index the VMA tree by page
-         
+  - ref: refs/tags/dense_ulong-rfc
+    old: 0cf02a6edde2b399c030fe3a1a65197579ca919d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rfc-block1
+    old: 003521229d6884115973446b525faf4b5c56c92a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rfc-block2
+    old: 1c726632e9c1fbfb7e3edb509fa9f527c4932248
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rfc-block3
+    old: 114565e09b80cbe9d02261bf79b426226ef6e7c9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rfc-block4
+    old: 1a6217b6b8ed5e2601036cf4e6f9ed0fd63378f7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rfc-block5
+    old: 5824622afc505507469db174c398c50a4522fe41
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rfc-block6
+    old: f08cc0db3930e8b94c4aee2100be75c5bff87f78
+    new: 0000000000000000000000000000000000000000
