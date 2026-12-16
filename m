@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/AARCHMRS
-Date: Wed, 16 Dec 2026 13:56:42 -0000
-Message-Id: <179742940217.1152782.16122462025116765297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Wed, 16 Dec 2026 13:57:12 -0000
+Message-Id: <179742943223.1153113.17178034895456045149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/maz/AARCHMRS
-user: maz
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/master
-    old: 1346b16d47619400448f3cb6d4f22d62d3b76848
-    new: 44c80854e2b9dbe83e2300b041efda2ca2355ce5
+  - ref: refs/heads/asoc-7.5
+    old: d4ca287397a87eed6b15ee2b744f647b927fffae
+    new: a76172907c17a4e986446ab23dc1d05d5ae17124
     log: |
-         44c80854e2b9dbe83e2300b041efda2ca2355ce5 AARCHMRS_OPENSOURCE_A_profile_FAT-2026-12
+         a76172907c17a4e986446ab23dc1d05d5ae17124 ASoC: fsl_easrc: Restore cache-only mode on resume failure
          
