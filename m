@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1923098698821086328=="
+Content-Type: multipart/mixed; boundary="===============8350296971266733978=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:39 -0000
-Message-Id: <179745195902.1372430.7493186116994551183@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:41 -0000
+Message-Id: <179745196159.1372526.10081065300772238146@gitolite.kernel.org>
 
---===============1923098698821086328==
+--===============8350296971266733978==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-1
-    old: fabb0a135f8f03c10a75dbf2d2df9e6ebc39c5f7
-    new: d71768559e5b42ef5413e9438b57759d7fd61a6e
-    log: revlist-fabb0a135f8f-d71768559e5b.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-2
+    old: 4bdd6f8a7ee354420f3133cb9fe3ac9d67608fd3
+    new: 1a01c3817c2262ea05002d9d76d93637bd96c064
+    log: revlist-4bdd6f8a7ee3-1a01c3817c22.txt
 
---===============1923098698821086328==
+--===============8350296971266733978==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fabb0a135f8f-d71768559e5b.txt
+Content-Disposition: attachment; filename=revlist-4bdd6f8a7ee3-1a01c3817c22.txt
 
-850bfbad8aee6eabea9aadf88aea59824dbc570f RDMA/irdma: avoid use-after-free in icrdma_remove
-5f8a059b9086a394b7b5f0abd98f09ba82d4e1cc drm/vc4: Rebuild the V3D interrupt mask on every power transition
-04ae756fe5dc5b6392d886a302fdbc1a9775b005 drm/vmwgfx: reserve cursor MOBs before unpinning them
 2673c8e0a401783e073a41a0f6a15a260874c7d1 drm/xe: Unwrap sync fences before adding them as job dependencies
 e9e0dd07cd516b5be72bcd152a9a43df54712a0e hwmon: (nct6775) Fix target temp and tolerance for NCT6106/6116/6126
 b899bd8e0be0ea9d1c011714dfb5125dadcdbd6f tools/testing: include maple-shim.c in maple.c
@@ -1050,5 +1047,8 @@ d2c119607a367c1205d0d281f31ab41dc20d38b5 nfs: fix ->d_revalidate() UAF on ->d_na
 439747e8761c7b87deb2f8d096e2f7282733b065 nfs/localio: fix regression due to out-of-order __put_cred
 49b9d40bf22c9a7778c8f4558a995b04d88acd58 nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
 d71768559e5b42ef5413e9438b57759d7fd61a6e nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
+b7f027e118b9fad8c8a0aa44debddc8a082a12ee NFS/localio: Stop further I/O upon hitting an error
+ae4a37c8ff2a9ca903a8f7f628c834ae55ccf08a NFS/localio: Deal with page bases that are > PAGE_SIZE
+1a01c3817c2262ea05002d9d76d93637bd96c064 NFS: Fix size read races in truncate, fallocate and copy offload
 
---===============1923098698821086328==--
+--===============8350296971266733978==--
