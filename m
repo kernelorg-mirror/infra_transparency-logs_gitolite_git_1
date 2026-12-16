@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0938721617047174935=="
+Content-Type: multipart/mixed; boundary="===============3320872322316086972=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 16 Dec 2026 07:41:15 -0000
-Message-Id: <179740687585.948659.15742013228756206736@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 07:42:46 -0000
+Message-Id: <179740696648.949020.15082858280639478735@gitolite.kernel.org>
 
---===============0938721617047174935==
+--===============3320872322316086972==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,8 +16,8 @@ repo: pub/scm/linux/kernel/git/gregkh/tty
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/tty-testing
-    old: 8d0b3aabe3bd59d4ae740b8f8f3687cf2564aa48
+  - ref: refs/heads/tty-next
+    old: 498ec8d0b5e06f17af21a177c9844680560b8c63
     new: c9d71c8cb21b7b227b736b28cb318867e0474f79
     log: |
          115830351910224b5ad7e49fa865a8a364d88581 tty: pass the kiocb to the line discipline read and write ops
@@ -28,34 +28,34 @@ changes:
          c9d71c8cb21b7b227b736b28cb318867e0474f79 selftests/tty: test that io_uring doesn't sleep on a pty
          
 
---===============0938721617047174935==
+--===============3320872322316086972==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797406871 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797406965 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
-nonce 1797406870-d9c8038ee308c3403306512ec00395d4bda59d01
+nonce 1797406965-557eb3fd787131db30379becfc77537012b3c30b
 
-8d0b3aabe3bd59d4ae740b8f8f3687cf2564aa48 c9d71c8cb21b7b227b736b28cb318867e0474f79 refs/heads/tty-testing
+498ec8d0b5e06f17af21a177c9844680560b8c63 c9d71c8cb21b7b227b736b28cb318867e0474f79 refs/heads/tty-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsiQJcbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+D5sP/0uqUN1sOEgZGatGdfN+
-otUAzuWehkhKfroRNwhtvzC8ymhyxttVqq8HcZBFps/PjbmFRVhDKy/ZQs2gRTZ1
-S41I+jAaHWBW5fJ3pDqHOdOcz+FoMto/ktbpJgHBcYInefHnxxpqGPz6J0Fjg5F4
-hDZn+5kD4sycf2MkXpEHZRm9ofxiYxHLB5xj6jurmKnQiM+1IrQyiGkayNVAy/i0
-aVTxXy8qetJpsjev1MPfYOs8pefiXiDWxLfwN5t0n9gNrPSNNkVqH0QjYKVTbW6V
-jXSQQ4xLbCO4VRJZyjckudrYtCB552qfmgeCHILr7IENSPV69zQg8UjxYyW84LFc
-HXmGh5HrPiUt7Vlp9PsTUCupcohLZ6RfRIYSdy1JGK9dFhAp0UFZGU5o7WX+zdDG
-cgHGBMiOcip3mP7/Dj4bFESREaK4mqPKne07iAPqNAR9c8woJoJLBvOVOdObsNxr
-YOj46dGdZc7uYChgyIVuYwQqXCmq5i055rGPdEu9t0vXgh3017Lpdr8Ft85B5Jhl
-MlGVTk9e4fwEr/x31vjFcBTml36SjXkMHLW2QR8nQE2X30iCfhBvO1t478nFT9pS
-AvW3UGjT/m97hVUMnoZyBC8CTbeWsNyCaPxKNc/Byxzp+iVgWxRO8jywnF3w1oa2
-s+BWULiM46JeQEX2SzUGaP+H
-=rn43
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsiQPYbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+g9QP/iTjRUHmNKBqkiAm54rG
+8ozuKO2+/zlLa1O7bocsPD2XZgkQFg3SUriQd6N8ESUQ4bshED0fdPfybAxlJJIs
+b9Ho+ljKXPLGKDGwqGDSQTjonO/DYjW2lgXUg9PR5F7DIdx0YeqTIms7T/KtiNqb
+4We3cYnh1g0yroLNCsI8+kAAdIyTqr2gxf4JDmw1OXSRoUavaYPFq9Xj0OEppVe7
+SeY1U9b5U7AcEX27d7gkJfQlWrjKFBHxMMF/pbaoiKWWIaetPP0BKc6hRL/FAjHq
+Q550L/GkRJenVf+IGleEtUxQKB6KN+RsOS/MVKrc3s8Uioakivz66DBup0Z2TQII
+iwvqPzb/vLCOj/ym7K8jG9YGnPgZgxIoYLvKcsG5fCIC94NgevLU0SWwCCvjR/71
+UXNpHJu4YCDtuOKJdU4loWkumiwHupafthEKVtwG+QDJWzBxveOMjyhDXF0XV+iw
+2SHlZ8WH2Em1QEfLgYq3/+U+2OduyoUYs3TkwZ95H1dFmq9DuP8gTKJAuN66vk92
+upjZvRhIIsi+VESS5CK1f7UVL9kyyMKLv7dUZ2x09x7HIr190P68vPxouqv1fvGH
+U7AB/mgbOUJL/zldyxi6MhANBuvZ1vArh0KoaQRZZm7/buVCOPJw84P9YzoYZ0TE
+mJjyRTwQIBlXGX4Kxo7TT3zl
+=I8ZD
 -----END PGP SIGNATURE-----
 
---===============0938721617047174935==--
+--===============3320872322316086972==--
