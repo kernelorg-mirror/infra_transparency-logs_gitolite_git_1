@@ -1,66 +1,19 @@
-Content-Type: multipart/mixed; boundary="===============4633127761998194890=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 04:36:09 -0000
-Message-Id: <179739576919.851923.7625421184943011454@gitolite.kernel.org>
-
---===============4633127761998194890==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
+Date: Wed, 16 Dec 2026 04:51:15 -0000
+Message-Id: <179739667501.859800.16178539491111272814@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/snitzer/linux
-user: snitzer
+repo: pub/scm/linux/kernel/git/libata/linux
+user: dlemoal
 changes:
-  - ref: refs/heads/kernel-7.3/releases
-    old: 8949d20408d153b9fa13051e0d6353ef5bbba079
-    new: 1581a8001d5d1b44f04b0d207c8da81c4d95eccc
-    log: revlist-8949d20408d1-1581a8001d5d.txt
-
---===============4633127761998194890==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8949d20408d1-1581a8001d5d.txt
-
-1fced3c88cfdc0c3e7a948262c4665472774f71c mm: serialize and batch the DONTCACHE_DELAYED trim
-d3399923cf37c88b3a95ddcac0bba39ef55eaeac kernel-7.3.8-25
-f98ebaad939e8fbf0d33f07b9951d97bd604000b Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
-21fc49c34b7707ed2925804a6ef7772e9186574e NFS: invalidate LOCALIO direct-write post-op attributes at completion
-100ff99203b290d204c7820ced6cbd402af3fb48 nfs_common: share the direct I/O write split
-a465a30a77823cc1d5d329d10274b485773618fd nfs_common: share the rule for persisting a split direct write once
-0fd9d0d9300c2c33ce4b03f9f3920f6efd56ad45 NFS/localio: split direct writes using NFSD provided nfs_common code
-3cdb232067279f64f17e8dc7d83c307f73076bf4 NFS/localio: persist a synchronous direct write once, after all its segments
-c2fc4ef7ce0aae8c63a0970da561e0cc94e319dc nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
-ad8c56ad36e8607f526213730fbbe4cf92de8754 NFS/localio: complete a direct write that shares a page before it returns
-4737d2e1ce8753cbd59d7543113533ac867e4246 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
-b9bb8dcab28cbee54cb580ded6232e1958486b82 Merge branch 'kernel-7.3/block-DIO-alignment-fixes' into kernel-7.3/main
-b8b900b09cb2cb8c7eca68fb15a28f01f24e0159 Merge branch 'kernel-7.3/baseline-reverts' into kernel-7.3/main
-ee76eb13f35268aff08699121dd139f0c510d7ca Merge branch 'kernel-7.3/nfs-for-7.4-1' into kernel-7.3/main
-893a685b7836fec120684d4a47f37518eb83725d Merge branch 'kernel-7.3/nfs-for-7.4-2' into kernel-7.3/main
-7dc7baf9b6ea62048b801e2ab5e147d3eefb130a Merge branch 'kernel-7.3/trond-nfs-next' into kernel-7.3/main
-8042ccc428c5b264c7afb6023a028835346f444b Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/main
-e9ee45612835f78f1a035a31e295baa0090fc452 Merge branch 'kernel-7.3/nfsd-7.4' into kernel-7.3/main
-7df4b2fb2372d0f2c7fec50b50b895becfadeece Merge branch 'kernel-7.3/vfs-7.4-rc1.idmap-and-misc' into kernel-7.3/main
-bccd18d5fd6f0e75ac324452aaad2ea1a49ccfd5 Merge branch 'kernel-7.3/net-7.4-rc1.misc' into kernel-7.3/main
-6ce36f457279507647569f9d5d70215f643cce45 Merge branch 'kernel-7.3/nfsd-7.4-1' into kernel-7.3/main
-df2f0f62c1c7506331b247520b25cea55b3833e4 Merge branch 'kernel-7.3/nfsd-7.4-2' into kernel-7.3/main
-26d80e0b07099518ca5b343ef28c1bc6de6b989b Merge branch 'kernel-7.3/nfsd-7.4-3' into kernel-7.3/main
-0f7148d8a6f5abac2af7d8d38e3823c2e3ee3602 Merge branch 'kernel-7.3/nfsd-next' into kernel-7.3/main
-552b50bb51f93303673bf50fe2e79ebd06f9d15d Merge branch 'kernel-7.3/trond-nfs-next-svc' into kernel-7.3/main
-a144f327d99d369845d11e32e15c138f41705b14 Merge branch 'kernel-7.3/fixes-from-stable-baseline' into kernel-7.3/main
-bf4180289c9ace163384fa5a91fdc8912f4df3cc Merge branch 'kernel-7.3/nfsd-testing-canary' into kernel-7.3/main
-6a706a6937451cc7356fe165e9b6cad555a62bf9 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache' into kernel-7.3/main
-8f4f877da2a2d2ef2644178eec6b94a2028ca27d Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/main
-f13636c263fd806b50aa59ccc77f6c10c65245ab Merge branch 'kernel-7.3/nfs-testing-canary' into kernel-7.3/main
-7b579fe1a698a15d166e5aefb8f19cbfbc37a64a Merge branch 'kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO' into kernel-7.3/main
-bb84eeac355b2b088bb734644973988b4a9bd5e8 Merge branch 'kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention' into kernel-7.3/main
-a010c7d02bdd8ab460fd6665cfd5091720f6ea40 Merge branch 'kernel-7.3/nfs-testing-canary-rdma' into kernel-7.3/main
-751103f7cf95e1e48053f0a622194d1ae5245ddb Merge branch 'kernel-7.3/nfs-testing-canary-nfs4_acl-passthru' into kernel-7.3/main
-9c22c3127471efda2aa9737ea9e890b436a29534 Merge branch 'kernel-7.3/changelog' into kernel-7.3/main
-1581a8001d5d1b44f04b0d207c8da81c4d95eccc v7.3.8-25
-
---===============4633127761998194890==--
+  - ref: refs/heads/for-7.5
+    old: b2fe9c5c884019accc6edf2399b3ac1f39c8cc55
+    new: 83264369f1ff6e6ae52d2fe3e9dda6d34a003b5d
+    log: |
+         83264369f1ff6e6ae52d2fe3e9dda6d34a003b5d ata: libata: fix lba_28_ok()/lba_48_ok() overflow
+         
