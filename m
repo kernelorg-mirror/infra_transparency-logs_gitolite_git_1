@@ -1,25 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Wed, 16 Dec 2026 03:08:12 -0000
-Message-Id: <179739049240.804525.4243039535517298217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
+Date: Wed, 16 Dec 2026 03:08:19 -0000
+Message-Id: <179739049998.804681.3972071502187236554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/damon
+repo: pub/scm/linux/kernel/git/sj/damon-hack
 user: sj
 changes:
   - ref: refs/heads/master
-    old: 741be8d29b7ed4f9410ff8e70589e93b816f150a
-    new: d74658b96e25068f71203c4be3d2c2c827f8b10c
+    old: 96f64ca3c99ea50c8a09c60009b38f7c8ca2480d
+    new: c0e492804f9ab9a03e9b189e0bc319cc87e858cd
     log: |
-         dd909128b1cd7866516c8e1874f849d2d441a0bb fsverity: Hold inode lock while building the Merkle tree
-         9e74372f2d5d53703018ea93805f0f3315399193 Merge tag 'fsverity-fix-for-linus' of git://git.kernel.org/pub/scm/fs/fsverity/linux
-         0c96cc29d5403fd53da416cbb3689282fecf5b24 mm/huge_memory: fix oops when splitting folio while migration frees it
-         637a262b6596aa8e6fee44962fcbc3cacf8b66be drm/nouveau/mmu: sparsify bootstrapped BAR2 VMM
-         4ef04e585c18eaa60627c5885c346027e0b8ec08 drm/nouveau/bar: implement XAL_EP UFLUSH for Hopper and Blackwell
-         41f000256e9545e9a06aa412cc62e796953ce694 drm/nouveau/bar: order BAR2 WC writes before the GSP-RM flush read
-         d74658b96e25068f71203c4be3d2c2c827f8b10c Merge tag 'drm-fixes-2026-12-16' of https://gitlab.freedesktop.org/drm/kernel
+         94665e0899ac49d879184584954a182f00edb3aa patches/mm: update
+         2a1ce86ee67b0fd53d9e8b3d3009ef1a682a1c26 patches/next: rebase to the latest mm-new
+         0ec4b81d1c0e91f43f7b9ca99beebdf51e71a1b3 patches/mm-next: update
+         f138aeb95a79d5e8c4d4e16d09372d62018a2d5c todo/fixes: update
+         2661b1f53b43d461415f532910e6c9df5136b1a1 patches/mm: update
+         c0e492804f9ab9a03e9b189e0bc319cc87e858cd patches/next: rebase to the latest mm-new
          
