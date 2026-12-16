@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-Date: Wed, 16 Dec 2026 18:07:31 -0000
-Message-Id: <179744445137.1304646.6319094590955965999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 16 Dec 2026 18:08:42 -0000
+Message-Id: <179744452235.1304906.6653321850259234968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-user: jkacur
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: kuba
 changes:
   - ref: refs/heads/main
-    old: 699830118bb2a48180a241913829f7e022843b9c
-    new: 4ac25b85c5363e90f2fda1988b0d5adb7ba19d24
+    old: efc24ec80017ce5a8566aedcf2bb67d2b5d8c4ea
+    new: e1fcbdc19059a21c7c47f427b6516803c00878bb
     log: |
-         4ac25b85c5363e90f2fda1988b0d5adb7ba19d24 python-linux-procfs: Update CLAUDE.md after packaging cleanups
+         e1fcbdc19059a21c7c47f427b6516803c00878bb idpf: fix vport_id used as array index in MAC filter async handler
          
