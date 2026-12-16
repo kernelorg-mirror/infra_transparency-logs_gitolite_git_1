@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7936990484647307425=="
+Content-Type: multipart/mixed; boundary="===============3497726475908670636=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:41:04 -0000
-Message-Id: <179745366472.1395113.3802950467802783784@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:41:07 -0000
+Message-Id: <179745366734.1395253.9295192171598009315@gitolite.kernel.org>
 
---===============7936990484647307425==
+--===============3497726475908670636==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
-    old: 2e722308c980cb80f643dd32db76bc98c09ad45b
-    new: 82a4750de3f56b4f9e1ecfbaff98e11c8c309803
-    log: revlist-2e722308c980-82a4750de3f5.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-rdma
+    old: 0be506539691cb970024bb5f28223af60c245eb8
+    new: 15a7c17b8b28367a9c5f0cbb6874ee2c373e04ba
+    log: revlist-0be506539691-15a7c17b8b28.txt
 
---===============7936990484647307425==
+--===============3497726475908670636==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2e722308c980-82a4750de3f5.txt
+Content-Disposition: attachment; filename=revlist-0be506539691-15a7c17b8b28.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -844,20 +844,9 @@ d20475feaf1d32732645ae0ec9dc90749499e699 nfs4.2: request UNCACHEABLE_DIRENT_META
 fdf36b0e99f6bbb2381c3becd455f1e22e14bf8d NFSv4/flexfiles: drop NFS4_FF_MIRROR_STAT_AVAIL
 5a78e2c6b8f2fb34a8f470bcf55bcc035642ff0f NFSv4/flexfiles: rotate LAYOUTSTATS reporting across a mirror's stripes
 b1b15437570f9a70370a775c0d8643b2f88b60c1 NFSv4/flexfiles: share one helper for the start of a read and a write
-80c735c7bb8f78cdcbdc5e502d8a05624d83ee99 NFS: don't take inode->i_lock twice per direct I/O for the opening owner
-5a0a92f61553b1c092038c9c4d3b2a21fe78a1b2 NFS: take inode->i_lock in O_DIRECT write completion only when needed
-a00a2a72ef4b8dda5a924c334c22717f2dfda135 NFS: skip inode->i_lock for WRITE replies that cannot change the inode
-1414ba8a422331b9dafc9deae197cc023cd9c05e NFS: don't take inode->i_lock to re-mark a stale atime
-5ffb93fae22d6f3fa40fdaf0780940f4915ddc4c NFS: check for a delegated atime before taking inode->i_lock
-90d7afcdad113e7a862baf412ae7790bb2d40614 NFS: skip inode->i_lock when a delegated timestamp is already current
-2a86cd78d8494a6b0c3b1b951711a81ce3962f4a pNFS/flexfiles: don't take inode->i_lock to release empty commit info
-5ab2adcfe69950d0f5cf93c0d80b615b57ae7400 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-c0b471687fba5d5ab8d853b64d8d4932d9e648df pNFS/flexfiles: don't dirty the layout segment on every data server RPC
-dc781a49346a3623fc7890221b63ed15a8cd91a3 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
-ff559435cf867cdc782966ce089bf858fd03bf13 NFS: finish stable O_DIRECT writes without the nfsiod round trip
-fcfca6ff2cdef86505ecba7eae71ed4f975825e3 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
-3133f4814c7e0298540bacd9a5ec7f7f2dfc5a1b pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
-f52f7c58707220f21fb193984f4e94498186c1ae pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
-82a4750de3f56b4f9e1ecfbaff98e11c8c309803 pNFS: hand the page I/O descriptor's layout segment reference to the header
+a22cf3b4f8509a1eabcace18579fda6a94c222bd xprtrdma: Allow reclaim when allocating a transport's initial requests
+bd10b12de1119599e32098e8a7df4e025f299228 SUNRPC: Do not abandon the remaining nconnect transports after one fails
+260d19619d60095914e6c8b75da81233d6bbeddc pNFS: Report a data server left on a non-preferred transport
+15a7c17b8b28367a9c5f0cbb6874ee2c373e04ba xprtrdma: do not clamp the FRWR depth below one chunk
 
---===============7936990484647307425==--
+--===============3497726475908670636==--
