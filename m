@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7082507502329810640=="
+Content-Type: multipart/mixed; boundary="===============4287882983442759251=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:48 -0000
-Message-Id: <179745202869.1375163.3778254649025252645@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:51 -0000
+Message-Id: <179745203133.1375258.7206624884591597855@gitolite.kernel.org>
 
---===============7082507502329810640==
+--===============4287882983442759251==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next
-    old: 2f99ebf168cd9902bf13f0b5b0f27aedb7761d56
-    new: 3ddaefe8f1d90fd55f068b5b1055dd7b5013cfc9
-    log: revlist-2f99ebf168cd-3ddaefe8f1d9.txt
+  - ref: refs/heads/kernel-6.12/nfsd-fixes-from-stable-baseline
+    old: ec07de3059667ef2a7610cc719b6c4ec5a06fecb
+    new: 93331bc44c71bb36b207651963c7462ef0124833
+    log: revlist-ec07de305966-93331bc44c71.txt
 
---===============7082507502329810640==
+--===============4287882983442759251==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2f99ebf168cd-3ddaefe8f1d9.txt
+Content-Disposition: attachment; filename=revlist-ec07de305966-93331bc44c71.txt
 
-004faa5f6a28ccf8676beb7022a371ff916cc374 net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
-0c905f9672dd1af50b3470f557d262593bc8f811 net: stmmac: fix XDP RX buffer DMA sync length
-b5bcf7200ef85b05bda91d35aeb8a670d906726e erofs: apply the stacked fs check to extra file-backed devices
-b717fd631b71a6d8c0c14c6782c5049c98144ebc bpf: Don't move a MAP_FIXED address in arena_get_unmapped_area()
-e47d0c10aaf5d0bdc10427141dc5f41329cd3d63 Bluetooth: SMP: Protect link keys during LTK derivation
-904889905e010b7c589ee09b4b2712f5f80c0365 Bluetooth: SMP: Protect LTK encryption with RCU
-29a12d1473883144cd9480f59f76d79056b9d3df vhost-scsi: Allocate T10 PI structs only when enabled
-92eedfb1e33acc94dbbf5fede983226cc7603720 vhost-scsi: Stop duplicating se_cmd fields
-925b07da5ad500ac9fd9f74a433f0d379468e19c vhost-scsi: do not count PI bytes in the data length
-840ce257be5312e0af13dc3b49493546be3c6780 blk-mq: reset queue state on scheduler teardown
-5f6a7dc6f2a25dbabf64d4314a52a9f3e58b4cb1 virtio_blk: freeze the virtqueue layout at probe time
-6830592442e3f8e2309cae26c0033d0419827090 can: dev: can_tdc_fill_info(): don't read automatic TDCV if interface is down
-7d30635bf2cf7f09ef87a447d4ec5bcd3efbc523 ipmr, ip6mr: queue netlink route queries out of band
-9c7c2780aae47159135480e66d31e477c00b3f8a nvme-loop: delete the controller if a reset fails
-dc4e8cd59ece314df0f21f6626aabf234c57e69a nvmet-auth: keep the old keys if the new ones fail
-681077a8e1221822bd1adbc4f41361aa1b64b752 ASoC: rockchip: Standardize ASoC menu
-052cc4bf64b16c3f6eca732c6b4d44986967aed6 ASoC: rockchip_i2s: select REGMAP_MMIO
-086bbe09795d496e4308507587ceeb36fceeae1a ASoC: rockchip_i2s_tdm: select REGMAP_MMIO
-9408ebb1fab871a2048e2ae58b300f39c2afd675 ASoC: rockchip_pdm: select REGMAP_MMIO
-f474506d2186993d7dd63dfa4adb6fac52902911 ASoC: rockchip_spdif: select REGMAP_MMIO
-e43ee1d97d70e0283265a7aa9ce00af451a65c7f ipv6: Flush rt->from in rt6_uncached_list_flush_dev().
-c134546cd24edb41ee96aa441c057575cef1b843 ALSA: hda/realtek: Fix mute and mic-mute LEDs for HP OmniBook 7
 1b2250fdfc6a4da56c266e1efd5bce83fa732171 bonding: fix missing down path on speed/duplex failure after FAIL->UP
 ee3090d458d18efd5b4880db986e30ad89460509 vduse: avoid infinite loop when no affinity CPU is online
 360ee7b966ccd277fd4deb06838c77268b59512a wifi: ath12k: don't advertise EHT-MCS15 to firmware unless we support it
@@ -1050,5 +1028,27 @@ d3afb7fc3719fff2dc27c0652eee63fee99427b0 SUNRPC: Load the GSS module by OID only
 6954e17f2f4998f6786d37cc7d337b78e8650684 NFSD: Check machine credentials before expiring a client in DESTROY_CLIENTID
 c638ae05548a0b95f6b059bde6e16f3b96a31e11 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 3ddaefe8f1d90fd55f068b5b1055dd7b5013cfc9 NFSD: Verify the target directory last in nfsd_link()
+c3f16c3b8270716af0f22502590f92d5faa0a1ac nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown
+8fa300b9dc5f834e3654c9f4eebef368e3330c77 nfsd: dedup nfs4_client_to_reclaim inserts
+ff7719215d85bde0f98454201c22b419171affe9 nfsd: widen nfsd_genl_rqstp address fields to sockaddr_storage
+b31eab4e21d36e2710b98afa7a3d489285ef1b9d nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()
+82d2db325ff2b7fd1956991714510b3e6d3626aa nfsd: fix clock domain mismatch in clients_still_reclaiming()
+4524c50ae5aee9e122832015b53d7bf498390119 NFSD: Prevent client use-after-free during admin state revocation
+03dc03b7e4c26cff903963b70178fae249bb5b39 NFSD: Prevent client use-after-free during delegation revoke
+72055a128d10e20d64d1354a8872c1c56271dd43 NFSD: Guard admin state-revocation walks with NFSD_NET_UP
+f2a0b5b5113baf6c0d6cff61fbe349df944cfc68 NFSD: Consolidate the revocation-path client unpin
+ad6807c78d91f946d75e49bae6fa6cfe1b35cd4c NFSD: Prevent client use-after-free during blocked-lock reaping
+f6daeefb437e4a5de62836b46a85e519e873cfc4 NFSD: Prevent client use-after-free during close_lru reaping
+43d6adfdcf65f23431cb683ea4092666c88e1c3a nfsd: fix stale s2s_cp_stateids IDR entry for async COPY
+722179673230ea2893425c22f73bd38c76767e0c svcrdma: Clear sc_cm_id when ADDR_CHANGE replacement fails
+18d6dd8cb17e0fb4db8576fe88fb429af8a0cc6c nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths
+7bc74b588fbda840e949886ebb7264ea849dc4c6 NFSD: Fix out-of-bounds read in the rpc_status dump
+1228ff8e807e3a2f2cebe537bd74f5a68250ad22 nfsd: defer setting NFSD4_CALLBACK_RUNNING in deleg_reaper
+f4a1c3c5f828d3795735ad262f1214278198c7dc NFSD: Count the delegations held by each client
+da5560bd30dc9cbdac3d0c4ec99b012477f60314 NFSD: Send a meaningful CB_RECALL_ANY keep count
+361d139a186816f6477a3ecb24e9791986f5ba6f nfsd: clear CALLBACK_RUNNING on failed delegation recall queue
+aa757fa675db78a45ba7fce0553d8d77563a967a NFSD: Map flex file layout IDs through the request's user namespace
+cbc15fbecb949be94a8c4d9b15e53e289d42a123 nfsd: convert nfsd_net boolean flags to unsigned long flags word
+93331bc44c71bb36b207651963c7462ef0124833 nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update
 
---===============7082507502329810640==--
+--===============4287882983442759251==--
