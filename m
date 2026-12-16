@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 16 Dec 2026 14:40:42 -0000
-Message-Id: <179743204218.1181490.14740296807712887046@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 14:41:44 -0000
+Message-Id: <179743210438.1181692.9509544883761159621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/soc/soc
 user: arnd
 changes:
-  - ref: refs/heads/conor/riscv-soc-driver
+  - ref: refs/heads/conor/cache-driver
     old: 0000000000000000000000000000000000000000
-    new: 6fdd47bf37367d2b5fa4318a8ab5b7477e71c8f0
+    new: 4d61dc7a31fababc1cc19d147a6f0951ef5980be
