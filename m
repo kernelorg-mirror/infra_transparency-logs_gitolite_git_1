@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5256848156491640949=="
+Content-Type: multipart/mixed; boundary="===============7936990484647307425=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:41:01 -0000
-Message-Id: <179745366181.1394995.12661671202486712761@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:41:04 -0000
+Message-Id: <179745366472.1395113.3802950467802783784@gitolite.kernel.org>
 
---===============5256848156491640949==
+--===============7936990484647307425==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
-    old: b729c1f8bcfa176e25418b01e5348d70ea089217
-    new: 5ab2adcfe69950d0f5cf93c0d80b615b57ae7400
-    log: revlist-b729c1f8bcfa-5ab2adcfe699.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
+    old: 2e722308c980cb80f643dd32db76bc98c09ad45b
+    new: 82a4750de3f56b4f9e1ecfbaff98e11c8c309803
+    log: revlist-2e722308c980-82a4750de3f5.txt
 
---===============5256848156491640949==
+--===============7936990484647307425==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b729c1f8bcfa-5ab2adcfe699.txt
+Content-Disposition: attachment; filename=revlist-2e722308c980-82a4750de3f5.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -852,5 +852,12 @@ a00a2a72ef4b8dda5a924c334c22717f2dfda135 NFS: skip inode->i_lock for WRITE repli
 90d7afcdad113e7a862baf412ae7790bb2d40614 NFS: skip inode->i_lock when a delegated timestamp is already current
 2a86cd78d8494a6b0c3b1b951711a81ce3962f4a pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 5ab2adcfe69950d0f5cf93c0d80b615b57ae7400 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+c0b471687fba5d5ab8d853b64d8d4932d9e648df pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+dc781a49346a3623fc7890221b63ed15a8cd91a3 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+ff559435cf867cdc782966ce089bf858fd03bf13 NFS: finish stable O_DIRECT writes without the nfsiod round trip
+fcfca6ff2cdef86505ecba7eae71ed4f975825e3 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+3133f4814c7e0298540bacd9a5ec7f7f2dfc5a1b pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+f52f7c58707220f21fb193984f4e94498186c1ae pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
+82a4750de3f56b4f9e1ecfbaff98e11c8c309803 pNFS: hand the page I/O descriptor's layout segment reference to the header
 
---===============5256848156491640949==--
+--===============7936990484647307425==--
