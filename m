@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2328831948479084254=="
+Content-Type: multipart/mixed; boundary="===============6813141179452502957=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:14:07 -0000
-Message-Id: <179745204726.1376025.13482603948634083715@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:14:09 -0000
+Message-Id: <179745204952.1376108.16532286164641830029@gitolite.kernel.org>
 
---===============2328831948479084254==
+--===============6813141179452502957==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/changelog
-    old: 38fda89dda53ebe824001a21bb78db3994f35d2d
-    new: f31a2d3d61e9895d4c7feefeb333a9a041d4f699
-    log: revlist-38fda89dda53-f31a2d3d61e9.txt
+  - ref: refs/heads/kernel-6.12/baseline
+    old: f088cad2e6743e2a650801672cc66a391a9ff82a
+    new: f48e2859a3c6d92a6f7248dcfddcba162ac23370
+    log: revlist-f088cad2e674-f48e2859a3c6.txt
 
---===============2328831948479084254==
+--===============6813141179452502957==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-38fda89dda53-f31a2d3d61e9.txt
+Content-Disposition: attachment; filename=revlist-f088cad2e674-f48e2859a3c6.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -619,17 +619,5 @@ c9ea99ccb8fbea9326acd81243c8a47e88b60b67 vhost-scsi: reject feature changes afte
 d55bde4653692400e0cbb40c5400b295da34bf82 Linux 6.12.122
 1ba7b308a2118d9257b7e63ffd4b63730f84e89c Merge tag 'v6.12.122' into kernel-6.12/baseline
 f48e2859a3c6d92a6f7248dcfddcba162ac23370 kernel-6.12.122-0
-d9698de8c34c8f35b7a48c07d76d9bdc65e64c44 backfill redhat/kernel.changelog-9.99 updates from previous 6.12.76 kernels
-deca12fad834a70ee51ae62cc2a180e51d2fe165 backfill redhat/kernel.changelog-9.99 updates from previous 6.12.85 kernels
-8ee6c749ea2fe87b918afc13b64b3b576d9f14cc backfill redhat/kernel.changelog-9.99 updates from previous 6.12.87 kernels
-c2cb8388b204eafa751d1105c97cf0ff6270f1fb backfill changelog updates from previous 6.12.93 kernels
-3465f25d649fbc4df05fe1c9c2110b06a47f7584 redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-4bded03ddd1e6fbeb195eafaf1f780d4d1f509a0 backfill changelog updates from previous 6.12.110 kernels
-7b3f7eb52071b1b6a8d9ee1f669cda74d713c024 backfill changelog updates from previous 6.12.111 kernels
-b4fe41bc9939b93ec351855b7bf991a01a77bbdd backfill changelog updates from previous 6.12.113 kernels
-f2c5e3db70611bc58f87e49d41f6006a38b61b51 backfill changelog updates from previous 6.12.114 kernels
-0d63cfe02ce28cf3c400251cf7d58b50e42faff2 backfill changelog updates from previous 6.12.116 kernels
-40b199cbd66dd8461cf80c9d77ef42c183416593 backfill changelog updates from previous 6.12.121 kernels
-f31a2d3d61e9895d4c7feefeb333a9a041d4f699 kernel-6.12.122-16
 
---===============2328831948479084254==--
+--===============6813141179452502957==--
