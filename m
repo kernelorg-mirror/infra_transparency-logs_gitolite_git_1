@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7284952079477949014=="
+Content-Type: multipart/mixed; boundary="===============1161219972378112804=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:20 -0000
-Message-Id: <179745194064.1371579.4199230127488431591@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:23 -0000
+Message-Id: <179745194357.1371705.8971649202714717298@gitolite.kernel.org>
 
---===============7284952079477949014==
+--===============1161219972378112804==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/localio-thru-nfs-for-6.14-1
-    old: 68738b9c46dda741ab9298871031c1515c768f9c
-    new: 132fdec312442091972c0d4bc3c8ae13689d55d0
-    log: revlist-68738b9c46dd-132fdec31244.txt
+  - ref: refs/heads/kernel-6.12/nfs-thru-nfs-for-6.17-1
+    old: d2569ba6352573c2d4899e90437d4d73c8a3486e
+    new: 9ecd23bdc16666afb45fe3f71d1eea358fccd6c2
+    log: revlist-d2569ba63525-9ecd23bdc166.txt
 
---===============7284952079477949014==
+--===============1161219972378112804==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-68738b9c46dd-132fdec31244.txt
+Content-Disposition: attachment; filename=revlist-d2569ba63525-9ecd23bdc166.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -776,5 +776,196 @@ ca86464b5bf87b77cde3a343f245f759d78079b0 nfs_common: add nfs_localio trace event
 13b416b5b04d911ab679d25a52e989747efb2e94 nfs/localio: remove redundant code and simplify LOCALIO enablement
 61223410572084c6ac744a302aaf4764418fc85a nfs: probe for LOCALIO when v4 client reconnects to server
 132fdec312442091972c0d4bc3c8ae13689d55d0 nfs: probe for LOCALIO when v3 client reconnects to server
+4514d828b9c8b48cdc61ff7bef247bb57e82272e mm/list_lru: don't pass unnecessary key parameters
+61d41c475b78aa553114c97a42ec770b50b58cb9 mm/list_lru: don't export list_lru_add
+78157ecec7440e00d92b39211d2b05c1a55b2b4e mm/list_lru: code clean up for reparenting
+ceb6b87a2e884d4572c725eb0aa2b50ff2b9f643 mm/list_lru: simplify reparenting and initial allocation
+2610a84fec0a54695a5c71a98185a8b4662ca166 mm/list_lru: split the lock to per-cgroup scope
+6c946d64d8728438c27550be663e07fb879f20b8 mm/list_lru: simplify the list_lru walk callback function
+4b56b5d5399d0405c1500ba322c8bdfd1c9aadc7 nfsd: trace: remove redundant stateid even deleg_recall
+53324edfb5146bba0edfadf56c65e0dc8ec8a1a2 NFSD: Clean up unused variable
+a827090548e484c13836a460c3a954a68d48a8de sunrpc: remove all connection limit configuration
+572e286c24b2c18a75d14d4d9f35a9f6ed3e3657 nfsd: use an xarray to store v4.1 session slots
+903ad504d15e6db25c7b7bf322c47a82c46f2673 nfsd: remove artificial limits on the session-based DRC
+aad2e956071127c90543ede7099209b45afa64bd nfsd: add session slot count to /proc/fs/nfsd/clients/*/info
+02b8ec2d3fe1f3695b49ff1e081dc58f90b45e97 nfsd: allocate new session-based DRC slots on demand.
+783a19497d12e22957211bf68bf8a61108361af7 nfsd: add support for freeing unused session-DRC slots
+aa4e13c25295566c8a492be7a8407fcea0e4e212 nfsd: add shrinker to reduce number of slots allocated per session
+31c7c19a7cf6dc826fab2b71868fa39d9bbfddca NFSD: add cb opcode to WARN_ONCE on failed callback
+e7838ec7e9554674d0c32abef7f1eef71eac0a7f SUNRPC: introduce cache_check_rcu to help check in rcu context
+324b367b2158b044e76fa75ae625fcc4dc67a538 nfsd: no need get cache ref when protected by rcu
+67c3cbda7b9379647704af7596e57e9d9d48ffb4 SUNRPC: no need get cache ref when protected by rcu
+9e3966ca813f1d1fec643c956d9ee7566e0aa0ec nfsd: fix UAF when access ex_uuid or ex_stats
+12522d3afccb0fd61fd7e4bbad1753db2fd7c1d1 NFSD: Insulate nfsd4_encode_read() from page boundaries in the encode buffer
+72b90032a4cd6234f44feaa77ae38827f933f43f NFSD: Insulate nfsd4_encode_read_plus() from page boundaries in the encode buffer
+6e9688d6ea7920392c4c0fec1c1ce6977605ed64 NFSD: Insulate nfsd4_encode_read_plus_data() from page boundaries in the encode buffer
+d2ce00c219a335ab295a30ff706c575010b31b7f NFSD: Insulate nfsd4_encode_readlink() from page boundaries in the encode buffer
+ed982fe330cc07ee7bd71e5eef2d03fcbb3594b4 NFSD: Refactor nfsd4_do_encode_secinfo() again
+0c75097180fc5ceff0ed9fafe16ba5ac73529666 NFSD: Insulate nfsd4_encode_secinfo() from page boundaries in the encode buffer
+08052e84af88c417a6a3aa3d92ac7189f3ea68f3 NFSD: Insulate nfsd4_encode_fattr4() from page boundaries in the encode buffer
+8a82530c20334a0362c39774897a8bd23a889a3c SUNRPC: Document validity guarantees of the pointer returned by reserve_space
+f3f193dd851c322536cae72f9be5e599076ad761 nfsd: fix handling of delegated change attr in CB_GETATTR
+8a8eb472da3b9db8cf52a3464906b1f0fbc5c1b5 nfs_common: make include/linux/nfs4.h include generated nfs4_1.h
+7e42f376b5ca0b96ad1ffefc707a23841599e140 nfsd: switch to autogenerated definitions for open_delegation_type4
+ac6067ce4ca3952fcfefed5ff0ecf90c76ca471a nfsd: rename NFS4_SHARE_WANT_* constants to OPEN4_SHARE_ACCESS_WANT_*
+7c06ddefa0c29ae0debe5f7c7d37b99149e7ac2f nfsd: prepare delegation code for handing out *_ATTRS_DELEG delegations
+cb4978fbd5c9c416c91f960f05cc07aca900d02e nfsd: add support for FATTR4_OPEN_ARGUMENTS
+2a6cae4f2cb876e958b14af1bcd3fffca39c73d9 nfsd: rework NFS4_SHARE_WANT_* flag handling
+2e91b22b909f85261c40fbea5dd7d97b151fb41f nfsd: add support for delegated timestamps
+ace9fb50172de0eb73b996cf43cbef420cbcbbfb nfsd: handle delegated timestamps in SETATTR
+0314d47378d04742e7fbc1584ff17ea9d68a034c nfsd: implement OPEN_ARGS_SHARE_ACCESS_WANT_OPEN_XOR_DELEGATION
+781069326bd801e5a7100f6163ca68ac17fd5a3d sunrpc: Remove unused xprt_iter_get_xprt
+032c9624d95c775734e06bd7a4708e1add93c6c7 sunrpc: Remove gss_generic_token deadcode
+509c45dcf73e39d6d4a15d922afcf0851cca87a5 sunrpc: Remove gss_{de,en}crypt_xdr_buf deadcode
+30477b76ed7de1ef4ffd0f10a21ac2dd5a26891e NFS: CB_OFFLOAD can return NFS4ERR_DELAY
+b8f34d093891f0fccdc1b8d871ddc4d4fcdd98e4 NFS: Fix typo in OFFLOAD_CANCEL comment
+e08ef118407200caf07a464a088301ee912f90e0 NFS: Rename struct nfs4_offloadcancel_data
+83a1e3e90fc7af1ac5205c75f5f609a68c71d48f NFSv4.2: make LAYOUTSTATS and LAYOUTERROR MOVEABLE
+69848c47b8edfbe2668443d91afc76c61550f6f0 sunrpc: add netns inum and srcaddr to debugfs rpc_xprt info
+8ce2eb413fee90ba5b2720bc1cf3c14babe3a8d3 SUNRPC: do not retry on EKEYEXPIRED when user TGT ticket expired
+3cb880c6d002d3f4dfa3f8e23fc5797714bba457 nfsd: fix uninitialised slot info when a request is retried
+6ea34cdd33120a84e72a6ffbd4c7b209fce88b02 sunrpc: clean cache_detail immediately when flush is written frequently
+090449adb056d8557b50513cafe84050ed205066 lockd: add netlink control interface
+552e5a9794ddc4d7ca976765f013fcf6fa978719 SUNRPC: Remove unused krb5_decrypt
+cafb73c11edd2c41b3597119bfcb513fd94cbea5 nfsd: adjust WARN_ON_ONCE in revoke_delegation
+1f6aaf81fb9f9d53c85de875e13947c96c6e769d nfsd: remove the redundant mapping of nfserr_mlink
+592ec68337c1cfa5d49e40abbf1ee68e25c7fb22 NFSD: Return NFS4ERR_FILE_OPEN only when renaming over an open file
+14ebfb444c89179529b7267071595f61fa6f0b61 NFSD: Return NFS4ERR_FILE_OPEN only when linking an open file
+ea5f38cce1428c261f927ee3578732fc144df61b SUNRPC: Remove unused make_checksum
+ee8c9b5b557e9f9f6779887dbeee088cee8142a4 NFSD: Fix trace_nfsd_slot_seqid_sequence
+fb346cda4941c244c0fa4fb156ff595bfc3ca5e2 nfsd: prepare nfsd4_cb_sequence_done() for error handling rework
+218548b0e61e0087401eecb641d9d65c533a9aa4 nfsd: lift NFSv4.0 handling out of nfsd4_cb_sequence_done()
+33398fde88b0e22be8c97e09644aab243207a70a nfsd: always release slot when requeueing callback
+4125e8240b33fb4a179b6b0eed2f236d5508aa2f nfsd: only check RPC_SIGNALLED() when restarting rpc_task
+9435bafb2f5a71a745a14fe6c5cfa375c7568d0d nfsd: when CB_SEQUENCE gets ESERVERFAULT don't increment seq_nr
+a74bdb5bfdb9f28f454271558100021747ae7968 nfsd: handle NFS4ERR_BADSLOT on CB_SEQUENCE better
+e1d62fd5baa9ef0961cab93f1ac55d08e31c9b1a nfsd: eliminate special handling of NFS4ERR_SEQ_MISORDERED
+45934b4e4a848a4ec80447ab8ff39f4077f324b7 NFSD: Fix callback decoder status codes
+c7eeff08778be86ad0ce307efcfdda7247a95ba7 fs: nfs: acl: Avoid -Wflex-array-member-not-at-end warning
+179cfe9cac6d88926e7242a4d1d58243732cdb6b nfsd: filecache: remove race handling.
+2f6c01d4dd3823f3a84d19acf8ca172290e1e0f2 NFSD: Re-organize nfsd_file_gc_worker()
+2460fcca0293c8e59f8edfb98c6aea7d8cf7f2f7 nfsd: filecache: use nfsd_file_dispose_list() in nfsd_file_close_inode_sync()
+8ec42bf0a28b646eaa29d331e957eb309f47b14a nfsd: filecache: use list_lru_walk_node() in nfsd_file_gc()
+4f824b5593624516c8caf1fafe792f1fcc901e2b nfsd: filecache: introduce NFSD_FILE_RECENT
+8c30578dec26a5980ea7b5f19ffef6281f0d52c5 nfsd: filecache: don't repeatedly add/remove files on the lru list
+b11a2ce1a59745d13fdc410a780ab8d28323a161 nfsd: filecache: drop the list_lru lock during lock gc scans
+5dc3bc8bac34ac1dec534d3d387aee24d030978c nfsd: prevent callback tasks running concurrently
+ba310e052a15eb6825ce572853f58d7129bfbb3a nfsd: eliminate cl_ra_cblist and NFSD4_CLIENT_CB_RECALL_ANY
+2d53e1f6ee6cbc0bf55312c15d96c513843488d1 nfsd: replace CB_GETATTR_BUSY with NFSD4_CALLBACK_RUNNING
+e1b0710b0724aa944982ccca27745612bf1255c2 nfsd: move cb_need_restart flag into cb_flags
+8caf36bf3cc31f7164b0ccb2d2ecb4dd8dabded4 nfsd: handle errors from rpc_call_async()
+dc768ac62165e90fd6f1ad6955c40074f149a58b nfsd: reorganize struct nfs4_delegation for better packing
+c7720bf1f6698eca5704776f9d552136a2a3ad25 nfsd: remove unneeded forward declaration of nfsd4_mark_cb_fault()
+3535c80a16cda9e1529a0e34104f113e5470f793 nfsd: remove obsolete comment from nfs4_alloc_stid
+3b500329d4ed717cfc1f9956b741cb5a6d0220f0 nfsd: use a long for the count in nfsd4_state_shrinker_count()
+581b97ebfddf29022a4f4518960c08261d25ae04 sysctl: Fixes nsm_local_state bounds
+9067d151b4882c3ce2c78bc2bb8c9bc01e109e63 NFSD: Add a Kconfig setting to enable delegated timestamps
+23e4f910261f969b839cfae1d34b9518ca2f3c6b fs: Introduce FOP_ASYNC_LOCK
+26a084774832a907a562fbc94045508ca51c9121 gfs2/ocfs2: set FOP_ASYNC_LOCK
+d607a69a5ac07ad7fd689b8a2b9a1678d2bcf18e NLM/NFSD: Fix lock notifications for async-capable filesystems
+bb8cd7bf9a6f471c2f715f8b655ff681d4f5c8c3 exportfs: Remove EXPORT_OP_ASYNC_LOCK
+808b889083c20ddd32912e3071d7052762c25049 nfsd: disallow file locking and delegations for NFSv4 reexport
+49e56d8e8c1196317e7bbe6730f66225eb3cb43c NFS: Implement NFSv4.2's OFFLOAD_STATUS XDR
+0b821e8f314fc6c40375dbbcfac6c33e82b57570 NFS: Implement NFSv4.2's OFFLOAD_STATUS operation
+55bd6880e17346ba025acaf093c77e4b1df0d920 NFS: Use NFSv4.2's OFFLOAD_STATUS operation
+154492adc87d655b7d1ed07e926bee7dae3c766d NFS: Refactor trace_nfs4_offload_cancel
+62c9b3c0cf2f07e6dad98f0d20ac332a6055d3df NFS: Extend rdirplus mount option with "force|none"
+dd483f3297609129231f7a95602c3a4dd46fe05b NFS: Add implid to sysfs
+8d8864c86541190e49bb3fc448894beda3ae2e84 sunrpc: Add a sysfs attr for xprtsec
+9b0a5019f72c27ef31de6498e985559d576e2952 sunrpc: Add a sysfs files for rpc_clnt information
+3103bc8b1d30b2fbaab00864b9d9daa5f06a1969 sunrpc: Add a sysfs file for adding a new xprt
+29b8ce80f76495f9c46f0ffef7c24d69a94ced8e sunrpc: Add a sysfs file for one-step xprt deletion
+fbd3aecde2c28488debb2bea582db2efbbc18290 NFS: Add a mount option to make ENETUNREACH errors fatal
+c866981bcc92afb5fdf8c9d3f73aed99196d787c NFS: Treat ENETUNREACH errors as fatal in containers
+d8985d2ec86c24247b44e265d1b3288feddb77f7 pNFS/flexfiles: Treat ENETUNREACH errors as fatal in containers
+e29a76b5de5ac8fc9c55e9d42614dd85adddc26b NFSv4: Further cleanups to shutdown loops
+d881a472a447fa1a0ae9edd02e4d9398d58abd20 NFSv4: clp->cl_cons_state < 0 signifies an invalid nfs_client
+87ebe70e01fdd3d15a415517d4418a9c9ff7dd7e SUNRPC: Don't allow waiting for exiting tasks
+0928a2ad4aecd28bd069a01b2240addf64e4ccef Add CONFIG_NFSD_V4_DELEG_TIMESTAMPS=n to default config
+fac7753216c2cf70a4bd4f67e6d731034e729964 Revert "sunrpc: clean cache_detail immediately when flush is written frequently"
+0fb8da998900f9298cdda6c706affd19f1881778 NFSv4: Handle fatal ENETDOWN and ENETUNREACH errors
+f73b25bc9398573c19158269f483ba60a7e2235b NFSv4/pnfs: Layoutreturn on close must handle fatal networking errors
+f00b3501b71d9e1ad4558a0b5eb9743070b588e9 pNFS/flexfiles: Record the RPC errors in the I/O tracepoints
+f868f43f106138b9f9130aa0de2524a2eeb36988 nfs: direct: drop useless initializer in nfs_direct_write_completion()
+8b557267d275e4a993b5ccab7989be64a8fe9130 nfs: nfs3acl: drop useless assignment in nfs3_get_acl()
+e9778a64480b1ff8ac55193df5a382f10de2216f NFS/localio: Fix a race in nfs_local_open_fh()
+8a41db0404818dc1f762bd06174e3453ea5cf959 NFS/pnfs: Fix the error path in pnfs_layoutreturn_retry_later_locked()
+4bd4e935417e1cfa0c4ec72a79958455158a4bf7 NFSD: OFFLOAD_CANCEL should mark an async COPY as completed
+815d03fb38f13ee1944e17ab76072614f2c8ad7c NFSD: Shorten CB_OFFLOAD response to NFS4ERR_DELAY
+18bef089ad1a3d863275a65044d59e7d34367444 NFSD: Implement CB_SEQUENCE referring call lists
+1dbd6b06fd1c66a11e74172a0af4907f60302f0d NFSD: Implement CB_SEQUENCE referring call lists
+c484821a410abfe93d1ae995d4b810fe12fca92b NFSD: Record each NFSv4 call's session slot index
+a460f3b425d54df24ef87ea4c1dca7259eaef4cd sunrpc: update nextcheck time when adding new cache entries
+18d591daa8c5923eefa34d9d299dc49ef6aecc33 sunrpc: fix race in cache cleanup causing stale nextcheck time
+0ce482393febc0223217eb54ec3e20f117f829c2 NFSD: Add /sys/kernel/debug/nfsd
+5372f44dd9a06690c88674499603293be3666f81 NFSD: Add experimental setting to disable the use of splice read
+e26c74c70edeb2d0978504c21a11cf3e2866ada6 nfsd: remove redundant WARN_ON_ONCE in nfsd4_write
+9d734be992a718a46e5c1340bd2a9a652484e09a nfsd: add commit start/done tracepoints around nfsd_commit()
+5c7c440547c85cd1c0e8ec56e51bbb6d66815f0d sunrpc: add info about xprt queue times to svc_xprt_dequeue tracepoint
+e53f804a5c118e585d45b3bb5c19d73744e4d2fe MAINTAINERS: Update Neil Brown's email address
+d0ce36ef301f5d9892ae84b950a7444825b5463e sunrpc: allow SOMAXCONN backlogged TCP connections
+5ae0269f37e04a1fd6e2ccc28f95b33b3f21ae3d nfsd: use SHA-256 library API instead of crypto_shash API
+fc02cb62e6e1e54327c72c4b6cc2c95f0badb54b NFSD: Use sockaddr instead of a generic array
+d50089b105202a3c948e3678cf66593406673028 NFSD: Add a Call equivalent to the NFSD_TRACE_PROC_RES macros
+c16cfeb24faa2f0ead07254ef4ef906a3d5647ed nfsd: add a tracepoint for nfsd_setattr
+4b22bc4ecab730737db97b3db23e404b35a12f8f nfsd: add a tracepoint to nfsd_lookup_dentry
+fd7e3b2f0f3d488aedfb85d006333469d5213d4d nfsd: add nfsd_vfs_create tracepoints
+b4414373ba86503570204fc5002b6ad420b360f9 nfsd: add tracepoint to nfsd_symlink
+63f809c01b84632bccb158ebd9657c77dc7a5ccf nfsd: add tracepoint to nfsd_link()
+35bde16c38f8c90a8cabc9e86cebe35162162802 nfsd: add tracepoints for unlink events
+86167f2fb96645196a734f9abadf7e22db412495 nfsd: add tracepoint to nfsd_rename
+f0b1b28833a9537296967df6628e6ca8bdae602f nfsd: add tracepoint to nfsd_readdir
+92b5be9838f4d6562d9f1923375f60e9ed20bd25 nfsd: add tracepoint for getattr and statfs events
+22f47414d2b59e0e492fc580cc97d7283623b39a nfsd: remove old v2/3 create path dprintks
+79b154d69f95c91677dffdcbbcdefb7cd958d961 nfsd: remove old v2/3 SYMLINK dprintks
+226abc621f4d0747318b7b980645fc4e8390cefd nfsd: remove old LINK dprintks
+71f18498f41077d7ff35e0bada6c63e93a9f5f28 nfsd: remove REMOVE/RMDIR dprintks
+afb3d02c608ff97c263b21e60cc5d02aa72dbf63 nfsd: remove dprintks for v2/3 RENAME events
+4cc097fbfc59cfe0f6e60f6de95c34fe1c051a1e nfsd: remove legacy READDIR dprintks
+778dbeb87db65025102e3cd492ce298ef9078616 nfsd: remove legacy dprintks from GETATTR and STATFS codepaths
+5e86221cd366447b07175d02d039e6842c3ca735 sunrpc: Remove backchannel check in svc_init_buffer()
+7d7cb914afaa14d6de89df7f8a7866681434a81e sunrpc: Replace the rq_pages array with dynamically-allocated memory
+c35ee3da05c86586453bae730f9207d555997434 sunrpc: Replace the rq_bvec array with dynamically-allocated memory
+522a3c01b607751c277f2aa97328bd6cc16b3966 NFSD: Use rqstp->rq_bvec in nfsd_iter_read()
+5a6108c6977ba2230ad720e81c55768feefe5335 NFSD: De-duplicate the svc_fill_write_vector() call sites
+cc693b9bbe0d25a9cf4641f9e3528374715306ac SUNRPC: Export xdr_buf_to_bvec()
+15f5e78065a5e05af219298ebdfbf038bb1f8a56 NFSD: Use rqstp->rq_bvec in nfsd_iter_write()
+20173918d06a7f71143ae0f21be0e951261d59f2 SUNRPC: Remove svc_fill_write_vector()
+a00879d9f89fba6df84b0618499e08a02cac6140 SUNRPC: Remove svc_rqst :: rq_vec
+3d83e4542b2f7a86499d83e690f6ccf6bda46cae sunrpc: Adjust size of socket's receive page array dynamically
+35e9536865631efebd56fb58f4dfe224bc839793 svcrdma: Adjust the number of entries in svc_rdma_send_ctxt::sc_pages
+fdc5683a02b028adc9a6142f1a127f9d37a07970 sunrpc: Remove the RPCSVC_MAXPAGES macro
+ba889fafc1deeea69c8f95a0fad62aa29e28f0ae NFSD: Remove NFSD_BUFSIZE
+ce2fa02190cb7b16f65948502f03800dfb4411b6 NFSD: Remove NFSSVC_MAXBLKSIZE_V2 macro
+a9cc7594e4211e22e1d52c31559a248d83cf24ec NFSD: Add a "default" block size
+8bc386bc14dfd24e079e408acffe9a0f039b8366 SUNRPC: Bump the maximum payload size for the server
+580d9f28a62499b87d9b69a9434ef2bb99877034 xdrgen: Fix code generated for counted arrays
+f44d3627ba32d34b8cf8a20fdc7cc3649c056901 sunrpc: implement rfc2203 rpcsec_gss seqnum cache
+9369f597ce531cdecb7d068a82a42017830a6e41 nfs: add a refcount tracker for struct net as held by the nfs_client
+293435932242ab28a1ba8f494b079f6337270974 NFS: Add support for fallocate(FALLOC_FL_ZERO_RANGE)
+53f44211697cab23571dfa578a270ccde4df4107 NFSv4: Allow FREE_STATEID to clean up delegations
+017edb407020a77095a44785a70113be756aab5a nfs: fold nfs_page_async_flush into nfs_do_writepage
+9b42bb191a68dcfe9294e0443d2628faaa55555c nfs: don't return AOP_WRITEPAGE_ACTIVATE from nfs_do_writepage
+95af68e549715f8b668d4c06c79a6b681ec747dd nfs: refactor nfs_do_writepage
+c9c7c91b95550edabe4457b7ff597fa04716f1fe nfs: use writeback_iter directly
+f88c48ccf40f7036f1a2c074f9a4995bbadcc089 NFS: add localio to sysfs
+ce78e857e640bade1f403d5f1c8a92358d6b3e2f pnfs/flexfiles: connect to NFSv3 DS using TLS if MDS connection uses TLS
+a51817bc9ad00763184f2cd70345d1f5ce17fca9 NFS: always probe for LOCALIO support asynchronously
+b931fb1f017219844e5427050c9c75dc45fea1c4 SUNRPC: Remove dead code from xs_tcp_tls_setup_socket()
+ff22b672a7bb1412de1b921230fff5687b3f3ccc sched: change wake_up_bit() and related function to expect unsigned long *
+26791dc66760e0296ccd510a1cca59f1b7675495 sched: Improve documentation for wake_up_bit/wait_on_bit family of functions
+3c5ce0eb37c1f8c250703563d45ffe4efb00ba84 sched: Document wait_var_event() family of functions and wake_up_var()
+491ba6b571c3fa28d684521989ac5453c07960ba sched: Add wait/wake interface for variable updated under a lock.
+73a5ed3acf27785e75861dbcd5741cc0bd0934f9 sched: add wait_var_event_io()
+c46d19fc322889a3e562464a22dd98a5a03a5651 softirq: use bit waits instead of var waits.
+ad44e6a24082ea4894f3bccb8b0f43568878f609 nfs_localio: use cmpxchg() to install new nfs_file_localio
+5bc4b0e7ab2728c22de7cb3f197271fe317d3352 nfs_localio: always hold nfsd net ref with nfsd_file ref
+b134bc2b16c3fe76d14949bd37b70a73c24120aa nfs_localio: simplify interface to nfsd for getting nfsd_file
+23f34ab33ee4de061628845724f09aa0e4ecf53f nfs_localio: duplicate nfs_close_local_fh()
+44ce9f5f408ad376584bc8f0a720945c0a11da37 nfs_localio: protect race between nfs_uuid_put() and nfs_close_local_fh()
+6ca8330cde8c143b77a5a6cbf6bc3c8ae52ef5e3 nfs_localio: change nfsd_file_put_local() to take a pointer to __rcu pointer
+15cbdd74dc15247daeba4357f9467001dbbed73a NFSD: Avoid corruption of a referring call list
+3332710e3d0b8a50886de5dc6b09efbb5c524d6d SUNRPC: Cleanup/fix initial rq_pages allocation
+9ecd23bdc16666afb45fe3f71d1eea358fccd6c2 sunrpc: fix loop in gss seqno cache
 
---===============7284952079477949014==--
+--===============1161219972378112804==--
