@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4957349777062829168=="
+Content-Type: multipart/mixed; boundary="===============8594849144745459526=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 02:50:08 -0000
-Message-Id: <179738940833.795521.16672834430619352106@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 02:50:10 -0000
+Message-Id: <179738941083.795620.6485369995904146584@gitolite.kernel.org>
 
---===============4957349777062829168==
+--===============8594849144745459526==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache
-    old: ee25373a114775858a963365ca2d2ecac519e55e
-    new: cd86dd7ef92f2d6a383ff2ec98ca5101f915de30
-    log: revlist-ee25373a1147-cd86dd7ef92f.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache-LOCALIO
+    old: c3a7d08773e7d2bbd32b8051ba6d0d44be987cd0
+    new: eb25078bed7377c0e76dc7322a9fc2c41c68fe5b
+    log: revlist-c3a7d08773e7-eb25078bed73.txt
 
---===============4957349777062829168==
+--===============8594849144745459526==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ee25373a1147-cd86dd7ef92f.txt
+Content-Disposition: attachment; filename=revlist-c3a7d08773e7-eb25078bed73.txt
 
 2023f634c27d9b9cad5ab8fda9e6a23b8b26d306 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
 feeefcc0df79adc279b23b55256e229c27acedd7 nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
@@ -128,5 +128,14 @@ f8ed0eb4e07f32e0d41c877bab85b80f683c90fe mm: move clearing the dropbehind flag o
 c965086d8f89298efe333eb5d22e5326ea072f87 fs: let a DONTCACHE writer that syncs the range itself skip the kick
 085ec58c15dc452b4d787568e8aa2de85e75f39c NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
 cd86dd7ef92f2d6a383ff2ec98ca5101f915de30 nfsd: fetch direct I/O alignment for files handed to the filecache
+f254cd326957118ef5056ea414951a3569b2a854 Merge branch 'kernel-6.12.113/nfs-testing-canary' into kernel-6.12.113/nfsd-testing-canary-dontcache-LOCALIO base
+174cece46ded857405c8003dff2281340ca734b0 nfs/localio: remove the localio_O_DIRECT_semantics documentation
+f77d89e3c6506b41390c81a11ef33c5828a52711 NFS: invalidate LOCALIO direct-write post-op attributes at completion
+1fe0f1fb80854a98247379eb280bcc0090872cdc nfs_common: share the direct I/O write split
+574462c98fd4a856f21d33196c023a0b6067679c nfs_common: share the rule for persisting a split direct write once
+fd18b2a5cb969941f4b90e23bf808ca5086ea7f4 NFS/localio: split direct writes using NFSD provided nfs_common code
+62b731df774330ae45b2b69db579cad1704f1097 NFS/localio: persist a synchronous direct write once, after all its segments
+19e106eca4cfaf3c81139b2ce3004e2384f504c4 nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+eb25078bed7377c0e76dc7322a9fc2c41c68fe5b NFS/localio: complete a direct write that shares a page before it returns
 
---===============4957349777062829168==--
+--===============8594849144745459526==--
