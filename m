@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1161219972378112804=="
+Content-Type: multipart/mixed; boundary="===============0562417602860893742=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:23 -0000
-Message-Id: <179745194357.1371705.8971649202714717298@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:26 -0000
+Message-Id: <179745194609.1371796.148361425998836467@gitolite.kernel.org>
 
---===============1161219972378112804==
+--===============0562417602860893742==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-thru-nfs-for-6.17-1
-    old: d2569ba6352573c2d4899e90437d4d73c8a3486e
-    new: 9ecd23bdc16666afb45fe3f71d1eea358fccd6c2
-    log: revlist-d2569ba63525-9ecd23bdc166.txt
+  - ref: refs/heads/kernel-6.12/dontcache
+    old: 8d6aa0fa1ed1aca3eefff034322fdbbee2f60fb2
+    new: 646fd33b89d792444029a23bf8c120bd32957a5e
+    log: revlist-8d6aa0fa1ed1-646fd33b89d7.txt
 
---===============1161219972378112804==
+--===============0562417602860893742==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d2569ba63525-9ecd23bdc166.txt
+Content-Disposition: attachment; filename=revlist-8d6aa0fa1ed1-646fd33b89d7.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -967,5 +967,32 @@ b134bc2b16c3fe76d14949bd37b70a73c24120aa nfs_localio: simplify interface to nfsd
 15cbdd74dc15247daeba4357f9467001dbbed73a NFSD: Avoid corruption of a referring call list
 3332710e3d0b8a50886de5dc6b09efbb5c524d6d SUNRPC: Cleanup/fix initial rq_pages allocation
 9ecd23bdc16666afb45fe3f71d1eea358fccd6c2 sunrpc: fix loop in gss seqno cache
+203dd8b97ca16e2c81f6981544e583e1b90682bf mm/filemap: change filemap_create_folio() to take a struct kiocb
+e30584a5feee3470e3bbb5bb7bc2df604b514dae mm/filemap: use page_cache_sync_ra() to kick off read-ahead
+5c624aa79c2e22074982556c0e4ac42051d4f955 mm/readahead: add folio allocation helper
+2587ab500aa8fe17c701dca3e506af9d5c76b480 mm: add PG_dropbehind folio flag
+f4dc025520a646dba0bd3650570b3e49752a5ba8 mm/readahead: add readahead_control->dropbehind member
+59698ea892698d24c04bda19cb1848e7c1dee08b mm/truncate: add folio_unmap_invalidate() helper
+0f2a48367b1e0f61fd149780529feee7ada4f06c fs: add RWF_DONTCACHE iocb and FOP_DONTCACHE file_operations flag
+b3f90e0125e673078652302e00f7018b59bca5fb mm/filemap: add read support for RWF_DONTCACHE
+be2a251582f1aa86a8d6a1781f664772fa782229 mm/filemap: drop streaming/uncached pages when writeback completes
+833d05ef426892b8ed291bab4c2ba67f770c190f mm/filemap: add filemap_fdatawrite_range_kick() helper
+39ef1faf788a099bc81d4a393f7f0922d522c246 mm: call filemap_fdatawrite_range_kick() after IOCB_DONTCACHE issue
+23b3c644c21d49fea41d70fad50e7b524c1de32f mm: add FGP_DONTCACHE folio creation flag
+84c1443f7df3620a500af5788addc33683d7f4b3 iomap: make buffered writes work with RWF_DONTCACHE
+800bf22c7ba74b1ce54bd46dad2d609cfe870486 xfs: flag as supporting FOP_DONTCACHE
+702e79e24662f225fc3270173a9b416e1235a349 Disable FOP_DONTCACHE for now due to bugs
+4ff59ad2ecf6dfad1ca7f58c089ea143eaa266a3 mm/filemap: gate dropbehind invalidate on folio !dirty && !writeback
+06123df8c5c44fbddbeeafa81694b76fac9a104d mm/filemap: use filemap_end_dropbehind() for read invalidation
+b2d0757103062e08e44831251c4b273e71ce8d72 Revert "Disable FOP_DONTCACHE for now due to bugs"
+764d8d2fd741ad4ed3cad0ca682bac8625dcd8e4 mm/filemap: unify read/write dropbehind naming
+dcbff18e15a8a9cb1f63e0e51f26919021b28cf1 mm/filemap: unify dropbehind flag testing and clearing
+77a740f525868fddfe4404af34dcd5d2f78e981f iomap: don't lose folio dropbehind state for overwrites
+8f1f92782a66290de2ccbc7414136d73450dffbb fs: reformat the statx definition
+1642277d590a6c80ba628452c4a5ff164ec2d196 fs: add STATX_DIO_READ_ALIGN
+96fb2aee0156ecc6ccf27d93b0ab048c30b00ef3 xfs: cleanup xfs_vn_getattr
+48ea7650355acac5dc64ff8754f746e06723e7e0 xfs: report the correct read/write dio alignment for reflinked inodes
+525c778c6faf1b40fd32bd5fc1b5d4db23ca56e8 xfs: report larger dio alignment for COW inodes
+646fd33b89d792444029a23bf8c120bd32957a5e mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
 
---===============1161219972378112804==--
+--===============0562417602860893742==--
