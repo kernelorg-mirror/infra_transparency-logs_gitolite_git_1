@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 16 Dec 2026 16:29:41 -0000
-Message-Id: <179743858100.1250723.12209922858676942672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
+Date: Wed, 16 Dec 2026 16:34:39 -0000
+Message-Id: <179743887987.1253307.14714680474551207247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/bpf/bpf
-user: ast
+repo: pub/scm/linux/kernel/git/boqun/linux
+user: boqun
 changes:
-  - ref: refs/tags/bpf-fixes
+  - ref: refs/heads/rcu-next
     old: 0000000000000000000000000000000000000000
-    new: ad8d126d24395eec9fb9ad20d82d68f2d4fb371b
+    new: 8ab80bc7905daba2856869bc8529af8196933a9a
