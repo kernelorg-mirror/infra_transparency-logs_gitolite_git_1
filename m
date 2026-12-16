@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4388285956185336681=="
+Content-Type: multipart/mixed; boundary="===============8034380199087837027=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:05 -0000
-Message-Id: <179745198590.1373426.874914829047096702@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:08 -0000
+Message-Id: <179745198839.1373574.13691325064736071290@gitolite.kernel.org>
 
---===============4388285956185336681==
+--===============8034380199087837027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,25 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next
-    old: 2225e5fc8001b5012fbb6a97bd81c1c5a08c7517
-    new: 5c4725e139506bb6e498c41220ae367dd0146899
-    log: revlist-2225e5fc8001-5c4725e13950.txt
+  - ref: refs/heads/kernel-6.12/nfs-testing
+    old: 2a40cc42f6fa3ea5da5eecd74cb845c0454ca878
+    new: f05b658ffb29cd9d580fa49124242398f1768bee
+    log: revlist-2a40cc42f6fa-f05b658ffb29.txt
 
---===============4388285956185336681==
+--===============8034380199087837027==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2225e5fc8001-5c4725e13950.txt
+Content-Disposition: attachment; filename=revlist-2a40cc42f6fa-f05b658ffb29.txt
 
-a80b3e6e8c293b166a0642186a3e27477932516c net/sched: fq_pie: clear memory_usage and flow backlog in fq_pie_reset()
-b00a464d4855aa1fdb6690293f48dfaab1ee3f59 gpio: loongson: Fix potential use-after-free on unbind
-792a1d6f58f99415f4d2ab75bdd23a7999ab5436 gpio: generic: add new generic GPIO chip API
-267ab51a41319fcecfcc51ccf4609d6692ea6210 gpio: sifive: use new generic GPIO chip API
-646a0b42a872a0f63795421b5ddd8080250df747 gpio: sifive: Unregister the GPIO chip on unbind
-5d6f747fe3945ff0fb92a4a6fd015f6c56a7cd39 gpio: xlp: Unregister the GPIO chip on unbind
-53c885cd7976a7c4881c72cbc1ae31a052b35696 net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
-760a1e46195cc28af66a526353122ce7237213c8 net/ncsi: bound channel walks by a valid Channel Count
 42dbe884404c3237d5fd71e182195762b713d3a9 virtio_ring: reject a split ring size that is not a power of two again
 6fed54a412189ac72621a7fe0296bbc21f9395d1 nvmet-fc: put queue ref after FCP IOD cleanup
 f734c243bfe5eba24967febf5bd5940ce0869b91 nvme-tcp: fix use of a released socket in nvme_tcp_poll()
@@ -1050,5 +1042,13 @@ d6b392563feebeaf779794932b3d061519e5c912 NFS: Return NFS4ERR_DELAY when CB_SEQUE
 2e6ea59cd9e012d944833487c8504aa8785a73e1 NFS: Require room for a result header before executing a callback
 2fe0913440eee26119e88626e10504e51a84dd14 SUNRPC: Bound a backchannel reply by its buffer length
 5c4725e139506bb6e498c41220ae367dd0146899 pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
+16f2881e02664b4cdee0ae76ed17e1e932b39438 pNFS: Fix use-after-free of layout header in pnfs_update_layout()
+0207966a4eed47d3135fa752b06b52907685b4eb NFSv4: Fix nr_active_delegations underflow on a duplicate delegation
+7a73038df6370d48b7fd23ffc69ea4ba2c926076 NFS/localio: complete a write outside of file_start_write()
+a30b7c76f2f5fbd747a89ad27b92e5ebf4bc9129 SUNRPC: Fix integer overflow in gss_unwrap_resp_integ() bounds check
+b90ca4cbd9d8e7462ec412d5db73b53764baaafc SUNRPC: Discard cached GSS sequence numbers on credential renewal
+9f96d6d249eedaaff65894406470b18b83691267 SUNRPC: Check a GSS reply body against the verifier's sequence number
+15a429fc891ea1b95c8b4bd4004ac4a2bf8d1f35 SUNRPC: Limit the size of a GSS reply checksum
+f05b658ffb29cd9d580fa49124242398f1768bee NFS: accept the 'nosoftreval' mount option
 
---===============4388285956185336681==--
+--===============8034380199087837027==--
