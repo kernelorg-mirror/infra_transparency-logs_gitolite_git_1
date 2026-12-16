@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1369916966419553540=="
+Content-Type: multipart/mixed; boundary="===============4146759066994431612=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 04:58:46 -0000
-Message-Id: <179739712672.864578.16682412186580718057@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 04:58:49 -0000
+Message-Id: <179739712989.864805.1129025810568566565@gitolite.kernel.org>
 
---===============1369916966419553540==
+--===============4146759066994431612==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS
-    old: cc30d257e912cd34434a16492ef560e5788b6c45
-    new: bfed1c27491549ff2d70e85ee389e8161a936c43
-    log: revlist-cc30d257e912-bfed1c274915.txt
+  - ref: refs/heads/kernel-7.3/nfs-client-transport-percpu-with-nconnect
+    old: 3a3feaafc635f9bb64b31e95ad85719fcf66eb78
+    new: 0fdce42c3b815c1078c634d56a192c4ed86adebf
+    log: revlist-3a3feaafc635-0fdce42c3b81.txt
 
---===============1369916966419553540==
+--===============4146759066994431612==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-cc30d257e912-bfed1c274915.txt
+Content-Disposition: attachment; filename=revlist-3a3feaafc635-0fdce42c3b81.txt
 
-d0d316b00ac1a5553a982efe9b4762f56f2bcd0e NFSD_TCP_WRITE_ZEROCOPY: round 137, the profile at iodepth 96
-c8fd1764ec68de98a4ddc8c9df645d5396c2b952 NFSD_TCP_WRITE_ZEROCOPY: round 138, the client's iostats per CPU: plan
-63216b818a8b22cbe86aa11c1f6593e3393309e3 NFSD_TCP_WRITE_ZEROCOPY: round 138, the A/B and passes
-085aee3873de3efe33522abf27faa21ea52696c4 NFSD_TCP_WRITE_ZEROCOPY: round 138, P's READ pass again and a profile: plan
-9708a19624edebdfd845365c173222ed8e6c78ad NFSD_TCP_WRITE_ZEROCOPY: round 138, P's READ pass and profile
 d297181f703598bcd5af65b9430ff3a8529aa447 NFSD_TCP_WRITE_ZEROCOPY: round 139, the client's cross-CPU handoff: plan
 8983de7dfe863369d57e9f18d3c47fc132d99c58 NFSD_TCP_WRITE_ZEROCOPY: round 139, the trace
 f47a53b8436ad9573b086943051b14420789df3e NFSD_TCP_WRITE_ZEROCOPY: round 140, completing in the receiver: plan
@@ -1050,5 +1045,10 @@ a62a84bd6ba3b83246ac3698a9afb35ea07f5092 NFSD_TCP_WRITE_ZEROCOPY: round 264, bui
 331280cff0a07a5455c441a25fd224b1082dfb09 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig, find tardis2's data drives by serial
 a2fd5a9acc6e44b61c0b21c8f4e7596286ce023a NFSD_TCP_WRITE_ZEROCOPY: round 264, /hs/nvme6 and 7 swapped after reset
 bfed1c27491549ff2d70e85ee389e8161a936c43 NFSD_TCP_WRITE_ZEROCOPY: round 264, build 564 READ pass: 78.72
+dcdc8fb8585ac61a3f70543f5a66c4bd1ba1d46f SUNRPC: give each CPU its own transport under nconnect
+e68fb85b3dddac9a5ed3021b667f7252d241e339 SUNRPC: home nconnect transports on their NIC's NUMA node
+1d3b3dae024de2703b19ed70a449147c991aed73 xprtrdma: interrupt a transport's completions on its home core
+ce0291a3efee828377da425d4513e380a82b196d SUNRPC: home each switch's transports on distinct cores
+0fdce42c3b815c1078c634d56a192c4ed86adebf SUNRPC: Keep nconnect's balanced round-robin unless nconnect_percpu=Y
 
---===============1369916966419553540==--
+--===============4146759066994431612==--
