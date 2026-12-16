@@ -1,68 +1,94 @@
-Content-Type: multipart/mixed; boundary="===============3434670952393889036=="
+Content-Type: multipart/mixed; boundary="===============5861002081264093550=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 16 Dec 2026 10:09:35 -0000
-Message-Id: <179741577574.1025514.2515583280507690675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mptcp/linux
+Date: Wed, 16 Dec 2026 10:11:21 -0000
+Message-Id: <179741588197.1027600.8441515995099841088@gitolite.kernel.org>
 
---===============3434670952393889036==
+--===============5861002081264093550==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: peterz
+repo: pub/scm/linux/kernel/git/mptcp/linux
+user: matttbe
 changes:
-  - ref: refs/heads/perf/core
-    old: 9ab83cacdf4ce4e00c2240dd2e748166f6132b89
-    new: d3d51ef346fbc48a34b08a2e551a1fcb0bff7a52
-    log: revlist-9ab83cacdf4c-d3d51ef346fb.txt
+  - ref: refs/heads/export
+    old: e8e981b78338a43f9d7069a4b093c7f1c546b64e
+    new: 2db5771b809e04de91aa8219ec024092860b4ad5
+    log: revlist-e8e981b78338-2db5771b809e.txt
 
---===============3434670952393889036==
+--===============5861002081264093550==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-9ab83cacdf4c-d3d51ef346fb.txt
+Content-Disposition: attachment; filename=revlist-e8e981b78338-2db5771b809e.txt
 
-ac354a8107dc97a7712df4f564a29e8ba4ceb8fa perf/x86/intel/uncore: Add Granite Rapids CMS PMU support
-bdcfc2dfe8af3cdf6233b3b060b6e5441834c7f1 perf/x86/intel/uncore: Fix PCU filter band mask calculation
-71c0c3c751f655a264a74183d2e34271a191c857 perf/x86/intel/uncore: Fix ICX UPI and M3UPI box control offset
-defc244911252a07f4eefbdaefba4def3134ed33 perf/x86/intel/uncore: Replace CTL_OFFS8 box flag with type flag
-ca691072f9d2b4f8a3c7dd53d3c02250ffe32a01 perf/x86/intel/uncore: Fix DMR MMIO counter control stride
-7f8557968ae07441882246cb8c1705cd19ee6ee9 perf/x86/intel/uncore: Drop spr_uncore_mmio_ops for generic MMIO
-5c895a552469ff2eae177fe70aad41e670dc0b50 perf/x86/intel/uncore: Fix SPR/EMR/GNR/SRF IMC and HBM event formats
-9e8faef39d1337f653916221a0e028da3da8ceb8 perf/x86/intel/uncore: Program upper dword in generic ops
-ea4b77e88001c3a7863c58615771e0b8a5650177 perf/x86/intel/uncore: Drop spr_uncore_pci_ops for generic PCI
-7314eb3e66b76c78e9cd6c81fffec52bc1684a73 perf/x86/intel/uncore: Drop redundant SPR_UNCORE_PCI_COMMON_FORMAT()
-d107d2db2ae2c853c2751736c3f2710964d80fe5 perf/x86/intel/uncore: Fix SKX/SNR/ICX PCI extended umask truncation
-5b9237817461a0c7f31e3842e9674f6c57f88ae8 perf/x86/intel/uncore: Program SNR PCIe3 upper filter before enable
-1da31e390ff7a679247c4fe2cae9f87793fd93c5 perf/x86/intel/uncore: Consolidate SKX, SNR and ICX PCI uncore ops
-a4427c6ac25a13b53c150d57c2320a916281fe1b perf/x86/intel/uncore: Fix DMR IMC threshold field
-61917e96cb3127828a9c8c2a455fbae5af8c0a5d perf/x86: Disable LBR if x86_pmu.lbr_nr exceeds MAX_LBR_ENTRIES
-308e2d835a2bf3c004b6fb6af876a91665917b8d perf/x86/intel: Validate LBR XSAVE state before updating LBR stack
-75120b08b5ad03a16c0d5cbdab2628abacae5d32 perf/x86/amd/lbr: Limit branch snapshots to valid entries
-459416c128f7b99d836ed696485c6e808495d92b perf/x86/intel: Limit branch snapshots to valid entries
-767159418d76655d965d15f1f2ac237c1c35d267 perf/x86: Add lbr_enabled to track LBR state
-0a54269d9dd810b5afaf1b42c9e089a5f512e4fe perf/x86/amd: Avoid re-enabling PMU and LBR for BPF when disabled
-0500e0a230de0a605e0baaf9a964cdf3e0b079a1 perf/x86/intel: Add helper to enable PMU without LBR
-023dbef85f72d12b4530cd9a955979a42178b521 perf/x86/intel: Avoid re-enabling PMU and LBR for BPF when disabled
-97300ff89a8e59254fc032176558ede0cd62969e perf/x86/intel: Keep LBR frozen throughout PMI handling
-5d282bc676dba0333919e496172a5ca0c939d8ea perf: Add counted-bounds tracking for perf_branch_stack
-bbaee7c88a6327f27907b78c2e1f668acd6fb5fd perf/x86/intel: Allow LBR read helpers to operate on explicit stacks
-430ab0c79a6958c749e0492196117165fdc2229d perf/x86/intel: Use a dedicated LBR stack for BPF snapshotting
-3149b710c99f51106b750ed5d4d2c0978ade1fac perf/x86/intel: Always snapshot live hardware LBR state for BPF
-fc4fffa36dc584b6d1870cc85f43aa48841fe75d perf/x86/intel: Account lbr_pebs_users for arch-PEBS events
-6f5aeaf0f89d219c5e6b5b5fed6f9bbf5811f390 perf/x86/intel: Set PERF_EV_CAP_SIBLING for pure branch counter events
-528fd405d2604c0158163fae7fef12c8c80f95c7 perf/x86/intel: Account LBR user counts for pure branch counter events
-94a87618147c38b707af9892c61bf7813a5d45ef perf/x86/intel: Refresh LBR stack for non-PEBS LBR events when needed
-ee3e19e7f779ece55462919247922f0bf61361f3 perf/x86/intel: Fix draining of un-overflowed PEBS buffer in PMI handler
-2b3f361d2b1bccbc60725d4c503be2063d1a528f perf/x86/intel: Drain PEBS buffer for branch events with PEBS LBR users
-85868c7179ec47a9f658b3e14428f325b69d4a8e perf/x86/intel: Clear raw LBR counters in the LBR stack
-13358c649a350a25f743752c5650c5a9dbad0848 perf/x86/intel: Refresh LBR stack for LBR counter events in PMI handler
-5ca9af74a9d67a603265222586963c0a84567470 perf/x86/intel: Pass LBR stack size into intel_pmu_store_lbr()
-f0f87ca3f4cd9be35124396210c9a1ec3a904e29 perf/core: Don't mutate shared branch stack depth
-d3d51ef346fbc48a34b08a2e551a1fcb0bff7a52 perf/x86/intel: Fix incorrect PERF_METRICS overflow bit clearing
+89398dd0e3e5f7f8f92b811c6552d390e625cee6 DO-NOT-MERGE: git markup: net
+1de0c9bd0b77f938685b411de36bfd7c34c515a5 DO-NOT-MERGE: git markup: fixes other trees
+1fce8857ddfec95c1819f7698b772f564a326c15 mptcp: exclude MSG_PEEK from receive buffer autotuning
+851b8e4d22bebdce85703e67dc7610073029e0aa mptcp: pm: work on a copy of the received RM_ADDR list
+30844ad96caf05432bb98aac83ddca97099a573c mptcp: pm: don't drop an RM_ADDR behind a pending one
+14dbd4e9e5887029c8aee751b580b2adc24dddad mptcp: pm: don't drop an RM_ADDR because of an ADD_ADDR
+129b021132e28495cfbfb752a60bba492fbdf368 mptcp: pm: keep an RM_ADDR when computing the MSS
+f4f3e71bad6904be23cfb860b32bc91268156f8b mptcp: force the charge for the first skb of a subflow
+f00fcf4b6b1cffea951f751db4a8ff1e29ecb6db mptcp: let TCP send orphan data after fallback
+f65890238e65e360c315aca6e5f6cae694fb1f88 mptcp: set SEND_SHUTDOWN on close by an sf error
+a851046a215fbd6ba4a01ec86c91a86b207ac507 mptcp: process a DATA_FIN received with old data
+b91567b2a2e1649835de786469bc96c7d0e7cb0b mptcp: no sf left: process pending MP_FASTCLOSE
+6b074636b7f6c6c1c062b3ba1945e0f64e45dba0 mptcp: no sf left: process pending DATA_FIN
+58f0e3129772c745da16ff6aa4ddddb4b34fed59 mptcp: process pending close events at accept()
+ec2658edaa8f42c4cc4b53660a82ad66232ecda7 mptcp: report errors received before accept()
+36bebbc211d9dba054315cd698998f486e3e19f4 mptcp: clear sk_err on connect(), as TCP does
+64fbe94ed2966571df56d8b04b74c911df707eeb mptcp: clear DEFER_CONNECT on disconnect
+1dfd79f7c84a5b737db3a72b21b1ca7621ebd238 mptcp: report sf aborts during deferred connect
+40b0f2eb2a3b366a826d3728af1474cffcec2991 mptcp: no fastclose reset from SYN_SENT subflows
+97782fa34d435b88eeb147ea9f245a0d926a5892 mptcp: fastopen: keep listeners and connections
+3c95443acbddc96b739da038f001205552459a48 mptcp: don't inherit fastopening from a listener
+a39e949f88518fd6e5e3695fc59871b62bba8632 mptcp: pm: kernel: count endpoint listeners as sockets in use
+d8d56595eae2739ec2707972a0978e0fb11737fe mptcp: count a listener once when listen() is called again
+4a3aeac83024240ad65a6640f6fc9d32937d806f mptcp: keep room for infinite map after fallback
+23d3232adeea9ed956c7b921eb7df14b3c5f735e mptcp: pm: kernel: don't count signal+subflow ID 0 endp
+696462c63d8eec02fb565b18d032dfaed5e0c4eb selftests: mptcp: join: check re-adding signal+subflow ID 0 endp
+7d3d64e74e7f8f2b56079a590af8a12dc38d3c96 mptcp: don't charge a subflow twice when it joins during accept()
+565cbd512ba2cf1ba6a750472d6983e273b4ac79 mptcp: continue the last mapping after a fallback
+1399831d1d665cde74fae504790bd4f06667bb7c mptcp: fix TFO SIOCINQ overflow in mptcp_inq_hint
+179547038e6660599c09154ffa291f8d717f19e5 mptcp: options: avoid reading past short options
+e0a85d59180bce445e29614acd4d21de3c4f3a7b mptcp: pm: in-kernel: fullmesh: skip closed subflows
+5d1839a436370fb0b99e321bd05b6dd14cb33f68 selftests: mptcp: join: re-add the initial subflow endp with fullmesh
+e0838c9f383e9044162256dec251811ef9fb91b0 DO-NOT-MERGE: git markup: fixes net
+a45933001e2886e1478f9bdcf5368f7e888d03e8 DO-NOT-MERGE: mptcp: add CI support
+c8ce5aaae8fb56450ea8d21b6c7a77850518134d DO-NOT-MERGE: git markup: end common net net-next
+d21b39d8088227cfd829f9ac3cf0a41e03dcfbb6 TopGit-driven merge of branches:
+242991fc7df81e46a0161b76cb25850bc4be4597 DO-NOT-MERGE: git markup: net-next
+f258a9198b1a59f18c41c2b90168cd360c7a7289 DO-NOT-MERGE: git markup: fixes net-next
+1e9af932593c03f6c9018382a896ed406eae3e75 mptcp: pm: init and release mptcp_pm_ops
+6127fbd456dd5c0f80639405260af6f57e8e3d72 mptcp: pm: add get_local_id() interface
+db1d82bb5a9a85cd3f9bd31a1dad2f43faae8088 mptcp: pm: add get_priority() interface
+7beb26034a71c106a69d19b53fb9817418b04ebe mptcp: support MSG_ERRQUEUE on the parent socket
+67c4671b09a3ff0054a62924a531feee10842c04 mptcp: sockopt: factor inet_flags propagation into a mask
+d53e1820f13a50c7dc6a1440f35bf656be1f75b0 mptcp: propagate RECVERR sockopts to subflows
+60edb60e46dd18db1038a0e96e055bdb3bb13bef selftests: mptcp: cover IP_RECVERR sockopt propagation
+f00def2853c976b6f900ef3f85093f09691ba9c1 mptcp: add missing memory barriers for rcv_data_fin_seq
+beba7c0dbf68d888d68e0160b17ef7a81fa926d3 mptcp: add mptcp_inq() for SIOCINQ
+c556bd963703de57edab55e999f6bb642640125a mptcp: use SOCK_DONE in mptcp_inq_hint
+ba8b816e7e03d93e97112bd9bdb6131dad1dff90 DO-NOT-MERGE: git markup: features net-next
+bab311597993a8db999edeabc74600c70c051df1 DO-NOT-MERGE: git markup: features net-next-next
+1657c493f4eb7760a85c08e5ec79ca08c10fcfed bpf: Add mptcp_subflow bpf_iter
+927501e71a00afac8ff95bf3603f16124458f00a selftests/bpf: More endpoints for endpoint_init
+535133108d169b8ccde6a764b2e321d14be96f69 selftests/bpf: Drop cgroup_fd of run_mptcpify
+a87f3cc5655f37dba1126dfadd21fffda32e6669 bpf: Add mptcp packet scheduler struct_ops
+b044bde107ab38bffffd44bbc553ac9452d76503 bpf: Export mptcp packet scheduler helpers
+92df7778ca039f32f460593e22d579a27352ee5e selftests/bpf: Add bpf scheduler test
+3e7c39a124c356ab6954883479c844c05eff49e3 selftests/bpf: Add bpf_first scheduler & test
+d2f85faddc52cd0fe9832ddee66d2410b8588284 selftests/bpf: Add bpf_bkup scheduler & test
+b79b1102f7ca2032f8120403c7a0f90b052c8c0b selftests/bpf: Add bpf_rr scheduler & test
+b525d096da76b647aec7d175b3bc44b4bf51d3b8 selftests/bpf: Add bpf_red scheduler & test
+1f52688538496713c2fda47a2fe6dbd558f599d9 selftests/bpf: Add bpf_burst scheduler & test
+29736f0d238c47c938192612b0db7840948ee3e8 DO-NOT-MERGE: git markup: features other trees
+fa21fc7112051c1421e686960b94c911bd8e176d DO-NOT-MERGE: mptcp: improve code coverage for CI
+2db5771b809e04de91aa8219ec024092860b4ad5 DO-NOT-MERGE: mptcp: enabled by default
 
---===============3434670952393889036==--
+--===============5861002081264093550==--
