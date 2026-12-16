@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8034380199087837027=="
+Content-Type: multipart/mixed; boundary="===============2974430830883689843=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:08 -0000
-Message-Id: <179745198839.1373574.13691325064736071290@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:10 -0000
+Message-Id: <179745199091.1373666.15995734880657922348@gitolite.kernel.org>
 
---===============8034380199087837027==
+--===============2974430830883689843==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-testing
-    old: 2a40cc42f6fa3ea5da5eecd74cb845c0454ca878
-    new: f05b658ffb29cd9d580fa49124242398f1768bee
-    log: revlist-2a40cc42f6fa-f05b658ffb29.txt
+  - ref: refs/heads/kernel-6.12/nfs-testing-canary
+    old: 8b9bcb751c8c53bd0a4cf401c335a89db6fdd923
+    new: 1cc700f0e8cd5ef70616a09855662a00a7317b57
+    log: revlist-8b9bcb751c8c-1cc700f0e8cd.txt
 
---===============8034380199087837027==
+--===============2974430830883689843==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2a40cc42f6fa-f05b658ffb29.txt
+Content-Disposition: attachment; filename=revlist-8b9bcb751c8c-1cc700f0e8cd.txt
 
-42dbe884404c3237d5fd71e182195762b713d3a9 virtio_ring: reject a split ring size that is not a power of two again
 6fed54a412189ac72621a7fe0296bbc21f9395d1 nvmet-fc: put queue ref after FCP IOD cleanup
 f734c243bfe5eba24967febf5bd5940ce0869b91 nvme-tcp: fix use of a released socket in nvme_tcp_poll()
 a3c796c69bbbeb372201c0250381074fce9945f0 nvme-auth: validate DH value length when reusing a group
@@ -1050,5 +1049,6 @@ b90ca4cbd9d8e7462ec412d5db73b53764baaafc SUNRPC: Discard cached GSS sequence num
 9f96d6d249eedaaff65894406470b18b83691267 SUNRPC: Check a GSS reply body against the verifier's sequence number
 15a429fc891ea1b95c8b4bd4004ac4a2bf8d1f35 SUNRPC: Limit the size of a GSS reply checksum
 f05b658ffb29cd9d580fa49124242398f1768bee NFS: accept the 'nosoftreval' mount option
+1cc700f0e8cd5ef70616a09855662a00a7317b57 SUNRPC: Splice a request's pages into the TCP socket
 
---===============8034380199087837027==--
+--===============2974430830883689843==--
