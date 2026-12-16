@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3169550562306095764=="
+Content-Type: multipart/mixed; boundary="===============9071626581832872746=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:38 -0000
-Message-Id: <179745363842.1394337.1932125870152331328@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:41 -0000
+Message-Id: <179745364165.1394410.2138077571304956019@gitolite.kernel.org>
 
---===============3169550562306095764==
+--===============9071626581832872746==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/trond-nfs-next-svc
-    old: f08ca7d2651cf123f9d8f667f1794cc23352baad
-    new: dd66fae9b5bacf0cc7ff173e2c765195a5627e81
-    log: revlist-f08ca7d2651c-dd66fae9b5ba.txt
+  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
+    old: 9429cf1830082782aeb3169e9d26bb7143dc095b
+    new: c4db1ecc794373b4ae9fae618b0f0cc93518e896
+    log: revlist-9429cf183008-c4db1ecc7943.txt
 
---===============3169550562306095764==
+--===============9071626581832872746==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f08ca7d2651c-dd66fae9b5ba.txt
+Content-Disposition: attachment; filename=revlist-9429cf183008-c4db1ecc7943.txt
 
-35e9d2de501fafcff1b038796a3635de343a0b72 io_uring/openclose: allow an empty path with O_EMPTYPATH
-988ff2c644f93b0fecda889a268537336190b85a io_uring/bpf-ops: validate loop_step before registration
-cb7797053e81c7e0a76c279991ddcf1d6c0d9f4c io_uring: close poll activation race when enabling rings
-da60a73b1c861cf969274a7b545b01a970af8b7b io_uring/cancel: arm local work wakeups only for submitter
-beacf0e49b4c77c3c10b7cb84e07546309ba68f1 io_uring/zcrx: don't sync dma-bufs
-f2205f9d71977ac712a9a9b3f30c63b9017e1433 io_uring: enforce task restrictions on blind MSG_RING
-3a2d4ec62fa840d78bffea9197b75dce67caf31e KVM: arm64: vgic-its: Stop the VM when handling MOVALL
 3154ba22df50a5a7c88d03e80e166b7e5e088134 KVM: arm64: vgic-its: Bound PINTID during ITE table restore
 5be2d3c55e440d3da64f5ca9788e8b773cb39fbc irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
 aad148ea6e90a28a3325173770916fb0e2294379 KVM: arm64: vgic-its: Add signal checks in scan_its_table()
@@ -1049,6 +1042,13 @@ d3e35fbc181cde0f1f2c32c1945f7a60e99f2257 SUNRPC: Remove svc_sock::sk_bvec
 29aa6d0c1cc7e6bb15ca156f268a376fea7ff24d SUNRPC: Add svc_rqst_set_arg_len()
 c5e3ee8de2ff07ac7f872806043200e44a97c7f1 SUNRPC: Move the receive bvec iterator setup out of svcsock
 a474d2637544a4eab949c5f8301e54f3a26e0d36 SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
-dd66fae9b5bacf0cc7ff173e2c765195a5627e81 SUNRPC: Bound a backchannel reply by its buffer length
+aad28b5c3991bb5577e4ee70e4116eb6d4f6d9a8 ksmbd: fix named stream write and EOF handling
+df88ac963f7d1ae4463895274b82c2d68cc26b0b ksmbd: use the existing xattr name for a named stream
+1f89cc5c65b7fdedb996ac9d89cd851bd1b8defa ksmbd: look up stream size by exact xattr name
+1e9f46ce41a600d5964531f4758782233dc1ca53 ksmbd: return complete and aligned stream information
+25d019ef23ca98141898af786e454a0708daa7fb mm/shmem: honour F_SEAL_EXEC when an ACL is set
+f953d96cd202f31d25e9641ad28aad3bf4fc7ae3 fuse: preserve ENOTCONN after failed initialization and disconnect
+a96b13cc0e1e3857e4be4f78cc231f03cef67ea8 ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES
+c4db1ecc794373b4ae9fae618b0f0cc93518e896 ksmbd: pin parent dentries in SMB2 CREATE ACL path
 
---===============3169550562306095764==--
+--===============9071626581832872746==--
