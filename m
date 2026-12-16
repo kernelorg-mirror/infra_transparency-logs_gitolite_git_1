@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0833033200955096608=="
+Content-Type: multipart/mixed; boundary="===============4717237128735288339=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:41:12 -0000
-Message-Id: <179745367248.1395409.2772555012544335821@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:41:14 -0000
+Message-Id: <179745367474.1395476.2171326359016265393@gitolite.kernel.org>
 
---===============0833033200955096608==
+--===============4717237128735288339==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/changelog
-    old: d3399923cf37c88b3a95ddcac0bba39ef55eaeac
-    new: b1fcc040732c285e2ca09a64df1d7d9b63ae0577
-    log: revlist-d3399923cf37-b1fcc040732c.txt
+  - ref: refs/heads/kernel-7.3/baseline
+    old: 57abc21fc8b7703c234a04175be4c0efdf4c65fc
+    new: f80af8165743ffedeacd7aa8a49f0c1865199d84
+    log: revlist-57abc21fc8b7-f80af8165743.txt
 
---===============0833033200955096608==
+--===============4717237128735288339==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d3399923cf37-b1fcc040732c.txt
+Content-Disposition: attachment; filename=revlist-57abc21fc8b7-f80af8165743.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -539,16 +539,5 @@ a9702959f6f9e1c6f6800a2783c0364d775b0982 io_uring/memmap: fix non-compound alloc
 d88db0afbbce4f1e9d73fcd16ec4ed872b6a5bc5 Linux 7.3.9
 1942d801170e6a430d46771b7f6642d60b785f8a Merge tag 'v7.3.9' into kernel-7.3/baseline
 f80af8165743ffedeacd7aa8a49f0c1865199d84 kernel-7.3.9-0
-11bb1e4d0e21dfa174a9196f18808ff50b6e7c52 backfill redhat/kernel.changelog-9.99 updates from previous kernels
-1873f7e38a304a3858e5f837c43d29a8078ca60c backfill changelog updates from previous 7.0.10 kernels
-4264b12d4819909563897ef226f831fa74846ab8 backfill changelog updates from previous 7.1.5 kernels
-ae1364ca3775b682224951a2961569060cbda33f backfill changelog updates from previous 7.1.8 kernels
-07927b8cdb213a09a66d11759a6ce2f545aacefa redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-c1bb901cd9581b3b7f7a6647bdb89d052a61cf16 backfill changelog updates from previous 7.1.13 kernels
-fc4e1b441fd1785a1f57b734f892776c5befa898 backfill changelog updates from previous 7.3 kernels
-250e68438b7cae72d400189f87f1900a7703888e backfill changelog updates from previous 7.3.3 kernels
-c4c76875068a0ed0f0a9f041233bcaeaeeb43756 backfill changelog updates from previous 7.3.7 kernels
-0f82c64aaa04fd054dbf1dc78895430e2b4ca55c backfill changelog updates from previous 7.3.8 kernels
-b1fcc040732c285e2ca09a64df1d7d9b63ae0577 kernel-7.3.9-26
 
---===============0833033200955096608==--
+--===============4717237128735288339==--
