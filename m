@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
-Date: Wed, 16 Dec 2026 23:41:37 -0000
-Message-Id: <179746449790.1500525.9766134283391551573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Wed, 16 Dec 2026 23:45:55 -0000
+Message-Id: <179746475557.1502958.13417520430941932716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/driver-core/driver-core
-user: dakr
+repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: ebiggers
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 65d173a64233d323fe8f814c257b1e7ccb449e1b
-    new: 4a5312eee1d565fd5e31d9175e19927d873b483b
-    log: |
-         4a5312eee1d565fd5e31d9175e19927d873b483b checkpatch: Recognize __must_init as a type attribute
-         
+  - ref: refs/heads/crypto-pending
+    old: 0000000000000000000000000000000000000000
+    new: 41b18b42e34e6aae68a976378e303aad423f6922
