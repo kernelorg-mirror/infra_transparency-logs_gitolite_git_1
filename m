@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5401082488157325897=="
+Content-Type: multipart/mixed; boundary="===============7371465513331476276=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:17 -0000
-Message-Id: <179745361787.1393590.2045218059881936776@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:20 -0000
+Message-Id: <179745362045.1393653.6536149182745282714@gitolite.kernel.org>
 
---===============5401082488157325897==
+--===============7371465513331476276==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
-    old: ba796559e52cf051177f0f14c411389318295bfe
-    new: 35c236431697e486fe6444589e2e2dfc7f35062e
-    log: revlist-ba796559e52c-35c236431697.txt
+  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
+    old: 883d990ba932116058c0f721c02d16807b891d12
+    new: 845dd0a0d245992c4311bcc902eca4e3f8c5b38d
+    log: revlist-883d990ba932-845dd0a0d245.txt
 
---===============5401082488157325897==
+--===============7371465513331476276==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ba796559e52c-35c236431697.txt
+Content-Disposition: attachment; filename=revlist-883d990ba932-845dd0a0d245.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -870,5 +870,8 @@ ad7c8f957c1104f50474d765eb8cc8a1f844e804 fs: port vfs_*() helpers to const mnt_i
 f49e248ab225a45ddfed14299f98e51d801dec5a fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
 765b883da2cfdb12c4fb6cab9936a33feea62e3b fs: make nop_mnt_idmap and invalid_mnt_idmap const
 35c236431697e486fe6444589e2e2dfc7f35062e splice: emit a single fsnotify access event per NFSD READ
+357608121bfe83b58bc17aa70601588cd52385eb net: add sk_set_nospace() and sk_clear_nospace()
+735eb02f5eb1e960b8e74bef017c14a98d4fe4e5 sunrpc: use sk_set_nospace() and sk_clear_nospace()
+845dd0a0d245992c4311bcc902eca4e3f8c5b38d umh, treewide: Explicitly include linux/umh.h where needed
 
---===============5401082488157325897==--
+--===============7371465513331476276==--
