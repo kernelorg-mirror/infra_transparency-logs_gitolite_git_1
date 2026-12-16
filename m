@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2493771384362091071=="
+Content-Type: multipart/mixed; boundary="===============8382936389845972461=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:07 -0000
-Message-Id: <179745192746.1370762.14100409195377445825@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:10 -0000
+Message-Id: <179745193006.1371073.4784811381969505033@gitolite.kernel.org>
 
---===============2493771384362091071==
+--===============8382936389845972461==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/baseline-reverts
-    old: 174a6b7a6c455f161999bac0caea0118348e4102
-    new: 972bce198dc4daf78c1315c001b3f4d6ff993f47
-    log: revlist-174a6b7a6c45-972bce198dc4.txt
+  - ref: refs/heads/kernel-6.12/improvements
+    old: 5f5e550a30a72def3738b76ae804913bbb93fe0b
+    new: c15f118a9bf5381be18188a549ff655d9d7591f5
+    log: revlist-5f5e550a30a7-c15f118a9bf5.txt
 
---===============2493771384362091071==
+--===============8382936389845972461==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-174a6b7a6c45-972bce198dc4.txt
+Content-Disposition: attachment; filename=revlist-5f5e550a30a7-c15f118a9bf5.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -677,5 +677,28 @@ a8945a3abdb92a53dac1f7ed039eb636ab671d46 Revert "nfsd: widen nfsd_genl_rqstp add
 cc63a337c26a64da781fb901af762ba5d5bb2b6b Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 84b5d3a22546e95026aeb8e80fa612e9090b1f58 Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 972bce198dc4daf78c1315c001b3f4d6ff993f47 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
+6774326a9344fd2fe01243a0dce796c6de0960e7 redhat/kernel.spec: fix kernel_meta_package
+ba30cbf749a8eb855bb3beecb2a46cffb91ba77a redhat/kernel.spec: for .el8 verify that gettid() is missing
+025be2e09217c19da305be9a978c0551a6161c1b PCI: Batch BAR sizing operations
+d34290a8bd325ca5508c8053ef42a12cea6db3f4 PCI: Fix BUILD_BUG_ON usage for old gcc
+ef495a3dc25755742a0351e8110ad285af6b89f0 arm/bL_switcher: Use kthread_run_on_cpu()
+a2ab04c56a82ff13cf9cf959abfc5a08f1eaf09a soc/qman: test: Use kthread_run_on_cpu()
+c5d7451e4dc487fccb025e54f9ed2e9757c8a1ff kallsyms: Use kthread_run_on_cpu()
+3b923114591a1bde8a53c11805ba39a3bab4fafc lib: test_objpool: Use kthread_run_on_cpu()
+8b6b20d6ea27601e663d30611b8b20d90819e720 arm64: Exclude nohz_full CPUs from 32bits el0 support
+0abe68d48fa2279cf7d570e833465cb226fec6c4 sched,arm64: Handle CPU isolation on last resort fallback rq selection
+4b418e24705d3f3adc886883577127f9a7743284 kthread: Make sure kthread hasn't started while binding it
+a35e70c3d5c7ded6a88e552c15e9218b5bfaa755 kthread: Default affine kthread to its preferred NUMA node
+9c0e4b094b4df7f5291f3b8a3c824b3d6fece484 mm: Create/affine kcompactd to its preferred node
+cfa19d592aacc2ff34fcd41c813b7171953158a5 mm: Create/affine kswapd to its preferred node
+0827f89912c43d2b04d7f6a2b9fa5609f5f18b58 kthread: Implement preferred affinity
+f48dee2847c07e5341b2a9d8c6f1511b1400f465 rcu: Use kthread preferred affinity for RCU boost
+88d22d1492a8de9070ba288aa7ecf9221f6f1f51 kthread: Unify kthread_create_on_cpu() and kthread_create_worker_on_cpu() automatic format
+bb8e02480b6a799e9dfe5007e0f5eb167f5019cb treewide: Introduce kthread_run_worker[_on_cpu]()
+7f2643eec484c88101d841f842ddd5ee2c49c273 rcu: Use kthread preferred affinity for RCU exp kworkers
+a520a97c8c3aead3b99ad292dee27c7ae2d7c076 kthread: modify kernel-doc function name to match code
+c270fd5bda196cc0aec820c9d7868c0903906c6b crypto: x86/crc32c - simplify code for handling fewer than 200 bytes
+16775c9a0294fb7255f4fa1fa0dd076d1473cb54 crypto: x86/crc32c - access 32-bit arguments as 32-bit
+c15f118a9bf5381be18188a549ff655d9d7591f5 crypto: x86/crc32c - eliminate jump table and excessive unrolling
 
---===============2493771384362091071==--
+--===============8382936389845972461==--
