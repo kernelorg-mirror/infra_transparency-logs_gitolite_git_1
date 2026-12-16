@@ -1,21 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Wed, 16 Dec 2026 16:20:49 -0000
-Message-Id: <179743804988.1247056.17000545959269639304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
+Date: Wed, 16 Dec 2026 16:24:59 -0000
+Message-Id: <179743829902.1247843.5837691028661632448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pinctrl/intel
-user: andy
+repo: pub/scm/linux/kernel/git/broonie/misc
+user: broonie
 changes:
-  - ref: refs/heads/for-next
-    old: 94849e2fd360d626f7f95358cbc062bbc59ce321
-    new: 7f53e2ec00b6f0aa95a6771201b0884fbe84564d
-    log: |
-         b8438a50dffb934fef0772aad1cdbe8ca1df37d3 pinctrl: intel: Update the base clock for PWM
-         d7551eac49e0981f6f536d5414db1ae7d5c31b04 pinctrl: intel: Mask and clear interrupts before requesting the IRQ
-         7f53e2ec00b6f0aa95a6771201b0884fbe84564d pinctrl: intel: Restore HOSTSW_OWN of IRQ-locked GPIO lines on resume
-         
+  - ref: refs/tags/sent/20261216-ext4-kunit-no-rtc-f62cd568099c-v1
+    old: 0000000000000000000000000000000000000000
+    new: 6b73c4b0f756c1dd610a14a88499fece3097a7f9
