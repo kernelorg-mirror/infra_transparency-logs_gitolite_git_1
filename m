@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 16 Dec 2026 22:17:36 -0000
-Message-Id: <179745945628.1454587.3561587934320215514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Wed, 16 Dec 2026 22:22:36 -0000
+Message-Id: <179745975694.1457308.9609398649485350007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/soc/soc
-user: arnd
+repo: pub/scm/linux/kernel/git/qcom/linux
+user: andersson
 changes:
-  - ref: refs/heads/bmc/nuvoton-dt32
+  - ref: refs/tags/qcom-arm64-for-7.5-3-resend
     old: 0000000000000000000000000000000000000000
-    new: ab4a5520322a625b314febfd7d695424097fc2b2
+    new: a41839d37c9339d6873df3818e3623978bf95151
