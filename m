@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8685998357610036475=="
+Content-Type: multipart/mixed; boundary="===============5605169559455596786=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:13 -0000
-Message-Id: <179745199347.1373749.12535472190541433038@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:17 -0000
+Message-Id: <179745199780.1373917.6175601865926879774@gitolite.kernel.org>
 
---===============8685998357610036475==
+--===============5605169559455596786==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,54 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/block-DIO-alignment-fixes
-    old: 6b3f94da6c680a5589ab0adc77948cfaf5061e79
-    new: 46324d759cd9b6a3be2064ebd0b4f80dba10fdd0
-    log: revlist-6b3f94da6c68-46324d759cd9.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.18-3
+    old: 5b9056a3a93b96429680797b3a7db0e7fcc48078
+    new: 76bf3d84b6470fbdc78cbf25a0c9827534d4d66b
+    log: revlist-5b9056a3a93b-76bf3d84b647.txt
 
---===============8685998357610036475==
+--===============5605169559455596786==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6b3f94da6c68-46324d759cd9.txt
+Content-Disposition: attachment; filename=revlist-5b9056a3a93b-76bf3d84b647.txt
 
-1da09528a7b01934758588fb64b14832079a93b1 io_uring: make ctx->timeout_lock a raw spinlock
-37a05a41040d1889403853ebe6a008818e85d744 io_uring/timeout: flush timeouts outside of the timeout lock
-51ab8eb192c533fa3a21874016202e449d5bbe5d io_uring/cancel: always walk links under timeout_lock
-d99891e3fdd95cd7c5f327b579f481e8a6585697 io_uring/net: don't count the buffers of a send bundle
-c56482cf0a2653454f24ab0970f0340262b3f7ce io_uring/net: restore the cmsg buffer on recvmsg retry
-bb3d6b967c5dff81d2b67b85d105803873c84aa7 io_uring_poll: kill the no longer necessary barrier after poll_wait()
-5de55a293eb10c8f281e3c5a6267998a77bb283a io_uring: close poll activation race when enabling rings
-0982f3c6c027b1c29253da37d401b9d72738987b io_uring/cancel: arm local work wakeups only for submitter
-f3ab3c2e6a08087676e1a9362b2e22f92263522f ntfs3: fix OOB write in attr_wof_frame_info()
-d1845881c3dc4c1fdf4f255db1303d02bb266810 btrfs: fix barrier usage in btrfs_record_root_in_trans()
-850bfbad8aee6eabea9aadf88aea59824dbc570f RDMA/irdma: avoid use-after-free in icrdma_remove
-5f8a059b9086a394b7b5f0abd98f09ba82d4e1cc drm/vc4: Rebuild the V3D interrupt mask on every power transition
-04ae756fe5dc5b6392d886a302fdbc1a9775b005 drm/vmwgfx: reserve cursor MOBs before unpinning them
-2673c8e0a401783e073a41a0f6a15a260874c7d1 drm/xe: Unwrap sync fences before adding them as job dependencies
-e9e0dd07cd516b5be72bcd152a9a43df54712a0e hwmon: (nct6775) Fix target temp and tolerance for NCT6106/6116/6126
-b899bd8e0be0ea9d1c011714dfb5125dadcdbd6f tools/testing: include maple-shim.c in maple.c
-d5fc457358d3e0afa4c549d57cedab44e155c45e testing/radix-tree/maple: Hack around kfree_rcu not existing
-e159622b3856669c4dc63aeb722b426c15829db6 maple_tree: update internal warning and bug_on code
-4e99569a2e62c49a23fdf4dc2d1b2ec863597928 landlock: Fix layer composition of LANDLOCK_ACCESS_FS_REFER
-1dcb667e21a9c0565db5e81722074c8f62a80172 ipvs: skip cport 0 connections in ip_vs_conn_out_get()
-c6db7e8fc802771ae079bbd0e4bc07a1aa8ea84c mm: use folio_expected_ref_count() helper for reference counting
-63d60dc24f3ce2d956354365272c1dfa54578db6 mm/memfd: handle GUP pins more reliably when write-sealing
-092bab2b90b53ba7e76e918bb54261f0da4589b8 ring-buffer: Do not check si_mem_available() before deferred init completes
-1975dcde84d5a7c2724cb1f8d7be77757e4101cc riscv: mm: reserve the DTB before scanning reserved memory
-2e2f419474411045a9598d20b07d574e0d3eea5a riscv: signal: protect regs->status RMW from concurrent preemption
-74261f454198a123de5b437b82e05eced5f07da9 userfaultfd: clear uffd state in child PTEs if uffd is released during fork
-f81accadfe43eaf3c8301faf85d854673e4432f0 userfaultfd: validate the whole range before changing write protection
-6fd6a3f53bc3138ad7cf9865b6ddc25941d6349e nvme: convert timeouts to secs_to_jiffies()
-50ace8b07bf797baa3934b5495d154e99a5162f1 nvme: avoid wrapping admin_timeout and io_timeout
-38cb8671657fe048785d4a10c8d4cb3a000c046b net: stmmac: dwmac1000: stop hardware from dropping checksum-error packets
-f8ed7bbe646c99e4551db63f0e2312d5d19ff770 scsi: ufs: sysfs: Propagate runtime PM resume errors
-ffd01ad57bba75dd1ea4b68e462ea3c974f9fcf3 smb: client: fix busy dentry on unmount from persistent handle reopen
-eda5069e431a94121600f85284eb3388f23528a9 tracing/filters: Fix false success return in process_system_preds()
-22b6f7ba26ec7d38e310fb16af4a0a3b60836d4f smb: client: optimize referral walk on failed link targets
-588bddef17f26aa67bd6fda3d553e1962afc6c2f smb: client: don't trust DFSREF_STORAGE_SERVER bit
-a7ea48406bcf5aa5ce2287aca632e80df091604d smb: client: fix double conversion of DFS path in setup_dfs_ref()
-4606e9e25060f42b5f765568a56fb01ebe1c57db smb: client: convert path_consumed to mount charset units
 713e50b74baf49ca3c2f0a2c977eec4a1f44429d ASoC: amd: acp: fix PDM ring buffer address on ACP7.x resume
 9be324e4584f340c0acc51fc7a1286c539b44311 net: stmmac: drop the rest of the frame when napi_build_skb() fails
 20f18cbc15cad495e9c26d95324d2b00d3e6645c ALSA: pcm: oss: Refine slave hw_params after setting format
@@ -1038,17 +1001,54 @@ b7ff3205a1ae92e3cb09aec1bd79ea9646a28bb5 simplify vboxsf_dir_atomic_open()
 c476e2a8f7a67143f33723595021f2acdd5eadf2 simplify fuse_atomic_open()
 2b6a557954e6a13e5acbaee6fa49b4afcef9b522 simplify gfs2_atomic_open()
 3e54c1271aa1aabff42ed73686aa84605027aa14 slightly simplify nfs_atomic_open()
-cdbbd074266044d050c8fe8dc166f4b14a3251dc block: better split mq vs non-mq code in add_disk_fwnode
-155ea6fc56ba636e5ea4f3bb329249032e4af8cc block: limit disk max sectors to (LLONG_MAX >> 9)
-27e99d76f11b121cf6918274e5fe8aa0c366683a block: make segment size limit workable for > 4K PAGE_SIZE
-ef373ccb5af31fd1b50df3b3fe54f88aa0148896 block: rename min_segment_size
-55678a5da660f53ccfc5ec1ee0fa5d334cd74c50 block: use bvec iterator helper for bio_may_need_split()
-88a24ee8e98c4bad59b171e4709dba8353ffee73 block: don't initialize bi_vcnt for cloned bio in bio_iov_bvec_set()
-db8fbc601e6fa4cbb9ef7ecc3092b60e7b807b25 block: account for bi_bvec_done in bio_may_need_split()
-93a4a94b2fa5889953fcdb7c1b44acc912abe27c block: don't set BIO_QUIET for BLK_STS_AGAIN
-6befda4e414b63b7fa3186a34ccacd1a433f6677 block: add a bio_endio_status helper
-63a32c532c0370dfb00c8dc7040131af3e672ace block: check bio split for unaligned bvec
-300fad033256d7802f843333410a11ed45bf1ac2 block: use blkdev_iov_iter_get_pages status for errors
-46324d759cd9b6a3be2064ebd0b4f80dba10fdd0 dm-delay: do not round a short delay up to the next timer tick
+9903b8358a214a7c78095086c032826085ec4b1c timekeeping: Add interfaces for handling timestamps with a floor value
+8566a9166a0f18a44496d08ccd4085c7e14bf9ad timekeeping: Add percpu counter for tracking floor swap events
+b2c9478bd8d73f04565e33fbb5f46f63ebab0e49 fs: add infrastructure for multigrain timestamps
+6c5508c2713cef7496e102dc4044f8e8a394fe1f fs: have setattr_copy handle multigrain timestamps appropriately
+3ce030597ca6d4f670c03be81585a9a707a22655 fs: handle delegated timestamps in setattr_copy_mgtime
+39261053304adcbb6d7587f5480d68fa15aa6cc0 fs: tracepoints around multigrain timestamp events
+88775ace480f76a404a66212004fc002b1d5356b fs: add percpu counters for significant multigrain timestamp events
+b19452a427e30a24a80ae5d492c24d03435cdb04 Documentation: add a new file documenting multigrain timestamps
+c7062eff4a85cea44dac8dc5affd457c6e101061 xfs: switch to multigrain timestamps
+0925275aa83fa110e10d900b95ca3dfa5daf67f1 ext4: switch to multigrain timestamps
+9643dd64831f81c95e992fe42ccd17bb30f6eece btrfs: convert to multigrain timestamps
+a714745dd18559ff8ec345edcc771a012dbe9016 tmpfs: add support for multigrain timestamps
+f3ecf7a341b65f4dcce5f9834805b2ed952cec0a NFSD: Relocate the fh_want_write() and fh_drop_write() helpers
+51206f02a67795afbd36c39327343c4b354a8986 NFSD: Move the fh_getattr() helper
+43b78ea4ce500933de82312fa97e1c5e6ea31820 sunrpc: delay pc_release callback until after the reply is sent
+52df9b7e60e4b0abb07611e8ac9b5268086602f1 nfsd: discard nfsd_file_get_local()
+44c52c49df32dd54b5a48d42d77292e396d166ac sunrpc: Change ret code of xdr_stream_decode_opaque_fixed
+4183c88838a4d521d501a015bc627d3f64082b57 NFSD: Minor cleanup in layoutcommit decoding
+3f02b2e8bbd49d60b80c859db59fc505f24a806c nfsd: fix assignment of ia_ctime.tv_nsec on delegated mtime update
+931945066b32c710148c303cf2d3128cdd9a5716 nfsd: ignore ATTR_DELEG when checking ia_valid before notify_change()
+ce8d4786358a981f160ba58d691dbd314f73b689 vfs: add ATTR_CTIME_SET flag
+891c97818345149b2ad4b4a2c74fb0ee0e959522 nfsd: use ATTR_CTIME_SET for delegated ctime updates
+2e2e1a4c42f03facd8fbe93274d69a77285bb626 nfsd: track original timestamps in nfs4_delegation
+795e0876bd8147c36884c4284497ed66eec48196 nfsd: fix SETATTR updates for delegated timestamps
+53e66c478a2c65ed73b5b12cfbca1b4e1e96b1ca nfsd: fix timestamp updates in CB_GETATTR
+24672094290924383b9efb63718f7370f420e9b7 nfsd: freeze c/mtime updates with outstanding WRITE_ATTRS delegation
+d2c8bea28f791d7fcfd5df72d04f84220bf0b8d2 lockd: Remove space before newline
+b666647cdb4efbc9a312a62caeeda0aad8bb96ec nfsd: Replace open-coded conversion of bytes to hex
+fd27d0d5ed69af1ab14dab40081830dd7c7585f4 nfsd: Eliminate an allocation in nfs4_make_rec_clidname()
+6dcaa753ae41a51578e8143ea7d5cfeb136ad36a sunrpc: fix pr_notice in svc_tcp_sendto() to show correct length
+ddacfea67c52f1ca98bbdd9250e1977a9fd77651 sunrpc: eliminate return pointer in svc_tcp_sendmsg()
+62e0221fdf307eeaec16efd2996a3dc069a2f75b NFSD: Drop redundant conversion to bool
+ef0216bf4ab540ec4a0c9bcf53c05d08fa4293f9 NFSD: Delay adding new entries to LRU
+6c5f5bc153a4035feb7ce015d0692babd7ca0d7f NFSD: Reduce DRC bucket size
+95934121c56a45c565faba2470721a235da70776 nfsd: Don't force CRYPTO_LIB_SHA256 to be built-in
+2890f5528e655deb10090a92e435678e439955d2 sunrpc: fix "occurence"->"occurrence"
+6064f10f99cd58a1c7be8b7a40db91c45c337b90 NFSD: Disallow layoutget during grace period
+50479f34529663f6915aaa66e9e89de339821c5e NFSD: Allow layoutcommit during grace period
+eb6fb0d39510464bee0703a3b934e39e8029ff5e nfsd: delete unnecessary NULL check in __fh_verify()
+29414a20eac113863ca1f4408320a25aedd52cbe NFSD: Do the grace period check in ->proc_layoutget
+e9c4a46599d3024d3a394f2b8147f89785c0b18c NFSD: Add io_cache_{read,write} controls to debugfs
+42e94408d9f04786a3a40e91d64a8e397e767e88 SUNRPC: Make RPCSEC_GSS_KRB5 select CRYPTO instead of depending on it
+5074f76b240ef22bf41ab6624eab958dbb73500b nfsd: discard nfserr_dropit
+e1c148fe9f2b0116def9f6021484b749f7e10ce2 NFSD: Define actions for the new time_deleg FATTR4 attributes
+321ca27c343bf7d2667aa0b89539a7ad7ecf2174 nfsd: Avoid strlen conflict in nfsd4_encode_components_esc()
+d841de319041c305c711d45366e0c81d3be4a6e2 Revert "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
+eb1bd4195e9662c68c3c0156091f2241adcd4510 NFSD: Never cache a COMPOUND when the SEQUENCE operation fails
+9787ca9711074a04d7d386ee51b77e7430d818b1 nfsd: ensure SEQUENCE replay sends a valid reply.
+76bf3d84b6470fbdc78cbf25a0c9827534d4d66b Revert "SUNRPC: Make RPCSEC_GSS_KRB5 select CRYPTO instead of depending on it"
 
---===============8685998357610036475==--
+--===============5605169559455596786==--
