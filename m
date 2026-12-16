@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8342896898822738217=="
+Content-Type: multipart/mixed; boundary="===============6219664089093463573=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 21:15:01 -0000
-Message-Id: <179745570171.1417290.4389346713742259291@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 21:15:04 -0000
+Message-Id: <179745570474.1418745.3547517695964855678@gitolite.kernel.org>
 
---===============8342896898822738217==
+--===============6219664089093463573==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-client-transport-percpu-with-nconnect
-    old: 0fdce42c3b815c1078c634d56a192c4ed86adebf
-    new: f9870be44c1df1b767ff2eec17bd0c246516b7b5
-    log: revlist-0fdce42c3b81-f9870be44c1d.txt
+  - ref: refs/heads/kernel-7.3/xfs-IOLOCK-NFSD_DIRECT-canary
+    old: 2b5bc3f35ad8af3a76f5f43b2faa3903ba2b6827
+    new: 480d7f616620e6eb09dd092a7d78fc8564dfc4e1
+    log: revlist-2b5bc3f35ad8-480d7f616620.txt
 
---===============8342896898822738217==
+--===============6219664089093463573==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0fdce42c3b81-f9870be44c1d.txt
+Content-Disposition: attachment; filename=revlist-2b5bc3f35ad8-480d7f616620.txt
 
-f914401a8ee919bfbe97a6dadcb9576191e137ab NFSD_TCP_WRITE_ZEROCOPY: round 139, the client's cross-CPU handoff: plan
-9af09179fb0c0baca29b5b5e3fdd44408fd9675a NFSD_TCP_WRITE_ZEROCOPY: round 139, the trace
-1d44621564824438be2e67056a28ed89d35a7768 NFSD_TCP_WRITE_ZEROCOPY: round 140, completing in the receiver: plan
-0e7b9b8687a9c3d38f0dfd287a10c58ffb3d5470 NFSD_TCP_WRITE_ZEROCOPY: round 140, the runs: not on these READs
-e472820765a60001c7683a2c885821f80bb5ed4d NFSD_TCP_WRITE_ZEROCOPY: round 141, round 140 with its own mark: plan
 40ac21765cb11be4cc7b065fc180402a2cb2222b NFSD_TCP_WRITE_ZEROCOPY: round 141, the runs: on the path, no gain
 bd96a32ca2fc8dcf35c60933b2ebfacc06b2390d NFSD_TCP_WRITE_ZEROCOPY: rounds 140 and 141 dropped: the lessons learned
 947a3ec5096849e6b07c38ba0709b743929713e3 NFSD_TCP_WRITE_ZEROCOPY: round 142, the client's CPU a READ: plan
@@ -1050,5 +1045,10 @@ d14e23b3c36d9990c325fcb9b15b786152a54cf9 NFSD_TCP_WRITE_ZEROCOPY: round 264, bui
 2fdbb966e2c83c0d32db7bb8bf5c5bfe80fedee0 xprtrdma: interrupt a transport's completions on its home core
 dbbe8cd89399f68b3bfd043d6cac39ae96e091d3 SUNRPC: home each switch's transports on distinct cores
 f9870be44c1df1b767ff2eec17bd0c246516b7b5 SUNRPC: Keep nconnect's balanced round-robin unless nconnect_percpu=Y
+6056d554a1521dd0a6965f8e45cedd0f50c2aaad xfs: let IOCB_NOSERIAL buffered writes run beside each other
+f7437d4084dec887d5c0de2b692e5cba38911dd6 nfs_common: keep a direct write's middle on block boundaries
+b53d311d2b100be05e9f8d3e744e047a0d5b69bf xfs: wait only for overlapping IOCB_NOSERIAL and sync direct writes
+9adac9fb03f03747ef38f610962d73b0ce9aeeaf xfs: add a noserial_range knob for A/B testing
+480d7f616620e6eb09dd092a7d78fc8564dfc4e1 xfs: make the noserial knob three-way, with a serial mode
 
---===============8342896898822738217==--
+--===============6219664089093463573==--
