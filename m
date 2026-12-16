@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7192336221293760921=="
+Content-Type: multipart/mixed; boundary="===============0842703309816220974=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:54 -0000
-Message-Id: <179745197433.1373038.11629742831173999049@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:56 -0000
+Message-Id: <179745197686.1373118.11526632588044839378@gitolite.kernel.org>
 
---===============7192336221293760921==
+--===============0842703309816220974==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
-    old: 4d2b52ce37195a9e2c9555b2b4f276a5b2181b7e
-    new: 72cce36b415d0c0bc95ec5d7de61f90e240e8f9c
-    log: revlist-4d2b52ce3719-72cce36b415d.txt
+  - ref: refs/heads/kernel-6.12/nfs-fixes-from-stable-baseline
+    old: 745e65e20c2e0c15db42bd6229556c33ef72d0ab
+    new: e3cb2c770ad7b71ff2d601e30d08ee54c827fc0d
+    log: revlist-745e65e20c2e-e3cb2c770ad7.txt
 
---===============7192336221293760921==
+--===============0842703309816220974==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4d2b52ce3719-72cce36b415d.txt
+Content-Disposition: attachment; filename=revlist-745e65e20c2e-e3cb2c770ad7.txt
 
-3df9a149905ab373eb5f323bf8ba4c746d433ce8 selinux: initialize sport/dport in __ad_net_init()
-5fda5e28e4a8d17fa63eda3a0ec09afac4c2eace Bluetooth: RFCOMM: serialize RFCOMM_CONNINFO dlc->session dereference
-d5b84a594faaaa61b7f0797a78a5f574261ba909 ata: libata-core: Disable LPM on ADATA SU650 with firmware XD0R3C0F
-383169a53f9beb16af1ecce722117020dbdae1d6 ASoC: amd: yc: Add DMI quirk for MSI Crosshair A16 HX D8WGKG
-1bf26f782a02ab031ad4284995fe9da1abed5a61 ASoC: nau8822: reprogram PLL after it has been disabled
 17a586d2da5e731072c1ca61a45f51eb9407a7c7 futex: Don't check lock_ptr of an unqueued requeue-PI waiter
 590da51a8df35292321835c564616095b86356bc lsm: put the copy up creds when an LSM hook fails
 e8720fff644126678d1c0602766a8b6b3b8e7025 xfrm: serialize SA activation with state deletion
@@ -1050,5 +1045,10 @@ c0077a66b563b804450dfeffd0d67f3305a48002 sunrpc: fix uninitialized xprt_create_a
 e1adacb7b5ba036c4adb7b0b9a693a57e345ace7 NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
 63a3fb21609d925b9efe0d1d536d753f199bb801 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
 72cce36b415d0c0bc95ec5d7de61f90e240e8f9c NFS: Use common error handling code in nfs_alloc_server()
+85f804a6b6fbd38d2c6dcdcde8eb9e9df9b356a1 NFS: Return a delegation the client fails to record
+db64d3997df883f838b3be62557e2194731562fe NFSv4/flexfiles: fix NULL dereference for NFSv4.0 data servers
+8db269b3534011e534e5dd01bc6ab3478d5f0690 NFS: update ctime for atime-only UTIME_NOW requests
+72f155765ae4a5755433ad02179f7b4133e9e4b7 xprtrdma: serialize unmap_sync with xprt_disconnect
+e3cb2c770ad7b71ff2d601e30d08ee54c827fc0d pNFS: avoid repeatedly cancelling I/O for the same lseg
 
---===============7192336221293760921==--
+--===============0842703309816220974==--
