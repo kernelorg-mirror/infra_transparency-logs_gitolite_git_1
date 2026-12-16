@@ -1,20 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
-Date: Wed, 16 Dec 2026 18:35:24 -0000
-Message-Id: <179744612454.1319680.17719013027444667500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Wed, 16 Dec 2026 18:40:37 -0000
+Message-Id: <179744643796.1322240.13179062607036191650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/cel/linux
-user: cel
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
-  - ref: refs/heads/nfsd-testing
-    old: 959f772d0364d4890e5b435e904774e0c7b743ed
-    new: 70b4a5412c602c818fd56003d094a852d819a629
+  - ref: refs/heads/master
+    old: 0d879a1379c490c24dd79d693e6b7b950fdda580
+    new: 4f9bd1ae28f3be97eb4f47400029960194f65290
     log: |
-         7909c427915416e8863c115528cb58f77515835c NFSD: Keep the server scope when changing the thread count
-         70b4a5412c602c818fd56003d094a852d819a629 NFSD: Reject netlink export replies without anonymous IDs
+         eb28a6028521183aa47445e4ff4ddac9c198e760 foo
+         412c4423cb8961719eee2d84cfba90da526536b4 foo
+         4f9bd1ae28f3be97eb4f47400029960194f65290 foo
          
