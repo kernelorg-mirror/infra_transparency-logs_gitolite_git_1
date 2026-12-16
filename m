@@ -1,64 +1,80 @@
-Content-Type: multipart/mixed; boundary="===============7103041495247596642=="
+Content-Type: multipart/mixed; boundary="===============1757920966191414273=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Wed, 16 Dec 2026 08:27:51 -0000
-Message-Id: <179740967148.972546.7607031105469413817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 16 Dec 2026 08:35:57 -0000
+Message-Id: <179741015768.977274.7636482710292873284@gitolite.kernel.org>
 
---===============7103041495247596642==
+--===============1757920966191414273==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jirislaby/linux
-user: jirislaby
+repo: pub/scm/linux/kernel/git/gregkh/tty
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/devel
-    old: b2a4f6c2fd15f1f525c53128483ea8d3190c6c7d
-    new: 10aabd8ceabbae93a5a9176ca695fcb48cfa01ab
-    log: revlist-b2a4f6c2fd15-10aabd8ceabb.txt
+  - ref: refs/heads/tty-testing
+    old: c9d71c8cb21b7b227b736b28cb318867e0474f79
+    new: 058bd97c012b94ddd5e8d8473d0f0763d6627969
+    log: revlist-c9d71c8cb21b-058bd97c012b.txt
 
---===============7103041495247596642==
+--===============1757920966191414273==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b2a4f6c2fd15-10aabd8ceabb.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-15f2f75ba9c6efc6cc8440d5e3db59c6931b2b38 tty: introduce tty_current guard
-53b7f072c1cef11c970e20a962728ea69badbd34 tty: serdev: use guard()s in ttyport_open()
-55475c07c812a94343d14a04ea45d642db1d7a10 apparmor: use guard()s in revalidate_tty()
-80b46b5ea00ce2037d77b40ee2e355d3247caf0c selinux: use guard()s in flush_unauthorized_files()
-cd2fad7b6aa54f9a4476006db55e7e3a64e76f8a tty: audit: use guard()s
-caa234558531297b5fcae5106bac13a68f577505 tty: hvc: use guard()s
-fad057b258c6a980d0999b630d8b456b0c7b4121 tty: tty_buffer: use guard()s
-3a8aa92d6ff28f414d1cf4bfdab36d04fdbd213f tty: tty_io: use guard()s
-86f269b6cd270a94e5060fb82cc76e6258aae579 tty: tty_io: use guard() in tty_kopen()
-88ab72b911594cc45d8bb8f825efc9f0a2a64856 tty: tty_io: simplify __tty_fasync()
-3f38727e2197f4d60790a9d76fa12eb27161ff35 tty: tty_jobctrl: use guard()s
-97f271724d5f0d23e82884c988b7e65a282e78f3 tty: tty_ldisc: use guard()s
-e33bba27f9d4eb6fd1331ad02c2191e47f072834 tty: vt_ioctl: use guard()s
-91bed23fd3f660f2eb462eff877b0d368feb404b serial: 8250: use guard()s in do_serial8250_{get,set}_rxtrig()
-f9ca32502217aca0e3aebf78f88d15ee6140f7ff serial: 8250_pci1xxxx: use guard()s
-2882bc4a55504846f579b8e36024008920a359b2 serial: kgdboc: use guard()s
-90839a76e2b26cabb845775cc6ca52bf9e2948bd serial: lantiq: use guard()s
-dbd58f459e3f1e1389394d51a8b3e7a61dde3cc6 serial: txx9: use guard()s
-63e44a948cf16cea092bd3046bfd94be825c56d5 s390/fs3270: Use guard()s
-ea5d1c22a7ad95fc18ce08dfb8397cdec84a22e8 BRANCH_MARKER: submit
-4152ce27ebf963cb393eedc1d3a21f62c937ff39 serial: 8250: use guard()s in do_serial8250_{get,set}_rxtrig()
-8b0e57e35e91185345abccb88b5c77248654ceeb tty_io: +DEFINE_FREE(driver_kref_put UNFINISHED?
-3732623b070553e2609e953d5bd13986a71395e4 FREE uart_port_ref
-010cefafa4d75fab780eb1b66b9cc5d4dfa97381 HID: i2c-hid: move i2c-hid-acpi.h to include/linux/
-85b21b816b0374c18260e274ef1294b4623b0a10 HID: i2c-hid: generialise elants_acpi_is_hid_device() helper
-69501c4f1ea409a7a6bb6936fb0cb2e6e17f212f Input: elan_i2c - do not bind to I2C-HID ELAN0000 touchpads
-741442eed0cd60d5dac2cb3d51ad5b6a27e282a5 xilinx_uartps: initialize uart_driver mostly statically
-d6605a499ba5ac50d86bec30607bbba4ac92ade0 once: unify DO_ONCE() and DO_ONCE_SLEEPABLE()
-50217c73802a0b13713ec8146d8022e04f337b52 once: add DO_ONCE_UNLESS_FAILED()
-e7e49dff24e711fca2676bb021a4a8378b3eac9b use DO_ONCE
-e174f32fa289346104d3a16e79888dd9b347509f serial/sh-sci: do not touch sci_uart_driver.state
-b328e614ecfdb4b2dc8f2af9b0367c1368e34aa5 genirq: warn about IRQs on isolated CPUs
-8797f8ef68076874c3b7d4cd1ae040cde22369f0 genirq/irq_sim: Wrap the bitmap when looping over work_ctx->pending
-10aabd8ceabbae93a5a9176ca695fcb48cfa01ab BRANCH_MARKER: work
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797410152 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/tty.git
+nonce 1797410152-ef9f34e0b01199f6bf4c6a5bdd02e6ff8afab110
 
---===============7103041495247596642==--
+c9d71c8cb21b7b227b736b28cb318867e0474f79 058bd97c012b94ddd5e8d8473d0f0763d6627969 refs/heads/tty-testing
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsiTWgbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+MlMP/Au9Cq64xEEPZX5JNX5G
+ihcrFq7mwi+9Wl8dnzF7oRod4xAj8ieJ/7NIoZ1aBKf0cNp2qY1GGEgtEVfOshna
+LEYCLyI/bnYW8l/5KOxhyQH9UJKQFxq3mYKpK141sOfKA1Lsadk0XxFfbQyAPzNE
+mk4mFP2jSBcNpfJXU/a/LSVlJPo6gPxYsxzCu4NUqlt8DjxTpnaqfq+xiIZpq1kt
+mZhSTE4zxbiwv6EDeT/gA6H/4UG+IKnEzuUD4mUeY9DrgisCoSUI4SAFxAyKuH5G
+hgjheSLAcCa2bfcFhIpy7svyZds2QdQU2xsCymRyvSDxZySXCBIIY+vHx1ilAwZf
+LxiCKSBxDnHDfI3D1znqxVihUU4rLG3O8IPFbqQta7FsLjUCjtkgB2wUPC5DjbGw
+BYpERQzkV1bDLdd/+ntdEID2r1hjZaHX08Hug2XcPWNxX2XZM7lU9LIrfhbffz07
+2pFM6ACEg1cjOQE5Hf2khQVYjg2hjEgziarhMdai9h3Jr4qJFEzSTWu4Y5CIxTm0
+dT7BYl3749mEw+RqYjHvI/JQA9EvwU5tQbDL3XzUVDzEIna3Nt7E92tCt6iG6RWP
+/o56MEH3LxQ1NoViJkiowLWNNyW8h8nefdNgl6AFbMAZ5lxp6uzbzYNUkSEppBPU
+EC6z+NfBxAVXAGtrXc7SL+YH
+=VlNM
+-----END PGP SIGNATURE-----
+
+--===============1757920966191414273==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-c9d71c8cb21b-058bd97c012b.txt
+
+bf8249fae11c21772d0bc0272265e349d05cdaf3 tty: introduce tty_current guard
+0bd4b29c4a0160bff416b3ec3fc1cc2ba0ac66c3 tty: serdev: use guard()s in ttyport_open()
+9c830e64bf9497d1163f86e209615991fb9af367 apparmor: use guard()s in revalidate_tty()
+185368ac28bae933464a426f75c17516498ed801 selinux: use guard()s in flush_unauthorized_files()
+5775533bd1f8bc1af8610391edfd18ad4ede6701 tty: audit: use guard()s
+7d44c2f7fa1c4f66728fdaaaf0e597d98da97a55 tty: hvc: use guard()s
+64c10c66fc08e00c3b4bd0f6188f7438b6faca00 tty: tty_buffer: use guard()s
+fc80aff6ecfb67474d7cacf5161bfb478276d050 tty: tty_io: use guard()s
+4802afb17747e48a034cb92d7b2d1c6b9dc08944 tty: tty_io: use guard() in tty_kopen()
+5eb3be861c8725c8fbf3c3a885ff15dc0b8c7453 tty: tty_io: simplify __tty_fasync()
+7367b11183a1e44aa5043ad0cb2f58efb75d639d tty: tty_jobctrl: use guard()s
+99669716a2375c10c096f768b8eee77dbe502943 tty: tty_ldisc: use guard()s
+5c1fcbb7d2577b56d122c7a257fcbc862beeffff tty: vt_ioctl: use guard()s
+15b917a8ccb312c036577ff28240bc617ef73e79 serial: 8250: use guard()s in do_serial8250_{get,set}_rxtrig()
+e719c272f4cc1f93b670aa2962748fdfcb28e00e serial: 8250_pci1xxxx: use guard()s
+4961c026ff8de1d780880c4f22231089b46d4209 serial: kgdboc: use guard()s
+49e94733e7d561c8d63821b3f077848e42dff096 serial: lantiq: use guard()s
+7d108870ba8c85844c43d4eb0908e06de5fbd764 serial: txx9: use guard()s
+058bd97c012b94ddd5e8d8473d0f0763d6627969 s390/fs3270: Use guard()s
+
+--===============1757920966191414273==--
