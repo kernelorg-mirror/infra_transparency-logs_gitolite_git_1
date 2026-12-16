@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8808022596120851157=="
+Content-Type: multipart/mixed; boundary="===============6656823473593724681=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:28 -0000
-Message-Id: <179745194857.1371963.9741746328747857071@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:31 -0000
+Message-Id: <179745195113.1372070.17916517153053308489@gitolite.kernel.org>
 
---===============8808022596120851157==
+--===============6656823473593724681==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/xfs
-    old: 438e3ffe821de0c4f233ed966b885b44b8c175e7
-    new: 35cd64801d3741afbac81636aa5f45989d6222fe
-    log: revlist-438e3ffe821d-35cd64801d37.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.17-1
+    old: 5a0481e186386a267d8363df817006dcabb09442
+    new: e5483615819153b734ab47daddb65aa820ab44a3
+    log: revlist-5a0481e18638-e54836158191.txt
 
---===============8808022596120851157==
+--===============6656823473593724681==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-438e3ffe821d-35cd64801d37.txt
+Content-Disposition: attachment; filename=revlist-5a0481e18638-e54836158191.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -994,11 +994,34 @@ dcbff18e15a8a9cb1f63e0e51f26919021b28cf1 mm/filemap: unify dropbehind flag testi
 48ea7650355acac5dc64ff8754f746e06723e7e0 xfs: report the correct read/write dio alignment for reflinked inodes
 525c778c6faf1b40fd32bd5fc1b5d4db23ca56e8 xfs: report larger dio alignment for COW inodes
 646fd33b89d792444029a23bf8c120bd32957a5e mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
-a46385c0aec6ccf20450812d4fe6b9dc0110a973 xfs: apply rt extent alignment constraints to CoW extsize hint
-ddfb313aec24c7a07386379c3e5f61ab29690f8b xfs: rearrange code in xfs_inode_item_precommit
-61dac97334db2edc7d57336fc8613c8d72c3a603 xfs: rework datasync tracking and execution
-6302466c1c74969717d617ef4c5d05bbe393e319 xfs: eliminate lockdep false positives in xfs_attr_shortform_list
-fec8202d76cc215e8d672d4db7fe886cf9dea795 xfs: avoid dquot buffer pin deadlock
-35cd64801d3741afbac81636aa5f45989d6222fe xfs: remove unused trace event xfs_dqreclaim_dirty
+629929d954c7491ca64c6a502397024ff8811a2a NFSD: Offer write delegation for OPEN with OPEN4_SHARE_ACCESS_WRITE
+526b833ca76300e74f39d04c4f09b6c319013ef1 NFSD: release read access of nfs4_file when a write delegation is returned
+7e57e4e8aa90474d39633a7926ed608c155d6b34 sunrpc: simplify xdr_init_encode_pages
+785cfe2f79799b5ee011b4780184986a24d30d32 sunrpc: simplify xdr_partial_copy_from_skb
+65b8eb0602a365ffde85a77804b623052a358500 sunrpc: unexport csum_partial_copy_to_xdr
+528df0653f3eb0269dd56ac55baff941642ca4ba sunrpc: new tracepoints around svc thread wakeups
+3cb3bd931c6ddf798aad033644ba51c7c3281e14 nfsd: Change the type of ek_fsidtype from int to u8 and use kstrtou8
+2806d17a4311a65fec6522fb3b58c4d1a9bc5157 NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort
+f2f0a7a71c158ebff1bb2eb4e1855acd63a9e5fd NFSD: Remove the cap on number of operations per NFSv4 COMPOUND
+6f00a85413d331884890336adddeb224c863a987 NFSD: Remove definition for trace_nfsd_file_unhash_and_queue
+d5ab5f3e1a118512300104a7474148d2c71e4d62 NFSD: Remove definitions for unused trace_nfsd_file_lru trace points
+1b388846f4c35b633c38504cbc47be6384e88476 NFSD: Remove definition for trace_nfsd_file_gc_recent
+0be6c7cf5f89fb5af04dffe5c0fc54d2254bc955 NFSD: Remove definition for trace_nfsd_ctl_maxconn
+c9946931b2ec6947da67a8a9922f56641ea73158 NFSD: Clean up kdoc for nfsd_file_put_local()
+29b503e4865b3e4d674d8193f35a7c97f60389d1 NFSD: Clean up kdoc for nfsd_open_local_fh()
+91d757f1e01c3353af3e4d8a689273c1468fe2ad NFSD: Use vfs_iocb_iter_read()
+0ea66547d0baed328720f7c57cec44e22dc314d2 NFSD: Use vfs_iocb_iter_write()
+932fb2a911ec26a26826540c041ef61c04aa69b4 NFSD: Avoid multiple -Wflex-array-member-not-at-end warnings
+ba9a8adb5f042663d0a31a833a336991bdc4e4dd Revert "NFSD: Force all NFSv4.2 COPY requests to be synchronous"
+485ee61424d1680b121243bc89895d104b71bc35 NFSD: Access a knfsd_fh's fsid by pointer
+8870de1e3cb339410ac4f4c4967ef7675577986f NFSD: Simplify struct knfsd_fh
+a70c4ffe7bb676420a93055fafbd8d03535c6be5 sunrpc: fix handling of unknown auth status codes
+43baa68b67aaab3dbac1bd1ffcfca1e94a04e81b sunrpc: remove SVC_SYSERR
+a2813bf3edcd8eb516166216104380c8f79c2a46 sunrpc: reset rq_accept_statp when starting a new RPC
+8e8ea9db46fd4faffdd365f6bdd6f48c3db02ffc sunrpc: return better error in svcauth_gss_accept() on alloc failure
+2af72e0b7adae23d7062f94e7bdb06915398b356 sunrpc: rearrange struct svc_rqst for fewer cachelines
+ced6882a33d3ac8ae57bfe0b8414e2fc4427b9e2 sunrpc: make svc_tcp_sendmsg() take a signed sentp pointer
+b10dd29157943230435f60b369d14aa9426e9932 nfsd: don't set the ctime on delegated atime updates
+e5483615819153b734ab47daddb65aa820ab44a3 nfsd: avoid ref leak in nfsd_open_local_fh()
 
---===============8808022596120851157==--
+--===============6656823473593724681==--
