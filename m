@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 16 Dec 2026 15:53:05 -0000
-Message-Id: <179743638507.1228744.6542941504446908304@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 15:54:23 -0000
+Message-Id: <179743646371.1229187.13389517861394153525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/soc/soc
 user: arnd
 changes:
-  - ref: refs/heads/yu_chun/realtek-dt
+  - ref: refs/heads/tegra/arm32-dt
     old: 0000000000000000000000000000000000000000
-    new: fab8c0658782454266d6cae725b6683b23590608
+    new: 9815c9492497d24040eee06aad40cc4c10746cd8
