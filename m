@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 16 Dec 2026 10:18:12 -0000
-Message-Id: <179741629254.1031227.17048631311287695490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 16 Dec 2026 10:21:52 -0000
+Message-Id: <179741651264.1033472.614780417525239048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/efi/efi
-user: ardb
+repo: pub/scm/linux/kernel/git/broonie/sound
+user: broonie
 changes:
-  - ref: refs/heads/bootloader-info
-    old: 0f7d63d9a725e60d509d8dc363a8fd5cbeae51b6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-7.4
+    old: be5c4810e92e3a5e68109f9a45a13cc9d5d3e284
+    new: 13ad872349939d516e1ffd3d7d81ff7fb6b9b91e
+    log: |
+         13ad872349939d516e1ffd3d7d81ff7fb6b9b91e ASoC: amd: yc: Add DMI quirk for Acer Aspire AG14-21P
+         
