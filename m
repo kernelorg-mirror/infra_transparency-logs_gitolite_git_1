@@ -1,26 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 16 Dec 2026 09:11:30 -0000
-Message-Id: <179741229094.996006.13273228255471034432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/leds
+Date: Wed, 16 Dec 2026 09:11:38 -0000
+Message-Id: <179741229890.996106.12803760496509990493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/lee/mfd
+repo: pub/scm/linux/kernel/git/lee/leds
 user: lee
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 68ab90810fb9c62267d9fb4ee8cd7ff73633444a
-    new: 14309ecfd92dddd25da1a06979206b0a422b9ad8
+  - ref: refs/heads/for-leds-next
+    old: 0e99ba6ce299a80dee3bc03c5f1789ae3aacfca0
+    new: cdcb15625853177fc3b134239fd927fe0a26fae7
     log: |
-         6fa0fb19cee8ff331e7ffd13c35545762fd6a375 mfd: lp873x: Remove the child devices on unbind
-         b00b61cf34b71e2bdf0364e3c3b25e64c2fc6c0b mfd: tps65218: Fix potential use-after-free by child devices
-         6a15dc622e762b441d03b41f569a1677866accc8 mfd: rk8xx-core: Don't stop RTC during RK809/RK817 probe
-         91ed36f9288a4d66aa6d737fd573119db47343da dt-bindings: mfd: cirrus,madera: Reference the SPI peripheral properties
-         ffd0449ce1a17883634cde94f583032e8f439796 mfd: cgbc-core: Add support for conga-PA7
-         5a6bc61ccdc6292ab78cfb48ec9f2c590ac0e1df mfd: tps65219: Correct the MASK_EFFECT field of MASK_CONFIG
-         f9ce17a02604f99fd7159bf26ce1950c23658d23 regulator: dt-bindings: ti,tps65219: Add ti,no-warm-shutdown
-         14309ecfd92dddd25da1a06979206b0a422b9ad8 mfd: tps65219: Keep running past the warm threshold when asked
+         dfd3244d6d2c02260ba6932172045105d303a587 leds: mlxcpld: Unify the close of the comment block
+         38d2d56f2352e2f3e75b5e0776f8c06655afbe04 leds: rgb: lp5860: Fix off-by-one bounds checks for LED channels
+         240357aab3b1cd28d16753d32a5553f9c42cf016 dt-bindings: leds: ti,lp5860: Document I2C interface
+         2c8f1b0db01f8fc9b40f231b1225bd103ee5c651 leds: rgb: lp5860: Consolidate common probe setup in lp5860_device_init()
+         cc262104479a1943803205b1ce423a30fe80cf87 leds: rgb: lp5860: Add I2C interface support
+         cdcb15625853177fc3b134239fd927fe0a26fae7 leds: lp55xx: Set each->chip before registering the LED
          
