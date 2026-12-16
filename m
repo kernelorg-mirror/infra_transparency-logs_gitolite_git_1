@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6998775142263629270=="
+Content-Type: multipart/mixed; boundary="===============7121934715112408536=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 16 Dec 2026 22:33:05 -0000
-Message-Id: <179746038544.1463105.6110222259294874623@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 22:33:09 -0000
+Message-Id: <179746038954.1463215.11148491894072230197@gitolite.kernel.org>
 
---===============6998775142263629270==
+--===============7121934715112408536==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bpf/bpf-next
 user: ast
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/for-next
     old: eca86e72f4df4adad92cb24040c83f5ab8f91fa0
     new: c37bbddc046e38709f759f9f2fab4bf7c5c99be2
     log: revlist-eca86e72f4df-c37bbddc046e.txt
 
---===============6998775142263629270==
+--===============7121934715112408536==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ f44a4fe50d4b32a2724e239ebdfacb150f0159a3 Merge tag 'trace-v7.4-rc7' of git://git
 db76e4b3b62c3466ba829ce49da26324be6ae1f2 Merge tag 'bpf-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf
 c37bbddc046e38709f759f9f2fab4bf7c5c99be2 Merge git://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf 7.4-rc7
 
---===============6998775142263629270==--
+--===============7121934715112408536==--
