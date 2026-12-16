@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3279266612073585175=="
+Content-Type: multipart/mixed; boundary="===============0833033200955096608=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:41:09 -0000
-Message-Id: <179745366990.1395321.3048831355828838343@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:41:12 -0000
+Message-Id: <179745367248.1395409.2772555012544335821@gitolite.kernel.org>
 
---===============3279266612073585175==
+--===============0833033200955096608==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-nfs4_acl-passthru
-    old: ebd1cef7fff832e4d96da8b097f21af9a01c9c26
-    new: 9bf77bbdc0683ee6447bb942d9b8a19b8a6596cf
-    log: revlist-ebd1cef7fff8-9bf77bbdc068.txt
+  - ref: refs/heads/kernel-7.3/changelog
+    old: d3399923cf37c88b3a95ddcac0bba39ef55eaeac
+    new: b1fcc040732c285e2ca09a64df1d7d9b63ae0577
+    log: revlist-d3399923cf37-b1fcc040732c.txt
 
---===============3279266612073585175==
+--===============0833033200955096608==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ebd1cef7fff8-9bf77bbdc068.txt
+Content-Disposition: attachment; filename=revlist-d3399923cf37-b1fcc040732c.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -539,135 +539,16 @@ a9702959f6f9e1c6f6800a2783c0364d775b0982 io_uring/memmap: fix non-compound alloc
 d88db0afbbce4f1e9d73fcd16ec4ed872b6a5bc5 Linux 7.3.9
 1942d801170e6a430d46771b7f6642d60b785f8a Merge tag 'v7.3.9' into kernel-7.3/baseline
 f80af8165743ffedeacd7aa8a49f0c1865199d84 kernel-7.3.9-0
-1e9e4d0ae21404b28c30f571bdbacc7b7294f194 Revert "fuse: preserve ENOTCONN after failed initialization and disconnect"
-b515f105b873cd49eb6c01d00f5222f4d4d0e0a6 Revert "NFSv4: wake blocking lock waiters when a delegated lock is released"
-fa10774cc84ce9f8c6896f2607dffe73ad56e3df Revert "ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES"
-4e666a19f40d404f8f6cb47660399737855855bc Revert "pNFS: avoid repeatedly cancelling I/O for the same lseg"
-5e00e5bfd2becec4ee8a3df68baf2f7699adcf1c Revert "pNFS: allow layout drivers to cancel I/O to a single device"
-787ad99d969b7f16f7ecedc03189121f74cb62b0 Revert "NFSv4/flexfiles: report the intended opnum when DS connection setup fails"
-ae5538ceafb3e227d1ac4445d1d8bf2cb50e1feb Revert "ksmbd: pin parent dentries in SMB2 CREATE ACL path"
-ac808d3b34f17d9a002b96a94bc28fd4f78e4132 Revert "SUNRPC: Fix TCP-with-TLS transport class identification"
-a8290cdb61ba4ee45fea3f36a7822e270db0a48d Revert "NFSv4: Prevent indefinite waits for out-of-order OPEN stateids"
-593718302cf20fd198f1be95b165007b431f21c3 Revert "xprtrdma: serialize unmap_sync with xprt_disconnect"
-b6b1e3eb658ad5a1677dc3a648d879c3395c38c0 Revert "NFSv4/flexfiles: limit transport disconnects when cancelling I/O"
-787a3e8ad816ccdbd6eba5a7651e85bb4c27a36a Revert "SUNRPC: add request-scoped disconnects when cancelling tasks"
-6008c9679e7aaf47e6377babbc4388fa4d0462f5 Revert "NFSv4/flexfiles: Make the pinned device node pointer RCU-managed"
-4343dd05ff2f93fab14034af50541ed42e511030 Revert "NFSv4/flexfiles: Hold a device node reference for layoutstats encoding"
-7ecd2cc3bdfcdd9dedf235694e6345e8815f97da Revert "NFSv4/flexfiles: Reference the device node across DS setup"
-fdd0e7b842f647f5306465c8a036fe1f2f97e13a Revert "NFSv4: remember that the server may send CB_NOTIFY_LOCK"
-72d2c9d2fc7b8d779286dcd7ceaa4022ea7afdb0 Revert "NFS: stamp after the server's ctime following a CLONE"
-2f697adb82738e5f4e00f4f70bff932d2658dbd0 Revert "NFS: stamp after the server's ctime when truncating under delegated times"
-5dac4e8a15b7146ce307b9eb21628d20240edaf2 Revert "NFS: don't let delegated c/mtime stamps go backward"
-8c223e1aae16f615fc74049a69f393ed5f3c038c Revert "NFS/localio: hold the client across an asynchronous LOCALIO probe"
-4cfa32c40b246a89aea605de31a6f2d20b30ae5e Revert "SUNRPC: Balance queue accounting when relocating a task"
-22bfa82e99a907b376613a25b927e483bb056f00 Revert "SUNRPC: Balance switch queue length on transport removal"
-6de6313f65f56110ae0bf865f2c1189c6a5e9e1e Revert "SUNRPC: preserve transport security policy when cloning clients"
-8ee28cb091b77266112409ab947afaae90dbf21a Revert "SUNRPC: preserve timeout policy when cloning clients"
-353e27f982577a6b120f5817f1a8550576c9b0e4 Revert "SUNRPC: preserve fatal network errors during RPC binding"
-ececd1b544a4c8ca281e72aab32e2220cb075c42 Revert "sunrpc: instantiate rpc_pipefs dentry before publishing it"
-85c08fc9bf2c66cb3bf0ca3afe6c68a93debb593 Revert "SUNRPC: wake poll waiters when an empty pipe is unlinked"
-87268880a2abe20a61220e4de3b379742a0a2b5a Revert "NFS: restore directory index when resuming readdir"
-3eda70336637e7206a42694a303564418b070530 Revert "NFS: Fix inverted cross-directory rename check"
-823e4f258ba862dee26739345acb20409347fec6 Revert "NFS: update ctime for atime-only UTIME_NOW requests"
-705837af79a0178fa67b7527cf74612d20953f13 Revert "NFS: honor UTIME_NOW atime with explicit mtime"
-a5c794dbc2b8d65f70f2aa4099fdd34b55104942 Revert "NFSv4.1: retain MDS I/O until both thresholds are met"
-64533b4b2e921e9b58a9330f96b85aede6f4cc32 Revert "ksmbd: return complete and aligned stream information"
-1d0432c912c0ec0223c55382adee64c28dd5425f Revert "nfs/localio: pin UUIDs during global invalidation"
-0dab0446aa0ef1952f6c0a6b3536ab634db98874 Revert "pNFS/flexfiles: make pg_init retry loops killable"
-e3ea4b46286543f1c430ea78be9ba604ec382231 Revert "nfsv4/pnfs: use the MDS authflavor for data server connections"
-b742e1894bcb861697bfe10bb81adeddb76b3c0a Revert "nfs: set gencount on protocol-specific remove"
-2859dea4d05ce9b4adca6f3b2ad045cfe3165620 Revert "NFS: return DENIED in decode_lock_denied if we cannot decode owner"
-5a1372dde96667165b7bc19a3d728ae5486bd64a Revert "pNFS/flexfiles: don't reset to MDS for v4 error when previous layout forbid it"
-602b1a83a3f48ee2f3ffe7b49d1775fcbcb996fb Revert "pNFS/flexfiles: don't read through MDS when previous layout forbid it"
-88d28ce3ef764ec32037cbb257f03611c2db30e5 Revert "pNFS/flexfiles: honor FF_FLAGS_NO_IO_THRU_MDS over the mdsthreshold hint"
-9bcf7230ebd1293d8d865643d7adc14daad59a94 Revert "NFS: filelayout: calculate dense stripe width in 64 bits"
-a09034ae9f0be3997121bef27cef22068b5bf843 Revert "SUNRPC: treat every client-side TLS error alert as fatal"
-9bd5da78c5160f19a07a8059d57269889bb8dff4 Revert "SUNRPC: reject a client-side TLS alert record that is not two octets"
-2d1b39ba26d708080bc470fb8821290e2cc5d23c Revert "svcrdma: Fix svc_rdma_recv_cid_init() kernel-doc"
-6c42bded3ebb5f968d493ce426ee46b5c6a474e9 Revert "NFS: use TCP for MOUNT when xprtsec= selects TLS"
-cbf90b9b16c2f93c1f042332d379dea7ff8018d5 Revert "nfsd: shorten extack string returned with dodgy listener"
-dd342ae3da07f6877c6bc6fcee77d85b625498e0 Revert "ksmbd: look up stream size by exact xattr name"
-1b952fbe1de91f79f3fd8e856597da9783aed2ef Revert "NFSD: Complete a cld upcall when copying its reply fails"
-e25c0490f560df5c3418896635561e8cdb5232b3 Revert "NFSD: Complete a cld upcall when the daemon closes the pipe"
-78e0f5191bb8f9854651de97c1e0b78d69010f85 Revert "NFSD: Move the cld upcall message out of the caller's stack frame"
-1eefe43d68bdb04922b2bbc9a877944d2a1aa358 Revert "NFSD: Send a meaningful CB_RECALL_ANY keep count"
-182cefc52388d3887cbda0ffc656a139079a2b37 Revert "NFSD: stop registering with rpcbind after a failure in listener_set"
-72f8b461b032b5a4f67f15ee568fbc92fe9367b2 Revert "SUNRPC: report local rpcbind calls that get no answer"
-187a57f1a38d32e1ac442ebf8672cbb87dde35c8 Revert "NFSD: report listener creation failures through extack"
-36b977fc8f46deac9d4f65f1d46a93f0bdd0c5c9 Revert "NFSD: map fh_verify() status codes for NFS_ACLv2 replies"
-bbca7da406be0ed36f9ab824ef20153dea5a1650 Revert "NFSD: Move version-specific ACCESS maps into per-version code"
-39a14314b615413bf7d973a1811707072b147585 Revert "NFSD: Replace nfsd_write()'s "stable" argument with "iocb_flags""
-2d63a49251f9d410281bfa2db00bd652d56de00b Revert "xprtrdma: trim head iovec when the payload arrives via a Write chunk"
-f3e08b75555d2c372ef967ac071db57a94e73d4e Revert "xprtrdma: prevent disconnect feedback during endpoint teardown"
-ae7da5f26242ba3245278c817ab9afa13b7363b5 Revert "svcrdma: Grant credits from the clamped sc_max_requests"
-d8c1bfd926d83667978d2d09ad43334bae3dea5a Revert "SUNRPC: Treat every TLS error alert as fatal"
-a263eab7f801f3b507ead34b8d5522e1f6e66183 Revert "sunrpc: treat empty auth.unix.gid replies as negative entries"
-9a2ce5419204adae5cbfc391eb4827a9d93f7675 Revert "SUNRPC: trace an accepted transport before publishing it"
-77896d2db54c7d2a8cf8f19a7811bfdc3ed1f9ec Revert "SUNRPC: Resume receiving after a TLS control record"
-218cda683a112ab117e8fc5f623b07864cb75e77 Revert "SUNRPC: Reject a TLS alert record that is not two octets"
-e5a62b9e0170ed8a41aea0fe5299a7647ddb27ae Revert "SUNRPC: Reject a socket that already has an svc_sock attached"
-db7d8058718effc3bcd74028a88ddf2908b39375 Revert "sunrpc: pin gss module across auth_domain RCU free"
-bd4fbbb6b1f7ac0f9d693bde32d33ff24d96a4de Revert "SUNRPC: keep the first error in svc_register()"
-c13d8bdc6ceb01a1fb0028a38de8ebb88d86cde9 Revert "sunrpc: honor the netlink unix_gid NEGATIVE flag"
-8d6f8d8c48a37587990997a3c390daa627d86443 Revert "SUNRPC: fix oversized GSS proxy token copy"
-3bcac00701667210b185d88cbc06a47204f250f5 Revert "SUNRPC: Do not credit control-record octets to the RPC stream"
-1d282e06c00f7fadbd9f43df53c6ba77f9e29d5d Revert "SUNRPC: Copy the deferred RPC Call from the head buffer"
-0bd752b3c3f4ed05bfb377d3b3e5e9598474df7d Revert "nfsd: zero NFSv4 COMPOUND tag padding"
-835d287bb84e2b75ab26bf11bb5b486b5aa616d9 Revert "NFSD: validate transport name in listener_set before serv creation"
-c497fcf4cf219523db9282f1a4ca7cee140f7106 Revert "NFSD: Set nn->cld_net before registering the cld pipe"
-6816b667a904089c62c6b0632aab9c173ace4f2c Revert "NFSD: Return NFSERR_ISDIR for NFSv2 READ and WRITE on a non-regular file"
-ece78685c6bc28afcdaa6461ea2dcb21443f5891 Revert "NFSD: Resolve the recall-any mask names in the trace format"
-9465cbcd72287c4a1a99b768e29bb790c2c81922 Revert "NFSD: Reject an oversized principal hash from nfsdcld"
-f3eb31c03241a2e2b53e2d8126f417b5f933cc92 Revert "nfsd: propagate SETXATTR value decode errors"
-acf24ba7b8b46266d9a8a5c7f64d9f2d8e201029 Revert "nfsd: preflight SEQUENCE replies before accepting a slot"
-002ea5b572d9cdaaea2f0f1f2eb27dfbe5897108 Revert "NFSD: Map flex file layout IDs through the request's user namespace"
-cf4d31e32d1e45bdc265c8e88a15b888e9ff89f6 Revert "NFSD: map fh_verify() status codes for NFS_ACLv3 replies"
-fc787110c4b137247b1286d3fd25797332b419ef Revert "nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1"
-34e384f8b33bb4423d47c62396c16116faace4a2 Revert "nfsd: hold cl_lock in client_has_openowners()"
-ff71a3f4bb4f85a0fbbb76a0e0d6f3322c6c53e9 Revert "NFSD: Fix out-of-bounds read in the rpc_status dump"
-d8d8a7f161558cfcbf903b6a4df51fd93016b836 Revert "nfsd: Fix id-to-name cache entry leak in idtoname_parse()"
-23e091e166cc494ea3f3729e2c5fe5921460e108 Revert "nfsd: fetch direct I/O alignment for files handed to the filecache"
-c497fc7843ab68ada3ad266e20e05851d0197233 Revert "NFSD: Fail a pool_threads read whose reply does not fit"
-2483ee8e997a303e2256dd995287e2059e053bef Revert "nfsd: don't offer flexfiles layouts when NFSv3 isn't being served"
-0a908a39a365ab33beb481166c4f37855b99c819 Revert "nfsd: don't modify a session slot when replaying its cached reply"
-9174f925e5db7ff9230c4a5cf3db12756abb818d Revert "NFSD: Don't complete a cld upcall the daemon has not read"
-054ddfc5aff67c3581c0589dc17be826c5dd8f28 Revert "NFSD: Do not send CB_RECALL_ANY to NFSv4.0 clients"
-fdc007fe510c95ceefef80910243f983914a4564 Revert "NFSD: Destroy a recalled delegation the client does not hold"
-9a4649aca142f617d7d58fb878918beca338e51b Revert "NFSD: copy SETXATTR data from all XDR buffer segments"
-96c0bc84be1e389a4ceb203bb22a503b24e31314 Revert "nfsd: clear XDR padding in GETXATTR replies"
-283238a2269642553aad0aaf11dcf161e7ca4fe2 Revert "NFSD: cap the number of listeners accepted in listener_set"
-bdc2b2c754a0c2056361db6ce575238ab405babd Revert "NFS/localio: report the stability a DIO WRITE actually has"
-4e341f07b84285ab60a99d2063eea62a30849fc1 Revert "NFS/localio: fix nfs_local_dio_misaligned tracepoint"
-c8bc1be99c1ae434206aeb78e4299972265fb978 Revert "NFS/localio: detect a short read or write before the iterator has moved"
-b4f69d410d4823729f52b1d63ee9d6e4be5f85b3 Revert "NFSv4/flexfiles: Bound page coalescing on the absolute stripe offset"
-5aed26d6beeae734423f78d7fc7530106c0499db Revert "NFSv4/flexfiles: Use the full 64-bit stripe_unit"
-eef635c82809cddb0d332aced91e43f0160ddce3 Revert "NFSv4/flexfiles: Use the full 64-bit offset for read DS selection"
-f22b51d05aaf047a05dc92c7812e2177de29e2f2 Revert "NFSv4/filelayout: Anchor page coalescing on pattern_offset"
-4e53f00ff49163006b7e3b251496207b6bbd9612 Revert "NFSv4.1/pnfs: suspend pNFS on NFS4ERR_TOOSMALL from LAYOUTGET"
-8974fd809e616af9bcef93ade1e0b2dfb17d9c09 Revert "NFSv4: Fix a regression in the handling of CB_RECALL_ANY"
-9186227ccda6b269f063592580eafd9c5ad1ed80 Revert "NFSv4/pnfs: Free the netid when draining a data-server address list"
-273e1f5877433fb56b19a467c4c19674c31420af Revert "NFSv4/pnfs: bound the CB_NOTIFY_DEVICEID array count before allocating"
-d1090f410e8090f2c37bdadfc3873053411f42ec Revert "pnfs/blocklayout: Complete a device upcall when the pipe is closed"
-ed524ed1f7c29e83be673efeade2c6cac0c71d87 Revert "pnfs/blocklayout: Complete a device upcall only on its own reply"
-43205f0bb64fd96a3f39e947d33037dc664c6593 Revert "pNFS: Fix CB_NOTIFY_DEVICEID CHANGE to consume ndc_immediate"
-2aa83e344b0c513158dac4a313175c826cb1109d Revert "lockd: Fix use-after-free in nlmsvc_retry_blocked"
-d8585b176e69c96c508efd83306d8f95e77ca0ba Revert "SUNRPC: fix netns use-after-free in write_gssp()"
-85634752d3d2252fad5a464ed78fea01b9097ba9 Revert "nfsd: fix race between client_info_show() and free_client()"
-03d7c1617079a56a24a88c820662eb7e9babf427 Revert "ksmbd: fix named stream write and EOF handling"
-84ee45accf8e92841391214160f433deacd164c3 Revert "ksmbd: use the existing xattr name for a named stream"
-1650ca503c42b9a664895fae1910f72030bd8594 Revert "NFS: Fix stale negative cache on failed nfs_mkdir()"
-778edea7383fd2ebee44bb057aff104003663c0e Revert "NFSv4/flexfiles: fail I/O to the data server once a lock is lost"
-86d4bc74900419488b93c29b4fde840e3fbb8110 Revert "mm/shmem: honour F_SEAL_EXEC when an ACL is set"
-b3928389410e6e4e93b767c217edfd2c4f83bbba exportfs: add ability to advertise NFSv4 ACL passthru support
-8699e7e0ee7cce63448b0b40037f1c1eead39403 NFSD: factor out nfsd_supports_nfs4_acl() to nfsd/acl.h
-f4fc79c056bb91b9a87619d5d055153db825211d NFS/NFSD: data structure enablement for nfs4_acl passthru support
-825ef6e408db8872f10cb24bb248d5ed1e87ace9 NFSD: prepare to support SETACL nfs4_acl passthru
-dc765d61c934729b36b11d7fd1ac9b82a3446ab1 NFSD: add NFS4 reexport support for SETACL nfs4_acl passthru
-a0d3e99dc7fc8db50053ab6979a8011561745bc9 NFSD: add NFS4 reexport support for GETACL nfs4_acl passthru
-bdeeea9400240bcb84de8b3a1cc04891e9d6a09b NFSD: add NFS4ACL_DACL and NFS4ACL_SACL passthru support
-bd2027e307c970dcc41e4e57c6018ddbc5433b90 NFSD: avoid extra nfs4_acl passthru work unless needed
-68463da8447656cc85e900821ccab8cbe899c2a9 NFSv4: add reexport support for SETACL nfs4_acl passthru
-b3a0fcb39663022bf2060837d1f59a2e54e6e655 NFSv4: add reexport support for GETACL nfs4_acl passthru
-9bf77bbdc0683ee6447bb942d9b8a19b8a6596cf NFSv4: set EXPORT_OP_NFSV4_ACL_PASSTHRU flag
+11bb1e4d0e21dfa174a9196f18808ff50b6e7c52 backfill redhat/kernel.changelog-9.99 updates from previous kernels
+1873f7e38a304a3858e5f837c43d29a8078ca60c backfill changelog updates from previous 7.0.10 kernels
+4264b12d4819909563897ef226f831fa74846ab8 backfill changelog updates from previous 7.1.5 kernels
+ae1364ca3775b682224951a2961569060cbda33f backfill changelog updates from previous 7.1.8 kernels
+07927b8cdb213a09a66d11759a6ce2f545aacefa redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
+c1bb901cd9581b3b7f7a6647bdb89d052a61cf16 backfill changelog updates from previous 7.1.13 kernels
+fc4e1b441fd1785a1f57b734f892776c5befa898 backfill changelog updates from previous 7.3 kernels
+250e68438b7cae72d400189f87f1900a7703888e backfill changelog updates from previous 7.3.3 kernels
+c4c76875068a0ed0f0a9f041233bcaeaeeb43756 backfill changelog updates from previous 7.3.7 kernels
+0f82c64aaa04fd054dbf1dc78895430e2b4ca55c backfill changelog updates from previous 7.3.8 kernels
+b1fcc040732c285e2ca09a64df1d7d9b63ae0577 kernel-7.3.9-26
 
---===============3279266612073585175==--
+--===============0833033200955096608==--
