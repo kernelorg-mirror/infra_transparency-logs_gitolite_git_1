@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0838270520530707158=="
+Content-Type: multipart/mixed; boundary="===============4919799034567802604=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 04:58:03 -0000
-Message-Id: <179739708353.863160.3303342951528012975@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 04:58:06 -0000
+Message-Id: <179739708662.863413.679957545395252694@gitolite.kernel.org>
 
---===============0838270520530707158==
+--===============4919799034567802604==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 94fcddd7fbd85c39db8529d472e9f47805765d65
-    new: 4993bca18cdfb3a6d25018e4b7ba6fe8a8413eb6
-    log: revlist-94fcddd7fbd8-4993bca18cdf.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: b4ea2ab677b11ff873e027301a86e1aaf960d0a0
+    new: 479e760d40c44fa4357da16b4d60f312369ad02e
+    log: revlist-b4ea2ab677b1-479e760d40c4.txt
 
---===============0838270520530707158==
+--===============4919799034567802604==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-94fcddd7fbd8-4993bca18cdf.txt
+Content-Disposition: attachment; filename=revlist-b4ea2ab677b1-479e760d40c4.txt
 
 1fced3c88cfdc0c3e7a948262c4665472774f71c mm: serialize and batch the DONTCACHE_DELAYED trim
 d3399923cf37c88b3a95ddcac0bba39ef55eaeac kernel-7.3.8-25
@@ -992,5 +992,12 @@ c22b32d6d3eb6b6a727936b119a890586a36deb6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 c67ae217120790165806aab4840fef377c5266f2 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 4d451d4ae20f2fe8ac539c117647aa803357f09a AGENTS.md: the series regrouped and on v7.3-11
 4993bca18cdfb3a6d25018e4b7ba6fe8a8413eb6 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+c5c86aa0e2461643220cabd2dfabda1720a7f9cc nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+eff02db2711f13bffffa697bc4371a5d15b80c52 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+cd451e7e122eae879c1952f55ef330e7f44ecb6c NFS: allow nconnect up to 128
+9b96f96d90a08ed7c5c0b775b8763942d3b26b0a SUNRPC: hand a sent task from sending to pending without a requeue
+8c0471e940927d6aadcd08b5f447f67b882126eb SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+ce8c3a86677f27e1877095236e09c3278af93d04 SUNRPC: make rpciod a per-CPU workqueue
+479e760d40c44fa4357da16b4d60f312369ad02e nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============0838270520530707158==--
+--===============4919799034567802604==--
