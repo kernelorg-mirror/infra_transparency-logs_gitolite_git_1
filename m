@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8732066260598643042=="
+Content-Type: multipart/mixed; boundary="===============8896267618664327381=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 02:50:00 -0000
-Message-Id: <179738940076.793502.12197734474350452297@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 02:50:03 -0000
+Message-Id: <179738940342.794196.14382591153395071767@gitolite.kernel.org>
 
---===============8732066260598643042==
+--===============8896267618664327381==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-fixes-from-stable-baseline
-    old: 34ae414ac3dbe674042d4cda649d944b4213bc47
-    new: ec07de3059667ef2a7610cc719b6c4ec5a06fecb
-    log: revlist-34ae414ac3db-ec07de305966.txt
+  - ref: refs/heads/kernel-6.12/fixes-from-stable-baseline
+    old: 0d5b8bbbce1d599bca0a98b5b3ed892f3274ba66
+    new: c56482dbd82a5f36a062868c3d4cf739b1b88544
+    log: revlist-0d5b8bbbce1d-c56482dbd82a.txt
 
---===============8732066260598643042==
+--===============8896267618664327381==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-34ae414ac3db-ec07de305966.txt
+Content-Disposition: attachment; filename=revlist-0d5b8bbbce1d-c56482dbd82a.txt
 
 2023f634c27d9b9cad5ab8fda9e6a23b8b26d306 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
 feeefcc0df79adc279b23b55256e229c27acedd7 nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
@@ -131,5 +131,17 @@ f7f1f3c5ce3b41d0f7a8e52193fd3747a9e52cbc NFSD: Count the delegations held by eac
 73dc9dbc2d571e004f2d240af2e1898b95352c93 NFSD: Map flex file layout IDs through the request's user namespace
 d53310b3c1a1b4172a8bb9a104a20a297d8e41d5 nfsd: convert nfsd_net boolean flags to unsigned long flags word
 ec07de3059667ef2a7610cc719b6c4ec5a06fecb nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update
+b4f1b18357c36135b57cf0c727954b64e2c00624 Merge branches 'kernel-6.12/improvements', 'kernel-6.12/mm' and 'kernel-6.12/block-DIO-alignment-fixes' into kernel-6.12/fixes-from-stable-baseline base
+925ec6b92b76846d69e6ac1f711a4c6f191f8a98 blk-mq: end the request if getting a keyslot fails
+86c0e2e6842c0d3448e3f4b5a8ad5046bf345d74 fs: rotate inodes whose page cache could not be dropped
+3474d1a9182edf6023888db09074b2711ce2d6bf mm/filemap: read mapping->a_ops->free_folio under i_lock
+283ff2c003790acc88e0328c8b1a1341e16a5a0a mm/shmem: make shmem_file() check the file's inode
+3d01709891c5e1bafce3ac5e459257204f4ba294 rcu/nocb: Remove unnecessary WakeOvfIsDeferred wake path
+fcc5bb31d520e9a4e84bd65e700b14828daf5939 rcu: fix shrink budget underflow in lazy_rcu_shrink_scan
+141bd7152675ba5865fff0899bdd9c18d9054802 mm/hugetlb: retry the pool walk when the zonelist is rebuilt
+b524916a955a1eaf8a58c5f426901409dc974c10 mm: limit pagecache folio refcount when mapping pages
+922f0f4197d46dee682fe6967753fca2e929b16b mm: limit pagecache folio refcount when splicing into pipes
+d97c3752e58be196a164c0ab1353126f018fb161 mm/mmu_gather: flush pending references early before the folio limit
+c56482dbd82a5f36a062868c3d4cf739b1b88544 mm/gup: limit pagecache folio refcount when grabbing references
 
---===============8732066260598643042==--
+--===============8896267618664327381==--
