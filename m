@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1277232211456615610=="
+Content-Type: multipart/mixed; boundary="===============8732066260598643042=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 02:49:58 -0000
-Message-Id: <179738939816.793406.15772141505320951070@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 02:50:00 -0000
+Message-Id: <179738940076.793502.12197734474350452297@gitolite.kernel.org>
 
---===============1277232211456615610==
+--===============8732066260598643042==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next
-    old: 86b6477650d62994790ed84bca0638b3dfd46468
-    new: 2f99ebf168cd9902bf13f0b5b0f27aedb7761d56
-    log: revlist-86b6477650d6-2f99ebf168cd.txt
+  - ref: refs/heads/kernel-6.12/nfsd-fixes-from-stable-baseline
+    old: 34ae414ac3dbe674042d4cda649d944b4213bc47
+    new: ec07de3059667ef2a7610cc719b6c4ec5a06fecb
+    log: revlist-34ae414ac3db-ec07de305966.txt
 
---===============1277232211456615610==
+--===============8732066260598643042==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-86b6477650d6-2f99ebf168cd.txt
+Content-Disposition: attachment; filename=revlist-34ae414ac3db-ec07de305966.txt
 
 2023f634c27d9b9cad5ab8fda9e6a23b8b26d306 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
 feeefcc0df79adc279b23b55256e229c27acedd7 nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
@@ -109,5 +109,27 @@ b94dc3a1ce5e64bf24453e791f56b3542d6f2cf2 NFSD: Place a word-unaligned direct REA
 d2490077958eb1107f4594cfa7160c49ee07c40a NFSD: Check machine credentials before expiring a client in DESTROY_CLIENTID
 f8ec70af8ed8d9489bc942dd1c61b5f48f12ca3b NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 2f99ebf168cd9902bf13f0b5b0f27aedb7761d56 NFSD: Verify the target directory last in nfsd_link()
+9e7173a01cdad1f552958d74f8633681737ed252 nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown
+decca3dfc2fd3e6fe5775c60cd655253d04f0cc2 nfsd: dedup nfs4_client_to_reclaim inserts
+ffd24a95fa4f7ff675134798265b402453ff276c nfsd: widen nfsd_genl_rqstp address fields to sockaddr_storage
+48443db463b89eedbab30c6f44b20198186a8bdd nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()
+b70c4861c119c9363c6d31154a407470f2caad05 nfsd: fix clock domain mismatch in clients_still_reclaiming()
+2c2b4707c68256832c4b0b271d540ac4cbfe9246 NFSD: Prevent client use-after-free during admin state revocation
+dad5c17f69b6dfb2497467e55cade2b5884ff596 NFSD: Prevent client use-after-free during delegation revoke
+6a05d5056c91372006d7d7b5f6d23fed80691321 NFSD: Guard admin state-revocation walks with NFSD_NET_UP
+97f54128ba941e8318dcf4e39d1a3d6c3410f935 NFSD: Consolidate the revocation-path client unpin
+ec7d4309230777f0cd252959ca507b3898851060 NFSD: Prevent client use-after-free during blocked-lock reaping
+816a16e9a24b1d2e753b71c577819df7aaeeb064 NFSD: Prevent client use-after-free during close_lru reaping
+4bdfb4d4428fbaf26618bc498c8b34d21b688f22 nfsd: fix stale s2s_cp_stateids IDR entry for async COPY
+7256bd2f12c2707969e3a92a29892ab1ec95da31 svcrdma: Clear sc_cm_id when ADDR_CHANGE replacement fails
+bbd1ad36fcddc2cb3adcc222f634382723c401de nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths
+6d0ae7f69d6878650f167569da6641ef19d3cc67 NFSD: Fix out-of-bounds read in the rpc_status dump
+3c61d70d83f019769fcf24d8e2ffa22664ab329c nfsd: defer setting NFSD4_CALLBACK_RUNNING in deleg_reaper
+f7f1f3c5ce3b41d0f7a8e52193fd3747a9e52cbc NFSD: Count the delegations held by each client
+96b23fef17f8363ce603b9d873672a2cec9bda6e NFSD: Send a meaningful CB_RECALL_ANY keep count
+84fd053b1a0349eace1c0af06c5e4bbcfc20bd47 nfsd: clear CALLBACK_RUNNING on failed delegation recall queue
+73dc9dbc2d571e004f2d240af2e1898b95352c93 NFSD: Map flex file layout IDs through the request's user namespace
+d53310b3c1a1b4172a8bb9a104a20a297d8e41d5 nfsd: convert nfsd_net boolean flags to unsigned long flags word
+ec07de3059667ef2a7610cc719b6c4ec5a06fecb nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update
 
---===============1277232211456615610==--
+--===============8732066260598643042==--
