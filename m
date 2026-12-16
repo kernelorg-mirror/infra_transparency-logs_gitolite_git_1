@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7493747482648529732=="
+Content-Type: multipart/mixed; boundary="===============8535756104974744832=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 21:14:49 -0000
-Message-Id: <179745568950.1416639.14627341208389605168@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 21:14:52 -0000
+Message-Id: <179745569244.1416886.9169229517485743308@gitolite.kernel.org>
 
---===============7493747482648529732==
+--===============8535756104974744832==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,36 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part3
-    old: fe1008180ab31e69e7511ba1d36fbe152628a759
-    new: 10075d4c82bef0e8ed6dff8d5993379a1b52afff
-    log: revlist-fe1008180ab3-10075d4c82be.txt
+  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS-client
+    old: 18b348573347be8f287245b90cd3a22fdefe1720
+    new: 78acfff8ae8af80e5c9400677f6270a2d97d48eb
+    log: revlist-18b348573347-78acfff8ae8a.txt
 
---===============7493747482648529732==
+--===============8535756104974744832==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fe1008180ab3-10075d4c82be.txt
+Content-Disposition: attachment; filename=revlist-18b348573347-78acfff8ae8a.txt
 
-0ca14dec75233e7d80ecfb8eed1a3698c4f82b79 NFSD_TCP_WRITE_ZEROCOPY: settled.sh EXP_XEU_<parameter>
-8179addbe763b7e52ad0a1035eca57f45e3cae97 NFSD_TCP_WRITE_ZEROCOPY: give the client 30 s to answer ssh
-17efe92b87c972e3a96d852ea67b7c14339dd448 NFSD_TCP_WRITE_ZEROCOPY: end an ssh to the client whose connection died
-18e33923340c3cd83be2d0b097062ef95c5f614f NFSD_TCP_WRITE_ZEROCOPY: X5 and X6 on build 491; X3 waiting on tardis2
-031a604a4d33e0ef2c7eddcc58864366079e08e6 NFSD_TCP_WRITE_ZEROCOPY: X7, the draft of the second note to Xsight
-041f8e795ea117d58f2ce2017066655934151602 NFSD_TCP_WRITE_ZEROCOPY: build 491, the first v7.3-7 kernel, written up
-53b9cf7f25c594f3d01d45ee0ac1cdadf77589b8 NFSD_TCP_WRITE_ZEROCOPY: X3 on build 491; the reply to Xsight complete
-d75674a87078b3ee9e1e4199cc0fb09015e13224 NFSD_TCP_WRITE_ZEROCOPY: a handover for the Xsight meeting's summary
-05fcd75e397c26405cb8a1c0ad74474db55018cc NFSD_TCP_WRITE_ZEROCOPY: tardis2's eight data drives
-ba31e1a5225d90acd748e7076ed1f9f024a1fa5a NFSD_TCP_WRITE_ZEROCOPY: tardis2's four DPRP5s, loan against copy at 40 GB/s
-453c2ff52364a19b9576a0e4b005711759b3b3d1 NFSD_TCP_WRITE_ZEROCOPY: tardis2's receive buffer, 750 KiB against 1 MiB
-f3b6c999891f8e526942c78f2f1f1ceacbac12f8 NFSD_TCP_WRITE_ZEROCOPY: keep and the linger again, at 750 KiB
-36ac45cad56de42b9609980547c0c37efe7c829a NFSD_TCP_WRITE_ZEROCOPY: a handover for tardis1's reboot
-63b3bdab0ef865723d2f6f80c98421232150e8df NFSD_TCP_WRITE_ZEROCOPY: keep the NFS stack out of tardis1's initrd
-8e4600efd2ff4adab9446f089a42fffca608680e NFSD_TCP_WRITE_ZEROCOPY: no KUnit suite loaded at tardis1's boot
-395f3e0d85e1a78912fa415cee38130cfd1a2b1f NFSD_TCP_WRITE_ZEROCOPY: memcost over two ports
-4c902bb4fd6ef8a12dfe633c19db30c4abed1f0b NFSD_TCP_WRITE_ZEROCOPY: tardis1's cross-check of 750 KiB
-a31fe2d06317952359afcf381125110fc7aa9929 NFSD_TCP_WRITE_ZEROCOPY: settle 750 KiB as the one-port receive buffer
-b571e623fbb42678672229b5bce57a30cb09d1f4 NFSD_TCP_WRITE_ZEROCOPY: tardis2 pins 750 KiB too
 23abb765ab154779e2ae3b7232d09eb40efbabaf NFSD_TCP_WRITE_ZEROCOPY: what a server that never loans pays
 5ef64242db616b56b13234fdbca4c5bcf653e37b NFSD_TCP_WRITE_ZEROCOPY: the loan key, item 1 of what a server that never loans pays
 ed89779e82402c478566e690051f4a666aee5e4e NFSD_TCP_WRITE_ZEROCOPY: the loan switch is gone from the settled setting
@@ -1050,5 +1031,24 @@ affb5edbd8440e8f46b32a880bb9edf228442db3 NFSD_TCP_WRITE_ZEROCOPY: round 107, the
 6db7a8f18858f9ce305183096a56b003d293266c NFSD_TCP_WRITE_ZEROCOPY: round 107, the WRITE engine A/B to run
 f6c6f233f2f44573f67d9cc2f92d250357e36421 NFSD_TCP_WRITE_ZEROCOPY: round 107, the drives hold WRITEs, not the engine
 10075d4c82bef0e8ed6dff8d5993379a1b52afff SUNRPC: Declare the rx target hook outside the KUnit block
+7b1c2ba8696c4169ff925f31cf70d2d90d1d8f88 SUNRPC: Count client calls per CPU, as plain increments lose counts
+6250bd39bb4d54fd5fc17e34fa3ffb7c58d26c3f NFS: Count the client's calls per CPU
+7abf1f526448154c109152df6a2cdd5cfcbd0355 SUNRPC: Let rpciod run unbound again with rpciod_per_cpu=N
+0917b634810a93d496c39c87484db15a8efece5d SUNRPC: Do not rewrite AUTH_UNIX's reply sizes on every reply
+69d213d3c238d089b2858a89feeffb08f50a9082 NFS: Keep the attribute generation counter on a cache line of its own
+56064d1548ba42112b72fb45a97852188d30fe6d SUNRPC: Find the round-robin cursor's place without walking the list
+4c5242a202ebcccd6850e427cbf492b0929b5296 SUNRPC: Stop a transport's idle timer only when it is pending
+8d41a42374497dbcc2f141b9c523ecb80debb457 SUNRPC: Find a request awaiting its reply by its XID's low bits
+f16f72f5104e123383d97f87ee4197a59e194d87 NFS: Set a new pgio header's flags without atomic operations
+610510819c79ce027ece2b18cb0b703eaffacc60 NFS: Take the attribute generation from the monotonic clock
+f64b183dcbd1640b23ec9eab47836b46ac9448c9 NFS: Batch an O_DIRECT READ's pages into one header over RPC
+51359a370828897738d922213a44f8188cc640b6 NFS/localio: Gather a batched direct I/O's pages across bvec segments
+28587444b08c16f16aa3ad716d2cd244916dbae3 NFS/localio: Describe batched direct I/O without "scheduler"
+94fbe8b8fc24f3340ee4e7d391a99459107b5526 NFS: Batch a NOWAIT O_DIRECT READ from a bvec
+99c1ef13d046858233b5d7657226332891595ec3 NFS: Do not batch a direct I/O of one page
+2986e14ccc9b1171642f1d40981e2ca1bdf99d36 NFS: Extract a batched direct I/O's pages without a reference
+4090892916f2a78f91657ff0aa62cbe82be05301 NFS: Batch an O_DIRECT WRITE's pages into one header over RPC
+2465f0ce44c4df5c538d5bb1b4914283e57ddb0b NFS: Complete an O_DIRECT READ without a trip to nfsiod
+78acfff8ae8af80e5c9400677f6270a2d97d48eb pNFS/flexfiles: Complete an O_DIRECT READ from a DS without nfsiod
 
---===============7493747482648529732==--
+--===============8535756104974744832==--
