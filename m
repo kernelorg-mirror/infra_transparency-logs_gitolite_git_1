@@ -1,56 +1,33 @@
-Content-Type: multipart/mixed; boundary="===============6424393465844410302=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Wed, 16 Dec 2026 17:38:07 -0000
-Message-Id: <179744268796.1288265.14306521854264227893@gitolite.kernel.org>
-
---===============6424393465844410302==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 16 Dec 2026 17:43:53 -0000
+Message-Id: <179744303313.1291006.17857855433342761566@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
-user: shemminger
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/hid/hid
+user: jikos
 changes:
-  - ref: refs/heads/main
-    old: ee771593154a765779f26e3c9471baee5b96e768
-    new: fee3e27e6a9cf1c29fc92818e64a298a97c18bd9
+  - ref: refs/heads/for-7.5/core
+    old: 79ca2991a99ccbc5c4a5e5e7b2fd0c65f2b6944e
+    new: 7cbf63b54471cb5a80c4d67f03f4bdd947157f70
     log: |
-         fee3e27e6a9cf1c29fc92818e64a298a97c18bd9 ip xfrm: do not send uninitialized stack in deleteall
+         7cbf63b54471cb5a80c4d67f03f4bdd947157f70 HID: hidraw: wake sleeping readers on HIDIOCREVOKE
          
-
---===============6424393465844410302==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher Stephen Hemminger <stephen@networkplumber.org> 1797442673 -0800
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/shemminger/iproute2.git
-nonce 1797442673-f525ccf42d56340ad93af60cebcff8e2d11fa915
-
-ee771593154a765779f26e3c9471baee5b96e768 fee3e27e6a9cf1c29fc92818e64a298a97c18bd9 refs/heads/main
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCAA5FiEEEQuGFHCPYrg90Z8j8CgXLsausrMFAmsizHEbHHN0ZXBoZW5A
-bmV0d29ya3BsdW1iZXIub3JnAAoJEPAoFy7GrrKzuCkP/iY58wXfhi/xt9osadOV
-ncTyP4MKbUAUxRZ1TBn42QEg26t8cvANDT9t78+lzenuf7rK3YyNJ1MWJdSkHaH3
-1drPEEoMw6e/xXXWVjSqtm7hUeL1NcdgwMg50oeNabHT+YAR6wqRBbiBBh7DXZVt
-rZl8cRqwq2mVJRijGXPVeC7b30pO7fhbza8xkdTJpm3WnHqpn1+gHQaGab8n920l
-r7X+hoH+VK5D5rs6ZW+KjRqJBDMARHp+1FRwHpQdTzEbojJ9uREQqpZcYMD11FEE
-DuQNQvvho1LJQU3DFujm4TwB1isYzJOYbBYJY7HOc4rQwOIaTAKe26SvOiOp/UuO
-uDypJgqxi9TD3y8tqdxNxDUJUD7BsgDUTBehcUGp80xtgHRauqaak5QFb9gF5ycc
-Oa9SlAKuRgfBmLRrDAWw3XVXr8t0FWuynyvFUH6Jb5aZbYeoeyqZxJP87rLDdaRR
-SZ7GHcbNxa2FNLFreqA+c1znNirOOf++R0Q5j44yftv/QqPIil/oVPCerubGdukx
-fsCgqdNmTFaTSJRY9NKlykp4NJYLdxmcZ+V14KOKD+3r2P81llI2o8I8hN5HATqj
-cx2Sb+o6yG+hLHbhAZ8ZowQzgGB34zWdXvSYkvDbUdc4w8wgqJB18Lx23ZhdAib/
-QHC/XcsYqIw45Nj5BwoNPPx4
-=VWr7
------END PGP SIGNATURE-----
-
---===============6424393465844410302==--
+  - ref: refs/heads/for-7.5/hidraw
+    old: bed04b3b8a67dff3fb9157bb92f1ae45343492f7
+    new: c4665bde13bf34408abd3b86ecdb6b243a3aea43
+    log: |
+         c4665bde13bf34408abd3b86ecdb6b243a3aea43 HID: hidraw: allow fasync removal on a revoked file
+         
+  - ref: refs/heads/for-next
+    old: 9e256eebc7f877c28bf9b34135953f7ae386277a
+    new: 761cb8821108b98d56e6f2732efed6ba35a23056
+    log: |
+         c4665bde13bf34408abd3b86ecdb6b243a3aea43 HID: hidraw: allow fasync removal on a revoked file
+         7cbf63b54471cb5a80c4d67f03f4bdd947157f70 HID: hidraw: wake sleeping readers on HIDIOCREVOKE
+         761cb8821108b98d56e6f2732efed6ba35a23056 Merge branches 'for-7.5/core' and 'for-7.5/hidraw' into for-next
+         
