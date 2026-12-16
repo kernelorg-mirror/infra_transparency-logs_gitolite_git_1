@@ -1,20 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
-Date: Wed, 16 Dec 2026 22:39:42 -0000
-Message-Id: <179746078286.1465995.995312938527723242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
+Date: Wed, 16 Dec 2026 22:45:12 -0000
+Message-Id: <179746111297.1470483.17639290263757755237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/driver-core/driver-core
-user: dakr
+repo: pub/scm/linux/kernel/git/pci/pci
+user: helgaas
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: d7144d6ba5ce554ced92514d09612cba913786b9
-    new: f5cbf7b4fdcbb2f9ad6726ab1be95924ea214aea
+  - ref: refs/heads/controller/rzg3s-host
+    old: 77c9418e785ca61ffe49907b3daed72196194cb8
+    new: 8ba36a0d6bda198166dac1902074cb90f10ef0ea
     log: |
-         38069010dab4b980da5b87f163703d6a2e33f787 driver core: Fix use-after-free for devs in the deferred_sync list
-         f5cbf7b4fdcbb2f9ad6726ab1be95924ea214aea driver core: Fix race between sync_list flush and driver cleanup
+         a36d9ca91fc5241f0e6bc106c92287375fc444b8 PCI: rzg3s-host: Fix runtime PM handling in the NOIRQ suspend/resume phase
+         20b651b52a538696820d11c79a5654ad832b2759 PCI: rzg3s-host: Create the INTx IRQ domain before setting the chained handlers
+         e034ea3ed7bce1af67a0f569604f493c6d7557fc PCI: rzg3s-host: Initialize the IRQ domains after the IRQs are masked
+         8ba36a0d6bda198166dac1902074cb90f10ef0ea PCI: rzg3s-host: Drop read-modify-write approach for the R/W1C registers
          
