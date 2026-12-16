@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7371465513331476276=="
+Content-Type: multipart/mixed; boundary="===============8825342292331692626=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:20 -0000
-Message-Id: <179745362045.1393653.6536149182745282714@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:22 -0000
+Message-Id: <179745362299.1393716.3611713771717091124@gitolite.kernel.org>
 
---===============7371465513331476276==
+--===============8825342292331692626==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
-    old: 883d990ba932116058c0f721c02d16807b891d12
-    new: 845dd0a0d245992c4311bcc902eca4e3f8c5b38d
-    log: revlist-883d990ba932-845dd0a0d245.txt
+  - ref: refs/heads/kernel-7.3/nfsd-7.4-1
+    old: bae4d6aa7aa5362b72e8f8ebc07fc6d5b00e6800
+    new: 862cc76bbac86713f323ed68ee216837fc9c6df3
+    log: revlist-bae4d6aa7aa5-862cc76bbac8.txt
 
---===============7371465513331476276==
+--===============8825342292331692626==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-883d990ba932-845dd0a0d245.txt
+Content-Disposition: attachment; filename=revlist-bae4d6aa7aa5-862cc76bbac8.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -873,5 +873,6 @@ f49e248ab225a45ddfed14299f98e51d801dec5a fs: port mnt_idmap() and file_mnt_idmap
 357608121bfe83b58bc17aa70601588cd52385eb net: add sk_set_nospace() and sk_clear_nospace()
 735eb02f5eb1e960b8e74bef017c14a98d4fe4e5 sunrpc: use sk_set_nospace() and sk_clear_nospace()
 845dd0a0d245992c4311bcc902eca4e3f8c5b38d umh, treewide: Explicitly include linux/umh.h where needed
+862cc76bbac86713f323ed68ee216837fc9c6df3 nfsd: unlock the locked parent after crossing a mount in CREATE
 
---===============7371465513331476276==--
+--===============8825342292331692626==--
