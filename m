@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4222799571711049751=="
+Content-Type: multipart/mixed; boundary="===============7192336221293760921=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:51 -0000
-Message-Id: <179745197186.1372965.18192375931253333480@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:54 -0000
+Message-Id: <179745197433.1373038.11629742831173999049@gitolite.kernel.org>
 
---===============4222799571711049751==
+--===============7192336221293760921==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
-    old: 2860302b53adea1c72e13a237a5a163323696514
-    new: 53bcea3216560ab64d21fcc2eac52bf28cb634e3
-    log: revlist-2860302b53ad-53bcea321656.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
+    old: 4d2b52ce37195a9e2c9555b2b4f276a5b2181b7e
+    new: 72cce36b415d0c0bc95ec5d7de61f90e240e8f9c
+    log: revlist-4d2b52ce3719-72cce36b415d.txt
 
---===============4222799571711049751==
+--===============7192336221293760921==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2860302b53ad-53bcea321656.txt
+Content-Disposition: attachment; filename=revlist-4d2b52ce3719-72cce36b415d.txt
 
-1df51394f0c119d48d4b5e0a7d3b509fbe2825c3 kernfs: recheck of->released after acquiring the active reference
-01f6c1220f950547d571938be57c3fde28e776e6 user: don't let a chrooted task join a user namespace
-96f11c12b56b265b7970a6ae587664fd05f09d6b inet: release newly acquired port on inet_csk_listen_start() hash error
-0be9e276544ae1e708a5d48a63eebe44b756b8a5 kcm: reject TLS on attached TCP sockets
-5ac3b9772db1a52e0a2a9ec883f73382553ebe67 l2tp: reject short IPv6 address attributes
-ca655ae3a41af924ff4772bea5c2575974f25454 mptcp: pm: don't let listeners pin their netns
 3df9a149905ab373eb5f323bf8ba4c746d433ce8 selinux: initialize sport/dport in __ad_net_init()
 5fda5e28e4a8d17fa63eda3a0ec09afac4c2eace Bluetooth: RFCOMM: serialize RFCOMM_CONNINFO dlc->session dereference
 d5b84a594faaaa61b7f0797a78a5f574261ba909 ata: libata-core: Disable LPM on ADATA SU650 with firmware XD0R3C0F
@@ -1050,5 +1044,11 @@ b64e12fead69703a77f0962f15b8ceaa0d78c43d nfs: use memcpy_and_pad in decode_fh
 ee45c149473bd7f7143329031f75b2c3587bdaf4 NFS: remove redundant __private attribute from nfs_page_class
 4db73a09bab4e6a643784e404c1d3b46645df2b0 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 53bcea3216560ab64d21fcc2eac52bf28cb634e3 NFS: write_completion: dereference loop-local req, not hdr->req
+95cafa96ae73625690b15ef99f3bb314ece26275 sunrpc: Fix error handling in rpc_sysfs_xprt_switch_add_xprt_store()
+8bde31da7798884b48af4bd93f207281fa6538d4 NFS: show redacted cert_serial and privkey_serial in mount options
+c0077a66b563b804450dfeffd0d67f3305a48002 sunrpc: fix uninitialized xprt_create_args structure
+e1adacb7b5ba036c4adb7b0b9a693a57e345ace7 NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
+63a3fb21609d925b9efe0d1d536d753f199bb801 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
+72cce36b415d0c0bc95ec5d7de61f90e240e8f9c NFS: Use common error handling code in nfs_alloc_server()
 
---===============4222799571711049751==--
+--===============7192336221293760921==--
