@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0667475043376966842=="
+Content-Type: multipart/mixed; boundary="===============2097256057506770324=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:20 -0000
-Message-Id: <179745200072.1374083.17127716411817594529@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:23 -0000
+Message-Id: <179745200326.1374164.15308603512886547618@gitolite.kernel.org>
 
---===============0667475043376966842==
+--===============2097256057506770324==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19
-    old: 8aaef1a5e66e25e726486984baa7f26c4fca7b94
-    new: 90c28154067565de5ab20a80a48e8ce035fd6afb
-    log: revlist-8aaef1a5e66e-90c281540675.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-1
+    old: aa1bfef9c183b45ee414ebd8593b288e14912882
+    new: 7c3c170de86b80581c4bc1a9852e4855438095eb
+    log: revlist-aa1bfef9c183-7c3c170de86b.txt
 
---===============0667475043376966842==
+--===============2097256057506770324==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8aaef1a5e66e-90c281540675.txt
+Content-Disposition: attachment; filename=revlist-aa1bfef9c183-7c3c170de86b.txt
 
-60b86ea9049cd8fa1558e5be32de733d6cce1847 net: openvswitch: make transport checksums writable
-0052fe231f8389002079d3bd89e243d21743c05c net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
 33cb8b6a4173181fa2ee37052515c2fcdb956e27 net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
 e3319b705da6913279d7168e914fb0dfcedea489 net: xfrm: interface: restore dst_orig on every xfrm interface
 bc79e25ec59084ad01c5651b6ebd937e93861829 net: zero the tail of ha->addr when allocating address list entries
@@ -1050,5 +1048,7 @@ faffb0249211b0f65b9024c7d4ce9979bd00557a NFSD: Make FILE_SYNC WRITEs comply with
 a0672714d0fb283cf5b51a4c647cf587a5bc976f NFSD: Add toctree entry for NFSD IO modes docs
 dde53d7e90fc29f1994d8330ce0595d007fcc73b NFSD: nfsd-io-modes: Wrap shell snippets in literal code blocks
 90c28154067565de5ab20a80a48e8ce035fd6afb NFSD: nfsd-io-modes: Separate lists
+1d71ee391ce2077f80f515d931bf1fb65bddbc39 nfsd: fix memory leak in nfsd_create_serv error paths
+7c3c170de86b80581c4bc1a9852e4855438095eb NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
 
---===============0667475043376966842==--
+--===============2097256057506770324==--
