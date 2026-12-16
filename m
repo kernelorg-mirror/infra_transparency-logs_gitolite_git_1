@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7673893783209984107=="
+Content-Type: multipart/mixed; boundary="===============2493771384362091071=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:04 -0000
-Message-Id: <179745192476.1370653.15487838793757887892@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:07 -0000
+Message-Id: <179745192746.1370762.14100409195377445825@gitolite.kernel.org>
 
---===============7673893783209984107==
+--===============2493771384362091071==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/configs
-    old: 70da7eac70c5dc888f45f1744f2e1bc1f57235a2
-    new: 8fcef72b8023300bb935378b3fa385a94e4315cf
-    log: revlist-70da7eac70c5-8fcef72b8023.txt
+  - ref: refs/heads/kernel-6.12/baseline-reverts
+    old: 174a6b7a6c455f161999bac0caea0118348e4102
+    new: 972bce198dc4daf78c1315c001b3f4d6ff993f47
+    log: revlist-174a6b7a6c45-972bce198dc4.txt
 
---===============7673893783209984107==
+--===============2493771384362091071==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-70da7eac70c5-8fcef72b8023.txt
+Content-Disposition: attachment; filename=revlist-174a6b7a6c45-972bce198dc4.txt
 
 8dc27c2d1e7c1ed0387802aef7fc5a8190cd913d rose: answer a packet on a logical channel we do not know
 689e2465ec4da2c8b20c1cc98317796d1c436221 fs: Introduce FOP_ASYNC_LOCK
@@ -619,22 +619,63 @@ c9ea99ccb8fbea9326acd81243c8a47e88b60b67 vhost-scsi: reject feature changes afte
 d55bde4653692400e0cbb40c5400b295da34bf82 Linux 6.12.122
 1ba7b308a2118d9257b7e63ffd4b63730f84e89c Merge tag 'v6.12.122' into kernel-6.12/baseline
 f48e2859a3c6d92a6f7248dcfddcba162ac23370 kernel-6.12.122-0
-0d03626fb2949169be7a34e32c4bb49ec09cee33 redhat/kernel.spec: fix kernel_meta_package
-5d99986e358a7deaf82600fd23cc3c29bfe54f3d redhat/kernel.spec: for .el8 verify that gettid() is missing
-48fea7263b82057ae47ebf3b0878aa74cd260caa redhat/configs: enable CONFIG_MLX4 for x86_64 only
-a434f2bc47d3fa7e415ed437783afd78304889f8 redhat/configs: turn off CONFIG_PSI_DEFAULT_DISABLED
-4adfb39f705eadef82e391341ef05c4013f8a0c2 redhat/configs: enable CONFIG_LATENCYTOP
-457b9b3f2c6aa8d8c831370e2e54b27bbfdd0a67 redhat/configs: disable CONFIG_NFS_V4_0
-36cdd2199cf1e563cf9d54d8eb77ea8df09e1808 redhat/configs: disable CONFIG_NFSD_V4_POSIX_ACLS
-0c86181636e3cf26fd6fcbab3a3d162b24b4e67b redhat/configs: switch THP default from always to madvise
-1102267fcb24e81409dad01e5b3dab2fe92b54b2 redhat/configs: disable CONFIG_NFS_FSCACHE
-fef8344283ce2c16ed350c5150cc1223bc6ec467 redhat: re-enable building debug kernels
-5c2c38db3b00835b6df232eb215f30ec2143cfe4 Add new CONFIG_SPI_CS42L43 config item needed for 6.12.85
-99be24bd0c250e62dd69c52f4906cedc90407613 redhat/configs: disable rxrpc and AFS which depends on it
-e226c7323d77f3ee66c3ee7fe7e86be0a645ae36 redhat/kernel.spec: add missing BuildRequires deps needed for perf
-b3ab4ede6f7beee054de065d53aed243c12995d0 Add new config items needed for 6.12.110
-a046d96ff7db966d2ddfd06c8b15205ff1cfa720 kernel.spec: relax --with tools BuildRequires for libtraceevent-devel
-1b1093df05c73b99669491a2f745dd5090e87e49 Add new config items needed for 6.12.113
-8fcef72b8023300bb935378b3fa385a94e4315cf Add new config items needed for 6.12.121
+6a49d5e5a70e750b5004330f96311d9ce1d1ddb7 Revert "nfsd: move cb_need_restart flag into cb_flags"
+5269dfcba56bf7820480872fb5efc01ca80a8b80 Revert "nfsd: only check RPC_SIGNALLED() when restarting rpc_task"
+520cab25f1886c7da7b6d6054911d334ce47d22c Revert "nfsd: lift NFSv4.0 handling out of nfsd4_cb_sequence_done()"
+d62c24664972bdcd196b63d0e84d40022fe4fd06 Revert "nfsd: prepare nfsd4_cb_sequence_done() for error handling rework"
+a09a4240b1f39addf36c14135c1a1da4e2eaf326 Revert "nfsd: fix FL_SLEEP being set unconditionally for all LOCK types"
+8af999b7afde105986cc8cd5c8d7b7cb1e562b8d Revert "NLM/NFSD: Fix lock notifications for async-capable filesystems"
+e9893502c93f656cf479dff833f979d2c1d37801 Revert "gfs2/ocfs2: set FOP_ASYNC_LOCK"
+8ce37413a8b09536a90937d4b1a284dcac660bf0 Revert "fs: Introduce FOP_ASYNC_LOCK"
+baf335a9046d8ce47b573aac68ae7749d8524fe5 Revert "mm/gup: limit pagecache folio refcount when grabbing references"
+ff8f8ab6dd9e992f942ed4acbf8cee5dd86a2c66 Revert "mm/mmu_gather: flush pending references early before the folio limit"
+d42ea0d0649a8150d422bd08a9d65d0967b9465d Revert "mm: limit pagecache folio refcount when splicing into pipes"
+566e09bc5457680ce68a41a36a146284365f1eef Revert "mm: limit pagecache folio refcount when mapping pages"
+a86d7683158b16869faf22ad436549b2a5372cf5 Revert "mm/hugetlb: retry the pool walk when the zonelist is rebuilt"
+9e18736e51ab6b909b5c093dacd251bfc1ec2f2d Revert "pNFS: avoid repeatedly cancelling I/O for the same lseg"
+57f5af364654421e18eda905758eefbe5b2be5be Revert "xprtrdma: serialize unmap_sync with xprt_disconnect"
+143eafdfeabb445d6c105582b6233136ef46828e Revert "NFS: update ctime for atime-only UTIME_NOW requests"
+3ff883ecce9ade53bd499dc38289f88306ed3b63 Revert "nfs: fix utimensat() for atime with delegated timestamps"
+bf779dcfc16257fdb6904731a660f995340c2941 Revert "rcu: fix shrink budget underflow in lazy_rcu_shrink_scan"
+7a5bd23c13b93315a046b29f431a41d081d39789 Revert "rcu/nocb: Remove unnecessary WakeOvfIsDeferred wake path"
+96eba3f4455d194e77ef70753513991c7a8e99b4 Revert "mm/shmem: make shmem_file() check the file's inode"
+3b48c9ebce8d3a4474a16e845fb99e926907a25e Revert "mm/filemap: read mapping->a_ops->free_folio under i_lock"
+4d1065c9498a9af16847ebd38e4a5a0c2b00ed73 Revert "fs: rotate inodes whose page cache could not be dropped"
+d4ae94d1bc9da44d93ee81abbf03641628aca69d Revert "blk-mq: end the request if getting a keyslot fails"
+523f9642b42cb3d77aac3966a6c0c0ca1bb3df70 Revert "NFSD: Map flex file layout IDs through the request's user namespace"
+fc976633cac84277de2dd85160fae2660c01f991 Revert "nfsd: clear CALLBACK_RUNNING on failed delegation recall queue"
+59c32592b505b8cc5c82f40c761612e3dc9d2652 Revert "NFSD: Send a meaningful CB_RECALL_ANY keep count"
+d720181ef27429f327c2442a3c9b0a78b6096ff9 Revert "NFSD: Count the delegations held by each client"
+59bf8fd818295e7a71d793d013b4bc9448bd94b1 Revert "nfsd: defer setting NFSD4_CALLBACK_RUNNING in deleg_reaper"
+016b6671649c9201c7b663548f0957b2965c566f Revert "nfsd: eliminate cl_ra_cblist and NFSD4_CLIENT_CB_RECALL_ANY"
+2027e01bb7a2d22c65f79b902eb1ad765434dfd2 Revert "nfsd: prevent callback tasks running concurrently"
+215075b3d8f4a2f7e5ecc73388ce2dc5e5f95c63 Revert "NFSD: Fix out-of-bounds read in the rpc_status dump"
+4dc81a36dd96c79e8d48e6a24c60858bd8983379 Revert "nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update"
+7c834cecd8707d880ff44abe749dba765c334ded Revert "nfsd: convert nfsd_net boolean flags to unsigned long flags word"
+b66e38df2ac508b699c4f574c872baefe9bf7b87 Revert "NFS: Return a delegation the client fails to record"
+7cf8c854a81a7bec38aa4900d882f4fd69a6ab69 Revert "NFSv4/flexfiles: fix NULL dereference for NFSv4.0 data servers"
+5b7ebde55b4462d1bc6c43c63373e7e9253273ce Revert "nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths"
+360982516c6133338a6c5f67a50013cc12cd35de Revert "nfsd: fix fcache_disposal UAF by inlining dispose state into nfsd_net"
+fee210b40a2c0b6343e341e626b23c3d886a719f Revert "svcrdma: Clear sc_cm_id when ADDR_CHANGE replacement fails"
+7e99906443c64bf9d138cfbffad07e2446f6d7ca Revert "svcrdma: wake sq waiters when the transport closes"
+7bb533e92ee9fc786865d89d480f32a0c5028efa Revert "NFS/localio: prevent direct reclaim recursion into NFS via nfs_writepages"
+487999d29d1741024ef00b8aa89ab9444cfdb532 Revert "xfs: remove unused trace event xfs_dqreclaim_dirty"
+9899a671916793ad77b21c2a001f1e2b63164934 Revert "xfs: avoid dquot buffer pin deadlock"
+405ee27950a87dc55e933ec0dfae31814565b4c3 Revert "NFSD: Prevent client use-after-free during close_lru reaping"
+977572106b8e03b5243f70f05c9919cdb4dc8cb8 Revert "NFSD: Prevent client use-after-free during blocked-lock reaping"
+704d97b1fdbc6711cdc9b77033418e0df6e66334 Revert "NFSD: Consolidate the revocation-path client unpin"
+325fc069cda66eedc4914f4dbdfc7744cb68485c Revert "NFSD: Guard admin state-revocation walks with NFSD_NET_UP"
+4b47ddc7271861e30ebbc60859d8dbac0d2d0737 Revert "NFSD: Prevent client use-after-free during delegation revoke"
+49cc173d703fedfc9306e5886a63ee53cd08ab29 Revert "nfsd: disallow file locking and delegations for NFSv4 reexport"
+292c1834a953cc80b854382bb54ade8aadc154f0 Revert "NFSD: Prevent client use-after-free during admin state revocation"
+45a52af4f07f2e6b1eca9e1d59ae15aa5cb16dab Revert "nfsd: fix stale s2s_cp_stateids IDR entry for async COPY"
+ebf2f4ab5d8373bb3d3afa56d874f2eb4632b65d Revert "nfsd: fix clock domain mismatch in clients_still_reclaiming()"
+600eacc0e00577b0ba69598b29182fbf7b89970d Revert "nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown"
+c6cc2c5d0bdd788b3f4b5c1ba54d32f1d5a9e2ec Revert "nfsd: dedup nfs4_client_to_reclaim inserts"
+166b178d9ed731a9aff4de5b161e013680a23f4f Revert "nfsd: close shrinker/GC/fsnotify vs per-net shutdown race in filecache"
+a8945a3abdb92a53dac1f7ed039eb636ab671d46 Revert "nfsd: widen nfsd_genl_rqstp address fields to sockaddr_storage"
+cc63a337c26a64da781fb901af762ba5d5bb2b6b Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
+84b5d3a22546e95026aeb8e80fa612e9090b1f58 Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
+972bce198dc4daf78c1315c001b3f4d6ff993f47 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
 
---===============7673893783209984107==--
+--===============2493771384362091071==--
