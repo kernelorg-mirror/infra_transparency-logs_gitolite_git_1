@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3244879183344125615=="
+Content-Type: multipart/mixed; boundary="===============8266334404267911112=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:25 -0000
-Message-Id: <179745200576.1374262.14185196430413577569@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:28 -0000
+Message-Id: <179745200819.1374353.15381845397639573238@gitolite.kernel.org>
 
---===============3244879183344125615==
+--===============8266334404267911112==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-2
-    old: 33d3beca5478cd2a811332868497d62f9eaabf56
-    new: 399f827d843bc49b65cd34d89117e4d8e89089f7
-    log: revlist-33d3beca5478-399f827d843b.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-3
+    old: 32a6ec6364ccabf158456e47bfdb38bec2845010
+    new: 807747c992a370df3aa051f7fb03b47690829c32
+    log: revlist-32a6ec6364cc-807747c992a3.txt
 
---===============3244879183344125615==
+--===============8266334404267911112==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-33d3beca5478-399f827d843b.txt
+Content-Disposition: attachment; filename=revlist-32a6ec6364cc-807747c992a3.txt
 
-bc79e25ec59084ad01c5651b6ebd937e93861829 net: zero the tail of ha->addr when allocating address list entries
 e47aff54c5419958dea4e844412aa9b443ac4e64 net/sched: sch_teql: unshare the header before writing and fix retry strip
 74c5700aebd97e3a0426cb9b1021271cdf97fea7 net/sched: act_csum: reject over-long packets before adding the offset
 5d703551925b722ef331ad27addbc1631e1ab05c fork: clear p->mm when copy_process() fails
@@ -1050,5 +1049,6 @@ dde53d7e90fc29f1994d8330ce0595d007fcc73b NFSD: nfsd-io-modes: Wrap shell snippet
 7c3c170de86b80581c4bc1a9852e4855438095eb NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
 06e60860759e89b7f9318923c4765f32006e36f6 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
 399f827d843bc49b65cd34d89117e4d8e89089f7 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
+807747c992a370df3aa051f7fb03b47690829c32 NFSD: net ref data still needs to be freed even if net hasn't startup
 
---===============3244879183344125615==--
+--===============8266334404267911112==--
