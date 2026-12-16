@@ -1,44 +1,29 @@
-Content-Type: multipart/mixed; boundary="===============0082807977519332173=="
+Content-Type: multipart/mixed; boundary="===============6925968022815679380=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 16 Dec 2026 15:52:22 -0000
-Message-Id: <179743634265.1227983.2841525047497776707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Wed, 16 Dec 2026 15:52:46 -0000
+Message-Id: <179743636677.1228463.11590250551487849393@gitolite.kernel.org>
 
---===============0082807977519332173==
+--===============6925968022815679380==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/next/linux-next
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 user: broonie
 changes:
   - ref: refs/heads/master
     old: 25e3826fd0e2526f64bf8b664a2da5ea970c2ef0
     new: 7689e5ba871e9f586cf016f475187f3a31f645bd
     log: revlist-25e3826fd0e2-7689e5ba871e.txt
-  - ref: refs/heads/stable
-    old: 741be8d29b7ed4f9410ff8e70589e93b816f150a
-    new: d74658b96e25068f71203c4be3d2c2c827f8b10c
-    log: |
-         dd909128b1cd7866516c8e1874f849d2d441a0bb fsverity: Hold inode lock while building the Merkle tree
-         9e74372f2d5d53703018ea93805f0f3315399193 Merge tag 'fsverity-fix-for-linus' of git://git.kernel.org/pub/scm/fs/fsverity/linux
-         0c96cc29d5403fd53da416cbb3689282fecf5b24 mm/huge_memory: fix oops when splitting folio while migration frees it
-         637a262b6596aa8e6fee44962fcbc3cacf8b66be drm/nouveau/mmu: sparsify bootstrapped BAR2 VMM
-         4ef04e585c18eaa60627c5885c346027e0b8ec08 drm/nouveau/bar: implement XAL_EP UFLUSH for Hopper and Blackwell
-         41f000256e9545e9a06aa412cc62e796953ce694 drm/nouveau/bar: order BAR2 WC writes before the GSP-RM flush read
-         d74658b96e25068f71203c4be3d2c2c827f8b10c Merge tag 'drm-fixes-2026-12-16' of https://gitlab.freedesktop.org/drm/kernel
-         
-  - ref: refs/tags/next-20260916
-    old: b77c1fb6d98ebe15648989864f97fca46f9fc123
-    new: 0000000000000000000000000000000000000000
   - ref: refs/tags/next-20261216
     old: 0000000000000000000000000000000000000000
     new: eba5c636b018888a010252f6bc791be6ccb02796
 
---===============0082807977519332173==
+--===============6925968022815679380==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1069,4 +1054,4 @@ c3838277cdab2f13172db965849bd073b823bb62 Merge branch 'for-next' of ssh://git@gi
 89b4541d5dc040a0a43d68519fb36821f56e1291 Merge branch 'headers' of git://git.infradead.org/users/willy/pagecache.git
 7689e5ba871e9f586cf016f475187f3a31f645bd Add linux-next specific files for 20261216
 
---===============0082807977519332173==--
+--===============6925968022815679380==--
