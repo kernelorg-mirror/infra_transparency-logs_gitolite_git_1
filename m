@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2498063982116511451=="
+Content-Type: multipart/mixed; boundary="===============6046989183676084032=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:56 -0000
-Message-Id: <179745203685.1375529.7326513346183156963@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:59 -0000
+Message-Id: <179745203944.1375619.11922530448597093437@gitolite.kernel.org>
 
---===============2498063982116511451==
+--===============6046989183676084032==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,32 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-testing-canary
-    old: f262c5152d73ecc29d48fbf1cc723bda19632de8
-    new: 577af12073cad790eb3c8d8f978ef038a367022c
-    log: revlist-f262c5152d73-577af12073ca.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache
+    old: 7a1324296c9a26f0bac7a2570c3d7284a0ac49fd
+    new: 66efc3ab193107bd8bfd97e680a0c02bc901d85e
+    log: revlist-7a1324296c9a-66efc3ab1931.txt
 
---===============2498063982116511451==
+--===============6046989183676084032==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f262c5152d73-577af12073ca.txt
+Content-Disposition: attachment; filename=revlist-7a1324296c9a-66efc3ab1931.txt
 
-92eedfb1e33acc94dbbf5fede983226cc7603720 vhost-scsi: Stop duplicating se_cmd fields
-925b07da5ad500ac9fd9f74a433f0d379468e19c vhost-scsi: do not count PI bytes in the data length
-840ce257be5312e0af13dc3b49493546be3c6780 blk-mq: reset queue state on scheduler teardown
-5f6a7dc6f2a25dbabf64d4314a52a9f3e58b4cb1 virtio_blk: freeze the virtqueue layout at probe time
-6830592442e3f8e2309cae26c0033d0419827090 can: dev: can_tdc_fill_info(): don't read automatic TDCV if interface is down
-7d30635bf2cf7f09ef87a447d4ec5bcd3efbc523 ipmr, ip6mr: queue netlink route queries out of band
-9c7c2780aae47159135480e66d31e477c00b3f8a nvme-loop: delete the controller if a reset fails
-dc4e8cd59ece314df0f21f6626aabf234c57e69a nvmet-auth: keep the old keys if the new ones fail
-681077a8e1221822bd1adbc4f41361aa1b64b752 ASoC: rockchip: Standardize ASoC menu
-052cc4bf64b16c3f6eca732c6b4d44986967aed6 ASoC: rockchip_i2s: select REGMAP_MMIO
-086bbe09795d496e4308507587ceeb36fceeae1a ASoC: rockchip_i2s_tdm: select REGMAP_MMIO
-9408ebb1fab871a2048e2ae58b300f39c2afd675 ASoC: rockchip_pdm: select REGMAP_MMIO
-f474506d2186993d7dd63dfa4adb6fac52902911 ASoC: rockchip_spdif: select REGMAP_MMIO
-e43ee1d97d70e0283265a7aa9ce00af451a65c7f ipv6: Flush rt->from in rt6_uncached_list_flush_dev().
-c134546cd24edb41ee96aa441c057575cef1b843 ALSA: hda/realtek: Fix mute and mic-mute LEDs for HP OmniBook 7
 1b2250fdfc6a4da56c266e1efd5bce83fa732171 bonding: fix missing down path on speed/duplex failure after FAIL->UP
 ee3090d458d18efd5b4880db986e30ad89460509 vduse: avoid infinite loop when no affinity CPU is online
 360ee7b966ccd277fd4deb06838c77268b59512a wifi: ath12k: don't advertise EHT-MCS15 to firmware unless we support it
@@ -1050,5 +1035,20 @@ bd3e239faac1c3a0452aaa8beaf50305808f4987 svcrdma: track sc_send_ctxts_depth at a
 6d178d0cb3bf5ab1a4eed1f8b9f09412f66c2329 NFSD: don't recall a LOCALIO client's own delegations
 7e9f02587406d8f113bd70377a488abca8c0ed16 NFS: tell nfsd which client a LOCALIO open is for
 577af12073cad790eb3c8d8f978ef038a367022c pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+1c3dad172ea9601ea7dd16da16fc1ee351360e1d filemap: Add a helper for filesystems implementing dropbehind
+c3fc93bcfaaf7292b6275b17c1df6736f5ad84b0 mm: rename filemap_fdatawrite_range_kick to filemap_flush_range
+5320ebfc335ae39d3c09141e5b442a7bda33d737 mm: track DONTCACHE dirty pages per bdi_writeback
+c5267c1c1378c4546aca370cd3cddf1f021d033a mm: kick writeback flusher for IOCB_DONTCACHE with targeted dirty tracking
+9337198472bdebc03ecd5e2905fca6133208bf38 mm: move clearing the dropbehind flag of a found folio into a helper
+e7b85290bf6a384cf47258762d829885c401dce7 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+303159f6c0b8221cbcb10f63b8c73cab0824e5a7 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+7374813aa0c5557c70e4c0077b89df4d2ba2ca66 fs: let a DONTCACHE writer that syncs the range itself skip the kick
+dd54ff9257e3f549d51b0e097b477fcc8f80c7e8 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+8223922d63790ebeb86fbbe73aeb35602b1c03d9 mm: add folio_mark_dropbehind()
+eb0e8356cbcc29b078d0bf70a6f47aa2878eaf7d iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+1d0ed7a73c1a8060d1afad6d1f101909888ceb56 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+49b7da2f60bbd411c9c8a2a70d1ac76caebd1521 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+5f3f7fb8869d74541d8187a1c8140ae827f02d0d nfsd: fetch direct I/O alignment for files handed to the filecache
+66efc3ab193107bd8bfd97e680a0c02bc901d85e mm: serialize and batch the DONTCACHE_DELAYED trim
 
---===============2498063982116511451==--
+--===============6046989183676084032==--
