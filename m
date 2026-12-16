@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6688483169012978661=="
+Content-Type: multipart/mixed; boundary="===============7740328113277704628=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:13:35 -0000
-Message-Id: <179745201571.1374611.7932827996932767408@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:38 -0000
+Message-Id: <179745201836.1374745.2942787358949671532@gitolite.kernel.org>
 
---===============6688483169012978661==
+--===============7740328113277704628==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,52 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-vfs-7.0-rc1.atomic_open
-    old: 405371fbaf5140a22c2705a57f07345b2a99d48f
-    new: 6b92f57aaf3557b648455b6735e8f5cf2e8eed2f
-    log: revlist-405371fbaf51-6b92f57aaf35.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.1-2
+    old: 719f644b5b3345857a6e0ff86b3a3ec07e26eace
+    new: 741476fa949f97e1e1a54c9944c64e4699a20f71
+    log: revlist-719f644b5b33-741476fa949f.txt
 
---===============6688483169012978661==
+--===============7740328113277704628==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-405371fbaf51-6b92f57aaf35.txt
+Content-Disposition: attachment; filename=revlist-719f644b5b33-741476fa949f.txt
 
-8e83b3c1f37c238dccd5161c48f16aec1fb7f971 Bluetooth: hci_event: Don't report a cancelled PA sync as failed
-7646bacf12a60eb5b4435185104b6ea333fe7543 Bluetooth: hci_sync: Don't make a periodic advertising set connectable
-0fde707326eac662fa707421a1926dca36fc6b4c Bluetooth: hci_sync: invoke destroy callbacks outside lock
-5686c873bee14b42354d90e2b781df31dec34f4f Bluetooth: hci_sync: Sync to an RPA broadcaster without its IRK
-8ec49246458823a7d641784c5811a8f178cb8d3b Bluetooth: hci_sync: Write the default page timeout to the controller
-6d1af69bdf8569d1dc1a41af6b049d4f9b42bf1f Bluetooth: RFCOMM: Fix slab-use-after-free in rfcomm_dev_add()
-5141a380bc5e7eca30d759e87041efe8cd682b06 Bluetooth: RFCOMM: hold port reference during TTY registration
-07f4edd56bd87a17ce9e5d3fdbd3b04fd822d4d1 Bluetooth: RFCOMM: Hold the listener across child unlink
-1352d84039eaa456b95bba9b6d5d0ee15f4651cc Bluetooth: RFCOMM: Close the socket before transferring its DLC
-633cad291dc914f4accf0984637aa3804cb164f2 Bluetooth: SMP: Check the key size against le_min_key_size
-b448d1c05ca0a91528096d406dda7e5d6c9f85fd Bluetooth: hci_event: Don't keep the handle of a failed PA sync
-bfab5453f8d7482611de85883b755621782ed39f Bluetooth: hci_event: Terminate a PA sync nobody accepts
-e0b83d062c1ca0573cef8bf16bbcf35c97c1718d Bluetooth: hci_conn: Terminate a BIG before its periodic advertising
-d2e85fe0f9f9c96ada1b6215e2955d86ff51648a mac802154: Cancel scan work synchronously during hardware teardown
-2619f3cdd9ddf4aa11cff9c320273ab18b522087 mac802154: free a replaced child
-1101f19ad2bf5e803cd53d9e6b560486b90106b3 mac802154: look up children by extended address
-c65be91b8c1e975215ec2b3d8cb8f7dc45a4f8fa pinctrl: meson: meson8: fix I2S pin group names
-703d3f9ef626778e904121819e36907453ccb57e btrfs: fix anon_dev leak when snapshot creation races with a root read
-b39b1f3511c71893e7cac85aaae8ab2e7d539b45 btrfs: fix double free of anon_dev in btrfs_get_root_ref() on -EEXIST
-2129c44d49917c1654cf395daf88f613de0e474e btrfs: zoned: don't treat a negative zone reservation as free zones
-f0ec6acd9a990f38036e31a605dabe405bb78bf6 btrfs: tracepoints: fix wrong order when printing extent map type
-0716a41118b51351c37a31cc4fb280e3ebb6e706 btrfs: zoned: don't release active zone reservations for conventional zones
-130677b773903d6a1f8656a637b41300db9a2068 btrfs: fix return value to report partial success for direct IO writes
-482702467026002ef09606c213dd407d8bfabd45 signal: fix lockup in complete_signal() racing with mt exec
-74f63d39b418ee61f3d6c2958e0a686e58084d8d ext4: don't use the kiocb after a direct read was queued
-ef82e06f7d676b2d2e1c7a89ff17b91425bccdf7 net: lan966x: use a dedicated device for DMA operations
-339c9365b97720a4a1df6deacce189d809bad4c0 net: lan966x: return an error for XDP frames that are not queued
-c8d1340a0ee3cdf4f3dc6b78b5b3122343feaf14 netfilter: synproxy: prevent unbounded recursion in transmit path
-be80d02134bb4f6789023afe58d95c2942a4210a ipv6: fix ioam6_id_wide sysctl on 32-bit architectures
-0e21e8ba5afe8f88236185fcbbed7a685d3e5a71 net: marvell: prestera: Fix skb leak on error in prestera_rxtx_xmit()
-8a580658317ea73e6f4f6b6119e8bdd229dda14a ipv6: fix MSG_SPLICE_PAGES with a dst trailer in __ip6_append_data()
-0f124373eef508b25bfbeed408d946ae8d2e724b ice: don't unintentionally switch to symmetric RSS hash
-8f12c9a54e35c1d1d27e35d6259ea940aa75467c iavf: don't unintentionally switch to symmetric RSS hash
-528ac327700babe4268cdf6ddfbaebaf91791591 net/mlx5: E-Switch, Fix offloaded nf flowtable rules never being hit
-fd76b1d123a6f148630047ff3ba489087072f441 net: tn40xx: terminate the PHY software node property array
 c0ece47c20b7fce26be35c2c61f292d759b96a15 ieee802154: 6lowpan: validate fragment offset against datagram size
 f98c674d1b5e8f232d0858ed965e79b987805a2b tipc: compute the rekeying delay without wrapping
 72c1a6484af67d07b1b5b38d18104179c15df1b4 gpio: mxc: Register syscore callbacks after the platform driver
@@ -1050,5 +1015,40 @@ fe91f8081a9c1672bf1ceb2f8352c564c11a226a NFSD: Defer sub-object cleanup in expor
 7497f3bd42f70671a2eb1e14030044d27a3c8867 VFS: Prepare atomic_open() for dentry_create()
 83fd32935731922f6ae91c50b48532b593fcaad6 VFS/knfsd: Teach dentry_create() to use atomic_open()
 6b92f57aaf3557b648455b6735e8f5cf2e8eed2f fs/namei: fix kernel-doc markup for dentry_create
+4f09a52fedd0004af12c2b75826e3685314b4c65 nfsd/sunrpc: add svc_rqst->rq_private pointer and remove rq_lease_breaker
+80474776cecc60ac2a9ebb522a6591ccada406d8 nfsd/sunrpc: move rq_cachetype into struct nfsd_thread_local_info
+7020ed130c654be6d7b3b3fa52ac39b0d297907e sunrpc/cache: improve RCU safety in cache_list walking.
+53255045037ae7443799797cbee99ebbe1fe81d9 sunrpc: Kill RPC_IFDEBUG()
+72ac2151bac122db5657624aff0edfd9f240350d sunrpc: Fix compilation error (`make W=1`) when dprintk() is no-op
+814bf823c0d3b6a7ef4a41ec9b2d99bd15646a99 NFSD: fix nfs4_file access extra count in nfsd4_add_rdaccess_to_wrdeleg
+562ee748b9e7e5de9ef59dc07e2590ed9106fc9b sunrpc: Add XPT flags missing from SVC_XPRT_FLAG_LIST
+8472fc7c3fac2f78154c32d2664787bdaa3c1cf1 sunrpc: convert queue_lock from global spinlock to per-cache-detail lock
+f3d117e10c0a39b70c27a0ea40d91ad8b4e17031 sunrpc: convert queue_wait from global to per-cache-detail waitqueue
+f08270be530b41a8c2fe241e65e6416d05a28e24 sunrpc: split cache_detail queue into request and reader lists
+07e1955b784d16d55263fbd9ad621ab29f2d3041 nfsd: convert global state_lock to per-net deleg_lock
+1a68d7fcdc32b85e49b485466fe336ac5415720e nfsd: use dynamic allocation for oversized NFSv4.0 replay cache
+8a5ace8374f5572d866a03a3bba32902571339b3 NFSD: Add a key for signing filehandles
+6cad2c0b48f9bac648dda28e2a1a6c2264bc344d NFSD/export: Add sign_fh export option
+9058cb5bfb584cfdd465ba785e7ac2323e35e636 NFSD: Sign filehandles
+cf10f34fbaa9c2976267c4d70d4584c04e55fbe2 SUNRPC: Tighten bounds checking in svc_rqst_replace_page
+b9101400ee9a925a380a17d3271be625d0216f5a SUNRPC: Allocate a separate Reply page array
+37544a8945597b24701c4047d36e1187a766302f SUNRPC: Handle NULL entries in svc_rqst_release_pages
+34d7b6fce93cbc92160c4a708662a225f36af35d svcrdma: preserve rq_next_page in svc_rdma_save_io_pages
+304675be87e801b852320b6375d9cc65dba03041 SUNRPC: Track consumed rq_pages entries
+87871d5e006aca4dc56d19f9df06490c1141e6c9 SUNRPC: Optimize rq_respages allocation in svc_alloc_arg
+68c57f5a2f1c496dbed1fed22c751ea3947ae174 svcrdma: Add fair queuing for Send Queue access
+754d639633392e29c306951e79d289b35424756a svcrdma: Clean up use of rdma->sc_pd->device in Receive paths
+d98a409e8013384b145a574984357e579a52554d svcrdma: Clean up use of rdma->sc_pd->device
+fcdf74115efaac3c31a9f18890a3cdc7bd6b532c svcrdma: Factor out WR chain linking into helper
+86df872f6824556fac1fa16cfb6dd8bbd05296c7 SUNRPC: xdr.h: fix all kernel-doc warnings
+c382b494b7451a7532fc30d85d9b3d8e02358d5e SUNRPC: Add svc_rqst_page_release() helper
+843140bfc52e3988e4e53da98d1e4a843a506699 NFSD: use per-operation statidx for callback procedures
+874daa80ebba0926c73d7ab5fbd0a72c66171546 NFSD: convert callback RPC program to per-net namespace
+fcee8a94960532a73b15f2c723f1c33f59399f17 nfsd: fix comment typo in nfs3xdr
+420e52103b2287f761dc45f085fb98f6453aa20d nfsd: fix comment typo in nfsxdr
+26eab53771ed3cfdd153ccc4ddb5988449de6e7e nfsd: update mtime/ctime on CLONE in presense of delegated attributes
+bd3bed914c3dffbc6ca44396cfb867ef780b030a sunrpc: start cache request seqno at 1 to fix netlink GET_REQS
+d922a56373e9b2e1268be726a4b70b941e4a2401 sunrpc: prevent out-of-bounds read in __cache_seq_start()
+741476fa949f97e1e1a54c9944c64e4699a20f71 NFSD: Report whether fh_key was actually updated
 
---===============6688483169012978661==--
+--===============7740328113277704628==--
