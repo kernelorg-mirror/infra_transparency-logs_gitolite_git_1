@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4981112949849446091=="
+Content-Type: multipart/mixed; boundary="===============6900954893650599040=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:33 -0000
-Message-Id: <179745195366.1372172.4013045812824758456@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:36 -0000
+Message-Id: <179745195634.1372304.18078580058238460373@gitolite.kernel.org>
 
---===============4981112949849446091==
+--===============6900954893650599040==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,74 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.17-3
-    old: 01c22da5d70ee68a3d48a850232b2e8698f9240f
-    new: bc6eb549b3314e3edd75a4c0d2351bd74acdcb26
-    log: revlist-01c22da5d70e-bc6eb549b331.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.18-3
+    old: ffb4a6147b0c007237f7cc5a4d1aaa4d7455b019
+    new: 3e54c1271aa1aabff42ed73686aa84605027aa14
+    log: revlist-ffb4a6147b0c-3e54c1271aa1.txt
 
---===============4981112949849446091==
+--===============6900954893650599040==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-01c22da5d70e-bc6eb549b331.txt
+Content-Disposition: attachment; filename=revlist-ffb4a6147b0c-3e54c1271aa1.txt
 
-e188973515403d952768befc8dc6210a2a4d1af8 drm/sched: Ensure stopped entity cannot be re-added to the run-queue
-6372e13f843471e1dace280cd374f9e865c26b38 ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM
-245dfb1e3ad2bc0549cb40f0085f69282320821c cpufreq: Consolidate some code in cpufreq_online()
-fad855a0ad05ed76fb5955b9fc7b6ebef624f159 cpufreq: Split cpufreq_online()
-eadb205a7d8bdb0ecbba4e34a9aa33df76e076aa cpufreq: Add and use cpufreq policy locking guards
-0d08e447962d7381fc59ce8080bd6aa20c2dd6eb cpufreq: Skip inactive policies in cpufreq_driver_target()
-2a67a13e79044cf8d27c9219f77a2126a4011fac KVM: x86: Grab lapic_timer in a local variable to cleanup periodic code
-5788e6f37853ff492529fc7e3d51a1dd2940434a KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
-5ab190e49b2c183129868adeaf59fe5fb9bd9a71 KVM: x86/mmu: Propagate the return from kvm_zap_all_rmap_sptes() out of __rmap_add()
-64f3248d05f4f6615823c0422eb2acc0ae6d7b8c KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps
-6cbed3dec4a110804c4002536cad93586758a99d KVM: x86: Reset local APIC timer metadata on RESET, INIT, and KVM_SET_LAPIC
-f9300a92d34bc90a60a9bbd5ed8235ef5d3ebfec LoongArch: KVM: Flush TLBs *before* dropping mmu_lock
-1f8c9574855711091c50c7adfa0962313fbd2184 KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding
-5997a24d50908540479fead87f11ec13ca2b5804 KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
-a967ba308633df3d8f45649eecc3b1cae3d3ad58 KVM: x86/xen: Pin kvm->mm prior to borrowing mm when setting event channel
-dfd9a8d5cbbfe0cdac75896722756efda42a134e KVM: Fold kvm_flush_shadow_all() into kvm_mmu_notifier_release()
-8014bbbddff1802bc52e72e3c6cafe04c6990fe9 KVM: WARN if there are in-flight memslot updates when a VM's process exits
-107c9cdc7cc5a7b80d558869ff6dd3178e75bfd7 KVM: Set mn_active_invalidate_count when the VM's mm is released
-3050da9f678f2b89fce70f8bf423c5bf41590a67 KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying
-6bf6316b2b79d064147217ea7ae80ad4c3bf3b05 x86/fpu: Bail early from guest XFD update if XFD isn't supported
-363b141cf9d58621fc98abfdb773ce266fb0f53e x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use
-5d2dcf0c511587e7ca615ded69f852da6c9b86d8 x86/fpu: Ensure guest FPU is resident in hardware when updating actual XFD MSR
-641e7cb7e111b2592d6fa5051fe769f635688b86 KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ
-dec2835911d4bd457d87b21ffb1071ab8f7922a4 dma: swiotlb: Round restricted DMA pool size down to IO_TLB_SEGSIZE
-eef36b02b5473f5e81a55fd1497b10c7e57e8e06 dma-pool: fix page leak in atomic_pool_expand() cleanup
-ea5c20726d4b71d87cf1ef9e9c1054a7d22577a0 dma-pool: release CMA pages on atomic_pool_expand() error path
-ee6a860e7dc5a02c9397912567d7c74f4be68784 fbcon: Avoid cancel_delayed_work_sync() in atomic context
-5edc28785d4ffab5389b6c155b204e7d53b1ab78 fgraph: Give ret_stack its own kmem cache
-94dd038d3b28ee5184b4855563bf6dbf62ade10a fgraph: Allocate shadow stacks inline with GFP_NOWAIT
-a78c3bebe6d5663c185942ab7f4d87b1dfea58e5 fgraph: Do not mark index 0 in every shadow stack frame
-8cae937fec1a517922da0fc611400cf23e1d7d15 gpio: mlxbf2: Disable interrupts around the chip lock in direction ops
-8296c290024162b07ade5e025a902adc4d02f7a8 drm/i915/display: fbdev: Move custom restore code to new callback
-db026871cc95840c0aee198876b3c79d109a0251 drm/i915/display: Flush the fbdev frontbuffer
-f8a0fc564cc0dad944f2b2e37a3d5e31b5bd89ce drm/nouveau/gsp: only handle GSP interrupts routed to the host
-fa0ba2eccf4ff806e68965f26540ed57dc37e713 drm/xe/query: Use ordered clock reads for engine cycles cpu_delta
-93c12cb0fe83bdfc140932aacee89ead066100ca drm/syncobj: Limit the number of handles and use kvmalloc for user-sized arrays
-4fc8038e6355872761ab684479b26543139895c3 drm/amd/display: Keep FreeSync flip timing across plane resets
-c52881da8a4b16bec3c1affc169c955234584fd2 drm/vc4: Fix firmware reference leak in vc4_hvs_bind()
-5455382ea9aec0a454dc5a596e3c8181548ec820 drm/vc4: Use DMA Resv to implement VC4 wait BO IOCTL
-0a8d6e2bc611b542beededee7aac8f1e822deb35 drm/vc4: Remove BOs seqnos
-692e24f35df306654243d330136fcbc41d6873ad drm/vc4: Drop BO usecnt before releasing the old FB
-17172a9d991dd865b3d5bd29e11d770bc661e43f drm/managed: Add DRM-managed alloc_ordered_workqueue
-04b03e7c65f49adf7da036c9fa9c17e792dadb0e drm: Simplify drmm_alloc_ordered_workqueue return
-caa9849dff70785adc6f2162a062843f82ee4753 drm/vc4: Complete async page flips from an ordered workqueue
-50f543cda55bb64c8c18a2d3d5dc6146c2e89fc1 rose: test the length before the next byte in the facility loops
-f6214a3cbfadb5f98d6d9cd0de4178c2cf8890d3 rose: count the length byte when checking the facilities length
-de2906dae8d93b34be14443fda8ecec10709e003 net: rose: fix OOB read in CCITT facility parsing
-68f2b9ae412258b60367ad99dc64d1790168d7ee drm/vmwgfx: validate backup buffer size in command buffer processing
-9d0354fd7aa39f917c7fa14b70ee4b93af71603c i40e: fix freeing of TX rings on RX allocation failure
-435b539c57fdfcc12059d02a09f92bf2c7ce4366 i40e: avoid resetting BQL state when freeing temporary Tx rings in set_ringparam
-cb1f96ff085818bc6149f219ae6216e86ffaa414 KVM: arm64: vgic-its: Stop the VM when handling MOVALL
-d8b1b72cfb0d5303a44af14e8a9cfe3fdf1187c2 KVM: arm64: vgic-its: Bound PINTID during ITE table restore
-d4730445675ffb2a57af940745cf3e92e6690e56 irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
-788876e5be98d860a3d90e0384b770fb12c2872f KVM: arm64: vgic-its: Add signal checks in scan_its_table()
-4a1c1d8f4c4a2a785253aa077a346e9d61eea18c KVM: arm64: vgic: Linearise AP list pruning process
-05ec3ac12b4ffb72936ad5555a32faf438f98e73 mm/huge_memory: prevent losing PG_waiters in __split_folio_to_order()
-a98ad9ae261be79f13ea00ec163e2e33c64f16d5 mm/vma: undo userfaultfd unmap preparation when unmapping fails
 48d319b1b4fa773b5bd63c5c70165a8f77139edd smb: client: do not let the server grow a write subrequest
 452e0dafe3529ba0266c0efd92df14f1f7bb29c9 smb: client: fail SMB2 responses with a bad signature
 2570204fc175ee613cb5b2c9b649a15fb0160326 smb: client: fix busy dentry and inode on unmount from late oplock break
@@ -1050,5 +993,62 @@ db173b72a6091b1d53d134601c7d340be63c2249 NFSv4.2: Protect copy offload and clone
 e837c6c5d22943747713ea60191d6fa1b7922dad NFS: Fix the marking of the folio as up to date
 7a149cabb845ff9cd8ac666b7b53f74382c7eb99 Revert "SUNRPC: Don't allow waiting for exiting tasks"
 bc6eb549b3314e3edd75a4c0d2351bd74acdcb26 nfs/localio: restore creds before releasing pageio data
+51a0e9472d5216631d8b22cd92090677854d3310 block: check for valid bio while splitting
+cd599bb965d5d30a2ac53603b4c2271f4c3d2f18 block: add size alignment to bio_iov_iter_get_pages
+5f5aeb314309893417012413fec1a0ed1e392719 block: align the bio after building it
+1d2355326ac684a50541844db711fc0c72337630 block: simplify direct io validity check
+732e41822ce76a88a25d87ac45b08de4a2311abf iomap: simplify direct io validity check
+4420d132b5407b645c842c88fb0a140573534a84 block: remove bdev_iter_is_aligned
+3a89f0cef33773bd9a092e8b9e8e04b702ef6b80 iov_iter: remove iov_iter_is_aligned
+875aa6188d920c59f4f3af434cbafd2b64e051e5 nfs: add tracepoints to nfs_file_read() and nfs_file_write()
+e8e76b15c3e73c88eb329d8c3022852a603844cd nfs: new tracepoints around write handling
+5e8ff4df7725042c4ece1e75838e4f327d0c0673 nfs: more in-depth tracing of writepage events
+c4fac7087b0501391d43dcd4fef417946ef40a4e nfs: add tracepoints to nfs_writepages()
+906fd59c3fb85b7e9879e5b078e9025d8d51fc57 nfs: cleanup tracepoint declarations
+dcf430d95ed72c6ca9014ac3dad4819efd6610b0 sunrpc: remove dfprintk_cont() and dfprintk_rcu_cont()
+41206cfccaf620295d86f0c4af6f0062f7c94b29 sunrpc: add a Kconfig option to redirect dfprintk() output to trace buffer
+cbc5e76709bcf4892828f95bae0dc18689722a44 NFSv4: fix "prefered"->"preferred"
+cbb18fb43b988b6c25db4ca74692f34e88b1b8a2 NFS: Remove rpcbind cleanup for NFSv4.0 callback
+3a9367c7366882c5909b3998701904a13023d305 SUNRPC: Move the svc_rpcb_cleanup() call sites
+6d291a51d9ddfc004660fe6367dd1759e238393e nfs: remove NFS_WBACK_BUSY()
+98504ae74e54f0f3b2ab07cc0fe2108b2955a276 SUNRPC: Remove redundant __GFP_NOWARN
+8c73e8b010773a92741c4d00ce628fbf8cd2045b NFS: Update readdir to use a scratch folio
+01e4a50b1c334493399809d452f4b2abd1806238 NFS: Update getacl to use xdr_set_scratch_folio()
+109c8bf83d4080947bb484f3b23f89dc85a6b259 NFS: Update listxattr to use xdr_set_scratch_folio()
+3ed51ea038d88171133098a3fa145d3232aa3709 NFS: Update the blocklayout to use xdr_set_scratch_folio()
+51bfe2d899d3b9a738a50a19425b75517e45af3a NFS: Update the filelayout to use xdr_set_scratch_folio()
+3710cd4e19ff329548bbac09afaeb659f1f13f34 NFS: Update the flexfilelayout driver to use xdr_set_scratch_folio()
+3effac4ae6869541f8645c430510f4495a6bcedc SUNRPC: Update gssx_accept_sec_context() to use xdr_set_scratch_folio()
+75e195ec0e98c74404ec4eb63d4df6cc40327833 sunrpc: unexport rpc_malloc() and rpc_free()
+102697cf18c54da3daeb261af381481fb3cfc68b NFSD: filecache: add STATX_DIOALIGN and STATX_DIO_READ_ALIGN support
+26b30a6720d363b9872b68d9a73ccc5a017a5869 nfs/localio: make trace_nfs_local_open_fh more useful
+d8866a62ea9c5c19fd248b5d490cba335588defe nfs/localio: avoid issuing misaligned IO using O_DIRECT
+aaf1552bc4121f31331bfb4f6d72c166dd98398e nfs/localio: refactor iocb and iov_iter_bvec initialization
+931ac50fb38ba96bff32cfd5df0d341e7be04f1e nfs/localio: refactor iocb initialization
+e22641122e76db4f6fe2854933f78a5360158e49 nfs/localio: add proper O_DIRECT support for READ and WRITE
+531281d930ac8bb4de42a464b3a3e07af398d713 nfs/localio: add tracepoints for misaligned DIO READ and WRITE support
+32db1e55a9eca3f80a532a6859a2db4d887d1990 NFS: add basic STATX_DIOALIGN and STATX_DIO_READ_ALIGN support
+406870a1dffe1cd3832cb50a65e5a7a09dcbe2e3 Add CONFIG_SUNRPC_DEBUG_TRACE=n to default config
+8f80e0f5b748e8b48788ea9af3e2c8e9cdf78d3a NFSv4/flexfiles: Use ds_commit_idx when marking a write commit
+796d38bb64fef7e94e2250e41bfd6aee9965b44e NFSv4/flexfiles: Update low level helper functions to be DS stripe aware.
+9274c1e501dd1dca67a8ea1d8e768ed2bd3c9119 NFSv4/flexfiles: Read path updates for striped layouts
+1069d5483f0acc56733d841295a3b9b259cf63fb NFSv4/flexfiles: Commit path updates for striped layouts
+929ab5090accfa46a54241d52c6c7d6cb66f8f60 NFSv4/flexfiles: Write path updates for striped layouts
+76c53dc7635344429d6a92ee85c0b963cf01fc93 NFSv4/flexfiles: Update layout stats & error paths for striped layouts
+7d61ecc75ea454c4b74b32b1aee88c1a9527be11 NFSv4/flexfiles: Add support for striped layouts
+5d8990c2a51e662fd560e93f4c689cc9c0b3eff5 pnfs: Fix TLS logic in _nfs4_pnfs_v3_ds_connect()
+86ef58c30f225faeefd05b953a045105a68b7273 NFS: Check the TLS certificate fields in nfs_match_client()
+7e49f96f922c78062038b6b21be27ca6aa4428ca nfs/localio: remove unecessary ENOTBLK handling in DIO WRITE support
+881099ccf5fb5b5d30d4c57ce78187d6df53ef58 nfs/localio: add refcounting for each iocb IO associated with NFS pgio header
+6da79882454130f1882ea921f7dafd9ef1cb5906 nfs/localio: backfill missing partial read support for misaligned DIO
+6ad538e50123496852b4de9a36c7298c13ed22c7 nfs/localio: Ensure DIO WRITE's IO on stable storage upon completion
+22ad016e651021d20520b70fd5737441f5754a6e nfs/localio: do not issue misaligned DIO out-of-order
+7791b7d291cb6f66b08531777dd6390b8328adaf 9p: simplify v9fs_vfs_atomic_open()
+e8e472b07a5db16afdc67b0d8eb12bd86f9503a7 9p: simplify v9fs_vfs_atomic_open_dotl()
+b9144f1eaf63438361d8af1cc1356b2ac49c29e1 simplify cifs_atomic_open()
+b7ff3205a1ae92e3cb09aec1bd79ea9646a28bb5 simplify vboxsf_dir_atomic_open()
+c476e2a8f7a67143f33723595021f2acdd5eadf2 simplify fuse_atomic_open()
+2b6a557954e6a13e5acbaee6fa49b4afcef9b522 simplify gfs2_atomic_open()
+3e54c1271aa1aabff42ed73686aa84605027aa14 slightly simplify nfs_atomic_open()
 
---===============4981112949849446091==--
+--===============6900954893650599040==--
