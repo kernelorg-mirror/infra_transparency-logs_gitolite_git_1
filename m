@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4919799034567802604=="
+Content-Type: multipart/mixed; boundary="===============0851010731763021655=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 04:58:06 -0000
-Message-Id: <179739708662.863413.679957545395252694@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 04:58:11 -0000
+Message-Id: <179739709174.863654.488744264172415933@gitolite.kernel.org>
 
---===============4919799034567802604==
+--===============0851010731763021655==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,27 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
-    old: b4ea2ab677b11ff873e027301a86e1aaf960d0a0
-    new: 479e760d40c44fa4357da16b4d60f312369ad02e
-    log: revlist-b4ea2ab677b1-479e760d40c4.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary
+    old: 9c36528690c702d006634a498930ef82669309e8
+    new: 4b0e084fb2e9034375bd48c4c0d5625e2acc15fb
+    log: revlist-9c36528690c7-4b0e084fb2e9.txt
 
---===============4919799034567802604==
+--===============0851010731763021655==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b4ea2ab677b1-479e760d40c4.txt
+Content-Disposition: attachment; filename=revlist-9c36528690c7-4b0e084fb2e9.txt
 
-1fced3c88cfdc0c3e7a948262c4665472774f71c mm: serialize and batch the DONTCACHE_DELAYED trim
-d3399923cf37c88b3a95ddcac0bba39ef55eaeac kernel-7.3.8-25
-f98ebaad939e8fbf0d33f07b9951d97bd604000b Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
-21fc49c34b7707ed2925804a6ef7772e9186574e NFS: invalidate LOCALIO direct-write post-op attributes at completion
-100ff99203b290d204c7820ced6cbd402af3fb48 nfs_common: share the direct I/O write split
-a465a30a77823cc1d5d329d10274b485773618fd nfs_common: share the rule for persisting a split direct write once
-0fd9d0d9300c2c33ce4b03f9f3920f6efd56ad45 NFS/localio: split direct writes using NFSD provided nfs_common code
-3cdb232067279f64f17e8dc7d83c307f73076bf4 NFS/localio: persist a synchronous direct write once, after all its segments
-c2fc4ef7ce0aae8c63a0970da561e0cc94e319dc nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
-4737d2e1ce8753cbd59d7543113533ac867e4246 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 ad8c56ad36e8607f526213730fbbe4cf92de8754 NFS/localio: complete a direct write that shares a page before it returns
 b9bb8dcab28cbee54cb580ded6232e1958486b82 Merge branch 'kernel-7.3/block-DIO-alignment-fixes' into kernel-7.3/main
 b8b900b09cb2cb8c7eca68fb15a28f01f24e0159 Merge branch 'kernel-7.3/baseline-reverts' into kernel-7.3/main
@@ -999,5 +989,66 @@ cd451e7e122eae879c1952f55ef330e7f44ecb6c NFS: allow nconnect up to 128
 8c0471e940927d6aadcd08b5f447f67b882126eb SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
 ce8c3a86677f27e1877095236e09c3278af93d04 SUNRPC: make rpciod a per-CPU workqueue
 479e760d40c44fa4357da16b4d60f312369ad02e nfs/localio: split on a real file in the copy-classification KUnit tests
+7ff7e51d4d5297a02894226316c894a195f1e319 iomap: trace a queued simple direct read at the iterator's position
+bcb00f4f856acd7174d41bce2da6768f1b5860c3 treewide: annotate shared-state accesses for KCSAN (optional)
+e354758b478070d3e35355a9dfd3ad0c1e1e5fe0 nfsd: write a direct WRITE segment buffered after a geometry refusal
+75e4ac6ffdde0b6c5533572204788c3453424750 nfsd, iomap, btrfs: KUnit access for the direct I/O geometry tests
+30aac996fa274bab1ff1a50dfa32597edf05a3b0 nfsd: KUnit tests for the direct I/O geometry refusal
+4075d628d40dc90926bdc37a85d577c938d06ac6 iomap: keep REQ_NOWAIT on direct reads only when one request fits
+8aefd409a7c22cb966ca61f48dec80bc7be143c7 iomap: KUnit tests for REQ_NOWAIT on direct reads
+27ae9a9b48ffd908fcb96bf7860eae78ca0d1d7c page_pool, sunrpc: split a read partition off the rx region; direction-neutral credit
+40a8507dc6922e2c041f31a9684ca62a8e67a281 sunrpc: KUnit tests for the read pool, the write-partition budget limit and the rx region exports
+6c8be0772f57f8a8d0718503ca984ef61c23b577 nfsd: commit metadata after dropping the directory locks
+4407d233278e3587487d0a01f95da10da99abe14 nfsd: NFSv3 UNCHECKED create truncates an existing file unlocked
+25cf9f8c8c15564682d4091777de3abb34d0806d nfsd: bounce a loaned WRITE the device cannot take direct, on the region budget
+b21e22ae5f6f00dbde64c63be8279f986fe73fe7 nfsd, sunrpc: KUnit tests for the direct-write bounce
+5d8f640c076fd6f9f8b59f2cb5d5df26465bc1cc SUNRPC: fit TCP receive loan tables to 9000-byte MTU frames
+08455e97ce9901810624c98edcf216442e47ef38 SUNRPC: KUnit for the fitted TCP receive loan tables
+240cc86432bbb94f8b9693c7e30b3a1a46948ce4 sunrpc: READ region-confinement hooks
+699e73fa9f128bcfc848d9f98a6e294bc7c60f6d sunrpc: KUnit for NFSD READ region confinement
+c386f0126d621348b72c3947b4fa024bf9bdfdc1 page_pool, sunrpc: per-CPU region caches, shards, bounded pools, credit stocks
+962f02e819a982fb06516bcd7019fe3d140c2b7d page_pool, sunrpc: KUnit for region caches, shards, pools and credit stocks
+4c8fb49f697283021ca19c7c425eea4cdf482fdd kernel: hold the nfsd listener to the region receive window
+8ffef00cd20250d9f324c24f2944fc8bee51c648 kallsyms: return the truncated length for an overlong module symbol
+3398c8088d06f7dd9bfd25f9b626601eb10980fb sunrpc: select PAGE_POOL for the svcsock KUnit test
+9ae0d46cce3f3b3491c55527fdbc5778fae46cb3 net: rx_loan: move the receive page-loan machinery out of sunrpc
+d9a16ca5f55588af7dbbd196ea445f1ba3504567 net: rx_loan: computed region size, netns budgets and consumer shares
+1ee28778f1f3c150ddcf07949080da4e653461e9 net: rx_loan: restore the receive region's module parameters
+dabbb3047a9d5ad93bb84091f242dc03f9396fc9 net: rx_loan: say the receive region is off by default, and pin it
+203aa8a288de8d8f7783a60dc54e9a7b600c94d5 nvmet: lend bvec data, early write release, NOWAIT direct reads
+1036dda0c0050a3e10e64994e0e56fde6676bf2e SUNRPC: per-cpu svc pools, sibling wake and steal, adaptive idle spin
+1450773e673fb259f58180d02f0b1017bebd3d99 SUNRPC: KUnit for per-cpu svc pools, sibling wake and steal, idle spin
+0d4deb11f39abb605b21d268f5bf560c43cdea64 net: rx_loan: lift tile, holds and per-consumer copies from sunrpc
+4c15874430cda42b503158607c49348b792beee6 nvmet-tcp: receive WRITE data into rx region loans
+32025e302d28fef010b43373ccb12bf51dbf64b1 nvmet: take lent bvec segments aligned only as the device needs
+974907c78c4123a94d545b0b0d1fc956c5a7460a nvmet-tcp: bounce a locked head's bytes instead of copying the record
+4efb0cfe65ce3e2dc1b15c9612aaee679ffbacd7 nfsd: read buffered when the direct READ window would pass OFFSET_MAX
+c0815b0d26c7f9b306ffc4d3f947f069cf3187e6 nfsd: KUnit tests for the direct READ window near OFFSET_MAX
+de4922824d5c961fd76beea6cd5d973e85dfb007 nvmet-tcp: bind each port to the network namespace that enables it
+f33712d64a36d7d38281306be3bf5dcd7d460a38 sunrpc: per-connection run-to-completion work item
+39cf16a6b89fb0e0b22fc67db13aa2d31447ce4b sunrpc: KUnit tests for the run-to-completion work item
+4e0996a246fb57bf81d8a7e5ce576d834a78fab5 sunrpc, nfsd: run-to-completion NFSv3 READ fast path
+09f3193311c7f9daaa89c0059e2a5f73ace351a2 sunrpc: KUnit tests for the run-to-completion READ fast path
+c0083a458a17fde862d1e947e55085ce66713460 nfsd: run-to-completion NFSv3 WRITE
+01cfc6662b49521adfedd35e6eb17b8b21c1f402 sunrpc: KUnit test that svc_rtc publishes only when pinned
+92c31fd2004e3674d7ebaf732bc444d7e9289031 nfsd/sunrpc: run-to-completion NFSv3 READ/WRITE: count every partial NOWAIT outcome as a fallback, try freeze protection, NOWAIT reply-cache allocations
+4057dc1433e87fa173cefc65e9c3043639f84c94 nfsd: run-to-completion NFSv3 WRITE: reply-cache buffer at lookup, fsnotify for whole writes only, KUnit cleanup
+271e1b59e5a840021a4205df626f9011faf243c5 workqueue: hand a retiring unbound nr_active count to its own pwq
+6d4fe0f5b26c487e01da355afc2f3dfc147b2d78 nfsd: register the rtc NFSv3 READ hook at every service creation
+10582b1b2736c121fc6e1677aa25938b51230be0 nfsd: build the run-to-completion KUnit suite into nfsd
+1dcd833106590545b052075a4d62912fc8218a34 nfsd: keep stable WRITEs off the run-to-completion path
+75bd8dee6450ea8fc453d5ed56c3874c513fd184 sunrpc: size the rtc rqst pool from parked async calls
+78583808214b56f8806e0e8fef13d4c1253a1366 workqueue: make the unbound nr_active local hand-off unconditional
+b95a5dbabf0370c48f370b185aac88554ef10235 nfsd: size the rtc KUnit service in pages
+50c71a5018177dcff164f4c7baf8243073983700 nfsd: size the rtc KUnit sync-hit READ in pages
+cdbeae31c7a8f52b398abbecac4b8d63575fd5c4 sunrpc: run each connection's rtc work off the NIC receive CPUs
+1bd90b6598fef66496532e824f5af3af22a978f9 sunrpc: KUnit tests for svc_rtc work placement
+3a503ad539dee18d242d6937efb9026fc94b359f sunrpc: re-kick the rtc work when sendq refills past the send budget
+401d136524c0fa45e35e3c89b04436c4bad475e3 sunrpc: flat-combine svc TCP reply sends
+1ccec3b7ae2b1b462e6a6157bcc6aaf23e74d7dc kernel: hold nfsd listeners to the first window only
+ddee1c2690e4062d7932debe44bd95d7af51f317 sunrpc: cache: don't renegate a valid entry when the upcall has no listener
+a9371704ab31f7523f2325329ac583ddcc72f906 sunrpc: per-CPU free lists and per-CPU active count for the run-to-completion pool
+e2f59c2ed3dc00734abfd278805f830463d02ab0 nfsd: switch NFSv3 READ and WRITE run-to-completion per direction
+4b0e084fb2e9034375bd48c4c0d5625e2acc15fb configs: enable the hammerspace-7.3-performance Kunit tests
 
---===============4919799034567802604==--
+--===============0851010731763021655==--
