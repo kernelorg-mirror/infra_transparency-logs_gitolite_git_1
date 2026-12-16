@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 16 Dec 2026 15:10:37 -0000
-Message-Id: <179743383741.1202853.18151814352095788607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 16 Dec 2026 15:12:31 -0000
+Message-Id: <179743395180.1203282.7503017430883187185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/soc/soc
-user: arnd
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: groeck
 changes:
-  - ref: refs/heads/sudeep.holla/vexpress
-    old: 0000000000000000000000000000000000000000
-    new: 0cf1a28963b57305398328250b02625043b5e8c2
+  - ref: refs/heads/hwmon-next
+    old: efceffc8905200746ec0a2b8970c051f5f844943
+    new: 634dbb1b571e449d234616bf937d51ae32b34efa
+    log: |
+         634dbb1b571e449d234616bf937d51ae32b34efa hwmon: (dell-smm) Add Dell Precision M4800 to fan control whitelist
+         
