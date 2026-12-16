@@ -1,26 +1,27 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 16 Dec 2026 20:48:47 -0000
-Message-Id: <179745412716.1399425.5605083826508488226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Wed, 16 Dec 2026 20:56:21 -0000
+Message-Id: <179745458187.1404174.16166738763566807469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jlayton/linux
-user: jlayton
+repo: pub/scm/utils/b4/b4
+user: mricon
 changes:
-  - ref: refs/heads/delegts
-    old: 38ca11539c1d845b8eb26873899e691026609283
-    new: b88ba6f2d696e52600e31b7e060bced072c03903
+  - ref: refs/heads/master
+    old: 61706d153bee9ab6890c3ce7f41849521b1dba52
+    new: 70e295bcaecc3e82e80ee7e90d5781e26178e45f
     log: |
-         67899ac71914f10a007403423df11aa61b40a631 nfsd: a pile of bugfixes
-         2e25c2445059d09346a330724439970f5ee54e78 nfsd: don't wait for a frozen filesystem when unlocking it
-         1618d657b60eedd2bd711a2a2bd9433e0b0ec072 nfsd: don't requeue a callback that rpc_call_async() has released
-         f62c649a1d2552a00d5f3d9e4343ad7129175403 nfsd: do I/O under a delegation stateid through the delegation's file
-         45f27b9537f2fe2451e41598fb5bfa290e9355be nfsd: publish complete CB_GETATTR samples by generation
-         212da8be3468dca40fb944bac5605965dcf4d0c8 nfsd: ignore a stale holder time after the holder's plain time set
-         dc75fce2beed1dce9ea7c03acddab02c945a226e nfsd: count a timestamp delegation the holder wrote through as modified
-         b88ba6f2d696e52600e31b7e060bced072c03903 selftests/nfsd: test timestamp delegations as a local process sees them
+         7f31b635c4dbb337c76cfdf83b750e9545aebf6d review: name the series after its branch in the tracking data
+         b558393c48837bbd8451191a07abb83ad97b249d review: keep manually claimed postings out of revision discovery
+         99e5703e5ee9fe10cb42ad9d92a49db14e0a33cd review: Add --force-new to track a posting as a separate series
+         d22f63488cf3032d1feee8d4b0bec9c81f7798a7 review: absorb only stand-alone series when linking a revision
+         ad5402e30c6df9949ea760dfbe795f65709b24c4 review: drop other series' guesses when linking a revision
+         4bea19629e612990867ec19bae8c8df04c93d583 review: tell the user what linking a revision does to other series
+         cd86d6658551bda1920aeddba7574d25adab977e review: leave a checked-out branch alone when syncing the catalog
+         b255a16d71afc57b24e04c3d003b2d3ead04a715 Include revision in exported patch filenames
+         70e295bcaecc3e82e80ee7e90d5781e26178e45f Test revision prefixes in exported patch filenames
          
