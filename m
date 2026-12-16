@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2235770686146282377=="
+Content-Type: multipart/mixed; boundary="===============5401082488157325897=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:40:14 -0000
-Message-Id: <179745361458.1393506.16746877196312634187@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:40:17 -0000
+Message-Id: <179745361787.1393590.2045218059881936776@gitolite.kernel.org>
 
---===============2235770686146282377==
+--===============5401082488157325897==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4
-    old: 9ff721cfe146856e8d03d6edd0286376035633cb
-    new: e9351f2ac5be3f1dc4703343de739cc98f194ddb
-    log: revlist-9ff721cfe146-e9351f2ac5be.txt
+  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
+    old: ba796559e52cf051177f0f14c411389318295bfe
+    new: 35c236431697e486fe6444589e2e2dfc7f35062e
+    log: revlist-ba796559e52c-35c236431697.txt
 
---===============2235770686146282377==
+--===============5401082488157325897==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-9ff721cfe146-e9351f2ac5be.txt
+Content-Disposition: attachment; filename=revlist-ba796559e52c-35c236431697.txt
 
 adc929d0ab81dc9122b2744d96969c799aa5c164 drm/amdgpu: clear the entire mapping when partially unmapping
 c5387db6ca6d841c43c64b3171ed2c4ec16f7c53 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
@@ -842,5 +842,33 @@ afc3875b45d6de31737933c3393341131f77a0e6 NFSD: Refactor NFSv2 directory cookie e
 0623632fbbdc9411b8eccdfdc75c60f19468732e NFSD: Use xdrgen XDR functions for NFSv2 READDIR results
 00aceb0f3b5bcce056ce71e250ab767c402b3374 nfsd: Fix id-to-name cache entry leak in idtoname_parse()
 e9351f2ac5be3f1dc4703343de739cc98f194ddb SUNRPC: use assign_bit() where applicable
+577ab87aa5a580065949f36151d98294dddc2153 userns: pass const uid_gid_map in lookup helpers
+539242a2cb61fd2511b2466876423a2db78cc9b9 fs: port mnt_idmap_{get,put}() to const mnt_idmap
+a0b95cba88087ba41c0adf9b8bcd0d7d21da0bf9 fs: port vfs{g,u}id helpers to const mnt_idmap
+d1081225b1b361783cd7ed29e5fdd7a0f72a5c31 fs: port fs{g,u}id helpers to const mnt_idmap
+97121b2094b2acbcbbb60c0e2bf67330eb6eb008 fs: port i_{g,u}id_into_vfs{g,u}id() to const mnt_idmap
+e8964443e8312fce278c1d2c7374fa8bacd7efea fs: port i_{g,u}id_{needs_}update() to const mnt_idmap
+f250a0ebb3e5cdcfb76c76c89f72b0bf50a35b0b quota: port to const mnt_idmap
+b7dbb0e1f4cf52a0fcc420fc37dcc50845f87b83 fs: port privilege checking helpers to const mnt_idmap
+672dd2aca583e535bda194988163879eb14e240b fs: port inode_owner_or_capable() to const mnt_idmap
+fec86d89218fd46c2b35f50b04f43046032ef9c2 fs: port inode_init_owner() to const mnt_idmap
+34ff740fa650160b7cae56aab5ea6c720221ff7a fs: port acl to const mnt_idmap
+2bfd28f2fc7bdce7a3eda437c4fd268ee3a0c14b fs: port ->permission() to pass const mnt_idmap
+a66ff3a941822cf3152cc2d6df22ead3b7643f37 fs: port xattr to const mnt_idmap
+ee95ac3aa241244028a6640a2f3eb9c2fc666fb3 fs: port ->fileattr_set() to pass const mnt_idmap
+3dc282f26abc637b82e2df901f4251d18c434426 fs: port ->set_acl() to pass const mnt_idmap
+773cdd8cffb8c7b61f2b40bc33e7a46b830757ab fs: port ->get_acl() to pass const mnt_idmap
+50a35533b564f72f82a967c5133f5106820fa05c fs: port ->tmpfile() to pass const mnt_idmap
+c6117d96ee97095d5386e7f6f20c602376a310e1 fs: port ->mknod() to pass const mnt_idmap
+6926b0ec63ba21535f8a4e33d8b75fdb93da3838 fs: port ->rename() to pass const mnt_idmap
+cad9dc1551e59dcc825fdfaade22964db458aed8 fs: port ->mkdir() to pass const mnt_idmap
+7502238fbeebd152d38847cf498a206d90efdbce fs: port ->symlink() to pass const mnt_idmap
+f114bf56a85471449e6d6baa650fb074c428da5d fs: port ->create() to pass const mnt_idmap
+f9637f83c903476c412401a77ffdf60ca386f460 fs: port ->getattr() to pass const mnt_idmap
+d9fbfdefec59005c441889a219cafc250a2313f2 fs: port ->setattr() to pass const mnt_idmap
+ad7c8f957c1104f50474d765eb8cc8a1f844e804 fs: port vfs_*() helpers to const mnt_idmap
+f49e248ab225a45ddfed14299f98e51d801dec5a fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
+765b883da2cfdb12c4fb6cab9936a33feea62e3b fs: make nop_mnt_idmap and invalid_mnt_idmap const
+35c236431697e486fe6444589e2e2dfc7f35062e splice: emit a single fsnotify access event per NFSD READ
 
---===============2235770686146282377==--
+--===============5401082488157325897==--
