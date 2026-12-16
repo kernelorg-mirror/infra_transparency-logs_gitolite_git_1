@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0580166893091891077=="
+Content-Type: multipart/mixed; boundary="===============8158901320892954387=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:59 -0000
-Message-Id: <179745197959.1373191.17284613632074665247@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:13:02 -0000
+Message-Id: <179745198267.1373276.7839404970627282355@gitolite.kernel.org>
 
---===============0580166893091891077==
+--===============8158901320892954387==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,29 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.3-fixes
-    old: e8946c12c8346bbc39f9b7729af0a6fcfbd248f8
-    new: a0e90f9119d66e6eb63b9a42cf46073d34982e63
-    log: revlist-e8946c12c834-a0e90f9119d6.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.4-fixes
+    old: ba24ffe1317a691f6751a068a41117ef7aa99963
+    new: cf3a49a1760db79825354f318cffcb74342cafeb
+    log: revlist-ba24ffe1317a-cf3a49a1760d.txt
 
---===============0580166893091891077==
+--===============8158901320892954387==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e8946c12c834-a0e90f9119d6.txt
+Content-Disposition: attachment; filename=revlist-ba24ffe1317a-cf3a49a1760d.txt
 
-e8720fff644126678d1c0602766a8b6b3b8e7025 xfrm: serialize SA activation with state deletion
-b875230665ddec74f07aa95f69146f465040be9d xfrm: keep old state references until migration deletion completes
-4d1de7ad77fd266c2d321deac6cd35175d1bedc5 media: videobuf2: finish prepared buffers in VIDIOC_REMOVE_BUFS
-e16edc41bcf55dcdec5a7b4e69b0d95ac40dda39 xfrm: account XFRMA_MARK in xfrm_sa_len()
-90e457874c038ea320ee9b863cda0cef1070992b xfrm: replay: Fix late packet handling with ESN crypto offload
-5e6781b9a7436f969f4b5dc6df3bf423a0fcbf01 tools/virtio/virtio-trace: fix swapped read/write label in path error
-9896aa5bf7d404252b8803b7a121cfba33e46e67 tools/virtio/virtio_test: advance next_reset by reset_n, not completed
-d2e5ec5d7fa5e35393afdca23f863e9394b37b26 virtio_console: defer HVC polling out of the virtqueue callback
-e9cffce89e25b0d1524389fc3600de77f181a992 virtio_balloon: drain update works on probe error paths
-741a0e39c2c47e1045e9e1eae57033569342e46a mtd: rawnand: samsung: fix pages_per_eraseblock calculation
-86835ad76d3610dd1f09b51ea450f15547c9ab2d nvme-pci: handle the missed doorbell write due to passthrough req
-0582029cfcb2dd3613ec1b9dbafd76bc84b3fc71 drm/mediatek: mtk_hdmi: Improve the secure output bit toggle
 a0e6deb6120448b74b1c7f53fd37192370bd0e74 drm/mediatek: Simplify mtk_crtc allocation
 73024842a60be90756ea17299a3f2bdeb7901ba2 drm/mediatek: mtk_crtc: Look up connector routes in the CRTC's own mmsys
 d4200a270de97dfb7f99bbd3474aa4cdb7e41e8a drm/mediatek: mtk_crtc: Skip the empty connector route slot in destroy
@@ -1050,5 +1038,17 @@ e1adacb7b5ba036c4adb7b0b9a693a57e345ace7 NFSv4.1/pNFS: fix LAYOUTCOMMIT retry lo
 c2763ec159f0bc016d250c62c6fa995b377776f3 NFS/localio: issue commit inline when not in a memory-reclaim context
 e5b4274ee994af65a941aa6dc256a2ab714ae399 NFS: fix delegation_hash_table leak when nfs4_server_common_setup() fails
 a0e90f9119d66e6eb63b9a42cf46073d34982e63 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
+905bc9260c3d0e417538decde11b29782604de7c NFSv4/flexfiles: Use the full 64-bit stripe_unit
+1b4f307c39f6e792eb815637ed90295959b24aa7 NFSv4/flexfiles: Use the full 64-bit offset for read DS selection
+fc96344275e706378f173d56fb481abe907543f1 NFSv4/flexfiles: Bound page coalescing on the absolute stripe offset
+1e15c21902c5360fc576d82703a0a988cd7b9c6d NFS/localio: fix nfs_local_dio_misaligned tracepoint
+1b4de25274fa38e42aff00ccc186e42bf14c99d3 NFS/localio: detect a short read or write before the iterator has moved
+fec4fc500c020b3b4b65f13afa168b51732551a9 NFS/localio: report the stability a DIO WRITE actually has
+b5dd773cd7f3a7fbc8aed0ab9371b9c2de14851e nfs/localio: pin UUIDs during global invalidation
+4e65e773fd565102fc23abb514b3ffaf8f53d681 NFSv4: Fix a regression in the handling of CB_RECALL_ANY
+d5f6fff76b4486a011ea34bcfc59f6abf91f3423 SUNRPC: preserve fatal network errors during RPC binding
+f58bc2439095c8eaab2cc1e187b06940babe52df NFS/localio: hold the client across an asynchronous LOCALIO probe
+2a2527d952d96490b5d974ae05514115773b4813 NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
+cf3a49a1760db79825354f318cffcb74342cafeb NFS/localio: give the LOCALIO probe a short timeout of its own
 
---===============0580166893091891077==--
+--===============8158901320892954387==--
