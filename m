@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5400753492181856181=="
+Content-Type: multipart/mixed; boundary="===============7694536276337781743=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 21:14:27 -0000
-Message-Id: <179745566798.1415742.13555256499903960818@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 21:14:30 -0000
+Message-Id: <179745567092.1415906.15929173004345889211@gitolite.kernel.org>
 
---===============5400753492181856181==
+--===============7694536276337781743==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 4993bca18cdfb3a6d25018e4b7ba6fe8a8413eb6
-    new: 58f653a15907c5a3a721fcd81b5e6e5b6f3f3cb3
-    log: revlist-4993bca18cdf-58f653a15907.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: 479e760d40c44fa4357da16b4d60f312369ad02e
+    new: ba6447d2ebd2a10a9bbff1776102b0480e58dfaf
+    log: revlist-479e760d40c4-ba6447d2ebd2.txt
 
---===============5400753492181856181==
+--===============7694536276337781743==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4993bca18cdf-58f653a15907.txt
+Content-Disposition: attachment; filename=revlist-479e760d40c4-ba6447d2ebd2.txt
 
-0280cf0aef323a799e953d030188007034a56d62 redhat: reenable 'with_tools' now that tools compilation is fixed for el8
-5ab2adcfe69950d0f5cf93c0d80b615b57ae7400 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-f0736336890f863e373e1977cbd3dd65cc8e725b NFSv4: Prevent indefinite waits for out-of-order OPEN stateids
-1b4fad83ccf0b27695274daf5e39eb2656a8820b NFS: don't release the open context from nfs_redirty_request()
-a88f6b3bd5696a3889f532685bf84d9eda13c6cd SUNRPC: Splice a request's pages into the TCP socket
-c4db1ecc794373b4ae9fae618b0f0cc93518e896 ksmbd: pin parent dentries in SMB2 CREATE ACL path
-b1b15437570f9a70370a775c0d8643b2f88b60c1 NFSv4/flexfiles: share one helper for the start of a read and a write
 82a4750de3f56b4f9e1ecfbaff98e11c8c309803 pNFS: hand the page I/O descriptor's layout segment reference to the header
 15a7c17b8b28367a9c5f0cbb6874ee2c373e04ba xprtrdma: do not clamp the FRWR depth below one chunk
 9bf77bbdc0683ee6447bb942d9b8a19b8a6596cf NFSv4: set EXPORT_OP_NFSV4_ACL_PASSTHRU flag
@@ -1050,5 +1043,12 @@ a77d31d1e4460c95eb8f86e56f3c6630815cb6fe NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 b947ec27d029b21f569183c353cec984421a8eaf NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 cb4181946b58f6efa00834c8b77810e3dd909517 AGENTS.md: the series regrouped and on v7.3-11
 58f653a15907c5a3a721fcd81b5e6e5b6f3f3cb3 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+5c682a8ba9cba2aff5be70028bc625a382c55b96 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+a11118a59a1f044824c906b0d94df1fa4d727dd2 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+2d8c453729c9731f3a3bd56bf96e11d7ef4bb407 NFS: allow nconnect up to 128
+1b236c94b6669703b1949706f50931ba6727bd27 SUNRPC: hand a sent task from sending to pending without a requeue
+f9c608026d729243292ec652a93d62c35142c950 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+d20d19d6802037a826a496dd9fb4bfdf5573000e SUNRPC: make rpciod a per-CPU workqueue
+ba6447d2ebd2a10a9bbff1776102b0480e58dfaf nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============5400753492181856181==--
+--===============7694536276337781743==--
