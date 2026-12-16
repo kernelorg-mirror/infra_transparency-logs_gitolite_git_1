@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 16 Dec 2026 00:19:52 -0000
-Message-Id: <179738039266.696528.14727216820984213941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
+Date: Wed, 16 Dec 2026 00:20:43 -0000
+Message-Id: <179738044336.698488.1899145049675805447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
-user: linusw
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd-test
+user: jarkko
 changes:
-  - ref: refs/heads/b4/rtl8366rb-dcb-qos
-    old: 0000000000000000000000000000000000000000
-    new: 15bebf0db07ecae86dffe82e1fea0c44589fa992
+  - ref: refs/heads/main
+    old: 791f716a3989f4b6a9d8401de0a857b6f2368af8
+    new: e9080a2576fbaa667317d45615d5209634cc2827
+    log: |
+         525309d3c9b85d682064dad30fda9e4dd3cced13 package: Update tpm2sh to 1.4.6
+         e9080a2576fbaa667317d45615d5209634cc2827 tpmdd-test: Run the kernel selftests from tpmdd_test.sh
+         
