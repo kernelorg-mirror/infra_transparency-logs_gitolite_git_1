@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5423447546433843575=="
+Content-Type: multipart/mixed; boundary="===============4222799571711049751=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 16 Dec 2026 20:12:49 -0000
-Message-Id: <179745196934.1372884.2074742713241634037@gitolite.kernel.org>
+Date: Wed, 16 Dec 2026 20:12:51 -0000
+Message-Id: <179745197186.1372965.18192375931253333480@gitolite.kernel.org>
 
---===============5423447546433843575==
+--===============4222799571711049751==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
-    old: 983a94e200563de2f7d4906bb37e39c9ef6e9534
-    new: 4db73a09bab4e6a643784e404c1d3b46645df2b0
-    log: revlist-983a94e20056-4db73a09bab4.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
+    old: 2860302b53adea1c72e13a237a5a163323696514
+    new: 53bcea3216560ab64d21fcc2eac52bf28cb634e3
+    log: revlist-2860302b53ad-53bcea321656.txt
 
---===============5423447546433843575==
+--===============4222799571711049751==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-983a94e20056-4db73a09bab4.txt
+Content-Disposition: attachment; filename=revlist-2860302b53ad-53bcea321656.txt
 
-53d41e060037862f2bd523c3b05d93514e6e4d3f ACPI: utils: Ignore leading root scope prefix in string _UID match
 1df51394f0c119d48d4b5e0a7d3b509fbe2825c3 kernfs: recheck of->released after acquiring the active reference
 01f6c1220f950547d571938be57c3fde28e776e6 user: don't let a chrooted task join a user namespace
 96f11c12b56b265b7970a6ae587664fd05f09d6b inet: release newly acquired port on inet_csk_listen_start() hash error
@@ -1050,5 +1049,6 @@ b64e12fead69703a77f0962f15b8ceaa0d78c43d nfs: use memcpy_and_pad in decode_fh
 05655c762a493ebf4f17e04a8c4476cc4709412b NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
 ee45c149473bd7f7143329031f75b2c3587bdaf4 NFS: remove redundant __private attribute from nfs_page_class
 4db73a09bab4e6a643784e404c1d3b46645df2b0 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
+53bcea3216560ab64d21fcc2eac52bf28cb634e3 NFS: write_completion: dereference loop-local req, not hdr->req
 
---===============5423447546433843575==--
+--===============4222799571711049751==--
