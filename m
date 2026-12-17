@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5785612632322477349=="
+Content-Type: multipart/mixed; boundary="===============2833727866780621602=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 17 Dec 2026 14:14:04 -0000
-Message-Id: <179751684473.1976342.18251431707969361544@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 14:14:24 -0000
+Message-Id: <179751686453.1976465.12506608361853666082@gitolite.kernel.org>
 
---===============5785612632322477349==
+--===============2833727866780621602==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,46 +16,46 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/usb-next
-    old: ed33571be246833f63e637e6333cceede7be2ab3
-    new: e6fe05cfad675ef3c025519e6e5981f7273c6afe
-    log: revlist-ed33571be246-e6fe05cfad67.txt
+  - ref: refs/heads/usb-testing
+    old: ed9b2246b10b6992578a1dda2bb31e50a4d8c415
+    new: e8dd639d785edbf75dab9c0e9c84c164310f0eb6
+    log: revlist-ed9b2246b10b-e8dd639d785e.txt
 
---===============5785612632322477349==
+--===============2833727866780621602==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797516839 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797516859 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797516838-882c61592bd71b8ff0d1a0cbe26a2394b60382e6
+nonce 1797516858-c0252cabe62b775f39b690e1c11103123f3f145d
 
-ed33571be246833f63e637e6333cceede7be2ab3 e6fe05cfad675ef3c025519e6e5981f7273c6afe refs/heads/usb-next
+ed9b2246b10b6992578a1dda2bb31e50a4d8c415 e8dd639d785edbf75dab9c0e9c84c164310f0eb6 refs/heads/usb-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsj7icbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+Q/IQAMmpSAUVB0CF02cskTCG
-JrHALFIJ9iLx8eOKcBP0iE/WslaL00WtdKd1Jg16rSzgeZ9P90uUgvfT/dd1ZfHj
-i4+l21JhkgF+xRaI/U9KzUUxDXrX7rlVSFiNswDTwnge24rOGwkFlz98VLXqmU9D
-QKNZnHWcnsGA2SrrUE9BQl8Wm0HvwZDEginI5QLlSdeRg4mR65zqu/o2aRmFgU95
-To9y2eoPIUDSvBU9ybiaBF9bDjaRfsAXLOxK3yM+87YaMRh7TipLVFQcljq/ZEmt
-G/mHPC2hXCHFm4RcCi/9a4fnjXw5x6fzdIZfjoZiVX+z1Md4/QJ9ZwV01KL4ikVP
-Bx9Dg0l/Q5vpSqsDQEb3DVihH8W32LNtvrSipJSaeLx4bgZj04CPv0dnGD8A1YYw
-fJHHfwjU3IgU4NxuE88PswH6GxP5adzFgIZfhZ2mKa9McKEjLVzvujmEflPf4Sn3
-Xh3gfyJzrR4BmjRBUYvWLU9HEuFswFjM8Ou4XEHcJtfOUbpf9UKI2DGMCHMZJSpZ
-WzfGWb4uwaiHAT9JQvSc9VYZyr3peOJ4HYy9CTeICjT42gobo0J8NCw25AdT1Kwh
-+Kei688f/1XYgRCmpWqYrvk210jKZEjK6+fCoE7RPlWaQSN8Q4qY24aF8dVUG7R3
-fGZjAfishRP9cggA9K561iIo
-=YYPj
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsj7jsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+n1QQAMNBAfR6YIRCqLP8WygK
+M7rgWKMgoIyyruOEPxCcUgoTBgT/n4XRYhLJhWor/hW09LOeLw9ptA8ZlJ8jho9L
+t3EUhTLSIMhDJ/ggpIcjoxD30vIGxJNgb5x5QfKaGbtPa0f1bfOWD81I0Vx/i+vX
+iaHOAWp30tVf+1m11VjTv12+2OCZqpkzrHJVZ7cZp3nnSNpVGMFM2Z9IYanOhB3i
+e6FbRsgd92oMAkJuh4UuT4MZbrfIMTRD0YbAcSqGK9oMVm+RTkurgaNGgqdBZBme
+TTCInYUANn9AUxwYeVSqDRYq/Ln/9jHhVXYN63vlGmRhC3yZ9kqbFd2JenhD23DL
+asglEmYPTcUG5OR21Hq5xO1n0gSjV5GkBZ7EPjxn5sFtKvPuPwucr7MPs1T4qPOF
+J87jcJtRAb231hUG0L3uKIrioNgZpcYsGhMK6WGPSpOZ+rxf4CDuL0SzwgNRwley
+Q7GgralrOjAtedAiNLNf7edqGRD6Jce4C5pPfmfvER0mew3f/O+cOLwIPcJVS9jB
+IqL5c7ZfsTRlMnDxrv7QWxqnzbkrPVqm6TJxPuQZqYZrdXm3+e9qAQ9TKhWBg0lH
+8flc7cUSnmQdHvsHWy6/kjwnh2h+czmdOnkxvpnQVVbjISS5KFF94SybEJNfCg4c
+wUlNrgiEkvC6USS4cHMgJsWC
+=xXxr
 -----END PGP SIGNATURE-----
 
---===============5785612632322477349==
+--===============2833727866780621602==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ed33571be246-e6fe05cfad67.txt
+Content-Disposition: attachment; filename=revlist-ed9b2246b10b-e8dd639d785e.txt
 
 74ba8724a9ad4d57dbc9753c6546f4f9329ef948 USB: serial: garmin_gps: explicitly stop read urb on unbind
 dfdc30c239942c22949aa2abddba752406c05fd3 USB: serial: usb_wwan: handle urb allocation failure
@@ -71,5 +71,18 @@ f5fd97d3c99ff17af9ab045d5a007fea4e922767 USB: serial: oti6858: restart polling a
 6793498c05deeb4a61ba325b83959c540664aaf7 USB: serial: cp210x: add ID for Kamstrup 1900 MHz frontend
 333d5ca7668948c5255832eb49c5fde189b79214 Merge tag 'usb-serial-7.5-rc1' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/johan/usb-serial into usb-next
 e6fe05cfad675ef3c025519e6e5981f7273c6afe Merge tag 'usb-serial-7.5-rc1-2' of ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/johan/usb-serial into usb-next
+921da024b6383ae9494ece099bd843d4314719be wifi: mac80211_hwsim: lock device for manual driver binding
+5df35e336673379631afffef2e9d104112a432be Bluetooth: btusb: Fix MediaTek ISO claim locking
+6017d0d9c5eab4530312bc7616c503d275dc2cd3 USB: Lock interfaces during manual driver binding
+902e3ee0a4251d74ca21adb982a14884f6116b1e USB: serial: Register USB drivers with their owning module
+a06535939c30bc61f303bf0ca791e9cc453846cb USB: Reject claims of DT-disabled interfaces
+fd098fe345d5267c04b0b3911fee30468d376cc6 USB: Reject usbfs connect requests for unregistered interfaces
+45c7908f9c09d4a9485c69278c23b3d504bbdd59 USB: Release interface claims according to binding state
+594cfdb9320d14c803f94011cf2fbe7e5c1d4bee USB: Reject claims after interface registration failure
+1d0b221afd98c9d8ba032ecf220cb1fede11a01d ALSA: usb-audio: Release interface claims when probe fails
+f6031173e8b96f3fc580c7e434525b830082b13a USB: Pin modules for unregistered interface claims
+1939a70224b4049fb84ea5fd6a3461308159723e USB: Add helpers to release unpublished interface claims
+8775ca1fbbe2777043ff5307189fb3f5eb68c2c0 USB: Unwind interface claims after registration or binding failure
+e8dd639d785edbf75dab9c0e9c84c164310f0eb6 USB: Drain usbfs when a device is unregistered
 
---===============5785612632322477349==--
+--===============2833727866780621602==--
