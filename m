@@ -1,74 +1,64 @@
-Content-Type: multipart/mixed; boundary="===============0805990191113241945=="
+Content-Type: multipart/mixed; boundary="===============1493474310930728775=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 17 Dec 2026 09:27:35 -0000
-Message-Id: <179749965592.1823477.10463387601686160903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Thu, 17 Dec 2026 09:27:56 -0000
+Message-Id: <179749967691.1823607.7065413249102057838@gitolite.kernel.org>
 
---===============0805990191113241945==
+--===============1493474310930728775==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/usb-testing
-    old: ed33571be246833f63e637e6333cceede7be2ab3
-    new: f68fa45f3168c41f3aef30ad4dd362eefa33dab2
-    log: revlist-ed33571be246-f68fa45f3168.txt
+  - ref: refs/heads/tpm2-policy
+    old: 1151389448ddcc34456b722a8c57b98f3d548a7c
+    new: ccead98d68cd8f73f6f357e361389f9dd343e427
+    log: revlist-1151389448dd-ccead98d68cd.txt
 
---===============0805990191113241945==
+--===============1493474310930728775==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-1151389448dd-ccead98d68cd.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797499650 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1797499649-4c4fd83ee4a18687845aee9ba2e1a8cde2ed7113
+c44b5f91faa3013c1a5745f491219bf80d77b49e tpm: Look up command attributes once per TPM space command
+0d06c86a568b08ad0f74d171fe7c1e7d5440da91 tpm: Copy only modified data in tpm2_save_space()
+93b41ce7973af35d061f2a241d93d7e244ce5dfc KEYS: trusted: Inline tpm2_buf_append_auth()
+0aeaf6654d6659d56c17cde1e9b6fa1c58192622 tpm2-sessions: Resolve handle names before building commands
+ab3e796781000cd6d42092c076c580c711f1303d tpm: Reuse a per-chip command buffer
+24e251d471483174ab311c387ead9acef1fa0beb tpm2-sessions: Drop TPM2_NAME_SIZE
+76bab20d0356793efdd6e8f8bab7150f51c875fa tpm2-sessions: Decouple session HMACs from bus encryption
+d725b4b7050e15c6437504a62f172eb7f5e70a59 tpm: Handle session HMACs in tpm_transmit_cmd()
+810fba88a042fba6ad4bd32151fbf07055ab5b16 tpm-buf: Make tpm_buf_read*() fallible
+c5134c6da632c8c80ffbe578eaa6d5a40ee98fe3 KEYS: trusted: Allow TPM2 blobauth up to the largest name digest
+aa9516fb82f4f13b010d1b42d794383e73c010db KEYS: trusted: Accept short TPMKey unseal payloads
+d502c7e1927dab2553cfacae2bd5d1772e278e2a tpm2-sessions: Reject mismatched response session attributes
+1fd9b629021297040047738e022e1891f6d8f0cb KEYS: trusted: Validate the TPM2_Unseal response parameter area
+e710487f960f2e5a8027798a4a87ff14632e5c77 tcg: Move algorithm identifiers to linux/tcg.h
+4da3df7b073e1b44ae3a92296988a4f9bab7f8a6 tcg: Add hash and HMAC helpers for TCG algorithm identifiers
+6c90577fe79aac8410b305370fec849960df29ac MAINTAINERS: Add an entry for the TCG headers
+95c9143509a258cd30dd8a4b27c4a668e2dd870e tpm: Use a static parameter body in tpm2_create_primary()
+e4ff129565b159d31a78628d94f93dc8dfb61bd4 tpm: Export tpm2_create_primary()
+690ed9de0a6f8171cd8d11f16b9e37ab0c92c2a8 tpm: Allow persistent hierarchies in tpm2_create_primary()
+ac6d61be7df51ab1096507649b97d607c56a9a54 tpm2-sessions: Handle partial output blocks in tpm2_kdfa()
+dbb83f8996f5ab6a7cd83f1bfbb32a25718b7b6b tpm2-sessions: Use the session hash for command and response HMACs
+fa413efa03a2259a0457a8a27cfee90d68edc179 tpm2-sessions: Add policy sessions using the object name algorithm
+bc2c04dbfea53a814e3b05d4a97236656f92c26e KEYS: trusted: Recognize optional TPMKey fields
+fa1db0f51e18e5a00c1afe5d01130cf7d43c42c9 KEYS: trusted: Resolve TPMKey hierarchy parents
+31c7df6ab7377298af24980ebcf922c632242e41 KEYS: trusted: Verify embedded TPMKey policies
+cb08d636f8c5ecc87b9c25446fc51fd45da6c72c KEYS: trusted: Decode TPMKey blobs before taking TPM operations
+d3a96775629d86d8b309132a65f904b9163354ee KEYS: trusted: Replay embedded TPMKey policies on unseal
+02eeac703039feeeccc0635adb4c22f857d621df KEYS: trusted: Size payloads for larger TPMKey policies
+4c00b9496fa7ca6a8c77d4c468995935daf6c7ec KEYS: trusted: Support TPMKey PolicyOR branches
+6fe7ea4951e1e67f7e53ff9686742a3b02b65522 KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
+4479726c427030802d22f488686b2007b339a41c docs: trusted-encrypted: Correct the TPMKey field descriptions
+c9ca80a418a0f151c33df73dbd041f826f57a061 docs: trusted-encrypted: Document TPMKey fields and hierarchy parents
+fcf433fde2dd97965efc4b03d8f31ff47adea1dc docs: trusted-encrypted: Describe embedded TPMKey policies
+ccead98d68cd8f73f6f357e361389f9dd343e427 selftests: trusted-keys: Exercise TPMKey policies and key recovery
 
-ed33571be246833f63e637e6333cceede7be2ab3 f68fa45f3168c41f3aef30ad4dd362eefa33dab2 refs/heads/usb-testing
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsjqwIbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+gJQP/3F7iSrYh3gtgXZI0djs
-4oMoPq5PgkC1DuVcDaActuzqrziqnGEXUJHYOik8JVpKqjiYjE9rL3GvBECZuQmE
-BgQYMvUnqreIAIdj3SAkpDZ/c1mXUA+egzDWhSeUdELcPjnVxzfdcSnz71n0vbh7
-kpetnBMehwKISQj6M6Rxbt+BH9f/Hnwsi7vtSv75Lz7J9bf6f5zk2ma95DjxoSPP
-Pd2uWmv3NW8D3PBS5vM6RatCsTFc0hD4CV343q9ZtQgva8kcoDkZS7Cxa7RD+OQQ
-Wttn4fecE6/+F+oPqsb5AaRWOm3aamM1GXeO/7x9L7TMDU2MDtklum/8qTVc1ajH
-6wPAT/AdUYkkiCE2y2vGMVdqdPq1ykjXxtbOfWK10xjyrsHPvQpC5N7ho7bLuX8W
-72ZcDizmZ/yaXyEFnqVWA/AVXypqvF4IviVU3NDUDKW2mwop4cZOekBDNZd70W1+
-360prFplZOEC3c4DoS83h7jyAe/z8uJ58smOxQubQmcb3VlzKxMPnNi0f5laQb4I
-1mX5euyod1F/WAwSNTAmxP/R7Ei9KQZDqAxdkLhH8UXtfLLcMJ6iWxiKiy/I1g92
-zT0Kd3CvGeBHPRk5q79mAOp7XdxG+Omc0+FOqIy0eio4x0OcKOvUdd2awj+Ep0QI
-+4Mf3uc7p3AKoxZXuW9cf8It
-=Qi4I
------END PGP SIGNATURE-----
-
---===============0805990191113241945==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ed33571be246-f68fa45f3168.txt
-
-fb16986a2eecfc250c3beb51c4f3433a1f9fcfa2 wifi: mac80211_hwsim: lock device for manual driver binding
-f07e00eb6dba7a84af2ce6c9ee98d5791940d37f Bluetooth: btusb: Fix MediaTek ISO claim locking
-7dc5d8849a3855d3f534f3c0d948917da8b8a398 USB: Lock interfaces during manual driver binding
-b88bb9ec35cecbfa05384f032a6027d3c0fc67fa USB: serial: Register USB drivers with their owning module
-aeefc872a5b28d398393d91987390864b94b427d USB: Reject claims of DT-disabled interfaces
-9bd70282470191065183ccb0581790fd56e4c0af USB: Reject usbfs connect requests for unregistered interfaces
-b7dcea1144fce9a5b0fab73466473ad164127872 USB: Release interface claims according to binding state
-7f4755776330364992af08f2753330d46b64492c USB: Reject claims after interface registration failure
-caec44c0ae36aa6e3f1857674afccbca504da6a3 ALSA: usb-audio: Release interface claims when probe fails
-63d12322789a263eea38e6bcbadf9dad359ab70d USB: Pin modules for unregistered interface claims
-ddd257237420fbbea4bce4ec0735852b65446855 USB: Add helpers to release unpublished interface claims
-1b07ebb7ad33dd4a01ae941b1872a5f5c1cd961c USB: Unwind interface claims after registration or binding failure
-f68fa45f3168c41f3aef30ad4dd362eefa33dab2 USB: Drain usbfs when a device is unregistered
-
---===============0805990191113241945==--
+--===============1493474310930728775==--
