@@ -1,52 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============8049143210230762222=="
+Content-Type: multipart/mixed; boundary="===============5125840864924554011=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
-Date: Thu, 17 Dec 2026 15:33:42 -0000
-Message-Id: <179752162293.33622.14611700969782759685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 17 Dec 2026 15:34:54 -0000
+Message-Id: <179752169421.34020.13881344236878755446@gitolite.kernel.org>
 
---===============8049143210230762222==
+--===============5125840864924554011==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless-next
-user: jberg
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/tags/wireless-next-2026-12-17
-    old: 0000000000000000000000000000000000000000
-    new: 97dd12e58c5df5e4559fdc4c3e4a002d656bda68
+  - ref: refs/heads/master
+    old: 07859b74e53236b6364d6d210db8794dacc63c49
+    new: 95259355f232ede26fe41f554afe7978ea504738
+    log: |
+         95259355f232ede26fe41f554afe7978ea504738 fix up queue-6.18/rust_binder-validate-handle-in-get_node_info_from_ref.patch
+         
 
---===============8049143210230762222==
+--===============5125840864924554011==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 7BF9099A 1797521573 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
-nonce 1797521573-2475a71e30f61f36245f5bf7f03c370e085d6c7b
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797521690 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797521690-6612c8cd36132293c4049d154d276e3e81ea626d
 
-0000000000000000000000000000000000000000 97dd12e58c5df5e4559fdc4c3e4a002d656bda68 refs/tags/wireless-next-2026-12-17
+07859b74e53236b6364d6d210db8794dacc63c49 95259355f232ede26fe41f554afe7978ea504738 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmskAKUACgkQ10qiO8sP
-aAAaig/+NUQr9/afzdiYWTttx4LU6TyLiMy9D6VqF1OPaUsdeyu+pvfUgAotJYsu
-GqMzrKXtfN1mVVlWuAWcpkbFA/lOAnULu/XiQ0qTd1dWsKOayWCvrgsVXdB3FwDZ
-M+8p/sYdmzfFrQi8+UNAoqxWYN9dD/W9Mg/wq1oh39Gg/WjE6IovohFAazCTtLpS
-+uWcR+oHHLQHb9hfsjBWlDgh0YqBXNhBIozaIsUmIqHznp6+Uok/mEILkYIwsBB9
-ciFd37Wr3D3YmGmYP8lB/v3zc/5D2UgVeCc0OA1v1M7bHF3qqblewtTKlzswFPn0
-Kmkn9NzxcrvHBsnA3GdqK2C5ZlcE6M+WMniIEIE+25+U4sWgu5bU1wlG2ZTiaNDh
-A3Nzqge+cxEVqVf4Fhdi0IzPGqMElAw+SOlwgD+F9ZuhqGE/hqsY8WlCKAA9X5cr
-pJhlX+Yge1noEghIHj1XM+XUxuZjQSC6q3AaAZnLNRJcgZhHA8dI9mk/j4C+mzzJ
-L6w76VRRekF2g8HTEO1pBk+LS2xg+M9HzzGyrXnpyH4vyk5laJ/tZanjgkLlyHsu
-koo2aiJBdwAY2q7VwWdWjv9lhHQ+OCDW466VRjNGpj9XNndeHuMzSJq2qU8bbF1o
-dY5CJEsq9TJnknyoRIl0vn46V3l9mU35LfbijtpP3QNCHIF3iyI=
-=/Lqs
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmskARobHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+RX4P/08t+I7dpNjZDAVGR+f9
+ILIGveK8y7L45fun8QiTIl1aa/5KdfYa31hCVSB+7+0hCNMM4ePjyGTnhfk/+uHt
+/+TNwetHEfn1CAyVPeAJUzXXQ2TToh6IYTNW1oQmOKcy41b9SAw3uewUXvv7b6Dl
+T7HiYOFdUCeVunhHzIMB5huH6yDb3Y7UNWHSVaMOX1LRpr0V+3qYTekumj5lteqD
+5ONYyw1d1Y64z3S+I7Knz9etw/4fYnBsJl0nRQAvEgGlqUCA8BCJvIVNPu0Z9aJ0
++YOuwWU1fVAIv2ZysggRFo15sW3JBcIeiVhreO7XAvEgIR4zWAGKIffxbmgaDxWd
+u7vmiOwGJ/z+ME9MITwL+fe2d/stA6SSHXHVLi6wYDWSc1ylxhGj9PxTAYSB2PBw
+VT8wm+9A6hfmiHZOMAnUkfF6ueswm/Tnza+KJ1T8Eb4c8k4P8jRzcQ6wjqr2Zik9
+Gh2EAHN3xBsBPHRFsEc2wlwjINSH1JW4CUp/sLYtiQIRbFzjhA92rrzXPUgH73nM
+xXVIKzdJjifYAONstPV3ECKE6as3x6Fy7rcVXDRyk7BA3LPtwnmIrSD1RQ3ZmLxS
+Nj6FwirXaruWzH6JCgl23Wdk58KimjEoUAjFn+fnav/1ObsjYrjO4h2eDGRK5Tfu
+FJrOzEIcJX1Q203LCXrwoDSS
+=SFQ4
 -----END PGP SIGNATURE-----
 
---===============8049143210230762222==--
+--===============5125840864924554011==--
