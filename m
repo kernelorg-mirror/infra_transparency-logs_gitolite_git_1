@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 17 Dec 2026 10:02:05 -0000
-Message-Id: <179750172587.1842212.11861161521351221064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 17 Dec 2026 10:02:54 -0000
+Message-Id: <179750177418.1842397.9925886133821741915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/rdma/rdma
+user: leon
 changes:
-  - ref: refs/heads/main
-    old: 1e81a249b53cadb95a9f71d2df109adbc4d16705
-    new: 69a014e502b42d2fcc3e5d2e2340b06bbf0f7ebc
+  - ref: refs/heads/wip/leon-for-next
+    old: 19208b68a07acd23af38e385e86eb6db341ec5f8
+    new: 396188940f9f8c04e7fa26b95acde87681d76a2c
     log: |
-         69a014e502b42d2fcc3e5d2e2340b06bbf0f7ebc net: neighbour: skip the stale dst lookup for a redirected skb
+         396188940f9f8c04e7fa26b95acde87681d76a2c RDMA/siw: Order the RQE flags load before reading the RQE
          
