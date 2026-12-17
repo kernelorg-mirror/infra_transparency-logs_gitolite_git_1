@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2195149962607577944=="
+Content-Type: multipart/mixed; boundary="===============1820851604242451834=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 17 Dec 2026 09:54:36 -0000
-Message-Id: <179750127602.1837217.6343425572565255932@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 09:55:15 -0000
+Message-Id: <179750131549.1839206.8988310591028540122@gitolite.kernel.org>
 
---===============2195149962607577944==
+--===============1820851604242451834==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,48 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 751cf8021d02fc59a1f061ede00b498b39b9a2bb
-    new: cbe5c1ccbf41b3925d2446e112472fe02518d7dc
-    log: revlist-751cf8021d02-cbe5c1ccbf41.txt
+    old: cbe5c1ccbf41b3925d2446e112472fe02518d7dc
+    new: 4343e11b0f70899741b0cff8f77bd9f4622ffa80
+    log: revlist-cbe5c1ccbf41-4343e11b0f70.txt
+  - ref: refs/heads/tip/urgent
+    old: df4103b30243ff0e0a03aaf00ba8bfd272a1a7e6
+    new: baf99377a04bc01fc29c5c4f3fc31c3ff60a15ec
+    log: revlist-df4103b30243-baf99377a04b.txt
 
---===============2195149962607577944==
+--===============1820851604242451834==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-751cf8021d02-cbe5c1ccbf41.txt
+Content-Disposition: attachment; filename=revlist-cbe5c1ccbf41-4343e11b0f70.txt
+
+1ccc5aaaa5029ab7e3c4f970dd0c824aad032e1c Merge branch into tip/master: 'perf/urgent'
+0044565e4bf475013612c44850366da5e3132ce4 Merge branch into tip/master: 'sched/urgent'
+baf99377a04bc01fc29c5c4f3fc31c3ff60a15ec Merge branch into tip/master: 'x86/mm'
+dcd549f2557529ae95f5f500784fab184a1baa58 Merge branch into tip/master: 'core/merge'
+bb32805de6f6403357f6f35eb22e2d47990e133b Merge branch into tip/master: 'timers/merge'
+3cfd2a1685115f95259291e4bbe47308aa939eda Merge branch into tip/master: 'core/rseq'
+cb22ad0a6e8724c5d7e43175ef57ed7fa190d3b0 Merge branch into tip/master: 'irq/core'
+4957a6c6cce825beb870c1b0ae9691ca354966e7 Merge branch into tip/master: 'irq/drivers'
+a5d38ecd87e8e7de557f343c893f3cac2032289a Merge branch into tip/master: 'irq/msi'
+6a8a5250b9c061b542191ba895895777fd80a203 Merge branch into tip/master: 'locking/core'
+fa3cb7cef18f4591b4a7272ad86823a8fabb81fe Merge branch into tip/master: 'locking/futex'
+e40e8ed8545615f8583657a1473fdffdecfa460b Merge branch into tip/master: 'objtool/core'
+583351a07c59a12d4ffa585719909cbc70676fad Merge branch into tip/master: 'sched/core'
+9bca8aa1565a4c9bdfa23b934be753f23d66dcb3 Merge branch into tip/master: 'x86/apic'
+1357cb9c8721373cd1d6efea4b42f35981ddaf74 Merge branch into tip/master: 'x86/bugs'
+71ce29dceb62df492baab8cc789cb40b5d311eb2 Merge branch into tip/master: 'x86/cache'
+c9454efc4aeed5c9c7066d2402c1f6e7e7a9bd68 Merge branch into tip/master: 'x86/cleanups'
+5ac1ed6eef31dfb4e47ed11a419b81794bba9e15 Merge branch into tip/master: 'x86/cpu'
+1c8586f29cfeda2154680e195cc14fbc85211507 Merge branch into tip/master: 'x86/entry'
+f63718b6f3429b523534e0f90f72847ad7ad7aed Merge branch into tip/master: 'x86/misc'
+026ed13383ba3c078fbce5a7af25a637dec15c6a Merge branch into tip/master: 'x86/sev'
+4343e11b0f70899741b0cff8f77bd9f4622ffa80 Merge branch into tip/master: 'x86/tdx'
+
+--===============1820851604242451834==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-df4103b30243-baf99377a04b.txt
 
 9af12366007691bfd3d47c0f1db20a06bf984c78 mshv: Don't free overlay pages after a failed unmap
 a2288c27550f4e163ac34ea55c95709d97cb6f5f x86/hyperv: Set irq_retrigger for root partition PCI/MSI irqchip
@@ -63,6 +96,8 @@ ddcd92afaf4439d6cf6f4b5c29f0881cda4188db Merge tag 'pinctrl-v7.4-4' of git://git
 bc0a931e0dbc577a668a14e7fa02e261e81bb42a tracing/syscalls: Fix the user string argument of kexec_file_load
 f44a4fe50d4b32a2724e239ebdfacb150f0159a3 Merge tag 'trace-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 db76e4b3b62c3466ba829ce49da26324be6ae1f2 Merge tag 'bpf-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf
-cbe5c1ccbf41b3925d2446e112472fe02518d7dc Merge branch 'linus'
+1ccc5aaaa5029ab7e3c4f970dd0c824aad032e1c Merge branch into tip/master: 'perf/urgent'
+0044565e4bf475013612c44850366da5e3132ce4 Merge branch into tip/master: 'sched/urgent'
+baf99377a04bc01fc29c5c4f3fc31c3ff60a15ec Merge branch into tip/master: 'x86/mm'
 
---===============2195149962607577944==--
+--===============1820851604242451834==--
