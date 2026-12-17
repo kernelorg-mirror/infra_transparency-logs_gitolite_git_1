@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8303828017246123934=="
+Content-Type: multipart/mixed; boundary="===============2984368307671295246=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Thu, 17 Dec 2026 01:08:48 -0000
-Message-Id: <179746972817.1559047.7098204483971028767@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 01:08:53 -0000
+Message-Id: <179746973317.1559137.6429688520826515160@gitolite.kernel.org>
 
---===============8303828017246123934==
+--===============2984368307671295246==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: 548a0565220f0d095aa203f03f0c84dd33f5cebc
     new: c4d02c5edb1218ccb97c886b0ba2034689c677dc
     log: revlist-548a0565220f-c4d02c5edb12.txt
 
---===============8303828017246123934==
+--===============2984368307671295246==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -80,4 +80,4 @@ b8803d4874ac87bc98e5fd14392d472841c4507f tap: clamp zero-copy copylen to remaini
 f998ab28f0c6bbb102422bdec090ed008ddc5103 Merge branch 'tun-tap-bound-vnet-header-and-skb-copy-lengths'
 c4d02c5edb1218ccb97c886b0ba2034689c677dc net: bgmac: fix RX frame length check
 
---===============8303828017246123934==--
+--===============2984368307671295246==--
