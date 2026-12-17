@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 17 Dec 2026 18:20:08 -0000
-Message-Id: <179753160849.158088.17830111568711679009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/oupton/linux
+Date: Thu, 17 Dec 2026 18:25:48 -0000
+Message-Id: <179753194803.162235.12981984889477397391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/oupton/linux
+user: oupton
 changes:
-  - ref: refs/heads/main
-    old: dd9a6434bc6662da41402d537ce49b0c1b966c86
-    new: 7080dcf8769481bb64dc02fa192cd2b2655fa075
+  - ref: refs/heads/kvm-arm64/vpmu-nested-fixes
+    old: 7e98ef74515cb897936e33347bcad5d1e6b4d1f9
+    new: d3646c3820b0c3902e318e6bcb8e6a36c3bb5181
     log: |
-         cfd3472c280ecb454dde7e0847a8062ac1f8ff57 panthor: Add initial firmware for Architecture 15.x Arm Mali GPU
-         7080dcf8769481bb64dc02fa192cd2b2655fa075 Merge branch 'upstream-mali' into 'main'
+         d3646c3820b0c3902e318e6bcb8e6a36c3bb5181 KVM: arm64: nv: Invalidate perf events for all PMU fields in MDCR_EL2
          
