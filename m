@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5626074150686314341=="
+Content-Type: multipart/mixed; boundary="===============5930802293635685390=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/next-queue
-Date: Thu, 17 Dec 2026 01:06:12 -0000
-Message-Id: <179746957291.1557669.465066810699120353@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 01:06:20 -0000
+Message-Id: <179746958042.1557769.12145965367415464@gitolite.kernel.org>
 
---===============5626074150686314341==
+--===============5930802293635685390==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/next-queue
 user: tnguy
 changes:
-  - ref: refs/heads/40GbE
+  - ref: refs/heads/200GbE
     old: 5522001ea087422dccd05018e1b7ec9dc1060cd7
     new: 0439aad66eaa55af3df6ae9e8cf9618e0b6839bf
     log: revlist-5522001ea087-0439aad66eaa.txt
 
---===============5626074150686314341==
+--===============5930802293635685390==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -253,4 +253,4 @@ d1d71f7725a403b23d29ee47ebcaa3686d527abd net: via-velocity: Stop the device on s
 6efa6d0c7957bea6a89fff48768dd5fb5c218a1e Merge branch 'enetc-gso-fixes'
 0439aad66eaa55af3df6ae9e8cf9618e0b6839bf selftests: net: socket: fix inverted failure diagnostic
 
---===============5626074150686314341==--
+--===============5930802293635685390==--
