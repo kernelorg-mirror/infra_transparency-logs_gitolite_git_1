@@ -1,30 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Thu, 17 Dec 2026 20:46:11 -0000
-Message-Id: <179754037102.240265.11572088417884113010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 17 Dec 2026 20:46:49 -0000
+Message-Id: <179754040983.240404.8819369081928903365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
-user: sashal
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulmck
 changes:
-  - ref: refs/heads/master
-    old: 63fe78839a61555e290dd83b19bb0f7d08edb6f9
-    new: 4a7043c7af0408cb31f57c20b146d9ddb771d80f
+  - ref: refs/heads/dev
+    old: 4cec396998846fdabf20311790ac58dcd0ef011e
+    new: 9e13b6b04b4f801a92be1fddc7a5b7f7a2682794
     log: |
-         b9323c001f83fed35befb4a39890c2be9278d856 CVE-2026-145931: Add .vulnerable file
-         97c3bae51bb53c1924cacb55802572b2c82af870 CVE-2026-145939: Add .vulnerable file
-         e807583afb6818b334ba37a042e9b55fd88d9128 CVE-2026-145952: Add .vulnerable file
-         7004609f7e191b29d39627e36590d5ed631aef3a CVE-2026-145970: Add .vulnerable file
-         a4b0ec6949480921400f8b08eecdadb2b560b534 CVE-2026-145975: Add .vulnerable file
-         56b529d7f0745695dbb1cf4b057beb2599762a0e CVE-2026-146020: Add .vulnerable file
-         1ec75a5f7b4637e251971a800bdc39195fd1c7b3 CVE-2026-146060: Add .vulnerable file
-         747ac129adaed98fe2ba3e440b8267c3cfb8b7b8 CVE-2026-146061: Add .vulnerable file
-         40d0ca7bcc4cc06fd8892f9840344c2ddf873643 CVE-2026-146155: Add .vulnerable file
-         0d002754a177a866c0085044b74da0769dc18739 CVE-2026-146159: Add .vulnerable file
-         2f8a39e9cb2a078887cf335d6d494d6c98db8aaf CVE-2026-146223: Add .vulnerable file
-         4a7043c7af0408cb31f57c20b146d9ddb771d80f CVE-2026-146224: Add .vulnerable file
+         72fc8bf686e963823b251d513dae783fb5c2080c rcu: Add limited exponential backoff to rcu_barrier() mutex acquisition
+         55dd8aa06034c5d1f330b7a55ecc3fb070fdf902 rcuscale: Parse batch information to compute ratio
+         61be276be9a3b7e97c485216263a9bdfc6a95002 rcuscale: Make rcu_barrier() batching visible
+         a713c4fdce8d9106aed8548721699add30dec9b1 rcuscale: Add fake_async module parameter to ensure callbacks queued
+         4ff3a0c799012446cf9890ff67c9deefe0624580 srcu: Make the fast notrace read-side helpers __always_inline
+         e9480dba09d18cc96993b4d7b18bc8d0496a5af7 rcu: Make the Tiny RCU rcu_is_watching() __always_inline
+         f4d00e4ecaca55a85a89ee4fe6b474d84f933c90 EXP rcu: Allow kernels with PREEMPT_DYNAMIC and !PREEMPT_RCU
+         111f64e2c3bc9773fd388c1a9356af62548e1718 EXP rcutorture: Make TREE02 use PREEMPT_DYNAMIC and !PREEMPT_RCU
+         e041d450bd6bc963f9ad569a42b6f7c9a8eee11b rcu: Add rcu_assign_pointer_release()
+         9e13b6b04b4f801a92be1fddc7a5b7f7a2682794 rcu: Inline PREEMPT_RCU __rcu_read_lock() and __rcu_read_unlock()
          
