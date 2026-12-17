@@ -1,61 +1,53 @@
-Content-Type: multipart/mixed; boundary="===============2846301236635077475=="
+Content-Type: multipart/mixed; boundary="===============7862202255582126046=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 17 Dec 2026 19:43:37 -0000
-Message-Id: <179753661782.205316.5291415001659221429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 17 Dec 2026 19:46:41 -0000
+Message-Id: <179753680176.207762.12583900858663332194@gitolite.kernel.org>
 
---===============2846301236635077475==
+--===============7862202255582126046==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 86b29a315430fe05d4be9c58581edd410c82fe2e
-    new: 210f814a659de05fc897482346466bb30713dacf
-    log: |
-         a312b912568d0821e69f5a62f57a1446682bc236 w1: Free slave structure in w1_slave_release()
-         e90be32faa6e2105558990fd6ad91d43339898d1 w1: Synchronise thread teardown with netlink callbacks
-         2d6c40bd44accceaa5565303c4ae3cac6480dc6d w1: Return actual bytes read from w1_read_block() and rw_read()
-         6261ce3f338ea940fbb4a24b875fcdfdbe4146b8 w1: Protect w1_masters traversal with w1_mlock during removal
-         b97c740b93a517dc04154ea205e5ae3285c44b13 w1: ds28e04: Always allocate family data to avoid NULL dereference
-         210f814a659de05fc897482346466bb30713dacf w1: sgi: Add timeout to sgi_w1_wait() polling loop
-         
+  - ref: refs/heads/master
+    old: c562ba94045a68f8f6040d86f37c1a86e956df89
+    new: 426c963dc35117b206c5e74993efa201c8e8db85
+    log: revlist-c562ba94045a-426c963dc351.txt
 
---===============2846301236635077475==
+--===============7862202255582126046==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-c562ba94045a-426c963dc351.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797536612 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/char-misc.git
-nonce 1797536612-84d1a5729f71092c91e76ca0d66639fbc120dfc9
+cdf37e29ae89ac756edc7ce3e4ac60224de6f3cc hwmon: (aspeed-pwm-tacho) init cooling device before publishing
+06a514a3a8002195be545e99c5b9e9208a955e3e hwmon: (lm93) fix out-of-bounds read of lm93_interval_map
+da769950efffad05ea688190a8c9ac920067bb53 hwmon: (adm1029) fix out-of-bounds read of fan_div in fan_show()
+b52d535e548a87ccb0fe8e3c263c22d6e6b41570 hwmon: (core) Only set show/store callbacks when permissions allow
+196df36d1e82c408dc1c2783bac2a2d9f9b8800c watchdog: orion: clear pending timer events when stopping on Armada
+bfa3d0ae02448aa2b3713c3c7eddf5135fd05f3c watchdog: orion: arm the pretimeout timer only when a pretimeout is set
+f978c65244748da1289eb7743d596f003cf042a5 watchdog: orion: apply a new pretimeout immediately
+53a5a34b159f77423d78f33249d77e9ce733c80c watchdog: booke_wdt: do not reset 4xx boards when stopping the watchdog
+1e8695a6f621a287927d96c57d7a3d5677c7138b watchdog: booke_wdt: wait for the other CPUs to update the watchdog
+9888b5f7401546695692cc1f5120385941c67e36 PCI: dwc: Fix uninitialized pre_pos in dw_pcie_remove_ext_capability()
+a51a9aa8c9a7a1305daec97bbb62604de4f7cbdf dt-bindings: PCI: rcar-gen4-pci-host: Fix R-Car X5H PCIe4 interrupt-names
+88387e6152e90d4c8b06b67b2fa48cce66b8a252 watchdog: realtek_otto: do not sleep in the restart handler
+4ed2256743af12f2f2912ab38e633c01078889ac hwmon: (max6639) Fix NULL pointer dereference in suspend/resume
+4e0acf8baf5f42b29bdbe4ef6fbc95b3a8cdb7fc hwmon: (adt7462) Handle TOCTOU in fan_show()
+8976478585cf71feae01b8986385ea4b8fc12466 watchdog: qcom: do not modify the platform resource in probe
+142eabff7909fa79c300e09463f4a5c696b621f3 watchdog: imx2_wdt: Use dev_err_probe() for the clock lookup
+d6353831588bdc225e0657a2c7b39e540c36dfa1 hwmon: (npcm750-pwm-fan) Allocate persistent IRQ names
+50c9c7edca13087158c7df415d27d0582d989c89 hwmon: (yogafan) Drop nonexistent second fan on IdeaPad 3 15ALC6 Ub
+f20a44ba54b56cdf0434d95a66eae51f9d33ffc1 watchdog: imx2_wdt: Request the pretimeout IRQ after setting driver data
+7707bec0811b883e0147b2aba628c69b492e3a59 watchdog: imx2_wdt: Allow deferred probe
+0278c3a6ad649570436954167db30e18e9338b8b Merge tag 'hwmon-for-v7.4-final' of git://git.kernel.org/pub/scm/linux/kernel/git/groeck/linux-staging
+5e10ddb56513264cfd29cd43575b56063079d8e0 Merge tag 'watchdog-for-v7.4-final' of git://git.kernel.org/pub/scm/linux/kernel/git/groeck/linux-staging
+426c963dc35117b206c5e74993efa201c8e8db85 Merge tag 'pci-v7.4-fixes-3' of git://git.kernel.org/pub/scm/linux/kernel/git/pci/pci
 
-86b29a315430fe05d4be9c58581edd410c82fe2e 210f814a659de05fc897482346466bb30713dacf refs/heads/char-misc-testing
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmskO2QbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0N0P+wRwDg7Cp9AzPa7FwUhq
-eX7+5tQIclQDYHhKQoPsLZdYugjaQwgHeFYiETgWIYOJ2LO3XopzWBCQXl4KFGEO
-Xc0jpVwPayeogH/6qFLugf++35Zbs1QH4jMot4mLRlkX9z+NLQ2q97j/i6CSXIOR
-HUHwgtvA2kfkPsGnVP5Fw04jnb4eXVZRcxGazVISJOnK7HLN79SkJwp/WZq+nGN6
-0Emmft5VncgI7afm/Rmn6O6FBV5ukYBnt1vT4SqgxybF5x/2hrrTkqNLUDkuNuP9
-/LkpFgI0JlR5nN/84Xjfco4K8d7hZmPvmhDcufTkIBbp7CmLmkAiNJSQc2b1TCnp
-jnXwPrDD+0itqy+fWaTy8MBVDA5TQKV+PlXcEd/+4pIFmodXGoqa/RM4AXLJnEDs
-WvKGLuVaHClRELu+4JzBUlQFiwkqUbpU4tT84qFW+kVgmj/6FjErb0+4Jq7FZgIi
-xn9NLpTkmHODLOb/aDZhYtcYj2wSKR+VbmHNYYofpz+Ndt+iw7Ke60HV5avzyx2d
-OhdwjK6NcsSbY5FjwqfqTbmveMNe8+ho767oyA5ULA5gxG7gzElq0qhQpimzD2zw
-VEWA2/V+pZ1EW7NyzyVRZsmPrGn2v5WfA5CN3Qv72W+SVUa9aixdibPzVV7sFvus
-/8CXPONnqBIWypv9VVaUGBAS
-=d+UJ
------END PGP SIGNATURE-----
-
---===============2846301236635077475==--
+--===============7862202255582126046==--
