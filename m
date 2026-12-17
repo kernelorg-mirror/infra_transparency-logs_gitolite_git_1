@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 17 Dec 2026 20:47:23 -0000
-Message-Id: <179754044367.240559.333128354624622825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 17 Dec 2026 20:49:41 -0000
+Message-Id: <179754058186.240952.10431814543912654508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
-user: paulmck
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/dev.2026.12.11a
-    old: 0000000000000000000000000000000000000000
-    new: 041b5f1806a331da9d8df8deeeac612c38ebcfd7
+  - ref: refs/heads/main
+    old: 165445225ae26ecacad0f43845006d4ac35f57ab
+    new: f1dc90163e7e78033f1b37a8a331f4c98a42c829
+    log: |
+         f1dc90163e7e78033f1b37a8a331f4c98a42c829 tipc: fix memory leak in tipc_node_xmit()
+         
