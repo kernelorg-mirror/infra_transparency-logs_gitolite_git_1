@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4575811112074014135=="
+Content-Type: multipart/mixed; boundary="===============9071263860170020352=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 17 Dec 2026 03:34:03 -0000
-Message-Id: <179747844365.1642163.11570727020705005@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 03:34:09 -0000
+Message-Id: <179747844927.1642438.9513875540279846065@gitolite.kernel.org>
 
---===============4575811112074014135==
+--===============9071263860170020352==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,1040 +15,1040 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS-client
-    old: 78acfff8ae8af80e5c9400677f6270a2d97d48eb
-    new: 0f6ae4d57d3785b4f62329fcdd69347b978c8aff
-    log: revlist-78acfff8ae8a-0f6ae4d57d37.txt
+  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary-part4-IOPS
+    old: d14e23b3c36d9990c325fcb9b15b786152a54cf9
+    new: abfcd47c44b9694a77b1fa12e95b4ab5860f253f
+    log: revlist-d14e23b3c36d-abfcd47c44b9.txt
 
---===============4575811112074014135==
+--===============9071263860170020352==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-78acfff8ae8a-0f6ae4d57d37.txt
+Content-Disposition: attachment; filename=revlist-d14e23b3c36d-abfcd47c44b9.txt
 
-e25165af18c74cc0102527b8c782b15b42d0ed39 NFSD_TCP_WRITE_ZEROCOPY: what a server that never loans pays
-941b80e965f3c02a4a1d331ba190a3c1887da045 NFSD_TCP_WRITE_ZEROCOPY: the loan key, item 1 of what a server that never loans pays
-ca4b35276a3ea80555052596685f057d0d600c59 NFSD_TCP_WRITE_ZEROCOPY: the loan switch is gone from the settled setting
-0200f160d42147a79bd5914de300f7d30e6490ef NFSD_TCP_WRITE_ZEROCOPY: the loan key's KUnit run on tardis1
-90e3b31141d007226bdd875a8f1a706a467f5e22 NFSD_TCP_WRITE_ZEROCOPY: copy mode on the loan key, no regression
-5c8e930de0531a6127b5c3930b801b968d545a9e NFSD_TCP_WRITE_ZEROCOPY: the rig scripts turn loans on by the budget
-9e91c2fc495238fc93aa2379f57067c43af4e379 NFSD_TCP_WRITE_ZEROCOPY: TESTING.md on turning loans on and off by the budget
-5a8a3f1c1d461f888e8f8d6ff1cab58f77af4ce9 NFSD_TCP_WRITE_ZEROCOPY: preflight checks the learned factors, not credit_factor
-2d1d779b5e4fa268d6f83a41c1f664e8984ca73c NFSD_TCP_WRITE_ZEROCOPY: items 4 and 9 of what a server that never loans pays
-97ecc548cec2e7a7e55db7205d9cebdffd5b5818 NFSD_TCP_WRITE_ZEROCOPY: the region key, item 9's walk without a region
-deff164821fc15e9b76fb02a5607c20fc5ffe9d9 NFSD_TCP_WRITE_ZEROCOPY: item 8, page_pool's region branches behind the key
-bd3e97621e68d29aac51277222234c43004cda52 NFSD_TCP_WRITE_ZEROCOPY: items 2 and 3 of what a server that never loans pays
-7bfc86ff70bc935bc0272680e5415b65a486be59 NFSD_TCP_WRITE_ZEROCOPY: handoff for the boot into the kernel built from the tip
-ec34f74bd3d9cb0e1e345d3f0ef2753d4e235475 NFSD_TCP_WRITE_ZEROCOPY: the summary for the Xsight meeting
-372433a9d6e6dce5bf84c68cb8dfcc111c5616b6 NFSD_TCP_WRITE_ZEROCOPY: the meeting summary leads with the region budget page's lede
-4e507a270670e4aa2b4b7b0d0a23775578e2e893 NFSD_TCP_WRITE_ZEROCOPY: the meeting summary gains the 10 October account, the call and the loan
-69d843e6dd8c8b7b8f81ddb24429093a51dd0f2d NFSD_TCP_WRITE_ZEROCOPY: the meeting summary's 10 October sections move to the end
-769203bb7ad8122850835ae68ca21df61a8c6518 NFSD_TCP_WRITE_ZEROCOPY: the meeting summary drops three of its Linux changes
-e8d8504a9186b299d98f7a0f19a98df01b8eb94b NFSD_TCP_WRITE_ZEROCOPY: the meeting summary marks three settings since dropped
-982e3e1633b2f6250464bc62b55f0121a4b80d3d NFSD_TCP_WRITE_ZEROCOPY: AGENTS.md names kernel-7.3/main.NFSD_TCP_WRITE_ZEROCOPY again
-9210ca87512bc7ff218a2d80bf460657eaecb5a8 NFSD_TCP_WRITE_ZEROCOPY: build 494, the kernel from the tip, no regression
-c4fed728e069533c293456ff300f7d0e0f57459e NFSD_TCP_WRITE_ZEROCOPY: build 494 on tardis2, no regression on the DPRP5s
-cfa421a26f305bae7d0ed2ca1088159d865ae55d NFSD_TCP_WRITE_ZEROCOPY: on tardis2's build 494 loan64-1 is the odd run
-edc8f23d1ff99ec9fd060bc1e46921c794159e51 NFSD_TCP_WRITE_ZEROCOPY: swap-sunrpc.sh starts the services it stopped again
-08a19362e9449fea7985ef38f88b39c404a79f93 NFSD_TCP_WRITE_ZEROCOPY: tardis2's loan wakes spread from run to run
-866dfa42727b943e8c2bd54425263fc228872855 NFSD_TCP_WRITE_ZEROCOPY: tardis2's loan wakes follow how busy the rings are
-1e7c973fd84db24cecd23dd30954171c43a7b661 NFSD_TCP_WRITE_ZEROCOPY: tardis2's lighter trace, wakes follow the credit waits
-3f0f743f0932027ad30f1aafcc8d23d7471675d6 NFSD_TCP_WRITE_ZEROCOPY: tardis2's empty reads were light.bt's
-05d23172c17e6962c276d9c3e69e51d675609ac6 NFSD_TCP_WRITE_ZEROCOPY: what tardis2's woken nfsd threads find
-bb33b0fa9672eabedd0a2a93d7861eb032579d1d NFSD_TCP_WRITE_ZEROCOPY: what a wake costs tardis2's rings
-9b2c6689f786cf88568480086ccb0423610ebd42 NFSD_TCP_WRITE_ZEROCOPY: the duplicate wakes are fixed at the tip
-bddcc599d9ee89ac5936cb6c5928363c9d86e844 NFSD_TCP_WRITE_ZEROCOPY: the one-wake fix on tardis2, wakes fall 2.6 times
-48724db088143c35d4c29ac625e3a09660e2529b NFSD_TCP_WRITE_ZEROCOPY: the one-wake fix is 2fc9cd2e839b
-3c568436e0462927a218c02843000daf1a749d1a AGENTS.md: commits carry no Assisted-by from now on
-103e1dc35c030b40edbd33dee68ea85190fef74e NFSD_TCP_WRITE_ZEROCOPY: the one-wake fix against the kernel's own sunrpc
-ed45c2b7fcb7b0aa15b545aa64450fcd73f3cb3b NFSD_TCP_WRITE_ZEROCOPY: run-kunit.sh starts nfs-server where no tuning unit does
-ad9eec705e98d0c17dcde048cfec650cf36c9c7b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH, round 01: the one-port loan64 profile
-807c930478a08ee74d3246013dfa028f943c4929 NFSD_TCP_WRITE_ZEROCOPY: keep NFS out of conntrack in the settled setting
-eaf9fffa580f1a9f9b670f70069a51c122567461 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH targets loan mode alone
-2dda4c9e84d6956d1f1104e324fb2a5cfb2c8c4d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 02, and SKB_DEFER_MAX= for a run
-fbaaa93f25ca4bdd0de5efd898cac6f94cba82de NFSD_TCP_WRITE_ZEROCOPY: two receive-loop costs for Xsight, from the profile
-f5216920c65d6e8ab5861618216e5212158d54f8 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 03, skb_defer_max 0 in the settled setting
-b04b94914a014bb7849c4186f075317222600be8 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 05, the svc_data_ready path
-6d3b3dbd764ed75470715ea7c9cd791a7fc921ec NFSD_TCP_WRITE_ZEROCOPY: X8, the second header line's miss in GRO
-747b6ec0291b717dd9780f565b102b07cfcace5d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH's second yardstick, latency at low depth
-f7113cb90db460bcc51d35a42c7d65af9ee26d4d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 06, not kept
-820636f511e51433cd66075cbb13e2cc38286a18 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH L0 latency baseline, and SRV_QDISC= for a run
-349c81fd0d493231df306d77a706566719534fe2 NFSD_TCP_WRITE_ZEROCOPY: L0's wake tail is a stale stamp; lat.bt measures the wake itself
-486c472ea5b4d19414848cf6552b214e042b93a6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 07, the server qdisc changes nothing
-44f681fd1f5ad09bad51d5b88a69d22ad6af05b7 NFSD_TCP_WRITE_ZEROCOPY: NOTRACK=absent for a run, for FLAMEGRAPH round 08
-7a3f13895206ad9bbed538ed29a95ff7cd7f771c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 08, zc_notrack only while conntrack is on
-7b6c5a50d2748fdee8e146c2c2c271eaceafd7b5 NFSD_TCP_WRITE_ZEROCOPY: GRO_MAX= for a run, for FLAMEGRAPH round 09
-f5235e65d573f18eb48eed2920ecae0920fbd8c1 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 09, BIG TCP on the server changes nothing
-671b85bc4bf5790075e7026d090b923b6e1bd683 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 14 queued, struct page misses
-b0714633ea9a7f184779b633e52bae022bc8bcdb NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 15 queued, rx_region false sharing
-8d7eedc44e2b74d041a663e30764f2202e61d641 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 10, wait for a record's rest
-6ada4ff6f0c615aa5828d333dc55ead23b9fc0b5 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 11, socket-hold not pursued
-d97d5681cc62b137651d17b7c2d15d5474b6fc3f NFSD_TCP_WRITE_ZEROCOPY: build-nfsd.sh, and NFSD_KO= for swap-sunrpc.sh
-bfc33d733677e2ddc4dc3f8df09c95547a55da3f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 12's commit is 635e44bf37bf
-587b97aa6c756c730d54dbbd468232268c6f1af1 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 13, nfsd's cred cache kept
-150f7877e92999f7efbf2bf13fd40885f562ef94 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 14, struct page prefetch kept
-38208ca9b78b86a9ce7cdd40a1c9ff144f0f89ce NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 14, what the borrow still pays
-92c50d09846831d083911336a2d79489c46ae071 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 16, release prefetch not kept
-cfc442358947708e7a2cd51d2ba2571f9e3ba0f8 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH, where the kept rounds stand
-01fa47d9508874ae33ae9b51d0142fb98b874892 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 17, wake path read-on kept
-698d4bd476dc6f7082bc3a91ed3cde0544a50ea0 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: build and swap the server's sunrpc stack
-9c126be678bd955f13b4589dd2471021e5a61468 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 18, looking count not kept
-47296af6f3e134da39e6dcf1f853532f5119021e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rounds 04, 12 and 15 on build 499
-f85906112f40f7cacedcf5e339fc00b6f4b0cae4 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: settle rx_region_stack 1024 and drc_max_entries 4096
-4d44b3efc0ba4c50c9087ef08da391f00a13d48b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 19, reply cache kept, region stack not
-02435a230349e5413b4613f08a518554cbe6398d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 20, a ring's interrupt held off at the card
-c6a4059d9cf784cf82c53e4f12fec3d1193ad117 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: settle xeu irq_msix_mask Y
-aeb117a13d5a6819118c1c51d43f39696b47bb40 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 21, credit lists from the newest end
-8859a9b0acb37964f1df536eebf374aeff7f3946 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: build-sunrpc.sh takes the tree's skbuff_ref.h
-2b259176d38bc26117407c69ccfe78e63055018c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 22, a loan takes over the skb's page references
-b3af1c08946d00d138bd207765e353546e9b9e48 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 23, a page's neighbouring loaned buffers returned in one drop
-005ab23ed4e90c42c6d0dc359f291aec8216bfad NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 24, a loaned record's struct pages prefetched a batch ahead of release
-bc6de22355bda45c1502cc110c9eecf201bdd67f NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: hold svc_tcp_rx_want_eighths, and let a run set it
-17c401fa0a75f180fbd53bae1f5277763f9920d5 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: settle svc_tcp_rx_want_eighths at 6
-15d05b90c348deeaa3b1f573e144da3fce80aba4 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 25, an incomplete loaned record taken up at three quarters of the window
-b8f0a58d98687e397497fc32ceac9fd672297ce2 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 26, an nfsd thread sleeps without a timeout when its pool cannot lose it
-99b82dd8792cbbeaae3c4ef39cf2a9a39a642c44 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 27, the receive pass's prefetch ahead, a look not kept
-099c725ace54c90e285cda28964805fa3d916f23 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds xeu's rx_prefetch at Y
-1b495e6d979f337f430b9d38336484f89680c04c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 28, xeu prefetches the next received frame while it builds a frame
-f26677ba93f61f1ce5ec722416b8c9355cee52a6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 29, who writes a region page's struct page line, a look
-78b665a745ed605b55529177edb63c0aff8eeb97 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 30, the linear map in 16 KiB pages, a look
-ad6d3d8123a2bbef8973e758a89e72c4744294b1 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH, no copy runs
-2ed329d5acd0730d974b825ac2486aa9a34b4d37 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 28, tardis2's initrd carries the measured xeu
-ab4ca6f15c6b1268fbb062a16cb8ee987d85c711 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 30, the A/B with rodata=noalias
-fa922e8d9210ba4770f1d8421d9dd2ca6bf6f5b1 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the kernel at rodata=noalias
-2318b64505c7896ca791c9be38b121aefccb8adb NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 30, rodata=noalias kept
-5d8ca7cda0cd03fee2f925932c48a11df6b65aae NFSD_TCP_WRITE_ZEROCOPY: settled.sh, tardis2's /etc/kernel/cmdline carries rodata=noalias
-d40f512a0444ba31cbaed456f2a691b81270b3cd NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds rodata=noalias on tardis2 only
-86d8292d2f65a59f5d47ef6004c27585adba4542 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 28, the prefetch on the tip's sunrpc, a spot check
-e095b7192ddb03795ac84c6c57625d38de749a2b NFSD_TCP_WRITE_ZEROCOPY: settled.sh sets noqueue as the server port's root qdisc
-da1132cf7fe6f27ae54591f994646139a7659dba NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 31, the server port with no qdisc, not kept
-1c5b0d5f9176ce0bf15cbc5438335b5d19a1d929 NFSD_TCP_WRITE_ZEROCOPY: data_drives takes the drive mounted at /hs/nvmeN
-034e62ea95d1da14c6e0c007669d5720f75f64fc NFSD_TCP_WRITE_ZEROCOPY: the loan page gains tardis2's SGL drives
-c3d6b8a23fc862dbd956c2a9a606db7ec1bb3138 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 30, the rodata A/B with nfsd's CPUs on both sides
-1d98f1ea44493fb4f81905b8adbc24095e4581af NFSD_TCP_WRITE_ZEROCOPY: xeu-rig/cost.sh, what a WRITE costs the rings and nfsd
-65597490361a41d68403a06a4ba04ef6a9c4495b NFSD_TCP_WRITE_ZEROCOPY: xeu-rig handoff, tardis2 after FLAMEGRAPH round 30
-2a57b4051c02d6b0e686974e4cfcb93c75db2957 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH's kept rounds take round 30 on the tip's sunrpc
-60349b16fc06b2ecc23ff15e5e6953af3a233183 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH's queue, round 32 the transmit queues
-37f3ee620f6da78c1c428b54aad9e2bbba43783c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 32, more transmit queues, not kept
-023acdbe21439e5af5df282a6d451baa9a279d42 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 33, the completion entry's prefetch, a look
-d848adece5c740e7f3924c72f08abde1167ab5c7 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 34, the rings' memory stall and whole-page RX buffers
-914c0b0b5da85ffc8ec16fe7e695595c9fe75088 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 34 kept, round 35 a lean refill loop
-3a6e9e5cef9b32017aba9f0ee82c5a18ca1e44a2 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 34, the initrd carries its xeu
-4a45a46cc517c46bc223f65526463e45e61bb60f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 35's lean refill loop kept
-823a16aed15c8042a0e830f7b5f72463d85e6a0d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 36, nfsd's loan frames kept
-a810451102131650b83af3271cd8eb56dfb20caf NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 37, round 01's start to be counted
-670a24105b2b66211b2d7fa3aad8838b4c074066 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 37, round 01's start counted
-e46eb4d70607622d36f9ca0e6da39349bc14d2a3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 37, the progress counted and a profile for round 38
-1604255134597fcbe609ebac8fe1c0f2302566ec NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 37, what the L3 miss count is not
-04d8c6680ae721259d6582e3052d9f23ea5f97de NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the release's misses by position and the region test from the pfn
-f332d57ff977538700b483fc4861385975962d49 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the release's prefetch distance
-85a56f2e612243d2847f538220c293530a3ad46b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, a diagnostic for the release's deep misses
-4dfa7b63219b9ff6e91a6e989a87a7f0b6113755 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the diagnostics' patches
-706e94632800b1dea7c1e058731c6140d2436f10 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the release's deep misses are dropped prefetches
-302ff09e982aacd52cdea58834818758c6f344d9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, a diagnostic for kinds of prefetch
-47497ba9c53dde88bc51bde57cf32725b08bf565 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, kinds of prefetch for the release
-5343d8cadfe689648e5bf90d7512f779b7d5330c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the A/B of the release's two-stage prefetch
-1ffc8b8c60e6fa4f84aab0ac86f5e0c11a52b2e4 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the short window is the gap before the timed load
-f3aa6dc6a4666836b11f1e4f2d293cb5e80e2316 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the A/B of prefetching twice, and looks that wait for the timed load
-ad6b00b0cdaa3f9c8b02dfd62c068acfd9e515e5 NFSD_TCP_WRITE_ZEROCOPY: the dropped keep as rebased onto c42e910d1151, from its worktree
-c02cf20c6d390a41c4689f04829a7547e2d26655 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the A/B of two stages, and the client's puppet run
-3788121d27f86bd48c7fc3c7144a3fae743062f8 NFSD_TCP_WRITE_ZEROCOPY: keep the client's puppet runs out of a load
-c7cbfffe45e70840a53ab1534c1967805b8d0266 NFSD_TCP_WRITE_ZEROCOPY: refuse a run whose flows cannot be placed
-1d70b8c116f71fc2cadda56aad24ed94773f62c5 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the arm64 two stages kept
-56d1e5dac2785eced9d733feed227c0885e98d30 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, the fallback kept as committed
-62f0d03792fb3bcb39364a5f2620f5da2370bfce NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 39, the receive side's struct page misses, the plan
-73494709ece9fed9bf81ab2a73236a98f2d83666 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 38, run88 as a record
-445f31159920cf9defe43d05ea7821d4ddfb16f8 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 39, a diagnostic for the receive side's struct page loads
-6fef83b84383d13c0240433b0e53bd9cd2907cbe NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 39, the tip counted and profiled
-a095cbe55fd540e972a28eafeb82a2f80f7af0ea NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 39, the receive side's struct page loads timed
-368c8d4f0a1ddf372c92a98ca7e1dcc0a9bf654d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 39, the A/B for a lead on the receive side's fetch
-3aa1fe9f951a28dbd3d55b571a3e0ca4699b3237 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 39, the lead on the receive side's fetch not kept
-3bab7b53cd6444f79f7116714c7da29d713f38d0 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, the wake path, the plan
-a610ddeb74def0b3f0bdc6c22a1e619c9965c7f3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, step 1's run and wakeland.bt
-5e2cea437fed1f8f35287386322716dbe5b17baf NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, where the wakes come from and land
-5f133bbcaf78e5c6ceb99f7001afe44cadaa2859 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, a diagnostic linking empty wakes to their source
-2e2e29935037d82ea4e3b8162304cc3687941545 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, which source's wakes find nothing
-7eb6d479a872361c315466b71f6afc41e60cdfe6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, a measurement of the wake's latency
-4b49966b9fbbc3c328e2c01221f2525916405e36 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, the wake's latency is the trace's
-70f2bbd39c696068b2dd984b0a9724ab2cce0f11 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, a look at nfsd's lock_sock sleeps
-353624d63207b99115955e8ae1b9b513980677fe NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 40, the lock_sock sleeps
-4ce6cdfe0c382285e229be932a26f4306307140a NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, the rings' GRO, the plan
-b12d5b2ca53cd0763ad74bc584677ca33a95d7c2 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, step 1's look at GRO's shape
-5e411d952189a20584cd5e0e01a684a34ea76747 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, the shape of the rings' GRO
-72c1ee452fd6686e9ad02bd73cfb8c67babf564b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, step 2's diagnostic xeu
-a50f66ae81a18a378c558dc400bee892577ad18c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, step 2's xeu patch
-38ac4dc4004e9d2a824556c4739b13d4ca14a6c9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, where GRO's misses are
-9896febe175afef0a4e37649902449aeb95cecf4 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, the A/B for GRO page fragments
-e89c4f2126a1c879b6d248790f87e0f139aae973 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, run99's perf stat on the rings
-d73a213bc0a740d636a23246c6450fc322cdf771 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 41, GRO page fragments kept
-10c6535fb083b5f95908b896e8cae094f44f0c6f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, where the rings' stalls are, the plan
-5c14270978422239c0e399f7ed7604686ab17f53 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the rings' stalls counted
-3e3b06a73d60146ede9691e01b7d854d7d867807 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, step 2 without SPE
-324801ac879e989d6da26c75a4e6d4b20ea75bde NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the rings' lines and the mesh
-cc164135cca1fae71d81974545ab3530059d8df5 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the poll's first touches diagnostic
-6a9e41bbe50f45439ec3f4d6ae891d86c38819f3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the poll's first touches
-173578d102fd3994efb3d6fec5264cc05621c701 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the A/B for prefetching the refill's struct pages
-9b25d21d65ea554c5cbbc5a5058b37f9af241059 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 43, the receive region's size
-6e2ae09ad8ac218fb286e9df8069cba3d8752bd9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, prefetching the refill's struct pages
-d395181924be14b0f09e7c61d578030cd35385bd NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the completion at a poll's head diagnostic
-4897a2b5f96c53638a6013a0a69b9be1ea153be6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the completion at a poll's head
-52574210bc8f48b3f2e15feabda42266c17eef02 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the empty polls diagnostic
-d47bae678526b2e8293e459ed8058f5defa33a81 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 42, the empty polls, and the round closed
-b00e24af84cb39f828ea1a6269a2b3fb59fb00fb NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 44, the plan
-c213e0be772a0fa8053245f0477924c0078c064f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 43, the 32 MiB region with a budget of 720 pages
-ba981e1cfab6eeba88664165a356cad3abf2b048 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 43, the receive region's size
-587d98390fc0af0e5f3a7f2b9be38b05cec655cc NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 44, run107 counts interrupts inside the load
-c6aaf19076513da076bfdb28161f162215317cfc NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 44, the deferral A/B and the rings' DRAM reads
-c106aabaa2f2fdd6cd4196ce430f0a901ffac2c6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 43, the 32 MiB region with a budget of 720 pages, run
-38edd3a209d2edc8763aa714ac3079d073b81ead NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds NAPI's deferral, 2/10000 on port a
-b8049dad82e28f2b91eac40ca72e7ad60d0b8b28 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, what holds the receive region's pages, the plan
-cd53db5e85370ca3a6e28860b8e9ebce4a72def9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, what holds the receive region's pages, run
-8004558b40a5e896030797843a70aac5af1376e2 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 2: the depth of the region pools' stacks, the plan
-488c201066c81eeedb92d9ae093a6b76ea217f2b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 2: the depth of the region pools' stacks, run
-9d1e4efd8c421e1db7f0a6812451083d646da47b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 3: where a shallow stack's cycles go, the plan
-fadfe6908cc1d1dbd430fd3a21a6cc0200187f41 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, run112.sh executable
-8f4106416ce41d9d307c8410751a74bdd2cf328c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 3: where a shallow stack's cycles go, run
-399d00925077e743c3246d84480a970362680d2b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, a region page's mapping kept per device
-16669634b1818af7273bf5641dcc409bd5ec135d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 4: a region page kept mapped for its device, to run
-3a46226604a4f493a23754f14d78dc472c1311f6 NFSD_TCP_WRITE_ZEROCOPY: the handoff for the kernel with the region's per-device mapping
-d3bc19dc53a6bee4d87948587f69027e229a7512 NFSD_TCP_WRITE_ZEROCOPY: the handoff takes xeu from the GitLab build
-b2bb64af3177f153b76fe04203715fec937908c3 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh sets a run's DEFER after the placement
-a5a1d6175e6b93a5466db0dffd43bc50551c7ce1 NFSD_TCP_WRITE_ZEROCOPY: tardis1 on build 503, copy on two ports, no regression
-7818a3db64308619806772c372d8f83a5268b7a1 NFSD_TCP_WRITE_ZEROCOPY: the plan for tardis1's boot into the per-device mapping
-94a3ac07de65af878a34ebb0aa3d90671e50b706 NFSD_TCP_WRITE_ZEROCOPY: tardis1 on build 504, port b receives nothing
-d4c57f0e20fd119c898d01b746a7482a43a86437 NFSD_TCP_WRITE_ZEROCOPY: drvchar.py reads a drive through its mount
-ee10c93b53419c4a3e32537d32ed22db055bfa48 NFSD_TCP_WRITE_ZEROCOPY: drvchar.py's PAUSE, a stall on every drive at once
-2a9975b084c8bb2c2d7633db29cdd8c9853db548 NFSD_TCP_WRITE_ZEROCOPY: tardis1 on build 504, second boot, the drives decide
-d59cacc225756d601b3531b19544291eec9d62eb NFSD_TCP_WRITE_ZEROCOPY: tardis1 on build 504, third boot, six drives
-b5430b765d0141163cd8eab5f05f4295894e5c33 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds rx_region_stack at 64
-a15c4db8787c060c8fcff5d97f479470cacdf80d NFSD_TCP_WRITE_ZEROCOPY: tardis1 on build 504, deferral 2/10000 at stack 64
-d1aa9cff238218350d50e4ec43581fac4196617c NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds port b's deferral at 2/10000
-da260b44a149f85552c4da70fab6fc5f61d41558 NFSD_TCP_WRITE_ZEROCOPY: no second xeu-off run
-729352d2ef0b19ddab3ab3b9503546a9e186a46b NFSD_TCP_WRITE_ZEROCOPY: twoport.sh's STALLED line
-8c042a9e7e83e8bc9e032d6a853de99c4ff7ba82 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh's low in the warm-up line
-80757fdb4d26889d1e90ce48b06e62b107a49b34 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 4: a region page kept mapped for its device, run
-01818a9bf8c106510b2bd191ecd11c6f22e6fb84 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 4: stack 64 again, five loan64 runs
-c9997991d8a347771069caca0c11256ac0a8d36b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 4: loan64 at the new settled setting
-e7e123920fb17b109db5ef0f0ceb60a6a59dd42b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45 calls the ring-sized stack 256
-dbda139bf8d4ffa39a5432b6451852c25a89cb61 NFSD_TCP_WRITE_ZEROCOPY: the rig's README calls the ring-sized stack 256
-b6a67ae3673eb162aaf716c56f07fb85fa6a5747 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 5: a bulk's overflow returned under one lock, to run
-11a87c6f14c76853fb52fb9caf7ab5c374629597 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 5: a bulk's overflow returned under one lock, run
-edf4394126a139694158543820ac69051cb4f1b5 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 5: stack 256 untraced on build 505
-c37db42556d267b9287b2fe92fbc77780f9c63fc NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 45, step 5: a bulk's overflow returned under one lock, kept
-3859149eca8d1b9771b5446df332a58b7f3c5127 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH's queue gives round 45's steps 4 and 5 as they ended
-d4b2a9edde8612f97d97d164e782a0ffc42e0f3f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 46: a fresh profile of the tip on build 505
-41a4eeeebb3c81a413ee494945a59a67d32628ce NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 47: the write below nfsd, lazytime settled
-8076b6f68cf32d61b73a772c0e8d4c3a5defe3db NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 47: NVMe interrupt coalescing, not kept
-0b1b4736ee76d6d756a5769283ffc453ab997eda NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 47: what the DPRP5s do with interrupt coalescing
-6fb09a0e92e3bc356757ace9573df68195d8b425 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 48: a profile with pseudo-NMI, to run
-a1c98938cd8c284fa34761df1edab01260fee908 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 48: hard interrupts seen, with pseudo-NMI
-e6e4e14acac50721836a7dee1872f8b8fb2f1756 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh's NFSD_CPUS after settled.sh place
-a3954dd54d9aada705c12aab604ed5d84e54d779 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 49: nfsd on fewer CPUs
-4a9d42d334df82db81a4fc404bd8cd34ccce1363 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 49: the repeat without pseudo-NMI, to run
-42f1de4d1ab4adc31dcb5639786d7f7412230d09 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 49: the repeat without pseudo-NMI
-7727bf0a74f6329aebaa4b33f0ea1249b0b649cd NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 49: fewer nfsd CPUs is a non-starter
-b3f311462a44d78d096466146c1f409c253cdc46 AGENTS.md: a regroup folds the KUnit interface into one commit
-b3020fc546b1223b3c70c2c6bb35f5af1d47d11f NFSD_TCP_WRITE_ZEROCOPY: KUnit on the regrouped tip
-90cd3d1c099364f048809bd8b37d47c937eb4130 AGENTS.md: the code group after the drops and folds
-3a672735f9cce166368b1f22a10672875cd1fc52 AGENTS.md: the code group laid out by subsystem
-c0b99b9ac38cde140e67e3d761498fcbd143305a AGENTS.md: the upstream fixes lead the code group
-2f06a8a33ef854ab47c0fb448e651ca2989928d3 AGENTS.md: no commit on the branch carries Assisted-by
-820bd7136dbd3ac29e30e0716dc426f56fddffb0 AGENTS.md: the code group at 55 commits
-8880d2d7df5d55f2c708ae2e251a4d1d0a4c6307 AGENTS.md: TCP's re-hold helper, and KUnit in a guest
-495f4a0814d48f5c9da9beab8905f5f8e8d9c56d NFSD_TCP_WRITE_ZEROCOPY: after dropping the paired-posting experiment
-5544f2a644fe8fc5e36794e91da66a4a7662adb7 AGENTS.md: the series on v7.3-10
-ea7670ce916f79cf0e88743acfbe97211c75d8c8 NFSD_TCP_WRITE_ZEROCOPY: kdump armed before bring-up, and real files for KUnit
-136f1a610d03e9352de93b711e69320937628ae4 NFSD_TCP_WRITE_ZEROCOPY: the KUnit crashes on build 506
-73b7505fec9757cceca801985575eecc0ce1c6d2 NFSD_TCP_WRITE_ZEROCOPY: the fixture audit behind the svcsock crash
-d48d9d749d1b9d24b373afbee6f9a342ab3eee4f NFSD_TCP_WRITE_ZEROCOPY: what is still to fix in the KUnit suites
-ebbbdfdf8378eb555c7f1fc8754fbc342e567dd8 NFSD_TCP_WRITE_ZEROCOPY: the svcsock suite on its real-service fixture
-4df4905bab1558702bcaccc8c2eac25202900742 NFSD_TCP_WRITE_ZEROCOPY: xdr_kunit on build 506
-06730485c38917edfc73443dbc358f38741ebdaf NFSD_TCP_WRITE_ZEROCOPY: handoff before nfsd4_bvec_kunit on build 506
-7fca0102dd3222806ee9c8407e8478ab3348434b NFSD_TCP_WRITE_ZEROCOPY: the trace of pc_func before nfsd4_bvec_kunit
-957809ba8e9e87298d1d694897f3bc0f8c361028 NFSD_TCP_WRITE_ZEROCOPY: nfsd4_bvec_kunit on build 506
-637d3e2b0c94b3ac6eaf11445613a5dd84c28cab NFSD_TCP_WRITE_ZEROCOPY: handoff for the nfsd4 suite on real objects
-b56c31c849697554b766f7ef35370c54013c2202 NFSD_TCP_WRITE_ZEROCOPY: the rq_authop crash in the nfsd4 suite
-58c0afa199ea94edfd31419ce3b85d08ad829edc NFSD_TCP_WRITE_ZEROCOPY: the nfsd4 suite on real objects, 10/10
-f51b851bf17b00f4f4ec080a44104c95fbb33bf6 NFSD_TCP_WRITE_ZEROCOPY: a second run of the nfsd4 suite, no leak
-f7f56f7f9bce9acc189c195caed22ed337e57f48 NFSD_TCP_WRITE_ZEROCOPY: the four suites in one pass on build 506
-0c510539bb6dcb5864a3621a90210f43355479fc NFSD_TCP_WRITE_ZEROCOPY: the tip's KUnit suites in updates/
-2ecd916df28b7ba666f522bc5081cfe059d9e8db NFSD_TCP_WRITE_ZEROCOPY: the four suites in one pass on build 506, results
-2dd23d0d3b98c40fa8b40dee4fdb7cbdd2f0b5c2 NFSD_TCP_WRITE_ZEROCOPY: the receive-bvec suite on a real service
-42a9ddc375b0c170bbe68231dc23b9e510059306 NFSD_TCP_WRITE_ZEROCOPY: the receive-bvec suite on a real service, 7/7
-a089ec9e7c582d76ec233671f91fd4246e63f00f NFSD_TCP_WRITE_ZEROCOPY: the four suites with both decode fixtures real
-432c39bf539e9ab046554d52c030725a92566b64 NFSD_TCP_WRITE_ZEROCOPY: the svcsock credit tests on real transports
-9ce07b7cae251be05233993cfb3fa480342b85b2 NFSD_TCP_WRITE_ZEROCOPY: the svcsock suite on real transports, 52/52
-1d50e72097af5eb27d79f1b696972d3f919dc18e NFSD_TCP_WRITE_ZEROCOPY: the four suites with the svcsock tests on real transports
-0d6432d39c990d7a8e6532a60179e8868c660c56 NFSD_TCP_WRITE_ZEROCOPY: settings put back after each svcsock test
-5d9b2ac599f9600cb8629b459e3e11988bdf27f6 NFSD_TCP_WRITE_ZEROCOPY: settings put back per test, 52/52
-1edba9761827f5ad71bbb794c8a021ef666f15a8 NFSD_TCP_WRITE_ZEROCOPY: settings put back after a failed test too
-b4e464ae338d2472a546161af42ea4fdccc0e614 NFSD_TCP_WRITE_ZEROCOPY: the session tests' transport reviewed
-24cf50b37e63ec7d293c8e51e8f3aab2c1b3f018 NFSD_TCP_WRITE_ZEROCOPY: the session cleanup forced, and what the review left
-afdaafe2b0290905d8cab6343270013c59d1acba NFSD_TCP_WRITE_ZEROCOPY: the session tests on the fixture's transport
-f730f19b05f1db043e745f0fe4a487fa041731ce NFSD_TCP_WRITE_ZEROCOPY: the session tests on a real transport, forced runs
-b7d5d81b3187981557d88ff98ef09291149ca7cb NFSD_TCP_WRITE_ZEROCOPY: the four suites with the session tests on a real transport
-ef2736c3764904b3593e6f61bcb338d50e5d1d5d NFSD_TCP_WRITE_ZEROCOPY: nfsd_serv read under its lock and not kept
-e24a951b0f18f2c9d7b767451452248dd5880d67 NFSD_TCP_WRITE_ZEROCOPY: the session tests on the test's service, runs
-fc715dc16c25cd0a05c5dd7fcaae3943e873c557 NFSD_TCP_WRITE_ZEROCOPY: request addresses from the transport
-89378f9dbbdb6454f8d0a99b7730cc4a0e2d03fe NFSD_TCP_WRITE_ZEROCOPY: request addresses from the transport, runs
-5309cb9df4670f299e94d8ed0e58dcd62d2bc578 NFSD_TCP_WRITE_ZEROCOPY: what the next regroup folds into the KUnit interface
-1d3b27fc772fb52a39f5f36843e9e84b94421b74 NFSD_TCP_WRITE_ZEROCOPY: data_drives on a boot that found fewer drives
-17576c6f3a6cd9789935bb94ab72f4d1a22cd059 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 50: the 1 MiB load on build 506, to run
-1c4f63d64f2c9c296317aed3813d10ba3662679e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 50: build 506 at 1 MiB, and what to fix next
-a6bd08c2109ea655dcad5ef88514a0fafddf4f53 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: what a parked record holds, to run
-f44e1a3881310eea9a124f5036d34cd95a287a92 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: what a parked record holds
-d784bc2154e63ac967a03f91e932fb601fc22892 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: the change, and how it is to be run
-280a048ac14248141af1579827247c2348a46a23 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: the A/B of the page trade, to run
-cf7af2c71c26557b3179552657500bc7c236df1c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: the A/B of the page trade, kept
-7f283370efeda1d569e8e74fe57d2f7fb878d44e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: what svc_fill_pages still allocates, to run
-409147eee6b07f298d7583a040d690a70fa34f5d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 51: svc_fill_pages allocates the reply's page
-6a121a96df48849ae77f71202ad3f25cf585c21d NFSD_TCP_WRITE_ZEROCOPY: TESTING: the four suites with the park tests, 54 in svcsock
-4155896fc971000d4fd0fe9dbd23297239b67b6c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: the repeated bvec walks, the change and how it is to be run
-c22839cbac62dc02a81a0894c87d264d78186269 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: verified writes during a loan run, to run
-66848467104646614d565ca009bf2ca8889c1248 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: the lengths that need a pad, on both builds, to run
-6ab6f8512baab7e83e6d72c8ce14daa69ed225c7 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: padded WRITEs shown to arrive loaned, to run
-42f64bc2f71eddda1cc71372cc553e1d8a70a98d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: wait for the padded WRITEs' probe to attach
-e5a0258f8e833d8cc39ad1a13600f3e5d892ce41 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: the sizes a WRITE really has, to run
-a62c755d28b8a378d5e0a47649c51d6745d83c1f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: the verified writes went to a local directory; again on the mount, to run
-12b9c1e4287caf3dbd24bd07fde7405ee84e8e73 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: padded WRITEs verified through NFS, and the A/B, to run
-9b22336195084d36d65e0a8ef43b2a999136c509 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 52: the repeated bvec walks, kept
-c1a229e3d5875abd6113f8cba1505f4a814f69f1 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 53: the table walk at release, the change and how it is to be run
-8f8f97e0d5de8558c834798a010609a654601a58 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 53: the A/B of the walk at release, to run
-6976dde869199ab2c0fad31badcf6e8b567be3a3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 53: latency in the reverse order, to run
-4c40b93d4685dc1042b5944bfc43cc3b777d848a NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 53: the table walk at release, kept
-5f1d4094daf877fbc5bb6d8282839c3fa3c55a59 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: fh_verify, what the trace is to find, to run
-d6d9dba8fba28d6caac7e2ab64791429959ff046 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: read the handle by its offset in the trace
-126e095cd23ea961ed750ef494feadcf97c66f52 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the PMU's cost of the handle path, and the trace again
-67f96746abc017de3b2fcb36418daf01e61b1b62 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: what fh_verify's cost is
-823ac2e30efb2b72869c8f2072da049263830770 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the expkey change and how it is to be checked, to run
-dc2d06e512c4e72f75d8b725e1aa2b2f6df00e36 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: a key due for refresh on the live path, to run
-9249c1acb0400f0d688f6e86b7df0d3c70faca95 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the expkey change checked on the rig, and the A/B, to run
-47edce8c0631966fa694ddf4f9a9fcb25cd0b53e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the A/B's runs so far, saved ahead of a shutdown
-2883f8173e577dad60b269ff356f09702372c5c3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the profile on the expkey change, saved ahead of a shutdown
-559cc7b11f26d550b4bc514b8869b3aae0ae2d16 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the expkey change's results, undecided
-0b1528173bf503ca4c3d312944e2b7ba8d616aec NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 54: the expkey change, dropped
-4afb446b5a0e2c1a52978aeae37fef998dccc9c4 NFSD_TCP_WRITE_ZEROCOPY: the dropped expkey patches, 0007 to 0009
-e778ca3fad74876c10db49c7860a630e5164c161 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 55: the plan, the walk per piece in the SGL path
-7aec9a4e846e6aa7f9faeaa62fdd93fe2fadf4ad NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: tardis2 with eight SGL drives on both ports
-a30dcf97f2a7b94a043005d7bb06d745129bc942 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the baseline's driver
-d9e81e72240eb76e62fb70d4d9e96db48421f817 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the window experiment's driver
-9d74e13e9cc2def7dc162c603bbe8e524dd89946 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the held buffer at rings of 128
-1920601732cef5261a1835549114e9429c426b23 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the drives alone and the memory traffic
-eaba20aa7c81e69cb2d3e51cd35dd0af35c5044e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: eight SGL drives on two ports, the first results
-b0384e87f18b262bd3b30f5612731ecf0b9fdba4 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: rings of 256 and the larger held buffers
-f44a0a91d3c9c0c5a8f8b61f63899783d4a07ea6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: rings of 256 and the ceiling at 73 GB/s
-156fad5c731f84773778d76d50d9ca2303b735ef NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: eight rings of 64
-a7783e8cf948b08aaaafa6a973230a66ea382cb3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: eight rings of 64 at 512 KiB
-75bf4065c4693a186d66bf6a8f141eeae2621ce9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the budget at 512 KiB and rings of 256
-901971dbc27a04a83bdca77552c8b12c57274d95 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the budget at 512 KiB and rings of 256
-8ad525c9263915fd7554cfeac82280f692b537e4 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the settled setting stays, by footprint
-4829a266d5bc9f94782057ebe2f09f06454e46df NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: budget 64 at the settled two-port setting
-3aeea69c713b9ec1dd11e8401d602efc3d0e7ac6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: budget 64 at the settled two-port setting
-158e4803dd65d33d6fc0f91bfc145c904dd0f68f NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: pagelife.bt, where a receive region page spends its time
-66e33bee765b6e5fc85ebbf41ebf4c9420ed6f4a NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: pagelife.bt joins the WRITE by the releasing thread; pagelife-read.py
-2cc6e8ce2ef0805be1a9a5ec4b1b2e0343b71b5a NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: where a page of the region spends its time
-16654e0ea60a34b8d1034cdcffd27be9683f485c NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: pagelife.bt splits the way back by the page's other buffer
-c9f29c9188c72f087de90a2a9543efff627a462e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the way back, split by the page's other buffer
-cef39547acc0e50ccaa52ddffe77d2b4e0bae3ea NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: pagelife.bt follows a free page through the region, the stack and the alloc cache
-605e484f71e1a82a9cc5bcbc4a2c2d5402eb9a76 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: where a free page waits
-946bf7751de1b1c28469e2e7497f4017b2ff316d NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: recordwait.bt, where a loaned record's frames are before its WRITE
-c1763770fb8436d7e89662c346223efbb734811f NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: recordwait.bt turns on the transport's queue stamp
-bef5181eec518c9509b6b58336fe1ee20165857f NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the record wait, by where the record's frames are
-52b62dc48adc240d40cf08b638d75776a86dd96d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: eight connections a port at 750 KiB
-44800b56e9c05435ff8f92eb07cdcc7866b2ebfb NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: eight connections a port at 640 KiB
-71d583992e35c3b7f841f0eb3866deaf3d485f16 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the 73 GB/s setting with eight connections a port
-bb1422633d6152371c6b06d4e6e0cab0645308ae NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: twelve connections a port at 512 KiB
-2f923478f4ab69a2cdbdc8513ab43bbebfd40700 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: run161 waits for run160's 16-connection run
-afd400f95897f3328ac798164b50d4fe1b4e97ba NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: twelve connections a port at 640 KiB on rings of 128
-94ef79686dc592a8b7c64dc10b78147401ae1c53 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: twelve connections a port at 576 KiB on rings of 128
-1583669f081c69f5d770f442b8c8751ab8f2adff NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: twelve connections a port at 512 KiB on rings of 128
-a0306e189a2a086e4566f7db7d00511ca4f963a5 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: fewer connections a port
-99b74d0b30eb9678c3bdf69381021ad464dda9a0 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: settle tardis2's two ports at 12 connections and 512 KiB
-7ea0ed7168fd867573ef557dd7bd6fcc6744ab16 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: the baseline at the new two-port setting; flame.sh on both ports
-0321f91bbfb5e2c06df69edcf5e10a97ea455fa9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 56: where a page spends its time at the new two-port setting
-c20af6ca0c2b6a8b71efa885a036a18fa07091da NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 57: the baseline at tardis2's two-port setting; the ACKs nfsd's reads send
-a85a3e880d0235dafd747785c6679dfc6eb060e3 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 57: the ACK trace at the two-port setting
-ae027a842e880825081fd921ca9bf8a21baf1961 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH: round 55 planned for a new kernel; page_pool's two items as rounds 58 and 59
-61e20ea937a357f15d9928fc77cd0d9e71db4cde NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: traces of the NVMe SGL walk and the region's lock
-bf730f187976de87a2589c95e2509b363ee9ee2c NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: regionlock.bt with no probe under the region's lock
-75f0f7290e42edd6cf27ab59f3427dbc2cc983b2 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 55: a PMU recording of the SGL walk
-d24bf83f89d233b6baf3340212860a4564932fb0 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rounds 55, 58 and 59: the traces on build 506 and the changes for the next kernel
-c1efd09d59db9c10f99f34c430ee2488b7ec64a4 NFSD_TCP_WRITE_ZEROCOPY: the handoff for tardis2's boot into the kernel with rounds 55 and 58
-72d4df3a41c23feceacf4196391ef78248c87dad NFSD_TCP_WRITE_ZEROCOPY: build 507 on tardis2: the first ten minutes
-caecab3758139adf29f211cfd057f16717778310 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 58: the loan runs of the A/B on build 507
-94c128a59a276af30f63ac208918bdb96fed2cb0 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 58: lat.sh and the profile on build 507, and run173.sh
-20788a1e7c07bbf8c7bc4d830c926244cbf127ed NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 58: the region lock's hold on build 507, both ways
-aa6a6bbef5d111db3b9d09213288e8ce794fbb9b NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 58 kept
-5b383f07db339dded0fbd5e67b574aa24ba6e18a NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 55: the loan runs of the A/B on build 507
-14d512abd7fdea9e6feb8375ac55468b1a679248 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 55: lat.sh and the profile on build 507
-247f685366be55e3a4a749ccb2e66e02206ec0ff NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 55 kept
-1bf4e7b669b216f1dc59f053d2e48ad69b4be35d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60: sunrpc's loan frames at the two-port setting, the plan and the look's driver
-f939948d38fa4c73115a06353a89d60520ed056d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60: the look on build 507, and run175.sh for the calls and the skbs' shape
-809515e344799e4054db487bae0f7ad7338f5e07 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60: the skbs' shape, the lookahead and its A/B
-94a54224c6ceec7cdaa3ba62ced1f7ac0c35f623 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60: the loan runs of the lookahead's A/B
-552c5e715276981e87fca2aa04f34e33fb38d6e9 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60: the rest of run176 and run177.sh
-c9752b902ea7c5d9ae45946fa43ba3e4b24a74c8 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60: lat.sh, the profile and where the lookahead's stalls went
-88659382ce62f8d4a006417db7fd3dee5d9aa5fe NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 60 dropped
-48b9c5d5b7c85dd3e4686e1c3e95f2e30d48b52e NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 61: build 507 seen with pseudo-NMI, the plan
-5d302ecfa62edbdbfaed0c9edbd2f34d5da8a825 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 61: the boot parameter is on build 507's entry
-1a9f2c2e5a3f6993168395e90c24b75071df8142 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 61: the boot with pseudo-NMI checked
-0cf9ea275de6ee4019e81b623a0f1b89a7772d57 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 61: the profile taken
-d0325d45fb246817d5ee15d88077436f3b1f6de6 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 61: the counted run beside the profile
-fa4e1a02beeec141bebb6f43a0779b9a5eef075d NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH round 61: build 507 read in cycles a WRITE with pseudo-NMI
-366215528773f22d9b0e7eb4ba5590fc58ed8176 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
-2176b1d315ebd59c6132b094fcb7c2218ace49b5 AGENTS.md: the series regrouped and on v7.3-11
-c9545e2396617d472b5d2ab5a7c72a52352b4618 NFS/localio: cache the segment boundary for NOWAIT direct I/O
-2597352c30bb9f7117940c8bf9bef319ceb35f6a nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
-2e7adf05dcb375413bc6ec2ffbe83c996092cffc NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
-2c5f1f04bcfa756922fc8b20416753853c9b41c4 NFS: allow nconnect up to 128
-d923f657324fa8dc43a7974ce59da80e7fc3a71c SUNRPC: hand a sent task from sending to pending without a requeue
-24761d4da5342b75307389245c114b78f45ae359 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
-b3e91e46faf4e9e7924656c52e42b24acd4bf1cc SUNRPC: make rpciod a per-CPU workqueue
-b2af2a4f00c86233c5d543fbe2a7e3ab6f4aa0dd nfs/localio: split on a real file in the copy-classification KUnit tests
-53675cd04b3e39e3962dde4361900e17b6b35a4b iomap: trace a queued simple direct read at the iterator's position
-d6d482e32685b04ed06c57321c95d09a4a7afd3c treewide: annotate shared-state accesses for KCSAN (optional)
-dbdb78e2f68a53abdd09bc6a194002947b3f6dc4 nfsd: write a direct WRITE segment buffered after a geometry refusal
-8e65912552efae1d91211f52470c93db19a1b64d nfsd, iomap, btrfs: KUnit access for the direct I/O geometry tests
-b3dd82175ceca51ab3d12b099301d843f4377970 nfsd: KUnit tests for the direct I/O geometry refusal
-5e8daecfafac34c85ae0f69a0f5460f1f7d7bbf6 iomap: keep REQ_NOWAIT on direct reads only when one request fits
-f6d750a242ba92da4a22927c74328f87a10e7dc4 iomap: KUnit tests for REQ_NOWAIT on direct reads
-f22237f38b028a34c3df21b66c835a59d81778df page_pool, sunrpc: split a read partition off the rx region; direction-neutral credit
-d1b9b935dfb08adcfb3d5c59b7d636a7e6c0a34d sunrpc: KUnit tests for the read pool, the write-partition budget limit and the rx region exports
-64514d88be9931baedcf1b07e942d3fff6b60683 nfsd: commit metadata after dropping the directory locks
-d9d8a82c9ad7580b199e761109f0cd9e95cdd13a nfsd: NFSv3 UNCHECKED create truncates an existing file unlocked
-870aebab7944713d9afe1379ede0811f4aa65647 nfsd: bounce a loaned WRITE the device cannot take direct, on the region budget
-4cf2f7d53ef91e5b99d2cb88eb4edca35dc23fef nfsd, sunrpc: KUnit tests for the direct-write bounce
-8207040a185913df4402cfe7aa0767977080bb15 SUNRPC: fit TCP receive loan tables to 9000-byte MTU frames
-d7a13aacc4cb13bd8e4c68913f208609adfa74a0 SUNRPC: KUnit for the fitted TCP receive loan tables
-b64a2734b7a42423c64f0b5f1aa91c98460d3f0a sunrpc: READ region-confinement hooks
-d5339eec191702c6057b73bb93caf887b17ced5e sunrpc: KUnit for NFSD READ region confinement
-d446ea7530ed2550adad8662223f5c1fcff51297 page_pool, sunrpc: per-CPU region caches, shards, bounded pools, credit stocks
-0caf917fc44c68647e7be94734a6533799f9879d page_pool, sunrpc: KUnit for region caches, shards, pools and credit stocks
-6ed4d5047d389d0c00a3a2cd2c47f82efda6f4b0 kernel: hold the nfsd listener to the region receive window
-a014b921abd791b53448a49ff4e3c3b1192302cf kallsyms: return the truncated length for an overlong module symbol
-90751cd109e2b7995df5818836158f316efa65fa sunrpc: select PAGE_POOL for the svcsock KUnit test
-555df0a5b1a8781e0257f8e20e8df2634769cfb3 net: rx_loan: move the receive page-loan machinery out of sunrpc
-b8dea58350c60bd9ea4d39839c8560d0539286ef net: rx_loan: computed region size, netns budgets and consumer shares
-6b4e01b97a94ef4ab8c644061d95e759fa2830af net: rx_loan: restore the receive region's module parameters
-499bec1987b88c7ed5777b95c994a0f1c8bb5a19 net: rx_loan: say the receive region is off by default, and pin it
-e354a033f4711ddb9794a11b7d437517c87709b2 nvmet: lend bvec data, early write release, NOWAIT direct reads
-d4f1b1c2b83218e910ca13a3718c9f29de0a4d95 SUNRPC: per-cpu svc pools, sibling wake and steal, adaptive idle spin
-b36cb3447f06238736782de227a244ee6292df1a SUNRPC: KUnit for per-cpu svc pools, sibling wake and steal, idle spin
-2f97f88ebdf9f2123a1bc38a45012cf07c9fdc3d net: rx_loan: lift tile, holds and per-consumer copies from sunrpc
-98546ae918f91692747ec449adaa82434d06159e nvmet-tcp: receive WRITE data into rx region loans
-ed2c1cbb1b98d464c28fbbf4511bd4eb57a7b85c nvmet: take lent bvec segments aligned only as the device needs
-a06ebe0a9838c6f8107e95746cc58da2279d9f7d nvmet-tcp: bounce a locked head's bytes instead of copying the record
-654e51ac951d0c70f6686bb662dc75d57b0e396c nfsd: read buffered when the direct READ window would pass OFFSET_MAX
-e6747a51eee2edb14ff70efa6b6fa55198a2423e nfsd: KUnit tests for the direct READ window near OFFSET_MAX
-7b36e01dd63708762d559db7df6a889b746ab83c nvmet-tcp: bind each port to the network namespace that enables it
-bae0bf7c49362e95f899b6b2a6c1cff7a07ced1f sunrpc: per-connection run-to-completion work item
-59bac9ad2287d1d7075c6d68bdc3031a0114f3f8 sunrpc: KUnit tests for the run-to-completion work item
-2fa9e92861f4c808223f70e81f7ede2bf6c182ba sunrpc, nfsd: run-to-completion NFSv3 READ fast path
-c4c47a87da69efef1f1d020b3d2664defbedac43 sunrpc: KUnit tests for the run-to-completion READ fast path
-1cecb9d8a04edc97ba81e3574e5dbba865524c38 nfsd: run-to-completion NFSv3 WRITE
-a1bf3d73cddde3ee098e8004c3d6da18b7d236fc sunrpc: KUnit test that svc_rtc publishes only when pinned
-29f983e155ac511ca7aba0c0aacc10b1b6055b03 nfsd/sunrpc: run-to-completion NFSv3 READ/WRITE: count every partial NOWAIT outcome as a fallback, try freeze protection, NOWAIT reply-cache allocations
-ea6ad86cb88a9bca56d5959ebc01fc642a3a0c45 nfsd: run-to-completion NFSv3 WRITE: reply-cache buffer at lookup, fsnotify for whole writes only, KUnit cleanup
-fe6038d0b11fbcfa4da92c16ecba1f97ae03c5b7 workqueue: hand a retiring unbound nr_active count to its own pwq
-1ed70a0f7a8893322013c4f4d397268247d60aba nfsd: register the rtc NFSv3 READ hook at every service creation
-05d5deadd7393c49bc879acf78075b5f13214ff6 nfsd: build the run-to-completion KUnit suite into nfsd
-9222f3849a714c2bdcc30596d5af52eb9849a13e nfsd: keep stable WRITEs off the run-to-completion path
-a017512d9ddbc5ee0dfa3db4c34772e782dc3fd4 sunrpc: size the rtc rqst pool from parked async calls
-7a90bef8a5e04160b6974e8d3d74f3ca68b97438 workqueue: make the unbound nr_active local hand-off unconditional
-cf3262292143aac0a04a195649fb6fb609147bf1 nfsd: size the rtc KUnit service in pages
-43ce7f00b3c3484907d30d48e785b1eb0900dbb2 nfsd: size the rtc KUnit sync-hit READ in pages
-f51c57ea3413102153e5583a6ac76f05f5f3b408 sunrpc: run each connection's rtc work off the NIC receive CPUs
-a3b0feff4db16385e743c0e52f14937f8eaca462 sunrpc: KUnit tests for svc_rtc work placement
-fe3920f6203c83c7e71400519f2fc01cdbba0eed sunrpc: re-kick the rtc work when sendq refills past the send budget
-898328219e55adb75f4e110b3f5633b0c86600e4 sunrpc: flat-combine svc TCP reply sends
-8e1aef61ee0830ad12452ece4243d75f3b0fcad9 kernel: hold nfsd listeners to the first window only
-05d573dcd4938c7ce2bcbcc7c07146a713bd84e0 sunrpc: cache: don't renegate a valid entry when the upcall has no listener
-aa44185c1ec49ec48dc968c8d7ea466bbca09583 sunrpc: per-CPU free lists and per-CPU active count for the run-to-completion pool
-6b507297108d7223b875dacae029aee9fbfe4785 nfsd: switch NFSv3 READ and WRITE run-to-completion per direction
-f2aad59590e328b73a722a01a24444eee40fb4bd configs: enable the hammerspace-7.3-performance Kunit tests
-41c58e34b5b7825e2b3eb6b973750faefb39996f block: inline blk_map_iter_next()
-3cf3d2853dfb539990d34d15f89d529334365c1d net: add skb_frags_hand_over()
-ede2f77d3acbb7c2bb7ced643cf959f823b76173 page_pool: keep a fixed receive region page mapped for its device
-3da2758e0e81127c8c3a5d82c42a8422a44f8720 net: rx_loan: return a page's neighbouring loaned buffers in one drop
-4284366c7ebb8533d2bd76e55ba0ed1a60996dfe SUNRPC: Take over an skb's page-pool references for a loaned frag
-6a7501cb2874a9a830d96dd9aa0b5c7b98807733 net: rx_loan: prefetch a loaned record's struct pages a batch ahead of release
-fac068e20d9e108f3aa0c0f11d3b7de907ede2b9 net: rx_loan: fetch a released page's struct page a second time
-c5a4f2d54e535213cf06c8cab715b9dc43f1f565 SUNRPC: Make the share of the window a loaned record waits for tunable
-f276014f04ddff962e4c2b7a0de902c05e54bc88 SUNRPC: Sleep without a timeout when the pool cannot lose the thread
-0884d7b6ef8f52b0ca8904d3debbc000454abd23 SUNRPC: Cut the loads of a borrowed page's checks
-00b08f5c65ad3a54f024deaa2c177a4b86f148b9 SUNRPC: Trade only the pages a partly received loaned record holds
-c75e79d23c838cc43264966d25ac14636afdc96e SUNRPC: Check a received record's bvec table only once
-3f71089756e268bedd0d884a2b1c54468e15722a SUNRPC: Do not step to the end of a bvec-backed buffer's pages
-e8b1b648ed00cab156b2c650098c8869742d7b2d SUNRPC: Do not check a published record's bvec table again at release
-493d20d8f269b16f084730283a73c3539b2bafec SUNRPC: test the hold-back of a loaned record at a share of the open window
-fef8308434714d96dff1db08ff3570444b265ffb nfsd: split direct writes on real files in the receive-bvec KUnit suite
-3cb7edf651edbe70243771ce4364bd8e73885c73 nfsd: use a real file in the receive-bvec KUnit disposition test
-6649463b4069f1dbd346cc7f890f21b779fb5937 nfsd: decode on a real service in the nfsd4 KUnit suite
-62379e18a89efb23b3a82b10b42706b3233f6f07 nfsd: move the nfsd4 KUnit suite's service to a shared header
-c650236f94b6ecf6a33afd168f1c8bf8b2eb33f9 nfsd: decode on a real service in the receive-bvec KUnit suite
-e9aac104a3a584a729ac3cb2b91d9c5690838a4a nfsd: use the fixture's transport for the nfsd4 KUnit session tests
-16004a83b039777b6fd0e6bf013da999a5a3d8dc nfsd: keep the nfsd4 KUnit session tests on the test's service
-5d194a5c658c04a5a60c40ebbf34322601bc8d41 nfsd: take the KUnit suites' request addresses from the transport
-518a8caa13f5c9e33acb0809a63b1be240ea08eb SUNRPC: test which pages a parked record trades in the svcsock KUnit suite
-60de0faf5bce32b6a504acb061ea85806002da91 SUNRPC: test the checked table and the end of the pages in the KUnit suites
-6caa5ed0b800c5daa891e7f0ca41badbf0cb4d25 SUNRPC: decode a word at a time in xdr_bvec_advance_test
-f3475036a6d184b8950816ca42518e9840dc0617 SUNRPC: test which records release walks in the svcsock KUnit suite
-dd44b5a4d995aa6fe4504d7690e21324e1006e90 net: rx_loan: walk the credit lists from the newest
-1356007a56331002b750266138286e66356cc7fa net: rx_loan: raise a re-held socket's window with tcp_sock_raise_rcv_window()
-08bedb3218277291e68669ae628299b4ed3f5dca NFSD_TCP_WRITE_ZEROCOPY: the handoff for the 7.3 canary on tardis2
-32d9f15c702c44a8ea89c9536381028d457ba50f NFSD_TCP_WRITE_ZEROCOPY: how David's performance series was carried onto the 7.3 canary
-e1bbb3064c40bfa492dafee89c4bb1248f75d5a3 net: rx_loan: size the KUnit tile tests to the page size
-9d7985edcd502abe8e2c2e202d50401a004fb276 nfsd: expect IOCB_NOSERIAL on a split write's buffered ends in the receive-bvec KUnit suite
-f89bb0cb7fd654dbce637851ab71d9bd09a1e850 nfsd: follow the canary's IOCB_DIO_GEOMETRY in the geometry KUnit test
-74e602bcd9c0353048b237c243c3d05fa78854a3 NFSD_TCP_WRITE_ZEROCOPY: run-kunit.sh enables NFSv4.0 for nfsd4_bvec_kunit
-a54eb397489bd9fa9f459e981b7dbb41a22351d7 nfsd: say when nfsd refuses NFSv4.0 in the nfsd4 KUnit suite's q35 tests
-150cd30ac20b68066dce5ee51495c7926b63a540 SUNRPC: skip the svcsock region pool defer test without deferred skb frees
-83dbe0ebfebf4e76503826a06b947ec91b12d13d NFSD_TCP_WRITE_ZEROCOPY: run-kunit.sh expects the region pool defer skip at skb_defer_max 0
-c79ff2cfe917c3f4f83ff2ab1fe990e4186efe25 SUNRPC: expose the run-to-completion active count for the KUnit suites
-f8ca3ed487b36eb579097240f17781f1273100a3 SUNRPC: read the per-CPU active count in the svc_rtc KUnit suite
-173c5914f0af5d4b41afb19ef58370bc266f21c2 NFSD_TCP_WRITE_ZEROCOPY: KUnit on build 512 in the tardis2 canary handoff
-7904b5840abdaccdef5b1cf2d921789845e391a3 NFSD_TCP_WRITE_ZEROCOPY: the rig scripts on David's region sizing and per-CPU pools
-3b11f5f5bc34340542456eca0cabc222b5e51f1a NFSD_TCP_WRITE_ZEROCOPY: build 512's runtime baselines in the tardis2 canary handoff
-10a0b5871116738521d1bbd2eba799dc27688467 NFSD_TCP_WRITE_ZEROCOPY: build 512's per-CPU pools without the hop in the tardis2 canary handoff
-14a856dd882d328e3089f3814d98f529b49133b4 fs: avoid spurious dentry ref/unref cycle on open
-ce814c9bbf082a4c5bb770310d6b0cea8e01a087 VFS: fix various typos in documentation for start_creating start_removing etc
-49b405d3ae7f828b0e911dd2a7af25974fc4e2d7 VFS: enhance d_splice_alias() to handle hashed dentries
-4f8e2bf8ad4841c48e8c3bf15969854ba2cd72f6 VFS: introduce d_alloc_trylock()
-ec35966ef666802234166752d9400cc7b6922171 VFS: add d_duplicate()
-3d2812bb04d0d110dc2b2287ee1b9292318cbfe4 VFS: Add LOOKUP_SHARED flag.
-454ea475a868f74dd55db88ae0c15f623294bb1a VFS: add lockdep monitoring of DCACHE_PAR_LOOKUP lock.
-6e175e0d11315dbd53ca168342c13213145cc8b0 VFS: reserve a d_flags bit for fs-specific usage
-81f5bcb4c7dba676fe72ec3128a8b4b307794308 VFS: per-fs-type lockdep key for dentry in-lookup locking
-78f8fd411aba6701445275203d92653561470b88 VFS: rename lookup_map to dep_map
-92b3146c0b6b93d0046e354b1a411b8ab6456cc0 ovl: provide private lockdep class for dentry->dep_map
-ba70fee583a9dfa896a6d89e95fc5d68b5a9797d VFS: d_duplicate: repair comments to avoid kernel-doc warnings
-7a85aee4ca951c946eebb3fc869715f279b6f2c0 fs/dcache: annotate the lockless d_unhashed() check in retain_dentry()
-5d58df97106c818f7228a53aebdd0987874a03b6 nfs: fix open-blocking with d_fsdata
-b291c3715d625c75600d72c9391836b45cea8602 nfs: fix nfs_call_unlink()
-d0b3bb87eacd6c0eed0122ec71df2767160a14c5 nfs: remove d_drop()/d_alloc_parallel() from nfs_atomic_open()
-8d989d10cd5dadeaab03f5923b75c18da9892f3d nfs: temporarily restore nfs_link()'s unbraced S_ISREG arm
-47a46186b71a8bf6ba11cfa8e604d5d1a6e1e9c3 nfs: use d_splice_alias() in nfs_link()
-89e17b4df54bcbc16bc1a7a71fdabba7788c82d7 nfs: reinstate the O_DIRECT drain in nfs_link()
-6e595b70497341f98be66076efdf8d6d059a0d48 nfs: don't d_drop() before d_splice_alias()
-ddf13cebfb3c0ad2f7afec83f55bd6f0c82606ea nfs: don't d_drop() before d_splice_alias() in atomic_create.
-5ec926a26e3726ffe745f7140244550800f151c6 nfs: Use d_alloc_trylock() in nfs_prime_dcache()
-227023deab5d34c23e52a93307ca79648f6414d1 nfs: use d_alloc_trylock() in silly-rename
-0e8bbcf086c48e34dc4a4e98ab55716433bc5acb nfs: use d_duplicate()
-ec7ff9071de1e322efa0ec07b1d918dea1a0c282 nfs: do not transfer a sillydelete onto a blocked dentry
-bb875bfb21a56cfff228153e805c3c82ae0b9f47 nfs: answer a handed-off silly-delete on a removal target with -EBUSY
-bae74e62a6d5e28238c3e3588b0615e80da023f9 nfs: take rmdir_sem for a silly-delete only when its REMOVE is sent
-7db82391647825d869611e3efc344bde019cd31b NFSv4.1: honour nconnect on session-trunked server addresses
-8e9f3d8dfa043be2f3e6a3380c51a742712578ff pNFS/flexfiles: make dataserver_nconnect an override, not a cap
-78a8f01f2e4f595e16dd6d636b8d1c6fc3d8a383 nfs: update a server's capabilities in one step
-6a68bc88b310042143a587868e39a2e48b3a75f4 vfs: allow the parent lock to be shared for O_CREAT
-63909cd13ba4d7907c7a54cacfe1c07ef20d211a nfs: tell the VFS when two names can be one entry on the server
-d8e611f5767b0ea87f7c4d064dba68790eae8b4c nfs: concurrent O_CREAT in one NFSv4 directory
-1b1f352cb182b5df1bb7fed1c00cb62cd8efde67 vfs: factor file removal into a helper, no functional change
-a1452e622228c6e675528c8a5c7d709565351339 vfs: let a filesystem remove files with the parent directory locked shared
-1701f67f5bfa34f0f78af85662dd1cfdbf68240c nfs: add a second mark for a removal made with the parent locked shared
-dba3f8b2912f5ff0263c50fd80250a6ae14c7a15 nfs: keep the dentry of a shared-parent removal hashed
-1e8e2f813a728ef20d7505dfce1f04e201bce13e nfs: do not cache a name from a listing that a removal overlapped
-36eb340cd6ca95a218769fd043ca9c8d0fd994c3 nfs: add the removal method for a parent directory locked shared
-e5cbcbdd9164665169bed796d18e4fffd4f6a613 nfs: look a name up again once its removal has unhashed it
-749c1d23517255de5012bec03974137bc6a8e7d7 nfs: remove files with the parent directory locked shared on NFSv4
-4e34917e428742c57227d7874a582edb7b36ac6c LAB ONLY: make the O_CREAT shared-lock opt-in settable at run time
-c10a89234baed82e041f86c5e139b0fc0885ffdb LAB ONLY: nfs: add a runtime knob for shared-parent unlink
-e74bc26fe75947c7e95c4c150d7b9f7b8ae972c7 SUNRPC: Shard the rpc_clnt task list to remove cl_lock contention
-5941a06070e8de47127ab7616930645473fe6b37 NFS: Do not revert the iov_iter of a queued async O_DIRECT request
-f53ff801ebe3abcf6c11d9c6acf8ff0d1101f84a NFS: Add trace events for O_DIRECT read completion
-a04b830eca8e5ebb87a7cc32cc0de30ea64163bf NFSv4/pnfs: send the last close's LAYOUTCOMMIT in the CLOSE compound
-83bf015726fab09eb8b49dec9779b963460ffa5e LAB ONLY: make the CLOSE-compound LAYOUTCOMMIT settable at run time
-40b3c5160d87b775279158fb6665709035c5ab42 svcrdma: spread each device's connections one per core of its NUMA node
-522a0989eb416fce538a1e51583cfac6fc3d3aed svcrdma: place each client's connections on distinct cores
-9db325fa2bb919f26b14837fe84933dca41543ae SUNRPC: LAB ONLY switch to keep a pool's work on its own threads
-2da02a3e7f156a8aebf53acb0d0dd51c2139323d SUNRPC: queue a placed transport's work on its home CPU's pool
-8f0ff3c5bb802cd9011ca3c6d752ae630eb9e851 SUNRPC: under svc_pool_siblings=N, hand a drained pool's work to its server
-c85a1de9f0dad9f27dfd20c6fc91eb509b17f576 svcrdma: release a connection's core when its client disconnects
-0703e2e46c51bb2ac14289620fceed7c04943d42 NFSD_TCP_WRITE_ZEROCOPY: hold nfsd's rtc_read and rtc_write off in settled.sh
-641aeeea3e776db605d53c6e4aa2425abff22fc0 NFSD_TCP_WRITE_ZEROCOPY: build 514's runtime baselines in the tardis2 canary handoff
-41e53349cec31cd48848b965747c509152adb117 NFSD_TCP_WRITE_ZEROCOPY: hold sunrpc's pool_mode at pernode in settled.sh
-0d6e52ce60555deeb6eee970c083fe4bca27209e NFSD_TCP_WRITE_ZEROCOPY: build 514's denied loans in the tardis2 canary handoff
-ebf3d72dac8c16146313978892d608bdc5851da7 NFSD_TCP_WRITE_ZEROCOPY: build 514's nfsd cycles over 507 in the tardis2 canary handoff
-c474ce44144910455b6e8e55c2a752778c151f0b NFSD_TCP_WRITE_ZEROCOPY: the bulk return's A/B kernel in the tardis2 canary handoff
-af67ef585567a4762829342029efe2a80b592265 NFSD_TCP_WRITE_ZEROCOPY: tardis2's boot into the bulk return's A/B kernel, the handover
-df207b46dd8a910ffaa7d24a5453192cb5c0ed00 page_pool: return a bulk's overflow to the receive region's slot at once
-a95f48b3fb13260a8dde0e997baba34f2ecf6074 NFSD_TCP_WRITE_ZEROCOPY: the A/B kernel's first boot lost port a in the tardis2 canary handoff
-51173f72733789bb294b05fe1406ebea1225a9d0 Revert "page_pool: return a bulk's overflow to the receive region's slot at once"
-4c4ca9b50282976e6ee9e774cf758ed10a50f7a7 NFSD_TCP_WRITE_ZEROCOPY: the bulk return's A/B, dropped, in the tardis2 canary handoff
-e8a6cb035590396baac05c8db382027743750a68 NFSD_TCP_WRITE_ZEROCOPY: twoport samples a region with no low-water mark of its own
-d04596c1c7261ef818e55d99cfec84cd92484647 NFSD_TCP_WRITE_ZEROCOPY: the bulk return did not grow the region, in the tardis2 canary handoff
-6962b12e36f36f686edf1d502e6413c5b21edab5 page_pool: count the receive region's pages held and their peak
-869c484450ac9de44bfb564fafed2d529c9915f2 NFSD_TCP_WRITE_ZEROCOPY: the region's held mark, its boot and twoport's reading of it
-6f15cff55d2771f4130eff83ad8f6d0800ebd910 NFSD_TCP_WRITE_ZEROCOPY: what to know before the held mark's runs, in the tardis2 canary handoff
-3d486de0a50a593a22cffb5df8e4cdacefeb3220 NFSD_TCP_WRITE_ZEROCOPY: the held mark's first boot lost port a, in the tardis2 canary handoff
-1c13cea90af7d721aae80634240031da6cbd0e3a NFSD_TCP_WRITE_ZEROCOPY: the held mark's second boot lost port b, in the tardis2 canary handoff
-1486ce401cec0e6d20388fc4259aadc0904bfaeb NFSD_TCP_WRITE_ZEROCOPY: a port dead after boot
-a9c28ad0c7e8e7580494a278ff64c36bdeecae59 NFSD_TCP_WRITE_ZEROCOPY: a reload of xeu does not bring a dead port back
-6def12f159c9146452abf6396161c062e1cf4d35 NFSD_TCP_WRITE_ZEROCOPY: a PCI remove and rescan does not bring a dead port back
-7ea0846e3061203a10acdaa542e2b284f87777b0 NFSD_TCP_WRITE_ZEROCOPY: a function-level reset does not bring a dead port back
-127db4c11a4823a863ed923f475e53d403737b5e NFSD_TCP_WRITE_ZEROCOPY: a bus reset does not bring a dead port back either
-a029abda315d6eadb60b977be87cfb06b760779f NFSD_TCP_WRITE_ZEROCOPY: the held mark's third and fourth boots lose a port
-3393a84130eb5be94479f553e0e30528a9877056 NFSD_TCP_WRITE_ZEROCOPY: boot stock build 514 next, to count its lost ports
-842c3b823d8091971896d3060da14569a7fd7d2b NFSD_TCP_WRITE_ZEROCOPY: stock build 514 loses a port on its first boot too
-ab806a267e73a4cd9b14684d17afaccd643c847a NFSD_TCP_WRITE_ZEROCOPY: stock build 514's second boot keeps both ports
-61e111117c8830daac953d42377a983989682d61 NFSD_TCP_WRITE_ZEROCOPY: stock build 514's baselines again, on its good boot
-013b8e0f9304d8e16c60c684524cbf5efc363139 NFSD_TCP_WRITE_ZEROCOPY: boot the held-mark kernel again next
-669a42c314c4892d10db1343f91550c835e9d0ff NFSD_TCP_WRITE_ZEROCOPY: the held-mark kernel's fifth boot loses port a
-49aca996ad667f628577641b0184e5d2e36210c3 NFSD_TCP_WRITE_ZEROCOPY: the held-mark kernel's sixth boot keeps both ports
-6754989a9e5ac7809a317925fcbb28691f9cd3a9 NFSD_TCP_WRITE_ZEROCOPY: the region's held mark, A/B on its sixth boot
-8b71f3fe57b23b7078a4a713e606c49db0d8660e NFSD_TCP_WRITE_ZEROCOPY: keep the region's held mark
-fde68a5d4b935a4d02e6c4cb77948b20964cd5c5 NFSD_TCP_WRITE_ZEROCOPY: tardis2 boots the held-mark kernel by default
-c639e2a5f9b6d8096cf3a8caeba12313b14bf19f NFSD_TCP_WRITE_ZEROCOPY: 514 holds fewer region pages than 507
-8025e7295331aaeb8fdc9a2361795b2f6f764d23 NFSD_TCP_WRITE_ZEROCOPY: stay on tardis2's sixth held-mark boot
-d97c5f86421302cc33e5194f212b8ce79fe8ad8e NFSD_TCP_WRITE_ZEROCOPY: 514's rate gap is not the runs' order
-d0fe6cd3c4a4ad168ef64d5bd5ecb396c48503c6 NFSD_TCP_WRITE_ZEROCOPY: 514's wakeups and its fast runs, from the logs
-edc71b530601a42d4681001a32e9f97deecc117c NFSD_TCP_WRITE_ZEROCOPY: twoport.sh records the client's time by process
-7f5fab6907b05e6c4d07cfb1a975f08e903f9d1b NFSD_TCP_WRITE_ZEROCOPY: twoport.sh records where the client sends from
-91fe97f10e7c4c96dcbf259cea8ac6a7740bc740 NFSD_TCP_WRITE_ZEROCOPY: the client's fio pinned to its NIC's node
-919b86f48e26da84960f041724225d38adaaa5b3 NFSD_TCP_WRITE_ZEROCOPY: the client's workqueue scope, numa against cache_shard
-7b480a47fb59e3cba192f5d32db0e45b0f75a202 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh pins the client's writers by default
-54b22a7b7059351b140e560b7d69c7075fddd6dc NFSD_TCP_WRITE_ZEROCOPY: twoport.sh sets the client's kworker scope and irqbalance
-63ba19f3b07d8188f89c059a3aa15bcf625bb14e NFSD_TCP_WRITE_ZEROCOPY: pinned with the numa scope, 514 reaches 70
-b0e5a98e698ed25a383cdfcb10fa575b5a1e24b3 NFSD_TCP_WRITE_ZEROCOPY: the client's NIC IRQ placement is not the rate
-fa599365762fb000777c09e7519166f6369c08e9 NFSD_TCP_WRITE_ZEROCOPY: fl64, a profile at the client's new defaults
-d94e1083bd93de3a234a8b1b422be6a68b57b291 NFSD_TCP_WRITE_ZEROCOPY: round 62's trace and PMU, and a correction
-a31e5ca3b8de81596b0a05b92b4c9960415f36e7 NFSD_TCP_WRITE_ZEROCOPY: round 62, the map walk is closed
-9af8bcb26db2229736a7d72246d62ce2171cf1ad NFSD_TCP_WRITE_ZEROCOPY: the loan's misses, the transport queue's passes
-b3ada609784c5ff75886dd220568e95fcdd02cfb SUNRPC: keep the fault hook's flag off hot lines for the KUnit suites
-50e9f0cfd93c7cfa9d8903eae7a3d8f5839b1c80 NFSD_TCP_WRITE_ZEROCOPY: the KUnit flag off the spare counter's line
-82fd49f6c37f0e40bd7222147cf8f9225e2ceb83 AGENTS.md: wrap every commit message at 72 columns
-63893484117a29690920ac4310bdfd658fc8c885 NFSD_TCP_WRITE_ZEROCOPY: round 64, the KUnit flag off the counter
-d4a92ce9224944e3fe004ed8b773f9ffeba6ef04 SUNRPC: Keep each of struct svc_pool's counters within one cache line
-1ce366d2172f11fa79be20a553872b77ef8d80ed SUNRPC: Hand an enqueued transport to the idle thread claimed for it
-be80f129d3b6fa081f46d43423a315c9a07b3bcc NFSD_TCP_WRITE_ZEROCOPY: round 65, the queue's line and the handoff
-ca9d73fcad408189ba51c15933c983c84d031308 SUNRPC: Prefetch a pool's transport queue at the start of svc_recv()
-5a13d6e9f0de1bac56bc261bf59a21a9a45c6a4b NFSD_TCP_WRITE_ZEROCOPY: round 65, where the split's cycles went
-4da7716cc35bd5cbb161e54952e5368e676f7eb2 SUNRPC: Read a pool's flags before clearing them on each wakeup
-bc654ce879c9d96c03c6b42938d011a002ff8d13 NFSD_TCP_WRITE_ZEROCOPY: read a perf script compressed with xz
-486809b38827f8d3aec0aa5e3d5fee6d4db030f0 NFSD_TCP_WRITE_ZEROCOPY: rounds 66 to 69, the queue miss and the layout
-1958ef6a03fca75a2981a537f2a5e5593d9aad0c NFSD_TCP_WRITE_ZEROCOPY: round 70, the pool's flags read before cleared
-913c73fbc0c67c44d5a91bd7a5fbb7c5c8e61df9 NFSD_TCP_WRITE_ZEROCOPY: round 71, the pool's flags on the queue's line
-6848f50ae0ef4974766d337bcd18a7bda9174108 NFSD_TCP_WRITE_ZEROCOPY: round 72, nfsd's loop on the thread's own flag
-5ec06b3661b5d9bccf31a027798f41af02d413ea NFSD_TCP_WRITE_ZEROCOPY: round 73, the handed transport's reference
-f7da702dde6117d2ad79c6f07c5c383ec723558b NFSD_TCP_WRITE_ZEROCOPY: round 74, PF against B
-86b13f673d0e24992397a0ab087e155af3f11030 NFSD_TCP_WRITE_ZEROCOPY: keep rounds 72 and 73's dropped patches
-bc8deb8a2b93828bddeb5a7c63e5f4b9265e1b1c NFSD_TCP_WRITE_ZEROCOPY: round 75, each pool counter within one line
-15296312887b9eeb9729904ce88d8048bf0360f3 NFSD_TCP_WRITE_ZEROCOPY: handoff for the boot into the canary
-e69cc52c416c57fe9111de423a07373a25c2678b NFSD_TCP_WRITE_ZEROCOPY: the canary's first boot lost port a
-7789fec05e02fcbb5f8b501c94c65fb8beabf0d2 NFSD_TCP_WRITE_ZEROCOPY: the canary's second boot has both ports
-68ca4d33ea4234a8e32f2f414fb2bbd85c67c2a5 NFSD_TCP_WRITE_ZEROCOPY: round 76, the baseline on the canary
-6a1cab56130f71e3f9c714db8731cc3f309e95f0 NFSD_TCP_WRITE_ZEROCOPY: round 77, the loan's bookkeeping measured
-1bb6d190b75254793249287012a15c88d2d70ab1 NFSD_TCP_WRITE_ZEROCOPY: round 78, the plan of the A/B
-6e9b47a7b5ca9e7d089c8ec67a0c0e492c37ace2 NFSD_TCP_WRITE_ZEROCOPY: round 78, the fold costs more than it saves
-10f6dc83c9c635e82954c142fc666468a4a16eb9 NFSD_TCP_WRITE_ZEROCOPY: drop round 78's fold of the region count
-660e7bed6bb028dbec8cbad6b0756af23e1977f7 NFSD_TCP_WRITE_ZEROCOPY: round 79, the loan table's own misses
-74678b3abbd43a4e86c193c1a54fd9614332c152 NFSD_TCP_WRITE_ZEROCOPY: round 80, a record's pieces change cores
-a332002c432592956191f89525da78e4efc99515 NFSD_TCP_WRITE_ZEROCOPY: round 81, one thread a record keeps the core
-3b733276218c5ea9bac290da4f27173b22881539 NFSD_TCP_WRITE_ZEROCOPY: round 82, the plan of the A/B of staying
-e82af271d23c516f5af270390a34fa21327925a8 NFSD_TCP_WRITE_ZEROCOPY: round 82, staying costs rate at equal cycles
-f083517825ea04658486ef0fcff3f78c148c7f37 NFSD_TCP_WRITE_ZEROCOPY: round 83, the plan of the wake latency trace
-c812f7eb5ab3f08f8be98b85b0fac97753b70e32 NFSD_TCP_WRITE_ZEROCOPY: round 83, staying reads a piece sooner
-83fef62aaa263043946446b72d1ae7b675d6b13c NFSD_TCP_WRITE_ZEROCOPY: round 84, the plan of the reply-time trace
-5e3fa691647c4ace96230fc895613f2015ff5cb6 NFSD_TCP_WRITE_ZEROCOPY: round 84, staying's time is in the write tail
-623911793ac8781cace0ca46a8343f0df5d9419c NFSD_TCP_WRITE_ZEROCOPY: round 85, the plan of the write-tail pairs
-594b910bfbd20362170dcd367840389aadbca5dd NFSD_TCP_WRITE_ZEROCOPY: round 85, the slow writes are the drives' own
-498e08be04ad2d4c1eef5ab009f4535ea2222fdb NFSD_TCP_WRITE_ZEROCOPY: drop staying with a loaned record
-0b3d1135362489a2c46ad1c4f197edf836e2dcff NFSD_TCP_WRITE_ZEROCOPY: round 86, the plan of the table prefetch
-758b27a300893a321cff46c4cea9c50ac081b188 NFSD_TCP_WRITE_ZEROCOPY: round 86, the table prefetch saves its appends
-3a134525eaddade35947197ef4c122de6465c2b5 SUNRPC: Prefetch a loaned record's table lines ahead of its appends
-58e3f5118538e6f47b1b3ac527cc1c058011610e NFSD_TCP_WRITE_ZEROCOPY: round 86, keep the appends' prefetch
-bedd97437ad53503f5a11b9303934e5cafea8cc2 NFSD_TCP_WRITE_ZEROCOPY: round 87, the plan of the confirming pair
-d18c95203346c1736460770464489558b2624aa8 NFSD_TCP_WRITE_ZEROCOPY: round 87, the appends' prefetch confirmed
-2680dc086a37f08c166413245340367d26d56776 NFSD_TCP_WRITE_ZEROCOPY: build 522's first boot, port b lost
-400c94da1d653411f9f9415e7d92a03e6401aabd NFSD_TCP_WRITE_ZEROCOPY: build 522's second boot, round 88's plan
-4eef7c65d1a9b7286e2a0ef6bd43246e6a965631 NFSD_TCP_WRITE_ZEROCOPY: round 88, the profile on build 522
-fba0c60f36ecf4f9aa416e548df757ace7b3f819 NFSD_TCP_WRITE_ZEROCOPY: round 89's plan, the release traced
-4755508c3afd8166cdbbda56cfbf5e73d030c52d NFSD_TCP_WRITE_ZEROCOPY: round 89, the release traced
-65643a5c5592e8bf7253296590c76b6529e88629 NFSD_TCP_WRITE_ZEROCOPY: round 90's plan, the pool's stack size
-433d27a4a2c2f9415882bd743ce7a0bb11fb189d NFSD_TCP_WRITE_ZEROCOPY: round 90, the pool's stack size
-ae49e6825b084dd5009b2c7b1463036c5591828d NFSD_TCP_WRITE_ZEROCOPY: round 90's second part, 64 against 96
-08b4c83ff49ee8b64c76d3a939d985470ab57423 NFSD_TCP_WRITE_ZEROCOPY: round 90's second part, 96's peak not shown
-f5a3b837d2d69b0438e4d5a1c2b230e4f90a0c9c NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the pool's stack at 96
-4ee4f6622587fad0a01dd07e226d2bd2080e3d6e NFSD_TCP_WRITE_ZEROCOPY: round 91's plan, the client's far senders
-1e887c36e131d6d405c7b642a82dbd73b3a9d674 NFSD_TCP_WRITE_ZEROCOPY: round 91's trace again, D was common.sh's
-76eba8836e107c4e82b861d7b70f22588b5d2d0b NFSD_TCP_WRITE_ZEROCOPY: round 91, the client's far sends are rpciod
-32dbc8f6ff8f19de666e05f0576c19fea35d16a8 NFSD_TCP_WRITE_ZEROCOPY: round 91's A/B, strict rpciod on the client
-a8fd9c4602194bfbad0ae4f036a0d586c764b7d2 NFSD_TCP_WRITE_ZEROCOPY: round 91's A/B, strict rpciod ends far sends
-c14e8cb09a466b5b1824bfd5579843119d89a4fe NFSD_TCP_WRITE_ZEROCOPY: round 91's A/B, strict rpciod ends far sends
-b7892c51bb375c85cbe6b024a7ef74cbd0daf778 NFSD_TCP_WRITE_ZEROCOPY: round 91's F with xprtiod strict
-bbaa18d997b430deb96332ea26e454f1677af143 NFSD_TCP_WRITE_ZEROCOPY: round 91's three arms on the client
-a099a13acb42cff097344faab9f364979670b04d NFSD_TCP_WRITE_ZEROCOPY: round 91, F's far sends are xprtiod's
-4d65ce53479e396d3e040ae168ec38fc3bdc0533 NFSD_TCP_WRITE_ZEROCOPY: round 91's ring drops, A and S against FX
-c2751cdc7edb701c222e8a4cfecab81388458484 NFSD_TCP_WRITE_ZEROCOPY: round 91, the server's drops go with the rate
-b7ef3d3e3ac33a84b88548e0703c5e8ab7db52d1 NFSD_TCP_WRITE_ZEROCOPY: round 91's rings at 10 ms, and GX
-b46e71d7bbe9c0ef3b92a793074348f8c30ddc6e NFSD_TCP_WRITE_ZEROCOPY: round 91, the server's drops at 10 ms
-75eb0cafad302fddf7f87815aa6644d3508a35a3 NFSD_TCP_WRITE_ZEROCOPY: the client keeps rpciod and xprtiod strict
-1466cac841f8f834bf2d1110a1a70ba2b1e6b03c NFSD_TCP_WRITE_ZEROCOPY: round 92's plan, the receive refill path
-aee4a29abc35d90393e1fb433132176940052ade NFSD_TCP_WRITE_ZEROCOPY: round 92's first trace, too heavy
-6f382bf89b5b43ab29aee7ee45aa22406398dd59 NFSD_TCP_WRITE_ZEROCOPY: round 92, the refill path is not the drops
-9d332222649b6ed440847d407d8acbd1b701165f NFSD_TCP_WRITE_ZEROCOPY: round 92, the wrap fixed and the poll gaps
-95f33ea93fd966d49aadb65e509bc7edabc72170 NFSD_TCP_WRITE_ZEROCOPY: round 92, the polls are on time
-62f6ecfa1d021664cbfde8dcada7660ba68aaf4b NFSD_TCP_WRITE_ZEROCOPY: round 92, the plan for rings of 256
-0ef4728e0723d83138f5fdabdae672259b3a223c NFSD_TCP_WRITE_ZEROCOPY: round 92, rings of 256 drop nothing
-435c71ef1b1211e93259cdc31d55170b09f248f2 NFSD_TCP_WRITE_ZEROCOPY: round 92, the mid-poll refill written
-fe40d093b52d395427b7fa063949843f6fb2ac13 NFSD_TCP_WRITE_ZEROCOPY: xeu Release 15 reloaded on tardis2
-fd5d3746909a33aafaa7d6d310a183d344acbc84 NFSD_TCP_WRITE_ZEROCOPY: round 92, the plan for rx_refill_mid's A/B
-95bb5b8ea4ab38ca4ff06e623116d2aa48c7ad9e NFSD_TCP_WRITE_ZEROCOPY: round 92, the mid-poll refill drops nothing
-e76178dc73a3de487177154f8ac0c66e60ab57c8 NFSD_TCP_WRITE_ZEROCOPY: round 92, the plan for rx_refill_mid 48 and 64
-c81963b36b49a17cdb6843dcd0e875530f1e2b83 NFSD_TCP_WRITE_ZEROCOPY: round 92, the plan for 16 against 32 in perf
-b0d02cf1282c63294bd49ecbd23f9bc11146a9aa NFSD_TCP_WRITE_ZEROCOPY: round 92, the mid-poll refill's edge
-f3de9278bc4df862b57efdbe42d3b08987a88bc0 NFSD_TCP_WRITE_ZEROCOPY: round 92, rx_refill_mid 16 costs nothing
-00436a959ee6401a1318f26a9166dfaf4b4f2905 NFSD_TCP_WRITE_ZEROCOPY: round 92, the plan for a third set of 16 and 32
-c52326db47c2bfd95302558b910d81103714ea5e NFSD_TCP_WRITE_ZEROCOPY: round 92, 16 holds no more of the region
-a515ac99402577a215352065a5f738f899b73699 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds rx_refill_mid at 16 on tardis2
-b612cb900355d3ba9fd5771d78b923cf68c5f7ef NFSD_TCP_WRITE_ZEROCOPY: round 92, the three ring settings side by side
-ad454b9d8bac6b56b6640bd5ceb689bf33be9f25 NFSD_TCP_WRITE_ZEROCOPY: round 93, the region against the L3, the plan
-1f04e1b9c1b236a412358b780dd069172c6d0daa NFSD_TCP_WRITE_ZEROCOPY: round 93, the working set is 1.76 times the L3
-f1cbafefc5e2581300bc7af0cb112d66f9f749e8 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds num_rings at 4 on tardis2
-e65d45fef0385a52c5565154c379949d88aaf59b NFSD_TCP_WRITE_ZEROCOPY: round 93, the drives are not the limit
-915799347fa550d9f5124a3c1d2d586ecb25e407 NFSD_TCP_WRITE_ZEROCOPY: tardis2's xeu reloaded with num_rings 4
-d2e0ae13016ead78b964f44b2a7b95d0d8af6b43 NFSD_TCP_WRITE_ZEROCOPY: round 94, where the held pages sit, the plan
-fac07da1bedbd31e8a76d965bf3e66d1a269d984 NFSD_TCP_WRITE_ZEROCOPY: round 94, heldsplit.bt's maps to 1M keys
-ed069c85ed4095a1286b76be9890f18d1d5ee5c0 NFSD_TCP_WRITE_ZEROCOPY: round 94, what heldsplit.bt leaves behind
-fcaf156d171721d6df50246e4f3306629e584650 NFSD_TCP_WRITE_ZEROCOPY: round 94, the WRITE holds 40% of the region
-c3d1585fc0dcfd73d1307c9d5f4a611e23ad3b89 NFSD_TCP_WRITE_ZEROCOPY: round 94, the WRITE's time, XFS or the drive
-df385eeda01acbc3e1bd07e8562337f090e01f1d NFSD_TCP_WRITE_ZEROCOPY: round 94, the WRITE's time is the drive's
-dc2385d0d8bb0a0dab5dd654b94052cbb0df55c7 NFSD_TCP_WRITE_ZEROCOPY: round 94, one drive at lower queue depths
-8baa41b51fd9be6ba19deff6f52c656cf57b7952 NFSD_TCP_WRITE_ZEROCOPY: round 94, a drive is full at two writes
-c7e42d13dedec199fa17a61a5669d391da974fe0 NFSD_TCP_WRITE_ZEROCOPY: round 94, a writer laid out as the payload
-962aae9c790ed3b75502dcb159840921b832bbec NFSD_TCP_WRITE_ZEROCOPY: round 94, the payload's layout at the drive
-8305cd62bc021587e1c7728d999dda2e1da62741 NFSD_TCP_WRITE_ZEROCOPY: round 94, sglprobe.sh at another request size
-ca3b43ef85b6c03d73c19b83d259bfdc66b788fb NFSD_TCP_WRITE_ZEROCOPY: round 94, 128 KiB requests change nothing
-bfe6043c45113cfb78d5c4539a66d2a452e02b36 NFSD_TCP_WRITE_ZEROCOPY: round 94, the loan budget sweep
-cb8b316f6a26a4332d57c6b1cb00559dff59c147 NFSD_TCP_WRITE_ZEROCOPY: round 94, the budget cuts bursts, not the set
-a24c4762865248d93782b3ad60a3d0e42d5c241a NFSD_TCP_WRITE_ZEROCOPY: round 94, a window of WRITEs per export
-192e25de968266f7fa6c81aef44bd50d6479f553 SUNRPC: Bound the loaned records in flight for each target
-20e2665efa7923018e448e662b565f7575ce2b77 NFSD: Name an NFSv3 WRITE's filesystem before its payload is loaned
-bae71e788e89e59b81cf187e0c9d28cd197d7e17 NFSD_TCP_WRITE_ZEROCOPY: round 94, the window's runs
-6ea4c3502950117443b7880f6a102ccab6c89213 SUNRPC: Give each target its own slot and a quiet wait
-1cd298207c427a357bd0f43919da4c3314915cc7 NFSD_TCP_WRITE_ZEROCOPY: round 94, the window at 5 costs 8.5%
-0ffc91d6bc1ec3a00e87e0ae7846d88f9b7cc8c2 NFSD_TCP_WRITE_ZEROCOPY: round 94, the window from 7 to 4, no knee
-d894ed32a9c17f0d276c6194ed122292d001c34a NFSD_TCP_WRITE_ZEROCOPY: the budget settled at 64; round 95's plan
-8f0340039e9ba257ed3c3c482e8e0ed48e7d0b59 NFSD_TCP_WRITE_ZEROCOPY: round 95, the rate is the window over the RTT
-1fd4710aed9f9d8c85621cf0aa0eb2c45c333509 NFSD_TCP_WRITE_ZEROCOPY: round 96's plan, the server's share of the RTT
-6eb6e7b29d741a076537fde54e5922011719e916 NFSD_TCP_WRITE_ZEROCOPY: round 96, the ACK waits for the read
-c22248e1a71d8c279ec14939bfc2bd9bc86a33b9 NFSD_TCP_WRITE_ZEROCOPY: round 97's plan, the want mark by the RTT
-a2fd1ac39afda607ea6e339f91d9936988ba21a9 NFSD_TCP_WRITE_ZEROCOPY: round 97, the mark halves the delay, not RTT
-54b5076b8fd23a9f3a3fcd3b3740932828832d18 NFSD_TCP_WRITE_ZEROCOPY: round 97, the 384 KiB held buffer with the mark
-81a8341b42f89be2d01458cf63e90f19bc2318dc NFSD_TCP_WRITE_ZEROCOPY: round 97, the window is not where pages wait
-938bfd9e2c172767afbad66f103451f4e3df162f NFSD_TCP_WRITE_ZEROCOPY: round 98, the two ceilings and the idle tenth
-96d2962c26f80a0168999050e617297f40214474 NFSD_TCP_WRITE_ZEROCOPY: round 98, more writers do not fill the gaps
-ac8b24025111be0f5d1ee06eee7bad538c6db6e1 NFSD_TCP_WRITE_ZEROCOPY: round 98, the wall at 72 is the client's copy
-8e98055af960516c0666e0803dacafa772c320b3 NFSD_TCP_WRITE_ZEROCOPY: the client's splice patch, and the boot after the crash
-06348e1d2990dbc660e23a35c6e2f82fb1d38e7b NFSD_TCP_WRITE_ZEROCOPY: the boot after the power reset of 12 November
-5b3ed42fe2275b3de4c059f73730c1f977f7010c NFSD_TCP_WRITE_ZEROCOPY: xeu out of the initrd, and the client's splice at 75 GB/s
-6acfc28038e83405885370478a7b4599d7ccea74 NFSD_TCP_WRITE_ZEROCOPY: the client's splice holds at 75 GB/s over three runs
-03c764c84bd4961a2dbeb551cf4460d52725722b NFSD_TCP_WRITE_ZEROCOPY: round 98, a denied loan waits, it is not copied
-b5a017f9a72a474210c6bda5d39e8d49baab8324 NFSD_TCP_WRITE_ZEROCOPY: round 99, the held split with the client splicing, and the window costs no rate
-50881a7f22c5e09209bac58a2e9384776bda455c NFSD_TCP_WRITE_ZEROCOPY: round 99, the window's knee is at 7
-4216713bc6740932be32356747c53f1d298f389f NFSD_TCP_WRITE_ZEROCOPY: round 99, window 7 holds at 75 GB/s with less held
-e98577be3bcfcfaf7951e38eb35da19554531389 NFSD_TCP_WRITE_ZEROCOPY: round 99, the window's retransmits are spurious tail loss probes
-db0d6deeb373c716c66d4fe7156ed1a68a8b1082 NFSD_TCP_WRITE_ZEROCOPY: settle the window at 7 on tardis2, the budget at 64
-b76567831e5c2b8563e4dddc6eede75f1540ced7 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh takes the window as TARGET_WINDOW
-d74037e4088aa476f1a8ac9dd29ebd4843a4c1eb NFSD_TCP_WRITE_ZEROCOPY: round 99, the mark at window 7 buys nothing
-3b256c070090b77f793fc86321d2d54097a777f7 NFSD_TCP_WRITE_ZEROCOPY: the handoff after round 99
-a06cf828a959eb306c2f615f8cb3f27a16d9d886 NFSD_TCP_WRITE_ZEROCOPY: round 99, the held buffer and connections
-e12f678423e92bb3754ef3ae04ae50302a5c75cf NFSD_TCP_WRITE_ZEROCOPY: round 99, what a drive waits on when empty
-4983865f7f7db5e3c979201b0a248f5808533737 NFSD_TCP_WRITE_ZEROCOPY: round 99, twice the client's writers
-7f290ed603e88072ed732ac7136d049a7d440935 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh takes the client's wsize
-cbd8cd4b4b3e64e44b24428731e8a651dbf97270 NFSD_TCP_WRITE_ZEROCOPY: round 99, a 512 KiB wsize
-81c8c63d5a60ae9b13d3260d31faec910807ecea NFSD_TCP_WRITE_ZEROCOPY: round 99, 512 KiB at windows 10 and 11
-0d4efcfa4b10f117d18c8fb7b20553fd94049420 NFSD_TCP_WRITE_ZEROCOPY: settled.sh and twoport.sh hold max_block_size
-f978f3b6928056f8524f7ae4b721c3bc3066747f NFSD_TCP_WRITE_ZEROCOPY: round 99, the server imposes the wsize
-3c72effddccb161f2002ac7c20cd2615b97f1265 NFSD_TCP_WRITE_ZEROCOPY: round 99, reads under max_block_size 512 KiB
-ca09148cd8e6c004781f7671d9bfc7a94620184e NFSD_TCP_WRITE_ZEROCOPY: settle 512 KiB WRITEs at window 10 on tardis2
-368f48ef120506acb48e9a263809559035a250a2 NFSD_TCP_WRITE_ZEROCOPY: round 99, the 512 KiB setting at its defaults
-0880320673c72dd6273b6662faff6299667f8fa4 kernel.spec: speed up the devel %post, and skip depmod once modules-core is gone
-426fc8e0d8fb9a4ba84d1324d5ea4bcb81881e83 NFSD_TCP_WRITE_ZEROCOPY: round 100, build 531's baseline and profile
-40b127f60ae38bc8fc9143e537809f9252078509 NFSD_TCP_WRITE_ZEROCOPY: round 100, build 531 carries 78 GB/s
-74bf7103a48ad4d9354799fc5e8b1abe1e5c03bb NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC's cost for an NFSv3 WRITE
-99a326870e03572643e35afe9ccaf5e3c14ab9f1 NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC keeps what it caches
-2c46c8a9f623adfca2ce8ec7473420bf6f974814 NFSD: Keep a short cached reply in its DRC entry
-7a036cc602ac579ef73de923a033143ffbfc2e63 NFSD: Reuse a pruned DRC entry for the next call
-8721747b2a185121e32e7531ef09698d1043136a NFSD: Count the DRC's entries apart from its reply buffers
-d1ba5534a37bc0b63ffaaf2448954491b403b2cd nfsd: follow the DRC's inline reply and reused entry in the rtc KUnit
-4fabec0c44f19480b3628ae31652233a072d8e6b NFSD_TCP_WRITE_ZEROCOPY: round 100, the three DRC changes as commits
-d0deac245873326f6e379e25438dab62e40263b4 NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC commits loaded on tardis2
-9485aba224d1cc5992d2517789653c518caf527f NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC commits save 1.3k a WRITE
-4ae3cf2c15b34b41216196106a9d54006d3d198c NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC A/B built alike
-a35102d35ea818e52f5e95c8cebb475c21659147 NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC commits save 1.0k alike
-0f45d714bb5ce281b70698509d0b9bfc69cba516 NFSD_TCP_WRITE_ZEROCOPY: round 100, the DRC commits are kept
-ef4ce67eab100b1d121bb12afd7f76f25d6fcbc5 NFSD_TCP_WRITE_ZEROCOPY: round 100, what stands out after the DRC
-3c959e8b87ac5192111b8f53ac6b2278f4ef0146 NFSD_TCP_WRITE_ZEROCOPY: round 100, polled completions cannot apply
-003ef2288d786ea9786f791b604343bbd3cd4a68 NFSD_TCP_WRITE_ZEROCOPY: round 101, the boot plan for psi=0
-cbb41e32f245dc7acb71bb43030682d971b69d09 NFSD_TCP_WRITE_ZEROCOPY: round 102, four drives on one port and two
-f0812fcb2af145d4d0679fb2ddfc5ecef85ded4e NFSD_TCP_WRITE_ZEROCOPY: round 102, four drives on one port and two
-4521fcd9128ea4323f0782cfc6cf60b1d36cf5ec NFSD_TCP_WRITE_ZEROCOPY: round 102, the same on all eight drives
-fe05fa4ac349a5471b7da3560f91a02adb60a743 NFSD_TCP_WRITE_ZEROCOPY: round 102, the eight-drive runs
-605f0c70eb342a0eaa2b5304fcbaf668f0249a98 NFSD_TCP_WRITE_ZEROCOPY: round 103, the two-port read ceiling
-aa73693a61035431b024183eb775c75e98e726f3 NFSD_TCP_WRITE_ZEROCOPY: round 103, the split and the xeu reload
-2d72ca1b8d64ebe5ef0d7c1f3a060bb8793f37c4 NFSD_TCP_WRITE_ZEROCOPY: round 103, xps_rxqs reads 60.5 GB/s
-3467ad39522f934ce60c78e0172cde12d1a45598 NFSD_TCP_WRITE_ZEROCOPY: settle xps_rxqs on tardis2
-b13472cd6cd72d444211b525630165028d45b1bd NFSD_TCP_WRITE_ZEROCOPY: round 104, the receive CPUs on reads
-12f85e0ee16d32631bfd8778a85e65fe7d4bfd4d NFSD_TCP_WRITE_ZEROCOPY: a WRITE pass for every READ round
-ba43dc8a6143e352bf4efd2e437960fede957614 NFSD_TCP_WRITE_ZEROCOPY: shorten the WRITE pass
-2335983de78b249e4f3cac43cfe6c0c400e5b0f8 NFSD_TCP_WRITE_ZEROCOPY: round 104, profiled before the load
-c410f83ffec3193a0b6f4ff0463ae9cb07a5408b NFSD_TCP_WRITE_ZEROCOPY: round 104, the receive CPUs free pages
-0098e27f347dc87bb499d1a6510a19c2e136e430 NFSD_TCP_WRITE_ZEROCOPY: round 104, the zone lock's plan
-31a0c154cf9b6b969d6982ff43e56ad67f9c5eec NFSD_TCP_WRITE_ZEROCOPY: round 104, the zone lock is contended
-6852e72218d2821e39d35d10cd1bf18746e96d31 NFSD_TCP_WRITE_ZEROCOPY: round 104, the high_fraction A/B plan
-b6a462d6c92f34ccf0bc65cff6daffca5d959fde NFSD_TCP_WRITE_ZEROCOPY: round 104, the high_fraction A/B is 0 and 8
-142d1bfb2098f5faecf4ac40f8f1e703ff15457a NFSD_TCP_WRITE_ZEROCOPY: round 104, high_fraction 8 costs reads
-f136db60088c7f4cd74139f1f4eb1b28ab47e847 NFSD_TCP_WRITE_ZEROCOPY: round 104, no high_fraction helps reads
-ad8abf393a69102493122b563025fb9c0fc87ee0 NFSD_TCP_WRITE_ZEROCOPY: round 104, the rtc_read A/B plan
-b4afda2ffd6bffb002ba76a64782b75dd9699117 NFSD_TCP_WRITE_ZEROCOPY: round 104, rtc_read lifts reads 4.6%
-3b8320ff121366d854e767ca7789b98e5edc0e19 NFSD_TCP_WRITE_ZEROCOPY: round 104, rtc_read fails the WRITE pass
-0c7fc2f18f861453096ce0e4dccab7c012081cc6 NFSD_TCP_WRITE_ZEROCOPY: round 104, region_reads lowers reads
-7728298f8f4ec81149bd4db7a6dae9bda79787af SUNRPC: Send calls the rtc hook does not serve straight to a thread
-2211441bfe4524e96a8ac8210672ca7dae16920e NFSD_TCP_WRITE_ZEROCOPY: round 104, rtc_read without the WRITE hop
-e67f76a09839906a1962b01f6fc1dea0c142eac1 NFSD_TCP_WRITE_ZEROCOPY: round 104, region_reads set aside
-1caf3d905f8ea7e01f71d959f1e181f04d6d2af0 NFSD_TCP_WRITE_ZEROCOPY: round 104, rtc_read=Y passes the WRITE pass
-552a52ab6ca025fe793740675c587647a7efd35c NFSD_TCP_WRITE_ZEROCOPY: settle rtc_read=Y on tardis2
-801ef0d47d8f66186307527f9e77e5fd703b0ef8 NFSD_TCP_WRITE_ZEROCOPY: round 104, where the rtc work items run
-112f8a4e7c52f763e5a0e8a24a557e7a37d6e592 NFSD_TCP_WRITE_ZEROCOPY: round 104, the rtc work items' CPUs
-72ab222b6a99089ef8cd47fba59db0af8371cf10 SUNRPC: Let the rtc work items be confined to a set of CPUs
-506452aa005648a828bf1c0606d6301ae4ce8166 NFSD_TCP_WRITE_ZEROCOPY: settle svc_rtc_cpus at nfsd's CPUs
-0a0fde50575f3cdd4581be0e7969f6d90766b0a8 NFSD_TCP_WRITE_ZEROCOPY: round 104, svc_rtc_cpus on nfsd's CPUs
-455c70e2a890c0650f44206f5b3e9f99bdf81c53 SUNRPC: Optionally place each rtc work item on the least-loaded CPU
-835cc7ac5d2a304ef6f7dff7decdda370841274a NFSD_TCP_WRITE_ZEROCOPY: round 104, least-loaded rtc placement
-80e309dc837d81bfe1edc4caab72d4ffb8a8f88a NFSD_TCP_WRITE_ZEROCOPY: round 104, least-loaded placement reads less
-26da96202177f4f03c1fd2ca614ef1cfadadef18 NFSD_TCP_WRITE_ZEROCOPY: round 104, the RFS A/B on reads
-fcc0e1b440ade7b2116191834e848085391dd6c9 NFSD_TCP_WRITE_ZEROCOPY: round 104, RFS on reads is a dead end
-7845e9c492839e4cdcf89672258af3af4b642daf net: add skb_attempt_defer_free_tx()
-d55f15d4263251c7d10a19551d02935706263fdd tcp: free acknowledged skbs on the cpu that built them
-11b1fe2b9c1928315337fc5575a095f1386f8541 NFSD_TCP_WRITE_ZEROCOPY: round 104, sent skbs freed where built
-1c544e130b3feb67be9c8b85a8d363ee07e255f8 NFSD_TCP_WRITE_ZEROCOPY: round 101, a baseline before the psi=0 boot
-18e67db1999e6cb57ef1b83d6ab14f0ba3998748 NFSD_TCP_WRITE_ZEROCOPY: the handoff for the psi=0 boot and the next
-92173026b506b6825800f0d0533f12a4ff13ed68 NFSD_TCP_WRITE_ZEROCOPY: round 101, the PSI-on baseline and the entry
-96636b16cd4c6ccdd026aced271b0f21e34b6173 NFSD_TCP_WRITE_ZEROCOPY: round 101, the psi=0 boot came up whole
-4bd52d1a29eb05f6f9f0e85b0cfde314d9f104cd NFSD_TCP_WRITE_ZEROCOPY: round 101, PSI costs 2.9k cycles a WRITE
-480656f3997ec10a6fc4ccfcb7245a1698eedef8 NFSD_TCP_WRITE_ZEROCOPY: round 101 closed, PSI stays on
-e2fe8c2a7e6ad610bedc18c86b9755cd44c99ada NFSD_TCP_WRITE_ZEROCOPY: round 101, the psi=0 boot entry removed
-0877130aa019c7ba3a8173df6006655b3cb7faca NFSD_TCP_WRITE_ZEROCOPY: tardis2 on build 534, the boot came up whole
-8e94b3d6040ff578e9ffcc28542e92e7e476bc23 NFSD_TCP_WRITE_ZEROCOPY: build 534 at skb_tx_defer_max 0, 531's rates
-62d14a5370b4db86bddb5f164a7a3cf236f600bf NFSD_TCP_WRITE_ZEROCOPY: round 104, skb_tx_defer_max 128 loses reads
-328a6872cd97560ead5a4e2c138557c540abd79e NFSD_TCP_WRITE_ZEROCOPY: round 104, why skb_tx_defer_max 128 loses
-c7040322b2bee46dabe2419eb92c38c8d50c290b NFSD_TCP_WRITE_ZEROCOPY: round 104, the transport mutex at 128
-92e63baa83b21cd4a2efc3d47b154da488d5735f NFSD_TCP_WRITE_ZEROCOPY: round 104, the test sunrpc taken out
-702ef44f5b0a9350c3cc50cfc5153b01dc9319e9 NFSD_TCP_WRITE_ZEROCOPY: a READ check, and the read size
-97c185d581a41e6dd09d5e453bd5f7fbbc89a9f6 NFSD_TCP_WRITE_ZEROCOPY: lock READs at 73 GB/s with rsize 256 KiB
-8ea7383f397bdc5b0be134f95ee18d7c7d84d4fa NFSD_TCP_WRITE_ZEROCOPY: round 104, what holds NFS READs
-216a07161446e0f1dd284f2da3ccb9314c86eca0 NFSD_TCP_WRITE_ZEROCOPY: round 104, tardis2 hung with the send split
-c59f47ae01ec6979ecd08ec78e8c66ca6109152d NFSD_TCP_WRITE_ZEROCOPY: round 104, the probes of r754 to r758
-730989b8033f318eae942ce5936c6b589c81353c NFSD_TCP_WRITE_ZEROCOPY: round 104, the split again with pseudo-NMI
-2ba7c75e3a230cdd5c7931340ffcdff91860d09d NFSD_TCP_WRITE_ZEROCOPY: round 104, the pseudo-NMI boot lost port a
-4fc8947e1ca83d36f2c3fcd4122778dfd871d769 NFSD_TCP_WRITE_ZEROCOPY: round 104, the handoff for the power reset
-79f4bda91096647de824ffbe88ae4b6f13c9dc6b NFSD_TCP_WRITE_ZEROCOPY: round 104, port a dead again after the reset
-09e82a6299b552b4229aa3fc693b49aa25f58907 SUNRPC: Optionally run a connection's completions and sends apart
-526d90fffe75017973b41cb351afc94a79ee028a NFSD_TCP_WRITE_ZEROCOPY: xeu-rig, iperf-tx.sh copies and counts rings
-e669401df2401eaeca0753ee18669eca1a960d60 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig, knobs for a quick read strobe
-820990971d960036fea539bd38977423efbb18fa NFSD_TCP_WRITE_ZEROCOPY: xeu-rig, settled.sh holds EXP_RPS
-1ae30b121273f6c02793ab10d341f9bf4a3b5ddc NFSD_TCP_WRITE_ZEROCOPY: round 104, both ports on the third boot
-b249f924189a977f1857d47f1ff1aee8ac2dd5e8 NFSD_TCP_WRITE_ZEROCOPY: round 104, t2-r760, the split on one port
-b04ad1eb5f3e384e2a942d64ec01bd8028375165 SUNRPC: Do not let a split send work item finish a call still received
-c9e982610e055387e58d1745a0ac80ba264e4c62 SUNRPC: expose svc_rtc_tx_split for the KUnit suites
-4328ec38c235aa3c188be14d80055318e374c75e SUNRPC: test a split connection's handoff to its send work item
-ca649290139865cb2e2ec0ea4d551716a0c16974 NFSD_TCP_WRITE_ZEROCOPY: round 104, t2-r761 hung, the split's audit
-f426b7046c2d33b9168b45ae234e54494ed1291f NFSD_TCP_WRITE_ZEROCOPY: round 104, the one-shot set for the reset
-5856b879442e02614491fcc47595cc8740f0506d NFSD_TCP_WRITE_ZEROCOPY: round 104, the boot after the reset
-f9bc8a04e09a8a1a824acb761137de1fe0e0f657 NFSD_TCP_WRITE_ZEROCOPY: round 104, the fixed sunrpc swapped in
-3fae863b89f03752b0014ccdb5a6ecd262d06f30 NFSD_TCP_WRITE_ZEROCOPY: round 104, host down after the split suite
-33a14a1e0172cd6d7d00db13762a057c1bc17404 NFSD_TCP_WRITE_ZEROCOPY: a record that survives a hang, port b alone
-bc7dabdebc42e775b74d1e29abd6b4fe275ce883 NFSD_TCP_WRITE_ZEROCOPY: round 104, handoff for the split's teardown
-1d01a7030224d31a595c55a8ae03d31ff99d7866 NFSD_TCP_WRITE_ZEROCOPY: round 104, the boot of 19:54, both ports
-61f5713e5604d716baa00239fa5295cc43d7080a SUNRPC: Release a stopping connection's replies between two sends
-69230015f55d56192e60f98c70c4ecba1d8fd182 SUNRPC: Report an svc_rtc_unregister() wait that does not end
-813051b45f2913a419a2f8affbc003b8711537fa SUNRPC: test a connection that stops with replies still to send
-a587c15a11421243771b0ad2c8d1cc0229f43a51 NFSD_TCP_WRITE_ZEROCOPY: round 104, the teardown's code and the suite
-24590874bc318ceea4fd4449a54f6d7cc991468b NFSD_TCP_WRITE_ZEROCOPY: round 104, sunrpc_svc_rtc 50 of 50
-43832cc579f81dacf0a3f9fddcf943e347dc0c8a NFSD_TCP_WRITE_ZEROCOPY: round 104, the server put back after the suite
-9cc10caa88779f3621149c56825ea54c55ef8e6e NFSD_TCP_WRITE_ZEROCOPY: round 104, the split runs on the fixed module
-ab42ef1da832d30bcea9a0be524f29df7319817b NFSD_TCP_WRITE_ZEROCOPY: round 104, t2-r762, four connections
-63f1607fa69d76ec13e7a44e0733bbb3afb2b7b9 NFSD_TCP_WRITE_ZEROCOPY: round 104, t2-r763, twelve connections
-871770b358174b0e36c22f13022f36c106443e4a NFSD_TCP_WRITE_ZEROCOPY: round 104, nfsd's stop with split reads up
-29ba62ba32e553368b8d967426c7a18c52450eab NFSD_TCP_WRITE_ZEROCOPY: round 104, t2-r764 and where the split stands
-b45f09412883770c13985634d0ce90049fc2156b NFSD_TCP_WRITE_ZEROCOPY: round 104, the checks on the teardown module
-2c8d687677823a43e0a53e540d36a5e38446d633 NFSD_TCP_WRITE_ZEROCOPY: round 104, the checks on the teardown module
-19600c25cee177862247321a99b640f0e39f7a28 NFSD_TCP_WRITE_ZEROCOPY: relax the READ check's mark to 71.5 GB/s
-23a8b55e7aa45b1375c0a9729b7288f4836853cb NFSD_TCP_WRITE_ZEROCOPY: round 104, the split on two ports, about to run
-d47b997ca8408ae298e9e3f386fc927ce7c57183 NFSD_TCP_WRITE_ZEROCOPY: round 104, t2-r767, the split on two ports
-efd78397f86d6ab71fe2a4f4bae468deca4fe5b7 NFSD_TCP_WRITE_ZEROCOPY: round 104, the split's profile, about to run
-a386651956fcbcc05eaab7875537e067fc92a058 NFSD_TCP_WRITE_ZEROCOPY: round 104, Little's law and the split's profile
-1dc76f642cf9fa2bf1ecf1995b6b7e9a0c5b0ed7 SUNRPC: drop the split connection's cases from the rtc KUnit suite
-439eb39142ce2980e74b1b21a721ea301e20c65d SUNRPC: stop exposing svc_rtc_tx_split for the KUnit suites
-5d052bc3c7af0f4f95288228324f88b9ca177e81 SUNRPC: Remove svc_rtc_tx_split
-a1dd70a16905f03ccf9bfee4ca15548bac48b39b NFSD_TCP_WRITE_ZEROCOPY: round 104, the split dropped
-1621fc7e5e4f9bc4d9a0c05e1fa7593127e36c56 NFSD_TCP_WRITE_ZEROCOPY: round 104, the module without the split
-b70f772efbb95e118a244160f6f52afa54e10cf1 NFSD_TCP_WRITE_ZEROCOPY: the WRITE check passes at 77.6 GB/s
-32b8924319fbc1e81da94652769f34602b3b196e NFSD_TCP_WRITE_ZEROCOPY: round 104, a probe of a READ's client side
-f3def365085a08fa703175e0efd0f12fcd1ab04b NFSD_TCP_WRITE_ZEROCOPY: round 104, the READ check without the split
-54d2a5e95a7b65af0d7740d06b83c4d4ae9c72a6 NFSD_TCP_WRITE_ZEROCOPY: round 104, the client's baseline READ
-14cc01f2b28ff9d0b4a55160a3409f918969d0ec NFSD_TCP_WRITE_ZEROCOPY: round 104, where a READ waits, both ends
-edee41dc19d662d791b7056c70f06b4735b40fa6 SUNRPC: Let a run-to-completion pass receive more than one call
-201b2967cb41c7ecfded7a5072de100b2a28c7dd NFSD_TCP_WRITE_ZEROCOPY: round 104, the receive budget's A/B to run
-a5c4419693ae57df142d667824680100628ae3b9 SUNRPC: Receive one call a run-to-completion pass again
-eacfaf9bd120e4d1a70704e4c1eba7322b8587fa NFSD_TCP_WRITE_ZEROCOPY: round 104, the receive budget dropped
-babbaced9f1666bbed04be523abfe37941d5ff0f NFSD_TCP_WRITE_ZEROCOPY: round 104, the READ strobe's profile
-1eb3409e54007d6a37128ac341fac9216b19fd95 net: rx_loan: lift the READ send descriptors from sunrpc
-515b7e7cfe32f79ab11ea57f30d1bf3d9c902768 nvmet-tcp: send READ data zero copy from the region's READ partition
-54fe3d34d8f02ca31f2af4ae2b3ef7e1de52849a nvmet-tcp: size the rx-loan KUnit over-unit cases in the loan unit
-9be3cfd0e5ad3576f82f5e4ea5c8699018e62a4e nvmet-tcp: carve the region for READs on a NIC with no page_pool
-634b63d7e90d6f60897ade5d795cb7336f227c02 page_pool: count a new region's pools before it is published
-ca721cf099940ab7b6f51002c6a754cff06ac90a net: rx_loan: kunit: settle the drain kick before counting a wake
-926d4c261c5ec0e3506a5d58e03bde9c667c37ba net: rx_loan: refund what orphans kept when their region goes
-22bd02d0e3884e675f8ddc1e6b168eca78af057e net: rx_loan: give a write share back what its orphans kept
-d75dadf4394f9a9ad029a9c79af26b8b8989e321 sunrpc: svcsock: size the region share by connections, two largest READs
-284aa857fee6f0192774a2a01e4bc8c01364138a sunrpc: svcsock: an rtc attempt handed to a thread is not unconfined
-8fc62ee9e77f4be462b9608a26b8541d98326baa SUNRPC, page_pool: admit loans under the budget; fall back when empty
-233b03d6b693df239a0d72adc5c9fccc384cd30f page_pool: unslotted region pools park while their home shard is low
-00f8e1e0f66ad00f9016614ee51670aeb291414e net/sunrpc, net/core: an nfsd hold measures small request skbs
-8aa7b7e92e32e28aba5a532a62d23d456a7e85f6 net/sunrpc, net/core: release a held socket's rcvbuf lock past rcvbuf
-d72a06c3ddc9451edb9b2a39092fa681bf4a9154 sunrpc: svcsock: replay only the share waiters a return makes room for
-50df900939c4bf77b7a75f391990a579193c794e NFSD_TCP_WRITE_ZEROCOPY: round 104, David's READ confinement taken
-375545aa8422d16f444bc6af575eae58060705c0 NFSD_TCP_WRITE_ZEROCOPY: round 104, the reply pages traced
-09681514e84e5abe771db27aa7a3cc7862f681be NFSD_TCP_WRITE_ZEROCOPY: round 104, booting the kernel from the tip
-36bddea75d0ab106481d1bc3e6f88f968e24097a configs: enable RX_LOAN_TX_LINK
-15a962613cc6d9616c7a30d0a7387770d3ff9090 SUNRPC: Recycle a TCP reply's pages on the CPU that sent it
-006a7ac6f021e378ad161886eab7fce5312cd377 SUNRPC: expose the reply page recycle for the KUnit suites
-1a0f482125d19f40fb31706a3034fa32a9cb76ef SUNRPC: KUnit tests for the reply page recycle
-e7111185702decc7fa3e0f534af170be57418f6e configs: enable the reply page recycle's KUnit tests
-4c43f40e9df4e57c99fc8c1d21950a7bbdc1c500 NFSD_TCP_WRITE_ZEROCOPY: round 104, the reply page recycle's A/B
-8b4f4dc86ed6f2cc957d6c50bfea9f488cd4d10f NFSD_TCP_WRITE_ZEROCOPY: round 104, make ab-recycle.sh executable
-fe4bcf2f2cc8cdf60d80ce429bcfd9b6d1e27cca NFSD_TCP_WRITE_ZEROCOPY: round 104, the recycle loses; profile it
-6769703d25053478fafee625b214fe186a61bdc6 NFSD_TCP_WRITE_ZEROCOPY: round 104, why the recycle is slower
-a1ff273ad9da4c0709d131297b53d1f4bbb057ae NFSD_TCP_WRITE_ZEROCOPY: round 104, zero-copy skbs wait in the NIC
-c8c94ef5dfb157eea821219323955fcb6b163e43 SUNRPC: Let consecutive recycled replies share skbs
-ecdfb81e7c4be97e119b7b7a62b45f27ce2a679b NFSD_TCP_WRITE_ZEROCOPY: round 104, the NIC's queues and the chain's A/B
-901ccb85f42310eba42e48373b49200fa8719abd NFSD_TCP_WRITE_ZEROCOPY: round 104, the chain is not the fix
-8a2a87117fefaae2a202d9981e5bbe0a9b5e0610 NFSD_TCP_WRITE_ZEROCOPY: keep a read run's files, and strobe the recycle
-2165850fcffe34e35dc55ea7cb8cda0e375b98d2 configs: drop the reply page recycle's KUnit tests
-6b05594867bdbab33b11a3b5b2ca31bd0f5376d8 SUNRPC: drop the reply page recycle's KUnit tests
-abf5eb5a334b556fc367529d43a99b5bd577a635 SUNRPC: stop exposing the reply page recycle for the KUnit suites
-4d728927290716c8292f504beb49d87370f4ebc9 SUNRPC: Remove the reply page recycle
-3ae8561a1149c48ebf766043095ba890f693072e NFSD_TCP_WRITE_ZEROCOPY: round 104, the reply page recycle dropped
-b1f820691fa46d3d2d2a096f3ebe5cf4b9b6cfd0 NFSD_TCP_WRITE_ZEROCOPY: round 104, the next boot withdrawn
-9a376ce38623d9b3d429cfb005b02d1b5aaae39d NFSD_TCP_WRITE_ZEROCOPY: round 104, the SMMU is not it
-7b551d5a05f4bad20b1d3a24833373beb8ed4c09 NFSD_TCP_WRITE_ZEROCOPY: round 104, the drives do not set the READ figure
-1ad2552653cf845ee88de89a333451988f09ee1f NFSD_TCP_WRITE_ZEROCOPY: round 104, why one CPU a connection lost
-cbbc8785b0c08d1166947b710150de0b507d3d44 NFSD_TCP_WRITE_ZEROCOPY: round 104, the card's transmit ceiling to run
-f3b8f6589df6532a386c813666fbf37fc9f9dc47 NFSD_TCP_WRITE_ZEROCOPY: round 104, iperf's transmit is not the ceiling
-bc102600ffdc700981a5c006e65b3b658e513a27 NFSD_TCP_WRITE_ZEROCOPY: iperf-tx.sh sends forward with -Z on ZC=1
-2a311ad7582700dc781da8f1f6137fbe430305f9 NFSD_TCP_WRITE_ZEROCOPY: round 104, the card sends 100 GB/s
-10ed727894e1fad349c79394b851a65ff48dc0dc NFSD_TCP_WRITE_ZEROCOPY: round 104, the transmit queues' drain to probe
-6564d2486a0c1cf32915a119513788bf85e88fdf NFSD_TCP_WRITE_ZEROCOPY: txdrain.sh settles from the rig's directory
-c201c15e5332e3370796735c9d57e329d770a50a NFSD_TCP_WRITE_ZEROCOPY: round 104, where the queues' bytes wait
-6960fc709f76daba696e2465f34fc621c6e39b74 NFSD_TCP_WRITE_ZEROCOPY: round 104, the skbs' shape to probe
-58e3a67c8d2aec19c9c28a9f45517ed1e4d4b088 NFSD_TCP_WRITE_ZEROCOPY: round 104, the memory traffic beside the drain
-e8288f2e1126f65c33940839027072482959d5de NFSD_TCP_WRITE_ZEROCOPY: round 104, the queues drain at memory's pace
-246f9f08b0f9c8f99f4e56111d6ecf3bf2da5b64 NFSD_TCP_WRITE_ZEROCOPY: round 104, a lower BQL limit to run
-43105395a4f8910a1274534ceb76c0b44dcf1311 NFSD_TCP_WRITE_ZEROCOPY: round 104, BQL at 384 KiB
-cdbd4e2313c2cfdb17073643893fe00260cb2867 NFSD_TCP_WRITE_ZEROCOPY: round 104, the drives and the wire without NFS
-b6873b23ebb4178d35caf1b76d918c53b8182d2f NFSD_TCP_WRITE_ZEROCOPY: round 104, the drives and the wire together
-6bd1b2cdb9a93e17f0992642e906250627fdecb8 NFSD_TCP_WRITE_ZEROCOPY: contrast.sh caps the drives' readers on FIORATE
-70f337daff057adaf0bd58be02f3798ece4e7539 NFSD_TCP_WRITE_ZEROCOPY: round 104, both at once with the drives capped
-5634ba732ac7392ed84355457191c4249b8e708d NFSD_TCP_WRITE_ZEROCOPY: round 104, the drives capped at 60 and 70 to run
-14a21c8b16308b6d9ec6f257d0a9659c7d22b5f6 NFSD_TCP_WRITE_ZEROCOPY: round 104, memory is not the READ wall
-fae8e49382ac80eecf2ed47c6b598b267e6d1030 NFSD_TCP_WRITE_ZEROCOPY: round 104, larger per-CPU page lists to run
-ba188537a6f56ddbe10e91c28abf9c5d8fadd0df NFSD_TCP_WRITE_ZEROCOPY: round 104, N's rate follows its placement
-39839d4f33fe0342f49df72b9a820c93b7a3fedd NFSD_TCP_WRITE_ZEROCOPY: round 104, no sharing over N's spread to run
-91c2ce0bf874faf3ac6a3e22a90710f4ac10f46b NFSD_TCP_WRITE_ZEROCOPY: round 104, no sharing is not the fix
-5372aa0d428c0e8f737d1f49850db334c321b5d7 NFSD_TCP_WRITE_ZEROCOPY: round 104, where a reply's bytes wait to run
-056fbad769343b7639c46341c2231e351f86ac16 NFSD_TCP_WRITE_ZEROCOPY: round 104, each iperf connection's backlog to run
-37cceb3556a7f1aaf7e06e94166cee1b5d0f166c NFSD_TCP_WRITE_ZEROCOPY: round 104, about 3 GB/s a connection
-b59e77356d7a1c93d6c69842794b8087bd084451 SUNRPC: Do not mark a run-to-completion work CPU as a receive CPU
-4c32b59ed0a27a5387ba9fc0b3e9a1adf9093da7 NFSD_TCP_WRITE_ZEROCOPY: round 105, the READ base to profile
-e74b1165f4c6b2400d65710c59d0f57dab2f4245 NFSD_TCP_WRITE_ZEROCOPY: round 105, the base holds 112 MB at the server
-21642d2688d3cd3603eacf1f6225a2bf9f52e425 NFSD_TCP_WRITE_ZEROCOPY: round 105, the bound below TCP kept in the base
-581c41040ffba741db7d71d314cb3939e326f21a SUNRPC: Bound the replies a run-to-completion connection holds
-167f4f33145ceea4ab7d2459d5d509acfe4256d7 NFSD_TCP_WRITE_ZEROCOPY: round 105, 256 KiB below TCP, admission to run
-74c41c9016c18b1589654f785edc8ae3ec0930fe NFSD_TCP_WRITE_ZEROCOPY: round 105, the admission bound hung the host
-62baa25020df2ab422a3a96446ded6f226640ed9 SUNRPC: Release the transport when a receive is held back
-e60d6a58377e8ab7362ea4c7aefb6084f895dd39 NFSD_TCP_WRITE_ZEROCOPY: round 105, the hold-back fix built for 534
-d5c3c364e335a6254a8c84873950df5ee1356d54 SUNRPC: expose the send bound for the KUnit suites
-6ea0e91048261e692fb5567e44c2799cd76d4da5 SUNRPC: KUnit test for a receive held back on a real service
-f58f89291410db62d981f7958a8cffbf7faed7c5 NFSD_TCP_WRITE_ZEROCOPY: round 105, the hold-back KUnit case
-217ff241f6c95ca8baf63cfd98574e504d16e29e NFSD_TCP_WRITE_ZEROCOPY: round 105, the boot after the hang and the suite
-d9f0a34449c444963c7341a3759089dcfa184d19 NFSD_TCP_WRITE_ZEROCOPY: round 105, the suite took tardis2 down
-40f53397729b774b70c87a3b918db0a097555a5a SUNRPC: Release a held-back transport after the pass's sends
-e0a79d84a5358a83e5a5dcdb142996afc84b9d32 NFSD_TCP_WRITE_ZEROCOPY: round 105, the hold-back released last
-128adcaef59099e11c014bd5704853345e7be339 NFSD_TCP_WRITE_ZEROCOPY: round 105, the next boot
-09b2d0640569c245d455fda28e7d05a8e0120cd7 NFSD_TCP_WRITE_ZEROCOPY: point AGENTS.md at the next boot handoff
-1a7725d1b22d727ba48ab4a28c1c550df901fceb NFSD_TCP_WRITE_ZEROCOPY: round 105, the client cleared
-127e1adf9480010a46642abbfce2dfeefcc1e7ab NFSD_TCP_WRITE_ZEROCOPY: round 105, the A/B again with the second fix
-a65206a8b104783fc3f58b4823e328e6f88f1218 NFSD_TCP_WRITE_ZEROCOPY: round 105, the WRITE pass with the second fix
-f46a32be17c71d8e1beebb9a13bbb5bfafdfb4bd NFSD_TCP_WRITE_ZEROCOPY: keep the read check's files, and t2-r830
-9aaa5f61e2bade65a1f47df9c5174c17ebd985b0 NFSD_TCP_WRITE_ZEROCOPY: round 105, the send bound A/B, second fix
-9ea7273af18d5099c2f901aae7fc0c5c9fac361a NFSD_TCP_WRITE_ZEROCOPY: round 105, where the hold-back churn comes from
-5ed7380e7afcff1250abe368dd7a590684c6fcfb SUNRPC: Let the send bound decide a connection's write space
-835fe0bc26a76c072dd45c323b4a57256bd9dbaf NFSD_TCP_WRITE_ZEROCOPY: round 105, the write-space fix built for 534
-67f61b310e7ab9e260cad942c9385efefc6185f8 NFSD_TCP_WRITE_ZEROCOPY: round 105, the write-space fix to run
-2de7f2706df940520076d6b914cbd3f61e8ff36a NFSD_TCP_WRITE_ZEROCOPY: round 105, the A/B with the write-space fix
-5e4bf3da7ce7bf6076bd9afe25bc4acd330ec363 NFSD_TCP_WRITE_ZEROCOPY: round 105, the write-space fix in updates/
-5ab739863e06df79992454f9a0795b5ddf73afd5 NFSD_TCP_WRITE_ZEROCOPY: settle the send bound at 512 KiB on tardis2
-004a2ccea49fb86021d8ec3bf2c5cfe1af2bc0da NFSD_TCP_WRITE_ZEROCOPY: round 105, the bound settled, its passes to run
-21e252372407ac783900ba297cd31dfdf190c5b2 NFSD_TCP_WRITE_ZEROCOPY: round 105, the passes at the settled bound
-23b94f3de2020c908a944cfae3269c73542ac8b6 NFSD_TCP_WRITE_ZEROCOPY: round 106, the pending base to profile
-d7bb3ff219400e1a134cebc3616b4090d42f7076 NFSD_TCP_WRITE_ZEROCOPY: round 106, the pending setting audited
-aeeb7d29640c385bfefd1bcee299a2e96e1bf304 NFSD_TCP_WRITE_ZEROCOPY: round 105, below TCP in the last A/B table
-ce6fd598230cddb10d4acd370f9aa219e25bb71b NFSD_TCP_WRITE_ZEROCOPY: frame READ figures against fio and iperf3
-92c2f86813e70815fc651989b707853a60336bec NFSD_TCP_WRITE_ZEROCOPY: round 106, the pending base held by memory
-ced4f826d6d200b8b599b4c804420178aad5898a NFSD_TCP_WRITE_ZEROCOPY: round 106, the A/B of what the server holds
-33c91642c50d97ef0d43fe35f41aeef2f6ff1838 NFSD_TCP_WRITE_ZEROCOPY: round 106, what the whole server holds
-f79a5ab8a8bc82098a99029af006c755c862c834 NFSD_TCP_WRITE_ZEROCOPY: round 106, what waits for the NIC
-5a28a3f164bf79e8d8fd86e9c15001faa2b7a3ab NFSD_TCP_WRITE_ZEROCOPY: round 106, the profiled settled run is no match
-e0e21d30ad3ac4ff29ad1c74527cd7414a932b4f NFSD_TCP_WRITE_ZEROCOPY: round 106, ab.sh runs the settled row too
-e11cfbfc1803b8a0067df01838374a3524b93218 NFSD_TCP_WRITE_ZEROCOPY: round 106, the settled row unprofiled
-f096aa71312e569f192c67845f1b681af0895957 SUNRPC: Count a parked call's reply against the send bound
-c984628846886c6167fed55086e4866e1be8b916 NFSD_TCP_WRITE_ZEROCOPY: round 106, the promised count built for 534
-7ba8f664808f951cd85de65b453c7eb7f4d29109 NFSD_TCP_WRITE_ZEROCOPY: round 106, the promised count to run
-385df042b07d330712aa3cb377b853d529c1eec1 NFSD_TCP_WRITE_ZEROCOPY: round 106, room made for the passes
-4042d85092e5c22dcc4dd3fabcecc10222b8c240 NFSD_TCP_WRITE_ZEROCOPY: round 106, the promised count reads 75 GB/s
-d93fb5695a814c8906450f325089c7ba784272b3 NFSD_TCP_WRITE_ZEROCOPY: let a write run keep the files it overwrites
-2cf2ad6d556d165388a5f7b009ecc6d687ee0f88 NFSD_TCP_WRITE_ZEROCOPY: round 106, the sweep above 1 MiB to run
-fa7a5793ababa6f34c15ab41f7590c5235c0a8f5 NFSD_TCP_WRITE_ZEROCOPY: round 106, 1.5 MiB reads 79 GB/s
-8a8f61a6dcdee5dc0c83b675239539b816e81daf NFSD_TCP_WRITE_ZEROCOPY: round 106, 1.5 MiB repeats at 78.88 GB/s
-5c005a089687121a835ceb3323cd0326907d78ba NFSD_TCP_WRITE_ZEROCOPY: round 106, the passes at 1.5 MiB to run
-44f5a5f49d5c604c858f55e728c52ff45d21d08c NFSD_TCP_WRITE_ZEROCOPY: round 106, both passes at 1.5 MiB pass
-8de8724af90dcba66579814467b6422ea098eb2f NFSD_TCP_WRITE_ZEROCOPY: settle round 105's base and the 1.5 MiB bound
-eb62fc652d5fb3a12fe1de9430a94322e926159a NFSD_TCP_WRITE_ZEROCOPY: round 106, a profile at the new setting to run
-c77b42bda63588d267c339f4c18cb7ae6b83e147 NFSD_TCP_WRITE_ZEROCOPY: round 106, the profile puts the limit at client
-ac4501b5ef9be70b0e4985c6d7f8387af09af204 NFSD_TCP_WRITE_ZEROCOPY: round 106, the handoff
-c294435fe64485d5fa24c7bcb17d153d617f1304 NFSD_TCP_WRITE_ZEROCOPY: round 107, the client receive profile to run
-d0bfc229ef88aed59d5beb010ca6debf6031fb10 NFSD_TCP_WRITE_ZEROCOPY: round 107, the client copies from DRAM to DRAM
-cdc6bb7b68a7a724afdcb308ab7d29314e1ad2d9 NFSD_TCP_WRITE_ZEROCOPY: round 107, fio on io_uring at the client to run
-3becf6aaf68922aa7bb32d851d6c431823102af6 NFSD_TCP_WRITE_ZEROCOPY: do not count the client's iowait as busy
-3677db133b364d0cab23857d46415f90023b69e7 NFSD_TCP_WRITE_ZEROCOPY: round 107, io_uring with fixed buffers reads 80
-953be7f68c903b939c681a13cb0325bc32538689 NFSD_TCP_WRITE_ZEROCOPY: round 107, io_uring with fixed buffers again
-78edac235094f5fd5b146ba58f9dd13aa04d281b NFSD_TCP_WRITE_ZEROCOPY: round 107, io_uring with fixed buffers repeats
-e97cc32aedb26784e74f75e87f21d1ed880777f2 NFSD_TCP_WRITE_ZEROCOPY: round 107, the READ pass on io_uring to run
-72916d38329059c57248e83cf32d07b7d8a4e83d NFSD_TCP_WRITE_ZEROCOPY: round 107, the READ pass on io_uring: 80.39
-16595ff575e87a11112f67ad2b599bb54b8d09d2 NFSD_TCP_WRITE_ZEROCOPY: the READ pass reads on io_uring, fixed buffers
-3b085872a2fd8276426b382807acc3388c671e75 NFSD_TCP_WRITE_ZEROCOPY: round 107, the WRITE engine A/B to run
-f508f0eea3a5723f953d475d595364a757ddeebc NFSD_TCP_WRITE_ZEROCOPY: round 107, the drives hold WRITEs, not the engine
-14b51544e75ab048d20593b6e24ad6d3bf9652a1 SUNRPC: Declare the rx target hook outside the KUnit block
-43d8f6982cfee635ee2ad4de266a5a90f8ba9d72 SUNRPC: Count client calls per CPU, as plain increments lose counts
-00b54d0ddf7eaa3d372f6158a367ce97ba11f222 NFS: Count the client's calls per CPU
-1f5e695c481a0e8f2fadcff7e71b7c445d089ec5 SUNRPC: Let rpciod run unbound again with rpciod_per_cpu=N
-fdc2fdb5ad493947e98b8d002d7ea5f5bb5cd3d7 SUNRPC: Do not rewrite AUTH_UNIX's reply sizes on every reply
-123cae1c845c95bb291f341e79f899231d0e71ab NFS: Keep the attribute generation counter on a cache line of its own
-29dbcf019bd1be93ed3f8d23454ea067f8a045c3 SUNRPC: Find the round-robin cursor's place without walking the list
-72ecccc8d14b0ae3392ff953be7e89983971ba03 SUNRPC: Stop a transport's idle timer only when it is pending
-abf1e76c0f7af431dd1f3761c42d3fe549c9e760 SUNRPC: Find a request awaiting its reply by its XID's low bits
-abfd3d7e2a0d86cfe2228f0a8a28f00a06d7bac0 NFS: Set a new pgio header's flags without atomic operations
-013e7f60f76ef7520269f5e058442b6b23958bde NFS: Take the attribute generation from the monotonic clock
-57a06fe8735a5a7fb5bdaa6f73ac7fda9c5cafbc NFS: Batch an O_DIRECT READ's pages into one header over RPC
-7c7bfe336ba3c85260c4bc2091c43f55464ce235 NFS/localio: Gather a batched direct I/O's pages across bvec segments
-1c82e313072b971d0a95e75531f98ce9bf6079ce NFS/localio: Describe batched direct I/O without "scheduler"
-2ec5337d74b625e0167c4ef38a41bb82c2bf2d80 NFS: Batch a NOWAIT O_DIRECT READ from a bvec
-304c3539187ba32015a2f4a9f6b850b0d26d5838 NFS: Do not batch a direct I/O of one page
-9be896a0b58d3404d1386f860bcc611679dcdae3 NFS: Extract a batched direct I/O's pages without a reference
-dfdb3347ad49cf0de8e52767ef3236d6da428260 NFS: Batch an O_DIRECT WRITE's pages into one header over RPC
-d270080697cedf990a8f9aefe07b4760c7500006 NFS: Complete an O_DIRECT READ without a trip to nfsiod
-0f6ae4d57d3785b4f62329fcdd69347b978c8aff pNFS/flexfiles: Complete an O_DIRECT READ from a DS without nfsiod
+ddde0cf16773d736c12e1b59104f2aeb5a0fec24 NFSD_TCP_WRITE_ZEROCOPY: round 137, the profile at iodepth 96
+1dd4bd53cf3bacfbcfe7cc3746bd0d84490b7aa1 NFSD_TCP_WRITE_ZEROCOPY: round 138, the client's iostats per CPU: plan
+83ced272759d2823b5648326cee227147fd33560 NFSD_TCP_WRITE_ZEROCOPY: round 138, the A/B and passes
+fc66d8c04c0a796a60f2793c88327ff97f7f932d NFSD_TCP_WRITE_ZEROCOPY: round 138, P's READ pass again and a profile: plan
+c2e9621f25a0bc8dbc6583c0097485f15d0c51d8 NFSD_TCP_WRITE_ZEROCOPY: round 138, P's READ pass and profile
+9e1a8b3140a4dffdb747564aa0728bab26f3c619 NFSD_TCP_WRITE_ZEROCOPY: round 139, the client's cross-CPU handoff: plan
+31a1e93e3ea05e19879b75e18c1daf1828e552ad NFSD_TCP_WRITE_ZEROCOPY: round 139, the trace
+619f7475b55d629cfb447d4d34150c3409458544 NFSD_TCP_WRITE_ZEROCOPY: round 140, completing in the receiver: plan
+4892a613f909098998c0dfc80db96964253c5dce NFSD_TCP_WRITE_ZEROCOPY: round 140, the runs: not on these READs
+5f9d1566b972224e2422d70c41253427c965ec15 NFSD_TCP_WRITE_ZEROCOPY: round 141, round 140 with its own mark: plan
+c9ab615b18fd9a99ce21f893da3ebd9ec319e851 NFSD_TCP_WRITE_ZEROCOPY: round 141, the runs: on the path, no gain
+3173fb03edca819ff7ce301c7841e837983c86dd NFSD_TCP_WRITE_ZEROCOPY: rounds 140 and 141 dropped: the lessons learned
+e5aef6f25407f7802fd99cef479eab0b2a27eabc NFSD_TCP_WRITE_ZEROCOPY: round 142, the client's CPU a READ: plan
+75311bac9a9338a9af5327e801d9ea054a3e958e NFSD_TCP_WRITE_ZEROCOPY: round 142, the profile
+3c7a79fc1d6a51acf08c29471dce2a2a27463897 NFSD_TCP_WRITE_ZEROCOPY: round 143, the xid hash: plan
+552448673d8aa978e240eb194900b6140534f7f4 NFSD_TCP_WRITE_ZEROCOPY: round 143, the runs: no gain
+f33155ca9a5993a73786846210110ab9133b21b5 NFSD_TCP_WRITE_ZEROCOPY: round 143 dropped: the lesson learned
+eaf2cbb8adffbdf4f6039328f28eca5f738dd6b2 NFSD_TCP_WRITE_ZEROCOPY: round 144, the client's misses by line: plan
+d083def8334b5a21ce62fd99f7b099b55bc50894 NFSD_TCP_WRITE_ZEROCOPY: round 144, the misses
+1eaa4148d0882d710ead8c2b198a984a4f2b24bf NFSD_TCP_WRITE_ZEROCOPY: round 145, the two global lines: plan
+54e023da31d75a209225586cf3aed8a737a4e687 NFSD_TCP_WRITE_ZEROCOPY: round 145, the runs: 0.55 us a READ less
+e85b2ada91c20bbbaa3be56101839b7e7a59dce6 NFSD_TCP_WRITE_ZEROCOPY: round 145's fixes in the client's updates/
+6a0cfb4d7078fdc4408ceb2f4062b65d84376930 NFSD_TCP_WRITE_ZEROCOPY: round 146, the round-robin walk: plan
+e3860513bca873d6aefd03cf54d19121026e379b NFSD_TCP_WRITE_ZEROCOPY: round 146, the less loaded of two: plan
+6fc27b5e8841e6aa72b6be7a9e1d76c7e274a65d NFSD_TCP_WRITE_ZEROCOPY: round 147, the server's spread: plan
+5ec9a8301e0528dc84f76ab8997d71cbb86ebcc0 NFSD_TCP_WRITE_ZEROCOPY: round 146, the WRITE pass again, queued
+043158601b39d591013a8d256e0ac3a1c08a5041 NFSD_TCP_WRITE_ZEROCOPY: round 147, the server's spread: the run
+41d4df5ce2cdccfb704e5bd1b0ad4f00470b22f9 NFSD_TCP_WRITE_ZEROCOPY: round 148, nconnect 16 against 12: plan
+dd9c1fe7f357cc58e2454b949a72d00aa74bde94 NFSD_TCP_WRITE_ZEROCOPY: round 146, the less loaded of two dropped
+7eea398319dd639a6ae43d8084e4b0d85587dfa0 NFSD_TCP_WRITE_ZEROCOPY: round 149, the round-robin array: plan
+f1abea3585ef825518aaa6e8ba76697b0f64dd57 NFSD_TCP_WRITE_ZEROCOPY: round 146, B's WRITE pass beside it
+5538e721a5e008747f17abd5f5ebdfcf579a1267 NFSD_TCP_WRITE_ZEROCOPY: round 150, the server's CPU a READ: plan, SPE
+3a5ae3079f76d723be3dab0b66c4ed588de11489 NFSD_TCP_WRITE_ZEROCOPY: round 150, no SPE: the core's miss events
+9af158a0033e6208c01f95866fe814d8716992d5 NFSD_TCP_WRITE_ZEROCOPY: round 150, one perf record an event
+886380cc812909e0a110869ac615e745a566d5d4 NFSD_TCP_WRITE_ZEROCOPY: round 149, the array kept, in client updates/
+4a327b6c4058fa43cd2e13aa245c271511163757 NFSD_TCP_WRITE_ZEROCOPY: round 149, the READ pass
+ccd4ec36811db249834334592dbc1f37535bca6d NFSD_TCP_WRITE_ZEROCOPY: round 150, the server's breakdown
+60fdf9049c2cf394ae857856b34ac040537ff137 NFSD_TCP_WRITE_ZEROCOPY: round 151, packets a READ
+2825e549e2601eed8f52190e51f99991d5c690b8 NFSD_TCP_WRITE_ZEROCOPY: round 151, the packet count
+ea1caec218b960d478e18b7d12a08ee8980f2b4d NFSD_TCP_WRITE_ZEROCOPY: round 152, softnet by CPU group
+8e721207dd7c95242480b50108f186491beac1cd NFSD_TCP_WRITE_ZEROCOPY: round 152, the RFS hop; XSIGHT-FOLLOWUP X9
+951a84f6ca0c9005d1adc5bdf6761a992df476b5 NFSD_TCP_WRITE_ZEROCOPY: round 153, xeu's paired NAPI and 8 rings
+930f39ce0bb88cafd2910af1849e4996d46d2ade NFSD_TCP_WRITE_ZEROCOPY: round 153, IOPS only, no passes
+22cafffd2da012856ce467156145cd85d327454a NFSD_TCP_WRITE_ZEROCOPY: round 153, xeu_release reads rpm's status
+97cdde2429983a7d933ce78d8c946e79946d7d58 NFSD_TCP_WRITE_ZEROCOPY: round 153, B on Release 17; rings per second
+9f22b84026370b38807d20d110c84831fd04474e NFSD_TCP_WRITE_ZEROCOPY: round 153, the 8-ring arms at 8 x 64
+dd8bdbdab8a6dd507a98ea0d21d0c59e9addf76c NFSD_TCP_WRITE_ZEROCOPY: round 154, no spill onto the ring CPUs
+218b99e9fcc0693217288728d729084ef968ade6 NFSD_TCP_WRITE_ZEROCOPY: round 153, no CPU saved by 8 rings or pairing
+c1badec4f214d9a3fe06692088ee79c533fe1857 NFSD_TCP_WRITE_ZEROCOPY: drop xeu Patch16, round 153's lesson kept
+d5dad508ebbf39023120e219daaf816547e1b217 NFSD_TCP_WRITE_ZEROCOPY: round 154, no spill saves 1.05 us a READ
+f2f8ee6bc3000471b5b062815da97db224b0a4db NFSD_TCP_WRITE_ZEROCOPY: no spill in IOPS runs; round 155 placement
+959432417f2b424fc5722f5ee8856690ab7894b6 SUNRPC: Drop the rtc balance's spill onto other CPUs
+b5275f58990085650c8006f279181f5d66f7be21 NFSD_TCP_WRITE_ZEROCOPY: the spill's code dropped at the tip
+8e0e6f2ba4852c4dfa92ee07f631625c837c1392 NFSD_TCP_WRITE_ZEROCOPY: round 155, four connections never placed
+34545376c0b4d39f7a6b4d9be165d3e7f8a789cc NFSD_TCP_WRITE_ZEROCOPY: round 156, each connection's path
+facea1256f194c3d960dc2c121a375c8ab62deba SUNRPC: Run a moved rtc connection's work item on its new CPU
+59ee989000b1c3baafe7284ce8150e9c929f1720 NFSD_TCP_WRITE_ZEROCOPY: round 156, a moved connection stays behind
+5245d493bf04b3635fae170047ff75ffa370e49a NFSD_TCP_WRITE_ZEROCOPY: round 157, swap in the rtc move fix
+0a5d59992a22cbe12003983cfa9d93cb9b10e0a2 NFSD_TCP_WRITE_ZEROCOPY: round 157, the move fix's passes
+7e8a311a5e93cb3b15760ae47d886ab781332a05 NFSD_TCP_WRITE_ZEROCOPY: round 158, IOPS with the rtc move fix
+91e4f5e461c77d7f7f40579c703dd3ff585b9994 SUNRPC: Place an rtc connection on a receive outside softirq too
+93cae991406d6224bfd25749ea42c72bb6e21509 NFSD_TCP_WRITE_ZEROCOPY: conn.awk names never-placed connections
+87c38f3177228b1b3b5cf6df30b04405b4954fab NFSD_TCP_WRITE_ZEROCOPY: round 159, both rtc placement fixes
+43b5df09fc9467a12af508cf3505b3b96f88d79e NFSD_TCP_WRITE_ZEROCOPY: round 159's results, both rtc fixes kept
+3c816dc3fbc8c822a1b2a889c34dd7aa2795adea NFSD_TCP_WRITE_ZEROCOPY: round 160, the server's CPU a READ by stage
+8688eb4de01fa012b1243da9d0d31d42a9565537 NFSD_TCP_WRITE_ZEROCOPY: round 160's profile, t2-r1231
+e2fcdb3d68490fade83171df4dbd908d9db7d6ec NFSD_TCP_WRITE_ZEROCOPY: round 161, the client's CPU a READ by stage
+4a42bccc0a256ae7aab315fe46ddd3911c61f6de NFSD_TCP_WRITE_ZEROCOPY: round 161's client profile, t2-r1232
+6217fd2f62aa17e8fbc2806f05666ca02c40c049 NFSD_TCP_WRITE_ZEROCOPY: round 162, the client's slot table A/B
+a69d0848e304ad2c3794b2faee1d870d2b66173e NFSD_TCP_WRITE_ZEROCOPY: round 162, preallocated slots gain nothing
+47bd528b5974c25341ca0097199fc9d08c1f3546 NFSD_TCP_WRITE_ZEROCOPY: round 163, the client's idle timer A/B
+fdc9a4b024b4b756901704bf684816bd9fa9dcb8 NFSD_TCP_WRITE_ZEROCOPY: round 163, the idle timer A/B and passes
+4f94a35017a4498f2165cd80ebf77c3a17f70317 NFSD_TCP_WRITE_ZEROCOPY: round 163, the idle timer change kept
+54961d6e268dd3dc07dc2ff5a0bff6b5b924a766 NFSD_TCP_WRITE_ZEROCOPY: the client's updates/ with the idle timer
+f7d34caaf78fb1e8daaf8f02ebf677f2922079b6 NFSD_TCP_WRITE_ZEROCOPY: round 164, the client's XID table A/B
+12e4745200e37187077b21b90e749ed7450722ce NFSD_TCP_WRITE_ZEROCOPY: round 164, the XID table kept
+abdba1285e0000da7031b5fe1ac3dd2775345f22 NFSD_TCP_WRITE_ZEROCOPY: round 164's passes; the client's updates/
+819957a74f562e4268766355ed8381f96c8a41c9 AGENTS.md: the client's updates/ with round 164's XID table
+c3706746058e71612571a481f525d05665d94e44 NFSD_TCP_WRITE_ZEROCOPY: round 165, the server's network by path
+32f98cd73094198d0c5de43bd89c1292687ff38c NFSD_TCP_WRITE_ZEROCOPY: round 165's network profile, t2-r1253
+d840fb9a3423b20022deb7197b6227fd6873a41f NFSD_TCP_WRITE_ZEROCOPY: round 166, autocorking and TSQ A/B
+9813e0ab816f292a590d6298a663ed16e5357816 NFSD_TCP_WRITE_ZEROCOPY: round 166 (a), autocorking off, t2-r1254-1259
+463acbe09283271a20f74a1811b4e4ebe611b04d NFSD_TCP_WRITE_ZEROCOPY: round 166 (b), the reply's page kept, A/B
+550a6e21925fcf40a6ba7474e30b89ccbfa9d618 NFSD_TCP_WRITE_ZEROCOPY: round 166 (b) dropped; (c) rings on nfsd CPUs
+353582b94049ca1893c0a1e7e84acf9f0fc33f0c NFSD_TCP_WRITE_ZEROCOPY: round 166 (c) dropped, t2-r1266-1269
+e4a9b9cce1c3435416bdc5b158c612595a143072 NFSD_TCP_WRITE_ZEROCOPY: settled-iops.sh holds tcp_autocorking at 0
+4ba15e56c68d13155e05224e5b4e39de41935927 NFSD_TCP_WRITE_ZEROCOPY: round 166, an IOPS run with autocorking 0
+6d399029b12efb319deaa1b03beeee4035bc3843 NFSD_TCP_WRITE_ZEROCOPY: round 166, t2-r1271 with autocorking 0
+9fd956986dec25ddfa9b2233cb773d2052dd3daf NFSD_TCP_WRITE_ZEROCOPY: round 167, the READ's cost with autocorking 0
+bc0f9a836e610d8a6bc8fb35bcc7c65a550c1a77 NFSD_TCP_WRITE_ZEROCOPY: round 167's profile, t2-r1272
+ccd60f0c2469c42dbb626a92139717bf31c59cc5 NFSD_TCP_WRITE_ZEROCOPY: handoff for the reboot onto 5dff696
+876dd2690554c409ec912cf11eb9f6f2a08ee30a AGENTS.md: point at the handoff for the reboot onto 5dff696
+d649f4af73259d13363f12ac426a9d204200f8e5 NFSD_TCP_WRITE_ZEROCOPY: round 168, the client on build 545
+494b5c27c9d5fd4f9b48e8c830144f3159e57d66 NFSD_TCP_WRITE_ZEROCOPY: round 168's passes and IOPS run, t2-r1273-1275
+3d7c4a21a9cfeac33457604a68e61967286364ce NFSD_TCP_WRITE_ZEROCOPY: the handoff before the server's boot into 545
+6d940a82ec83febff793cab24f28580cbd29341a NFSD_TCP_WRITE_ZEROCOPY: build 545's first boot lost port a
+f0fb0ece256d4f7eb0527ecb6dbee3a872310daf NFSD_TCP_WRITE_ZEROCOPY: build 545's second boot lost both ports
+b569785e89652f49fcea7ad9a0688a23745c1af8 NFSD_TCP_WRITE_ZEROCOPY: build 545's third boot lost both ports
+bd9cef12d5d9c55cfb8588c2fd690531ff2f2d75 NFSD_TCP_WRITE_ZEROCOPY: build 545's fourth boot lost port a
+606c7a9a726f731e7166ad8f661d991e65828a88 NFSD_TCP_WRITE_ZEROCOPY: build 545's fifth boot lost both ports
+21641b87ed64a8f12566db4da1021c62922faff1 NFSD_TCP_WRITE_ZEROCOPY: build 545's sixth boot lost both ports
+65088a7066680e60056d20d626946de87cf42112 NFSD_TCP_WRITE_ZEROCOPY: boot tardis2 into build 541 again
+d8c4aaafe09e9f617600af93a5d92518ecd671d6 NFSD_TCP_WRITE_ZEROCOPY: build 541's boot has both ports
+b15fc219d1b62d27b8f7e133216b3e17b5c09482 NFSD_TCP_WRITE_ZEROCOPY: 545's dead ports, and round 169's passes
+0f6174d0d20fa29807f1bc27bdcb840cf2a2cf3b NFSD_TCP_WRITE_ZEROCOPY: round 169's passes on build 541 again
+5910f8f5344f3114c5dd9dd5d99290de5e0c1f40 NFSD_TCP_WRITE_ZEROCOPY: a second IOPS run for round 169
+d858f28f4ca9091a13bce8d6213c786726cdf5b5 NFSD_TCP_WRITE_ZEROCOPY: round 169's second IOPS run reads 3.43 M
+cf556299b1fd2c5fd8025e84c39c46b7d170cc31 NFSD_TCP_WRITE_ZEROCOPY: boot tardis2 into build 545 again
+63a16003b0331b5722d28854e89f114a3d62ff43 NFSD_TCP_WRITE_ZEROCOPY: 545's seventh boot has both ports
+5846ae4acb14ead6f980b91373a66ed763323dd8 NFSD_TCP_WRITE_ZEROCOPY: round 170, the passes on build 545
+75c68ac4fc54f0da6999783a74c4fdd0b10757e5 NFSD_TCP_WRITE_ZEROCOPY: round 170's passes on build 545
+6c6c3c00aadbbe3f7ece454a9c4f205982a8649d NFSD_TCP_WRITE_ZEROCOPY: round 171, profile both hosts on build 545
+83e3055b2eeb9be4f05c3ab9e93459c1a19a2c92 NFSD_TCP_WRITE_ZEROCOPY: round 171's profiles of both hosts
+6cd6da8d115ce9c359b4bba96ccd351d632b7906 NFSD_TCP_WRITE_ZEROCOPY: round 171, what the per-CPU counters cost
+8b86adb84b946abcf3aa2fbdfef1e3f16220143b NFSD_TCP_WRITE_ZEROCOPY: round 171, the counter conversion not pursued
+63035ea1a3f7047ef9a73c7a3dc23679e423fb27 NFSD_TCP_WRITE_ZEROCOPY: round 172, count the reply's TCP sends
+edd8a48862c38b50c261257b1437ff24beed0692 NFSD_TCP_WRITE_ZEROCOPY: round 172, what the reply's TCP send does
+5e2fb011e661658a0daedf28f1887bf3878036d1 SUNRPC: Send an rtc drain's replies in one sendmsg
+e24463b44045e598e117dc8ec3b5c90ba8e6d783 NFSD_TCP_WRITE_ZEROCOPY: round 172's A/B of one sendmsg a drain pass
+aa2344589adb3667f5c3d48f4089d20dc68d999f NFSD_TCP_WRITE_ZEROCOPY: round 172, the stack with the region guard
+36b7eebc3827e0dccebb4123a0cad84b310d7bde NFSD_TCP_WRITE_ZEROCOPY: round 172, a second B/X set
+cf902820095d8b5d568292ea8a1661f6372d5187 NFSD_TCP_WRITE_ZEROCOPY: round 172, what flush_dcache_page costs
+972b0ace5fd0b74dbb46a172b4b1bca0f7812389 NFSD_TCP_WRITE_ZEROCOPY: round 172's A/B, one sendmsg a drain pass
+26ec0db68ee3810fe6948fc5e0aea2571c5a5797 NFSD_TCP_WRITE_ZEROCOPY: round 172 kept, chasing X's slow runs
+587c81c8b91305dcf6fedc3d3be0d8a70b53e83e mm: Add flush_dcache_needed()
+33acef38da8e79496581a40bcac63f27fde70384 arm64: mm: Make flush_dcache_page() free when I/D caches are coherent
+54342850336599c1fe438ea48e6dd8c2fa7b646b NFSD_TCP_WRITE_ZEROCOPY: round 173, arm64's PG_dcache_clean
+71604a38c3937b6fa503318f5a381978cbb3681b SUNRPC: Skip the receive loops that only flush when flushing is free
+6f9d89539fefb60f886f5e71177ed5ec4b009906 NFSD_TCP_WRITE_ZEROCOPY: round 173, SUNRPC's wrapper first
+b7b8ca0928948a1e37b8f0a6f0922f5d6edc51ee NFSD_TCP_WRITE_ZEROCOPY: round 172, what the slow X runs are
+c8e35db39b13bfe4c9e4855ac2f7fd3b9163f8c5 NFSD_TCP_WRITE_ZEROCOPY: round 173's SUNRPC A/B, about to run
+bd4a7fcdc774d9a44b7f41b9af81083938bb7d77 NFSD_TCP_WRITE_ZEROCOPY: round 173, the scope of the kernel change
+39bb473c37bc933eab663c64f6101deb6fc1f0ee NFSD_TCP_WRITE_ZEROCOPY: round 173, the inline wrappers
+29b8d0fc2a0d023a840368116863639ccd2c7fd0 NFSD_TCP_WRITE_ZEROCOPY: round 173, the loops that only flush
+3705531b957bffaa35a2a1c63e5d629bf884fc26 NFSD_TCP_WRITE_ZEROCOPY: round 173's first A/B, cut short
+1646321300dae6659cec0caed1eb470c5e20c393 NFSD_TCP_WRITE_ZEROCOPY: round 173 restarted on the loop skip
+71c54582bb4edf6d633a21a2d78e712903f11bfa NFSD_TCP_WRITE_ZEROCOPY: round 173's A/B on the loop skip
+6565c8a59b570fa1c6777062a7eb9e7d12b682de NFSD_TCP_WRITE_ZEROCOPY: round 173, the push-down built
+aa0dcd8d5e5a06f689be6fb92db0a8ca7d1ba430 NFSD_TCP_WRITE_ZEROCOPY: round 173, the whole kernel builds
+acdf5204040435d6d44cc927a4563db4985ee0dc NFSD_TCP_WRITE_ZEROCOPY: round 173, folded into one arm64 patch
+1968254a82291478ebce1c0d582a39f3d17fe870 NFSD_TCP_WRITE_ZEROCOPY: round 173, the tree cleaned up for gitlab
+8d496f3613d0beaf19eba96b811d68c5e5785476 NFSD_TCP_WRITE_ZEROCOPY: handoff for the reboot onto ee747d2
+391ca922588b9bdcdb3eeb27524f5bc64135e3f5 AGENTS.md: point at the handoff for the reboot onto ee747d2
+0fea89cd4394cca536ddb42a51028464c48e88fe NFSD_TCP_WRITE_ZEROCOPY: build 546's first boot lost port b
+72abedf40c8ae811ecb44369321ffd96ca70714b NFSD_TCP_WRITE_ZEROCOPY: build 546's second boot has both ports
+4bfdf7e920f2c8a595e5df970a6f7593b219beae NFSD_TCP_WRITE_ZEROCOPY: round 174, build 546 brought up
+52c6dbbee00a9a7a041b1561461c9755c10c3dbd NFSD_TCP_WRITE_ZEROCOPY: round 174, the IOPS runs with the passes
+453bce529d9c0369774dc70745ae2dfde6879ab9 NFSD_TCP_WRITE_ZEROCOPY: round 174, one IOPS run at the end
+483d64582d73c6254636f2d00fc2f06199f9ccc9 NFSD_TCP_WRITE_ZEROCOPY: round 174, build 546's passes and IOPS run
+f396fc1bd91312a03b3db1123482f2ac596f3506 NFSD_TCP_WRITE_ZEROCOPY: round 174, a second IOPS run and a profile
+569d6d5c3653347b1d4f12d835cd66568a665035 NFSD_TCP_WRITE_ZEROCOPY: round 174, profile the client too
+12a153ba70e89ecd0933dfa7ff48db9d912d5135 NFSD_TCP_WRITE_ZEROCOPY: round 174, profiles of both ends on build 546
+e25f1f46e7daa93ab7ac0c88252bd43088b9908f NFSD_TCP_WRITE_ZEROCOPY: round 175, XFS's inode locks on a READ
+2e93dc3c85f2c93ca967e5337ca5881bd19c7b45 NFSD_TCP_WRITE_ZEROCOPY: round 175, swapfiles read IOMAP_F_DIRTY too
+abea6afcbdeb1584c4a35e4f54ce84913327a041 NFSD_TCP_WRITE_ZEROCOPY: round 175, the locks' misses
+88d88457d181f4711887f83e75d031e49690b034 xfs: do not take the inode log item's lock to map a read
+dba1621b0b5309b2966a8cd6f117d1adcdfba8af NFSD_TCP_WRITE_ZEROCOPY: round 175, the A/B of ili_lock on a read
+bef2bec8cf1c164275a944e831f770308829b493 SUNRPC: Test flush_dcache_needed() before calling svc_tcp_flush_pages()
+515dce16652b8b4ea1dc86f4ee57ac0c370bcf2c NFSD_TCP_WRITE_ZEROCOPY: round 175, the one-shot armed
+ce516d2cc35f0aa6ef6a0b5a22a9d58e3f782bc9 NFSD_TCP_WRITE_ZEROCOPY: round 175, the sunrpc.ko in updates/
+314036981c7e7824cd0f053779cdd0ff87acf27a NFSD_TCP_WRITE_ZEROCOPY: round 175, the sunrpc.ko swapped in for IOPS
+669c97f8cac9ae65756fb26fd610678525d36b0c NFSD_TCP_WRITE_ZEROCOPY: round 175, t2-r1335 on the new sunrpc.ko
+f651d16704a1ea74db03da5af485371749799b78 NFSD_TCP_WRITE_ZEROCOPY: round 175, two more IOPS runs on the sunrpc
+21868a420c94ca4b529e92326c4740679506e303 SUNRPC: Test flush_dcache_needed() before calling xs_flush_bvec()
+a4521589b2e43ab30696c1122d42e09c2e7da868 NFSD_TCP_WRITE_ZEROCOPY: round 175, three runs on the swapped sunrpc
+4ebbe26c60b481d308f064d8477148c946b789d0 NFSD_TCP_WRITE_ZEROCOPY: round 175, the modules rebuilt with gcc 14.4.1
+07e9737e8f4ce84616c5ed93e48c43fdb9414675 NFSD_TCP_WRITE_ZEROCOPY: round 175, IOPS on the gcc 14.4.1 sunrpc
+556c5654909dfe86877821e9997637b2bec8db75 NFSD_TCP_WRITE_ZEROCOPY: round 175, XFS's inode GC on a ring CPU
+bd72666e58cdd2fea749e3c1d55dd2b175ebe35a NFSD_TCP_WRITE_ZEROCOPY: round 175, sync -f does not wait for inodegc
+dc20a874d05e7d203078c72141d4640452591146 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh keeps the placement's bal files
+2450e65e32fde14005454a5e209bec84cf370ee2 NFSD_TCP_WRITE_ZEROCOPY: round 175, the inodegc trace
+47b41fff96c1c7f1b7f692aab2e46f4ecb58c7cf NFSD_TCP_WRITE_ZEROCOPY: round 175, the slow runs' records
+82c878d814e04b1670f7f3d0fc241772697d5cb7 NFSD_TCP_WRITE_ZEROCOPY: round 175, the trace finds the fh borrow sweep
+f14b1625d35720b2c7fd0716c799c780de738929 NFSD_TCP_WRITE_ZEROCOPY: settled.sh puts unbound work on nfsd CPUs
+fd1b90037fb0f6594b4c4e52e149320cc7e9d14c NFSD: Hand the sweep's unlinked file handles to the nfsd threads
+3b21723da942bcef43f89c00530244209fed4352 NFSD: Share the dispose list helpers of the file cache and fh borrow
+2379b1750a3e7834f076215923bbf0227ccec1b8 AGENTS.md: one change to a commit, within a group too
+3854d795cb7e5ce48f51e9be3172ed648a12f764 NFSD: test the sweep's hand-off of unlinked files in the borrow suite
+dc03a424a4f8061fb7cab7a7cb524552607e8d8d NFSD_TCP_WRITE_ZEROCOPY: round 175, the fh hand-off and its commits
+7bb93c9beadc49c0262eac9c76d5abeb55078a08 NFSD_TCP_WRITE_ZEROCOPY: round 175, the new nfsd.ko in updates/
+8a4739204bd24fc0ad758bf90898dc9780d63bb3 NFSD_TCP_WRITE_ZEROCOPY: round 175, the xfs entry default, the suite
+ea2fa8c2e812d0575b851ec6d07e60224ad19c43 NFSD_TCP_WRITE_ZEROCOPY: round 175, the export borrow suite passes
+ed6f61a4cb7e0d445ab648ff8372b7ecac5ce222 NFSD_TCP_WRITE_ZEROCOPY: round 175, three IOPS runs on the new nfsd
+d2715d9655979b51d2bac683253cef16450379fb NFSD_TCP_WRITE_ZEROCOPY: round 175, the three IOPS runs
+7da4c073cc8ab31590a95ac7dd58b15a4eb27da5 NFSD_TCP_WRITE_ZEROCOPY: round 175, IOPS runs that delete files
+2bd4a3926c3af704b813f77ade57d867852ac1f6 NFSD_TCP_WRITE_ZEROCOPY: round 175, the runs that delete files
+94046d1ba51cd41e82ac30f4dac5b8c9a3532a91 NFSD_TCP_WRITE_ZEROCOPY: round 175, the handoff for the xfs boot
+584991d420176b48cc0a7ca9f3d51433d599c714 NFSD_TCP_WRITE_ZEROCOPY: round 175, the xfs175 boot's outcome
+eb8ef580006801a8949849a27c4b9b96c4e0cb46 NFSD_TCP_WRITE_ZEROCOPY: round 175, ab-ili.sh's first five runs
+f6190a002f1459ff38f783354f7e5b5dcfbb8e1a NFSD_TCP_WRITE_ZEROCOPY: round 175, profile-y.sh
+d725102d861f2d0c15a6354d97acbf2a1615881f NFSD_TCP_WRITE_ZEROCOPY: round 175, ab-ili.sh's t2-r1356
+cad22d8fa0703b017797971286410840e244a2ac NFSD_TCP_WRITE_ZEROCOPY: round 175, ab-ili.sh's t2-r1357
+de71f36d95ab69b846941decf0444aaac848772f NFSD_TCP_WRITE_ZEROCOPY: round 175, ab-ili.sh's eight runs
+9df697423e2cd1b4868ac413b26bc7a567aa4ccb NFSD_TCP_WRITE_ZEROCOPY: round 175, the profile at Y
+02bcd45272d1992df75410c2a08fcb31d996ec96 NFSD_TCP_WRITE_ZEROCOPY: round 175, ili_lock change kept
+5e81fc48faee2e417da2055f95ba4846cd748891 NFSD_TCP_WRITE_ZEROCOPY: round 175, the WRITE pass at Y
+56bf43536482b8e834f5d19e67e373e370988380 NFSD_TCP_WRITE_ZEROCOPY: round 175, the READ pass at Y
+5572f2543cfcf284a73bf07139b4b3319024ab51 NFSD_TCP_WRITE_ZEROCOPY: round 175, fast against slow at Y
+2b6e9e918d4d150f76448ef861bd128253129daa NFSD_TCP_WRITE_ZEROCOPY: round 175, where put_cred_rcu's creds come from
+d4807a4f893ab855411239b061c194b3ec515962 NFSD: Raise a kworker's real cred for a decode once, not per kworker
+1bb99c982de4d579629b87887c16fe1bf799a997 NFSD: test the raised decode cred across real creds in the borrow suite
+0f1963989531237885e200ce86508913aeb03563 NFSD_TCP_WRITE_ZEROCOPY: round 175, the raised-cred fix and its test
+ecd3ea51c653e777823f564dc22be13121129c98 NFSD_TCP_WRITE_ZEROCOPY: round 175, the raised-cred suite's handoff
+cf9265282271fe54a7af621e87af406db2a496dc AGENTS.md: point at the raised-cred suite's handoff
+66af800e8501c114e2b2ab1d504ccecd6d4d7120 NFSD_TCP_WRITE_ZEROCOPY: round 175, the raised-cred suite passes
+7a730c432c13f5aa61c1d5264de892aa8d51ea45 NFSD_TCP_WRITE_ZEROCOPY: round 175, iops-fhreal.sh
+beedfc455bba229d24b79c89643f26cffcd08d28 NFSD_TCP_WRITE_ZEROCOPY: round 175, profile-place.sh
+43019ff825e9df80fdc33a85b2a23c3c9b374f39 NFSD_TCP_WRITE_ZEROCOPY: round 175, the passes after the placement runs
+acb99386bfac7e99ca420cc5c66b08f81a453886 NFSD_TCP_WRITE_ZEROCOPY: round 175, the six runs on the fixed nfsd
+8c09d7d437f04cac8fee63815e1ab8e4719eff23 NFSD_TCP_WRITE_ZEROCOPY: round 175, placement and cache counters
+afc4419b33193e73a63c16f7de560db1e0c814ba NFSD_TCP_WRITE_ZEROCOPY: round 175, the passes on the fixed nfsd
+2db55bef567275dc7e17b8e573df35a9f5bcfa77 NFSD_TCP_WRITE_ZEROCOPY: round 175, six IOPS runs without the counters
+097dd1d70aa9a421249eeb8bd4089aaa4e672060 NFSD_TCP_WRITE_ZEROCOPY: round 175, six runs without the counters
+9095b08a1e5277aecc2215b8f8294cec98156f2f SUNRPC: give the rtc KUnit suite's real service an rpcbind hook
+2e411cc45f7e6513febcd4a10466a6e3e80941ac SUNRPC: test the placement of an rtc connection by a task receive
+47069d0528a38a6a28665a917916e82dff4a510c NFSD_TCP_WRITE_ZEROCOPY: round 175, every KUnit suite: the plan
+216dacd9f86fa9d467f3b1ac8fe7675e8762f96c AGENTS.md: point at the handoff for the run of every KUnit suite
+a1a8a7dad4fac352cca8a0049e9cf878b3690651 NFSD_TCP_WRITE_ZEROCOPY: round 175, kunit-all.sh writes its filter bare
+da4161cf5fc6b54d41d374af94e1de81e40821a1 NFSD_TCP_WRITE_ZEROCOPY: round 175, the host went down in nfsd-rtc
+b1988218dd2c60e40e0dee294e65cde918308d2b nfsd: give the rtc KUnit suite's READ requests an export
+1304554be0a6a7593be795db022ca7e289f96b5b NFSD_TCP_WRITE_ZEROCOPY: round 175, kunit-rtc.sh reruns the rtc suite
+3653b0ec505efd7d43f150eb8b4762442175682a NFSD_TCP_WRITE_ZEROCOPY: round 175, the rtc suite passes with its fix
+b1c5f2c4b0995750153d54058421af05ab499d37 NFSD_TCP_WRITE_ZEROCOPY: round 175, kunit-svcrtc.sh runs svc_rtc_kunit
+31e3bcf252c78d6d0ad1233229d862587d3afb5c SUNRPC: give the rtc KUnit suite's bare transport its ops
+d97208474962f5900765c34be72ed1a640a9b271 NFSD_TCP_WRITE_ZEROCOPY: round 175, svc_rtc_kunit went down in case 7
+c80643f2a88c8aabc60ad2762febb01657329d2e NFSD_TCP_WRITE_ZEROCOPY: round 175, the boot after svc_rtc_kunit's crash
+bdf656012e93128f918d6af8af3c96441339b8c7 SUNRPC: turn the send bound off for the rtc KUnit suite
+56915571c16f5f39c5045b07438ea9d0bd030fb4 NFSD_TCP_WRITE_ZEROCOPY: round 175, svc_rtc_kunit went down in case 21
+fa95848ed3bf38657d2206fb9befda01b88a8081 NFSD_TCP_WRITE_ZEROCOPY: round 175, the boot after case 21's crash
+723758f9d08a52def227f77213d7ecba3e8f09f0 NFSD_TCP_WRITE_ZEROCOPY: round 175, svc_rtc_kunit passes 43 of 46
+a6c111dafd62a215d7890cc3150d12cac3f3ae39 SUNRPC: name the fallback reason rtc_real_send_full_resumed finds
+cbfcf5e610248f6c6d8f94397f085e98afd9e6ce SUNRPC: Sum the rtc pool's parked count near the service ceiling
+6ba93dfa8684234e4ed8741358e1c95254e8bb40 SUNRPC: Raise the rtc pool's high water from the growth's exact count
+c3edd79f711ecdb0abc13b58663506bdb2efd172 NFSD_TCP_WRITE_ZEROCOPY: round 175, the parked count's lag fixed
+3a06f9978dfdd36dfc02d704aacaa476edb934d5 NFSD_TCP_WRITE_ZEROCOPY: round 175, swap in the parked-count fix
+85c8dd1027676f3a3e2f392318e10f874c295279 NFSD_TCP_WRITE_ZEROCOPY: round 175, svc_rtc_kunit passes 45 of 46
+7455be9c2d731869ccbe1922be715f27b9ee2843 SUNRPC: leave the partial header wait out of rtc_real_send_full_resumed
+42d9e1fb7c4ef89bcd399416ff0add9480e07548 NFSD_TCP_WRITE_ZEROCOPY: round 175, rerun svc_rtc_kunit, then passes
+8125eef9c8cbbbc8f3cdef6d9421b94b86c2c2f0 NFSD_TCP_WRITE_ZEROCOPY: round 175, 46 of 46 and the passes
+515dc59c5abf3096acb6c3d6c307cf8363715faf NFSD_TCP_WRITE_ZEROCOPY: round 175, IOPS and profiles on sunrpc AE79
+d475d1600f620e19483103b845adf777c34e7c5e NFSD_TCP_WRITE_ZEROCOPY: round 175, the candidates for round 176 again
+0c654829dfb0a3e4333c926218889a32965f69ea NFSD_TCP_WRITE_ZEROCOPY: round 176, the LLC-miss profile
+b672a4296582eb3b36abafc050cf215c1c6e70a4 NFSD_TCP_WRITE_ZEROCOPY: round 176, the misses and the parked A/B
+484308f2442619b32282b1307a95221fcae636a4 NFSD_TCP_WRITE_ZEROCOPY: round 176, the A/B stopped after one run
+a426df9468ced1e391811849c325fc281517f3ca NFSD_TCP_WRITE_ZEROCOPY: round 176, the root freed, debuginfo in
+4883cc678f6e61a3034004f53735a47d8c7ecf23 NFSD_TCP_WRITE_ZEROCOPY: round 176, the kernel's leaves annotated
+14dc71658319fa7bddc6fc19f721a9446eb9a8e3 NFSD_TCP_WRITE_ZEROCOPY: round 177, three IOPS runs on sunrpc AAC8
+75d528891004c3e3ece18f18423d80e5a5c4ffdb NFSD_TCP_WRITE_ZEROCOPY: round 177, AAC8 slow too; profiles to compare
+283334ff4601d94a316457dea55dd10648d53359 NFSD_TCP_WRITE_ZEROCOPY: round 177, compare.sh and the unused revert
+82d924886ba8498f590f6eef3284ec203386ebea NFSD_TCP_WRITE_ZEROCOPY: round 177, the profiles on this boot are fast
+c4125fe72e7077e29ba8f11d511b69541c6144aa NFSD_TCP_WRITE_ZEROCOPY: round 177, slow plain runs batch fewer replies
+868ec5bc49c2376314db89e85306267afa158c99 SUNRPC: Report the rtc pools' size in the rtc counters
+f60d9fb6ad74cefe3e986fd35d5052711fe4eda2 NFSD_TCP_WRITE_ZEROCOPY: round 177, plain runs with placement and pool
+3d8385e90be93072bd554e0fb638922b8ef3c21f NFSD_TCP_WRITE_ZEROCOPY: round 177, no passes for the pool counts
+5e274ebbcd71b1c49ec380f7384a3caf993b89b0 NFSD_TCP_WRITE_ZEROCOPY: round 177, placement and pool rule out
+d478681d120a2baaa2e34168615adcbe47a7fc91 NFSD_TCP_WRITE_ZEROCOPY: round 177, the client's side of the runs
+7575c98e1441a6ea900287ff45b5e6f7a2e35413 NFSD_TCP_WRITE_ZEROCOPY: round 177, tracepoint histograms of rtc work
+59bfc3fa8217be2544ab16592264b9a8ad5b6765 NFSD_TCP_WRITE_ZEROCOPY: round 177, the histograms: two modes a pass
+98e5f60fd22f59057659f298fd52944b17b3d2c9 SUNRPC: Count the rtc drain passes by replies sent
+27a86edfdb4b4dbf65f1f451ee4d0eb422705021 NFSD_TCP_WRITE_ZEROCOPY: round 177, runs with the drain pass counts
+56e80090759005458be934fb4bb74a8789acb53d NFSD_TCP_WRITE_ZEROCOPY: round 177, the drain pass counts
+7070e95c3826d82b10713c1f4fbe82e4d20839d5 SUNRPC: Count the rtc drain passes per connection
+273fa85d9b3cbb74897bfa3cff8f5dabddf19614 NFSD_TCP_WRITE_ZEROCOPY: round 177, runs with per-connection counts
+501c3c0c8a3bb6e8cb76709c98819a54e0fc5356 NFSD_TCP_WRITE_ZEROCOPY: round 177, batching goes by mount
+bb8aa05a9fdaa3c054e0ad1ad77ef38f4fd293d0 NFSD_TCP_WRITE_ZEROCOPY: round 177, the client side of the mounts
+1ab474497613b016ae604dcb1915510bbdc8705e NFSD_TCP_WRITE_ZEROCOPY: round 177, runs with perf and the conn counts
+8e23b47ae50d24eee20d900ccf1b339af2684f4b NFSD_TCP_WRITE_ZEROCOPY: round 177, the fast profile runs again
+49f5f365ffa85243ebb5e1c8a06aaf5978bf0d85 NFSD_TCP_WRITE_ZEROCOPY: profile runs on another sunrpc, rtc snapshots
+8620352db6c98e6f4af6baa982bdb8eed59978c1 NFSD_TCP_WRITE_ZEROCOPY: round 177, perf and the profile runs again
+170cd00c6ffcff506d7b68d4d928d70a307e00e1 NFSD_TCP_WRITE_ZEROCOPY: round 177, the second and fourth mounts swapped
+791b64c31fbefde2ba4f7098b2d4bace5fa46934 NFSD_TCP_WRITE_ZEROCOPY: round 177, it is the drives, not the place
+097c449a1a3565e9d73500b24a9d8a92aa0a9fd2 NFSD_TCP_WRITE_ZEROCOPY: round 177, runs with per-drive diskstats
+013f12232d5e412a7f316960984a5bfb0b145f36 NFSD_TCP_WRITE_ZEROCOPY: round 177, two states of a drive
+6f2b5f56fb3eb9f767564b6cf4d75c97606b92e8 NFSD_TCP_WRITE_ZEROCOPY: round 177, each drive alone at set depths
+0e7c6001305c9ca36d92dbbe747136c378f6a6af NFSD_TCP_WRITE_ZEROCOPY: round 177, each drive alone at set depths
+e307ac0b4b8328ff98751bb5c19379d10fa91a85 NFSD_TCP_WRITE_ZEROCOPY: round 177, runs with per-drive interrupts
+b0cdc9cf8ddf352f663ad0065ceffb55cb79c02c NFSD_TCP_WRITE_ZEROCOPY: round 177, a drive's completion interrupts
+409537fe8b0a9e1e042d3d0391dfda152e3d80d4 NFSD_TCP_WRITE_ZEROCOPY: round 177, runs with the completions traced
+555cf8d63a3136f2544c871d1eb004ad7859931b NFSD_TCP_WRITE_ZEROCOPY: round 177, an A/B of interrupt coalescing
+e6c42fd0d12172172a904c959b4f9a2b8272cc82 NFSD_TCP_WRITE_ZEROCOPY: round 177, set the coalescing with --value
+67cbd3e04b0d0a40400ad2c7f5ae0bb6b2ec8c23 NFSD_TCP_WRITE_ZEROCOPY: round 177, sweep the coalescing threshold
+4c73f365a1ba493f767685ee8429e7ac81cfe002 NFSD_TCP_WRITE_ZEROCOPY: round 177, interrupt coalescing A/B and sweep
+99acee487992af70426d85585d68442c0ba790dd NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the drives' coalescing
+781b2604c9125366b7b10272cb32e2b77c938cf3 NFSD_TCP_WRITE_ZEROCOPY: settled-iops.sh coalesces at 3 completions
+80e4b8c2161e0cacbbf707f506118bcb565dbed5 NFSD_TCP_WRITE_ZEROCOPY: round 177, passes with and without coalescing
+160a0a8a8ea942dae3f890dcd2cccc3cc8ea8645 NFSD_TCP_WRITE_ZEROCOPY: round 177, the passes with coalescing
+eaa17c8fa97ba94747da663454738478cc6e0479 NFSD_TCP_WRITE_ZEROCOPY: round 177, IOPS runs with coalescing, profiled
+4337f0caf1024444e5de7a7d476561afcbaf434e NFSD_TCP_WRITE_ZEROCOPY: round 177, placement decides the rest
+e494d8189a04c3998b82087c307ce92bee885bd0 SUNRPC: Rebalance rtc connections by count when busy cannot tell
+cfc56d720ded354a5a2245368de438da2aa7d10d NFSD_TCP_WRITE_ZEROCOPY: round 177, an A/B of rebalancing by count
+3e2548918ed724f4c6065dbca1b71cebf600740a NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds svc_rtc_rebalance_count
+b7207d31b88efc3b537b2fb1f4426f8d9c8c806c NFSD_TCP_WRITE_ZEROCOPY: round 177, the passes with rebalance by count
+cb595b358d26c69464561ef1fa0ac3e43fab3e58 NFSD_TCP_WRITE_ZEROCOPY: settled.sh rebalances rtc connections by count
+f89d67bf7f7625feaf45b12b50cf67875be11bc4 NFSD_TCP_WRITE_ZEROCOPY: settled-iops.sh drops its own rebalancer
+392861f79fd540453e1a2668d9dbd60794a20457 NFSD_TCP_WRITE_ZEROCOPY: round 177, IOPS at the new settled defaults
+d4945c86288531b8724baa87a9b386db763aaa25 NFSD_TCP_WRITE_ZEROCOPY: round 177, rebalance by count and its defaults
+fcb9ee535c1298475324f9810834f0de9ea2d28d AGENTS.md: no git worktrees on tardis2
+5add5f8f32a98a565a271d96636ce55802a14aa4 NFSD_TCP_WRITE_ZEROCOPY: both ports dead after the crash of 22 November
+886aecbc3aff2512eb7affdc2d8d47165314c679 NFSD_TCP_WRITE_ZEROCOPY: handoff for tardis2's reset of 22 November
+19e30e3df01a9a563e52fb43b5d383ad1f667586 NFSD_TCP_WRITE_ZEROCOPY: both ports up after the reset of 22 November
+6be42fbb73f4a654ca2711ca21df4c09581435d7 NFSD_TCP_WRITE_ZEROCOPY: round 177, coalescing at 3 and 6 in turns
+d58010b4f4d29f2d78f77d8be756c85a1dd331e7 NFSD_TCP_WRITE_ZEROCOPY: audit iops.sh's host at rest without overrides
+d0c0330cccfddb2ac5ad23778febea7ea26416f6 NFSD_TCP_WRITE_ZEROCOPY: round 177, coalescing at 6 buys nothing over 3
+d51b5042f49c011aa875a556e5fa94cb422ee140 NFSD_TCP_WRITE_ZEROCOPY: round 177, the counters A/B with profile runs
+f436a6cac3d85a7e0fda9772cee1f65a837380c1 NFSD_TCP_WRITE_ZEROCOPY: round 177, the rtc drain counters cost nothing
+8eb7d61852f28ec0ea940eeadc4db098cbb83612 NFSD_TCP_WRITE_ZEROCOPY: the reset's handoff is done
+fa176b1f4d294f547e1d975ac082fd1f4b7b0919 NFSD_TCP_WRITE_ZEROCOPY: round 177, AE79 against AAC8 costs nothing
+372964867ac5310d084d4c6b990d9a05d7dad9a2 NFSD_TCP_WRITE_ZEROCOPY: round 177, sunrpc AAC8 against F1BC on one boot
+c71a25fc11c8dea0d1ed1049802dbbf4dd12ad71 NFSD_TCP_WRITE_ZEROCOPY: round 177, the AAC8 A/B stopped on the audit
+245ed605bfbe886815a409b0eb1aac82cce4775c NFSD_TCP_WRITE_ZEROCOPY: round 177, AAC8 at count N against F1BC at Y
+c495daa7f01401b5864518851c99485e8c9df5d2 NFSD_TCP_WRITE_ZEROCOPY: round 177, F1BC beats AAC8 on one boot
+8fc261fc408574de2eec3a438bd606429687f3bb NFSD_TCP_WRITE_ZEROCOPY: round 177, a profile at settled-iops.sh
+cb88a2649fd6e0d11402ccf6bdbb41fd665b16ff NFSD_TCP_WRITE_ZEROCOPY: name profiles' module code from kallsyms
+f7dfb255985773112e0f09a7e2b50ac15a26cee0 NFSD_TCP_WRITE_ZEROCOPY: round 177, r1482's leaves named from kallsyms
+196fd7f01075ef2328e0950aef9a34d1474ffb46 NFSD_TCP_WRITE_ZEROCOPY: round 177, the sunrpc stage of t2-r1482
+7b5ece2db0aafe165e240ae1c7e089b274b95ed5 SUNRPC: Recycle a reply's pages on the CPU that released them
+de133dc1e3ca74ab688e4ab34ed4642189454b82 NFSD_TCP_WRITE_ZEROCOPY: round 178, the reply page recycle's A/B
+a802cc0972c0665fadb5417ea9322b7e3f6ceaf9 NFSD_TCP_WRITE_ZEROCOPY: round 178, the recycle's A/B results
+442e495960805bfee6190ca58ef7e50ad1ce6184 SUNRPC: Let the reply page recycle's pages go under memory pressure
+c40da288f96487c24e45299682527a7014b145a9 SUNRPC: expose the reply page recycle's FIFO for the KUnit suites
+afaccb5c5b9f975532a64248cec77416bcefdf18 SUNRPC: KUnit tests for the reply page recycle
+5395b2f969abac19c099298958569ed179437db8 NFSD_TCP_WRITE_ZEROCOPY: hold svc_reply_recycle at 1024 in settled.sh
+ae3093daad3f382bff25ed795d338aca3ef13fe3 NFSD_TCP_WRITE_ZEROCOPY: round 178, settle the recycle
+ac09bf57a2d79785d1b0862d1220d35fcf6629c2 NFSD_TCP_WRITE_ZEROCOPY: round 178, the recycle's suite with kunit on
+eb4b1206c17a71a877740a4afbc48ddaea8fabef SUNRPC: Do not report the recycle shrinker's freed pages as scanned
+37987eb788ed1f97f7efe612929dd5ce010c683c NFSD_TCP_WRITE_ZEROCOPY: round 178, the shrinker spun; run again
+647f35783e5b1a9bc45f7b377b93e2b244bffcae NFSD_TCP_WRITE_ZEROCOPY: round 178, the recycle settled on AC4A
+002c2525dcae31cb21cebf56a133b67d70169f6e AGENTS.md: tardis2 holds the reply page recycle at 1024
+bbc423811127a7444809fda09951bc77a6d69b96 NFSD_TCP_WRITE_ZEROCOPY: round 178, t2-r1496 to pick round 179
+c7f13a0b70330d9ee62d11b48c10fd7114348399 configs: enable the reply page recycle KUnit tests
+b5015e17bed7abb1501c5ffb4955c1f9bfff8bc3 NFSD: Lend a kept file handle's dentry without a reference
+65b41dfc8dcbdc89d095aeb5e67fe18b7b5257f4 NFSD: Set an nfsd_file's LRU flags in nfsd_file_put() only when clear
+ffeb1bf3b1653757655057aba3b6ed1ef5d7449e NFSD: test the lent dentry in the export borrow KUnit suite
+0d828f8ad3fd30a3589bfd0223348166ffdbbb9a NFSD_TCP_WRITE_ZEROCOPY: round 179, the READ's shared references
+0f59a6bb66f7f4c839924eaa11bd5984189df75c NFSD_TCP_WRITE_ZEROCOPY: round 179, the lent dentry's A/B results
+1d58ea68387bbfce7749609935da02fb7a11dafe AGENTS.md: tardis2's updates/ holds nfsd D9A1
+8fc900e0719edc73d082a80afa93d046dfb99312 NFSD: Lend the open file kept with a lent dentry to a READ
+5b3fd8d078f38f3c05c78103272b0ceb93683234 NFSD: test a lent nfsd_file in the rtc READ KUnit suite
+be2635c72e4f28c5170d5cb91611dcda6ea619a9 NFSD_TCP_WRITE_ZEROCOPY: round 179, D9A1 kept, the nfsd_file lent
+f77826f40538d9aa9949e0da81ee9cdff5ce6e44 NFSD_TCP_WRITE_ZEROCOPY: round 179, the lent file's results
+71c9d6a49dee5aa9de8f77e2d40dcec55c07738c NFSD_TCP_WRITE_ZEROCOPY: round 179, 3B32 kept
+5009cde0ae0c244acc777b16f5f22fdf18f24778 AGENTS.md: tardis2's updates/ holds nfsd 3B32
+5888f041d60a4ac57cc7ca367d4daec08deee425 NFSD_TCP_WRITE_ZEROCOPY: round 179, t2-r1513's counters and clock
+bb9534e81ba93e50749d53700682868cdd22c1d8 SUNRPC: Check the rtc pool's parked ceiling only when it can be reached
+7c3f11938ca601bcafa7ca2ea2e9b62dd48c917a SUNRPC: Take the rtc pool's parked high water only at a fold
+f99ffd4a4c1c1050d47df1c70d2339d58f9fea5a SUNRPC: Take an rtc call's start time only while its latency is traced
+941eada575523028fc11368c58cf62e003ff7e28 NFSD_TCP_WRITE_ZEROCOPY: round 180, the counters and the clock
+33ed8920abd5c25f1f91ccb3a9383f2be09f6793 net: rx_loan: count a unit's copies to one counter
+c2788c361508f7153daf068f04a29a4584b6153b net: rx_loan: test the host-wide copies total across a destroy
+c0d8c67cb4b4638310cbe7035adaa48c2ac4eb42 NFSD_TCP_WRITE_ZEROCOPY: round 180, the copy counters for gitlab
+1275fe361b3977aefda3d3d2397952926046ea5e NFSD_TCP_WRITE_ZEROCOPY: round 180, 60CB against AC4A
+3ebd4534807e84f22284626e7684ecdc0cd6339d Revert "SUNRPC: Take the rtc pool's parked high water only at a fold"
+e4eeae7b836c44a3aaa25530836d08a8ffc02985 SUNRPC: Revert checking the parked ceiling only when it can be reached
+5ee5d9d15153acac7ce178e24638b142f42850ea NFSD_TCP_WRITE_ZEROCOPY: round 180, rq_stime kept
+8a1f2852e306c2260dd0aefa323fce4ba5ee4958 NFSD_TCP_WRITE_ZEROCOPY: round 180, sunrpc 5C3E settled
+323336db9c1992e58802236dd8894b49880919b7 AGENTS.md: tardis2's updates/ holds sunrpc 5C3E
+173ac2b5aa12ef17b7def9326ae9d89db7b77fa1 NFSD_TCP_WRITE_ZEROCOPY: round 180, READ passes in turns on 5C3E
+7d9c6ddd4bc7a1c3b5dbbddcf226c75fa0fc656a NFSD_TCP_WRITE_ZEROCOPY: round 180, READ passes in turns
+d18c2fe9ed7ca6a9abf3c3ce9cff1705c0988c8b AGENTS.md: tardis2's updates/ holds sunrpc AC4A again
+a97a1e71fc167236d3300d9027d4aaf733284a9f AGENTS.md: tardis2's updates/ holds sunrpc 5C3E, kept
+0de63072da5f577b63f5df31c99af2da087100ff NFSD_TCP_WRITE_ZEROCOPY: round 180, 5C3E kept
+fd5afc4fcd00242e2ba337ab3bc5945ca623cecb NFSD_TCP_WRITE_ZEROCOPY: round 181, the slow READ passes profiled
+c2d6fb5587a0bc3bcbfe41395839db86b7d08526 NFSD_TCP_WRITE_ZEROCOPY: round 181, the recycle's READ A/B
+eb7debae5685b9df52c38841436981f9719887e0 NFSD_TCP_WRITE_ZEROCOPY: round 181, the recycle's IOPS sweep
+c5beb2357daf4ffe4711a59b7a39d7e4f78b3009 NFSD_TCP_WRITE_ZEROCOPY: round 181, the recycle's IOPS sweep results
+59e1938b26d595911a2aa8b2d2e6d6a81304ad7c NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the reply recycle at 128
+3bba0516ac22a092e89681b1655c130f100be0ec NFSD_TCP_WRITE_ZEROCOPY: round 181, 128 settled, 256 to test
+dc7de7133e2b9b788888f98469f5ad4533c3fb78 AGENTS.md: tardis2's reply page recycle is held at 128
+543d3a7fb9d98e6dd99547cddc0037dbe78ee6ba NFSD_TCP_WRITE_ZEROCOPY: round 181, 256 dropped, WRITEs at 128
+25f1f3313350adb0f47101918655bbccfc26c0d3 NFSD_TCP_WRITE_ZEROCOPY: round 182, the parked count profiled
+70e0464f6d93bebaa935d84d3d4faec290fb8ef0 NFSD_TCP_WRITE_ZEROCOPY: round 182, the parked count's misses
+7cb52330890f42fec7f1894375eaf2dfc9b4bb2b SUNRPC: Give each CPU's rtc free list a cache line of its own
+03d7c295b6582e4ca92e90e75dfd920eac1876ce SUNRPC: Count the rtc pool's parked calls on the CPUs' free lists
+4075657baf15b40ccefe76e9f693307a4ea867b5 SUNRPC: Sum the rtc pool's parked calls over its shards in KUnit
+f4ab0beb7493fe255988191ca37d970ef6665fa8 NFSD_TCP_WRITE_ZEROCOPY: round 182, the shard and count commits
+591554be33af2ddb6876a86e6b71b2d7b581d590 NFSD_TCP_WRITE_ZEROCOPY: round 182, the rtc suite on BEBF
+fa538608e23c0356cf5dbd931767e747e08e12ab NFSD_TCP_WRITE_ZEROCOPY: swap-sunrpc.sh replaces a stack set whole
+d2eb028177622810200f6e2a6a055a6b679e8ac7 NFSD_TCP_WRITE_ZEROCOPY: round 182, 46 of 46 on BEBF, the A/B
+c941c1a0ee61fbb26fda63bd78a3c2244ff6d8a3 NFSD_TCP_WRITE_ZEROCOPY: round 182, BEBF against 5C3E
+9d06daace9d1c9c1e08d68ddcfa0a233612abf9a NFSD_TCP_WRITE_ZEROCOPY: round 182, the stats counters are round 171's
+120e4d426572d0acbb0c7133cdf54efb76841d3e AGENTS.md: tardis2's updates/ holds the BEBF stack
+9a38b431cc39569ca8a617a634f8d15e13d580a5 NFSD_TCP_WRITE_ZEROCOPY: round 182 done
+3b26b14e157222dd9fa25dae83e5752a8cdd1032 NFSD_TCP_WRITE_ZEROCOPY: handoff for the boot into the rx_loan kernel
+7f99e5c171e3f452481e186d4f5d43d4083b3773 AGENTS.md: start the rx_loan kernel's boot at its handoff
+9488240280ee022e257ee611f64ab798c0dd82dd NFSD_TCP_WRITE_ZEROCOPY: the rx_loan kernel is built from 9677f79cfb4c2
+38fa96eb70701499ed850472133d3c5af19a5042 NFSD_TCP_WRITE_ZEROCOPY: build 550's first boot lost port a
+9c1d2f7ded2f0e46089b482e3e1e86b1fc54c099 NFSD_TCP_WRITE_ZEROCOPY: build 550's updates/ holds round 182's stack
+a82d5d95e7e8df762fd3d23d2c584d5e96ef00d9 NFSD_TCP_WRITE_ZEROCOPY: build 550's second boot lost both ports
+1e9d9e37026329cd16c5dcb10ccf8b495af5709d NFSD_TCP_WRITE_ZEROCOPY: build 550's third boot has both ports
+13c5c5d8c7162dab4fea1a0cc54c188d70fe078e NFSD_TCP_WRITE_ZEROCOPY: profile-y.sh takes the xfs to run on
+4751380a511c5a55f72397216e25c2cd6bf54928 NFSD_TCP_WRITE_ZEROCOPY: round 183's runs on build 550's own xfs
+81e35e21ccc24dd4c2a4c0725d70728a7f113c0b NFSD_TCP_WRITE_ZEROCOPY: round 183, build 550's passes and IOPS
+d994f1a653d7ff3b08a9ab2245223efa741606e6 SUNRPC: Take a connection's next call in the same rtc pass
+4b13040a70aa9702b360aaddd8bf321fada1100d NFSD_TCP_WRITE_ZEROCOPY: round 184, an rtc pass takes its next call
+ab7d6d2827576b5ca881c4c630630e95fce8f7c8 NFSD_TCP_WRITE_ZEROCOPY: round 184's A/B, the pass's own receive
+fd67d73969c51d6a9a3672751bd7ad2d6e6e5009 SUNRPC: test an rtc pass taking the next call in the svc_rtc suite
+9d24d40a723c212e73e98a11253f6d03e7be96ea NFSD_TCP_WRITE_ZEROCOPY: round 184's FC56 kept, its KUnit run next
+cd2a226e0a52c9f10acc5a4855a0133b13406686 NFSD_TCP_WRITE_ZEROCOPY: round 184's suite on FC56, 46 of 47
+ce15e3398878e798e7edd2c334e55a660fd7f3e5 NFSD_TCP_WRITE_ZEROCOPY: round 184's fixed loop, its suite and A/B
+26fe735e3ac77e27a2512529c1c7a2c4689d8555 NFSD_TCP_WRITE_ZEROCOPY: round 184's suite on DD0C, 47 of 47
+0854d176b33c7b5c0035aa47c89180d08a02c78d SUNRPC: Count a synchronous rtc reply against the send bound
+cf9ad4e673fe9f19a77fe874dc0b64703db19558 SUNRPC: Send an rtc pass's replies when the rqst pool runs empty
+36c1ba492772b3866f784e82c34c2c39b0ae1409 NFSD_TCP_WRITE_ZEROCOPY: round 184, the loop made correct at FC56's pace
+755b40cb030f6b916f20c0dbd11944626c280b98 NFSD_TCP_WRITE_ZEROCOPY: round 184's 3767, 4.01 M IOPS and both passes
+5860ed64cfb25f514d4d2490c4abc94f45463127 NFSD_TCP_WRITE_ZEROCOPY: round 184's 3767 kept, a second WRITE pass
+394789682f5566dd6eccd3ed0db899e91fe93cf8 NFSD_TCP_WRITE_ZEROCOPY: round 184, the bvec overflow found
+f8b5ca2ac9881fc3f444e337eb98e8afb53c0b86 SUNRPC: Do not warn when an rtc reply batch is full
+f401f5cdc122f834b7d8bbcc136853d0730837bc NFSD_TCP_WRITE_ZEROCOPY: round 184, the full batch's warning fixed
+6be98499f8451169e6b8ec38f4a232fbf7eb479e NFSD_TCP_WRITE_ZEROCOPY: round 184's EF5C, both passes, no overflow line
+b9f51921b1c188d9064b3bcc43e2b67b059d804e NFSD_TCP_WRITE_ZEROCOPY: round 184's EF5C kept, two IOPS runs next
+36c1c75e04d10c13cbab26bf57e0b0e115e6a756 NFSD_TCP_WRITE_ZEROCOPY: round 184's EF5C at 4.00 M IOPS
+f3dcd2c9104db27077175b222e27e9334364270d NFSD_TCP_WRITE_ZEROCOPY: round 184 rebased without the drain
+8b97609f5279cbc818a24662cf3eee1b940a0b48 NFSD_TCP_WRITE_ZEROCOPY: round 184's suite on EF5C, 47 of 47
+0e8d8db1589566c7a8eafafb6543151edfb1fd59 NFSD_TCP_WRITE_ZEROCOPY: round 184, every KUnit suite on EF5C next
+85f747beb38c2406dbf8e61776c10300784a9ed2 NFSD_TCP_WRITE_ZEROCOPY: round 184's suites on EF5C, as before
+ceae89d25db0ad79044b7eca0ea8c6f96735cb94 NFSD_TCP_WRITE_ZEROCOPY: round 184's profile, round 185 proposed
+604d9b9d298df127285b97db18513953d6047768 NFSD_TCP_WRITE_ZEROCOPY: round 185, the receive budget's A/B
+91a0d4c340bb64c644cf0aa2d1cc4f43f4ff883e NFSD_TCP_WRITE_ZEROCOPY: round 185, the receive budget stays at 4
+3d6c2ee5a188928580f3a47598e0c648203f2284 NFSD_TCP_WRITE_ZEROCOPY: round 185, which calls go to threads
+ab8865ea084bb5e0d5ea1ea909eb7721bd800cd6 NFSD_TCP_WRITE_ZEROCOPY: round 185, trace from the load's start
+b1c24bd1bd04b2d34e5d0920870a715bd762c58c NFSD_TCP_WRITE_ZEROCOPY: round 185, the load's audit is in run/
+2a36a664607738e86bad265b4bbb07212179fb32 NFSD_TCP_WRITE_ZEROCOPY: round 185, trace the undiverted enqueues
+d94019a1daf1e5e46fddf88b8b8c30f21d604550 NFSD_TCP_WRITE_ZEROCOPY: round 185, probe the undiverted increment
+a75a61c91dd08eb53532d80bce48caaed86aebd3 NFSD_TCP_WRITE_ZEROCOPY: round 185, the 6% to threads is the fill's
+a5af5e506e688c61b50d49a00304e1222d271a0a NFSD_TCP_WRITE_ZEROCOPY: round 186, the READ pass profiled
+f309d3f9eb116ecd1607e70182b1d15206e32203 NFSD_TCP_WRITE_ZEROCOPY: round 186, both hosts' READ profiles
+62e6bcab40981e19c6714d8e43ef18cfabd9dc32 NFSD_TCP_WRITE_ZEROCOPY: round 186, the READ pass framed
+e489ee4678a6bbe48b580dc1429fc5bff641cff8 NFSD_TCP_WRITE_ZEROCOPY: NFS READs placed by the client's NIC
+ea9fd8b3da37714ead350764f0623687f4de5ffa NFSD_TCP_WRITE_ZEROCOPY: round 187, the drives' depth A/B
+fddb5074cb062e389af1d4b78cb1b7e62ddd310f NFSD_TCP_WRITE_ZEROCOPY: round 187, the backlog spills; reverted
+72b802954153af8ca7ffc20c61feefa3f553755f NFSD_TCP_WRITE_ZEROCOPY: round 187 rebased without its change
+351542f02fa194473e4d5ce1f0e6336f3106565b NFSD_TCP_WRITE_ZEROCOPY: round 188, untransmitted bytes only
+2797947b4aba34fc5b7e043eaf954f8fa3070175 NFSD_TCP_WRITE_ZEROCOPY: round 188, the backlog takes the budget
+48cc25d9088a9d6cdf88ae23a92c94e0cf10cba0 NFSD_TCP_WRITE_ZEROCOPY: round 189, unsent replies held to a share
+fdbcd0e3c73e6a348f64b334952d4eb7e0ea07ac NFSD_TCP_WRITE_ZEROCOPY: round 189, the share's fix and B8E0
+24779bcbe99fa3fa1727e27f34018f0f450fe24c NFSD_TCP_WRITE_ZEROCOPY: round 189, no deeper drives; dropped
+3044fddd45d999bc3b4cfd9bb65c6e12dabc10ce NFSD_TCP_WRITE_ZEROCOPY: round 190, the transmit trace
+396ce505c1b5d019b92ae7c929c1f287e90dc061 NFSD_TCP_WRITE_ZEROCOPY: round 190, the wait is the NIC's
+b3c80c6c65e11a3da9c2b70802d06809753eb410 NFSD_TCP_WRITE_ZEROCOPY: round 191, the xeu_tx_poll trace
+3ad069772641119eacd5539062a3aaa85a84df87 NFSD_TCP_WRITE_ZEROCOPY: round 191, the skbs wait in the NIC's queue
+8ca45500a70d615047b1915217999069ea6f6831 NFSD_TCP_WRITE_ZEROCOPY: round 191, iperf3 on four queues
+390a61ac375d07d0abce23e81b05874622c672ae NFSD_TCP_WRITE_ZEROCOPY: round 192, where the NIC's DRAM reads come from
+482a8845e38714b1c4ab47a729eff1c9b7f7dfba NFSD_TCP_WRITE_ZEROCOPY: round 192, the NIC reads 40% from DRAM
+18b4b9b66aef85da78b6ce4106dde428c06c8757 NFSD_TCP_WRITE_ZEROCOPY: round 193, the trace before TCP
+b42da05032464f7a7461267e27c76ef7ce669a1c NFSD_TCP_WRITE_ZEROCOPY: round 193, 30 us before TCP
+e4c61b944c7e02e1568710ed53f0efcb70b64693 NFSD_TCP_WRITE_ZEROCOPY: round 193, the wait is after sendmsg
+61c9a4d16b0cf03c4208561613f34924373e9573 NFSD_TCP_WRITE_ZEROCOPY: round 194, the dc ivac test
+0667aaac8c6dc9f2d5d7dc9bcb88ad31193dc769 NFSD_TCP_WRITE_ZEROCOPY: round 194, the dc ivac test's strided mode
+7db4e19671a781f3893bee1d058cbc2f74240b5e NFSD_TCP_WRITE_ZEROCOPY: round 194, dc ivac writes lines back
+815e5e7cb172711198467553dd7ad6e4667e18df NFSD_TCP_WRITE_ZEROCOPY: sent READ data written back to DRAM
+430cc90602704df65fb72effbb622c3a9872a613 NFSD_TCP_WRITE_ZEROCOPY: round 195, the WRITE pass framed
+18ff77d4bc5d59b0accd25e579b1db24cf0b6dec NFSD_TCP_WRITE_ZEROCOPY: round 195, the drives run ~10 deep
+ae86337574a7cdfed9f0ddf3cf06157cd7e3d692 NFSD_TCP_WRITE_ZEROCOPY: round 195, counting the window's waits
+95d21761da2cf89b34ed5bd915381283ef891590 NFSD_TCP_WRITE_ZEROCOPY: round 195, connections paused 31%
+d51db93d152eb90a9215b1c20f97b885eff020fb NFSD_TCP_WRITE_ZEROCOPY: round 195, the SRV_ALIAS A/B
+3a5a3c75407c235c454f3fe5d58cd63f33679914 NFSD_TCP_WRITE_ZEROCOPY: round 195, the receipt-time window A/B
+dddb2e83e50939091f6d7d1fbcfabdade8e4038e NFSD_TCP_WRITE_ZEROCOPY: round 195, the window's change dropped
+822c2d805d1e4bd6ede0fe1994d68140efc214bf NFSD_TCP_WRITE_ZEROCOPY: round 195, did the window move the limit
+7efe9502868a07750914c1a97ff733d392f3206c NFSD_TCP_WRITE_ZEROCOPY: round 195, the drives' depth sampled
+d588c825b5186339247a25ef9543267a20536255 NFSD_TCP_WRITE_ZEROCOPY: round 195, the idle time is not the window's
+29be8583a48c743b57353187add28de22a753a37 NFSD_TCP_WRITE_ZEROCOPY: round 195, the client's steering A/B
+62fb9de5d939e8d7da730c7886c82cd69658e3c6 NFSD_TCP_WRITE_ZEROCOPY: round 195, the client's steering costs
+12cf86868713b2368931d162a27df9e89600bca8 NFSD_TCP_WRITE_ZEROCOPY: round 195, aRFS alone, with and without XPS
+a378c187173114c67eaf42377eddaed8e3530bb4 NFSD_TCP_WRITE_ZEROCOPY: round 195, aRFS alone stopped
+ab7c0ab4c0a92223b9ff2b703061fd964647041a NFSD_TCP_WRITE_ZEROCOPY: round 195, the slow passes are port drops
+97d165bcf737048895ec1f07f3340512af19a960 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh, each ring's drops in the summary
+57af7585a23dbb902211f8b2135eff9595b62612 NFSD_TCP_WRITE_ZEROCOPY: round 195, each ring's drops recorded
+5d195baaf2bdeec31419911a23cadb8e16e722f6 NFSD_TCP_WRITE_ZEROCOPY: round 195, the drives' idle gaps traced
+396dd420c03f6a076c997874c06e502dc1892e69 NFSD_TCP_WRITE_ZEROCOPY: round 195, where a drive's idle gaps go
+61eb15e6a5abb08bdc06ba8f820b1ff185d616ad NFSD_TCP_WRITE_ZEROCOPY: round 195, the gaps' connections traced
+021f9ebd8641271723a082b05ba9a0eab4fdc270 NFSD_TCP_WRITE_ZEROCOPY: round 195, the next WRITE waits on its conn
+12665dce4ad90320b7ea8e689b838bf4b2310844 NFSD_TCP_WRITE_ZEROCOPY: round 195, the nconnect A/B
+7ac79b770abc6f565c33984519c7ce3cae094dd7 NFSD_TCP_WRITE_ZEROCOPY: round 195, nconnect 32 overruns the rings
+95459dcf8f00c4176fabbad4891b5d2e35bf6d8d NFSD_TCP_WRITE_ZEROCOPY: round 195, a window refusal that holds a record
+cb95c37df0be6835be2dfaeb079f867d2b07cb99 NFSD_TCP_WRITE_ZEROCOPY: twoport, a ring's softnet, ACKs and seconds
+1992aa6c353049a80261f79ec1ce4e45e3bc7be0 NFSD_TCP_WRITE_ZEROCOPY: round 195, passes until a ring drops
+8cc6e6eeba76e09b4291d4a04ee06ad2333d5f4f NFSD_TCP_WRITE_ZEROCOPY: round 195, the record-hold A/B
+b49a3e454effad8e23dc84feabfaf92eb7567bc1 NFSD_TCP_WRITE_ZEROCOPY: round 195, the record hold writes 78.1
+0fd663332b0432b5f8a28ecb7daff6b81465d101 NFSD_TCP_WRITE_ZEROCOPY: round 195, three more WRITE checks on the hold
+1662fd51b9f2959775dd060fc487d98400c715d0 NFSD_TCP_WRITE_ZEROCOPY: round 195, a profile of the two-port WRITE
+6c8330287467ee8a95790b2b401ef0be85da8150 NFSD_TCP_WRITE_ZEROCOPY: round 195, five hold passes and a profile
+f4eb3867564d598569df4be37b5d619e29aba4fc NFSD_TCP_WRITE_ZEROCOPY: round 196, WRITE's write-backs to DRAM
+d04b17866277cba27540f1131b07c9a1053f68e9 NFSD_TCP_WRITE_ZEROCOPY: round 196, the mesh on both stacks
+9f4acabc07a9ee7f18d5b913b756ee355013274f NFSD_TCP_WRITE_ZEROCOPY: X10, the drives' reads of WRITE data
+bf9b526f84a8071f191363216bd4a7e2c37e1b47 NFSD_TCP_WRITE_ZEROCOPY: round 196, WRITE data evicted before the read
+2d93fa79fe03041670793f7375cca54f69fc81b4 NFSD_TCP_WRITE_ZEROCOPY: X10, the WRITE split measured
+95a59c43e34c39ed9c9676f5a0a8f804aee71bb9 NFSD_TCP_WRITE_ZEROCOPY: round 196, the 5.6 GB/s a discard saves
+ce3f70b55c24a7c3a812fb3cf99b08a7318d17e9 NFSD_TCP_WRITE_ZEROCOPY: X10, question 5 is worth asking
+4505a3546b81a27adfc131de6673c3fc2b945bc3 NFSD_TCP_WRITE_ZEROCOPY: the record hold, dropped
+eaec90b57c74a3d37abe3a7e17f0c2b484e4f20f NFSD_TCP_WRITE_ZEROCOPY: round 196, a loaned page's age
+8c30e741c5dc905b83ebfa2916b135e2b9340e20 NFSD_TCP_WRITE_ZEROCOPY: round 196, age.bt stamps every borrow
+e1c6ce31822d10f5a813b1305d11be1013166e57 NFSD_TCP_WRITE_ZEROCOPY: round 196, WRITE data at the turnover's age
+346afbc5f8b34eba0e0c1ba98b54123f40ce5ca9 NFSD_TCP_WRITE_ZEROCOPY: round 196, the 256 KiB wsize A/B
+ec1ec95267c776fc00d97176ad2d96ab41bcf3bd NFSD_TCP_WRITE_ZEROCOPY: round 196, 256 KiB WRITEs write 78.9
+c08f982971546b5d305d819c7780c38a09ea7652 NFSD_TCP_WRITE_ZEROCOPY: round 196, passes at 256 KiB WRITEs
+f8677c56aead9121d92818e4a6271fd6bb4477d5 NFSD_TCP_WRITE_ZEROCOPY: round 196, 256 KiB WRITEs pass again
+a1a209e084cd1bd8d62a95462330cfe61548fd79 NFSD_TCP_WRITE_ZEROCOPY: tardis2 WRITEs at 256 KiB, window 20
+e674988f3dc0472f4b9b9ee8120b0fc6666ff056 NFSD_TCP_WRITE_ZEROCOPY: round 196, a WRITE profile at 256 KiB
+9fb54a29522e7e2c0ab1482de650ce7906223f26 NFSD_TCP_WRITE_ZEROCOPY: round 197, the window at a WRITE's ACKs
+f0c22a29542ec6c2522bca3cbc442d2c46560051 NFSD_TCP_WRITE_ZEROCOPY: round 197, the reads' ACKs reopen the window
+a2c4ac2d48b930f363b845c564a2a4c1770bf8bb NFSD_TCP_WRITE_ZEROCOPY: round 197 ends with no change
+19f0560ae886226cae03c76d456b0c53302ff4f6 NFSD_TCP_WRITE_ZEROCOPY: round 198, the READ pass profiled again
+71bbfb27bbbf68902fde3f777be5831e61058eb2 NFSD_TCP_WRITE_ZEROCOPY: round 198, the READ pass as round 186 found
+d780ebfe68cdea2a4e74d331479a49407bd45960 NFSD_TCP_WRITE_ZEROCOPY: round 198, the memory is the limit
+0b813ad08204c78cf9adb0fb788ca5fe5fa1136a NFSD_TCP_WRITE_ZEROCOPY: round 199, IOPS and the client's rings
+334af3ad6a9b920f9527eb5482b4dcd857dab0fc NFSD_TCP_WRITE_ZEROCOPY: round 199, where 4.0 M IOPS came from
+30dbb1ab46e0d1319bfc5db490c2149ff40b3137 NFSD_TCP_WRITE_ZEROCOPY: round 199, the client's rings at 512
+5c877ccc4a46bfaadb3e856b9299104d62c26dad NFSD_TCP_WRITE_ZEROCOPY: round 199, 256 entries save the client
+5b1d15ddc71ed4e4216af49aed5c9b530c7cc364 NFSD_TCP_WRITE_ZEROCOPY: round 199, passes at the client's rings
+e63553088aac99df1c342c0a1255e7a4fb360eb8 NFSD_TCP_WRITE_ZEROCOPY: round 199, 512 entries read as 1024
+5d2a39892480079f58ca16ee83356cd211cf9971 NFSD_TCP_WRITE_ZEROCOPY: round 199, WRITEs and IOPS at 256 and 512
+e462f4e39076205889b757614e808bcd48ed67ea NFSD_TCP_WRITE_ZEROCOPY: settle the client's RX rings at 256
+a06a33185df96c995cec48f1dcca484e98a18ad2 NFSD_TCP_WRITE_ZEROCOPY: round 200, the READ pass profiled at 256
+31182880dd7e3f5640bad0c563aa44a5926df9ce NFSD_TCP_WRITE_ZEROCOPY: round 200, 256 puts more below TCP
+9c18051de48d78d1bf1141932b05cff930e7612a NFSD_TCP_WRITE_ZEROCOPY: round 201, tcp_limit_output_bytes at 128K
+2724e7ccec480ea82e3c9e0e938231a5a2679484 NFSD_TCP_WRITE_ZEROCOPY: round 201, 128 KiB below TCP saves the rings
+44f3a4fb1882f842172a01340e9f42937fda5cbb NFSD_TCP_WRITE_ZEROCOPY: round 201, passes at 128 KiB below TCP
+f48ffebee03b1edb7f20d2b0ac7dccf309a0563a NFSD_TCP_WRITE_ZEROCOPY: settle tcp_limit_output_bytes at 128 KiB
+d51414550ebd7107739e536355bd1248b21864bd NFSD_TCP_WRITE_ZEROCOPY: round 201, the send bound at 1.25 MiB
+33a61b7b536b88e8aa033931b0de8333ece0a28c NFSD_TCP_WRITE_ZEROCOPY: round 201, 1.25 MiB halves the sockets' wait
+74ab7ea27168682db3371c02bc086470f13243c8 NFSD_TCP_WRITE_ZEROCOPY: round 201, passes at the 1.25 MiB bound
+e1fdaf6b7691701b50ed0d004bba1db8c5e47e74 NFSD_TCP_WRITE_ZEROCOPY: round 201, a READ profile at the drives
+f9030087c913dd094287f0bd82afe3065ad10a04 NFSD_TCP_WRITE_ZEROCOPY: settle the send bound at 1.25 MiB
+46890dbc52ebcdbacc0b32e12b820d79789bb5cf NFSD_TCP_WRITE_ZEROCOPY: round 201, what a drive reads at NFS's depth
+7d0aadc80f68eadc76fba90af4f40f3771c0c2df NFSD_TCP_WRITE_ZEROCOPY: round 201, the drives slowed under NFS
+c101621735bf1b488689a3f60bccbf06228ebaf5 NFSD_TCP_WRITE_ZEROCOPY: round 201, the send bound at 1 MiB
+dc0996c13d7664ef6f0da2d838b611ea0e234496 NFSD_TCP_WRITE_ZEROCOPY: round 201, 1 MiB starves the connections
+91a77a7659e75cb2a1b7c397b39dd7005067ba01 NFSD_TCP_WRITE_ZEROCOPY: round 202, count the client's ACKs
+5a394008143d6d9cf39625a02bb01c0d6c80fd9c NFSD_TCP_WRITE_ZEROCOPY: round 202, a third more ACKs at 256
+91aa04883071f4c9702b6bed7d47d2566947dccb NFSD_TCP_WRITE_ZEROCOPY: round 202, why the client ACKs
+f55054662a7710c4a50f09d90e0c499d9cadef17 NFSD_TCP_WRITE_ZEROCOPY: round 202, count the client's ACKs at transmit
+5848379d706a604b24d02b45d4c09ab2b7b22670 NFSD_TCP_WRITE_ZEROCOPY: round 202, cack-passes2.sh's header
+8bce9fde969df48bcfb8cac035259c66110f2fc4 NFSD_TCP_WRITE_ZEROCOPY: round 202, the client's ACKs are TCP's own
+1d54c605f795f972a22519d19ed612d1c1ea7aa5 NFSD_TCP_WRITE_ZEROCOPY: X10, the drives slowed under NFS
+f57128425a1fdb6bcd48fd707d644aa315609dcb NFSD_TCP_WRITE_ZEROCOPY: X10 is the raw record for now
+d7d08193056430b233b2eeb0aad44f97c9876ec5 NFSD_TCP_WRITE_ZEROCOPY: a handoff for where READ stands
+cf3a6e7792ae6c0790a63a5c08490e116a7c7696 NFSD_TCP_WRITE_ZEROCOPY: the READ handoff, IOPS's spread
+db2a220847fa4a65eccad0815a596252cf7dda5e NFSD_TCP_WRITE_ZEROCOPY: IOPS, the spread from run to run
+5de1fff23c72310225a73302f0fa5eeaa4c0c87f NFSD_TCP_WRITE_ZEROCOPY: round 203, the drives' time and nfsd's
+41cfde062e6a1ab2f3c6b00379c329d0a88f3b47 NFSD_TCP_WRITE_ZEROCOPY: round 203, a READ's time by drive
+2e8b62fc59e6a59e612b1e88a34c6d26976ee12b NFSD_TCP_WRITE_ZEROCOPY: round 203, the arrival and client stages
+e4bc64cf0fedd0a5c4259f152e519a872b9ca02c NFSD_TCP_WRITE_ZEROCOPY: round 203, the waits in four IOPS runs
+c34eb8bf16c26142c7d6b01297152374bef3dd99 NFSD_TCP_WRITE_ZEROCOPY: round 204, where the receive pass runs
+045983bad4d5585e0b57685a6c098c68b9398dd7 NFSD_TCP_WRITE_ZEROCOPY: round 204, read the same-CPU count as true
+5661a2e5815d3077a1ae328d0bc77ef59d5235ed NFSD_TCP_WRITE_ZEROCOPY: round 204, the receive pass's CPU
+7d3fd9eadb97d472fb6ee9e0d185f6f9244bd543 NFSD_TCP_WRITE_ZEROCOPY: round 205, stage 0 of the TX idea
+a9984072a5761b145486098121908318cd2d73b9 NFSD_TCP_WRITE_ZEROCOPY: round 205, the sent clone's sequence
+2ab69cb74b62ba2acbe1acc2a3dbf9d097834a3e NFSD_TCP_WRITE_ZEROCOPY: round 205, stamp the time before the segment
+51dac58895482e34f3b426411d861d09b2b24bbf NFSD_TCP_WRITE_ZEROCOPY: round 205, stage 0's bound
+621d9e63febad02cb187088a3c8bb3e2c1bda7e2 tcp: let a socket's owner reuse the pages of data the device has sent
+9d20d6c3a5a6f552e9ff783b12608954444b19a9 SUNRPC: Reuse a sent reply's pages once the device has sent them
+152f753df945aabf8600b22d155a224c780af436 SUNRPC: expose the reply LIFO's take for the KUnit suites
+f9d6bd9feeabef6895036616d60f03fa728dca91 SUNRPC: test the reply recycle's LIFO
+bd1dceb97ad17068222349f104d8bd0ec856c274 NFSD_TCP_WRITE_ZEROCOPY: round 205, stage 1's commits
+4e00836ff35094eb12246dd85111c7470cd3d1ea NFSD_TCP_WRITE_ZEROCOPY: round 205, the kernel's branch for stage 1
+64baa14c2e06839441fcbf9c9312ff3637b07c79 NFSD_TCP_WRITE_ZEROCOPY: round 206, RFS off for IOPS
+4d1df1ecb976ad1e0872b43666507c70e6a37720 NFSD_TCP_WRITE_ZEROCOPY: round 206, RFS off reads 4.34 and 4.42 M
+463999982ce4a56cb7167eff51db39afc216a0f6 NFSD_TCP_WRITE_ZEROCOPY: round 206, READ passes with RFS off
+35619a2b417c615d5085d58dbf79e445d5480dc8 NFSD_TCP_WRITE_ZEROCOPY: round 206, READ holds with RFS off
+ed7010304b82e7e5ff0573723c2aea6685470f15 NFSD_TCP_WRITE_ZEROCOPY: round 206, the WRITE pass with RFS off
+299d27bb24eb3a0782e8b5826f593202b55e1be8 NFSD_TCP_WRITE_ZEROCOPY: round 206, WRITE passes with RFS off
+6d8cea286c09c10d9acac873150d55139e92c7e9 NFSD_TCP_WRITE_ZEROCOPY: settle RFS off on tardis2
+5dabab54823bfcc0c26eb67737147e29191550ab NFSD_TCP_WRITE_ZEROCOPY: the READ handoff, round 206's marks
+ece78680448cd2edbbd2403c9026e0ef7a0e6d76 NFSD_TCP_WRITE_ZEROCOPY: round 206, IOPS runs at the new setting
+16c00c1d74a382d26fe9c1c2ce414074aacc27b3 NFSD_TCP_WRITE_ZEROCOPY: round 206, IOPS at 4.42 M with RFS off
+2d673e2a60461dff2d414d311eeafb3b70f50428 NFSD_TCP_WRITE_ZEROCOPY: round 207, the client's profile at 4.4 M
+3815ea6544319df7748d567fd78998d10df2f667 NFSD_TCP_WRITE_ZEROCOPY: round 207, the client is CPU-bound at 4.33 M
+3f767d3b36d8c6cdd3e2297964009e93f75c1b48 NFSD_TCP_WRITE_ZEROCOPY: the order of work after round 207
+e0630f6fa287e88304fca5e255905cd7018ebac1 NFSD_TCP_WRITE_ZEROCOPY: round 205, the boot into build 552
+13c49bdfa4ecb74cf69cde4f02503dd09adf1f58 NFSD_TCP_WRITE_ZEROCOPY: round 205, port b dead on build 552's boot
+1183097a6a95ed7b0c513b545fa05fd7825b7405 NFSD_TCP_WRITE_ZEROCOPY: round 205, port a dead on build 552's second boot
+72d3b0384c7538efa243acf393878e655566d0bb NFSD_TCP_WRITE_ZEROCOPY: round 205, both ports up on 552's third boot
+e5d593fa153ca05ca7e6818825b9d66d16d89cd4 NFSD_TCP_WRITE_ZEROCOPY: round 205, the suite passes, the integrity run
+0887d1dfacabfcb5879e0fe84129a8f540abe3fe NFSD_TCP_WRITE_ZEROCOPY: round 205, integrity holds at Y (t2-r1777)
+a4868af2009753af0dd393bbf1d7c4fcc686171d NFSD_TCP_WRITE_ZEROCOPY: round 205, the A/B of svc_reply_tx_volatile
+6c71db5d3b426d726e844b4a624f730d22154ace NFSD_TCP_WRITE_ZEROCOPY: round 205, the A/B of svc_reply_tx_volatile
+4a4652c1e8966bde652f5e79a28320b95f7caf53 NFSD_TCP_WRITE_ZEROCOPY: round 205, the LIFO trace (t2-r1785)
+27d014db4a3567309ce09524cac252eda4b2203a NFSD_TCP_WRITE_ZEROCOPY: round 205, the page waits 84 us (t2-r1785)
+b84ca699c3c8bc368f99dc7af01459a8c79e7b02 SUNRPC: Move a connection's sent pages to the LIFO when it fills a reply
+f1c32c5de1a57527978b2abdbc9a81a9fb5edcb2 NFSD_TCP_WRITE_ZEROCOPY: round 205, the runs of the move at the fill
+ef76958e925c94583a99f59c2f0e586501e3b66a NFSD_TCP_WRITE_ZEROCOPY: round 205, take-age.bt with a while loop
+a2fae1bed5b5f5b437fc61bd74eabf8238d4be6a NFSD_TCP_WRITE_ZEROCOPY: round 205, d2c at N and Y on AEE2
+11fc82c8568534458aed81a839baccb4b6727514 NFSD_TCP_WRITE_ZEROCOPY: round 205, the A/B of the move at the fill
+afd865c10ad147b6296202e70f2a73011a3f48b1 NFSD_TCP_WRITE_ZEROCOPY: round 205, d2c and the age at the take
+b2c26e22719479bf16b624c079ad6ff80df2eede NFSD_TCP_WRITE_ZEROCOPY: round 205, kept and folded, at N
+824d96987e96903a005e867375c1746e8cf76172 NFSD_TCP_WRITE_ZEROCOPY: round 205, the profile at N and Y
+10c7e26c6d8ecdf79a1474127d0a3691a23440ea NFSD_TCP_WRITE_ZEROCOPY: round 205, the profile at N and Y
+9eaf9da6ad7450fe4de56674225229dc8a3fd491 DROP: SUNRPC: an age switch for FLAMEGRAPH round 205's sweep
+91f9fd0be47e45f1966ee4afcddd731ee2c245b0 NFSD_TCP_WRITE_ZEROCOPY: round 205, the age sweep and the splice
+22a3609d63e52e61277be8d1ac624181dba03b2b NFSD_TCP_WRITE_ZEROCOPY: round 205, the stalls by home node
+2e9d68b6450559b957c18caef3192e59e314c862 NFSD_TCP_WRITE_ZEROCOPY: round 205, the age sweep and the splice's miss
+1474ff9d090bfe2bfcf9b09fe89ed2e4ac4bc95b NFSD_TCP_WRITE_ZEROCOPY: round 205, the stalls are next to the I/O row
+a85dd05f81b86256ecff8c45f2ae9c9a4074b1e0 NFSD_TCP_WRITE_ZEROCOPY: round 205, keep the age switch for now
+500a4e2d188e39c73cf99ce9dcba7e39644f5715 NFSD_TCP_WRITE_ZEROCOPY: X10, reused pages and the stalls by home node
+738ae1b4cdab5fd1e4d89355c1d3dfe15513be15 NFSD_TCP_WRITE_ZEROCOPY: round 205, the mesh's links in a READ pass
+cab753d9012ee0c31f7747e15bc9acbcb9d77772 NFSD_TCP_WRITE_ZEROCOPY: round 205, each port's reads down one column
+28e59a3de3b2bf75ff473e9f56943af172328ff4 NFSD_TCP_WRITE_ZEROCOPY: round 205, xeu's RCI on transmitted pages
+4ad4df659bc44cb1469d5b49da725ef6d8d2c7d3 NFSD_TCP_WRITE_ZEROCOPY: round 205, the home nodes honour xeu's RCI
+6cb347770ef8d275f2a7fa0eb8b71b0668bb003f NFSD_TCP_WRITE_ZEROCOPY: round 205, three more RCI pairs
+79599450b06e9a8d378d1ab840c1b6af9f3eff2a DROP: SUNRPC: mark sent reply pages for a read that invalidates
+49145815677d77ec8c3ed446589a796fa69a2a50 NFSD_TCP_WRITE_ZEROCOPY: round 205, xeu's RI prototype
+b8b1bd72d6a5ccfe68fea39cabd6feae1fb90e58 NFSD_TCP_WRITE_ZEROCOPY: round 205, the RI test queued
+8449943406492bece27dd901a3684e598d3bb545 NFSD_TCP_WRITE_ZEROCOPY: round 205, RI fails integrity with loss
+03db864adfaae39acdc37a83f9f477446451e59a NFSD_TCP_WRITE_ZEROCOPY: round 205, RI's effect before the TCP change
+dde4f2d3db32fb69e2701d59c49fc0d1f521c936 tcp: Let a volatile socket's data be read from its pages only once
+da4bfe2a9d0564c6dfd8f9c5fd187d215c5547a9 DROP: SUNRPC: no retransmit on a connection whose pages are discarded
+0a1949f52dcac597c4c5499e0617347e83fb7ddc NFSD_TCP_WRITE_ZEROCOPY: round 205, where RI's cost lies
+1b8c62bda265bdcd86b45542d2cdcbb7c5ec7b7d NFSD_TCP_WRITE_ZEROCOPY: round 205, RI spares the memory, slows drives
+210a3a37bb6cd368741ad9642f37230347a27613 NFSD_TCP_WRITE_ZEROCOPY: round 205, the next boot's RI integrity run
+eb221d1c99f834748a4fd94830d2bce6ddac96d4 NFSD_TCP_WRITE_ZEROCOPY: round 205, the home nodes' queues with RI
+265721d96cadd565d0b49d6205ba184668007029 NFSD_TCP_WRITE_ZEROCOPY: round 205, the home nodes' queues with RI
+375b3218b8ce95ba8ab397b2bfd4fac3bd8cf9be NFSD_TCP_WRITE_ZEROCOPY: round 205, the I/O bridges with RI
+7649ae8dbb2af471a8a8c6384398373b2e569efc NFSD_TCP_WRITE_ZEROCOPY: round 205, the I/O bridges with RI
+791325a7de10c073e94b56c9e95b3396a50a1767 NFSD_TCP_WRITE_ZEROCOPY: X10's question 8 with both slow cases
+a90eb9464b1a28280b7fd13c14b20998fbf2d33c NFSD_TCP_WRITE_ZEROCOPY: tardis2's boot into build 553, both ports up
+c0660d5ee8c665f50f33525b6aaadfb08dc9dd5d NFSD_TCP_WRITE_ZEROCOPY: round 205, RI's integrity with TCP's change
+0091f1e4ed89e67626580b0b540212e0ea73071a NFSD_TCP_WRITE_ZEROCOPY: round 205, the passes with RI on build 553
+d512bf8382a0c499c0d588727c86a00ee6fc14cc NFSD_TCP_WRITE_ZEROCOPY: round 205, the passes with RI on build 553
+cd3b1652c061ff929c20c737eb1b9deecc9f5f13 NFSD_TCP_WRITE_ZEROCOPY: round 205, the mesh page
+03248ea07831b6fa0306651d2826ce33a7b39cc8 NFSD_TCP_WRITE_ZEROCOPY: round 209, the PCIe controllers' steering table
+5979c122a41d5827eee0d17022356077908c04d2 AGENTS.md: the client runs build 545, its stack from 0474c66d0e5fc
+54b7ca5ace24c5e5533c7b335e691a9ded102ab3 NFSD_TCP_WRITE_ZEROCOPY: round 208, a READ's header init on the client
+2e71d2b924b02b792393d1a12d554870848dd984 NFSD_TCP_WRITE_ZEROCOPY: round 210, base-210.sh for where things stand
+187b68155d0cd4fef50580d264524337622650ad NFSD_TCP_WRITE_ZEROCOPY: round 210, where things stand after round 208
+816849e00e7b117317784162851e222074d53c72 NFSD_TCP_WRITE_ZEROCOPY: round 211, the client's locks and the clock
+f5548b1551524485a7ad887e72849cbc42be4f7b AGENTS.md: never type an email address into a Signed-off-by
+edf28ae02f62c0340fc7d979ee95581192f212c4 NFSD_TCP_WRITE_ZEROCOPY: round 211, the coarse-clock gate set aside
+21399a6f372966417d56d83d04dea70246fb4a3b NFSD_TCP_WRITE_ZEROCOPY: round 212, the transmit queue and socket locks
+c8ddb09a0eae1091fc2701e1a8a8e68b72c04f7b NFSD_TCP_WRITE_ZEROCOPY: round 212, rx-place.sh for the receive's CPU
+6ebb42d3afb63275fd01273c4c44f734256c19af NFSD_TCP_WRITE_ZEROCOPY: round 212, the receiving kworker's CPU
+d263cc880234eaa0b71e0f3beaa2c8362f964be8 NFSD_TCP_WRITE_ZEROCOPY: round 212, verify-rs.sh for ->read_sock's data
+48f8edcc8fb01ada8d79d2ce2fc421591a6906ac NFSD_TCP_WRITE_ZEROCOPY: round 212, verify-rs.sh reports what fio moved
+b46e0e12e6ee99ef5dc7f1896d811d2149d20b1a NFSD_TCP_WRITE_ZEROCOPY: round 212, ab-rs.sh for ->read_sock's gain
+21ef377c3af28c17ef58b2beb524c05cef8169f3 NFSD_TCP_WRITE_ZEROCOPY: round 212, ab-rs2.sh for the pinned request
+bcdf08c84df202900e7338e31a0f1c456d7a18b1 NFSD_TCP_WRITE_ZEROCOPY: round 212, ->read_sock's first A/B
+09598c0636ec197aa8681f42578021e120865994 NFSD_TCP_WRITE_ZEROCOPY: round 212, the pin's A/B and what moved
+77831e7c196a73e66658d9d5339cc25a991e0f7f NFSD_TCP_WRITE_ZEROCOPY: round 212, c2c-rs.sh for queue_lock's cost
+144b72c2691a6b466034049beb17ddb3535fe51f NFSD_TCP_WRITE_ZEROCOPY: round 212, qprev.sh for queue_lock's last user
+d9c1252f3451e747adf5f443fcbdeecfba2e2711 NFSD_TCP_WRITE_ZEROCOPY: round 212, the queue_lock rise is the copy
+5dd09a35c1bf00ab623ff4c5577c538ad2abbaad NFSD_TCP_WRITE_ZEROCOPY: round 212, ntstore.c for the copy's stores
+96a971d51d0e838eaf467827cd7809fdca5fc822 NFSD_TCP_WRITE_ZEROCOPY: round 212, ntstore.c with work before the lock
+d11809632eeefcb27c26e33f62cd8bc3ed67d20e NFSD_TCP_WRITE_ZEROCOPY: round 212, ntstore.c reports the work's time
+8109fb9188202d8644580b8597607daee0775c5c NFSD_TCP_WRITE_ZEROCOPY: round 212, ntstore.c with the kernel's movnti
+83f6590c39989369ab5aafa8382eb7cdd7edc0b2 NFSD_TCP_WRITE_ZEROCOPY: round 212, ab-nt.sh for the non-temporal copy
+bb2bc77bbd9afa14854aeeff065217618397ac97 NFSD_TCP_WRITE_ZEROCOPY: round 212, the non-temporal copy and the client
+6be5ee53572e0d97067bdff29e083ef7fbdc44c2 NFSD_TCP_WRITE_ZEROCOPY: round 212, ab-nt.sh on the fixed build
+c910681f540a916dccf42020cb385cbd34725e6f NFSD_TCP_WRITE_ZEROCOPY: round 212, the non-temporal copy's A/B
+bb2d0bb4996dcdafa693a878a2e21d1b2ed2a414 NFSD_TCP_WRITE_ZEROCOPY: round 212, the non-temporal copy dropped
+f0db818826a9828a9671589c021870f660ccee83 NFSD_TCP_WRITE_ZEROCOPY: round 212, ->read_sock dropped
+f94445e0aa27e8c2c6cca48035fc26e699dc3ffc NFSD_TCP_WRITE_ZEROCOPY: round 213, IOPS on the client's build 554
+4965a6ce1b052402364f6b471fbbb326e4adcfd5 NFSD_TCP_WRITE_ZEROCOPY: round 213, IOPS and profiles on build 554
+f1df76af21c2eae21e384c38c6943545b9613c5b NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the client to build 554
+23595b8281e973c39c8f874407d4cf4f7f13e41a NFSD_TCP_WRITE_ZEROCOPY: round 214, spread214.sh for the server's spread
+4fbe66dc1f627950195aae5dca2411b491500c18 NFSD_TCP_WRITE_ZEROCOPY: round 214, two more READ passes on build 554
+7400eecbb635f03aa9c4525585362b2342231147 NFSD_TCP_WRITE_ZEROCOPY: round 214, ipc214.sh for IPC and memory stalls
+a3024e4b9219fe5fdc508afca86d611d766d8fe9 NFSD_TCP_WRITE_ZEROCOPY: round 214, the passes and the runs' counters
+5c72b225c422a4f650a182243c2be85c0afb4e5c NFSD_TCP_WRITE_ZEROCOPY: round 215, l2share215.sh for L2 sharing
+5628a3f3984252e4d0315776eb81cb181eb00866 NFSD_TCP_WRITE_ZEROCOPY: round 216, c3ca0-216.sh for 3CA0 on 554
+b7686242903f690066b5d6e69ea1437ab0fa8804 NFSD_TCP_WRITE_ZEROCOPY: round 215, l2share215.sh ranks its L2 list
+a29bea1f3cbd5346f98177764b094c1e54065122 NFSD_TCP_WRITE_ZEROCOPY: round 215, the fast and slow runs' results
+2e449be5dd21bc5c588394d2b88d8052ca3c9095 NFSD_TCP_WRITE_ZEROCOPY: round 216, the READ passes and the plan
+52b65238bbf737c9a74bec997ceca91bb852b364 NFSD_TCP_WRITE_ZEROCOPY: round 217, b545-217.sh for 545 with 3CA0
+a01575691d37b241f3777c2458037a56094ed967 NFSD_TCP_WRITE_ZEROCOPY: round 217, r545-217.sh for READ passes only
+a5627ce821b70220f12971ca9d0b17013cb891fc NFSD_TCP_WRITE_ZEROCOPY: round 218, local218.sh for the drives alone
+be6e80c80b2814f1cd76afca0185e5a140a1ee30 NFSD_TCP_WRITE_ZEROCOPY: round 216, the results of 3CA0 on 554
+89eb8760ea05b0c0de04b9112811e66af50e2a63 NFSD_TCP_WRITE_ZEROCOPY: round 217, 545 with 3CA0 reads as 554 does
+405b7e09237a1c85d715deb2de3a2539539bbae7 NFSD_TCP_WRITE_ZEROCOPY: round 218, the drives alone and two frames
+4b26f1f5ba4cc1acb24955c72868158812f29fee NFSD_TCP_WRITE_ZEROCOPY: round 219, remount219.sh for the remount
+fd42d1a8c358c323604c9ebb624e43ea96d4bc2f NFSD_TCP_WRITE_ZEROCOPY: round 220, callers220.sh for the locks
+308ed87e5e7216de7140fd03525c14a53e802b63 NFSD_TCP_WRITE_ZEROCOPY: round 220, lockcallers220.sh names the locks
+bb792979d1a05499993837591390b1002a5c60b4 NFSD_TCP_WRITE_ZEROCOPY: round 220, lockcallers220.sh without inlines
+ff180cdf8ce3cbcfe66923ca8da02f29524aded2 NFSD_TCP_WRITE_ZEROCOPY: round 221, reset221.sh for new connections
+19a6121a0fd05bd0fbab859d7d3615ddb35dfb0e NFSD_TCP_WRITE_ZEROCOPY: round 222, sec222.sh for the state by second
+0c8e2965559d06af0d2f7379751a0a9b5a69dd3d NFSD_TCP_WRITE_ZEROCOPY: round 223, saw223.sh for the sawtooth
+2e94ea37c39b282e2c7f19c9aaf2455728c2de9a NFSD_TCP_WRITE_ZEROCOPY: round 224, t1152-224.sh for the pool's floor
+32c2166f17b78f3fa73010926c28906c13689493 SUNRPC: Keep spare run-to-completion rqsts above the thread count
+513b0341e50b6f7a49cc56324e0ababd6c579940 NFSD_TCP_WRITE_ZEROCOPY: round 225, ab225.sh for the pool's floor fix
+a9fcd797a7f7cf292c3cd79c2d1ef7487e8bbe77 SUNRPC: Size the rtc pool tests to the pool's floor
+9e7beb12ca2b752544d5332c2d6c0a594b152436 NFSD_TCP_WRITE_ZEROCOPY: round 225, kunit225.sh for the pool tests
+7b8a3dacaa6217c48bcba37b6f127df95544a5c1 AGENTS.md: tardis2's build 553 runs sunrpc 7C99, the pool's floor fix
+497aefa15a5f9df3fcbaa2b09a876c4c372e72fa NFSD_TCP_WRITE_ZEROCOPY: round 219 README, remounting alone
+9568ee89f5e3719e9c920f378242c0718ac34421 NFSD_TCP_WRITE_ZEROCOPY: round 220 README, fast and slow by caller
+d5f271d25722e930868cefbd113094b27aaf2411 NFSD_TCP_WRITE_ZEROCOPY: round 221 README, resetting the connections
+43bfe654caae96148362690342ced9aef3ee2b28 NFSD_TCP_WRITE_ZEROCOPY: round 222 README, the state by second
+82fd1ae972b8e80441abdcf2ca920f39de0ceeeb NFSD_TCP_WRITE_ZEROCOPY: round 223 README, the sawtooth follows the pool
+38b654c04e030bbd182ead36f55c81cccd2e48e0 NFSD_TCP_WRITE_ZEROCOPY: round 224 README, the pool's floor at 1152
+a08a14743f4ca4e2bdf5ed499072af7f7aec314f NFSD_TCP_WRITE_ZEROCOPY: round 225 README, the floor fix's results
+2c3e1b0026ec738f9f6c557799bef250b3316a45 NFSD_TCP_WRITE_ZEROCOPY: round 226, cli226.sh for the client's cost
+9a4ecf19514d2002c79143fca99a48591d631131 NFSD_TCP_WRITE_ZEROCOPY: round 226 README, the plan
+e3ec836982670a42c66247ca6a9a5a56f2c0025e NFSD_TCP_WRITE_ZEROCOPY: round 226, cmp226.py for two runs side by side
+f488c1048bfe79e6edea078894ce30bc33dd3403 NFSD_TCP_WRITE_ZEROCOPY: round 226 README, the first run
+aa0458cbce4edf836c7a17d8a22f9c2dd72dfd31 NFSD_TCP_WRITE_ZEROCOPY: round 226 README, results and the comparison
+a4702c1e3680354cb8d6328a63a982fa208fe472 NFSD_TCP_WRITE_ZEROCOPY: round 227, lock227.sh for the lock callers
+d91c8eb30bebdbf81e5ea39a1f34c6c86eab87bd NFSD_TCP_WRITE_ZEROCOPY: round 227 README, the lock callers
+0754ed176bfce3f6b58d97a67b8237186971238a NFSD_TCP_WRITE_ZEROCOPY: round 227 README, both candidates were tried
+526128bb986362def1c288ff2b913ca4c4821462 AGENTS.md: README with each round, earlier rounds looked up first
+d70de6ef8e101d4839404e78c0beace603aa19d8 NFSD_TCP_WRITE_ZEROCOPY: round 227 README, round 212 took the rest
+a0e506d3a7998dc1ea70468d8bb14c655976fbab NFSD_TCP_WRITE_ZEROCOPY: round 227 README, what is left beside locks
+bb0f85568df191c2770a0ff9b9ff08604cb1047b NFSD_TCP_WRITE_ZEROCOPY: twoport.sh takes REGISTERFILES=1
+268d6d8b1ba816f183ba9f3ab8089c75e601fceb NFSD_TCP_WRITE_ZEROCOPY: round 228, coal228.sh and its plan
+6797dab0b557c3413da4ab5e0571251329f44e45 NFSD_TCP_WRITE_ZEROCOPY: round 228, coal228b.sh for 64 us
+94ff8c70a95f1ce1ead73e9184df22e224db6a4c NFSD_TCP_WRITE_ZEROCOPY: round 228 README, part 1
+15521947a44023386c68c6d46e5b2c68983bf26d NFSD_TCP_WRITE_ZEROCOPY: round 228 README, part 2
+15604cdfd7ac39233054bc7b81e7f51e44ed778d NFSD_TCP_WRITE_ZEROCOPY: round 228, coal228.sh labels mean and p99
+656af4073f9e1ee4cf81ebdfb18229d313ca0f88 NFSD_TCP_WRITE_ZEROCOPY: round 228 README, part 3 and the result
+e205bd7b2a96eddf196e048f2fde34478d0be552 NFSD_TCP_WRITE_ZEROCOPY: round 228 README, the runs since the fix
+6ba22b57a64013b0c25b5321658947d969a12505 NFSD_TCP_WRITE_ZEROCOPY: round 229, the READ pass from 82 to 80
+b701f46b2b8ddae5e6dddc3edfc11b879d92d14d NFSD_TCP_WRITE_ZEROCOPY: round 229, step 1, the server's caches dropped
+2fe8414a830da37956ebe2d10e12f35f963de286 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, the control pass
+a3dd4ecc2be563b37f0f5d0982635ed3f83d3e3b NFSD_TCP_WRITE_ZEROCOPY: round 229 README, the first pass after the drop
+108d6cf8d21aa6bd3068a92d03098c0a05baa51f NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 1 result
+df682c17a0f2534c48cb2eced610dc6bf33a022f NFSD_TCP_WRITE_ZEROCOPY: round 229 README, port b's drives
+a9fb406b2604cf4894b3c53042f68c53349269f1 NFSD_TCP_WRITE_ZEROCOPY: round 229, step 2, six passes in a row
+476b8f25a41000eb6b3ca6bc36c93407c931bb83 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 2 pass 1
+a0dd097ec547a70525c721405ebbc2714f0d78b7 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 2 pass 2
+6a32e53b4cb918617c782a735df2e61b326250c7 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 2 pass 3
+ae9229b4c51bad611755db68e26a9bae67415295 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 2 pass 4
+cfee3bc1c9c655265882d80bd16f6b44b10c71f8 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 2 pass 5
+c6031349e56fbe2b29505371265763a67230eef5 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 2 result
+7d7b6ee3d68fc2246bcb32609918234965744ea2 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, back to back on 26 November
+1005353bcfdde3255d26a743d0df39e0af24fb99 NFSD_TCP_WRITE_ZEROCOPY: round 229, step 3, four passes without trim
+88f79e2641ddca1cd4d44bbdca57bc6c116589e3 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 3 pass 1
+b2572d6c65df78bb32a7c7c7bde39b62fd0b773d NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 3 pass 2
+7c83fbf1ff6ffa24d3a70fedb300f365169ad970 NFSD_TCP_WRITE_ZEROCOPY: the draft of the X10 email to Xsight
+7fdb1339b7b39e324d6fe372a61c106f7c7a19f5 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 3 pass 3
+074590ac4f2fc1269eb41d69f6f1860890fe7768 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, step 3 result
+e10cf99f75c50d46825e6aa6957eb3dfc33aa9c3 NFSD_TCP_WRITE_ZEROCOPY: read-check.sh, no trim before the READ pass
+8e23c6171f5cb11db5b2ae80a21e7e7171ce1706 AGENTS.md: the READ pass runs without a trim
+f248a652d38aabfe403d427e6f0cd9d0879846dc NFSD_TCP_WRITE_ZEROCOPY: round 229 README, the READ pass without trim
+140a9c7a60776ef63ee601ffbe5955dc3beb5814 NFSD_TCP_WRITE_ZEROCOPY: read-check.sh, the READ mark at 81.0
+d8d18fc54457720d5c2ce5039b637a4dfb9cf4af AGENTS.md: the READ mark at 81.0 GB/s
+043df6753837d3de98c6af542aa98005184e42d6 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, the READ mark at 81.0
+a13f4ef6759745ed51504edc8d876393108067b8 NFSD_TCP_WRITE_ZEROCOPY: the X10 email, question 1 made specific
+6c6821da3051047e2628fc3044bc66a755a96859 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, the first pass at mark 81
+5016df9df079235aef01252f76989624957fa4ad NFSD_TCP_WRITE_ZEROCOPY: round 229 README, confirming pass 1
+34235c01213082e878aaf01fa6e2d999d13aca38 NFSD_TCP_WRITE_ZEROCOPY: round 229 README, confirming pass 2 fails
+a6c3f4b916329e463705348333804fd1ffb37105 NFSD_TCP_WRITE_ZEROCOPY: read-check.sh, RERUN from 80.0
+e16c0b9d821259cccd403ed99d4208427e090a0d AGENTS.md: the READ pass reruns from 80.0
+12aa93506213c35649c02028071e9b4823cb9feb NFSD_TCP_WRITE_ZEROCOPY: round 229 README, RERUN from 80.0
+9ceb0f856a5e657caefe763ef8ac97458b5076f0 NFSD_TCP_WRITE_ZEROCOPY: round 229, the drives' size in TiB, their link
+56de642016c1a00a1e6c635abeb3da421354bd67 NFSD_TCP_WRITE_ZEROCOPY: round 230, a server address a drive
+1dfe94f0fbadda21d2354b5e92c7f9fcad2c850f NFSD_TCP_WRITE_ZEROCOPY: round 230, the IOPS contrast without aliases
+4b665e9eed17d6e4c50062ddba71dc5fa5a33197 NFSD_TCP_WRITE_ZEROCOPY: round 230 README, the READ pass with aliases
+92e88f172d4e726af8f868436515e6ecfaec456b NFSD_TCP_WRITE_ZEROCOPY: round 230 README, stopped
+35d87ccf814c0b3149aaa6a954f5ba3f46ced48f NFSD_TCP_WRITE_ZEROCOPY: round 230 README, the WRITE pass after it
+b95bea2503b9add3b32bdff2628b6acaf03ac6e3 NFSD_TCP_WRITE_ZEROCOPY: round 230 README, the IOPS run after it
+82ff1d3b39118899ffddd5293b406219a89bfcd6 NFSD_TCP_WRITE_ZEROCOPY: round 231, the E1 cores' clock under IOPS
+51c699cb9c117c9c9bd5ab3ff942a024f5358298 NFSD_TCP_WRITE_ZEROCOPY: round 231 README, the E1 clock
+e99843810a0ac1943e8ebd694fe647f6750b7b6e NFSD_TCP_WRITE_ZEROCOPY: round 231 README, the plain IOPS pass
+bd11438c992c13208c4b87cd04f057976fc3d5ae NFSD_TCP_WRITE_ZEROCOPY: round 231 README, the second plain pass
+53a54a8713ba27e4c6c2c974592fc685f0cb29cd NFSD_TCP_WRITE_ZEROCOPY: settled.sh, the client on build 559
+a82fb7ddf9efdf12756f2683dc95c66955fcd303 NFSD_TCP_WRITE_ZEROCOPY: round 232, the client on build 559
+4a685262eb5366af570402612e19b8596409d4ab NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the WRITE pass
+a4639a03471518c5c9a94bd5abf9e148c2f134df NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the READ pass
+04fdd24dcdc69960a20a12c0beac7742740c7522 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the IOPS run
+9bd3949ae9b375f800aef0a1f2a6baca07602ee5 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the second READ pass
+374b50ca3869dfebda811e5178417bc6cbb53d02 NFSD_TCP_WRITE_ZEROCOPY: round 232, the drives read locally
+e7c7dc174ac50dfb8667c1e8ddfd5ac0a01b5899 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the drives read locally
+707aead41360e5b37d30fbf33d4d8693be459b69 NFSD_TCP_WRITE_ZEROCOPY: round 232, four READ passes on 559
+487092e79540e6e9c11c6dba6dabcfc37ed2b0bb NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ pass 1 of 4
+9bb14c6fadac92b02b701cff3f8fa9392b811396 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ pass 2 of 4
+b68166bcc554a88c6c5c2105b1fc0f7540ca00c0 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ pass 3 of 4
+3b8b559e51f433b9edafa812d54fd699dc426400 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ pass 4 of 4
+e515e70031642e76fa4321d0eca3fd36fdf697eb NFSD_TCP_WRITE_ZEROCOPY: round 232, a trimmed pass and four more
+4ba9dcdbdb41734be60948f57389483c14d5bbb7 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the trimmed pass
+05d13b3fe1f6a9b0889fbced2279a71c90a2237c NFSD_TCP_WRITE_ZEROCOPY: round 233, the client's READ profile on 559
+6d033ff1c94d8097deb50d7f06e8f13604b4117b NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the last READ pass
+e8353efe1ec8bcc86e8523138441e704420fd8fc NFSD_TCP_WRITE_ZEROCOPY: round 233 README, the first profile
+6a42760c40a8085fdd6d3b951c8fc58e1108e601 NFSD_TCP_WRITE_ZEROCOPY: round 233 README, the second profile
+2c9d22e5841a53e11a9e0a6e7bf67b1e8af32096 NFSD_TCP_WRITE_ZEROCOPY: round 234, the client back on 554
+cd3325c9378809f4b51cd3385640652eef223104 NFSD_TCP_WRITE_ZEROCOPY: round 234 README, READ pass 1 on 554
+85447e7b7df242287e42e16b59bf16d89a664472 NFSD_TCP_WRITE_ZEROCOPY: round 234 README, READ pass 2 on 554
+5d1c1fd8bae5a6f3b74b0b20c4819d635dfd6e8c NFSD_TCP_WRITE_ZEROCOPY: round 234 README, the first profile on 554
+8ccbb658731c6b7e6d51d78acbd602a1b93860d8 NFSD_TCP_WRITE_ZEROCOPY: round 234 README, 554 reads as 559 today
+ac0fa197a4d3a2edb055b4a5aef69d83f88062ad NFSD_TCP_WRITE_ZEROCOPY: round 234 README, the completion compared
+f64117b753d0bc02fb072e137f1d71246b4fbf35 NFSD_TCP_WRITE_ZEROCOPY: round 235, annotating the read completion
+564a85e6e4ce457ac3ab725b56eccb2861b4c678 NFSD_TCP_WRITE_ZEROCOPY: round 235 README, the annotate on 554
+861493dd34f6450a70dd1b74816a96f3b8fa766e NFSD_TCP_WRITE_ZEROCOPY: round 235 README, the annotate on 559
+aaa9962aa998eb66cfaca6b2d7c7e1f1c7ca5995 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the passes again
+511a759908d4db65d673b0bebdc49a1930ef3ac9 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the WRITE pass again
+220cb136f566446bd7771ad6c9a0b87985af18dd NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the READ pass again
+594b6d7349947ace9e62a3e3713733b73336284f NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the IOPS run again
+5403ef6a4cdf7c08c6b292ea9c3b2189049435ae NFSD_TCP_WRITE_ZEROCOPY: AGENTS.md, tardis2's boot into build 558
+7bfc53ca494755cd1d43da29c193860ce985305e NFSD_TCP_WRITE_ZEROCOPY: PORT-DEAD-AFTER-BOOT.md, build 558's boot
+76046fb74f88e2348d074d63ac18d1dbfa176445 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the passes on 558
+be6ee769203776e5863f05818d299eedcf9a0aa2 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the WRITE pass on 558
+72536f99e0c7098446ece2ae249183302b76e288 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the READ pass on 558
+0cfa657e297f3e4ebf2feeac45820aca20ba5d44 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the IOPS run on 558
+3a0eea37ce56656a24e2eca8149fc60918e6761c NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the READ rerun on 558
+c100c7cb46c3f6b7a6b60d15806b484f159eecf1 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, the READ rerun result
+85e3570d591f375776ae4e1faed4a190f063ea8e NFSD_TCP_WRITE_ZEROCOPY: round 232 README, two more READs on 558
+9329a0383432514b3d12e9e27c4fa1027ae0e3b5 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ t2-r2045 on 558
+17e84b5f6384809572f88f447835d3ee9a71260e NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ t2-r2046 on 558
+da9d22d2a6ce98140b82c9b32e6293def143fa6a NFSD_TCP_WRITE_ZEROCOPY: round 232 README, a trimmed READ on 558
+5fa2a9de77116105abacce5df8fca73c72ad9eba NFSD_TCP_WRITE_ZEROCOPY: round 232 README, an untrimmed READ after
+ebd4be314606bcebb53b9f1b54468b992191dc80 NFSD_TCP_WRITE_ZEROCOPY: round 232 README, trimmed READ t2-r2047
+d8ad91860c9cccf0a7c0b6421fc8879854b3288e NFSD_TCP_WRITE_ZEROCOPY: round 232 README, READ t2-r2048 on 558
+bd0298bfa25436fb49558457443baef903be4ba7 NFSD_TCP_WRITE_ZEROCOPY: round 236, a READ pass profiled on 558
+d3e636fa141ce6339a07ef19b1214aa938896606 NFSD_TCP_WRITE_ZEROCOPY: round 236 README, the profile's results
+e280d029aa5cf657e78ce08d6c2bd9fd8753839d DROP: SUNRPC: skip the discard mark until svc_reply_tx_discard is set
+1a68f934ddb1b87fe12e8d02f0533a5318c933f6 NFSD_TCP_WRITE_ZEROCOPY: round 237, the discard mark's A/B
+f7dcefaf1bcc735631f93b927663e7227feb7e47 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, arm A t2-r2050
+57436f65a96887053be63490027a36e1cdba4486 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, arm B t2-r2051
+f3a41eb240b0746531d5b05db8f66d4dcffea542 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, arm A t2-r2052
+2ebea72d8a1cea24156863f5966db1ddc849429f NFSD_TCP_WRITE_ZEROCOPY: round 237 README, arm B t2-r2053
+4b0fc94a3e4e89948691d31c8e20a483c0a0fe3a NFSD_TCP_WRITE_ZEROCOPY: round 237 README, the WRITE pass on B
+eac2988891f528919091c63dad4e27f29d842d93 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, the READ pass on B
+d0feae00957324df453e8d8501715e3a1586478b NFSD_TCP_WRITE_ZEROCOPY: round 237 README, the IOPS run on B
+4d35508dca5edd662321a0ae190dd3c955690502 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, the conclusion
+1dea1063ac2943421d7ff4659f9b552ca9eddee1 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, sunrpc A70F kept
+586ed601ece4caa289171c81c603424658cd103c NFSD_TCP_WRITE_ZEROCOPY: AGENTS.md, sunrpc A70F in 558's updates/
+4f492186a64cae821b8dc4d77227962735d7b244 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, a profiled READ on A70F
+3970a1a56e156063ca06c9dffa877658df82e1b1 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, profiled READ on A70F
+3b09cee54b0cb466ac2827d17b68f1aa54397f47 NFSD_TCP_WRITE_ZEROCOPY: round 238, a READ pass's length
+7463a6be693e0bc5416fa81b699bab61946cc97f NFSD_TCP_WRITE_ZEROCOPY: round 238 README, t2-r2058 at RUNTIME=55
+cbee55129cccdd3300de79aa64b52205028a4844 NFSD_TCP_WRITE_ZEROCOPY: round 238 README, t2-r2059 at RUNTIME=40
+441b2121a2f2fc57489a06339d528f97bf7415b7 NFSD_TCP_WRITE_ZEROCOPY: round 238 README, t2-r2060 at RUNTIME=55
+3ba00335cf5ec11eb601ea6df840612892150c2b NFSD_TCP_WRITE_ZEROCOPY: round 238 README, t2-r2061 at RUNTIME=40
+58de425ac831a1f1af72ea1d8f24a3eeee8be014 NFSD_TCP_WRITE_ZEROCOPY: round 238 README, the profiled pass, the end
+876c2f7741fda5f68811a5edfb08e6c0efad5517 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, A's build removed
+8fcd5faffefdf2d5d59b269b6687c91ec1934ed4 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, three passes on A70F
+9c76529dd2b93ee2b535a6b32ca9144b2a51ee8a NFSD_TCP_WRITE_ZEROCOPY: round 237 README, WRITE t2-r2063 on A70F
+3300f682a6cd2f07f61ac6a6da4358f2ec614714 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, READ t2-r2064 on A70F
+ef1c01fa4ec72456d30c9342007fe144fb0a6f8d NFSD_TCP_WRITE_ZEROCOPY: round 237 README, IOPS t2-r2065 on A70F
+f5f6866eca5f3adcf5d844d5e282be778e385387 NFSD_TCP_WRITE_ZEROCOPY: round 237 README, the READ rerun on A70F
+37d839b083350c670d39ab413b1cbd0a43684ecf NFSD_TCP_WRITE_ZEROCOPY: round 237 README, READ t2-r2066 on A70F
+77d4ebdc2149100a5501561ab248c03476cb91da NFSD_TCP_WRITE_ZEROCOPY: round 237 README, A70F kept after passes
+e57cfdbe0fea0c8bbd0f27fb192766a1eb3018dc NFSD_TCP_WRITE_ZEROCOPY: AGENTS.md, A70F's passes and keep
+5c1c8804451f53a021a92b13e441850641360156 NFSD_TCP_WRITE_ZEROCOPY: round 239, a READ pass profiled on A70F
+6a6eccb64fa5e032da17ac5617b7ea1509df61ab NFSD_TCP_WRITE_ZEROCOPY: round 239 README, the profile's results
+8cb2e2647a3810577a99c6d41ddbbd70930a0f83 NFSD_TCP_WRITE_ZEROCOPY: round 240, skb_tx_defer_max with recycle
+e8669e9d683570c5234609daf547832109786a88 NFSD_TCP_WRITE_ZEROCOPY: round 240 README, READ t2-r2068 at 0
+cdcba8c485caf1b4b0bcc69532a7c117bbae4b4d NFSD_TCP_WRITE_ZEROCOPY: round 240 README, the remaining runs
+b29407eaad177c799557fa67607c1bf824a6fd4e NFSD_TCP_WRITE_ZEROCOPY: round 240 README, conclusion
+b86d1e261149a5cc86803985857cd1cac75f3986 SUNRPC: Prefetch the recycled reply pages before taking them
+9235fd117867bf26d3c6e8b5094ca473765b9fd1 NFSD_TCP_WRITE_ZEROCOPY: round 241, the recycle take prefetched
+13d37bdc50f890470f95219faea59d3049fe89ec NFSD_TCP_WRITE_ZEROCOPY: round 241 README, READ t2-r2077 on A
+b96a8502f6cff6ed47ee2c4e1f7e545a96c4429f NFSD_TCP_WRITE_ZEROCOPY: round 241 README, READ t2-r2078 on B
+98f0801e197ec6f3ca31db1e7e971b11cccffc95 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, READ t2-r2079 on A
+e1eb7a58350a76220928017424f8123c37cbf974 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, READ t2-r2080 on B
+3acc16706ac20ca24754964a873548d8944f7e13 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, IOPS t2-r2081 on A
+1eb729aed2794c6940ac8440f175e706a2268af0 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, IOPS t2-r2082 on B
+575f88adc533863c96cb0bc253e9243a13626039 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, IOPS t2-r2083 on A
+866fc9f4940b2d875e048911ffa4e9b997267e38 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, IOPS t2-r2084 on B
+dee82593139cdf0451132b07dc13cf459bd32fee NFSD_TCP_WRITE_ZEROCOPY: round 241 README, WRITE pass t2-r2085 on B
+c45e09210b87ff48b1dad7e0890208fe5c93d9a4 NFSD_TCP_WRITE_ZEROCOPY: round 241 README, conclusion
+0d71bd2d9853828c8e3c18c2b1acf75bbe6ebf8c NFSD_TCP_WRITE_ZEROCOPY: round 241 kept, FEAD in updates/
+e3ac485c08a75d5952c35eb78e1217df55f524f7 NFSD_TCP_WRITE_ZEROCOPY: round 242, a READ pass profiled on FEAD
+8fdfa103d2edb686c83f9235afa9700d7a2b376f NFSD_TCP_WRITE_ZEROCOPY: round 242 README, the profile and next round
+21807da402929e1f5993d3bef60e5467e8bfc140 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the ports' GSO max size
+6c802ad143813f174f091219f1dd78aecc396e8f NFSD_TCP_WRITE_ZEROCOPY: round 243, the TSO size
+1e5d393f53a7400a26d41e551000867d46db007b NFSD_TCP_WRITE_ZEROCOPY: round 243 README, xeu 472A reloaded
+0c9bd63f8c20401057bb14c29c99559057044e7c NFSD_TCP_WRITE_ZEROCOPY: round 243 README, integrity t2-r2087
+92dd04e606979907df505dfa586c1354c076adf7 NFSD_TCP_WRITE_ZEROCOPY: round 243 README, READ t2-r2088 at 64 KiB
+b699901389ec524f7dd625011c79caefdc71e98a NFSD_TCP_WRITE_ZEROCOPY: round 243 README, READ t2-r2089 at 256 KiB
+6bc1c6124b9a81b4d6ee23b3fceb6f6e6da60ed7 NFSD_TCP_WRITE_ZEROCOPY: round 243 README, READ t2-r2090 at 64 KiB
+5c70927a9d30fdbbbd37213971793fbc566915cd NFSD_TCP_WRITE_ZEROCOPY: round 243 README, READ t2-r2091 at 256 KiB
+9c3bfd888036ae9a3a4af14a84cca4d08868bde2 NFSD_TCP_WRITE_ZEROCOPY: round 243 README, IOPS t2-r2092 at 64 KiB
+7f2de1e9b8c5ff9f624ecf96412c3895116c8ffa NFSD_TCP_WRITE_ZEROCOPY: round 243 README, IOPS t2-r2093 at 256 KiB
+bbc00a7afa01572148cde792058c4a795a9ed485 NFSD_TCP_WRITE_ZEROCOPY: round 243 README, IOPS t2-r2094 at 64 KiB
+ca1a6ed398fb1c8c8bb818e41a7148a6d032842e NFSD_TCP_WRITE_ZEROCOPY: round 243 README, IOPS t2-r2095 at 256 KiB
+99aa2f702f89ff5e36cdf4cde2d6a28cda66e8df NFSD_TCP_WRITE_ZEROCOPY: round 243 README, WRITE pass t2-r2096
+cf58c60d97ee786b103074f226b91341c1906a8e NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds tardis2 at TSO 256 KiB
+516ea77abbf383cbcc2d30cc95b35cf44bf273e2 NFSD_TCP_WRITE_ZEROCOPY: round 243 README, conclusion and keep
+874a085070fbc383ee28c674a9b6a27e479e670b NFSD_TCP_WRITE_ZEROCOPY: AGENTS.md, kmod-xsight Release 18 on 558
+ff375ab7ea35ab1c0b963255857e477e3d271af6 NFSD_TCP_WRITE_ZEROCOPY: round 244, the colder calls at 256 KiB
+4e503ce6aaeb8c1eb287b15babc00705f3c26d15 NFSD_TCP_WRITE_ZEROCOPY: round 244 README, t2-r2097 at 64 KiB
+37fef30ad4ecdb101a34db97efbd806a0a50ef46 NFSD_TCP_WRITE_ZEROCOPY: round 244 README, t2-r2098 at 256 KiB
+dffd6e996809257ed95450ddfed410680e65a70e NFSD_TCP_WRITE_ZEROCOPY: round 244 README, t2-r2099 at 64 KiB
+c8bf05a1cc6af9f10c3cf7dba316b6df0867c773 NFSD_TCP_WRITE_ZEROCOPY: round 244 README, results and conclusion
+7e48158ccb3dc1f4338e8cbb4112551702182a9f NFSD_TCP_WRITE_ZEROCOPY: round 243 README, corrected by round 244
+5b60a087952f334da8b0b8bd032e3257b0f07c23 NFSD_TCP_WRITE_ZEROCOPY: round 245, the profile in counted cycles
+47ea6ae6fc12247695dfdc8603284961c80e9e55 NFSD_TCP_WRITE_ZEROCOPY: round 245, the idle loop in the cycles check
+d92432890c5fe85fbacb0d3b11d545a4b7ff46aa NFSD_TCP_WRITE_ZEROCOPY: round 245 README, the check holds
+84e9ca2f97a38879d64c3e47fc7c62dc6f98a3d5 NFSD_TCP_WRITE_ZEROCOPY: round 244 README, qualified by round 245
+a9457b27f808c692e21082b83fddf5b208bb383c NFSD_TCP_WRITE_ZEROCOPY: prof-read.sh keeps its perf.data on ask
+3fc8f2b81258c9aaa599c73f63d87ecc224dc51e NFSD_TCP_WRITE_ZEROCOPY: round 246, the server's idle loop
+33ce021d572c030ad6862884535335548bf23b15 NFSD_TCP_WRITE_ZEROCOPY: round 246, the calibration at rest
+466c40c7708733c078e203640106bfd26e8039b4 NFSD_TCP_WRITE_ZEROCOPY: round 246, the idle loop is masked interrupts
+506427f2a71daaa8b5a3a36d650898f7a831e05a NFSD_TCP_WRITE_ZEROCOPY: round 246 README, the counts and conclusion
+eeefd333cf87e364035a5a8e56e58d2ce0cbfe93 NFSD_TCP_WRITE_ZEROCOPY: round 247, GSO 64 against 256 KiB counted
+972b1901080b88109a9e8bb57d4fda23c122475f NFSD_TCP_WRITE_ZEROCOPY: round 247 README, results and conclusion
+97a8a2d506e22917780a55b7240caf489ceff7aa NFSD_TCP_WRITE_ZEROCOPY: round 244 README, superseded by round 247
+7110638b9fefd8a6adbab32dcfcdd0368821172d NFSD_TCP_WRITE_ZEROCOPY: round 248, a READ profile on both hosts
+84941dafb6f586b37d6329dbbb3cf97fa2586ca6 NFSD_TCP_WRITE_ZEROCOPY: round 248 README, the profiles and candidates
+75b4b78d556bd10d89f434e6b548aa261ca929d1 NFSD_TCP_WRITE_ZEROCOPY: round 249, the client copy's prize
+053e19c0822cda2068dae6fd7b0be6bc239e5136 NFSD_TCP_WRITE_ZEROCOPY: round 249, the copy's source is in the L3
+c1bb30fbab2f45ae59acf4e584ed1d2c81126c7b NFSD_TCP_WRITE_ZEROCOPY: verify-rs.sh sets the NT threshold on ask
+37db105fd8deac1ebea91cd01939b384b3f0b39d NFSD_TCP_WRITE_ZEROCOPY: round 249, the NT copy revived at 256 KiB
+6cee8a8b5e652f9836ef20b6c659384c2bd5aeaf NFSD_TCP_WRITE_ZEROCOPY: round 249, the NT copy loses and is dropped
+5642db6119f369b4f8f90dabf6f625f2faa74302 NFSD_TCP_WRITE_ZEROCOPY: prof-read.sh resolves the client by kallsyms
+0a4a1e7e42e683470756b5314c6dc23968c44db2 NFSD_TCP_WRITE_ZEROCOPY: round 249, ->read_sock alone at 256 KiB
+e17e50c557d4e61d06f987846abbf7e4b747e8e0 NFSD_TCP_WRITE_ZEROCOPY: round 249 README, read_sock loses, conclusion
+8f56cff06bf8b259e014eaf6fa45d93a3a60c391 NFSD_TCP_WRITE_ZEROCOPY: verify-rs.sh takes DRB, ENGINE, a client check
+831151422c50580ddcac52388d7c0c7c199e6ee9 NFSD_TCP_WRITE_ZEROCOPY: round 250, a READ's pages in one header
+1c7f2a309f7bd169c9ed1794c08ac10b4a415582 NFSD_TCP_WRITE_ZEROCOPY: round 250, one page a READ, then the fix
+1c4662ed955e2fd63f35816d333d12eb2317d4c7 NFSD_TCP_WRITE_ZEROCOPY: round 250, batching saves 17% of the client
+e536b3e437b72b8476e244c31f585c9da1447c3d NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds the client's READ batching
+a61ae7ea44e35de590d17d0bb97f8b15dddb7555 AGENTS.md: the client runs round 250's stack from its updates/
+97eada533417dacc3cf9afdf94cc92909626b280 NFSD_TCP_WRITE_ZEROCOPY: round 250 README, kept, IOPS and WRITE held
+88c96d042fca0e82152de0ef7700ba7ad9bbb789 NFSD_TCP_WRITE_ZEROCOPY: no trim in a READ pass, twoport.sh included
+44d9aeeecebde97f3c8f0acf2e97996ab0e9a5cc AGENTS.md: the READ pass trims nothing, twoport.sh included
+dddb356bc34ddaecc32f2b08162d12d15ec6309c NFSD_TCP_WRITE_ZEROCOPY: round 251, LOCALIO batching from a bvec
+9a177c62659f3238a24e0bca42d2ac7e0652641e NFSD_TCP_WRITE_ZEROCOPY: the READ pass keeps twoport.sh's trim again
+c5b2e140871dd973ea404180a28c7fece0d72b10 AGENTS.md: the READ pass keeps twoport.sh's trim
+c0e07deb7e357aafb68c63cb4c005169348331d3 NFSD_TCP_WRITE_ZEROCOPY: round 252, the READ pass trim A/B
+668e42fc78193ab84b0de26d6048316d4ffb3874 NFSD_TCP_WRITE_ZEROCOPY: round 252 README, stopped for round 253
+04c3fa439d86c291c7827addd11ff968752cfc86 NFSD_TCP_WRITE_ZEROCOPY: round 253, the profiling A/B
+8dbd0443f9ba64059103e69b168cf52969158dc2 NFSD_TCP_WRITE_ZEROCOPY: round 253, profiling lifts the READ pass
+3c1ef23e3f61690889ed074da357512546308be8 NFSD_TCP_WRITE_ZEROCOPY: round 254, which host's sampling lifts READs
+6132fbd4991abc6b59e8c404cb20bfd04daedf68 NFSD_TCP_WRITE_ZEROCOPY: round 254, sampling lifts nothing
+91f6d53afc9eb5a8f5b85112e4437d6357f96688 NFSD_TCP_WRITE_ZEROCOPY: round 251 on tardis2 as its own client
+b05f6b577d740a3b13fd8d2973bd4a1fa0fa13ad NFSD_TCP_WRITE_ZEROCOPY: round 251, LOCALIO batches whole writes
+ed0fd5e8adbfbaac7f8fc138e055336f20e5e571 NFSD_TCP_WRITE_ZEROCOPY: round 255, batching a NOWAIT READ
+58afa4ed9f62cd6404420963061d241d8aad2a64 NFSD_TCP_WRITE_ZEROCOPY: round 255, part 1 and the rewritten commits
+0dd54a6d0996109a37c0df23bd38b32a0a4d1d95 NFSD_TCP_WRITE_ZEROCOPY: round 255, the refusal path forced
+64aaf78a30342b0f2c8f6b7c75ffa5792fa63904 NFSD_TCP_WRITE_ZEROCOPY: SHAs after the fix of e0f10f9ef0261
+d3b180734462659b34864a1f0a1ae8ab6da3765f NFSD_TCP_WRITE_ZEROCOPY: round 255, the client part
+8f543d6910296fb43a546b68f59f0ddbe6f20703 NFSD_TCP_WRITE_ZEROCOPY: round 255, the client part holds
+b9a3d8a4d2c17fca39f700140ae555dd6b8acfa5 NFSD_TCP_WRITE_ZEROCOPY: settled.sh notes the client's round 255 stack
+c1d271712de56bfec351c9d5b4c53cf1b10f55dd AGENTS.md: the client runs round 255's stack from its updates/
+46fcd161c6379813c364c069dff69b2ee2e36778 NFSD_TCP_WRITE_ZEROCOPY: round 255 README, kept
+bfc09968ac8cf6c134e968ab1e01281b817b5a34 NFSD_TCP_WRITE_ZEROCOPY: FUTURE-SUBPROJECTS.md, the batching still to do
+800a617aacd0a80753f4067f44cf2772f0b4f75c NFSD_TCP_WRITE_ZEROCOPY: round 256, what sets a READ pass's state
+1cf70264e89c521d5c34a2fff0d6c88a256c6102 NFSD_TCP_WRITE_ZEROCOPY: round 256, short flow placement slows a port
+a90c3d50fa355ab90262265592dca6e91e5944a3 NFSD_TCP_WRITE_ZEROCOPY: round 256, the passes and the hist trigger
+fa0d6e0db78e7d211d577d2523311bd9e444f1c7 NFSD_TCP_WRITE_ZEROCOPY: twoport.sh places flows by an ftrace histogram
+e4b4fcf8dbb6133a7ff726985effc3961d489435 NFSD_TCP_WRITE_ZEROCOPY: FUTURE-SUBPROJECTS.md, RSS hash by linearity
+599cb2b519cc48078715c3d529cce5dc870c3bde NFSD_TCP_WRITE_ZEROCOPY: round 256, placement fixed, slow after WRITEs
+2d45e05cd62f5baf754dfe6403010ac5453a00b9 NFSD_TCP_WRITE_ZEROCOPY: write-check.sh takes TRIM
+7c91209ee787fd3b0cbbe0a0da90bdc9593450e4 NFSD_TCP_WRITE_ZEROCOPY: round 256, READ passes after an untrimmed WRITE
+f3698bfad5be54bb97c354c9f1de90cae41a5573 NFSD_TCP_WRITE_ZEROCOPY: round 256, untrimmed WRITE, fast READs after
+84785268b6f0787cbc893376047a8cb830b1a0cf NFSD_TCP_WRITE_ZEROCOPY: the rig trims nothing unless TRIM=1
+c3700c66de90bcd7f8e2f3a3ca8dda2d2e206dc7 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds fstrim.timer disabled
+9ba5a4e20a5e6b116d7185b328a9315e17a8181f AGENTS.md: no trims
+cf8e692a568ba0278f60195930d70ffd20b4ea8f NFSD_TCP_WRITE_ZEROCOPY: round 256 README, no trims anywhere
+e63522da82ab09d7fed0339d1c87e670feb6db7c NFSD_TCP_WRITE_ZEROCOPY: round 256, no trims: no slow stretch, per-port
+05016de52004ef602eedbc81ef5eabb18cd7ed24 NFSD_TCP_WRITE_ZEROCOPY: a short placement on the pass's result line
+bad96204ddaa5d37286fdebdae4eda1a83c053e2 NFSD_TCP_WRITE_ZEROCOPY: round 256 README, conclusion
+a28db64adf6602b1d5d51eaf77f5052dd2bb93f5 NFSD_TCP_WRITE_ZEROCOPY: round 257, a READ pass profiled
+a5b80fde75f41abb946fd81ae8f7626bb5853e9d NFSD_TCP_WRITE_ZEROCOPY: round 257 README, profile and next round
+3330d9c7928b05693c525c9231b59afa585bff9e NFSD_TCP_WRITE_ZEROCOPY: round 258, a batch's pages without a reference
+66e08c02104b84b6166695513a46b93fac72a399 NFSD_TCP_WRITE_ZEROCOPY: round 258, LOCALIO: reads 22% fewer cycles
+a1a2c58a3f498cabeabcb8edff514a864da00546 NFSD_TCP_WRITE_ZEROCOPY: round 258, the client: 3.7 us less a READ
+625e2960d4b1571f18800221d692959595988af2 NFSD_TCP_WRITE_ZEROCOPY: round 258, WRITE pass and conclusion
+3e0d15b875651a0cde6f1521562840267c0013d6 NFSD_TCP_WRITE_ZEROCOPY: round 258 kept, the client on H258
+ab4219d9448210f277772ec6754b92fe53f80396 NFSD_TCP_WRITE_ZEROCOPY: future batching without page references
+aed1902b9333b22d5cb2ece92e1bcd963f294cfb NFSD_TCP_WRITE_ZEROCOPY: a REDO resend is pNFS's alone
+aa95a78725047fea5622d6007159b89c9812eb23 NFSD_TCP_WRITE_ZEROCOPY: verify-rs.sh sets write batching and wsize
+5abfa9810da571a66c59d7c8071e60d886306c72 NFSD_TCP_WRITE_ZEROCOPY: round 259, WRITE batching over RPC
+363839237a5e6785676c5cc5fe850fd36557ad53 NFSD_TCP_WRITE_ZEROCOPY: WRITE batching over RPC is round 259
+bbbd918a80a6c566f05416e29146ecf334804d5e NFSD_TCP_WRITE_ZEROCOPY: round 259, tardis2: integrity and the resend
+a4ae8b662efdbb60cbd245e7d998f11200158e08 NFSD_TCP_WRITE_ZEROCOPY: round 259, force259.sh: the resend on 106
+0dfa2b294df4464181ec7e39dc5114c2fde93b37 NFSD_TCP_WRITE_ZEROCOPY: round 259, the client: 45% less a WRITE
+890f5675342dc4dbd9b13b69ad1e533413e242ba NFSD_TCP_WRITE_ZEROCOPY: round 259, the resend on 106, conclusion
+38df7ff99068943f93d2bafab7c440320b5d884d NFSD_TCP_WRITE_ZEROCOPY: round 259 kept, the client on H259
+532effa62e3cadc5a0b86dfd14c5f19d7c1796f3 NFSD_TCP_WRITE_ZEROCOPY: round 260, a READ pass profiled for the server
+38206031ae864078dba0213a64c17a4f7e805d23 NFSD_TCP_WRITE_ZEROCOPY: round 260 README, the profile and candidates
+986c39c6385be5b35e930f98343b0a794dee8427 NFSD_TCP_WRITE_ZEROCOPY: round 260, t2-r2189 the best READ pass
+69d39f0680eed2a3789382a2d1428d3bb6bdc6dd NFSD_TCP_WRITE_ZEROCOPY: round 261, __pskb_trim_head, step 1
+b116fd38ca12a5d8783f2aa6d31a6e3db71d354c NFSD_TCP_WRITE_ZEROCOPY: round 261, trims are page releases
+a3ed0255c06bb853e675f9a525ba7eda4da29b21 NFSD_TCP_WRITE_ZEROCOPY: round 262, the reply page recycle reviewed
+04086b39cb9a9bed43808694009b67cc53d2b93c NFSD_TCP_WRITE_ZEROCOPY: round 263, an IOPS run profiled
+45f8c7bd22ec1aa7b110ac16ff374c4742cf4339 NFSD_TCP_WRITE_ZEROCOPY: round 263, 4.30 M profiled, 4.46 without
+99be3c24e8dfe58a20daa3163c998c237f8396e1 NFSD_TCP_WRITE_ZEROCOPY: round 263, no 4 KiB READ batches on H259
+4a34201c6ffd205e8403da6f4ec6b1b74966929a NFSD_TCP_WRITE_ZEROCOPY: round 264, the client's round trips: plan
+0586f046ac23e127e7bffa1a4fbd69c1a823b6a4 NFSD_TCP_WRITE_ZEROCOPY: round 264, H255 and H259 read the same IOPS
+a32a39a22cb431a3acecd2caa6f5f2e62c32d9d5 NFSD_TCP_WRITE_ZEROCOPY: round 264, ab264s.sh: 559's own against H259
+b9d1d53565cbf9c12f7f7bded3d556b31b6743df NFSD_TCP_WRITE_ZEROCOPY: round 264, 559's own modules read as H259
+77e3a56ad5fb6692f4d7530a3e76017b483c1d08 NFSD_TCP_WRITE_ZEROCOPY: round 264, step 1: three trips a READ
+dc6954d7920b2e72f7186422ad1d495becd21ee9 NFSD_TCP_WRITE_ZEROCOPY: settled.sh: AUDIT_CLIENT=0 leaves 106 out
+24a8363a97b8cf8e4a400b0cfd677f660bb951c1 NFSD_TCP_WRITE_ZEROCOPY: round 264, step 2 on loopback: the plan
+75d9aad53137c019c30341a258fd7d48040a7cb4 NFSD_TCP_WRITE_ZEROCOPY: round 264, step 2: T2 saves, T1 costs
+6fff4961181594cc1ab3bbced888b4bd96a66abd NFSD_TCP_WRITE_ZEROCOPY: round 264, step 3: the audit and the checks
+6b1e762b2344ae368856c93ca8b7f94c3e9f2caf NFSD_TCP_WRITE_ZEROCOPY: round 264, check264.sh: fentry for the release
+aa37f1a7be4dde81e178f7d562dbe63e34642899 NFSD_TCP_WRITE_ZEROCOPY: round 264, check264.sh: preempted is not asleep
+4ddb0d8b57ca7aa9bd96b6c9327361c36016304c NFSD_TCP_WRITE_ZEROCOPY: round 264, the pNFS test dropped; run 3
+d0e3fe1cb531f423fba207b93b104ecf9f43ebb3 NFSD_TCP_WRITE_ZEROCOPY: round 264, NFSv4.2 skipped; ab264r.sh
+fd8cf98958b354ad83b7e881cc89be1a2136162f NFSD_TCP_WRITE_ZEROCOPY: future: a flexfiles DS READ's release, split
+defc6b6e80b290395ce51860b434c1ca923cfb52 NFSD_TCP_WRITE_ZEROCOPY: round 264, the checks pass, 8% fewer cycles
+cfdce23ac2068f95125c7fd9da3c8cf05fb726fa NFSD_TCP_WRITE_ZEROCOPY: settled.sh: EXP_NFSD_V4 holds a run to NFSv4
+8c58f19b3d2d5dcd0425def33e6a75c9be044eb8 NFSD_TCP_WRITE_ZEROCOPY: round 264, check264.sh: v4 held for ONLY=v42
+037cce915dd3556c350152649eb7e3030e8ca238 NFSD_TCP_WRITE_ZEROCOPY: settled.sh: apply leaves v4 on with EXP_NFSD_V4
+28b927a445aa84e7032a9153a9e4601590ee053f NFSD_TCP_WRITE_ZEROCOPY: round 264, the commit folded; v42-264.sh
+4d87755909b2442b88d0528a26b84cdcf5d6ea18 NFSD_TCP_WRITE_ZEROCOPY: round 264, v42-264.sh: trace the check
+c81a416e9aa77cc4b7b68502a6eeab01db64d2ce NFSD_TCP_WRITE_ZEROCOPY: round 264, check264.sh: exportfs's exit 1 on v4
+2b230b8c8b3f289cb4244d3fdfe2f8c97684f8a3 NFSD_TCP_WRITE_ZEROCOPY: round 264, NFSv4.2 passes; where it stands
+5350b8f9ac731523864577bc9ba20f41a3d7da45 NFSD_TCP_WRITE_ZEROCOPY: round 265, a flexfiles DS READ in place
+13b110f39ca6851cfcef087891115f34333d8aaa NFSD_TCP_WRITE_ZEROCOPY: round 265, a flexfiles nfsd on loopback: plan
+4e539c76218a64ac25846c69fd253a8ff9a1dd56 NFSD_TCP_WRITE_ZEROCOPY: round 265, ff265.sh: nfsd by swap-sunrpc.sh
+291459917431b17bc742e37b2156d21ed2b0d36f NFSD_TCP_WRITE_ZEROCOPY: round 265, ff265.sh: the layout is pnfs=
+d30bfa3f1f9c68c749442b7b552c2eef7f36a06a NFSD_TCP_WRITE_ZEROCOPY: round 265, the flexfiles run passes
+af0b17f8874ee0820f71350b85d85a7fff989aba NFSD_TCP_WRITE_ZEROCOPY: round 265, the flexfiles change kept
+034c632c2c60e94222ba03360efc5bdce4a82c99 NFSD_TCP_WRITE_ZEROCOPY: round 264, on 106: H265 and client264.sh
+c8759562064ceed3252b25238499ce8165e2911a NFSD_TCP_WRITE_ZEROCOPY: round 264, on 106: IOPS +2.1%, READ pass low
+283a7842b2224d9f6fd4f04a7b59b10870666453 NFSD_TCP_WRITE_ZEROCOPY: round 264, trim264.sh: one READ pass trimmed
+46f89a35f183eaab7627d1dfb3eec3886d734bc0 NFSD_TCP_WRITE_ZEROCOPY: round 264, READ passes: the drives, not H265
+5a442394df67ea622c62d730359591279a9548fd NFSD_TCP_WRITE_ZEROCOPY: round 264, READ A/B after rest: H265 3% low
+7e3528d79a67383ae1dd4e28ca98c727930abdbc NFSD_TCP_WRITE_ZEROCOPY: round 264, the READ pass is 1 MiB reads
+0c82de055c76a4b3ad6a808565ea1d2af90f8e4f NFSD_TCP_WRITE_ZEROCOPY: round 264, restab264.sh: 2 hours, then READ
+e8191cf6665de4cd5be0245c8670c8aa3c4c060d NFSD_TCP_WRITE_ZEROCOPY: round 264, restab264.sh: the A/B N B B N
+d7c1d9c56b18baa5b9bee9ac9db06108351908cf NFSD_TCP_WRITE_ZEROCOPY: round 264, restab264.sh: RESTAB, not REST
+04efdf888446c01d50a4b2e0fc58e64ca925df84 NFSD_TCP_WRITE_ZEROCOPY: round 264, READ after 3 h rest: drives decide
+b8169e79696b277bb2aa296c61ca21ea863c169a NFSD_TCP_WRITE_ZEROCOPY: the client runs H265 from its updates/
+b80e6c2681a17f9890eb483513cf69c3cf4ede9d NFSD_TCP_WRITE_ZEROCOPY: round 264, READ shortfall: not drives or client
+bf4d1a6c9421a8e9dbade0f3d6fb393c2828fb24 NFSD_TCP_WRITE_ZEROCOPY: round 264, passes264.sh: H265 from updates/
+b2661f7525d7e1da78c646b6d2c17a8c86c249e0 NFSD_TCP_WRITE_ZEROCOPY: round 264, H265 from updates/: the passes
+34fc62655a1f9d1725844926b42ca636cb93832e NFSD_TCP_WRITE_ZEROCOPY: round 264, one more READ on H265: 79.52
+66a3a1df93ddc3cce9824cd0bbc670691fd57ead NFSD_TCP_WRITE_ZEROCOPY: round 264, H259 once more: 83.69 PASS
+54b1e73eeab0e12176d041f9060af67ba8ed5edc NFSD_TCP_WRITE_ZEROCOPY: round 264, readab264b.sh: READ N B x4
+dce8f39a2e464dafc353c4bdd580cb115426fb65 NFSD_TCP_WRITE_ZEROCOPY: round 264, READ A/B stopped after two
+b346876ac83c72c16c0d0a897c40a7df559adf4b NFSD_TCP_WRITE_ZEROCOPY: round 264, H265 READ pass before reboot: 81.68
+ffdc36b3f2b55503de16d74afdf488f601a3286e NFSD_TCP_WRITE_ZEROCOPY: round 264, H265 READ pass again: 80.83
+65ed5943c66a9a325c2aec49827311b7dd255a5f NFSD_TCP_WRITE_ZEROCOPY: round 264, H265 READ pass once more: 79.05
+252dfe13783856e42a3c0b5fc3369fcaa672c8b6 NFSD_TCP_WRITE_ZEROCOPY: round 264, build 564 READ pass: 82.33
+e8c8f3db9bcc80dc8d632f95d09d5ca09aa6289d NFSD_TCP_WRITE_ZEROCOPY: round 264, build 564's source
+070962afcad77315eaccae76b1a761c22db5b8da NFSD_TCP_WRITE_ZEROCOPY: round 264, build 564 WRITE pass: 78.97
+662d84672149d3a878ebbe50ce12f2cecf23c583 NFSD_TCP_WRITE_ZEROCOPY: round 264, build 564 READ pass again: 81.73
+f2244fdfae480d1dac515e382c83f4e3bc1f35d0 NFSD_TCP_WRITE_ZEROCOPY: PORT-DEAD-AFTER-BOOT.md, build 564 after reset
+6089d8de08948d225207b7adee63bc1c343f6066 NFSD_TCP_WRITE_ZEROCOPY: round 264, READ pass after the reset: 81.38
+1e7fe236a9b198c9e8978c83e8002d9f7e313ced NFSD_TCP_WRITE_ZEROCOPY: xeu-rig, find tardis2's data drives by UUID
+ae9e897499573358b2c357f9fe9f0646867eb3c0 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig, find tardis2's data drives by serial
+56e09b732ffe1ab13d1e43df2beaa7d429e52059 NFSD_TCP_WRITE_ZEROCOPY: round 264, /hs/nvme6 and 7 swapped after reset
+abfcd47c44b9694a77b1fa12e95b4ab5860f253f NFSD_TCP_WRITE_ZEROCOPY: round 264, build 564 READ pass: 78.72
 
---===============4575811112074014135==--
+--===============9071263860170020352==--
