@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Thu, 17 Dec 2026 08:48:52 -0000
-Message-Id: <179749733262.1802270.3819283298075794823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/trace/linux-trace
+Date: Thu, 17 Dec 2026 08:57:13 -0000
+Message-Id: <179749783328.1807059.16631173061193010332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/trace/linux-trace
+user: mhiramat
 changes:
-  - ref: refs/heads/tpm2-policy
-    old: b57312455142d0aa0e26570d834f54ccca0b1d8c
-    new: 1151389448ddcc34456b722a8c57b98f3d548a7c
+  - ref: refs/heads/probes/fixes
+    old: 0fbc0605e0fd10c7b867a21713d5335f66871235
+    new: 75b9be0105222db3fdaa80f16d1dd37c221e1979
     log: |
-         1151389448ddcc34456b722a8c57b98f3d548a7c selftests: trusted-keys: Exercise TPMKey policies and key recovery
+         75b9be0105222db3fdaa80f16d1dd37c221e1979 docs: tracing: Explain how uprobes handle file replacement
          
