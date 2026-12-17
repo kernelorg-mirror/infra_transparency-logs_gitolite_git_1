@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/liburing
-Date: Thu, 17 Dec 2026 02:48:59 -0000
-Message-Id: <179747573978.1616095.16651024903832153397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 17 Dec 2026 02:50:13 -0000
+Message-Id: <179747581366.1618111.11715035970337058145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/liburing
-user: axboe
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulmck
 changes:
-  - ref: refs/heads/master
-    old: 461fedf12299f8a3247b394a287ff7b224b28bd3
-    new: 853b605d31fe4ad560ccc50b42e58a4b792cfcd7
+  - ref: refs/heads/dev
+    old: c834e2ed6918efd5fca0f780aa8b255e3f20f65e
+    new: 4cec396998846fdabf20311790ac58dcd0ef011e
     log: |
-         853b605d31fe4ad560ccc50b42e58a4b792cfcd7 test/recv-mshot-fair: run with buffers smaller and larger than the cap
+         4cec396998846fdabf20311790ac58dcd0ef011e fixup! rcu: Add limited exponential backoff to rcu_barrier() mutex acquisition
          
