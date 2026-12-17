@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 17 Dec 2026 09:04:23 -0000
-Message-Id: <179749826319.1810433.1174249021101595434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Thu, 17 Dec 2026 09:08:30 -0000
+Message-Id: <179749851003.1812955.10158950054719270780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tiwai/sound
-user: tiwai
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/tags/sound-7.4
-    old: 0000000000000000000000000000000000000000
-    new: c95715c185bdfe8337e2cfcdea8be86f042b2307
-  - ref: refs/tags/sound-7.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0795ef57d7a8bc087eb52c9287b0cf661d99101f
+  - ref: refs/heads/ntfs-next
+    old: 28362f5590aa5c10ec016da6e61c3b3ce6827aea
+    new: 5d353714fb45847a841faf7b95bc21eec347249f
+    log: |
+         5d353714fb45847a841faf7b95bc21eec347249f fs/ntfs: restore secure default fmask/dmask
+         
