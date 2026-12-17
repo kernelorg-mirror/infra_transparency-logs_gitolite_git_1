@@ -1,25 +1,27 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 17 Dec 2026 19:35:14 -0000
-Message-Id: <179753611491.201764.2777759308097396645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/oupton/linux
+Date: Thu, 17 Dec 2026 19:38:24 -0000
+Message-Id: <179753630426.202459.1587291031648919127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
-user: andrii
+repo: pub/scm/linux/kernel/git/oupton/linux
+user: oupton
 changes:
-  - ref: refs/heads/master
-    old: 0f52c4d4b5176f9d2a8a68fac605f38c62fddb92
-    new: 76baf919246880becc4ab46566c88f68003de31a
+  - ref: refs/heads/kvm-arm64/vpmu-nested-fixes
+    old: d3646c3820b0c3902e318e6bcb8e6a36c3bb5181
+    new: cd3bff6e509a3e52eb82a0d13cb255eb4bc12247
     log: |
-         c32dda23965e3b788e3d7f8da244d4157e8d1cae resolve_btfids: Include libbpf_internal.h in main.c
-         fb54cf39d92bf65c52e074cdee67f807fa2dd32e sched_ext: Prefer ___v2 kfunc names in compat.bpf.h
-         222a47a647428ea13e23e8a2036b043228dd5b64 libbpf: Resolve kfunc variants by prototype
-         a48e8ea37bd71bc8b66c230868c9914eafe75d74 selftests/bpf: Test kfunc variant selection by prototype
-         60c6de221a1d9690d4e3bae92140478840fb22e8 resolve_btfids: Reject ambiguous kfunc variants
-         f67456851cee62270558ea5299d09f3f1c105df4 docs/bpf: Describe how to change a kfunc's prototype
-         76baf919246880becc4ab46566c88f68003de31a Merge branch 'libbpf-support-kernel-side-kfunc-variants'
+         ac38d4c81d7f71847093d465c46298a1302be265 KVM: arm64: PMU: Freeze counter count after first run
+         4c5c9670513075415f5db621b6e56b08d979f252 KVM: arm64: PMU: Mask EL2-reserved bits on guest bitmap reads
+         94ed2dd1fecd42462bde23c1c3e7b4276fedd34b KVM: arm64: PMU: Keep implemented counter mask EL-independent
+         b5f70212e58e709c931b358d75880233706b10b3 KVM: arm64: PMU: Preserve EL2 bitmap state during migration
+         387c5c7911b091bb928b9be2562c11e1087e611b KVM: arm64: nv: Fix cycle counter filtering at EL2
+         2cb5df39c1cbbeff89d1f67767e88825aeef6b13 KVM: arm64: nv: Respect MDCR_EL2.HPME in kvm_pmu_counter_increment()
+         729a080acffe512cf8f5db8809cf7fa6d8aa3132 KVM: arm64: Invalidate the backing perf event for PMCR_EL0.DP change
+         998dcb3d88f68415628c347d94fb718e28fc5519 KVM: arm64: Invalidate perf events for PMCR_EL0.LP change
+         cd3bff6e509a3e52eb82a0d13cb255eb4bc12247 KVM: arm64: nv: Invalidate perf events for all PMU fields in MDCR_EL2
          
