@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/android-os
-Date: Thu, 17 Dec 2026 21:05:36 -0000
-Message-Id: <179754153652.251172.9022209076349637791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 17 Dec 2026 21:11:04 -0000
+Message-Id: <179754186421.253897.5244372052675407077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iwlwifi/android-os
-user: mkorenbl
+repo: pub/scm/bluetooth/bluez
+user: vudentz
 changes:
-  - ref: refs/heads/release/core24.100
-    old: 0000000000000000000000000000000000000000
-    new: f923b331d4a31e776973728f88dbbb2052abdc78
-  - ref: refs/tags/core24.100-2026-12-17
-    old: 0000000000000000000000000000000000000000
-    new: aadc455504ce2e125bc8dabff33f3f0fa5a4e1f6
+  - ref: refs/heads/master
+    old: 8e38db433adc1507a56e8ef629659ae7d6c623f7
+    new: ed0f6f1b91746de0755123c7906073b9b8a0761f
+    log: |
+         2a186b07c2fefea200899a78fc3c874d4a63a92c network: Fix leaking the BNEP setup socket
+         ed0f6f1b91746de0755123c7906073b9b8a0761f profiles/audio: Fix build errors when HFP is disabled
+         
