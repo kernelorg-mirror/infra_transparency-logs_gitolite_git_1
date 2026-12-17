@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 17 Dec 2026 20:15:15 -0000
-Message-Id: <179753851537.224163.6379728314609230271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 17 Dec 2026 20:31:16 -0000
+Message-Id: <179753947602.231948.15511502800044548570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wsa/linux
-user: wsa
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: deller
 changes:
-  - ref: refs/heads/renesas/x5h/swdt-experimental
-    old: 4d7efd6c7b1ab317e86f91817aea27701979d985
-    new: 6aa784ded5d1da2430fe70ed642b340d2f5a5506
-    log: |
-         6aa784ded5d1da2430fe70ed642b340d2f5a5506 WIP
-         
+  - ref: refs/heads/msqid64_ds_fixes
+    old: 5abfef3b483e6abefa1950397947ce0915d5c5a6
+    new: 0000000000000000000000000000000000000000
