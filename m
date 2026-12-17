@@ -1,28 +1,45 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools-next
-Date: Thu, 17 Dec 2026 07:38:24 -0000
-Message-Id: <179749310400.1766626.11888807088915327891@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============1321521005929058123=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Thu, 17 Dec 2026 07:40:03 -0000
+Message-Id: <179749320323.1767804.2166141050928703747@gitolite.kernel.org>
+
+--===============1321521005929058123==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/perf/perf-tools-next
-user: namhyung
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: linusw
 changes:
-  - ref: refs/heads/tmp.perf-tools-next
-    old: c0dd865c8bbeea0ff6025022420e0c6824a8e543
-    new: d7dc64f23b80c23566db8b657e3653e0dcf3d2e5
-    log: |
-         5ddce8cc4cae1d03f6954b0a71161223a4321e6f perf dso: Add lockless fast path in dso__find_binary_type()
-         e8990a74556107be1a58e0c6f4061e096dbd54ff perf intel-pt: Defer auxtrace cache allocation until cache add
-         50bfecc94c94d653fe60b513e165a42b240c4dc8 perf dso: Save errno before pr_debug() in do_open()
-         d3c23ead76b6f4e0bf57b73f301eafdab40841fe perf dso: Use rw_semaphore for dso_data locking
-         5212158d741b9820fbd37f3fbc2ee2f821514f0d perf dso: Add dso__data_status() helper
-         59da1ec0fdff479bcf243db99972d0bec74ea88f perf auxtrace: Use dso__data_size() in addr_filter__entire_dso()
-         c3987611fb861e75a1332ab36d0af054c5a2875c perf dso: Make dso__data_file_size() static
-         fab90b913194fc46cbc68eda3ac7c9d6efd7a177 perf dso: Add dso__data_set_file_size() helper
-         4ffd2fe67900aa082e27530e38f0e45da5ecd502 perf dso: Add dso__data_is_open() helper
-         d7dc64f23b80c23566db8b657e3653e0dcf3d2e5 perf dso: Pass binary type to internal dso data helpers
-         
+  - ref: refs/heads/b4/gemini-ethernet-fixes-3
+    old: 90c17267eb33958a80f2a2e4249a70bae3f9456f
+    new: 67f3c7e1d5b240b1d329e84539ca5d06178e5514
+    log: revlist-90c17267eb33-67f3c7e1d5b2.txt
+
+--===============1321521005929058123==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-90c17267eb33-67f3c7e1d5b2.txt
+
+7242e490efc4a2a10f094b0a1d5532a68a0d7841 net: ethernet: cortina: Fix Gemini RX buffer management
+45b0230367f8bb1b49341d95d5ec0573780ec973 net: ethernet: cortina: Keep shared free queue parent-owned
+c0c6bdaf2a028eb9bfc92081f426f2d96d5a9b04 net: ethernet: cortina: Keep ports bound for shared IRQ
+4a2636b0602f3d8886d9cebe2c2d2fffaf7706d0 net: ethernet: cortina: Drain free queue IRQ before resize
+fa501817f0744f6c83513aeb194db0ed43138999 net: ethernet: cortina: Normalize free queue pointers on rebuild
+5dceaeb61d095a23e99ba5c48182a0bad1ceb3cc net: ethernet: cortina: Correct free queue DMA mappings
+53131e13550f0f3ba6b910e0aa718a31ebb8f0db net: ethernet: cortina: Index free queue fragments with XArray
+88f383a9855ed6062ddcb1cb27876b35e1546df5 net: ethernet: cortina: Preserve in-flight free queue pages
+b438e5d37a34d3f4c25219d662fb105e5fa9eccc net: ethernet: cortina: Rotate free queue page allocation
+f1074ebea961ee921ef018911c2d6fcebf06d30d net: ethernet: cortina: Recycle claimed free queue pages
+2d55726e5efdb592a26e84d99146e8dcfcbf73e3 net: ethernet: cortina: Separate RX buffer capacity from free queue size
+ed4e06b1d6c64c415b4e2639a6d2ab3fe554c693 net: ethernet: cortina: Validate RX fragment lengths
+0f263f682e8613849738b2634b3d57f27780ce77 net: ethernet: cortina: Account RX buffer size in truesize
+6e9e255c324e34d5ca8c86841c611cacde5304cc net: ethernet: cortina: Release partial RX frames on stop
+67f3c7e1d5b240b1d329e84539ca5d06178e5514 net: ethernet: cortina: Scale Gemini RX queues to system memory
+
+--===============1321521005929058123==--
