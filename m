@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1646585432804313107=="
+Content-Type: multipart/mixed; boundary="===============6213278656569389947=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kbuild/linux
-Date: Thu, 17 Dec 2026 16:30:09 -0000
-Message-Id: <179752500918.68164.12312876680671079711@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 16:30:33 -0000
+Message-Id: <179752503341.68371.5705242838719635500@gitolite.kernel.org>
 
---===============1646585432804313107==
+--===============6213278656569389947==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/kbuild/linux
 user: nathan
 changes:
-  - ref: refs/heads/kbuild-fixes
+  - ref: refs/heads/kbuild-fixes-unstable
     old: a9690d17841dd050820909073ff2900ffa2b482a
     new: 9dbfa30e61d44d0fdad0187f3e8bea27eb713f6d
     log: revlist-a9690d17841d-9dbfa30e61d4.txt
 
---===============1646585432804313107==
+--===============6213278656569389947==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' o
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
 9dbfa30e61d44d0fdad0187f3e8bea27eb713f6d kbuild: inhibit all Python bytecode writing
 
---===============1646585432804313107==--
+--===============6213278656569389947==--
