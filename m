@@ -1,26 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Thu, 17 Dec 2026 18:20:07 -0000
-Message-Id: <179753160712.158011.12565773365571890766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Thu, 17 Dec 2026 18:20:08 -0000
+Message-Id: <179753160849.158088.17830111568711679009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: jwboyer
 changes:
-  - ref: refs/heads/for-7.5/io_uring
-    old: 07b2d8a0ea75b0a99c0d27d978af25d0a18190a7
-    new: ecb0532fecca94ad6fc2ebdf786784918b101cfa
+  - ref: refs/heads/main
+    old: dd9a6434bc6662da41402d537ce49b0c1b966c86
+    new: 7080dcf8769481bb64dc02fa192cd2b2655fa075
     log: |
-         ecb0532fecca94ad6fc2ebdf786784918b101cfa io_uring/cancel: let io-wq finish bounded work on process exit
-         
-  - ref: refs/heads/for-next
-    old: 4709354dd1d869eb8dae6f79aa29ea0165bef9e0
-    new: ebd0d225ec17f7c345f7881861262371ac02e6e2
-    log: |
-         ecb0532fecca94ad6fc2ebdf786784918b101cfa io_uring/cancel: let io-wq finish bounded work on process exit
-         ebd0d225ec17f7c345f7881861262371ac02e6e2 Merge branch 'for-7.5/io_uring' into for-next
+         cfd3472c280ecb454dde7e0847a8062ac1f8ff57 panthor: Add initial firmware for Architecture 15.x Arm Mali GPU
+         7080dcf8769481bb64dc02fa192cd2b2655fa075 Merge branch 'upstream-mali' into 'main'
          
