@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7382954152935161587=="
+Content-Type: multipart/mixed; boundary="===============8948303570036220650=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/memcg
-Date: Thu, 17 Dec 2026 15:52:18 -0000
-Message-Id: <179752273880.44303.3850100324138392223@gitolite.kernel.org>
+Date: Thu, 17 Dec 2026 15:52:47 -0000
+Message-Id: <179752276706.44437.8673898193847198657@gitolite.kernel.org>
 
---===============7382954152935161587==
+--===============8948303570036220650==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/memcg
 user: mhocko
 changes:
-  - ref: refs/heads/oom/for-next
+  - ref: refs/heads/for-next
     old: 741be8d29b7ed4f9410ff8e70589e93b816f150a
     new: b19b4bb118f0b195b778c50f508fc51bdf139056
     log: revlist-741be8d29b7e-b19b4bb118f0.txt
 
---===============7382954152935161587==
+--===============8948303570036220650==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -962,4 +962,4 @@ f381674e4563f9d281ba414e660103bfda97a9a2 MAINTAINERS: remove inactive VMA review
 68d9de88d78d51fdc175aef5cb7b8be61336bc86 selftests: cgroup: fix pipe fd leak in test_memcg_sock()
 b19b4bb118f0b195b778c50f508fc51bdf139056 Merge tag 'mm-stable-2026-12-15-20-58' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm into for-linus
 
---===============7382954152935161587==--
+--===============8948303570036220650==--
