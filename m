@@ -1,26 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 17 Dec 2026 00:47:36 -0000
-Message-Id: <179746845626.1539722.11008543238995139911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Thu, 17 Dec 2026 00:50:26 -0000
+Message-Id: <179746862697.1541946.6643352991900372580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/docs/man-pages/man-pages
-user: alx
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: kuba
 changes:
-  - ref: refs/heads/master
-    old: 91569c93dad130bac55e522293bad844a7064969
-    new: 2776e82286b035fef83c496ff957860e17358f67
+  - ref: refs/heads/main
+    old: 21abd13cee92d1d86ae6f12867de1ecbb38f1897
+    new: 0439aad66eaa55af3df6ae9e8cf9618e0b6839bf
     log: |
-         87b205c80191ab61f281a2b51237f338f7bf7fe2 man/man7/unix.7: ERRORS: EADDRINUSE: Simplify and shorten the wording
-         476d3f6a5ebd672ab514989bb4eb9281f92da740 man/man7/unix.7: ERRORS: Document EACCES, EAGAIN, EMSGSIZE, ENOSPC, and EPERM
-         7ec7451b7063c34c49cd5552bb057fd177ce4e50 man/man2/: EXAMPLES: Remove unused includes
-         c1be503fa35a6267dbd693c17829d25f23500e73 man/man2/timerfd_create.2: ERRORS: EINVAL: Clarify bounds for timerfd_settime
-         8f284c28ab3a718fa4cb3191d71abecb3382dbe1 man/man3/tcflow.3: NAME: tfix
-         8f99bfc00366b82fed5968697bbe0e58098e14c3 man/man7/unix.7: Document SO_PASSPIDFD, SO_PEERPIDFD, and SCM_PIDFD
-         8f0a6905be3b69b154c1983a88d832e3b42d62e3 man/man7/unix.7: Document SO_PASSRIGHTS
-         2776e82286b035fef83c496ff957860e17358f67 man/man7/unix.7: Remove mentions of "namespace" in the general sense
+         ba330bfcd59e68679dfc11b5b27a45063794538b net: enetc: let core segment GSO skb when TSO would not fit the TX ring
+         758b472dc612b8c07d755c49652e25d48cce8564 net: enetc: reserve VLAN extension BDs for software TSO
+         ae9e7fbcbc46096afcd56c53f3e01de6da8fba5e net: enetc: fall back to software TX csum for too long L3 headers
+         402f58e3ecb8f2432c5712ee4ebcf92ebcda7a52 net: enetc: let core segment GSO skb when headers exceed TSO_HEADER_SIZE
+         d1d71f7725a403b23d29ee47ebcaa3686d527abd net: via-velocity: Stop the device on shutdown
+         6efa6d0c7957bea6a89fff48768dd5fb5c218a1e Merge branch 'enetc-gso-fixes'
+         0439aad66eaa55af3df6ae9e8cf9618e0b6839bf selftests: net: socket: fix inverted failure diagnostic
          
