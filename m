@@ -1,20 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 17 Dec 2026 17:11:28 -0000
-Message-Id: <179752748842.115250.10332809720045243392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Thu, 17 Dec 2026 17:23:04 -0000
+Message-Id: <179752818488.120840.4119664035515546728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
-user: jaegeuk
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/dev-test
-    old: d0f6ec965626aeb8f2add6d4332427adc141f41c
-    new: 772e8b2754c2db930cf4036e049096ccd3928378
+  - ref: refs/heads/spi-7.5
+    old: 42f59c83800974d389e333da97c3254ccedef4f2
+    new: 7f03ab452acde7a1488ba26f6bde68cf58cbb8ed
     log: |
-         129f4682a37d2be199e9dc390ed35a260ac1e601 f2fs: write checkpoint on FG_GC -ENODATA when dirty metadata holds free sections
-         772e8b2754c2db930cf4036e049096ccd3928378 f2fs: fix LFS remount failure with ipu_policy=NOCACHE
+         570e2a14baff7a14b79896b077f5ce22b0c0e9f3 spi: aspeed: Iterate HCLK dividers from fastest to slowest during calibration
+         901e43dd577010db95e7a0cb6c83632e084dca9d spi: aspeed: Avoid 10x repeated reads per grid point during AST2600 2D sweep
+         7f03ab452acde7a1488ba26f6bde68cf58cbb8ed spi: aspeed: Speed up SPI read timing calibration
          
