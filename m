@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 17 Dec 2026 09:28:52 -0000
-Message-Id: <179749973236.1824007.9420645542828721534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 17 Dec 2026 09:34:02 -0000
+Message-Id: <179750004220.1826536.2491483095184927049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/wsa/linux
+user: wsa
 changes:
-  - ref: refs/heads/wip/leon-for-next
-    old: 00beefb7c43778cdada3dd1162fa31d86263ade0
-    new: 06010a3da451f07579617a7ae7e411b297ee7bd7
+  - ref: refs/heads/renesas/x5h/wwdt-experimental
+    old: cf56a09a19ec14b9fb889ba95fb790b82e1cf82d
+    new: 3e212101d23e59350db632702ea4bfce10d0c4a8
     log: |
-         06010a3da451f07579617a7ae7e411b297ee7bd7 RDMA/core: Use the checked ndev in rdma_read_gid_l2_fields()
+         3e212101d23e59350db632702ea4bfce10d0c4a8 [TEST] arm64: dts: renesas: ironhide: Enable WWDTs
          
