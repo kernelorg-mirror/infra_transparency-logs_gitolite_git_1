@@ -1,22 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 17 Dec 2026 11:55:58 -0000
-Message-Id: <179750855857.1903047.4797386348336139366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 17 Dec 2026 12:00:33 -0000
+Message-Id: <179750883386.1905788.16654506413610103267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
-user: linusw
+repo: pub/scm/linux/kernel/git/lee/mfd
+user: lee
 changes:
-  - ref: refs/heads/b4/rtl8366rb-dcb-qos
-    old: 15bebf0db07ecae86dffe82e1fea0c44589fa992
-    new: af62528b9deaf9cd364eab85475dae723970e7f1
+  - ref: refs/heads/for-mfd-next
+    old: 14309ecfd92dddd25da1a06979206b0a422b9ad8
+    new: 5a05cba5d4d4d5cd80e893bc0be7c36e3273c5b9
     log: |
-         530b75979aeb09831521945cb6031ceadb82c06d net: dsa: realtek: add RTL8366RB QoS and DCB APP support
-         f8612aa9f9d93b8e3a946795ff9ed76fd6ef22cd net: dsa: realtek: add shared DSCP APP update helpers
-         5e5bfb8c3c6bb7025c0e949302adf354af11bdfe net: dsa: realtek: rtl8366rb: preserve per-port PCP in VLAN member entries
-         af62528b9deaf9cd364eab85475dae723970e7f1 net: dsa: realtek: rtl8366rb: add QoS classification and DCB APP support
+         4388652e59191f6b7dc784aeb6111127cee31a5d dt-bindings: mfd: nokia,retu: Convert to DT Schema
+         a20150947504696b55d47a202eed3926a441318d mfd: qcom-pm8xxx: Use raw spinlock for SSBI regmap
+         00eee36b5b2ecd2952737b98f92543a5cbcb9779 mfd: fsl-imx25-tsadc: Use raw spinlock for regmap
+         c2ac68a5914e3ead0cef41d9502593d7c323f646 mfd: lp8788: Free IRQ with the registered dev_id
+         5b9af5ae80dd7e6170457858a98316032fe4ea77 dt-bindings: mfd: atmel,at91sam9260-smc: Convert to DT schema
+         85efe7f7ee3e4ce845011e854b46f1900460c874 mfd: tps65219: Fix the TPS65214 main IRQ bit mapping
+         fd4fe8de6693d2fdedf7c242ccf932d0871ab91c mfd: arizona: Free only registered diagnostic IRQs
+         5a05cba5d4d4d5cd80e893bc0be7c36e3273c5b9 mfd: da9052: Balance the parent IRQ wake reference
          
