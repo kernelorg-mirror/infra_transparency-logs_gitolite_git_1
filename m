@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 17 Dec 2026 13:57:34 -0000
-Message-Id: <179751585446.1968104.16167801287864576513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 17 Dec 2026 13:57:35 -0000
+Message-Id: <179751585521.1968163.15654269933048178250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/docs/man-pages/man-pages
-user: alx
+repo: pub/scm/linux/kernel/git/netdev/net
+user: pabeni
 changes:
-  - ref: refs/heads/master
-    old: 5da1b156013edc520899004d8b38e56f852473b8
-    new: 8cc7ffce245309bc91d925967da7531b52d624cf
+  - ref: refs/heads/main
+    old: 41c6ccdec670217047a390d35c2c86289a7cb470
+    new: 484e57d2728ce26614e362891e2567e84245eab3
     log: |
-         c5650fda64139b03063a20fbc88fbd9360e7793a man/man1/git-bisect-rebase.1: ffix
-         8cc7ffce245309bc91d925967da7531b52d624cf man/man1/git-bisect-rebase.1: Clarify how to backport to a divergent branch
+         484e57d2728ce26614e362891e2567e84245eab3 tcp: fix divide by zero in tcp_rcvbuf_grow()
          
