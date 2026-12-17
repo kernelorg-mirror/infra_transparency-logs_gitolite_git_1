@@ -1,41 +1,30 @@
-Content-Type: multipart/mixed; boundary="===============2520264799406417436=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 17 Dec 2026 20:43:57 -0000
-Message-Id: <179754023774.238016.1499355413400089313@gitolite.kernel.org>
-
---===============2520264799406417436==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Thu, 17 Dec 2026 20:46:11 -0000
+Message-Id: <179754037102.240265.11572088417884113010@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-user: mkorenbl
+repo: pub/scm/linux/security/vulns
+user: sashal
 changes:
-  - ref: refs/heads/next
-    old: f8cdaee3ca450a48736550be727a273663f0d923
-    new: 89647b7dc268aa9bf2da999f89337a1ada4241c5
-    log: revlist-f8cdaee3ca45-89647b7dc268.txt
-
---===============2520264799406417436==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f8cdaee3ca45-89647b7dc268.txt
-
-4ffe475b34acc36cc79738382afb36eb32976ed7 wifi: iwlwifi: mld: add support for HAS_CTRL_PROTECTION
-ca5e740384902490463f1713a2803e77825a9cf0 wifi: iwlwifi: mld: nan: don't pass NAN vendor elements to the FW
-58cbaaba238b6097139de6553f4f37ccfd028da7 wifi: iwlwifi: mld: nan: support version 3 of the NAN config command
-30aef3420827c54cf3cfc8e7c43e6df1111f40b6 wifi: iwlwifi: mld: nan: add discovery channel links to the bcast sta
-2ae77acae6688bf1bf87bcf05ad17adc5748a3c9 wifi: iwlwifi: mld: nan: support Instant Communication
-fa374af92620d404b0d83e6645fe6c40d1a770ac wifi: iwlwifi: mvm: unpublish BIGTK before D3 rekey frees it
-a3bac76ee46b9b0ebe292d9f16ba5a05630b0a69 wifi: iwlwifi: mld: set MAC context UHR support
-e36d279cc70338ad310bcaad0e26f476e1ab5a3e wifi: iwlwifi: mld: fix IM radiotap polarity
-cc7734a1512115d8d2f816bff4a5a6b810411148 wifi: iwlwifi: mld: return early before allocating the TX command
-af6dfdf756fca30c68d6591ead558bc6c43b9ed4 wifi: iwlwifi: mld: fix copyright
-89647b7dc268aa9bf2da999f89337a1ada4241c5 wifi: iwlwifi: mld: enable NL80211_EXT_FEATURE_SECURE_NAN
-
---===============2520264799406417436==--
+  - ref: refs/heads/master
+    old: 63fe78839a61555e290dd83b19bb0f7d08edb6f9
+    new: 4a7043c7af0408cb31f57c20b146d9ddb771d80f
+    log: |
+         b9323c001f83fed35befb4a39890c2be9278d856 CVE-2026-145931: Add .vulnerable file
+         97c3bae51bb53c1924cacb55802572b2c82af870 CVE-2026-145939: Add .vulnerable file
+         e807583afb6818b334ba37a042e9b55fd88d9128 CVE-2026-145952: Add .vulnerable file
+         7004609f7e191b29d39627e36590d5ed631aef3a CVE-2026-145970: Add .vulnerable file
+         a4b0ec6949480921400f8b08eecdadb2b560b534 CVE-2026-145975: Add .vulnerable file
+         56b529d7f0745695dbb1cf4b057beb2599762a0e CVE-2026-146020: Add .vulnerable file
+         1ec75a5f7b4637e251971a800bdc39195fd1c7b3 CVE-2026-146060: Add .vulnerable file
+         747ac129adaed98fe2ba3e440b8267c3cfb8b7b8 CVE-2026-146061: Add .vulnerable file
+         40d0ca7bcc4cc06fd8892f9840344c2ddf873643 CVE-2026-146155: Add .vulnerable file
+         0d002754a177a866c0085044b74da0769dc18739 CVE-2026-146159: Add .vulnerable file
+         2f8a39e9cb2a078887cf335d6d494d6c98db8aaf CVE-2026-146223: Add .vulnerable file
+         4a7043c7af0408cb31f57c20b146d9ddb771d80f CVE-2026-146224: Add .vulnerable file
+         
