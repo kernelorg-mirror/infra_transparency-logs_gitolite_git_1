@@ -1,31 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
-Date: Fri, 18 Dec 2026 15:29:47 -0000
-Message-Id: <179760778788.845848.17231508443584658943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 18 Dec 2026 15:35:16 -0000
+Message-Id: <179760811662.850318.14960070881386553903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ath/ath
-user: jjohnson
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/main-pending
-    old: 4a212e46a608de368d8856b4d511088c9a3e90e7
-    new: b3354b2f08728cff13a4406f55738d9e688ffec6
+  - ref: refs/heads/main
+    old: 210f0db78707eca357ab77be475bb32593532aa6
+    new: 3e1ea6f1406fba17c026b3acbd5998edcb7c7240
     log: |
-         a2ce8bcac345cbd9af36c457f68ccf1ce2c24219 wifi: ath12k: free SRNG allocation on setup failure
-         17f8807119b74bb2199c4d9dbae0c766dc5b8754 wifi: ath12k: move RBM computation into the hardware layer
-         5c2e6e7e10b118fb6a36ae05870e3f15a40beb4f wifi: ath12k: make link descriptor geometry configurable per chipset
-         a82c738963bd7850c1d36084042d9ea0b9425ca9 wifi: ath12k: move REO hash routing configuration to arch-specific code
-         612117c31b75b6360444325b3f40a9b57d14b174 wifi: ath12k: rename TCL to completion ring mapping
-         caba691c60f7f31f1e6440cd4e190d34eb093bea wifi: ath12k: move DP device setup and teardown to arch ops
-         3009beca4feeabaff473894b0df3a24d934fb1a2 wifi: ath12k: abstract pdev lifecycle behind arch ops
-         e353cd05e95c9f022532d9c2a6b164cddedf0031 wifi: ath12k: align DP MLO initialization with hardware group startup
-         791749042cfcac477684285e2a0bc16d0ab409c4 wifi: ath12k: allocate DP hardware-group storage in common code
-         b3354b2f08728cff13a4406f55738d9e688ffec6 Merge branch 'pending' into main-pending
+         80eb460b031837e150aed814fb4b499002c855b3 ice: stop the service task before the PF is unloaded
+         93ae1f48761cf2312ed66e937ea20bf285598c01 ice: do not leave switchdev mode while subfunction ports exist
+         84a7fe1869e8222f12f0c142bc2f6a4b243c5336 ice: resync uplink filters after a switchdev session
+         6da05521ff5fa10a25d62812b82fe6b11b9ae270 ice: use a VLAN agnostic multicast promisc rule pair for PF VSIs
+         3e1ea6f1406fba17c026b3acbd5998edcb7c7240 Merge branch 'ice-fix-dflt-rx-rule-handling-for-promisc-and-switchdev'
          
-  - ref: refs/tags/ath-pending-202612181520
-    old: 0000000000000000000000000000000000000000
-    new: b3354b2f08728cff13a4406f55738d9e688ffec6
