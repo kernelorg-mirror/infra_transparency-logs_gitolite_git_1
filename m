@@ -1,23 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Fri, 18 Dec 2026 15:35:16 -0000
-Message-Id: <179760811662.850318.14960070881386553903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Fri, 18 Dec 2026 15:42:36 -0000
+Message-Id: <179760855637.853243.6200116338517000872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/linux/kernel/git/axboe/linux
+user: axboe
 changes:
-  - ref: refs/heads/main
-    old: 210f0db78707eca357ab77be475bb32593532aa6
-    new: 3e1ea6f1406fba17c026b3acbd5998edcb7c7240
+  - ref: refs/heads/for-7.5/block
+    old: 335fb7c7b897d1c31c4c4d09e322d1b973d87865
+    new: 755f95521055dd79e3092b5c72ca5729d99ea791
     log: |
-         80eb460b031837e150aed814fb4b499002c855b3 ice: stop the service task before the PF is unloaded
-         93ae1f48761cf2312ed66e937ea20bf285598c01 ice: do not leave switchdev mode while subfunction ports exist
-         84a7fe1869e8222f12f0c142bc2f6a4b243c5336 ice: resync uplink filters after a switchdev session
-         6da05521ff5fa10a25d62812b82fe6b11b9ae270 ice: use a VLAN agnostic multicast promisc rule pair for PF VSIs
-         3e1ea6f1406fba17c026b3acbd5998edcb7c7240 Merge branch 'ice-fix-dflt-rx-rule-handling-for-promisc-and-switchdev'
+         755f95521055dd79e3092b5c72ca5729d99ea791 block: don't take i_rwsem in blkdev_llseek()
+         
+  - ref: refs/heads/for-next
+    old: 909791130f0fa43ec179eb5306048670fa1cee39
+    new: f58cfc77cd53978a45b1853c7fee62862bfd1f2b
+    log: |
+         755f95521055dd79e3092b5c72ca5729d99ea791 block: don't take i_rwsem in blkdev_llseek()
+         f58cfc77cd53978a45b1853c7fee62862bfd1f2b Merge branch 'for-7.5/block' into for-next
          
