@@ -1,16 +1,26 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/overlayfs/vfs
-Date: Fri, 18 Dec 2026 13:16:03 -0000
-Message-Id: <179759976368.775598.17976683492736291095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Fri, 18 Dec 2026 13:21:39 -0000
+Message-Id: <179760009926.778221.11481681012198877811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/overlayfs/vfs
-user: amir73il
+repo: pub/scm/linux/kernel/git/axboe/linux
+user: axboe
 changes:
-  - ref: refs/tags/ovl-fixes-7.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9c471d72e19833b67c0f5a1ac9d8cb91e5ced4af
+  - ref: refs/heads/for-7.5/io_uring
+    old: ecb0532fecca94ad6fc2ebdf786784918b101cfa
+    new: 7f8ecf0eea7b8508bc0abe0d9460f9da9663ca2c
+    log: |
+         7f8ecf0eea7b8508bc0abe0d9460f9da9663ca2c io_uring/net: don't retry MSG_WAITALL receives on SOCK_SEQPACKET
+         
+  - ref: refs/heads/for-next
+    old: 448b204b1d6b7e85490ca97bd0f91896f1134417
+    new: aa678cba2b36fe85df22d1aa46983ca07b5f2185
+    log: |
+         7f8ecf0eea7b8508bc0abe0d9460f9da9663ca2c io_uring/net: don't retry MSG_WAITALL receives on SOCK_SEQPACKET
+         aa678cba2b36fe85df22d1aa46983ca07b5f2185 Merge branch 'for-7.5/io_uring' into for-next
+         
