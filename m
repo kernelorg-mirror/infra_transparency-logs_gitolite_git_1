@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6825114345451211134=="
+Content-Type: multipart/mixed; boundary="===============5259798853589574826=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/next-queue
-Date: Fri, 18 Dec 2026 00:49:31 -0000
-Message-Id: <179755497103.374133.15429499929688785708@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 00:49:39 -0000
+Message-Id: <179755497942.374239.14860457893092312249@gitolite.kernel.org>
 
---===============6825114345451211134==
+--===============5259798853589574826==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/next-queue
 user: tnguy
 changes:
-  - ref: refs/heads/40GbE
+  - ref: refs/heads/200GbE
     old: 0439aad66eaa55af3df6ae9e8cf9618e0b6839bf
     new: b8e0cb21dabd2966a9aa5bd609b253e6b001fef7
     log: revlist-0439aad66eaa-b8e0cb21dabd.txt
 
---===============6825114345451211134==
+--===============5259798853589574826==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -726,4 +726,4 @@ ec8fa15f156edcd80643ae3ea2b1ffac847b71ec Merge git://git.kernel.org/pub/scm/linu
 35cb5ccae88c545060e4fd7b47478faa06ff61fa Revert "net: page_pool: Drop fast and slow from the params kernel-doc"
 b8e0cb21dabd2966a9aa5bd609b253e6b001fef7 dt-bindings: net: sun8i-emac: Require the mdio-mux node on H3 and V3s
 
---===============6825114345451211134==--
+--===============5259798853589574826==--
