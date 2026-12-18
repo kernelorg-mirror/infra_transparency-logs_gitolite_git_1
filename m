@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3176764109764885280=="
+Content-Type: multipart/mixed; boundary="===============7498257546432907795=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Fri, 18 Dec 2026 00:49:03 -0000
-Message-Id: <179755494358.373761.7225593553416857800@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 00:49:08 -0000
+Message-Id: <179755494840.373843.11196419647544554575@gitolite.kernel.org>
 
---===============3176764109764885280==
+--===============7498257546432907795==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: c4d02c5edb1218ccb97c886b0ba2034689c677dc
     new: f6d1bb828be5f391126146200bc99f4b4ad0fee3
     log: revlist-c4d02c5edb12-f6d1bb828be5.txt
 
---===============3176764109764885280==
+--===============7498257546432907795==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -607,4 +607,4 @@ e84bb99b8176a962ac79f64540e25c23efbb72e5 tcp: fix IPv4/IPv6 type confusion on re
 f1dc90163e7e78033f1b37a8a331f4c98a42c829 tipc: fix memory leak in tipc_node_xmit()
 f6d1bb828be5f391126146200bc99f4b4ad0fee3 Merge tag 'net-7.4-rc8' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
 
---===============3176764109764885280==--
+--===============7498257546432907795==--
