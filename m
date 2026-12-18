@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7651336735714495082=="
+Content-Type: multipart/mixed; boundary="===============4071063790808392638=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 18 Dec 2026 17:16:00 -0000
-Message-Id: <179761416016.908087.15935543928172164247@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 17:16:03 -0000
+Message-Id: <179761416332.908214.3852056759113812580@gitolite.kernel.org>
 
---===============7651336735714495082==
+--===============4071063790808392638==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO
-    old: ce662d0bf5e393b6a0f617311975fd3c8176f08d
-    new: 783f9fa7555dae5416b6a35337b2a5b0f22cdd6d
-    log: revlist-ce662d0bf5e3-783f9fa7555d.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
+    old: 959f465d7abcec4c6e907ea59067c5067644ecde
+    new: b2af46907eb7c536f9af27c00baedc1102a4d367
+    log: revlist-959f465d7abc-b2af46907eb7.txt
 
---===============7651336735714495082==
+--===============4071063790808392638==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ce662d0bf5e3-783f9fa7555d.txt
+Content-Disposition: attachment; filename=revlist-959f465d7abc-b2af46907eb7.txt
 
 8a60b91a86e0f1d699966c5b265bd75bb62c7ae1 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
 353cccc492d68f03aaa08944baa14d8bb859f043 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
@@ -38,5 +38,6 @@ e1ed099fc9de88ec5bea388d79b025b7557ef267 NFS/localio: split direct writes using 
 a5a8d5191f9d537e294e9626d7580b5dcd1176ad nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
 9a83acf2239a1e84c6e69315fdd443ff16a86741 nfs_common: drop a whole-file write's DONTCACHE pages at once
 783f9fa7555dae5416b6a35337b2a5b0f22cdd6d NFS/localio: complete a direct write that shares a page before it returns
+b2af46907eb7c536f9af27c00baedc1102a4d367 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 
---===============7651336735714495082==--
+--===============4071063790808392638==--
