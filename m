@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============6700256581991018992=="
+Content-Type: multipart/mixed; boundary="===============6054957413076677983=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Fri, 18 Dec 2026 15:51:02 -0000
-Message-Id: <179760906263.858384.5983886587884315160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Fri, 18 Dec 2026 15:52:05 -0000
+Message-Id: <179760912536.858667.9342470975801879289@gitolite.kernel.org>
 
---===============6700256581991018992==
+--===============6054957413076677983==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: 93204efc930bd7e1d6c4ac323e77b7d1bd856023
     log: revlist-db76e4b3b62c-93204efc930b.txt
 
---===============6700256581991018992==
+--===============6054957413076677983==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -229,4 +229,4 @@ f6d1bb828be5f391126146200bc99f4b4ad0fee3 Merge tag 'net-7.4-rc8' of git://git.ke
 d0d767939b4e8d581e6f4947b8b223282b99b8b1 Merge tag 'vfs-7.4-rc8.fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs
 93204efc930bd7e1d6c4ac323e77b7d1bd856023 Merge tag 'loongarch-fixes-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson
 
---===============6700256581991018992==--
+--===============6054957413076677983==--
