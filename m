@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 18 Dec 2026 00:50:39 -0000
-Message-Id: <179755503901.376226.18157651460671377519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 18 Dec 2026 00:51:50 -0000
+Message-Id: <179755511009.376576.6151258666942068735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/docs/man-pages/man-pages
-user: alx
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: kuba
 changes:
-  - ref: refs/heads/master
-    old: 5196d0a232e39b64bb1d1f3a479cafcedef6a387
-    new: 2afcebc9c0c65cd01884f596300a068360e9d477
+  - ref: refs/heads/main
+    old: b8e0cb21dabd2966a9aa5bd609b253e6b001fef7
+    new: 4d9a3861bebe7b9f06ceba30bad7027e537759f0
     log: |
-         9de94494c690dde7ef066af6d28d2561870e127f share/mk/: Rename internal variable
-         026fba00361c4821830bc4732e37ed2364e428df share/mk/: $distdir: Add directory variable for dist tarballs
-         2afcebc9c0c65cd01884f596300a068360e9d477 .gitignore: Make $distdir a hidden dir
+         4d9a3861bebe7b9f06ceba30bad7027e537759f0 net: bgmac: unregister the fixed PHY on probe failure and removal
          
