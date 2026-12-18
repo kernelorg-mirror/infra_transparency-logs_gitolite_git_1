@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============6863368598726945948=="
+Content-Type: multipart/mixed; boundary="===============5223413468855138127=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsc/kbuild
-Date: Fri, 18 Dec 2026 14:57:35 -0000
-Message-Id: <179760585594.830224.1968190221873626286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbuild/linux
+Date: Fri, 18 Dec 2026 14:57:41 -0000
+Message-Id: <179760586164.830298.7003061751926228940@gitolite.kernel.org>
 
---===============6863368598726945948==
+--===============5223413468855138127==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/nsc/kbuild
+repo: pub/scm/linux/kernel/git/kbuild/linux
 user: nsc
 changes:
   - ref: refs/heads/kbuild-next
@@ -20,7 +20,7 @@ changes:
     new: d21580729e8ba701bf03ba9471c9b1ee42023df3
     log: revlist-87680788b26d-d21580729e8b.txt
 
---===============6863368598726945948==
+--===============5223413468855138127==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -46,4 +46,4 @@ f0498b8f1f9790dbcd91902ff28db0ebaa441da5 kbuild: avoid recursive make headers wh
 6807dd684b04fa197980cee9ec39c0d3f72d34d1 scripts: checkversion: match complete version macro names
 d21580729e8ba701bf03ba9471c9b1ee42023df3 kbuild: add Bash completion for more Rust targets and `CLIPPY`
 
---===============6863368598726945948==--
+--===============5223413468855138127==--
