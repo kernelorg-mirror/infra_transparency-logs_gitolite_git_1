@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 18 Dec 2026 00:51:50 -0000
-Message-Id: <179755511009.376576.6151258666942068735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 18 Dec 2026 00:55:08 -0000
+Message-Id: <179755530868.378946.2054452809325800925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
+repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: b8e0cb21dabd2966a9aa5bd609b253e6b001fef7
-    new: 4d9a3861bebe7b9f06ceba30bad7027e537759f0
+    old: f6d1bb828be5f391126146200bc99f4b4ad0fee3
+    new: 6d1727c1573e687c576cfdc9a49e45450f01df51
     log: |
-         4d9a3861bebe7b9f06ceba30bad7027e537759f0 net: bgmac: unregister the fixed PHY on probe failure and removal
+         6d1727c1573e687c576cfdc9a49e45450f01df51 net: hso: cap the MTU and drop oversized frames
          
