@@ -1,16 +1,27 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbuild/linux
-Date: Fri, 18 Dec 2026 14:59:50 -0000
-Message-Id: <179760599022.830727.10855283557187243917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Fri, 18 Dec 2026 15:20:36 -0000
+Message-Id: <179760723607.842687.15309645813750785035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kbuild/linux
-user: nsc
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/tags/kbuild-7.5-1
-    old: 0000000000000000000000000000000000000000
-    new: cc97846464b09d1b2ee6f2995524dc339548623e
+  - ref: refs/heads/pending
+    old: edd95df1edd5a36de5d055cb6215cad1cc9672ed
+    new: 791749042cfcac477684285e2a0bc16d0ab409c4
+    log: |
+         a2ce8bcac345cbd9af36c457f68ccf1ce2c24219 wifi: ath12k: free SRNG allocation on setup failure
+         17f8807119b74bb2199c4d9dbae0c766dc5b8754 wifi: ath12k: move RBM computation into the hardware layer
+         5c2e6e7e10b118fb6a36ae05870e3f15a40beb4f wifi: ath12k: make link descriptor geometry configurable per chipset
+         a82c738963bd7850c1d36084042d9ea0b9425ca9 wifi: ath12k: move REO hash routing configuration to arch-specific code
+         612117c31b75b6360444325b3f40a9b57d14b174 wifi: ath12k: rename TCL to completion ring mapping
+         caba691c60f7f31f1e6440cd4e190d34eb093bea wifi: ath12k: move DP device setup and teardown to arch ops
+         3009beca4feeabaff473894b0df3a24d934fb1a2 wifi: ath12k: abstract pdev lifecycle behind arch ops
+         e353cd05e95c9f022532d9c2a6b164cddedf0031 wifi: ath12k: align DP MLO initialization with hardware group startup
+         791749042cfcac477684285e2a0bc16d0ab409c4 wifi: ath12k: allocate DP hardware-group storage in common code
+         
