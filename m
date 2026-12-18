@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kbuild/linux
-Date: Fri, 18 Dec 2026 05:33:11 -0000
-Message-Id: <179757199192.530902.9587560740972709416@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 05:33:31 -0000
+Message-Id: <179757201115.531047.8911341997848575422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/kbuild/linux
 user: nathan
 changes:
-  - ref: refs/heads/kbuild-fixes-unstable
+  - ref: refs/heads/kbuild-fixes-for-next
     old: 89a98b3c8c4a5f07ae914b3fffb8867d32d11bc2
     new: 45bfb8ba2f25f4711cafcf3f2956ca1cadbf25d4
     log: |
