@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Fri, 18 Dec 2026 19:46:54 -0000
-Message-Id: <179762321415.998689.13654708731227956117@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 19:49:09 -0000
+Message-Id: <179762334963.999154.179377704781254347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,12 +12,11 @@ repo: pub/scm/linux/kernel/git/pci/pci
 user: helgaas
 changes:
   - ref: refs/heads/controller/dwc-qcom
-    old: aad8eea9bea2599facf9e40394bae132936af2b6
-    new: 34621d5c3a4fc7cdffaf4535b14af9635ff028e7
+    old: 34621d5c3a4fc7cdffaf4535b14af9635ff028e7
+    new: 902d517ba14610c02e9f9f615f7d693e1926ba5a
     log: |
-         ce5110a19a7a0372b5c90ffbf2165a395aa6f2ab dt-bindings: PCI: qcom,pcie-sa8775p: Add Nord PCIe controller compatible
-         67bd72aceecc063bd9da155c8b629ca305160303 PCI: qcom: Add Nord PCIe controller support
-         1b3bf7a992ed69ddb253025b428b2650589cba66 PCI: qcom: Skip ASPM enablement walk on resume
-         fad0361903bedda2017ab639229283d4ff27a3be dt-bindings: PCI: qcom-ep: Add QCS8300 compatible
-         34621d5c3a4fc7cdffaf4535b14af9635ff028e7 PCI: qcom-ep: Set initial interconnect bandwidth before enabling clocks
+         6fe951221836117a3d63ee6fa06de98d0ff89f1e PCI: qcom: Add Nord PCIe controller support
+         82a0d4c27c0238c0a8bf96a1ba30124b9954f39a PCI: qcom: Skip ASPM enablement walk on resume
+         541001cc6a84d1a06176dc0ecb98c118e1ab3695 dt-bindings: PCI: qcom-ep: Add QCS8300 compatible
+         902d517ba14610c02e9f9f615f7d693e1926ba5a PCI: qcom-ep: Set initial interconnect bandwidth before enabling clocks
          
