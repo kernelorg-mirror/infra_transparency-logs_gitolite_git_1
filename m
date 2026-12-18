@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Fri, 18 Dec 2026 08:34:03 -0000
-Message-Id: <179758284357.624038.10507859106214074480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wens/wireless-regdb
+Date: Fri, 18 Dec 2026 08:35:55 -0000
+Message-Id: <179758295500.626102.634512147210995697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/s390/linux
-user: agordeev
+repo: pub/scm/linux/kernel/git/wens/wireless-regdb
+user: wens
 changes:
-  - ref: refs/tags/s390-7.5-1
-    old: 0000000000000000000000000000000000000000
-    new: a062f84be92c109052087dcbfa7189e0d764b99f
+  - ref: refs/heads/master
+    old: 56297d313d1b12b02e325da3a2035d0af77a2090
+    new: da89bb8dac619847fb8dad91e1d4a5306a07b066
+    log: |
+         da89bb8dac619847fb8dad91e1d4a5306a07b066 wireless-regdb: Update sources for Russia (RU)
+         
