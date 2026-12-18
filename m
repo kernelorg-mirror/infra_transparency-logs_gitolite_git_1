@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Fri, 18 Dec 2026 13:36:47 -0000
-Message-Id: <179760100725.786121.3496816960236574340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gclement/mvebu
+Date: Fri, 18 Dec 2026 13:38:05 -0000
+Message-Id: <179760108508.786420.11515663734091834761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/gclement/mvebu
+user: gclement
 changes:
-  - ref: refs/heads/ntfs-next
-    old: 83330f14eb18a45ca560cb805d71bf7a52752b10
-    new: 2b1076d090983d56320f6054f2b6c2141997429a
-    log: |
-         2b1076d090983d56320f6054f2b6c2141997429a ntfs: remove unused ntfs_pidx_to_cluster()
-         
+  - ref: refs/tags/mvebu-dt-7.5-2
+    old: 0000000000000000000000000000000000000000
+    new: f60fff6639aa33e3c24df6b37b2ebf6fcc1aeebe
