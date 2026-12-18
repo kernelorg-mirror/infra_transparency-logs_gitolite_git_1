@@ -1,47 +1,45 @@
-Content-Type: multipart/mixed; boundary="===============6142620351458148787=="
+Content-Type: multipart/mixed; boundary="===============2335621989477505677=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 18 Dec 2026 18:42:33 -0000
-Message-Id: <179761935346.963836.5633854032110829289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Fri, 18 Dec 2026 18:48:51 -0000
+Message-Id: <179761973134.966608.2134215349577058085@gitolite.kernel.org>
 
---===============6142620351458148787==
+--===============2335621989477505677==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kees/linux
-user: kees
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/for-next/hardening
-    old: 5df3f3e3b03bc36f9792455eeac3b8f8f7408123
-    new: 982e7293cff827dec4bc4977d550f546f57c1925
-    log: |
-         d3c929fcd813ceff5bfcc8ce51f813a7cb717b36 string: Group zero related memory APIs in the header
-         982e7293cff827dec4bc4977d550f546f57c1925 string: Add missing Return sections
-         
+  - ref: refs/heads/pending
+    old: 791749042cfcac477684285e2a0bc16d0ab409c4
+    new: fb29a2bc2f5a1c042479796a20dd3e6e02522688
+    log: revlist-791749042cfc-fb29a2bc2f5a.txt
 
---===============6142620351458148787==
+--===============2335621989477505677==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-791749042cfc-fb29a2bc2f5a.txt
 
-certificate version 0.1
-pusher A5C3F68F229DD60F723E6E138972F4DFDC6DC026 1797619349 -0800
-pushee gitolite.kernel.org:pub/scm/linux/kernel/git/kees/linux.git
-nonce 1797619347-a85ea39165c41712916f8d7fc6be394a1b98ebde
+2a164f9ff8a5d40f731ee9fc2b68f838f5ed1f34 wifi: ath12k: pair DP MLO initialization with teardown
+181330deb6a307aadc8a2c89014ca6322669d354 wifi: ath12k: move register-table accessors to common HAL
+d36bdb781927d13e88293ebcddfb1e8accadc93e wifi: ath12k: share REO cookie-conversion setup
+1725d74680589a8b2171eedafb058f990befc936 wifi: ath12k: share DSCP-to-TID table programming
+296e3fdb8f0733cd12103af953b2027c02817422 wifi: ath12k: select memory profiles per architecture
+31cdc5e01dbd6c5e466276cbc81e33bb1d5ba2e4 wifi: ath12k: configure QCN9575 transmit SRNGs
+4a038e920a30329144a4972b6365afea06b9c02b wifi: ath12k: configure QCN9575 REO SRNGs
+8ab901242626cbe97170f6b3c3b712ac20fa592b wifi: ath12k: configure QCN9575 WBM rings and descriptor geometry
+bf19b02685f250aea55819256521cc434b16059a wifi: ath12k: move shared descriptor helpers to common HAL
+5ed2342c075eb7d9a99041c042d426736d78e0f0 wifi: ath12k: add QCN9575 cookie and descriptor HAL operations
+6cca9cddb7edebd4dbb1764d2438197b08461905 wifi: ath12k: add QCN9575 REO aging and RDI routing
+1b06a299ece9bd472b8b2ac0c677213cbcdd5969 wifi: ath12k: configure QCN9575 REO error routing
+3a746f17963a047799d39476ab104719a23ec4af wifi: ath12k: select the QCN9575 compact RX descriptor layout
+71645d8a51b5be206dfedf50580e90dec68b44d5 wifi: ath12k: initialize QCN9575 central UMAC datapath
+fb29a2bc2f5a1c042479796a20dd3e6e02522688 wifi: ath12k: configure QCN9575 datapath interrupts
 
-5df3f3e3b03bc36f9792455eeac3b8f8f7408123 982e7293cff827dec4bc4977d550f546f57c1925 refs/heads/for-next/hardening
------BEGIN PGP SIGNATURE-----
-
-iHUEABYKAB0WIQRSPkdeREjth1dHnSE2KwveOeQkuwUCayV+lQAKCRA2KwveOeQk
-u4izAP9ifGdO0SaBx+/Wump/mqf5GQ8nJ0TGe4tfNmfxulQX4AEAwQZl5gPNhaa6
-01c4n6bAtu8YVEC79WSOGFKHcsDFBA8=
-=ksD1
------END PGP SIGNATURE-----
-
---===============6142620351458148787==--
+--===============2335621989477505677==--
