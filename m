@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 18 Dec 2026 02:18:54 -0000
-Message-Id: <179756033441.431478.7209631637597218651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 18 Dec 2026 02:46:14 -0000
+Message-Id: <179756197455.446314.13685009752958781399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
-user: ast
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/for-next
-    old: 26159e701ff860c4d05903edeedaae722b943bed
-    new: b53684baf32aca21a7c67149cace1ce00fdf6933
+  - ref: refs/heads/main
+    old: 00a80dc48cd5463ce858148dd76433fe36f6f241
+    new: 210f0db78707eca357ab77be475bb32593532aa6
     log: |
-         b53684baf32aca21a7c67149cace1ce00fdf6933 bpf: Read the clock for run time stats in program order
+         add700666e130a2b084b825562f364b496154c8e net: mpls: clear inner_protocol when mpls_forward() pops the last label
+         210f0db78707eca357ab77be475bb32593532aa6 net: mpls: clear stale inner state on pop
          
