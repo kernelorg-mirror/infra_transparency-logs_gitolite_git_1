@@ -1,44 +1,52 @@
-Content-Type: multipart/mixed; boundary="===============7475519920770491436=="
+Content-Type: multipart/mixed; boundary="===============4685895980363880394=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Fri, 18 Dec 2026 13:48:17 -0000
-Message-Id: <179760169703.791594.6391681065926248584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
+Date: Fri, 18 Dec 2026 13:58:18 -0000
+Message-Id: <179760229817.796763.4486494469557439372@gitolite.kernel.org>
 
---===============7475519920770491436==
+--===============4685895980363880394==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jlayton/linux
-user: jlayton
+repo: pub/scm/linux/kernel/git/vfs/vfs
+user: brauner
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/delegts
-    old: 7a84aabb8f15aeab510807ae2e6f59203a3e4550
-    new: 51e6b86fe071d722cf931f463f9b75461734b277
-    log: revlist-7a84aabb8f15-51e6b86fe071.txt
+  - ref: refs/heads/work.dentry.atomic
+    old: 0000000000000000000000000000000000000000
+    new: f355d0ee897c18a67f8a06d9cc290141c63bef6e
 
---===============7475519920770491436==
+--===============4685895980363880394==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7a84aabb8f15-51e6b86fe071.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-01a84791d2fe1995ecd866ee2e323fa021a77ef7 nfsd: a pile of bugfixes
-28ffc0fca1d580761d10afba1a4f71dbae84c0e6 nfsd: refuse to unlock a frozen filesystem
-10956acfd74d8549af89abb14050fb7eb2f8a6b8 nfsd: don't close an export's cached files while it's frozen
-18b6b892313bb6904f972ca210d4aedc37ab31b4 nfsd: don't cancel a COPY that waits for another filesystem's thaw
-d7684a3bb03b6fe804393f0274c03af811d3e97e nfsd: let a delegation's revoker hold freeze protection for finalizing
-d912289c9c5bc4a06ee81b0c2cf8eb550fea030a nfsd: hold freeze protection while revoking each state
-0b01856178dce5ca75c972fdf3cc4fab1ffcd0b6 nfsd: stop cancelled COPYs after dropping nfsd_mutex
-848f046a95878d75594df9eead847f5d271b4b89 nfsd: don't requeue a callback that rpc_call_async() has released
-7c23fa73b169243c0eb7d8435f59902f00bae5b5 nfsd: order the dl_written test after clearing FMODE_NOCMTIME
-dffcd0a4863391ee6a90829708dcb497fbb1e9ea nfsd: do I/O under a delegation stateid through the delegation's file
-8e3ca7572510817889d032a048182f8da0483a4b nfsd: publish complete CB_GETATTR samples by generation
-6c1c4620d9d170b0a73e5df712bf7bdad35d30e7 nfsd: recall a timestamp delegation before its holder's plain time set
-4f6e393db7507de6ca5f07292e0c7a36420b19ca nfsd: count a timestamp delegation the holder wrote through as modified
-51e6b86fe071d722cf931f463f9b75461734b277 selftests/nfsd: test timestamp delegations as a local process sees them
+certificate version 0.1
+pusher 0x8EB056D53EECB12D! 1797602295 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
+nonce 1797602294-d2019a749875005aa6e32c2996f2a1cec991b774
 
---===============7475519920770491436==--
+0000000000000000000000000000000000000000 f355d0ee897c18a67f8a06d9cc290141c63bef6e refs/heads/work.dentry.atomic
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAABCgAdFiEE7btrcuORLb1XUhEwjrBW1T7ssS0FAmslO/cACgkQjrBW1T7s
+sS2fFBAAvgeMOoobqU0uonMWKv3vRA5TUO7OmvODmnZ6VudoEEm6BweiBUvOjkYm
+OkWVArzX7yqxiQTVgrKp/4QRrnrBD9tYSWji7ZC6mTluHajmWvhCdw+3EFYfnn8h
+0FVK9KLEeXXpm6+zDLR/jmSoAPol0rUydS9MQrLQxKnNwcDzS+sBTEl6+m8jwvor
+oUZFwpENDxERYNRd83TBuFuftd5UowRekNHBFqjw8kpL7YQLz1fzTgpDLLzoju/i
+xIT47XYp67a+PpIr36xsGWtgrfn14UBx4HHseLqI1AEFjqVNv+ruC0BBZbsNVZio
+FzBnhq3uh55SPkSQhLeHXrFQfqPYMfHELhjagoJP3gijdFwxcdjEIfiCYVGOOtRY
+IhisScfHUIDcSIJa8aUJaY5b8hWkPzYhOWQahLL5CVAEUoD0oL7XWew/ZyP7kKtu
+uj0/6VoRiok4DGV+LXmIMizYG1L4TNcJdBxZmx0AjbC/0slbk1A49VFaaYZSmKJo
+U6O/tz++EFt/ZSGHy6n+OWSS3MZTfHi2TaFK0IGCa4MdcXVa+cKImyOHGvjhXkgS
+noAu8EQj3ihOVJeZG1sk3QHQI+UH5y53el/mG3oNjCLPaQP7zmsD+XGKVzPDm84X
+2lFcKRWYyFNBaW3d0FZK4YqIGkXIDP+cgkNrrWwhjkYkMMxfunU=
+=MVja
+-----END PGP SIGNATURE-----
+
+--===============4685895980363880394==--
