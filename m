@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/docs/linux
-Date: Fri, 18 Dec 2026 17:39:13 -0000
-Message-Id: <179761555394.924516.3414579491707016160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/vma
+Date: Fri, 18 Dec 2026 17:41:23 -0000
+Message-Id: <179761568394.926832.15776853010111401885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/docs/linux
-user: corbet
+repo: pub/scm/linux/kernel/git/mm/vma
+user: ljs
 changes:
-  - ref: refs/tags/docs-7.5
+  - ref: refs/heads/master
     old: 0000000000000000000000000000000000000000
-    new: 3bbc40f07d86b146b47ba6c83514fb83f6f13c27
+    new: 6320ee84a35854bb5d2af67975857ffad33b4b23
