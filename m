@@ -1,22 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbuild/linux
-Date: Fri, 18 Dec 2026 05:33:31 -0000
-Message-Id: <179757201115.531047.8911341997848575422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Fri, 18 Dec 2026 05:46:44 -0000
+Message-Id: <179757280469.538405.7255588923765154356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kbuild/linux
-user: nathan
+repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: klassert
 changes:
-  - ref: refs/heads/kbuild-fixes-for-next
-    old: 89a98b3c8c4a5f07ae914b3fffb8867d32d11bc2
-    new: 45bfb8ba2f25f4711cafcf3f2956ca1cadbf25d4
+  - ref: refs/heads/testing
+    old: bc86677763374a47d1722270f7bc5d37d586708a
+    new: 481815c2a56c0dd952f4ad3a0a02f6cc3b5f1232
     log: |
-         0af5ee5b900dd8e810bd5898bc3ae51f690d157e kbuild: inhibit all Python bytecode writing
-         4288bc8b9372c8eda4552ec6b5a9283ceea889ae kbuild: fix bash-completion for make on newer versions
-         45906a16c1b14b9fbddcdf6f754d58830c1f35cf kconfig: merge_config.sh: preserve mismatch warnings with -r
-         45bfb8ba2f25f4711cafcf3f2956ca1cadbf25d4 kbuild: Move clang's -Wunsequenced-volatile to W=2
+         ee8e332fa9abb61fb5da66ede831330e5ced7769 xfrm: policy: avoid an undefined shift when testing the auth algorithm
+         9ea43dfdf7dab38c5cc4dd178d7f0d4d18fa092d xfrm: ah: reserve room for the BEET mode headers
+         8436a3db9a9f4b277813e591b25d2c870c834e36 xfrm: beet: refuse IPv4 packets on states with an IPv6 selector
+         5d300bc352bc072e4a9b172ce8a969414c02304a xfrm: iptfs: restart the seq read at 0 in __input_process_payload()
+         481815c2a56c0dd952f4ad3a0a02f6cc3b5f1232 xfrm: iptfs: pin the IP-TFS timers to the CPU that starts them
          
