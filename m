@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8062510251877220425=="
+Content-Type: multipart/mixed; boundary="===============9159533197450620640=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Fri, 18 Dec 2026 13:28:10 -0000
-Message-Id: <179760049018.781188.12694007735657862169@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 13:33:00 -0000
+Message-Id: <179760078089.783752.18398972856601662161@gitolite.kernel.org>
 
---===============8062510251877220425==
+--===============9159533197450620640==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,36 @@ repo: pub/scm/linux/kernel/git/next/linux-next
 user: broonie
 changes:
   - ref: refs/heads/fs-current
-    old: 46488595bb5605a41adb560eb250ad2cb1809409
-    new: 93204efc930bd7e1d6c4ac323e77b7d1bd856023
-    log: revlist-46488595bb56-93204efc930b.txt
+    old: 93204efc930bd7e1d6c4ac323e77b7d1bd856023
+    new: eaeaa1cd23b44358414e17876ed2837f277e53cd
+    log: revlist-93204efc930b-eaeaa1cd23b4.txt
+  - ref: refs/heads/fs-next
+    old: 1846d4089add168a98612a232a78cabee67a4b5f
+    new: eaeaa1cd23b44358414e17876ed2837f277e53cd
+    log: revlist-1846d4089add-eaeaa1cd23b4.txt
 
---===============8062510251877220425==
+--===============9159533197450620640==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-46488595bb56-93204efc930b.txt
+Content-Disposition: attachment; filename=revlist-93204efc930b-eaeaa1cd23b4.txt
+
+49c5d168a3a8f4eb27d44a2a22b7e8a856ca601f udf: fix nls leak on udf_fill_super() failure
+97f29574e12e4e6284a467544c8265fadfdfc6c3 ext4: stub ext4_sb_find_get_block_nonatomic() in the inode KUnit tests
+ad592b92d6774cb520d1492bf17685fb5eede99d ext4: set s_user_ns in the KUnit tests' fake superblocks
+dc68cd2991d6662dc7c761e5b6fa22d5861aca0e Merge branch 'misc-7.4' into next-fixes
+f2d8ec9e5f87a59a7ce8508f6a0db7c7b98560fe ovl: reject file handles with len below the header size
+355f76d45b4bddf95e15aab6f2ea9a036450386c ovl: check ownership before changing system.* xattrs
+f6639b43c9d263e35dee9cbe7a191e492e02a024 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git
+ea7a0c18b046e15fa5eb67f6860044e6d3597316 Merge branch 'next-fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git
+965ecd788732f09aa9274e4cbda661d0d9214fe9 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git
+eaeaa1cd23b44358414e17876ed2837f277e53cd Merge branch 'ovl-fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/overlayfs/vfs.git
+
+--===============9159533197450620640==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-1846d4089add-eaeaa1cd23b4.txt
 
 7b8cd26b6aab8cf147165610d13964f79200a5a7 seq_buf: Mark a seq_buf overflowed when terminating it loses a byte
 968c6a5a7d832ded607e56632f7e6cc101c6e142 idpf: Fix vport IRQ name leak on request failure
@@ -199,5 +220,11 @@ f1dc90163e7e78033f1b37a8a331f4c98a42c829 tipc: fix memory leak in tipc_node_xmit
 f6d1bb828be5f391126146200bc99f4b4ad0fee3 Merge tag 'net-7.4-rc8' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
 d0d767939b4e8d581e6f4947b8b223282b99b8b1 Merge tag 'vfs-7.4-rc8.fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs
 93204efc930bd7e1d6c4ac323e77b7d1bd856023 Merge tag 'loongarch-fixes-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson
+f2d8ec9e5f87a59a7ce8508f6a0db7c7b98560fe ovl: reject file handles with len below the header size
+355f76d45b4bddf95e15aab6f2ea9a036450386c ovl: check ownership before changing system.* xattrs
+f6639b43c9d263e35dee9cbe7a191e492e02a024 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git
+ea7a0c18b046e15fa5eb67f6860044e6d3597316 Merge branch 'next-fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git
+965ecd788732f09aa9274e4cbda661d0d9214fe9 Merge branch 'fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git
+eaeaa1cd23b44358414e17876ed2837f277e53cd Merge branch 'ovl-fixes' of ssh://git@gitolite.kernel.org/pub/scm/linux/kernel/git/overlayfs/vfs.git
 
---===============8062510251877220425==--
+--===============9159533197450620640==--
