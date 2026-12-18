@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9011931805835652227=="
+Content-Type: multipart/mixed; boundary="===============8127761004958392215=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Fri, 18 Dec 2026 22:07:08 -0000
-Message-Id: <179763162836.1073514.12920808759716297456@gitolite.kernel.org>
+Date: Fri, 18 Dec 2026 22:11:34 -0000
+Message-Id: <179763189415.1076050.13590888833822210127@gitolite.kernel.org>
 
---===============9011931805835652227==
+--===============8127761004958392215==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,36 +16,36 @@ repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
 user: ij
 git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next
-    old: e3a6a03b2eae1417a60aaf995e16191c47390ac5
+  - ref: refs/heads/review-ilpo-next
+    old: 14d4d49ed486d30fc4f54c22d04ec50f249d58e8
     new: 2d2c81b350bf9edbcf74532a842781a7ad8d5271
-    log: revlist-e3a6a03b2eae-2d2c81b350bf.txt
+    log: revlist-14d4d49ed486-2d2c81b350bf.txt
 
---===============9011931805835652227==
+--===============8127761004958392215==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1797631623 +0200
+pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1797631891 +0200
 pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
-nonce 1797631622-34ff990b357a5c4b56451ce91a7b2d1a7d7fa06d
+nonce 1797631890-ca6f11dbce728294c736f94371e9fcb210e45b05
 
-e3a6a03b2eae1417a60aaf995e16191c47390ac5 2d2c81b350bf9edbcf74532a842781a7ad8d5271 refs/heads/for-next
+14d4d49ed486d30fc4f54c22d04ec50f249d58e8 2d2c81b350bf9edbcf74532a842781a7ad8d5271 refs/heads/review-ilpo-next
 -----BEGIN PGP SIGNATURE-----
 
-iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCayWujAAKCRBZrE9hU+XO
-MQ37AQC2i0+gtNROOqmwZyGYuksQi4QuySF14IWwz0SnFw3ZUgD9HlnLzkktYMIO
-uXLDURrwTcJKaPpaLgcLaY+WhrkQXQA=
-=FJfz
+iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCayWvlgAKCRBZrE9hU+XO
+MdRbAQDub+tbxoDBoq8Exy/iIWtdZk1RM2Vg4bAD3UUMARuQUQEArrjtJojitc3k
+47aYJzIny3HM9vbiPp692jHbD+i8bgI=
+=22bv
 -----END PGP SIGNATURE-----
 
---===============9011931805835652227==
+--===============8127761004958392215==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e3a6a03b2eae-2d2c81b350bf.txt
+Content-Disposition: attachment; filename=revlist-14d4d49ed486-2d2c81b350bf.txt
 
 59f88c38573537e21553ee105027c8ec7577a067 platform/x86: hp-wmi: Add HP Victus 15-fb1xxx (board 8C30) support
 c32fe793fe3faf469adef8338cd2a09f7d55d622 platform/x86: thinkpad_acpi: guard hotkey open/close under HOTKEY_POLL
@@ -71,4 +71,4 @@ d9fce5c6e06b99178b7a0058eaff55f97a1e95e8 platform/x86: hp-wmi: Add support for O
 494b1d80d79dfaa12f1f431c9584451d9b381520 platform/asus: asus-wmi: Downgrade fan curve default warning to debug
 2d2c81b350bf9edbcf74532a842781a7ad8d5271 platform/asus: asus-wmi: Cycle platform profile on Fn+F (0x9d)
 
---===============9011931805835652227==--
+--===============8127761004958392215==--
