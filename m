@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbuild/linux
-Date: Fri, 18 Dec 2026 20:31:51 -0000
-Message-Id: <179762591111.1022913.8798233897455560838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ath/ath
+Date: Fri, 18 Dec 2026 20:33:36 -0000
+Message-Id: <179762601653.1023353.8106538940301059184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kbuild/linux
-user: nathan
+repo: pub/scm/linux/kernel/git/ath/ath
+user: jjohnson
 changes:
-  - ref: refs/heads/kbuild-fixes-for-next
-    old: 45bfb8ba2f25f4711cafcf3f2956ca1cadbf25d4
-    new: 78630b946bdd7b6ff208d49aaab4aa1a5294620c
+  - ref: refs/heads/pending
+    old: fb29a2bc2f5a1c042479796a20dd3e6e02522688
+    new: 0566ed3e141db532c409493c28717a95d93d0aec
     log: |
-         78630b946bdd7b6ff208d49aaab4aa1a5294620c kbuild: Move clang's -Wunsequenced-volatile to W=2
+         0566ed3e141db532c409493c28717a95d93d0aec wifi: ath12k: Clear spawn state on power-up failure
          
