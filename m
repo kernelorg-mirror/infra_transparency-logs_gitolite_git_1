@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 19 Dec 2026 18:12:18 -0000
-Message-Id: <179770393861.2004866.7737940099285640257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sat, 19 Dec 2026 18:12:25 -0000
+Message-Id: <179770394520.2005019.14075201031394491427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
+repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: f5e10f79fe738bebaac82d201caa73d1fdbe729a
-    new: bfca80665c5cebec114032dc4749878e8ed64ac4
+    old: 3a45af2378afa35712863b611bca28a4d5adea2f
+    new: 696879db2abac99a26bc1a073f1078f16c97d09c
     log: |
-         bfca80665c5cebec114032dc4749878e8ed64ac4 net: niu: take netdev_lock before np->lock in niu_resume()
+         696879db2abac99a26bc1a073f1078f16c97d09c net_sched: do not defer qdisc_dequeue_drop() when root is not running
          
