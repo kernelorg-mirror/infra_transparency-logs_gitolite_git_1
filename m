@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 19 Dec 2026 09:22:46 -0000
-Message-Id: <179767216634.1430850.942662980563748333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sat, 19 Dec 2026 09:28:46 -0000
+Message-Id: <179767252680.1433715.9943434597153640408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: mingo
+repo: pub/scm/linux/kernel/git/netdev/net
+user: pabeni
 changes:
-  - ref: refs/tags/core-msr-2026-12-19
-    old: 0000000000000000000000000000000000000000
-    new: 8273233fab6e0443cdae26fef1a8d0224a61a3c7
+  - ref: refs/heads/main
+    old: 522237c1c18510b918144fa83a54a38c00e2b4d1
+    new: babf236cec5ab5e72b6898ab472335a77315632e
+    log: |
+         babf236cec5ab5e72b6898ab472335a77315632e ice: Reject short IEEE App TLV before the length subtraction
+         
