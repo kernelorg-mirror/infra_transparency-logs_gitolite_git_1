@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Sat, 19 Dec 2026 06:40:27 -0000
-Message-Id: <179766242783.1348530.10157324032630248354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Sat, 19 Dec 2026 06:42:51 -0000
+Message-Id: <179766257106.1348951.11545205989438518452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/kdave/linux
-user: kdave
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
-  - ref: refs/tags/for-7.4-rc6-tag
-    old: 79d4c9b7b661b90ea8a3e8235b2eac154e38e486
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 278ccb15810105840ec47935ebdd9233a248d8fe
+    new: 1426c82d7a56dd16d1950ed0fe78a20c4056e7dd
+    log: |
+         217877670ea6a624106a67f86818d6b39dc51e72 libbpf: Do not merge FUNCs of split BTF into base BTF
+         1426c82d7a56dd16d1950ed0fe78a20c4056e7dd selftests/bpf: Test FUNCs of split BTF in dedup
+         
