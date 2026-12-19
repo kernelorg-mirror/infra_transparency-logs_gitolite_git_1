@@ -1,27 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 19 Dec 2026 23:45:09 -0000
-Message-Id: <179772390902.2176819.17693515095638045629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sat, 19 Dec 2026 23:47:55 -0000
+Message-Id: <179772407534.2177357.12663677333709816595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: kuba
+repo: pub/scm/docs/man-pages/man-pages
+user: alx
 changes:
-  - ref: refs/heads/main
-    old: 456bd74c9d027a68bf3e8d2eda9314bf904ef2ea
-    new: 2a87141ba8139b3ee0d71f74c021e09f26d46515
+  - ref: refs/heads/master
+    old: 23497a1b8362c0a1dde1c3a49e905131b61b8e5d
+    new: 5ee3ea415a6aca4fe3a3dc62423c500600ae6a2e
     log: |
-         80758493ccaf0fed5a2a4b8cac70fa4bf96c87d3 dt-bindings: net: netc-blk-ctrl: add compatible string for i.MX952 platforms
-         22d9893974cc07ea1d45050d17d14150098d6004 net: xilinx: axienet: Derive RX frame length from residue in dmaengine path
-         3c65c41083af95fae0d0efcf2c21bb1f4052311e net: enetc: netc-blk-ctrl: factor out common link MII protocol helpers
-         5ef25cecdf5fdb773e359ed7ad7a0686ab6d91af net: enetc: netc-blk-ctrl: share ENETC port MDIO PHY address config
-         25dac9ca661493e4562c45448338b1c5d91b522e net: enetc: add i.MX952 NETC blocks control support
-         87aa341049a83b167ba70ed708a92abacebf60ce net: enetc: look up VF ptp-timer from its PF device node
-         5da34083d3fc722ae823716653869864a807ff21 net: enetc: add i.MX952 ENETC support
-         0283280c233218f7e17a2645dbd8e784c3f19f06 ptp: netc: use 133MHz as the default reference clock rate for i.MX952
-         2a87141ba8139b3ee0d71f74c021e09f26d46515 Merge branch 'net-enetc-add-i-mx952-netc-v4-6-support'
+         142c062c880b14d4771a00983154889ea2545031 etc/clang-tidy/config.yaml: Checks: -readability-trailing-comma
+         77f846e22b6abd20842d2b274e719e793c6c5ed4 etc/clang-tidy/config.yaml: Checks: -bugprone-unchecked-string-to-number-conversion
+         ae146a1d1612d72107864f54fb28a26fb3d61cf8 man/man3/pthread_mutexattr_setrobust.3: EXAMPLES: Remove else after _Noreturn
+         2c4dd3fe55cb7444424b526d9d8caebfbb117633 etc/clang-tidy/config.yaml: Checks: -{llvm,readability}-else-after-return
+         2c28809d7ea35373aa48c1e40ea1aeb7182ddc0d etc/clang-tidy/config.yaml: Checks: -bugprone-signed-bitwise
+         5ee3ea415a6aca4fe3a3dc62423c500600ae6a2e man/man2/futex_waitv.2: EXAMPLES: Add my_futex_waitv_a() macro
          
