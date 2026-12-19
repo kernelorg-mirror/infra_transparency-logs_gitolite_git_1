@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7435780101335750315=="
+Content-Type: multipart/mixed; boundary="===============3657958446628803827=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/trace/linux-trace
-Date: Sat, 19 Dec 2026 12:06:56 -0000
-Message-Id: <179768201628.1514943.9988856158842629300@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 12:08:58 -0000
+Message-Id: <179768213884.1515382.17894426371072379366@gitolite.kernel.org>
 
---===============7435780101335750315==
+--===============3657958446628803827==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/trace/linux-trace
 user: rostedt
 changes:
-  - ref: refs/heads/trace/for-next
-    old: aee1deaaf7bca2f1bb8c48cbda2d5127449c6895
-    new: 8adacc632295826572c52e8780d967ad38d6d93f
-    log: revlist-aee1deaaf7bc-8adacc632295.txt
+  - ref: refs/heads/for-next
+    old: c1b0cb2fc005bb1825a0e0f628ba27dd7a974043
+    new: 5d6825bbfde7645ffa2e6fa7aadf158ccaaf4585
+    log: revlist-c1b0cb2fc005-5d6825bbfde7.txt
 
---===============7435780101335750315==
+--===============3657958446628803827==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-aee1deaaf7bc-8adacc632295.txt
+Content-Disposition: attachment; filename=revlist-c1b0cb2fc005-5d6825bbfde7.txt
 
 6c532667e2a9d585dd677b1dae000791ce6a738c selftests/ftrace: Support multiple error positions in ftrace_errlog_check()
 8ce6eb86a7a43f0063bf685921be97f86a477803 tracing: Avoid overflow when parsing histogram map size
@@ -42,5 +42,14 @@ e90a810bd601e8591c747af1dfef407a81e53138 tracing/filter: Avoid redundant strlen(
 b132a3433a73f9c88bfc2042664a338208f1cb20 tracing: Batch evaluation maps by trace system
 8bdd97a23e3f72af7c3f96497e04145b63811507 tracing: Prevent Tasks RCU stalls during trace event updates
 8adacc632295826572c52e8780d967ad38d6d93f tracing: Disable named histogram triggers
+47a09fe68ea7281d77155ca0d147a763beb4715d Merge bootconfig/for-next
+ded15acafc73d28d0a5b58ae918058cd25d9d0d6 Merge ftrace/for-next
+026b07d15f62080a2862eca9e5cadba9e8b30d69 Merge latency/for-next
+a090ec831576a2918a9b69403d654c9d997b1bb7 Merge probes/for-next
+3ac86c86cf5b8b6af2c0c0eb194a7b2f5685ca4d Merge ring-buffer/for-next
+88c8628cbef9eadb0d67f2f71ff2ae1c5adef155 Merge rv/for-next
+e22a214584868fc56cce00d91c786ba296bd929e Merge tools/for-next
+2ab6ae079dc0377e08c6485c7f2e3d8bfcde0767 Merge trace/for-next
+5d6825bbfde7645ffa2e6fa7aadf158ccaaf4585 Merge user-events/for-next
 
---===============7435780101335750315==--
+--===============3657958446628803827==--
