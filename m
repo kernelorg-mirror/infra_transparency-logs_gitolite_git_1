@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5768509770239709812=="
+Content-Type: multipart/mixed; boundary="===============8927276215334137408=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/net-queue
-Date: Sat, 19 Dec 2026 00:01:36 -0000
-Message-Id: <179763849612.1134084.4650821852074324270@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 00:01:38 -0000
+Message-Id: <179763849867.1134186.7439441212927136881@gitolite.kernel.org>
 
---===============5768509770239709812==
+--===============8927276215334137408==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/net-queue
 user: tnguy
 changes:
-  - ref: refs/heads/40GbE
+  - ref: refs/heads/100GbE
     old: f6d1bb828be5f391126146200bc99f4b4ad0fee3
     new: f35ff5412227ea4c0bd0a6f59a5d865ed55a4835
     log: revlist-f6d1bb828be5-f35ff5412227.txt
 
---===============5768509770239709812==
+--===============8927276215334137408==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -38,4 +38,4 @@ add700666e130a2b084b825562f364b496154c8e net: mpls: clear inner_protocol when mp
 3e1ea6f1406fba17c026b3acbd5998edcb7c7240 Merge branch 'ice-fix-dflt-rx-rule-handling-for-promisc-and-switchdev'
 f35ff5412227ea4c0bd0a6f59a5d865ed55a4835 mptcp: pm: keep port-specific endpoints from becoming ID 0
 
---===============5768509770239709812==--
+--===============8927276215334137408==--
