@@ -1,46 +1,51 @@
-Content-Type: multipart/mixed; boundary="===============2288497951966145268=="
+Content-Type: multipart/mixed; boundary="===============8875578158927033621=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Sat, 19 Dec 2026 18:52:08 -0000
-Message-Id: <179770632892.2025228.15003209543687782426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sat, 19 Dec 2026 19:05:02 -0000
+Message-Id: <179770710244.2030693.7122519558310404368@gitolite.kernel.org>
 
---===============2288497951966145268==
+--===============8875578158927033621==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/netdev/net-next
+user: kuba
 changes:
-  - ref: refs/heads/tpm-driver-improvements
-    old: 0e91218bb174fa67cff115657dba4a5f14681531
-    new: 4fcd5057745b4f9166684550623925890353c8af
-    log: revlist-0e91218bb174-4fcd5057745b.txt
+  - ref: refs/heads/main
+    old: a6f212fd7241c0eb2ffdb835abc5362e57a7cf34
+    new: 90ebe642df7b2d21cb5a6679d7373593d2a60e2b
+    log: revlist-a6f212fd7241-90ebe642df7b.txt
 
---===============2288497951966145268==
+--===============8875578158927033621==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0e91218bb174-4fcd5057745b.txt
+Content-Disposition: attachment; filename=revlist-a6f212fd7241-90ebe642df7b.txt
 
-1ab0e12af06ccab9a696ba340a8750e8ff276b72 tpm2-sessions: Resolve handle names before building commands
-77c633d0c312c8f2d86471fc4e44c173efdd6e6b tpm: Reuse a per-chip command buffer
-0c598175e0d9d189446004fcc58b761c6544b135 tpm2-sessions: Drop TPM2_NAME_SIZE
-da79980f47cb33dfee31f28618f89ce308ff4711 tpm2-sessions: Trim away the out-of-date documentation
-969f6e8e1156dcb6eccad182acd10b9769ebe736 tpm: Do HMAC computation in tpm_transmit_cmd()
-c460cb48c4e96b4caab8a9f162464197c727043e tpm-buf: Make tpm_buf_read*() fallible
-b58d5aa7bd52f119a1210cb6beae790a4eac692c tpm2-sessions: Reject mismatched response session attributes
-cd089e82f79395a10f65557413ae35ccef533611 KEYS: trusted: Validate the TPM2_Unseal response parameter area
-e59085d88e1853d6fab5be319f95edc0ebb24ec2 tpm: Use a static parameter body in tpm2_create_primary()
-d8cd24f37744d4021896c24b5d1f80eba0e0f656 tcg: Move algorithm identifiers to linux/tcg.h
-037178a74539ccf7e98520a4a80c22a88180b881 tcg: Add hash and HMAC helpers for TCG algorithm identifiers
-56c2713d354b0c2475fcd88437adc3215c4fc020 MAINTAINERS: Add an entry for the TCG headers
-99114c546559f240fa479d8449f60b5304b43558 tpm-buf: Remove sized buffer support
-19efd1c38460f2a2b235c24365e3b7be822b38c9 tpm-buf: Remove buf->handles
-7d7537066ac4850663e75301153a57ea8e516005 tpm: Reparent /dev/tpmrmX to chip->dev
-4fcd5057745b4f9166684550623925890353c8af tpm: Simplify TPM2 space setup and /dev/tpmrmX cleanup
+cc17d4d497407055ace2b98ace5636163ff81734 can: gs_usb: gs_usb_probe(): fix return value check of gs_make_candev()
+d9f4c4b2d3bdce6a4dd5fe0c5d7007cba64378d8 can: gs_usb: detach all interfaces if usb_submit_urb() fails with -ENODEV
+72e83860544446675da4b7dc4015daec92c99209 can: gs_usb: gs_can_start_xmit(): mask invalid parts of CAN ID before sending
+23a8b18defdd3661f0498fb4ce6c59926cdbc116 can: gs_usb: gs_usb_host_frame_header_valid(): drop CAN frames with invalid DLC
+a96b903227e1313810899495cb2356708cb71d5b can: gs_usb: gs_usb_host_frame_header_valid(): move gs_host_frame_header::echo_id checks here
+121fb0b8d8e036fa6ebec1aba8adc0807f3b3d68 can: gs_usb: gs_usb_get_gs_can(): consolidate validation of struct gs_can
+ee427b79a653a3ca7a2ce9046240e279b684101b can: gs_usb: gs_usb_get_rx_data_length(): new function decode the RX'ed data length
+a9b8e9e0b2a09c07051b833cc82d0e78b9211fde can: gs_usb: gs_usb_host_frame_header_valid(): drop invalid CAN error frames
+76c0c99695253b772f009742d6c8a97a256c3ad0 Merge patch series "gs_usb: fixes part2"
+cf8c26d94c2a358cc497791c8cefaac43f4b1bfa can: gs_usb: remove unused define GS_CAN_MODE_NORMAL
+db2185b3c59ac156a46a66f0b41627a3b3fa4111 can: gs_usb: replace all GS_CAN_MODE_* by GS_CAN_FEATURE_*
+20c4f7bfb58d0272f1f4d9f20ad74b813687cbe8 can: gs_usb: gs_usb_probe(): cleanup new CAN channel handling
+34531739ce30ce1085cad55beeb3606337175fe7 can: gs_usb: gs_make_candev(): reduce scope of variable bt_const_extended
+dcb243cc677dbb14d788307f797921d05ff9b331 can: gs_usb: gs_make_candev(): sort evaluation of device features
+82156601e2fa21e2221c46d375c7bcf31b358905 can: gs_usb: gs_usb_receive_bulk_callback(): reduce scope of several variables
+0aed79b614c70b49808020c47d53eb3acd9034af can: gs_usb: gs_usb_receive_bulk_callback(): no need to assign CAN_ERR_DLC
+1a09fbd5556ba2b8915762e1187cc6567d928d94 Merge patch series "can: gs_usb: cleanups"
+c68188371e1dec5e1838330c073c7a03b30d7d09 net: marvell: prestera: Zero SDMA buffer arrays before ring setup
+63b34f2a078b90c50d2bbbc56a05332daea0b9eb net: ksz884x: remove __init from netdev_init()
+a4cba93ba68d22c74131bca3c25de9c7f8d4eb2c netdevsim: fix use-after-free of peer cfg in nsim_start_xmit()
+90ebe642df7b2d21cb5a6679d7373593d2a60e2b Merge tag 'linux-can-next-for-7.5-20261215' of git://git.kernel.org/pub/scm/linux/kernel/git/mkl/linux-can-next
 
---===============2288497951966145268==--
+--===============8875578158927033621==--
