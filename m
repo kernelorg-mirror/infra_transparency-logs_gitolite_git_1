@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5272890155343089505=="
+Content-Type: multipart/mixed; boundary="===============4177813349900222652=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Sat, 19 Dec 2026 16:10:09 -0000
-Message-Id: <179769660927.1943180.5471049635702153718@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 16:10:17 -0000
+Message-Id: <179769661799.1943272.7205870800317433510@gitolite.kernel.org>
 
---===============5272890155343089505==
+--===============4177813349900222652==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/for-next-fixes
+  - ref: refs/heads/for-next
     old: 68d9de88d78d51fdc175aef5cb7b8be61336bc86
     new: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
     log: revlist-68d9de88d78d-0c2bc7e77f8a.txt
 
---===============5272890155343089505==
+--===============4177813349900222652==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -689,4 +689,4 @@ ebcc49283d63fc02c9b5df632b6a407615f714ec Merge tag 'probes-fixes-v7.4-rc7' of gi
 e1a93c1918306748a44cba93fdb3acc0cbfc2c68 Merge tag 'bootconfig-fixes-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 0c2bc7e77f8a46125d6da37a048612fe7dd4be24 Linux 7.4-rc7
 
---===============5272890155343089505==--
+--===============4177813349900222652==--
