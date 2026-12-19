@@ -1,41 +1,46 @@
-Content-Type: multipart/mixed; boundary="===============8907681955826864563=="
+Content-Type: multipart/mixed; boundary="===============2288497951966145268=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 19 Dec 2026 18:49:24 -0000
-Message-Id: <179770616468.2022981.5198332157612539924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Sat, 19 Dec 2026 18:52:08 -0000
+Message-Id: <179770632892.2025228.15003209543687782426@gitolite.kernel.org>
 
---===============8907681955826864563==
+--===============2288497951966145268==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
-user: maz
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: jarkko
 changes:
-  - ref: refs/heads/kvm-arm64/wfi-rework-WIP
-    old: 005e5bc08741e0e24d0e55d4d434eb589efcb1b8
-    new: 4863294b13145940769a61b38d98a89daf821b4d
-    log: revlist-005e5bc08741-4863294b1314.txt
+  - ref: refs/heads/tpm-driver-improvements
+    old: 0e91218bb174fa67cff115657dba4a5f14681531
+    new: 4fcd5057745b4f9166684550623925890353c8af
+    log: revlist-0e91218bb174-4fcd5057745b.txt
 
---===============8907681955826864563==
+--===============2288497951966145268==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-005e5bc08741-4863294b1314.txt
+Content-Disposition: attachment; filename=revlist-0e91218bb174-4fcd5057745b.txt
 
-6c0a323b1f535b13364d55b21cf830013960c2bb KVM: arm64: Move timer PPI unmasking to GICv3 load on GICv5 hosts
-a8fd9bf753afaf39a06097361cf5670d22a9ed1e KVM: arm64: vgic-its: Prevent ITS creation post VM run
-83eedf041487d080d5a89783d8088e98b91ee02d KVM: arm64: Disentangle vgic_{put,load}()'s handling of WFI
-cd7af1b0bf0605f26dcefa00763433d85eb01ed9 KVM: arm64: vgic-v4: Drop custom tracking of residency
-eecf9f834ff8f03fdd09abc5e63b10b8684c9ba7 KVM: arm64: vgic: use a common KVM_REQ_RELOAD_GIC request
-77a12cb884e68b75768a0020385dad80fefd952b KVM: arm64: vgic-v5: Drop the vPE resident shadow state
-be0de799478219d38ee76ce96cc2d83f0924d38b KVM: arm64: Use KVM_REQ_UNBLOCK as WFI exit method
-ab851f399d6bc0d848a9a487faddb11d574c296b KVM: arm64: vgic-v5: Unblock WFI when enabling the IRS
-7beaa2901f980112c4fa17eb3ec8eda25fbe8f79 KVM: arm64: vgic-v3: Unblock WFI when enabling the distributor
-a446ea170a576767246bb137ae8cd2ea14d29cec KVM: arm64: selftests: Add GICv4.1 WFI direct vSGI wakeup test
-4863294b13145940769a61b38d98a89daf821b4d KVM: arm64: selftests: gic-v3: Use single security domain group enables
+1ab0e12af06ccab9a696ba340a8750e8ff276b72 tpm2-sessions: Resolve handle names before building commands
+77c633d0c312c8f2d86471fc4e44c173efdd6e6b tpm: Reuse a per-chip command buffer
+0c598175e0d9d189446004fcc58b761c6544b135 tpm2-sessions: Drop TPM2_NAME_SIZE
+da79980f47cb33dfee31f28618f89ce308ff4711 tpm2-sessions: Trim away the out-of-date documentation
+969f6e8e1156dcb6eccad182acd10b9769ebe736 tpm: Do HMAC computation in tpm_transmit_cmd()
+c460cb48c4e96b4caab8a9f162464197c727043e tpm-buf: Make tpm_buf_read*() fallible
+b58d5aa7bd52f119a1210cb6beae790a4eac692c tpm2-sessions: Reject mismatched response session attributes
+cd089e82f79395a10f65557413ae35ccef533611 KEYS: trusted: Validate the TPM2_Unseal response parameter area
+e59085d88e1853d6fab5be319f95edc0ebb24ec2 tpm: Use a static parameter body in tpm2_create_primary()
+d8cd24f37744d4021896c24b5d1f80eba0e0f656 tcg: Move algorithm identifiers to linux/tcg.h
+037178a74539ccf7e98520a4a80c22a88180b881 tcg: Add hash and HMAC helpers for TCG algorithm identifiers
+56c2713d354b0c2475fcd88437adc3215c4fc020 MAINTAINERS: Add an entry for the TCG headers
+99114c546559f240fa479d8449f60b5304b43558 tpm-buf: Remove sized buffer support
+19efd1c38460f2a2b235c24365e3b7be822b38c9 tpm-buf: Remove buf->handles
+7d7537066ac4850663e75301153a57ea8e516005 tpm: Reparent /dev/tpmrmX to chip->dev
+4fcd5057745b4f9166684550623925890353c8af tpm: Simplify TPM2 space setup and /dev/tpmrmX cleanup
 
---===============8907681955826864563==--
+--===============2288497951966145268==--
