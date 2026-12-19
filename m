@@ -1,56 +1,58 @@
-Content-Type: multipart/mixed; boundary="===============6451652285513825415=="
+Content-Type: multipart/mixed; boundary="===============2683524441826708147=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Sat, 19 Dec 2026 13:01:54 -0000
-Message-Id: <179768531423.1830660.6287826091836651969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 19 Dec 2026 13:15:47 -0000
+Message-Id: <179768614701.1851939.12547489541922387925@gitolite.kernel.org>
 
---===============6451652285513825415==
+--===============2683524441826708147==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 73e2e24b4cb60eb0f89f0a5bb427ed01cbaf2684
-    new: e5f17e249d1ffbf8fa38c155fa2c9f97c5e408d7
+    old: 8c51d34f26d6002f55708e5dd0b1f534897524fe
+    new: 8763931a03bca4b15f721e29af84bc42f14b1592
     log: |
-         e5f17e249d1ffbf8fa38c155fa2c9f97c5e408d7 updates with new stable kernel releases
+         d70723ac51bc168e723a96f40376711e5fe7e939 6.12-stable patches
+         3ab0aacded581262a4f12fe8cfdb011a33683788 6.18-stable patches
+         8763931a03bca4b15f721e29af84bc42f14b1592 7.3-stable patches
          
 
---===============6451652285513825415==
+--===============2683524441826708147==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797685310 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1797685309-6435e8572841d7aab97b7b5ef42c6823d21f97be
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797686143 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797686142-1d6eadf8919cdd933a5faa8aa4db79457bad061d
 
-73e2e24b4cb60eb0f89f0a5bb427ed01cbaf2684 e5f17e249d1ffbf8fa38c155fa2c9f97c5e408d7 refs/heads/master
+8c51d34f26d6002f55708e5dd0b1f534897524fe 8763931a03bca4b15f721e29af84bc42f14b1592 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsmgD4bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+OMMP/3Bn1TjQrQ6OdTQCRpXa
-E8dfZZmjVnEfSvSb3ean9RfBBlEYPpJx+WdKibayZxfxkE3g4M6/dmWuFn+KT4Ek
-AVXVBSxgQd9SFMaxczCPUtEBgiGFOYIGJ5DdYxLSd8Wc2rjptkNRDmG67tRHARqa
-EDtBf3dhkHGsMkZ0OFQvH9Y4rKqhIj4Gy6Os/UUW6XPfUP1tj4s5sjTLXl6O3BKN
-e6Vx43crl1VX/0XjbRhOJLViHK516mHVKDSxZQEnhX/zGmTcueJRDjHVjzIub0HN
-ax4kfT/2mBiZjkCdWTG7wZufOl6ss5USPf7NvaBHtSb42Zogk3aPzVE81SG+SK55
-SIvM5Ws08JeRTMni0a/BX+FM15y1AvOvYVgMKN31hDccfhd86B15zvmqc0AUhOZr
-ihlfEg1WdN6Yht9msRY9BTA/LX4V1qXkzZtYq4sx6aySYY8B7J7JHx/Sjs/6VANV
-xTadS4C7s3cJQUekyMElIvp/LLNaS8NHJJ5pcO8Hljvnc4C6C1SMH8KbvLMnozhI
-MvC5WstqAxUuxiUr0tCn/QH5jGmzhz/fJPpzgPQvfPMmT9loQoWGSWENDXC70Rur
-mDuCwXyoIFtFbm0EGfB74c6jOy+KZQUfka9RoYACDb85KLNAPpvDQphADbt9xOI3
-AtJUmbbWCj/fHEbAe9c9C2eZ
-=Q83e
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsmg38bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+OUIQALuWFJWx4owCjmpDfkpT
+kxKROgS7yYy/sqbR2KT+zH4mS3b1XzohjT5cpNPdain4UmPEbU7tIMUzMFeHuSmH
+40FUUzmfk7C8C0QAZ34M4YwNyUGYfFyNvaUV3KsfaD+p5PQWMr04I32Ky6IIxSlb
+QD2z6l+B3/7U36lDGevomSqzBldmRvlvQPZxuJP2Gh5n0TK1U4ZRN9yGQbSmMoI1
+fxIwYZdWvwc+OGu6ZicNygywd+IDsKhAEhNcMzCaj0JwtvW0L0y6NtVo/jXBUx6E
+IdPT+bMnnV3Io5K+tX5689n5CM/ZVQ8H1DPfPHlDbW3SiNIbkqDROJ8R2LHLv7/Y
+UMhWqANSDBhzRiWxTCD+RyP03MJ5Gy29Vov2Hb5msSGqfdO1c/SKyl13pvRBZrVv
+VJNhNZoUfxiyEE8zukh1yHVFZkwDwXTQ0eCCxAQ7YjNtR2+J3YCCw+tQOVAqFqqA
+6zFEebrmFhuYIPpUA0NfKVs3xHOC7D3G6qLivxZJxS79WFn8ZfMmTtO6Ozkbupl5
+54eiPt5fr2l1AoV/KlQeLWJj/zz2eG52aKRSJOia/njWQu6HYbwbMPkXML4s6HRa
+f/gH7mhSSStiwkWis0dJMG535nh3AuFcMk2OdbR4qx0P7GwjnhvoRcckZ063SxE6
++pC9dDRweaARNuS+L3FzmGAu
+=TRJA
 -----END PGP SIGNATURE-----
 
---===============6451652285513825415==--
+--===============2683524441826708147==--
