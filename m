@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sat, 19 Dec 2026 06:51:45 -0000
-Message-Id: <179766310524.1354338.8458672346648300031@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 06:51:48 -0000
+Message-Id: <179766310882.1354433.9598041686918696698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bpf/bpf-next
 user: ast
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/for-next
     old: 6fa72b3b34aa6ba43f613893a7df817ce433c545
     new: ba178e06feb3eb1c3fd367a721f475a6e5fa2718
     log: |
