@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/crofts/linux
-Date: Sat, 19 Dec 2026 08:47:56 -0000
-Message-Id: <179767007680.1412926.7795326038858977846@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 08:48:10 -0000
+Message-Id: <179767009092.1413068.16647267217015146135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/crofts/linux
 user: crofts
 changes:
-  - ref: refs/heads/rcu-free-v3
-    old: 549531755d329ec48439e3263535351ba1c5acd5
+  - ref: refs/heads/noref-filemap-read-with-llm
+    old: 4c0f3697118eb3a708ea79175f7f07c43339bfab
     new: 0000000000000000000000000000000000000000
