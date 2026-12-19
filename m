@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/crofts/linux
-Date: Sat, 19 Dec 2026 08:48:10 -0000
-Message-Id: <179767009092.1413068.16647267217015146135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools-next
+Date: Sat, 19 Dec 2026 09:09:32 -0000
+Message-Id: <179767137247.1423099.14774835500057511977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/crofts/linux
-user: crofts
+repo: pub/scm/linux/kernel/git/perf/perf-tools-next
+user: namhyung
 changes:
-  - ref: refs/heads/noref-filemap-read-with-llm
-    old: 4c0f3697118eb3a708ea79175f7f07c43339bfab
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tmp.perf-tools-next
+    old: 05ea09167e4e455edafe3bb7d8e2d09e820675bb
+    new: 65df6bd07c34d14b498638598f60ea2d18c4f2f8
+    log: |
+         29e88a8716d0bda260291fb4d2b21463f2ce10bd perf intel-pt: Fix off-by-one in AUX output hardware ID check
+         65df6bd07c34d14b498638598f60ea2d18c4f2f8 perf machine: Account for arm64 leaf_frame_caller in max_stack limit
+         
