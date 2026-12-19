@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Sat, 19 Dec 2026 06:58:48 -0000
-Message-Id: <179766352855.1357894.2305347005112706998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Sat, 19 Dec 2026 06:59:42 -0000
+Message-Id: <179766358227.1358092.1176217028050811130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ast
 changes:
-  - ref: refs/heads/tpm-driver-improvements
-    old: 6450e9c3620cf1de552773b9dd6e46a6a2dfc663
-    new: 0e91218bb174fa67cff115657dba4a5f14681531
+  - ref: refs/heads/master
+    old: 398ea6b406e844543ecacc4b5c0841ec1fe520b4
+    new: 28dee67a9ee6fc07a7488258f7e4d67837d733ec
     log: |
-         0e91218bb174fa67cff115657dba4a5f14681531 tpm: Reparent /dev/tpmrmX to chip->dev
+         255b0c0e4456f4a8075d62e125225e17a96d895e bpf: lwt: fix NULL deref in IPv6 reroute
+         28dee67a9ee6fc07a7488258f7e4d67837d733ec selftests/bpf: test lwt_xmit reroute of an IPv4-in-IPv6 encap
          
