@@ -1,92 +1,58 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 19 Dec 2026 12:25:48 -0000
-Message-Id: <179768314810.1525069.9204608303572784382@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============8707728120133657975=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Sat, 19 Dec 2026 12:28:34 -0000
+Message-Id: <179768331454.1525625.16174870432579405133@gitolite.kernel.org>
+
+--===============8707728120133657975==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/cryptsetup/cryptsetup
-user: mbroz
+repo: pub/scm/linux/security/vulns
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
-    old: 452daf724ea4e80cdef18ce907cf991958a8e613
-    new: b24fd2e7d4575a91a6db16680c2467cda890c1a2
-    log: |
-         d6e13d9b6d324196406fc17296dc793f64a2d809 tests: Replace fixed sleeps in tests with waiting for device.
-         48acb075fae7593754f678efa3f68faab9a2bae6 tests: Use forced PBKDF iterations in more places.
-         6ffae00c0827f9157ef4d3f7fe6ca9fdc33d83f6 tests: Avoid PBKDF benchmarks in api-test-2.
-         49ba4f0d31b78319b427ffcaf48617657674a8c4 tests: Avoid PBKDF benchmarks in api-test.
-         f9efde781309ffffa510bcfbf93207eecdc769e3 tests: Use valid unbound key size in luks2-reencryption-test.
-         e26411d1a1123909a7fdb667e018de36425d5875 tests: Remove scsi_debug module in compat-test2 if no device is created.
-         b24fd2e7d4575a91a6db16680c2467cda890c1a2 tests: Use forced PBKDF iterations in keyslot conversion in compat-test-opal.
-         
   - ref: refs/heads/master
-    old: 452daf724ea4e80cdef18ce907cf991958a8e613
-    new: b24fd2e7d4575a91a6db16680c2467cda890c1a2
+    old: 4a7043c7af0408cb31f57c20b146d9ddb771d80f
+    new: 73e2e24b4cb60eb0f89f0a5bb427ed01cbaf2684
     log: |
-         d6e13d9b6d324196406fc17296dc793f64a2d809 tests: Replace fixed sleeps in tests with waiting for device.
-         48acb075fae7593754f678efa3f68faab9a2bae6 tests: Use forced PBKDF iterations in more places.
-         6ffae00c0827f9157ef4d3f7fe6ca9fdc33d83f6 tests: Avoid PBKDF benchmarks in api-test-2.
-         49ba4f0d31b78319b427ffcaf48617657674a8c4 tests: Avoid PBKDF benchmarks in api-test.
-         f9efde781309ffffa510bcfbf93207eecdc769e3 tests: Use valid unbound key size in luks2-reencryption-test.
-         e26411d1a1123909a7fdb667e018de36425d5875 tests: Remove scsi_debug module in compat-test2 if no device is created.
-         b24fd2e7d4575a91a6db16680c2467cda890c1a2 tests: Use forced PBKDF iterations in keyslot conversion in compat-test-opal.
+         41eaecf053987060f4575c5e493c154a09d1e880 updates based on new .vulnerable files
+         36f66b2a1e5d3e2ca11b999941f11a5538f895f8 CVE-2026-146061, -146155: add NTFS driver hole
+         73e2e24b4cb60eb0f89f0a5bb427ed01cbaf2684 updates based on previous commit.
          
-  - ref: refs/merge-requests/1002/merge
-    old: 687d1ef11522f3441e0435ad036dc5ac17136478
-    new: 7f97f615653c5244c957f4a61537e05dc8dfae7d
-    log: |
-         f6db1b8a79c04031be29a728c1ad43ee14ffda94 integrity: Refuse unrequested continuation of keyed recalculation
-         6c760cbad1fb011922eb8b2bc935c5220c5be918 reencrypt: Refuse LUKS1 --keep-key with options changing data area.
-         35ea35f0a5be5b5b27286366aafea71dbd8d9c0f reencrypt: Sync device after data copy in LUKS1 reencryption
-         452daf724ea4e80cdef18ce907cf991958a8e613 reencrypt: Fix detection of LUKS1 reencryption in progress on block device
-         7f97f615653c5244c957f4a61537e05dc8dfae7d Merge branch 'ANT-2026-BMQIFQEA' into 'main'
-         
-  - ref: refs/merge-requests/1004/merge
-    old: d1678d4c3ce0edcc9a0363c365b4f0fcd4f8b26d
-    new: 2e6e6ec107fb8217a91687ff16955947e9d3f6c9
-    log: |
-         f6db1b8a79c04031be29a728c1ad43ee14ffda94 integrity: Refuse unrequested continuation of keyed recalculation
-         6c760cbad1fb011922eb8b2bc935c5220c5be918 reencrypt: Refuse LUKS1 --keep-key with options changing data area.
-         35ea35f0a5be5b5b27286366aafea71dbd8d9c0f reencrypt: Sync device after data copy in LUKS1 reencryption
-         452daf724ea4e80cdef18ce907cf991958a8e613 reencrypt: Fix detection of LUKS1 reencryption in progress on block device
-         2e6e6ec107fb8217a91687ff16955947e9d3f6c9 Merge branch 'ANT-2026-JBNE9GO8' into 'main'
-         
-  - ref: refs/merge-requests/1029/merge
-    old: 7819f2d8a5563851939e9471c2d8e3f1757a381a
-    new: bd2c3dadf31442c1728fdb88bf847bd5a01bad55
-    log: |
-         f6db1b8a79c04031be29a728c1ad43ee14ffda94 integrity: Refuse unrequested continuation of keyed recalculation
-         6c760cbad1fb011922eb8b2bc935c5220c5be918 reencrypt: Refuse LUKS1 --keep-key with options changing data area.
-         35ea35f0a5be5b5b27286366aafea71dbd8d9c0f reencrypt: Sync device after data copy in LUKS1 reencryption
-         452daf724ea4e80cdef18ce907cf991958a8e613 reencrypt: Fix detection of LUKS1 reencryption in progress on block device
-         bd2c3dadf31442c1728fdb88bf847bd5a01bad55 Merge branch 'ANT-2026-AR0JNWXD' into 'main'
-         
-  - ref: refs/merge-requests/970/merge
-    old: 70580cf22c498c646bcec50367b3a05839f19d12
-    new: 38ee74ad57bcb19f7d4e42bdb7096631505ab18c
-    log: |
-         f6db1b8a79c04031be29a728c1ad43ee14ffda94 integrity: Refuse unrequested continuation of keyed recalculation
-         6c760cbad1fb011922eb8b2bc935c5220c5be918 reencrypt: Refuse LUKS1 --keep-key with options changing data area.
-         35ea35f0a5be5b5b27286366aafea71dbd8d9c0f reencrypt: Sync device after data copy in LUKS1 reencryption
-         452daf724ea4e80cdef18ce907cf991958a8e613 reencrypt: Fix detection of LUKS1 reencryption in progress on block device
-         38ee74ad57bcb19f7d4e42bdb7096631505ab18c Merge branch 'new-fuzzer' into 'main'
-         
-  - ref: refs/heads/alpine-debug
-    old: 0000000000000000000000000000000000000000
-    new: 4db0825a7ed534abc90c0b8c3a325a946638a864
-  - ref: refs/merge-requests/1040/head
-    old: 0000000000000000000000000000000000000000
-    new: b24fd2e7d4575a91a6db16680c2467cda890c1a2
-  - ref: refs/merge-requests/1040/merge
-    old: 0000000000000000000000000000000000000000
-    new: 2aee9a5fd9105f57c21b0d79b832309c2fd365c4
-  - ref: refs/merge-requests/1041/head
-    old: 0000000000000000000000000000000000000000
-    new: 4db0825a7ed534abc90c0b8c3a325a946638a864
-  - ref: refs/merge-requests/1041/merge
-    old: 0000000000000000000000000000000000000000
-    new: ee67432e3dac92b67900532ed6bcf646066784db
+
+--===============8707728120133657975==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797683313 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
+nonce 1797683313-57224f1dc4c2d034a3458f3c2644174be2133cf6
+
+4a7043c7af0408cb31f57c20b146d9ddb771d80f 73e2e24b4cb60eb0f89f0a5bb427ed01cbaf2684 refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsmeHEbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+S8MP/11RkG/B57A7VyVICyIS
+NdVqosTjnMko4JWEgyeu2iJ7nW8CT1DjpJokLhGVF4nX4HmCAYTaC5VJHiy0uQ6p
+1cIJm9d0Ga4SkZdYE2fruO5mmn0cG8OCO8yWhUXCPL6mxPeDqeCOJFf2oPMb9hAV
+zR50GXoOTUS/FWev5siskdJFVnUZDOse2xxX6JSEoJacM02GBfj/hlRCZUguGy54
+oHOC1AwitzRrg3HuYpm21enHsgNvPatWS1ZcqKblAYvBId5DcxKqf3LerDm1/OyU
+/xLV5SKpGhswsMbXi2Xc/6p+sRgqd+awoXNFe9eCUWGblzA0hBXVJIoyoPUvoyRV
+Rv44w95AwsJEe89lkVDzkt7Rqgka1jX4xdGmm7iB2IPHvFZQz/KbH4yv3EzTr4T/
+p2SllB2swiePQ6g2Gl46XniSkxFe/avZaFeADDYHmj/TXPCUwNX0fXdfTcsTFYMf
+8cqnoWEqUrkyEkP1K/Qq2pKWWZ0poJqF1X23aiLd1V0v+9XFOcK0MhuTvfxyxbF7
+6r3Bp0CqTOB4SeoGRbgCY+bZR87YjFEbNSBDgG3CMJZcQXUZwE+qcSJS6bXs1XYB
+hwwQvwdX4e0geD+5R5QcSrKa/muka0pd0Q5qWA6KRuyxa4SXM+oalR4jeiuATzOS
+DwnhC9st7sQEf2MbqZpNPC03
+=BTVQ
+-----END PGP SIGNATURE-----
+
+--===============8707728120133657975==--
