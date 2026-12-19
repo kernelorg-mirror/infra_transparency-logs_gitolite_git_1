@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8230436629039173881=="
+Content-Type: multipart/mixed; boundary="===============4965071494441055574=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sat, 19 Dec 2026 00:47:44 -0000
-Message-Id: <179764126479.1159251.14369532733335910503@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 00:47:54 -0000
+Message-Id: <179764127444.1159341.8688498165331865782@gitolite.kernel.org>
 
---===============8230436629039173881==
+--===============4965071494441055574==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/damon-for-next-fixes
-    old: a885d5467254490a5a8232e05784eb2a18826061
+  - ref: refs/heads/damon-for-next
+    old: 40075f344d27515e6d6b9ed54e22d6b0de0d0b66
     new: 68d9de88d78d51fdc175aef5cb7b8be61336bc86
-    log: revlist-a885d5467254-68d9de88d78d.txt
+    log: revlist-40075f344d27-68d9de88d78d.txt
 
---===============8230436629039173881==
+--===============4965071494441055574==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a885d5467254-68d9de88d78d.txt
+Content-Disposition: attachment; filename=revlist-40075f344d27-68d9de88d78d.txt
 
 eb2cb0491cb05f06d621b1e75e57dcae6a20db2f mm: zswap: use separate compression and decompression requests
 4bdd2e0fa9a7fb6771f6fdaedf92ed0dd35a946b crypto: acomp - enforce MAX_SYNC_COMP_REQSIZE
@@ -669,4 +669,4 @@ f381674e4563f9d281ba414e660103bfda97a9a2 MAINTAINERS: remove inactive VMA review
 78d2f14c6b12fa40fbcbc45c15a0bd57545363b5 mm: zswap: avoid OOM kills during zswap writeback
 68d9de88d78d51fdc175aef5cb7b8be61336bc86 selftests: cgroup: fix pipe fd leak in test_memcg_sock()
 
---===============8230436629039173881==--
+--===============4965071494441055574==--
