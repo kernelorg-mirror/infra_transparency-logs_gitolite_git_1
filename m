@@ -1,21 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
-Date: Sat, 19 Dec 2026 11:27:16 -0000
-Message-Id: <179767963641.1494734.17864438079546854830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rcu/linux
+Date: Sat, 19 Dec 2026 11:31:13 -0000
+Message-Id: <179767987343.1497134.7544912609413119697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/smb
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/rcu/linux
+user: jfern
 changes:
-  - ref: refs/heads/ksmbd-for-next
-    old: c67729607471402b43c68032761818b111d55bf7
-    new: a3413f0bec55c5ae2af3d356875e4f090946e4dd
+  - ref: refs/heads/dev
+    old: b26c5a67f0fb212162fe1d7052301f2a64832b90
+    new: 0c7ec26b4d8e01466da76f676c414845e3792035
     log: |
-         0193c5bd1cb06473bf634ddfafe1a813794f7497 ksmbd: destroy the request workqueues after the transports are stopped
-         098efd974ad3e79d79e53cdc5607038c7c0f8533 ksmbd: drain the control work before tearing down the server at unload
-         a3413f0bec55c5ae2af3d356875e4f090946e4dd ksmbd: keep the server state at shutting down for the rest of the unload
+         0c7ec26b4d8e01466da76f676c414845e3792035 rcutorture: Wait for in-flight ->deferred_free() before final cb_barrier()
          
