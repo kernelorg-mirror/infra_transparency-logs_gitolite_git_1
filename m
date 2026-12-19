@@ -1,45 +1,48 @@
-Content-Type: multipart/mixed; boundary="===============4655447284420070525=="
+Content-Type: multipart/mixed; boundary="===============5379341899880732756=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 19 Dec 2026 17:15:59 -0000
-Message-Id: <179770055969.1976029.7125835488524055213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 19 Dec 2026 17:16:14 -0000
+Message-Id: <179770057428.1976271.6083363994151815303@gitolite.kernel.org>
 
---===============4655447284420070525==
+--===============5379341899880732756==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: kuba
+repo: pub/scm/virt/kvm/kvm
+user: bonzini
 changes:
-  - ref: refs/heads/main
-    old: b955da03662771a4757db3022c8ab25f17b21962
-    new: 7e490ca0f04598505b3679e08621a9fb9f4ddda7
-    log: revlist-b955da036627-7e490ca0f045.txt
+  - ref: refs/heads/queue
+    old: f7d487fe7c8bf4a9bf75acec2d426ffc50ee7172
+    new: b080a19eb1a11c3f01065e50afca9f66059fe692
+    log: revlist-f7d487fe7c8b-b080a19eb1a1.txt
 
---===============4655447284420070525==
+--===============5379341899880732756==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b955da036627-7e490ca0f045.txt
+Content-Disposition: attachment; filename=revlist-f7d487fe7c8b-b080a19eb1a1.txt
 
-7abbab1a98c4569924e60ee8117a3d6eeeac3856 netfilter: conntrack: prevent nf_conntrack_buckets race condition
-ec66d79215a5da49399a52ba61fd4a54a0625ddb netfilter: conntrack: annotate data-races around conntrack sysctls
-3560534c693b59d9efb642c755e7664ad648359f netfilter: conntrack: annotate data-races around timeout and tcp sysctls
-f8c6fc019dd0df5a5bebadb17430b50e631fb167 netfilter: ctnetlink: support port filters for SCTP
-d3414260db0aafd1ce3eb9457862996f13a6a0dc netfilter: flowtable: unify hardware offload handling in GC worker
-ec8a7174f26f2d2da2cdbac87a7f2234a5f7e58f netfilter: flowtable: remove HW_DYING bit after new pending bit
-515197fb5cf9181cc632221847c825e91ac7bcbd netfilter: conntrack: do not let userspace clear IPS_HELPER
-29419bf7f6bbc3a6b4d98c627f41f3b8561acce4 netfilter: flowtable: remove redundant ifidx field in tuple output union
-e05aa30d6b495797ae87f2adea2102eb740d8044 netfilter: flowtable: GC skips dst check for flows in teardown state
-8e939b68dafb5d995b3cfd2349d2b9ddaabb98ab netfilter: nf_tables: take chain priority into account for validation cache
-96fb050700a6214a755a333c271ced985e0ca358 netfilter: nft_ct: validate hook and priority for ct zone set
-33e4052edc8237a9c0ebbca6287da17a2cedeb3b netfilter: ipset: limit hashsize to 2^30
-2360be342213638022aa64198f23215b9255f8c0 netfilter: ipset: remove obsolete data_next stubs
-d0d3b08e29cba02a8816d3e1e6091d80ac2aa244 netfilter: flowtable: consolidate device lookup in xmit path
-7e490ca0f04598505b3679e08621a9fb9f4ddda7 Merge tag 'nf-next-26-12-19' of git://git.kernel.org/pub/scm/linux/kernel/git/netfilter/nf-next
+44448e268a9c763ca72da4eaae98cc0fa341516f s390/smp: Export arch_smp_send_reschedule() for KVM
+1799be608a2300dc7bee0b952cd1adf7848a094f KVM: Add struct and helpers to handle kicking multiple (v)CPUs
+01dd6fe62fd135c45573ff665ce8c8b4460f6b79 KVM: Add dedicated flag to track if multi-vCPU request needs at least one kick
+b798747b1aa5da18d85cd96afe3c71514ec3e4c4 KVM: Don't kick offline CPUs when making a multi-vCPU request
+f9b8bb49fdfc63a4a2ceb8e0062e2dbc83eaa48e KVM: Send reschedule IPIs instead of SMP function calls for non-waiting requests
+73babb8397f9ace7df58c591966e11d176edb5d3 KVM: Extract and dedup the kick code to check if a CPU needs an IPI
+c2e2c91b79d4fa1a401003950917c3d92b5fb97d Merge branch 'kvm-multivcpu-ipi-fixes' into HEAD
+079c2e9fea76b0d27970789cc3fc9df121f26582 KVM: x86: allow handle_exit_irqoff to return EXIT_FASTPATH_*
+39e379ab6f23dac0c9cc1993bbc5b789a4606d5e KVM: x86: never reflect a vmexit that was handled via fastpath
+2fce7dd9fe8b0196c86789e223322a3f7c377e08 x86: KVM: take b->lock around wait
+a965ba50efbf5fded127d8d60825e4077ae208ad x86: KVM: split kvm_async_pf_queue_task from kvm_async_pf_task_wait_schedule
+10370d1c9d1dafc41f92d50c0aff643b50701f1a KVM: x86: register asynchronous page fault waits with interrupts disabled
+1fdcf8c4c30b66ad89bd12e91448042ee8bab9ad x86: KVM: remove the dummy allocation case from async page fault handling
+231943708474b06e9f7f9743c0b0cfa6e2aaab11 KVM: x86: nVMX: don't check PID.ON when processing nested posted interrupts
+795bcd3281345c893031108888aa6b5bfb91bd2f KVM: x86: split vcpu->arch.hflags into nested_guest_state and smm_mode
+822d0e56d5a1fe5791846958f6f957108af7c01d KVM: x86: convert nested_guest_state into an atomic variable
+a0e000d364e67612e4ec90e9229d17bec6527489 KVM: x86: nVMX: move nested APICv state to nested_guest_state
+b080a19eb1a11c3f01065e50afca9f66059fe692 KVM: x86: nVMX: fix races in delivery of nested posted interrupts
 
---===============4655447284420070525==--
+--===============5379341899880732756==--
