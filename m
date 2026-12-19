@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4845782392008269434=="
+Content-Type: multipart/mixed; boundary="===============5867167127342948662=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 19 Dec 2026 22:15:45 -0000
-Message-Id: <179771854597.2130498.12231371742676765180@gitolite.kernel.org>
+Date: Sat, 19 Dec 2026 22:16:18 -0000
+Message-Id: <179771857869.2131091.7426289196977451861@gitolite.kernel.org>
 
---===============4845782392008269434==
+--===============5867167127342948662==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,48 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 4e8b5d1c688fdfed26b4735d9689bd51de4c1549
-    new: 99496e3612643752debabc5d63dc39f451a5e915
-    log: revlist-4e8b5d1c688f-99496e361264.txt
+    old: 99496e3612643752debabc5d63dc39f451a5e915
+    new: ee5897b70d520e3f22797592969121adbd943791
+    log: revlist-99496e361264-ee5897b70d52.txt
+  - ref: refs/heads/tip/urgent
+    old: 21e1ba94d392309561a7de41f4e5fdcf5211c74f
+    new: 8cb08188ecc9032bfa21b8230e2b59bf5de6c676
+    log: revlist-21e1ba94d392-8cb08188ecc9.txt
 
---===============4845782392008269434==
+--===============5867167127342948662==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4e8b5d1c688f-99496e361264.txt
+Content-Disposition: attachment; filename=revlist-99496e361264-ee5897b70d52.txt
+
+8cb08188ecc9032bfa21b8230e2b59bf5de6c676 Merge branch into tip/master: 'x86/mm'
+408e6335498cb7c7268c6a1c794a8e0f60970ccf Merge branch into tip/master: 'core/merge'
+e08c092f11a34807c04061bc468dc1f421f19aff Merge branch into tip/master: 'timers/merge'
+4500a5d860c1d2933f26b7dc27adfd9630a56d06 Merge branch into tip/master: 'core/rseq'
+c4c18ec2a6443ca6b74c54bf47d8575e970865c3 Merge branch into tip/master: 'irq/core'
+cb5b1ca2cff4104854fa25030b7433e1a63c33c0 Merge branch into tip/master: 'irq/drivers'
+d85178ee591a184d1347b0363a59185120a7bc75 Merge branch into tip/master: 'irq/msi'
+70b2501b83481e1adf6e404f96679cabda28a17b Merge branch into tip/master: 'locking/core'
+4569541b52055d99d1ec2b98c0f9a0966e516251 Merge branch into tip/master: 'locking/futex'
+0dd3742726754cb550dc3a4e6a8281cf2d63abf7 Merge branch into tip/master: 'objtool/core'
+922938cca1e61481effc70042efefa789d99c0eb Merge branch into tip/master: 'sched/core'
+ad7bd78a85a991d3d7deaaf85ced2ae930e001dd Merge branch into tip/master: 'timers/clocksource'
+f5b714d9a3a1c1804e882455fde234694cbd1da2 Merge branch into tip/master: 'timers/core'
+4a6383c211d2d7f9c76cff8b2e79c915b82eee03 Merge branch into tip/master: 'x86/apic'
+b5e5cf0d7ba21d452a022126b991c7728900059c Merge branch into tip/master: 'x86/bugs'
+d94f17605a3e76c38f5af2fc6a2acdcbc23e21c3 Merge branch into tip/master: 'x86/cache'
+5dee5977d0aa0c87005d3a05f5aff981ddfd68db Merge branch into tip/master: 'x86/cleanups'
+779c9c76ab7abdb943cf954f9597b93b1aa179ab Merge branch into tip/master: 'x86/cpu'
+3c882387f4044bcd244ac0cd2d5c06b2c7d7bed5 Merge branch into tip/master: 'x86/entry'
+d795364ef9b16c3cc0e2ad60b3b7aad2ddd248f4 Merge branch into tip/master: 'x86/misc'
+45cc0db352fa469b5b7d5dfc0abd2b4abf063d0b Merge branch into tip/master: 'x86/sev'
+ee5897b70d520e3f22797592969121adbd943791 Merge branch into tip/master: 'x86/tdx'
+
+--===============5867167127342948662==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-21e1ba94d392-8cb08188ecc9.txt
 
 d98911757cba1977e0ac435ad5eeb4e0f6961708 drm/exynos: fimd: handle runtime resume failure for DP clock
 0b887e0fb612359240b8eaa39691543934c7bb73 drm/exynos: hdmi: free EDID on connector update failure
@@ -106,6 +139,6 @@ b8aedefa151e1ed1e9bfae116f751307173fa179 Revert "usb: pci-quirks: always assert 
 b6c2dc95a2ed30750f209c734a808d68353dab72 Merge tag 'perf-urgent-2026-12-19' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 e457975f8ddb92f7d22a13d6539e5eb6400216d9 Merge tag 'sched-urgent-2026-12-19' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
 a7074f67f842e58e67310f62c9c6cf7f575798ec x86/nospec: avoid speculative zeroes in nospec helpers
-99496e3612643752debabc5d63dc39f451a5e915 Merge branch 'linus'
+8cb08188ecc9032bfa21b8230e2b59bf5de6c676 Merge branch into tip/master: 'x86/mm'
 
---===============4845782392008269434==--
+--===============5867167127342948662==--
