@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 19 Dec 2026 09:50:23 -0000
-Message-Id: <179767382362.1446113.17519696777094468807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Sat, 19 Dec 2026 09:54:24 -0000
+Message-Id: <179767406419.1446773.15669946153941617424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: pabeni
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/main
-    old: 30c32ed49bb6dd9c786612372ae651273ebf1919
-    new: a303a0bfdc0aebedd5015ce68e2449468bcc7713
+  - ref: refs/heads/ksmbd-for-next
+    old: accec26f09b73bf016707fb8d8644752841f606d
+    new: c67729607471402b43c68032761818b111d55bf7
     log: |
-         a303a0bfdc0aebedd5015ce68e2449468bcc7713 net: stmmac: dwmac-socfpga: fix FPGA PTP clock select on Arria 10 and later
+         c8940d56a934ba645ff6c5a71b943472fb224b0b ksmbd: end connection and scavenger threads with module_put_and_kthread_exit()
+         c5958a17a16e368971bab3108b401e307b9b703b ksmbd: take the connection thread's module reference before starting it
+         c67729607471402b43c68032761818b111d55bf7 ksmbd: take the durable scavenger's module reference before starting it
          
