@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4103485652820449080=="
+Content-Type: multipart/mixed; boundary="===============5801601392915674833=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 20 Dec 2026 17:16:39 -0000
-Message-Id: <179778699914.2834355.454705700916960537@gitolite.kernel.org>
+Date: Sun, 20 Dec 2026 17:19:53 -0000
+Message-Id: <179778719346.2834955.17816526538343260294@gitolite.kernel.org>
 
---===============4103485652820449080==
+--===============5801601392915674833==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,40 +17,40 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 91c9ae7ff647111d69d361cf4169f06b0a7cf6fe
-    new: c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8
+    old: c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8
+    new: de64585dbc3d2c4b525c30c9da76a48891b5bddb
     log: |
-         c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8 drop queue-6.6/pmdomain-sunxi-unregister-d1-ppu-domains-on-driver-removal.patch
+         de64585dbc3d2c4b525c30c9da76a48891b5bddb drop queue-6.1/mptcp-start-close-timeout-on-initial-sf-shutdown.patch
          
 
---===============4103485652820449080==
+--===============5801601392915674833==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797786998 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797787192 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1797786997-865ecf5980b97b0564db2ee21b3adf646a15b7b8
+nonce 1797787191-14861774490adb56074053293c63ae4f0001319e
 
-91c9ae7ff647111d69d361cf4169f06b0a7cf6fe c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8 refs/heads/master
+c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8 de64585dbc3d2c4b525c30c9da76a48891b5bddb refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDXYbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+tGgQANgrkXPF/APIwwilrhQ3
-03NlJqelFcLauXCvfCFlAOLlHXFSW5BANaNhtasMQZaKXN4rlIfHn2MxBSC7bG+F
-jS6eYFVmBuVWDVozv4GxbsB1Yw/TaLlnoZ4+UCVkUjcog5AMym4YxPyJ8b75Unn7
-W1ftlbkkwNFi5TQGbu/3KlL4+hcFW76CUEiK0s5FLoYZ3+pL4d382VfnvzjDZmht
-KKcQFpYmlzgX7TL6H1AizllQYTq8bR/5KVInHHWQQW98JedLT9RIZXLRLkmXTTzC
-AC8BQyvn9lKpdMFFOyKtkCbCR8Orgf69xKmeswmqVpa7fgC8r+m1HTyl3XqoBY7y
-Urd/6IZMRaFZetvZyyvYahwWl4zKD7R96cxgZK/FoAOl0ZvmnzBeEZXhQYDy97vW
-ZiGUkWLCMCRzsMbt5/Urvoi7aLhx7JmbiIKdVHF+08JLwRqpiWE6AFcuaPO1k2zU
-aQMIl83XFeulb51uFD09x4zJO28F0LF/T9BdTGQItZJya9hUXH/+ZGPPuKGWSStX
-C7yDBpTvV6sui8T998fQ+J6nRCv5JYHfL2upZtbrn2F3OTybDFvP+5zNtQO4EUGs
-VccO5wFIE966kgNV5IkBwQyvXumP5/WyJWhMyIViCxM0uaoaYMU3lcpWu6teEqS2
-QV0KZ5hDmN7KBH85vjAluSNi
-=5f68
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDjgbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+qH0P+wWGsmyUSsAykGWTIiS8
+HF1Zllprg7h2b39i+ibn8+C91IBBhb3GXXbC7kbfyH3wmHet53KrIcot6WCatM9H
+DPYnh/ZLigMD5fX1qRn9F42Cy4aXkomg/w62cRj1LN3kHX3v6C+kZSpMCt6v6H1m
+kxaumJqsJ2liuczHb2DdCi4ZenxEZJbQl7cR3e9bOCBhW0uwnqUC5CryxW8ek98a
+sr3SjTr/sAyVSDtKVMFQE++U7uFEgHATU6R+6kk+3H8vjc30M+uCzm1H/1BMgc6b
+J/QspXKinNvnwooBwoS7mFwS6ZaA6mG/sqE0EOZX+dRc5559XiRlwvj8B40SVso5
+bDNV5dwkn7SstPCOCEodbE5rTMGjGIkxx/pqXgnKCkHyvlb5e583kVSv6Fc0njF+
+Jp+tFmGN4ocvGjg1WbRlOafreV+b7VZZJ1wMrASGSejImIq9/dvSHZ3iXMo81U8a
+cSZrnwTzl04LztFQU+lfi13nB59VjKzcFiqcg94rZWOOqBjHuyJxN4WcFQgukM1c
+RDotzAst1f4IuYlnE18ucA2jSPLGh+23CUK9MMsvVTsIvaMWJh0o9VaBOHXS4PZr
+k9qm9k6MzPTzY1sPMijyWy9dHWtQkXo8Gu/5+D0atAYpZhqhrJN+ZNiM6aiY4+g4
+czNOyMSuzjiFFKDBmtckVvKS
+=23HA
 -----END PGP SIGNATURE-----
 
---===============4103485652820449080==--
+--===============5801601392915674833==--
