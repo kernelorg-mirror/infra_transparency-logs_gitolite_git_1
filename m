@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0612018673893937530=="
+Content-Type: multipart/mixed; boundary="===============6915598838605294031=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Sun, 20 Dec 2026 16:24:57 -0000
-Message-Id: <179778389763.2686974.246879263279109127@gitolite.kernel.org>
+Date: Sun, 20 Dec 2026 16:25:00 -0000
+Message-Id: <179778390022.2687066.5770621459323885651@gitolite.kernel.org>
 
---===============0612018673893937530==
+--===============6915598838605294031==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,43 +16,38 @@ repo: pub/scm/linux/kernel/git/stable/linux
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/linux-6.18.y
-    old: 359caa91964a05083003897172d71d822cf93e98
-    new: faea3d7bf80f735e5d82e7aff9702cf9001fdb07
-    log: |
-         9313bda103f0103e1b16ddd1e05b49888c31a78e Revert "tun: keep the socket filter on the device"
-         b5a17e60eb960adffaf0f6f2c5101222d82a4b21 Revert "net: change sk_filter_reason() to return the reason by value"
-         faea3d7bf80f735e5d82e7aff9702cf9001fdb07 Linux 6.18.70
-         
+  - ref: refs/tags/v6.18.70
+    old: 0000000000000000000000000000000000000000
+    new: c56bb084258ccdde24e31544c5074b90bf3a530e
 
---===============0612018673893937530==
+--===============6915598838605294031==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797783895 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797783898 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/linux
-nonce 1797783895-f4d0aab355e320ebebaafc284652ad61fc467214
+nonce 1797783898-a0017818b5479e427e8f0109d5d2a0f88336dc3d
 
-359caa91964a05083003897172d71d822cf93e98 faea3d7bf80f735e5d82e7aff9702cf9001fdb07 refs/heads/linux-6.18.y
+0000000000000000000000000000000000000000 c56bb084258ccdde24e31544c5074b90bf3a530e refs/tags/v6.18.70
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoAVcbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+W3sQANTfpYy1+uylaL6fCJTt
-4vPT72Zpv/PJycxO8z4AMf0hLECCHpblPSZZtP10IYXQFQuBcFw3ZZHomCe6A5Fj
-LQ5Ko1YE5DTIRMhZpt6lE2KctSd2j2YJpbtih5gxU/yRv5JYo/7ietB5YTLGaokd
-OV3MeOcmAxeRz3eG3GYqKWiUyDK7Un+XDeZhIs2uKGSchhipnwEy/p4FBTst9EKw
-iEl/Kp/JpowMEDm3nu5MJQ6wHyI6NQqXoGrGaFYI9xHoR1s7Z9LEYxXz4uBs9nrS
-lsTfB1GfUDCq0xUMjLbksr+WeRIReiTSVprxm1J1Jw25Ffp6c9KotyhTcJK/YmSQ
-4N+O39a8Fd3hVN6fesvdhv4ERCJzOj8qTwMPhtAPCBFBDe3/DfT/fQFJNYX4MuwL
-LDWAOROPWopyOizMWa/EyebKlomtRRiBO0NgxWb8XAR582d5/QPDyd3dWDSi8yze
-hovK8P5W4mevvpT4ANwjGF7z/VKlOsye34wc3crlwlePPcBgs+/Ex7CLsArN9+D4
-SGwA0GX97kmawT60m7UJIms9Mho8jVo3DNSTF7+V4kLmPVIsLp3Xrz4ovCObFwEu
-RRQFqvgHCM1s87SABrECV/aN2N+LXnnNlFApbg5x0tGCGCuJhoLukHYy+qHBvYa/
-0HjcMXPCTID+778/0J/1eAsM
-=MUvD
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoAVobHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+9ioP/RHR3hwLllU+Indtk1Sa
+FwDcEWyfMxxMNazYd2mcrbVFMiGPJnX9KSFA8tuqei1n0XhKRL7+duPbYTLzvRll
+Mra3qi/eLJt5NdzG0YzGgCqFhxT3Ul9v+HO9DYUiix92f8aykjo0q0hiM4sgfkdk
+IycflmXSNtsKUzUcYu6TAH9Climz9sbL0TB+5Ydr478w5JEMUJepvWJHwUbtM9bo
+6RhV0VnFNZnetRQbp5A+CWBod8Xk9t0GCULbjR/Zbbh1QxAQN2Cuz1eOm1+bdlQp
+TvjES1tsyGR4QxpxKoNZjulc6T/JC5DTSZladCE/scX5VGEj0vJg4f3i+JpHYjnO
+u94ki3Q/EG5zF+7bMkQWMh/7mO/c3psMzDNbURwhlJgFKqQ4+6/qmGMcHocVMQLG
+f0l0WjvYZUTD+iqo5A2Nd4x4ChW1XfZoYSLGIVB5L33H4mKwHXk6KlyPkXJQoRd/
+fA/yJi06pJSUhEAEWPtD8uD0eDBCsnjBioUur0OzVmTn/K4eW1uUH2n7u3rGdzVn
+0GSJYYeB8P3u2X/iWSPjgAtzEbnFSS12fFZc6FIwQVFqP6nuOniye4oXn2br7b39
+nE9CuIY5Kjsn//6SLr//emiEOgwM59bFH9sK7PlKg902RNpgvJxiF1bIfFQLzacB
+1SCDgj63pSE4Ob33VSMzR+bf
+=TBqU
 -----END PGP SIGNATURE-----
 
---===============0612018673893937530==--
+--===============6915598838605294031==--
