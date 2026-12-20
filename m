@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4820927553446441086=="
+Content-Type: multipart/mixed; boundary="===============3071201339153790856=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Sun, 20 Dec 2026 18:42:36 -0000
-Message-Id: <179779215698.2940890.14798167176463883135@gitolite.kernel.org>
+Date: Sun, 20 Dec 2026 18:42:38 -0000
+Message-Id: <179779215812.2941035.11555039738722511226@gitolite.kernel.org>
 
---===============4820927553446441086==
+--===============3071201339153790856==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/mm-for-next
-    old: 88b2eee3c8066d13ad2b616d10a1469b2084dbc5
-    new: 076ff70db310c6ec4c4879de40d05a4e80423b39
-    log: revlist-88b2eee3c806-076ff70db310.txt
+  - ref: refs/heads/mm-for-next-fixes
+    old: f18c9ac1ecd7e9bb0f201047b1000829f3754877
+    new: a7bae87f0c7e360d3dc652de06d9c3554abcfa5f
+    log: revlist-f18c9ac1ecd7-a7bae87f0c7e.txt
 
---===============4820927553446441086==
+--===============3071201339153790856==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-88b2eee3c806-076ff70db310.txt
+Content-Disposition: attachment; filename=revlist-f18c9ac1ecd7-a7bae87f0c7e.txt
 
 d98911757cba1977e0ac435ad5eeb4e0f6961708 drm/exynos: fimd: handle runtime resume failure for DP clock
 0b887e0fb612359240b8eaa39691543934c7bb73 drm/exynos: hdmi: free EDID on connector update failure
@@ -356,8 +356,5 @@ d36794e015336c3d3a3778e05a34d58dc3a0ebf6 nospec: hide the resulting array index 
 b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/kbuild/linux
 1e61db4fe7c354e8414e0ea90424301678ab0d41 Merge tag 'i2c-fixes-7.4-rc8' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
 a7bae87f0c7e360d3dc652de06d9c3554abcfa5f Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-e5bb1fca920843266b8a11b1caa39d8d9fe3ad55 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git for-linus into for-next
-9e4f3b79137471f3f5273177430c0f2f39368045 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-076ff70db310c6ec4c4879de40d05a4e80423b39 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
 
---===============4820927553446441086==--
+--===============3071201339153790856==--
