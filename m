@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 20 Dec 2026 20:34:39 -0000
-Message-Id: <179779887916.2999999.6357153599652194840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 20 Dec 2026 20:40:11 -0000
+Message-Id: <179779921177.3004471.1518961145970070237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jic23/iio
-user: jic23
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/fixes-togreg-for-7.5
-    old: 0129ce307ab5caf455365a3005df17a204f0d32e
-    new: 8cc6be5524c4fe441e6a7c18d310db336ec6113b
+  - ref: refs/heads/master
+    old: 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024
+    new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
     log: |
-         8cc6be5524c4fe441e6a7c18d310db336ec6113b iio: adc: ad7192: reject sampling frequencies the divider cannot represent
+         87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
          
+  - ref: refs/tags/v7.4
+    old: 0000000000000000000000000000000000000000
+    new: bff023e2cc93e997327b43f4526eafbdf1b62eb8
