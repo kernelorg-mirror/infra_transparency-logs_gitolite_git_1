@@ -1,22 +1,57 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sun, 20 Dec 2026 15:50:47 -0000
-Message-Id: <179778184784.2670560.16380242831477653799@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============0034250891218967432=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 20 Dec 2026 15:59:50 -0000
+Message-Id: <179778239018.2673733.302820200872253678@gitolite.kernel.org>
+
+--===============0034250891218967432==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net-next
-user: kuba
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
-    old: 08e870ac6066dad19bf644aba63d5c8660f02212
-    new: 29640f5f0947cddb05cd629c7a12a9f2b7a9871d
+  - ref: refs/heads/master
+    old: 2703a6a776a097ea4232cb5efce013c91abf7532
+    new: 73f4710927ecd2139f76ef3d64260ca7478610ce
     log: |
-         258b1d9a6436d398eaeb1bcfa8d1ab5a4d6624b3 net: sgi: ioc3-eth: apply the DMA attributes only to 64-bit addresses
-         1d56832757ae366703f713000654c28a78f42c5a net: sgi: ioc3-eth: take the MAC address from a device property
-         86d5fb50876a5bd9304e890bc90049a98c5f354b Merge branch 'net-sgi-ioc3-eth-two-changes-for-the-ioc3-on-sgi-ip35-machines'
-         29640f5f0947cddb05cd629c7a12a9f2b7a9871d ipmr: do not drop GSO packets that fit the MTU after segmentation
+         c79937dfe43ba36728ebcd8742b42f9072059a75 move 6.18 queue off to the side
+         73f4710927ecd2139f76ef3d64260ca7478610ce 6.18-stable patches
          
+
+--===============0034250891218967432==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797782383 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797782382-b053c259185022f1eb8529ae987eb261b0b9c842
+
+2703a6a776a097ea4232cb5efce013c91abf7532 73f4710927ecd2139f76ef3d64260ca7478610ce refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsn+28bHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+QuYP/0cPomoBo3kJRY54LytT
+pBmP/IQLG9KvUlnQDqWk0XliLpdy2UIZyEf1tveV8piU9oi7SQPuWsmPFGb2UZPH
+y1PqybrMpQ8zKkytUtAMCeh4ihUyuF6XqiHV3Fs1fjVg78seyfoSyU79IWArDoMU
+n8APhh71j8UgZylx3CebYcN0pvE90lfwfgwWNOpcQMxdST/1b3ZUNqO7N+M78dxH
+u54iLOF0HPmfK7Mx1QSpTGwENc5/iUE+Z5E/aLSz73PgeQD2eugwTHIne7y45BZW
+haCv2eZCCnmUeiAXXNg6Ywc9/1x2zRF/gMroabzK5YLcRR3kI/s4GJUezAsK7M2q
+i9G3rfv8I3TFQ+76UXMpAYrGAS8Pt+4z8dguweryBhm+W6H2hC9jqGP9OP0WJRur
+HocxTcWLLn7Ta21uA2rRbDRRGLvSD8EWmBlcvuz0KWnnR2jfGDt/AvoLcJiY/GDN
+wTsUjZ9SaeqFlWO6MhyEXOSztsIJgDqwH3l5Ja+0RCfx8PW6ismKCk3yLpYVxZWM
+QcODxTqjICvLbHqEpe2nS+5zut2+crRZubgic77Rcab1q2FPKjzxPcs2K8dg/HSo
+9Ogg4XjXfAfRk20QRdGiTFcFVD/Jh7BEH6zJ9/s53xqepoRryehSiU48cRtR6Ox2
+8/4KCY/pr6z02NelltMSRS7m
+=5fkd
+-----END PGP SIGNATURE-----
+
+--===============0034250891218967432==--
