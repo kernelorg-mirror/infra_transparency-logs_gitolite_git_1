@@ -1,26 +1,56 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Sun, 20 Dec 2026 16:27:14 -0000
-Message-Id: <179778403459.2744366.7406102835438164811@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============2596382631076934615=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 20 Dec 2026 16:30:19 -0000
+Message-Id: <179778421965.2750344.3852346742770282912@gitolite.kernel.org>
+
+--===============2596382631076934615==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-user: jarkko
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/vtpm_proxy
-    old: a9597339caad7d3399db49c1093cba3de114993e
-    new: 710b458070a36608c3c1e71b463d58abee44d1d8
+  - ref: refs/heads/master
+    old: 300d98007641c41eeb595a55a308e31d9c7cd2af
+    new: 815f897e227aa021bbd8bc39cfeddc7f14d8f43f
     log: |
-         e98ba52fb5531c6d2f8fde981ace1185ba7bafe2 tpm: vtpm_proxy: Use atomic bit operations on proxy_dev->state
-         2b923238b1b79a742cc3e38212dae45f9ebc5609 tpm: vtpm_proxy: Allow /dev/vtpmx after -EFAULT
-         4f937551325ecf98f29dc7f10f8f2c1d12bf5507 tpm: vtpm_proxy: Honor O_NONBLOCK in vtpm_proxy_fops_read()
-         d920fdcfac703804bf34356d9fde36d747a1d806 tpm: vtpm_proxy: Gate EPOLLOUT on STATE_WAIT_RESPONSE_FLAG
-         e98e96ff2c135c549a84552d8b1c1a68176ffd82 tpm: vtpm_proxy: Cancel proxy_dev->work instead of flushing it
-         86b1845a1a0022cdd539435451c1193df22b1fe1 tpm: vtpm_proxy: Queue proxy_dev->work after copy_to_user()
-         c01850c6c9b11264413ac8beb1cc469769fca1af tpm: vtpm_proxy: Wait for the response in vtpm_proxy_tpm_op_send()
-         710b458070a36608c3c1e71b463d58abee44d1d8 tpm: vtpm_proxy: Queue proxy_dev->work on system_dfl_long_wq
+         815f897e227aa021bbd8bc39cfeddc7f14d8f43f move 6.18 queue back in place
          
+
+--===============2596382631076934615==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=git-push-certificate.txt
+
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797784217 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797784217-a6fd8ce491c7c250dd8b60f58b010d559e5b9727
+
+300d98007641c41eeb595a55a308e31d9c7cd2af 815f897e227aa021bbd8bc39cfeddc7f14d8f43f refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoApkbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+tKoP/2OPES9xHOcsjQx8glpS
+NdlSL36MnohE1yka7BkBYBFAYFBsGLiB0oYI6iQG0Sod0QxljxOqARIfKR7gEIrt
+kCQ7FZXrOlQkwJ8DpgJiXJH3QchEPWwQK6jmWCl9Y0taG1cZWGC1hWRgWicwYVoz
+q6Qv7Is0AKQMyk3gdwLpgy2RbeSEo5+LA3WR2L9tXlXIpdpfkkGNDxre8PLsBN9P
+9ggw8Yyfl+XNDqqKGbaTPrU5M+tAROTbFJNrqFhhN6aMYQulVPp4tEVKIEFTcu//
+CBn6TIfDo/xZ9WP2a+tJqXVf8WqgCKVnXcUiLFhSeKq5fHifIJ+R9G0GYWWrZqMq
+XlFxY9vVjsaWpJrcCZ9Sg+vS8GM/TzFGLYqhmw+rwroaO94zKQXTkYIG2+1g8iEu
+Ng5zbWbVvHUqRRPtB2HtJdKeLrOJq77uzmjdVFNU84mnaSZ/wHbpoKT884padAUA
+QM1ZyRjJGDoeFJMv8TwNcAvwvvTjxYIqUXYN/a7wKpVuHAeoZL2FTp3LipW2plaN
+DrKY36VwTwltXs+pWsLDCsQ+6cuFLofsMOlLwCjWkBmvj0ULOdplN8MzjhxCubr1
+NBEmSEkCXYAQ+KvZqAdHUZgONqvTXwC8EE9Smaqxucnzq++mEBgF7tjf1yGyxai9
++dzpOY7xHKI+dY31jXslK31a
+=uT9X
+-----END PGP SIGNATURE-----
+
+--===============2596382631076934615==--
