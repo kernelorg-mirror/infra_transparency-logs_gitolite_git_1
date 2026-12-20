@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4983580013686280091=="
+Content-Type: multipart/mixed; boundary="===============8242382931748297309=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 20 Dec 2026 17:09:29 -0000
-Message-Id: <179778656904.2829531.3053800637612759414@gitolite.kernel.org>
+Date: Sun, 20 Dec 2026 17:13:39 -0000
+Message-Id: <179778681923.2832042.12718809536215199633@gitolite.kernel.org>
 
---===============4983580013686280091==
+--===============8242382931748297309==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,44 +17,44 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 2decc366d55311ac31a8aa4cb8e49b3df693b94f
-    new: b56e2f84de46664c34e9cf0b0a86ee72c810e6b7
+    old: b56e2f84de46664c34e9cf0b0a86ee72c810e6b7
+    new: 91c9ae7ff647111d69d361cf4169f06b0a7cf6fe
     log: |
-         5bada6c5e0d15e350a8eb8647feab76115c31000 6.1-stable patches
-         2fcedb09b9569b7b286abdafa62e441dca5f4b08 6.6-stable patches
-         62cb920183d7e4d18b97fe6ddbc7167639f9820d 6.12-stable patches
-         64ef3ed309276180bb0e48bfdfd7459aaec1c419 6.18-stable patches
-         b56e2f84de46664c34e9cf0b0a86ee72c810e6b7 7.3-stable patches
+         6c098aff7bd772d043d40dba9a9f60335509a122 6.1-stable patches
+         04621b3f6cfdf2a46cbe9ff88be5669455302434 6.6-stable patches
+         2e2a5d442cc4a3bf8c38bbedc8486e19f15e1529 6.12-stable patches
+         4342a510a0ccd8067ff13b0bef32a9a89fc6b62d 6.18-stable patches
+         91c9ae7ff647111d69d361cf4169f06b0a7cf6fe 7.3-stable patches
          
 
---===============4983580013686280091==
+--===============8242382931748297309==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797786564 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797786818 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1797786564-4ec09d968040b210ee193ac2f98f78be31ada386
+nonce 1797786817-0842b5bcc4467538a607c9070f392715dac6b5fb
 
-2decc366d55311ac31a8aa4cb8e49b3df693b94f b56e2f84de46664c34e9cf0b0a86ee72c810e6b7 refs/heads/master
+b56e2f84de46664c34e9cf0b0a86ee72c810e6b7 91c9ae7ff647111d69d361cf4169f06b0a7cf6fe refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoC8QbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+1UUP+wa2/7gqgfALC5ZopcRp
-EDPtJ+Zuth9RPzSI57Bf2KAN/nJmDBTSV0lErA8cl+EjWzUWqnm0QjB7keFPnIPR
-Qk7MnQV1HYPwiDHIv5/yogjH5FhqnFX1iWulVsAABsL8qkz8JHC3KuiMJAbVnnA3
-VZLMuGmbpm7rRy2am2EI3RcHUfRV9TBoBLe518Fg7lKj/a35VngvjNv+DFvuPNbB
-miJS6V3FKWgiWOf2bBJ4xedg8JbYCyjh3YuK9C03TslDJycRLRbE60zlrlrJlu3k
-YsCs77qaJz58zLd+ZiMEuhag8u5pRA9Zrzae8rcaPBjT4ZNGPzLs5If02xw8u0+W
-B861lTOT/BcwhaawDgqPbcJmiPIGhlhR1BkTqYknoUuzOdzwNC29aTrL1mgqxWQ3
-ArxxiL7dtaezbUtTUdSg9289CY15xaUEOWNL7PLUaPdPge4aEtQGC2kBnx2uD+2h
-d9qzBMENzzwdjxCZd5KkMAL17czIL3l7ycjNscHziTilN2ort8U6+ghEIWJg0b34
-Vl7wFJI1IWmhoORHyK7FF0V6TT3p6fuJQFgg6Z7D4jYdG9oyp08KdaAKo3vplsh5
-jcvc8e//l7YW/o7Aa9Ra3uDOh7wNb6OnUwb50V7482tyrttieWdjZqfxyN6/GnLS
-WFPHIsYoBmk2viXllpHTCqp9
-=LUuY
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDMIbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+2GoQANNMDU8ZOXqXvDfqruJv
+d4ZKU95Si/HeEglrbwjGdmuBtE1ndqvFN4bkiD+Ibl2zhtxw3kCLaBcTAIIh39ms
+Qjbk31iQznNvoUuMizR82FhDZjRSRkt+tgWtMD0FMVzCXCwEaPbvUYbIDUNPzTBI
+4XLOl1bwYZbA/lSsVTHdfM7cZqL1QK0c5oIaoYECg4wJdUUFMaQBZvjizHI75gip
+Fuq+LDv6Wjax1Y4h0unuQ0mI88DA7Z5XVjxVyB/W7Mm0+CJjJ+yWSY800t3Xy2ID
+Ku/izG5XCxdlgV1Ho04KfGG/z2xRRqbhsLKhoajHRzvABCzWpcU5IDiDerYk7Deh
+aIJ3lY9fDJFGpLLwLxge6z3cVm2eGxUwcondx9DRkNCU3kN8SLx+AhvggsjtX6Uf
+1OM6L4KG62alciSD3LLYh8gqgjRXLDjS8EWO8OkCCaleexihfjPUntcnoC6lvUJm
+h9yKgZSp0mIfft30GEetoyy6ycI73kMBinvnGzni26/o9Z4827qQUglu9tligMLo
+ohMfEYRyhimMPY+auov+swUfdUWFr1ce3Sn+hoxNXRT01aiEMtp99wwj1Hx4kb/M
+/RrMg6BDJwG+JqOf69mCUknI8fCWZZV06nWM6e5xyY1y4R+UR6DiS7pq3qpqymhb
++pk4MIHMJi/G9IvXL3oNoCwK
+=a+W5
 -----END PGP SIGNATURE-----
 
---===============4983580013686280091==--
+--===============8242382931748297309==--
