@@ -1,21 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Sun, 20 Dec 2026 10:16:06 -0000
-Message-Id: <179776176673.2497840.18288295367220540759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
+Date: Sun, 20 Dec 2026 10:16:47 -0000
+Message-Id: <179776180764.2497999.16222450813323593421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/mm/linux
+user: david
 changes:
-  - ref: refs/heads/for-next
-    old: b4a848d6818c0033b49ec5c55b945999d5bd637c
-    new: 51d3bd983531efb44c63e420d8915055d95b515a
-    log: |
-         01900ffbde4101df48da3b4712e1dfcd1ba9db66 Revert "RDMA/core: Force disconnect if DREP and DREQ fail"
-         6cf3e797b4e69bbf924707763a51a0bb79d393e4 RDMA/cm: Report a DREQ that can't be sent as IB_CM_DREQ_ERROR
-         51d3bd983531efb44c63e420d8915055d95b515a RDMA/cm: Use cm_queue_delayed_work() in the remaining places
-         
+  - ref: refs/tags/mm-7.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 89b391b65298a7d011a2ccd893052fb6c9b7b77b
