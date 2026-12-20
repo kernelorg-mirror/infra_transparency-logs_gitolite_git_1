@@ -1,98 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============3307126480970675827=="
+Content-Type: multipart/mixed; boundary="===============3242813619667237001=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Sun, 20 Dec 2026 17:23:08 -0000
-Message-Id: <179778738829.2837432.12345563429011545738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 20 Dec 2026 17:23:13 -0000
+Message-Id: <179778739372.2837518.10746883481685239155@gitolite.kernel.org>
 
---===============3307126480970675827==
+--===============3242813619667237001==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/linux
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 01501348095533e86c662735e2b45e32950f77a6
-    new: 1e61db4fe7c354e8414e0ea90424301678ab0d41
-    log: revlist-015013480955-1e61db4fe7c3.txt
+    old: de64585dbc3d2c4b525c30c9da76a48891b5bddb
+    new: f079f81e0d94ab1d3d28339d2e7b670426bdc45b
+    log: |
+         f079f81e0d94ab1d3d28339d2e7b670426bdc45b 7.3-stable patches
+         
 
---===============3307126480970675827==
+--===============3242813619667237001==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797787386 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/linux
-nonce 1797787386-4789a8ae593e83abf1256cfdbf06db55d6a4c3aa
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797787392 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797787392-e69e8104bb709eb4093953a5aa4c22c4443baae1
 
-01501348095533e86c662735e2b45e32950f77a6 1e61db4fe7c354e8414e0ea90424301678ab0d41 refs/heads/master
+de64585dbc3d2c4b525c30c9da76a48891b5bddb f079f81e0d94ab1d3d28339d2e7b670426bdc45b refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDvobHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+B5kQAKT+PToY0mMHAPlztL6T
-+wLtfjEJ0dreiuYxE1CRPKlFLHpLjjoBYxC5drPTsNmQkMeVSDYMoiSFD/nlAERn
-NpxTlpjutkvCix1MDCUNhEOf+3y7FkKDJMelSPoFcZ1TTKZ9uDHo1yMW+7AJZdjG
-e4HbJ5R/dxToxzdcxCeIQxL3HAS867LYLBOVbhwWMacTlaktypeXFhOCyUrMaFZe
-/45c/qHMrNfhi6snHooS9SCz/RZplLQ1zN7ATGzQr3QfnqgU5YBdOQX5fP/prwbX
-g2dFsc7p/T7qCUNTv8Mi9sFdV7mg17QGsz+i35OSb6TRn9DXuerGWLyKL4UXrnM+
-wGbFGvIjo0GJUAeTbRWdXOl8PCih0kiOj+vEOxfT93V3BLfXODoYI+JX0eEDqZT1
-zxwH4bLjdnrkGMyw+5EQlIHKnYDlNMY9hLs5PLgoh+gWANlyj5sNRv6R/+diCXxt
-b3yriYDl0TrNZTq7m5FNiDd3hF2ovFVmgyOB9SGnsncZ/kUKlQuV8PyBIDe16SS3
-teVupX9/4W2njXHztUTG4WWq64jxuKor899x3RpQ7yT7/soVw43A9NJoiwxiSFC6
-9MS19xmtGjdc+/MQiuAAqH4FSmQ78bIj8AWID4GNGQTDPNmPDHR+/3TARDbo7EoM
-C181/xw/5f4HOfXVm/GHOEU8
-=5LeU
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDwAbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+mGQP/1W+YU/9fRvESgRm24Gs
+QlL1EPZioGtITHbumYCOUVrPJSYo1IRsZL5/kw8Qpc0hbTMe6NXq42muV/hgBZjv
+zcqAof3hIdbNFEbUjwc1K5SZATJi2UewExM7xqfLTpRjS1cpayFh8H9NmxTZHBiH
+zG9XFEVTmVsAhv55SnpL63rdiq9MtqlbP1XcnwP26Z+F4xZesRd6PLiEl+hbKxWN
+LX8UlsBCAkc47c0yBhByxMNQ9U9oBfZ7/r/bcCOU0DRVdt6CmMuMiSAtwfu8+ZTk
+bAf3DFDihF666JVRbjW+B4KuqlZ1FJmfre9O846VoafNe74VP3E9t8gfxPc+woVR
+WGl9r5mclnG5rtc0HuvVvKMBt3axEnsFlemx9nO3LR3bxsqSNGQtUrkSYY2EiHoH
+sVZO5dQXCwMvZAwL9xwcMonkmdJ3EcOEvYNDB16cvUio2K/D/0x2nFeGOLJ5oyi8
+WnykmVHvzPjBqgXKbo2CIiQ5I6yGGEjJqg3xsOnisGBZZGgBQ1WtxxW+k2wvQ1ri
+q8Z2elcr9MgyIt01Mf6g5jsnH/c0AYwq5g/U5T/Fjj+EmBH5AFR/fIGfVWHHFlkV
++yhVAa6I56ydZ+EK/h/uUHp+1SWjD8B9qYNgACnQhUPcDvQ/aKtBTsPipNryCRhZ
+AKSn1jpFo3uijgSqNZOb2SaN
+=jXqk
 -----END PGP SIGNATURE-----
 
---===============3307126480970675827==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-015013480955-1e61db4fe7c3.txt
-
-fcf6f05ee20558c1f643124980fd6b914b6406e7 Documentation: ABI: update linux1394 mailing list address
-0c8d1900d6786a7502ad551d863f98e6997ab058 MAINTAINERS: update linux1394 mailing list address
-0f8245432109c0f2b8f2d7ce2fccb6d4268e106b firewire: sbp2: update linux1394 mailing list address
-79c87fd0ab2745f48922830fa24f804aa2ff5e8a i2c: cadence: Preserve control register settings when clearing slave FIFO
-95b79af127deacc0ab70a0993375bdce71e030fd i2c: muxes: pca954x: fix cleanup ordering in pca954x_cleanup()
-d4f750317ec2bee784c3ee64f598883b737ba622 i2c: muxes: pca954x: free parent IRQ before dismantling IRQ domain
-92a20818cdded215818b20363f6b1b74b21ae00c i2c: rk3x: Do not sleep in atomic polling transfers
-64d3fa5a315eb1cf3cfb6d8a6f2980e1dd82a927 i2c: mxs: terminate and unmap DMA before releasing bounce buffer
-a73c61c59bf9aa18dcc43b637fdad7f4b4b813e0 i2c: mediatek: reset hardware before unmapping and freeing DMA buffers
-ddee1e5c8c392d6672604b098ab12f8a7f44316c i2c: imx: do not carry the interrupt status over to the next transfer
-2c5dc3ef342c1c41b5a4d1f95f6858c7f13fcd1a i2c: imx: wait for a DMA transfer in one helper
-603d50c9660e3a1ea29c97183c4ea48e1582ac73 i2c: imx: unmap the DMA buffer when a transfer is terminated
-1220be88f8ec5a78ecc7367bbee4be82b76fa066 perf/core: Preserve the hardware index field for missing branch stacks
-89c272030b677ec2ce0c61030f825ef92312ab4a perf/core: Fix stuck rotate_disable on fork() inheritance error
-cc05e85ba2dd931b20c2b30ed3246e4bcc49fb29 perf/core: Fix missing namespace and cgroup sideband records
-5be101d64ca8a26a1f513e2f449a9c9fdcfa6750 perf/x86/intel/uncore: Fix use-after-free in uncore_type_exit()
-b707db9a2cb2c808f7012ad068941184eb4383e0 Revert "i2c: virtio: Avoid hang by using interruptible completion wait"
-74478aa929957afc311bb289ac91066e960ffcb3 tools arch x86: Sync the cpufeatures.h copy with the kernel sources
-545d727dd1579814da5539be83c1c7009815393a perf build: Do not use the mypy cache
-e604ec6f3c03a222d3d17e2458c05307e9efac91 sched/core: Don't lower rq->next_class in proxy_reset_donor()
-8d1019d3c3b8f81d620a64e2f7d0e7a24ceb6b42 firewire: ohci: Cancel isochronous work before freeing context
-f874f151d44b4468be3bd7c547535ee71ad055ee i2c: mlxbf: Avoid out-of-bounds read in mlxbf_i2c_smbus_write_data()
-0af5ee5b900dd8e810bd5898bc3ae51f690d157e kbuild: inhibit all Python bytecode writing
-4288bc8b9372c8eda4552ec6b5a9283ceea889ae kbuild: fix bash-completion for make on newer versions
-45906a16c1b14b9fbddcdf6f754d58830c1f35cf kconfig: merge_config.sh: preserve mismatch warnings with -r
-f8e7e34610a3e32f849ff30b4781902f1cd5c529 firewire: sbp2: use coherent DMA for the management ORB login response
-f8aaab592f5d58c013937cb5ae673e4a50b868ef firewire: core: use NOIO section in inbound transaction handling
-78630b946bdd7b6ff208d49aaab4aa1a5294620c kbuild: Move clang's -Wunsequenced-volatile to W=2
-a0b77bde4c047c201c624052fefd4e99c438e206 Merge tag 'perf-tools-fixes-for-v7.4-2-2026-12-18' of git://git.kernel.org/pub/scm/linux/kernel/git/perf/perf-tools
-89bb779f866a8a849626a6b59adc3853ea6335e0 Merge tag 'firewire-fixes-7.4-final' of git://git.kernel.org/pub/scm/linux/kernel/git/ieee1394/linux1394
-b8aedefa151e1ed1e9bfae116f751307173fa179 Revert "usb: pci-quirks: always assert xHCI OS ownership"
-b6c2dc95a2ed30750f209c734a808d68353dab72 Merge tag 'perf-urgent-2026-12-19' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
-e457975f8ddb92f7d22a13d6539e5eb6400216d9 Merge tag 'sched-urgent-2026-12-19' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
-a7074f67f842e58e67310f62c9c6cf7f575798ec x86/nospec: avoid speculative zeroes in nospec helpers
-d36794e015336c3d3a3778e05a34d58dc3a0ebf6 nospec: hide the resulting array index mask from the compiler too
-b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/kbuild/linux
-1e61db4fe7c354e8414e0ea90424301678ab0d41 Merge tag 'i2c-fixes-7.4-rc8' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
-
---===============3307126480970675827==--
+--===============3242813619667237001==--
