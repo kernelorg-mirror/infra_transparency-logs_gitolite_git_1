@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 20 Dec 2026 14:34:35 -0000
-Message-Id: <179777727527.2629717.5261685776530314897@gitolite.kernel.org>
+Date: Sun, 20 Dec 2026 14:45:53 -0000
+Message-Id: <179777795381.2636779.17299388724439202314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,10 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: a970e67a3d506df5cde346100bfa6a81ff32ca72
-    new: 215f5e69d898bd1b3716f742cf189200f8e8f228
+    old: 215f5e69d898bd1b3716f742cf189200f8e8f228
+    new: 3f2bb6e3ed42fca59ddcf02e53e4a8298de61062
     log: |
-         215f5e69d898bd1b3716f742cf189200f8e8f228 MAINTAINERS: Add ENA maintainers mailing list and drop David Arinzon
+         c84d3ccd714ffadc2ed42ca834ac778657d98a54 tcp: record the TSval of ACKs sent by a request socket
+         e2b93c2637445e545f7f2ef9ca0d71a4404cc91e selftests/net: packetdrill: add a TSecr test for ACKs of a request socket
+         3f2bb6e3ed42fca59ddcf02e53e4a8298de61062 Merge branch 'tcp-tsecr-of-acks-sent-by-a-request-socket'
          
