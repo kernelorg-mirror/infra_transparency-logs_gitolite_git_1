@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8242382931748297309=="
+Content-Type: multipart/mixed; boundary="===============4103485652820449080=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 20 Dec 2026 17:13:39 -0000
-Message-Id: <179778681923.2832042.12718809536215199633@gitolite.kernel.org>
+Date: Sun, 20 Dec 2026 17:16:39 -0000
+Message-Id: <179778699914.2834355.454705700916960537@gitolite.kernel.org>
 
---===============8242382931748297309==
+--===============4103485652820449080==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,44 +17,40 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: b56e2f84de46664c34e9cf0b0a86ee72c810e6b7
-    new: 91c9ae7ff647111d69d361cf4169f06b0a7cf6fe
+    old: 91c9ae7ff647111d69d361cf4169f06b0a7cf6fe
+    new: c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8
     log: |
-         6c098aff7bd772d043d40dba9a9f60335509a122 6.1-stable patches
-         04621b3f6cfdf2a46cbe9ff88be5669455302434 6.6-stable patches
-         2e2a5d442cc4a3bf8c38bbedc8486e19f15e1529 6.12-stable patches
-         4342a510a0ccd8067ff13b0bef32a9a89fc6b62d 6.18-stable patches
-         91c9ae7ff647111d69d361cf4169f06b0a7cf6fe 7.3-stable patches
+         c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8 drop queue-6.6/pmdomain-sunxi-unregister-d1-ppu-domains-on-driver-removal.patch
          
 
---===============8242382931748297309==
+--===============4103485652820449080==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797786818 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797786998 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1797786817-0842b5bcc4467538a607c9070f392715dac6b5fb
+nonce 1797786997-865ecf5980b97b0564db2ee21b3adf646a15b7b8
 
-b56e2f84de46664c34e9cf0b0a86ee72c810e6b7 91c9ae7ff647111d69d361cf4169f06b0a7cf6fe refs/heads/master
+91c9ae7ff647111d69d361cf4169f06b0a7cf6fe c2790e325e4af4eca2fdfab41d39c0d88fbc6ee8 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDMIbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+2GoQANNMDU8ZOXqXvDfqruJv
-d4ZKU95Si/HeEglrbwjGdmuBtE1ndqvFN4bkiD+Ibl2zhtxw3kCLaBcTAIIh39ms
-Qjbk31iQznNvoUuMizR82FhDZjRSRkt+tgWtMD0FMVzCXCwEaPbvUYbIDUNPzTBI
-4XLOl1bwYZbA/lSsVTHdfM7cZqL1QK0c5oIaoYECg4wJdUUFMaQBZvjizHI75gip
-Fuq+LDv6Wjax1Y4h0unuQ0mI88DA7Z5XVjxVyB/W7Mm0+CJjJ+yWSY800t3Xy2ID
-Ku/izG5XCxdlgV1Ho04KfGG/z2xRRqbhsLKhoajHRzvABCzWpcU5IDiDerYk7Deh
-aIJ3lY9fDJFGpLLwLxge6z3cVm2eGxUwcondx9DRkNCU3kN8SLx+AhvggsjtX6Uf
-1OM6L4KG62alciSD3LLYh8gqgjRXLDjS8EWO8OkCCaleexihfjPUntcnoC6lvUJm
-h9yKgZSp0mIfft30GEetoyy6ycI73kMBinvnGzni26/o9Z4827qQUglu9tligMLo
-ohMfEYRyhimMPY+auov+swUfdUWFr1ce3Sn+hoxNXRT01aiEMtp99wwj1Hx4kb/M
-/RrMg6BDJwG+JqOf69mCUknI8fCWZZV06nWM6e5xyY1y4R+UR6DiS7pq3qpqymhb
-+pk4MIHMJi/G9IvXL3oNoCwK
-=a+W5
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsoDXYbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+tGgQANgrkXPF/APIwwilrhQ3
+03NlJqelFcLauXCvfCFlAOLlHXFSW5BANaNhtasMQZaKXN4rlIfHn2MxBSC7bG+F
+jS6eYFVmBuVWDVozv4GxbsB1Yw/TaLlnoZ4+UCVkUjcog5AMym4YxPyJ8b75Unn7
+W1ftlbkkwNFi5TQGbu/3KlL4+hcFW76CUEiK0s5FLoYZ3+pL4d382VfnvzjDZmht
+KKcQFpYmlzgX7TL6H1AizllQYTq8bR/5KVInHHWQQW98JedLT9RIZXLRLkmXTTzC
+AC8BQyvn9lKpdMFFOyKtkCbCR8Orgf69xKmeswmqVpa7fgC8r+m1HTyl3XqoBY7y
+Urd/6IZMRaFZetvZyyvYahwWl4zKD7R96cxgZK/FoAOl0ZvmnzBeEZXhQYDy97vW
+ZiGUkWLCMCRzsMbt5/Urvoi7aLhx7JmbiIKdVHF+08JLwRqpiWE6AFcuaPO1k2zU
+aQMIl83XFeulb51uFD09x4zJO28F0LF/T9BdTGQItZJya9hUXH/+ZGPPuKGWSStX
+C7yDBpTvV6sui8T998fQ+J6nRCv5JYHfL2upZtbrn2F3OTybDFvP+5zNtQO4EUGs
+VccO5wFIE966kgNV5IkBwQyvXumP5/WyJWhMyIViCxM0uaoaYMU3lcpWu6teEqS2
+QV0KZ5hDmN7KBH85vjAluSNi
+=5f68
 -----END PGP SIGNATURE-----
 
---===============8242382931748297309==--
+--===============4103485652820449080==--
