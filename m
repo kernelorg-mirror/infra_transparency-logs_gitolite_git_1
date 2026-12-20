@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============2165618762016085351=="
+Content-Type: multipart/mixed; boundary="===============7926568223096968896=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fwctl/fwctl
-Date: Sun, 20 Dec 2026 20:47:01 -0000
-Message-Id: <179779962178.3007949.16977368013892822200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tsm/linux
+Date: Sun, 20 Dec 2026 20:47:21 -0000
+Message-Id: <179779964120.3008102.10536045331035498002@gitolite.kernel.org>
 
---===============2165618762016085351==
+--===============7926568223096968896==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/fwctl/fwctl
+repo: pub/scm/linux/kernel/git/tsm/linux
 user: jgg
 changes:
   - ref: refs/heads/linus
@@ -20,7 +20,7 @@ changes:
     new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
     log: revlist-36727e33dc6a-87b69755cfd3.txt
 
---===============2165618762016085351==
+--===============7926568223096968896==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
@@ -1051,4 +1051,4 @@ b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git:/
 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
 87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
 
---===============2165618762016085351==--
+--===============7926568223096968896==--
