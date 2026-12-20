@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sun, 20 Dec 2026 13:16:02 -0000
-Message-Id: <179777256277.2588535.6678035600077668987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/security/vulns
+Date: Sun, 20 Dec 2026 13:34:56 -0000
+Message-Id: <179777369619.2596661.7775374439429424807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/efi/efi
-user: ardb
+repo: pub/scm/linux/security/vulns
+user: sashal
 changes:
-  - ref: refs/heads/next
-    old: 12710b1805de4cc1d960a6f6610c706c758dc9ab
-    new: d6ff1d6e0c36b15dd6c2e99cc62aa37c1d1b37aa
+  - ref: refs/heads/master
+    old: e5f17e249d1ffbf8fa38c155fa2c9f97c5e408d7
+    new: 581926d8c7a33fa6eda0d57fef07d0385624c503
     log: |
-         d6ff1d6e0c36b15dd6c2e99cc62aa37c1d1b37aa efi/libstub: Mark the hex digit table as nonstring
+         581926d8c7a33fa6eda0d57fef07d0385624c503 sasha: review 7.3.10
          
