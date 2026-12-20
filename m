@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Sun, 20 Dec 2026 14:10:54 -0000
-Message-Id: <179777585422.2617197.3111712730225981283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sun, 20 Dec 2026 14:34:35 -0000
+Message-Id: <179777727527.2629717.5261685776530314897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/rdma/rdma
-user: leon
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/for-next
-    old: 410c0472819dd2b70e681965687ad3ca50b9baeb
-    new: b5b2dd5ed644b759f39155c67d381f7eec57535b
+  - ref: refs/heads/main
+    old: a970e67a3d506df5cde346100bfa6a81ff32ca72
+    new: 215f5e69d898bd1b3716f742cf189200f8e8f228
     log: |
-         b5b2dd5ed644b759f39155c67d381f7eec57535b RDMA/bnxt_re: Don't sleep in the UD QP stall workaround
+         215f5e69d898bd1b3716f742cf189200f8e8f228 MAINTAINERS: Add ENA maintainers mailing list and drop David Arinzon
          
