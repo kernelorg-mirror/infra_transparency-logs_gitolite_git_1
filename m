@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 20 Dec 2026 20:40:11 -0000
-Message-Id: <179779921177.3004471.1518961145970070237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 20 Dec 2026 20:42:29 -0000
+Message-Id: <179779934952.3004919.15573930910200649203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/torvalds/linux
-user: torvalds
+repo: pub/scm/linux/kernel/git/jic23/iio
+user: jic23
 changes:
-  - ref: refs/heads/master
-    old: 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024
-    new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
+  - ref: refs/heads/fixes-togreg-for-7.5
+    old: 8cc6be5524c4fe441e6a7c18d310db336ec6113b
+    new: de1e58749c4c541661e5fc56397cd753b23fb51e
     log: |
-         87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
+         7ad50772a868742e7de0940ddfcb8fa5618fd1d0 iio: adc: ad7405: fix missing BIT() in info_mask_shared_by_all
+         e33931729d4cd2e989f63df614ca9f7346e74c1f iio: light: gp2ap020a00f: fix the lifetime of the scan buffer
+         de1e58749c4c541661e5fc56397cd753b23fb51e iio: light: gp2ap020a00f: shut the sensor down after unregistering
          
-  - ref: refs/tags/v7.4
-    old: 0000000000000000000000000000000000000000
-    new: bff023e2cc93e997327b43f4526eafbdf1b62eb8
