@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/superm1/linux
-Date: Sun, 20 Dec 2026 15:12:18 -0000
-Message-Id: <179777953870.2650231.13111355845506808216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sun, 20 Dec 2026 15:13:02 -0000
+Message-Id: <179777958232.2650358.3057495263820840743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/superm1/linux
-user: superm1
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: bb1657f1ea989aa892fb68dd0ffb7e591ab176fa
-    new: ba1330c0ae5ab70baf73584b039f2a67e941a668
+  - ref: refs/heads/main
+    old: 89bf6b8aabedd06a579fddb681470ac7d5d349f1
+    new: 806a860d1e7a132702fe279eecb7fbe66356827c
     log: |
-         ba1330c0ae5ab70baf73584b039f2a67e941a668 cpufreq/amd-pstate: Add EPP tuning value for 0x1a/0xdc
+         806a860d1e7a132702fe279eecb7fbe66356827c ipv4: protect skb->dev access in ip_mc_output()
          
