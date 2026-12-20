@@ -1,23 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 20 Dec 2026 00:55:33 -0000
-Message-Id: <179772813363.2212913.16959272253762409947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 20 Dec 2026 00:58:36 -0000
+Message-Id: <179772831617.2213586.8548864665602554074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/docs/man-pages/man-pages
-user: alx
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
   - ref: refs/heads/master
-    old: 5ee3ea415a6aca4fe3a3dc62423c500600ae6a2e
-    new: b3bc78911eb87199a16c7562318e898bd00418f3
+    old: d36794e015336c3d3a3778e05a34d58dc3a0ebf6
+    new: b40f3b02059978d0628f383f24ce8f74e74d3a2b
     log: |
-         bfc75604602506075e0e182ce1fb8d13c735becb AUTHORS: Add new authors
-         4093655e56b31d58a0161893ae3db5872cf81d03 share/mk/: $KUP: tfix
-         d117b6192dd48864a57777dd4a221eacccc0383c Changes: Ready for 6.21
-         b3c4b65f703ce895d262cc5b23d89b7d03319b88 lsm: Released 6.21
-         b3bc78911eb87199a16c7562318e898bd00418f3 Start of man-pages-NEXT: Move Changes to Changes.old
+         0af5ee5b900dd8e810bd5898bc3ae51f690d157e kbuild: inhibit all Python bytecode writing
+         4288bc8b9372c8eda4552ec6b5a9283ceea889ae kbuild: fix bash-completion for make on newer versions
+         45906a16c1b14b9fbddcdf6f754d58830c1f35cf kconfig: merge_config.sh: preserve mismatch warnings with -r
+         78630b946bdd7b6ff208d49aaab4aa1a5294620c kbuild: Move clang's -Wunsequenced-volatile to W=2
+         b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/kbuild/linux
          
