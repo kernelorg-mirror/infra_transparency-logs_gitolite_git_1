@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2121470415399895026=="
+Content-Type: multipart/mixed; boundary="===============1817762081825837784=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 21 Dec 2026 22:19:05 -0000
-Message-Id: <179789154543.4022842.13389811486115856907@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 22:20:18 -0000
+Message-Id: <179789161811.4024892.13036726579554709731@gitolite.kernel.org>
 
---===============2121470415399895026==
+--===============1817762081825837784==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,28 +16,31 @@ repo: pub/scm/linux/kernel/git/kees/linux
 user: kees
 git_push_cert_status: E
 changes:
-  - ref: refs/tags/execve-v7.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: bbf3dba933c063150da29b164c2427d2e4b48bdb
+  - ref: refs/heads/for-next/execve
+    old: ea226bded98f0b064a78716eedece2fcb64829bb
+    new: 39759576a4fd14c8addde7af7695cb0a7e7d4e9f
+    log: |
+         39759576a4fd14c8addde7af7695cb0a7e7d4e9f exec: serialize argument stack bounds checks with relocation
+         
 
---===============2121470415399895026==
+--===============1817762081825837784==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher A5C3F68F229DD60F723E6E138972F4DFDC6DC026 1797891544 -0800
+pusher A5C3F68F229DD60F723E6E138972F4DFDC6DC026 1797891617 -0800
 pushee gitolite.kernel.org:pub/scm/linux/kernel/git/kees/linux.git
-nonce 1797891542-fbfcc4653d4507cd1bad7e2e4727bb39b94ec9a1
+nonce 1797891615-d78504dc3422ec9d5cc31282cf864b6f2adca527
 
-0000000000000000000000000000000000000000 bbf3dba933c063150da29b164c2427d2e4b48bdb refs/tags/execve-v7.5-rc1
+ea226bded98f0b064a78716eedece2fcb64829bb 39759576a4fd14c8addde7af7695cb0a7e7d4e9f refs/heads/for-next/execve
 -----BEGIN PGP SIGNATURE-----
 
-iHUEABYKAB0WIQRSPkdeREjth1dHnSE2KwveOeQkuwUCayml2AAKCRA2KwveOeQk
-u62UAQDhd3fB4CAMAYmuSGsv9P7kTzABfg5rWqS9eOvY30YSQQD+OdQce1SM2TFs
-rV1OqXZm7qx5qInjFdHm7zQPNqRrKgY=
-=idcT
+iHUEABYKAB0WIQRSPkdeREjth1dHnSE2KwveOeQkuwUCaymmIQAKCRA2KwveOeQk
+u9AuAQCfxqpzn9es+o1FLfppi6xJcUCjXzTgcJx1eBZxKvoixgEAwFJGZ8VbiVo8
+6F7w2IFIJ8CsB8Nuh3Tf5kQChEbjEwI=
+=8Q0h
 -----END PGP SIGNATURE-----
 
---===============2121470415399895026==--
+--===============1817762081825837784==--
