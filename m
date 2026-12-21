@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4257061240028814760=="
+Content-Type: multipart/mixed; boundary="===============8021252617824615347=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Mon, 21 Dec 2026 04:11:13 -0000
-Message-Id: <179782627300.3268389.8435160950529403984@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 04:11:23 -0000
+Message-Id: <179782628388.3268498.6386165998172851743@gitolite.kernel.org>
 
---===============4257061240028814760==
+--===============8021252617824615347==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
 user: jarkko
 changes:
-  - ref: refs/heads/tpm-driver-improvements
-    old: 45a45913673d60b1e0153b5f6233655235ea8446
-    new: f59fa165fa1b202db88e32644b94b14e95baab48
-    log: revlist-45a45913673d-f59fa165fa1b.txt
+  - ref: refs/heads/tpm2-policy
+    old: d28550ef4220857957c01ab3fb8a3fadf865bf48
+    new: 02efed790ed8a3d7b662fad973ebc6a5026a9e0c
+    log: revlist-d28550ef4220-02efed790ed8.txt
 
---===============4257061240028814760==
+--===============8021252617824615347==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-45a45913673d-f59fa165fa1b.txt
+Content-Disposition: attachment; filename=revlist-d28550ef4220-02efed790ed8.txt
 
-5f713327ce3971deadb2894679bf82a4578cb43b crypto: cesa - do not step empty hash operations on the non-TDMA path
-f36bfab7ce36cc2ecbc688e0bfbb7375bc506bf0 crypto: cesa - finish long hashes on the non-TDMA path
-5f43b0994452c9bd0778e856ff1e3fd496eac1a2 crypto: caam - Don't include <linux/mod_devicetable.h>
-f4c7863b128a2d84fa1a296c2828ac2a2f5ad679 crypto: ccp - Add firmware hints for Turin
-6c45db23b6e7162324e93c7674472ea9f6d2585c crypto: jitter - fix permanent health failure flag using &= instead of |=
-e310df79f27bd55896f3c6a3cc2718581a47cd22 crypto: rsa-pkcs1pad - reject undersized keys when encrypting and decrypting
-f3757ab7b9ab49b8438433eff95ba9ec1a7a28dc crypto: ccp - Do not hand a short INIT_EX file to the firmware
-94de6e47ea1184b3e9466f7a86d0242061ba6c95 mtd: spinand: gigadevice: fix GD5F1GM9 ECC status handling
-a91368ceb8af6d7117fe043eb33a89e437833b5b crypto: qce - keep the device resumed until the request completes
-640995d9b5fc1c2ca808f89b1121ece44903b869 mtd: spinand: move continuous read op macros to spinand.h
-0fd6fca80bd917fef805a332162a69a028eee795 mtd: spinand: gigadevice: add continuous read op variants for GD5F1GM9
-6ccf3d1d9538f7f4204f6331e3ef8a284f5ed5bc mtd: spinand: gigadevice: place GD5F1GM9 entries before GD5F1GM7
-374052651fb2fd9844770bf62f0fa8799d2406b7 mtd: rawnand: diskonchip: size inftl parts[] for the worst-case partition count
-ae6e911f8dbd3250f6a8eda47bb2a3b4c104e082 mtd: rawnand: diskonchip: size nftl parts[] for the worst-case partition count
-1cfae84514cebdc8f898adc2bf470d938b15caad crypto: qce - split the crypto driver into core and crypto parts
-4d6ce0dd408ca4239dc9fbbad02081f4575d8dcd crypto: rockchip - Don't unmap the destination if mapping it failed
-555ec51a90a07ed7365f473f16e89e7d8f8f8e06 crypto: octeontx2 - initialize the hw context before mapping it
-c69b0b31ff1ca63f4a1d3d0ca0de40877a656a54 crypto: qce - Preserve negative destination SG errors
-0743558106ba5fddf8c8475fdf19524ee66c8251 crypto: virtio - restore the IV of a request the virtqueue refused
-a38b9247ad7c917c0890e65b1acca598b76a1c58 crypto: geniv - copy the IV to dst for out-of-place decryption
-dc48ad38f60889f2a32a62bc89455e3788c3cc68 hwrng: ixp4xx - Remove driver providing no entropy
-fbdcf4044e21ab2e48a8259df3f5fbba6aca86df crypto: mxs-dcp - initialize queues before requesting IRQs
 7e7aa309244e1647bb2c8d0fad7ad274d9445ac3 crypto: keembay - unmap the data buffer on error in ocs_hcu_digest()
 7d802174cb51858f71c3198f6d8b87b8530b16db crypto: caam - Check sg_nents_for_len() errors in rsa_edesc_alloc()
 545f5aa4469e073f2a46c1f258ea09d0fcb87cc5 crypto: aspeed - Use software fallback when cryptlen exceeds DMA buffer size
@@ -1050,5 +1028,27 @@ d63467324c2a0ffad22f434d29c8a5b89844af50 tpm: Reuse a per-chip command buffer
 30006f96fc4d962a2af727941b91ecff9b84384a tcg: Move algorithm identifiers to linux/tcg.h
 15555d614b6f1e0e776e254835a67613c1106426 tcg: Add hash and HMAC helpers for TCG algorithm identifiers
 f59fa165fa1b202db88e32644b94b14e95baab48 MAINTAINERS: Add an entry for the TCG headers
+2b942ea66dee1f0abc8f700a320782da1808cf22 KEYS: trusted: Always use TPM2_ST_SESSIONS for TPM2_Unseal
+f38803ad3e7ce8130a33104e7234e17253806a10 KEYS: trusted: Inline tpm2_buf_append_auth()
+ccf783ecc676fc6af5c897f1e6d82bfefe1cfa12 tpm2-sessions: Allow unsalted HMAC
+05f3f2fa4e24ec39a5dc4a5a27680d4dd4104f77 KEYS: trusted: Allow TPM2 blobauth up to the largest name digest
+fff04e234dce4322f20477f0369dd37ca9e76582 KEYS: trusted: Allow larger than 32 byte TPMKey ASN.1 blobs
+428499f7d8995e3f697e62efaa2e6c3bc8eb372d KEYS: trusted: Validate the TPM2_Unseal response parameter area
+2d8e49c36e3693907ce5232c716e49aeb898d65a tpm: Export tpm2_create_primary()
+f29125ce1daadf9092c588459de70a4596dc7b32 tpm: Allow persistent hierarchies in tpm2_create_primary()
+1d52474c39a3c45d2f2e81c55d21c8cc16194ed7 tpm2-sessions: Handle partial output blocks in tpm2_kdfa()
+3c3dc13bec08d2f217b4672fe583f86e675ba74a tpm2-sessions: Use the session hash for command and response HMACs
+c1d0a35da8ccd5a0b3883ba4526f5015432b43f8 KEYS: trusted: Resolve TPMKey hierarchy parents
+f5072452483af7cce0bd3f86d76fbfe9de8b02f6 tpm2-sessions: Select the bus protection hierarchy and hash at boot
+28417be3b03cca02ffb61822b9c103b4e6b40b7d KEYS: trusted: Recognize optional TPMKey fields
+123def7e11db02816cf5450a2504df07f7ac124f tpm2-sessions: Add policy sessions using the object name algorithm
+5dc7afed7062ad673a083b1624b3e25627614c84 KEYS: trusted: Verify embedded TPMKey policies
+b5373a49b3595cec823132c289c210f273f6ac1c KEYS: trusted: Decode TPMKey blobs before taking TPM operations
+5173f9a0adeac8d236b3007a76e931f928a4f79f KEYS: trusted: Replay embedded TPMKey policies on unseal
+bda5bc59b438a833e382a0abc93c6e541ddee075 KEYS: trusted: Size payloads for larger TPMKey policies
+117f1b0ab63c6af2309035c915ae189f8a33a62a KEYS: trusted: Support TPMKey PolicyOR branches
+94f85888ea9af35db28d9c493c59c6cfd2db3408 KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
+547eedd791119d748c83b963304bdc56c6097f3e docs: trusted-encrypted: Describe TPMKey parents and embedded policies
+02efed790ed8a3d7b662fad973ebc6a5026a9e0c selftests: trusted-keys: Exercise TPMKey policies and key recovery
 
---===============4257061240028814760==--
+--===============8021252617824615347==--
