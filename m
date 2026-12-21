@@ -1,42 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============7428175873530865137=="
+Content-Type: multipart/mixed; boundary="===============0334255629712323026=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 21 Dec 2026 13:04:21 -0000
-Message-Id: <179785826135.3721613.1805862686383414184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 21 Dec 2026 13:08:05 -0000
+Message-Id: <179785848542.3724100.17812441077768685950@gitolite.kernel.org>
 
---===============7428175873530865137==
+--===============0334255629712323026==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
-user: maz
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gregkh
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-group-enables
-    old: c0ae7e048f7f1f9f1b92b3bd70e66601f5abca51
-    new: 23ddad3eda78c6b1ae23ddaa3030316e39f49ca4
-    log: revlist-c0ae7e048f7f-23ddad3eda78.txt
+  - ref: refs/heads/master
+    old: afe9658b528f8730a58d4e94dd9251e34a840b7c
+    new: 0e391b06726ca7b6ca530ef851004b22115e9dfe
+    log: |
+         0e391b06726ca7b6ca530ef851004b22115e9dfe 7.3-stable patches
+         
 
---===============7428175873530865137==
+--===============0334255629712323026==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c0ae7e048f7f-23ddad3eda78.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-eee6304cb07da07ec427b8eb6d96f3422ea54bcb irqchip/gic: Add description for GICD_CTLR.EnableGrp1
-3bf89051a9f03262a007f979f9132ad12d0edd3f KVM: arm64: vgic: Differentiate Group0 and Group1 enable bits
-ddf52f074f02bf261da8cc17a17e4f8796fb7c95 KVM: arm64: vgic: Add Rev-4 implementation definition
-42e77d680fc3410126f89f1b2dcee39e161f1a0c KVM: arm64: vgic-v2: Capture GICD_EnableGrp1 and GICD_EnableGrp0 separately
-d032681f203202e3b19fbe66f29340484ae11b87 KVM: arm64: vgic-v3: Capture GICD_CTLR.ENABLE_SS_G0 and GICD_CTLR.ENABLE_SS_G1 separately
-eb814e9d9ffafbc1d88cf01215e7098ea57e5b2b KVM: arm64: vgic-v4: Communicate Group-0 enable to the ITS
-1e27fcb1f6981e0f458905f0abddc5ca85f375d6 KVM: arm64: vgic: Enable Rev-4 implementation
-d31317f94c061345f996bbe02aa12bff2a3c88cc KVM: arm64: vgic: Advertise enabled groups in vgic-state
-b66391824837b2025d159cd4a8a56f46e127df20 KVM: arm64: vgic: Advertise implementation revision in vgic-state
-985fc6fdbe3042556776e2e2e6efe781b04c1ad3 KVM: arm64: selftests: gic-v3: Use single security domain group enables
-145179911d9462920a3266ef76dc5bfe3aca8279 KVM: arm64: selftests: gic-v3: Enable G0 interrupts by default
-23ddad3eda78c6b1ae23ddaa3030316e39f49ca4 KVM: arm64: selftests: Add testing for GICv4.1 flavoured G0 SGIs
+certificate version 0.1
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797858523 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797858484-36cbbf08f1ee68e554fc3c3f7449d41d6d34d18d
 
---===============7428175873530865137==--
+afe9658b528f8730a58d4e94dd9251e34a840b7c 0e391b06726ca7b6ca530ef851004b22115e9dfe refs/heads/master
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmspJNsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+PNcP/2IccLo7JR87kd8eIP8+
+fCRGZLpvsD6s/pzLfjYYGxWa+Ms3q2li7Lzb4e/EfWwQ9nKkdG3EfZBZnfNfXHYK
+Y5CcoyKR7yHowWkPkLQ1iOBRZ8IrALi1KXhkm+E8BDULULd1sCVI5iYpGWILAUIX
+E+TSXVL8RhB3WrLe2KRYp5245VHJEPShCT7WKzI4h7RZMqNsJgQzhpTsiUVo1pv3
+Ez6hEsKaqo2hkG6UfcG5Ou9gkE69UYv2P509Lr5mpKl7hxSFMXznlnTnspOFlKQt
+QiRSY/8exoTMiNkmHP+Eij09z+TIrj/X7wTHl9gKoddH8Q84oZtGXASv29eplzdH
+qoTl8dyMeJo1FXb9KY1cRORFX3CDER+wzJ6/t4JAhK7XENeWIbVaiOiJSIsienaa
++kGoKCTYsXSog4w+kZMxo0qw2qj6AebJkWUA4sqkZJmwF5qzXZ9xQ3aXzbDgzMk5
+RrhzURXxvVeIsEO3QBQErpacW2kevc+TaBRNUkVVyTTXn2aMKgVmQjKuPU8hXVml
+is32zRlvwHutkkgBwbQ545YsZNvfzZWpFjlH2ZdqoHQpyhBj/6i3s4jUJvgDbXnN
+2nllnqNS97cLf3JHaK1SEBvq3nDYuynKDfGfBZG1HtrQBKPXG9tlWtFW5NzH4jit
+qZrJc3k5lHt8v6Zq4WyFoEP2
+=tAl4
+-----END PGP SIGNATURE-----
+
+--===============0334255629712323026==--
