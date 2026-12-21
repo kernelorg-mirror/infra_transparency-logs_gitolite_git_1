@@ -1,50 +1,31 @@
-Content-Type: multipart/mixed; boundary="===============5380600411680882963=="
+Content-Type: multipart/mixed; boundary="===============5728021114786074987=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fwctl/fwctl
-Date: Mon, 21 Dec 2026 23:23:26 -0000
-Message-Id: <179789540613.4057586.15929844501690986501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jgg/iommufd
+Date: Mon, 21 Dec 2026 23:24:02 -0000
+Message-Id: <179789544272.4057825.6081870718695362783@gitolite.kernel.org>
 
---===============5380600411680882963==
+--===============5728021114786074987==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/fwctl/fwctl
+repo: pub/scm/linux/kernel/git/jgg/iommufd
 user: jgg
 changes:
-  - ref: refs/tags/for-linus-fwctl
-    old: 5a741b6fda67a0b1343229da3e7a2541646e13e6
-    new: 6dd2079bd4ca509d04f5642eda4e24758cc69e19
-    log: revlist-5a741b6fda67-6dd2079bd4ca.txt
+  - ref: refs/tags/for-linus-iommufd
+    old: 5579d40a3de77ef1ddc93d126cd40755be4516ae
+    new: bea14cd82d33be242ea73611141f8939f9d56b02
+    log: revlist-5579d40a3de7-bea14cd82d33.txt
 
---===============5380600411680882963==
+--===============5728021114786074987==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-5a741b6fda67-6dd2079bd4ca.txt
+Content-Disposition: attachment; filename=revlist-5579d40a3de7-bea14cd82d33.txt
 
-db2c610df81e34d497f49b68a0a1681c3f203bdb eth: bnxt: recycle agg buffers when Rx head buffer allocation fails
-09f10efee6f93863ea71489ce84563f4d51787f6 eth: bnxt: resize Rx head buffers when rx-copybreak changes
-1b2f02fb4ba92d01603c8261c94be8d348de65b0 eth: bnxt: don't leak buffers when XDP agg buffer allocation fails
-c10f3420d59859df107838aa97b49357616d9b47 eth: bnxt: free XDP frags when xdp_do_redirect() fails
-364b88b54fc260d22ee318bae862c2d7d8c31dc6 eth: bnxt: hand XDP frags over to the copybreak skb
-3e3aebb7570ccdde5cc49c9bfc8fd3a436b71b0c io_uring/net: fix multishot recv length limit accounting
-59e72644a7e697fdaf3494e8df8af9ab2b2ba31d Merge branch 'eth-bnxt-fix-rx-buffer-leaks-under-oom'
-dc4dd12f80e499dc034710cd8195489abcf0b059 net/packet: check TX_RING fragments before memory accounting
-de788d8a7032475f900c16e9cc0c1417f4f719eb gro: do not GRO GSO packets with inconsistent payload
-4f45e97b3aac2282f2b436d97338c9c2c484d093 net: bgmac: fix TX DMA unmapping and slot cleanup
-dbd62ad55a4c898f5a4c9edb20c0c062afb799df tcp: avoid double destroy in tcp_abort() of an unaccepted child
-7a82f9a06459ff1c37b5e97b204430442cc076e3 apparmor: fix check SCTP bind, and connect permission checks
-c1df9c0c0536393de43310f84ca4f8b217271a00 tcp: fix reordering addition overflow in MTU probing
-b7ff0e7a9ae3df2f123807a7e670bc348b1e1b9d tcp: initialize mapped children before route lookup
-2519a6fe7a8bba57a961eb804e43e7df35ac40fe net: add eth_type_trans_careful()
-093a28998374f4007ffe67cc661f8192c1b062a9 loopback: use eth_type_trans_careful()
-695e1408eb908ac7acf78069933201f92b95727c net: use eth_type_trans_careful() in __dev_forward_skb2()
-b55e5a0159c8f53edefcb7848d95eb93db37bce1 openvswitch: use eth_type_trans_careful() in internal_dev_recv()
-498c631f9c6d74aad4bf43039fa3ce70ae9a8bb7 net/sched: act_ife: do not consume the inner header on egress
 c9897252a66b43a17d04c19bc7303fd6539a56ba Merge branch 'net-fix-eth_type_trans-crashes-on-skbs-coming-from-the-stack'
 b45d37740cfb4bdfccef3fbd9fd970fd3224438f netlink: check sk_rcvbuf before charging the dump skb
 e615d0a8b20161fd470ca2748001105bcd3c44b1 selftests: net: netlink-dumps: start a dump with a notification queued
@@ -1049,6 +1030,25 @@ e6f836ef7865fb454641febe080cf88a3c677186 Merge tag 'ata-7.4-rc2' of git://git.ke
 8a65162514fbad21a2c58ffed65f42b27e92b163 Merge tag 'driver-core-7.4-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/driver-core/driver-core
 e0d8e8de8bcb1ef7b749033b5af5518ba8df7bec Merge tag 'devm_kmalloc_obj-v7.4-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/kees/linux
 7475ea8b58616b33c04afb976cf0fbaad9dd63fb Linux 7.4-rc2
-3ed98027846bf3fdb2053c626d70cde8e33ae9dd fwctl/pds: Report device information length
+f0ff459312183fe1e5ad133db0feeb9faccf908c iommufd/selftest: print size_t with %zu
+e6c489f40f10cc80b9baee3e6b59682bd26f3c60 iommufd/selftest: fix the unmap-all length on 32-bit architectures
+a12337013fcaf6eea29dce8409b84bd4588f7801 iommufd/selftest: Fix leaked PASIDs on device teardown
+231e471ac4d0579bba3a800fc46519f8a04894d9 iommufd/selftest: Fix wrong slot cleared on mock HW queue destroy
+0f2622e66951bf53481fdc52719dceeb9bb69267 iommufd: Account the hw_queue page array to memcg
+e2fbca3a6d506e1c9eff9a26293f87a085134854 iommu: allocate the fwspec before dev->iommu in iommu_fwspec_init()
+db7d2cf9e46c9ec334d9629482d9a6a65672fb69 iommufd: copy to and from folios in batch_rw()
+c4a8d7229960cb5007e6495785c0b151566705d2 iommufd: Unmap the failing batch before releasing its pins
+94494921b628b80c5dbaff8905966c68394c51bd mm/gup: add file_is_memfd_compatible() helper
+5b370585dc72fa7caa01b005557b18649d77cc6d iommufd: only hold references to files memfd_pin_folios() can pin
+0119a233c42845c49a3d6a112deded6715c54ae3 iommufd: reject mmap() of not-yet-finalized objects with iommufd_try_inc_users()
+b345b39fa5d3e0a5ca518cd3439e2d452d518790 iommufd: Keep group state in the attach handle
+63c236e96481159c0651c9581f245854a0311fce iommufd: Move pinned_vm with the pages in IOMMU_IOAS_CHANGE_PROCESS
+be0ad1877df95aab108e7a833b8ad23033932a26 iommufd/selftest: Select IOMMU_IOPF
+771b0dbca83dc008125347e4ee7daad5e10fbca6 iommufd/selftest: Fix UAF in iommufd_test_pasid_check_hwpt
+d09d87c8660944816a42c5769a9da2ef800b45b8 iommufd: Avoid unsigned wrap at the top of the address space
+0c7abe896523595c5ccf7ec4fdaf1b7e382ce27d iommu: Add iommu_for_each_pci_mmio_window() iterator
+7a8d749553d367c75803b44a25bd6215e001610a iommufd: Add IOMMU_GET_RECOMMENDED_RESERVATIONS ioctl
+95158479b814bbed154b0af092daf52030327bca iommufd: Add IOMMU_IOAS_RESERVE_IOVAS ioctl
+d12d3eb3f966ae074e5bf9acc104650920ba6811 iommufd: Validate hw_queue dependency against concurrent destroy
 
---===============5380600411680882963==--
+--===============5728021114786074987==--
