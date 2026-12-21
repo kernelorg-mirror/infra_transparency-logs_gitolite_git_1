@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/memcg
-Date: Mon, 21 Dec 2026 08:43:40 -0000
-Message-Id: <179784262047.3463490.13917220565088736864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/alarsson/linux-sparc
+Date: Mon, 21 Dec 2026 08:49:29 -0000
+Message-Id: <179784296904.3466264.7590986387309168063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/memcg
-user: mhocko
+repo: pub/scm/linux/kernel/git/alarsson/linux-sparc
+user: alarsson
 changes:
-  - ref: refs/heads/for-next-fixes
+  - ref: refs/tags/sparc-for-7.5-tag1
     old: 0000000000000000000000000000000000000000
-    new: b19b4bb118f0b195b778c50f508fc51bdf139056
+    new: 6e95cfe4175e6de17c12734f4af5a5f3bd9f2eb9
