@@ -1,442 +1,157 @@
-Content-Type: multipart/mixed; boundary="===============0303410930456141416=="
+Content-Type: multipart/mixed; boundary="===============3252623583347303239=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/perf/perf-tools
-Date: Mon, 21 Dec 2026 21:13:32 -0000
-Message-Id: <179788761212.3989093.573898945462884425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 21 Dec 2026 21:14:03 -0000
+Message-Id: <179788764379.3989241.6173397083402098032@gitolite.kernel.org>
 
---===============0303410930456141416==
+--===============3252623583347303239==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/perf/perf-tools
-user: namhyung
+repo: pub/scm/linux/kernel/git/torvalds/linux
+user: torvalds
 changes:
-  - ref: refs/heads/perf-tools
-    old: 545d727dd1579814da5539be83c1c7009815393a
-    new: 58208ad9ac223d528fb595e3136d9ad65a128569
-    log: revlist-545d727dd157-58208ad9ac22.txt
+  - ref: refs/heads/master
+    old: af48817af8c20ab2cf3ab5f93a104ed77efbff23
+    new: f0457033b41dc8e59db6532666f1f9024c1b4418
+    log: revlist-af48817af8c2-f0457033b41d.txt
 
---===============0303410930456141416==
+--===============3252623583347303239==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-545d727dd157-58208ad9ac22.txt
+Content-Disposition: attachment; filename=revlist-af48817af8c2-f0457033b41d.txt
 
-e6e9778510b425408ed79cd997bbef3c37c894f0 perf test: Fix a memory leak in PE file parsing test
-87b78ccec3f7ddd6b50c5548747bdab43f74b2cb perf test: Make sure maps to have a machine
-b5658faa9c7bc4930089c865c0f5232aa68c6d7a perf tools: Remove NULL check for maps__machine()
-b741fbdc10b0e3646a2a371aec4aa68598871e26 perf symbol: Check result when reading section headers
-d12dc47ec5295ff9890d4e275555c074a72373bb perf symbol: Ensure dso__set_is_64_bit() for libbfd
-f5d0e1d4bd50b4a901c9786029bb87544a5c60d9 perf off-cpu: Use the CPU map index for the bpf-output file descriptor
-21e149adac619dcac20e1d15173fe50a40f50fc6 perf off-cpu: Write the sample ID for PERF_SAMPLE_ID
-f3d09cce453a88b55517ed70b3d6861324e7e35d perf off-cpu: Fix cgroup_filter map sizing
-3bf4d9a3666c6a92d5b94185c510370ba589cceb perf cs-etm: Fix spelling mistake "should't" -> "shouldn't"
-794579ff49594822d9d8196eb0ed38c6cab2927b perf symbols: Fix broken ELF_C_READ_MMAP fallback guard
-c4baf52c79019cea674108b88b45c6efe6ec089a perf callchain: Fix loss of symbol in merge_chain_branch()
-baef30dd8308013a04addd5dfe947960b46e610a perf symbol-elf: Fix zero-size symbol end calculation across .symtab and .dynsym
-854dd5e7d099224edbf1d62285aa5c38d94d78f7 perf annotate: Fix block_range symbol loss on split and leaks on exit
-303b9517bfc8ccb3850bc0b9dac839e61b86da60 perf annotate-data: Show event name in the data-type title
-23467a4be7b490bcc4a09756a209f7435b950177 perf tools: allow opt-in "no-dso." files in /dev/shm
-29fd95dbd25cda35ac1e38d096a85809e952274b perf ftrace: Handle signals, non-blocking reads and pager exits in __cmd_ftrace()
-73adad359f45f67e81f71c016f49abd7dbf57405 perf stat: Fix aggregation of cgroup events
-8c9b38bda6096d6bcfc5ce39e70c967fa54e3221 perf sample: Allow decoders to supply branch return addresses
-95e0f5dcb7f3f210336e6c52321e2897e19bc061 perf intel-pt: Preserve return addresses for asynchronous branches
-1f72e2a88e004f502b64ac3f0b26506c381bfbc3 perf cs-etm: Break branch history when instruction memory is unavailable
-e50a4994838a6f90ec7214e68956fe8ef4e3775b perf cs-etm: Centralize packet ISA initialization
-9cff177e8b5778bf03241ed419aad4f74edab682 perf cs-etm: Use the recorded instruction size for A32 and A64
-e385fdcfd6d0e5201956fa0fe86c0021dc57b8b6 perf cs-etm: Mark branches that were not taken
-49794f632327e5696b2347ae6905ddde026ea7e4 perf cs-etm: Factor out final instruction sample synthesis
-b7a6f2c50bffa9e0732795d99e2fe19dfa434aaa perf cs-etm: Centralize branch sample synthesis checks
-9d3eee0645c1b2fb6c108b3f23d60ab66883d418 perf cs-etm: Classify exception calls using the exception packet
-9648f9fc3525b577811c94bacaae468473d9caad perf cs-etm: Synthesize exception entries separately from branches
-aea81058bbc1eac06a62945ec18c7cf7a25af53e perf tests: Check CoreSight IRQ entry and exit
-c3517f32fae58105f18fbd1c20ce7ba57a6b0a38 perf tests: Check CoreSight syscall entry and exit
-ba524f8fbc20c49a7322dadba4cfe59e15a6e40f perf tests: Check CoreSight abort entry and exit
-703110de6f993c50d375141e34f9dbe66b179bb3 perf tests: Check CoreSight emulated instruction entry and exit
-ac1232b600a570682819d1685b9bb0709bf50a94 perf dwarf-aux: Add die_is_compound_type() to handle C++ class types
-c64049fc6018db38aef0417e6a7b2768fcc912d0 perf dwarf-aux: Add C++ vtable helpers
-13a8d580433a3b72b10be34f0e26787fe5659d3c perf annotate: Resolve C++ virtual function calls in x86 insn tracking
-913b2a19392264afde8a2f536060c8bac82c6665 perf tests: Assign return value of ioctl in wp_modify test
-a6093b647e9470b20f2f4d529755ec65d3deef6f perf tests: Use TEST_ASSERT_EQUAL for all watchpoint tests
-e58fcd03a9122a27f80abbd6d4c933024cc4103f perf vendor events riscv: Add C-SKY C930 JSON file
-45876a58a3eeeba64cb049e507b26ce89c39b355 perf iostat: Preserve the port count when growing the list fails
-20861a6c5517e9ccc81fb1d48b58838d49bc08a2 perf iostat: Reject incomplete and out-of-range port strings
-9d7f641db546077f5d96beb2a9d25ebe5b421979 perf tools: do not call zfree() on uninitialized pointer
-ee8f08d46253b0479f48446f17b328aba2548af8 perf tools: do not call list_for_each_entry_safe() on uninitalized list
-59378b2f8acf7bc48a933c86fcbe2f1d24cd41ee perf tools: initialize and destroy error list in test__pmu_config_helpers()
-067825ac4351cfbedbd80571b82caf750949fe4d perf machine: Fix NULL deref in machine__is_lock_function()
-7389712adf34a5b376ff895c20b53a4a06ba07cf perf data: fix inverted strncmp() in has_kcore_dir()
-7c673b2aed687745d4ba60a19355a3f47a9e9d2e perf hist: Fix branch_info index for sample weight
-c5b5ba66b5776524cd3d45a05dd64424c62989a7 perf evsel: fix buffer offset when building the EPERM error string
-cc905a18a647a8e3ad42cd1596baa0e08fba26eb perf test: Add LBR call stack branch filter test
-7c81fdae6e05d060a822b365356e39e132e58294 perf libdw: Find the CU by iterating all CUs when aranges are missing
-c3991e42f58a3650d5f758d3bca676b050626ca6 perf dwarf-aux: Support DW_OP_addrx locations for global variables
-b24d65da95759ee5638c255f378843252eafcdca perf timechart: Fail IO recording when no syscall tracepoint is available
-a91337267e19d4276b901953794a289bed3277c4 perf iostat: Release the port list if command allocation fails
-3952b08e6de7d7d925c4827a36c5e16adfb359ad perf iostat: Do not compute interval deltas a second time
-99c98cb6f3df59fc7eb3933378ef039312c000b9 perf vendor events arm64: Fix typos in event descriptions
-294b096cafe17a58b5c49bc9300d24ae88b7ec85 perf vendor events arm64 AmpereOneX: Deprecate BPU_FLUSH_MEM_FAULT
-7936e77b52b99d92152160768a2da2c74750edd0 perf vendor events arm64: AmpereOne/AmpereOneX: Fix typos
-edd09316bd3784bcae2b3281a892700e272d5d40 perf vendor events amd: Fix a misspelled JSON key
-bcb9de7e1d9bd5f899656e003f1407dd12121bf3 perf test: Add per-test timeout support
-93a244911b301d020e1391aaf1bf4795f3563087 perf test: Improve JUnit XML schema compliance and completeness
-92545b64d718ff49a031fedf14d13633da87f7d9 perf test: Don't count mlock budget wait time towards test timeout
-4af65363b11fc4fe65fcb497f68bbe4f3e3a4d2c perf record: Do not fail with an exiting thread
-10eb6a6db5f5332c99bf93dcfb8f660359f628b6 perf jevents: Add support for NVIDIA Tegra410 UCF PMU aliasing
-458a33f5618cea1873213b956f928376cfdb34b3 perf jevents: Add support for NVIDIA Tegra410 PCIE PMU aliasing
-86ee08cc2bb00117549cd5d0de4ae05e36591d02 perf jevents: Add support for NVIDIA Tegra410 PCIE-TGT PMU aliasing
-af4fd99bbf63be260b7c0da4098d640193025ef1 perf jevents: Add support for NVIDIA Tegra410 CPU Memory Latency PMU aliasing
-98a3a883e6b557d417fbfe0d468d7170f46a602b perf jevents: Add support for NVIDIA Tegra410 C2C PMU aliasing
-1de8706aa07782c7f825f05bdfec2a58ab4bfff4 perf stat: Check merged PMU instance's cpumasks when skipping zero counts
-38539b1099923eeb9ef9ee5c6e842e9d8f7b1962 perf pmus: Treat both numbers of NVIDIA PCIe PMU names as suffix
-b425b0fb585442585cb5af3512fc0a4c15c5a02c perf tests: Skip zero sample IP in object-code reading test
-80d321ebe856e25d671087c24da481f69e71b99b perf c2c: Fix top-level histogram ownership check
-d4904aa0e6dc478ebeec10fb32a01f919583bcb4 perf c2c: Show memory region in the per-cacheline view
-3d800510bb771b78179194fa8f63b14512d6ed84 perf c2c: Show all memory regions in the region column
-4772a284387e44d5166361f4fb26e7abca81294c perf c2c: Rename "Region" column to "Range" for consistency
-a1c3b14c28ebfa79dd56e2743c2fbad0c02a7146 perf python: Set up callchain parameters for sessions
-bad46fd29c6bf4eaa9c056202a87cc4b6c5001b4 tools build: Add explicitly sequenced -lzstd to libbfd feature fallback
-629bad3f296464b4dd5dc6e795e2ccc22578848f perf build: Add explicitly sequenced -lzstd to libbfd feature fallback
-f1c9bceb97d0cc3080fc9176e55be72fc5b35fd6 bpftool: Add explicitly sequenced -lzstd to libbfd feature fallback
-884925b29043e20edaadd95e28fa01197ee8d2a8 objtool: Add explicitly sequenced -lzstd to libopcodes fallback
-b70cace30c2f47f42c957a71c660e294c1ad0a7c perf vendor events amd: Add Zen 6 data fabric events
-d12263b565a1ceb21a788503006281f6f34c9b8f perf vendor events amd: Add Zen 6 data fabric metrics
-ff1934963545301d1a30b3fe112263d46b143f12 perf vendor events amd: Remove "PerPkg" from Zen 6 memory controller metrics
-505cd7aea8ea681eaa8fd306db8b5a2a38a83b2d perf test task-exit: Fix POLLHUP busy-loop race waiting for SIGCHLD
-456af84ed927d9c8a01a77c5b3a6293d4a376f47 perf test switch-tracking: Fix hybrid cpu-cycles and spin timing
-d5b90f5f7fc12c824a2baa66896678f5b34289d2 perf session: Fix minimum event size for PERF_RECORD_CALLCHAIN_DEFERRED
-17d110d8aad5cb6740ac825b8e6d2765f917a50f perf evsel: Add bounds check for PERF_RECORD_CALLCHAIN_DEFERRED ips array
-435bd18c2c1967e156d668996cdb36df4c2a9d7f perf dso: Handle trailing zeros symmetrically in dso__build_id_equal()
-31fa6010e5c0a28500a25aaec3a0ec1dcf78b3f5 perf maps: Check map__start_cmp() in __maps__insert()
-fb9e39e4c17865ee5b917224521d59c915972a57 perf inject: Use perf_tool__init() for --vm-time-correlation
-0ce6cf53db5b695950ec5dee686a396b5684cdb2 perf inject: Set ordering_requires_timestamps before creating session
-e8b3879165c74999b15e918b14ece7564cb09c59 perf session: Check lbr_stack for NULL in callchain__lbr_callstack_printf()
-78dec0df592e283c74852914ea00182d29650ccd perf machine: Fix NULL deref on allocation failure in __machine__findnew_thread()
-77f6e7e843be00a1ede9bfcaf3775c77abf0caf9 perf threads: Avoid table->lock self-deadlock in threads__for_each_thread()
-208189f598977db93105d520e3a7fd2db0e20d96 perf map_browser: Fix browser index heap corruption by computing on demand
-1324aa051bedbcebc3918bfd838a4413c6e87a19 perf machine: Protect machines->guests rbtree with a rw_semaphore
-c2f72d5da84f974405e34b0c3a37bd5e0f10efa3 perf vdso: Constify dso parameter in dso__is_vdso()
-80384a7d0dc3871936a9c69a78a52511857e22dd perf map_symbol: Add struct dso_symbol and use for parent symbols
-86f05ca92346af64f324607b6afe8e56631bcf2f perf db-export: Store symbol database IDs in a hashmap
-5381722abc1e8e826c30444a72e74ba9c987e170 perf bench internals: Add symbols benchmark
-dcd30ee5bfb7141629598953f8bdc67406a92f00 perf bench internals: Add maps benchmark
-b7ff10b9ddec8da75304c40fe4abf1ee4f9f0a43 perf demangle: Add fast-path prefix checks for Rust and Java demanglers
-5494e10d6bcf20a298e50e641c6830cc4be5befe perf call-path: Use struct dso_symbol to retain symbol DSO lifetimes
-52e6c6c53b7a9e105b05e072b7d4669cec6f3b55 perf annotate: Move struct annotation to a hashmap and remove symbol_conf.priv_size
-5a748378e153ae84418a29c772008095363e6c6e perf symbol-elf: Cache ELF program/section headers and defer symbol name lookup
-321eae8603c76a6ec4eafda387c7af5766c0e2c9 perf jvmti: Link the agent with EXTRA_CFLAGS
-8b2a5914cdbf55d42ecdaa961248d486b39f61f3 perf parse-events: Don't report unreadable tracepoint globs as unknown
-16f777d0f1dd19f5cb2d377b508bd406772eb8c2 perf parse-events: default data breakpoints to any size on RISC-V
-9ab9e90a8b3f7657db8c99be1c7b5c9178639f9b libperf: Handle an evsel without an fd array in enable/disable
-454a64057e57d2116ab73f28fcb4714bfcd63b67 perf hist: Don't update the map of a hist entry to a NULL map
-61ec01c51dd057214a13512e2b752495f567bc52 tools build: Fix version-ge3 and version-lt3 for <3-part versions
-57c8c2d3aa57e5ceb701c1ab80d342498acaa5ee perf build: Sync bpf_skel.mak get_sys_includes with selftests/bpf
-63bdd143c589055bfa4395ccbd414773969e795d perf build: Support building BPF skeletons with bpf-gcc
-5aa34144027f5838c49d58b68efdf79c2d5291b1 perf test make: Reuse Makefile.feature for libbfd and llvm probes
-dde5ebd423d2fb428403df2aad3794df487d2773 perf test make: Add BPF skeleton build tests for clang and bpf-gcc
-1f922d16cdc0cb43e0d064131f4609481bac4833 perf trace: guard free(new_filter) to avoid double-free on OOM
-bb27ddbaee56536fb8df0a24f07b526766dfe131 perf trace: propagate evsel__set_filter() error in trace__expand_filter()
-b4e89abfbac54df8f4580923339ee2fb733bf93e compiler-context-analysis: Avoid unused parameter warning in _context_unsafe_alias()
-bed0673e839c321f6f3aefdc6a12a09cfafd2a11 tools headers compiler: Synchronize compiler_types.h with the kernel sources
-004dbcad368f614d289ae632f189ac45ee0bbad5 tools headers: Synchronize linux/compiler-context-analysis.h with the kernel sources
-48aec20654c5ae1523c071b92864618d178e6f98 perf mutex: Use kernel style compiler-context-analysis.h annotations
-3219678599331f2c98721889a57a279cfab835e7 perf build: Enable context analysis and Clang thread-safety flags
-9c00c0aa89d6b09301bd2dcc342ab3d4883e49e0 perf comm: Add __guarded_by annotations to struct comm_strs
-f7c392e55b8bba1827929ebb82db4cae9822825c perf vdso: Fix unlocked __dsos__add() and race in __machine__addnew_vdso()
-6dba64c84a8a7b29c969364989271dec6c0bce1d perf dsos: Skip BPF and OOL DSOs in dsos__find_kernel_dso()
-0426d9006393c7000aadd31e5001bd69f51b2bd1 perf dsos: Ensure DSOs in auxtrace, machine, and symbol are in dsos
-bf02eb33e1ef161d9f86877ae8344744e8462f35 perf dso: Pass dso_data to close_data_fd() and dso__list_del()
-8b8f430fabc6c25259920a01bb3dcce432ce0ade perf dso: Use DEFINE_MUTEX for dso__data_open_lock
-0d192a06df4f9681cabe70c404e81d4ac86a051b perf dsos: Use read lock fast path in dsos__findnew_id()
-4298edda62636835877fdc3dfbab874c59fa6f07 perf dso: Expand context analysis annotations
-c5bf217b009b585c77a6dbbff63e7530c46fdb84 perf thread: Expand context analysis annotations to threads and namespaces_lock
-c3ae8e77a921f1de0d63e3f875925ffe54492a1f perf intel-tpebs: Fix race in tpebs_stop() and tpebs_cmd.out fd handling
-93ba950935081eaa1565d0742cc9d0464ec77d26 perf intel-tpebs: Use DEFINE_MUTEX for tpebs_mtx and add lock annotations
-0066e971785118241ac91c4da6bc0135b3c5ce0b perf config: Add __guarded_by and __must_hold annotations
-33f4d6b71549565c0cbcb9743751cb67be4e824c perf env: Add __guarded_by and __must_hold annotations
-1b080b429e783cd2c5c7227dcf648fd15fde8c64 perf maps: Remove unused maps__load_first()
-877c06d842ee153652f411f3c34a21fbb4ab2e3f perf maps: Fix map index lookup fallback and removal
-b70d66bce1fb1d19480e1810ed07133745f15432 perf maps: Add context analysis annotations
-29341714f5f6ea7071885193b82e91d54da8d3a8 perf machine: Hold machines->lock for remaining guests rbtree accesses
-eb79d2fbc230d41b009e49f20671303c6efbd946 perf machine: Add __guarded_by annotation to machines->guests
-4b4edc3982cc6e9c23914cbe3896323f188e9a72 perf kmem: Fix alloc_func_regex leak on error in build_alloc_func_list()
-dc36ce3a64986eac267648a1b859422c00bf001c perf maps: Add tail fast-path check in first_ending_after()
-97bff6ebf38a16e5dd081d149795be2c5821c534 perf symbol: Convert map__for_each_symbol() to callback-based iteration
-7e114849faf2693891eef38c98970a69878f245c perf symbol: Use callback iteration instead of open-coded symbol loops
-73ffb62041a1cb0998fae868b71da9afda83f6f8 perf symbol: Switch backing storage from rbtree to struct symbols array
-fc2a6c40b0f7d0417e6f548b5113ac2db00580e7 perf symbol: Replace qsort() with natural-run merge sort
-2ea09b93b4ca61c1ee0840837a48bc84f2c6c122 perf bpf_counter: Say why the perf_event_attr map can't be used
-964e8b1c9c795982886a6778cb0cd73c901ca4ca perf dso: Stay in perf's mount namespace for cached debuginfo
-adbb9859d5bb65b60f9dc4aa50eb2bb539b9107e perf trace: free filter_pids entries in trace__exit()
-ceedab4aa52832a32c7a7e8ffe493004db61450d perf parse-events: free partially copied terms if term cloning fails
-5a0dbcab297dbf4b21a2b5bfb495940f22b838f7 perf docs: Correct JIT_CODE_UNWINDING_INFO specification
-e929147f422afdc45cf685859652490de6fe656b perf annotate: fix annotate crash for fused instructions
-0228a8013de2da12aead79266f2de473ee063e14 perf stat: Start tool events when enable_on_exec is used
-d75808230021638025fe7dd85e77789d07a328ac perf vendor events intel: Add diamondrapids v1.00 events
-9885e1fcdea83a1a1644fa0fd0abe08f5554cd44 perf vendor events intel: Update lunarlake events from 1.26 to 1.27
-f6582055c439eafd8175c1f5160ddc76779597ea perf vendor events intel: Update novalake events from 1.04 to 1.05
-e21e2bb342de481a07d79e3689e30e006de7c7f9 libperf mmap: Arm64: fix transposed reads of counters 12 and 13
-db211a32696115c27d389e708925102403aa0223 perf symbols: Split out name-independent duplicate symbol selection
-cc25994488fbe003b4f8585dd41a411c0d1d085d perf symbols: Point to the symbol name instead of embedding it
-c8c4b74cabee7cc1985be4054144e3a6dfba9b50 perf symbols: Add lazy symbol names
-6fc702914d0ca5df6ed344e92d2d3c41a18c5dd9 perf script: Add --lazy-load-symbols to load symbol names lazily
-4bbdda66fc6e7c561777a65e3632171447f6490b perf report/top: Add --lazy-load-symbols
-990aa017cf376f9fb96aa7b4fb41a0e76513ca86 perf test: Add lazy symbol loading unit tests
-801c7c455acfcf876ef7aeaf736e9b3a44864a11 perf test: Add lazy symbol loading shell tests
-cf8d4a3e4ac8423b67874aa203a45e39db53c3e7 perf build: Stub out __guarded_by() on older Clang versions
-756147015ae6723549011f42414368e5d7d52a53 perf cs-etm: Initialize the Thumb instruction buffer
-809dfac3d3c6a0a9b57fb9b1f9c06601d4bf1380 perf kvm: Fix RISC-V VM-exit duration accounting
-8ddc64899fc52d6a044d091f1d67559544a2aa1a perf tools: Stop using the deprecated argparse.FileType
-95d5478ce768224283989746dcc358b44eaa273c perf timechart: Add a --live mode to the TUI
-0bccbe068282e5cb060002b67a16d636a058dd70 perf test: Test perf timechart --live
-6c21f9c1d32a6907b5717721ce8d9f58670daba0 perf test: Fix race in "Event re-armed with PERF_EVENT_IOC_REFRESH"
-892fa2fe792e7c6b66883438f271a49e132d4339 perf vendor events arm64 AmpereOneX: Fix misspelled PublicDescription keys
-4f98deea8b745b0772f5b3669584314662114527 perf jevents: Fail the build on a key the tables may not carry
-6dcfc1736ab3d7f1f35f279261f46d077cca7a06 perf/build: Include linux/string.h by jitdump.c for strlcpy()
-72e2550b35cd0f003644a60658bc6ddeb7bb7868 perf cs-etm: Use the packet instruction size for stack events
-9dbcd8acaa2058ec78cd5dab27de9cce9ec936dd perf cs-etm: Check frontend instruction reads
-998b40845d4fe827ff57e46e8951a368c6719666 perf vendor events powerpc: Fix misspellings in the power tables
-b61fe349f7e366b4a257bec42c42173f369cf9f9 perf vendor events intel: Fix misspellings in the Intel model tables
-a6e69f70b65b2dde57c49af1e0af801cabfe1b2f perf vendor events amd: Fix a misspelling in the amdzen3 table
-4a7008f739a30ee4c22d9f21af362a5128f2628d Merge tag 'perf-tools-fixes-for-v7.4-1-2026-11-22' into perf-tools-next
-4db7613da8f669a46ada12503a76ba234630a5a2 perf cs-etm: Fix nVHE per-thread decoding
-ea674bdc2352edbfc33a35c1305f8e2f7bd4820c perf cs-etm: Warn for invalid timestamp option
-729dfb265a2de5675c125fecaea8522ad907a163 perf cs-etm: Turn on context packet timestamps in per-thread mode
-7132969625a8626baea819718de174c054a0ada1 perf cs-etm: Use per-CPU queues for per-thread mode
-74445b973ef43f8381007381a8ddf5fb0cf58c43 perf test: cs-etm: Increase window size in disassembly test
-5621af5adb4e6e9c968ca0dc5c4f905e07088ac9 perf cs-etm: Don't drop previous target for kernel samples
-71b2888b74b5ff60ea80677263d0bedd3eb94aa2 perf python: Expose sample instruction length
-5d5587a01abb467c76967e1bac2f7f6913392694 perf cs-etm: Use instruction length in disassembly script
-84b1e4ad24f0f6f2cc3e80f36f83aed3cfd16d03 perf cs-etm: Increase default timestamp generation period
-11d7f918c7a293895e7330f5cb7be4db1c3612bd perf auxtrace: Turn Intel BTS snapshot search into a generic one
-c18b71c009e6da6b3facb1b9fd0753bded3aebbf perf arm-spe: Use generic snapshot search
-6de19d61c31a7f45c3ef8578e36e29909790f38f perf auxtrace: intel-pt: Use common snapshot pointer fixup
-d5c7be392f3d6b7b2c35300461c2e3489c4a3409 perf cs-etm: Queue partial AUX records
-bea9a3513a7767909fa1609696c61c2c58370910 perf cs-etm: Don't print missing buffers in snapshot mode
-4a95400347060d79ff1b65b6e9ee73830e147ad3 perf auxtrace: cs-etm: Capture wrapped snapshots
-0ef32e8e82dba8a54eb95fd1bb8831c5ae0fe6fc perf test: Allow infinite named_thread loops
-da5bae81eeac95c9ceb03d09a1f09c21bbd5ad3b perf test: cs-etm: Add test for per-thread mode
-5dd61b9b623c12fbd9195f94bcbd50553aeaa2a4 perf test: cs-etm: Test multiple per-thread threads
-ab0529d28c646991a8523f119383f457437ae3ca perf test: cs-etm: Increase snapshot size
-a3a7201aa5f1998de264b9df77d5a66bef5755c8 perf bpf_counter: Fix the 32-bit build
-03489c8b34d6127fb0145a1bbe20bc12f179ed4b perf kvm: Don't pass an ERR_PTR to perf_session__delete()
-419442c00c667d33e27db4fef9733fa966e6a149 perf kvm: Don't create an empty perf.data in live mode
-160549b071570f5d289990d3d4a5622c79cba6c3 perf tools: Add HEADER_BOOT_ID feature
-46e9c25f8113814366d14be516cf3004599486d4 perf tools: Add perf_env__is_same_boot()
-284bb5d02847bb3aedb52858897447537930a392 perf tools: Add nsinfo__new_thread() to track tid
-c6cccefd3999c1f636dd710f543ed5fc689d1387 perf tools: Add lock to struct nsinfo
-3573ea4b1b0bf5f465053b0edda15ea6ed7bca88 perf tools: Defer /proc lookup until nsinfo is used
-5d97d411b1a236b1291eb270d826f0d2cea98ec0 perf tools: Verify thread status and mount namespace inode
-a6dae0dbd04b897089ba72058329715677dc1472 perf tools: Check thread liveness when accessing /proc
-41e4fca92fed0940da45d18a46af77a1984b399c perf tools: Export filename__read_build_id_ns()
-a453b47dc0d6b9fb9329cb486f624817b7c86534 perf tools: Only enter mount namespace if necessary
-c380b1d148cd442ae0430b97a9d4df676529660d perf tools: Scope mount namespace entry in dso__load()
-316fdb2d4ed172316923794f91dc9cd2b44bebfd perf tests: Add namespace, nsinfo, and boot ID tests
-4597a74490c8ca1e610489cc88c94b3b72d491b2 perf build: Link the GTK UI with EXTRA_CFLAGS
-af4d78041bf6733d7288cf3403b9532f7911a21e perf annotate: Print the stats where the counters are final
-035fab248c4ebc2547b0f18c47b8d30059b3c40f perf build: Record the features checked outside FEATURE_TESTS
-a8ccf795570dac809537fd9e36ed2394b256d569 perf annotate-x86: Record immediates in a 64-bit field
-e0527b3400e94ed93bab0818ae4e0db72a458af9 perf annotate-x86: Parse movabs like a mov
-cd8654159ffa14e2beeda16ca04254f883e05c02 perf annotate-data: Count flexible array accesses for the whole struct
-f60e11682d6628501fa2c7ff3dadaa445d5d9a22 perf test: Exercise DW_OP_addrx global variables
-c34dd49a83c5faa1a59800b5da66feeede5512a1 perf test: Exercise the flexible array member path
-a036af7dce0ffc757985135789eeac3aa4dfbfd4 perf test: Exercise data type resolution from a register
-eeaf59b0358d8c5ae952f0d4e0f17a6aa19826b9 perf test: Exercise the annotate stats output
-0f409aa8ab68e3075e3cc547765dd4a7ca9b3904 perf test: Fix the Intel PT virtual LBR check
-12a666302b6f9083f39a991ef621c486ceccd2ff perf test: Drop samples without an IP in the dlfilter test
-db9eea19b4e86a174b68f31d348ecc545c9fd50a perf test: Skip the LBR inline unwinding check when unsupported
-cbbb9b92ee233c2a11990a53a5605d6a27415e8d perf test: Skip the trace summary BPF tests without kernel BTF
-b68eed3c1389287d4ed0372c0e39cc09af9be550 perf test: Avoid online CPUs in the offline stat test
-380b5bd2947a3de482822d1ed91aa72073c0b6ad perf scripts: Add a coverage harness for perf
-40534cf3310f36b2657cbd6aec84fae359887a3f perf scripts: Add a coverage table
-17236b890d307e0eb78808b84fb1835419fa7139 perf jevents: Store raw bytes in BigCString instead of C-escaped strings
-883fe98885522a917f3d2790207d5411e415ff73 perf jevents: Sort BigCString entries alphabetically
-d1f47134be592d49f7009b2e6a9014911d92af59 perf jevents: Store PMU names as string literals in struct pmu_table_entry
-e3e53ca39058ca63b84872a4dc23c0ef4584dedb perf jevents: Encapsulate big_c_string lookups behind pmu_events__get_string()
-b229ae531a039e9ad17a3020eb706ae9373a4c53 perf jevents: Add block-indexed string packing and --compress=zlib
-d5336745ba8c1f1d2518304f678557f59c10b0a1 perf jevents: Add --compress=lzma block compression backend
-7fb035d00806f29c23b6284dcbb56dfe0aab74b0 perf jevents: Add --compress=zstd block compression backend
-b80c52a7aa9dc1d21e607002e7a6bd612f5b061a perf build: Enable jevents string compression when available
-a3ea57d8e507e6ec19282d6f44aee95d17e3a0bb perf jevents: Scope metricgroup descriptions to struct pmu_metrics_table
-ffee7d6a1c5d74ac2d6eb93f30faee5d2ee5cd12 perf tests pmu-events: Test metricgroup descriptions and concurrent lookups
-22f7d78dc87e43ff4f7c03d23f46f49692c41ad0 perf build: Default JEVENTS_ARCH to all
-243d1d0f76d15df22b58f46f3cdc24f6905dcdf8 perf disasm powerpc: Don't use a string literal as the instruction name
-e2bb6cf84a12208b293607fe5466786f78694365 perf disasm powerpc: handle Power10 prefixed instruction continuation lines
-57d47c3510090b6c13cc2fba83174d1c6d370ef7 perf kmem: Use the allocation order when matching page frees
-b1d355978b97542f3a455dc892c510298f073589 perf tests top: Pin the ring buffer size
-d014a4ec75ed7dd24a0332b821de6e80c1961219 perf tests sched: Exercise the sched views and options
-45a27fc1c695a52feb0a0fe3cab41fecafb27834 perf tests help: Add a basic perf help test
-a9afbb867b5491ed7d5fa39bc4862166d33effaa perf tests config: Exercise the config file and list options
-e7f725ae9fd7d143027d9359583ba8840b253516 perf tests script: Exercise the list, fields and dump options
-c7c0e7eb69c0263168952fe219c9d7e23afe6083 perf tests sort: Exercise the report and diff sort keys
-83cb50b0e2b3a704b04f46b42231d4e5f8d87585 perf tests diff: Exercise the output options
-0747b4a33f71e5b4ee283d338588beb253e1c3f2 perf tests annotate: Exercise the output and filter options
-e575ca0ff53fcca07b2a3fb846abfda6300d00a9 perf tests report: Exercise the output and format options
-4ffd62b8ae0ee636251e9df327ef906b1bbe6587 perf tests record: Exercise more record options
-5b4395338f2e62029658372bd2cb3e3af91ce1a5 perf tests trace: Exercise the tracing options
-2035fbab5d67c5fed2358c70d97075b7f20b1e46 perf tests timechart: Exercise the report options
-e4aa77d35c0201db4c7a85ef1d7c07400a8f8aff perf tests kmem: Add a basic perf kmem test
-923b4a943038dafdc4a9ac6ed5ce4239fa7ecab9 perf tests bench: Add smoke tests for perf bench
-24d0d91d0940ce1ab2d6a535f875ee436b0427f8 perf tests lock: Exercise perf lock report and info
-cafd82fdaf12e2480cf1899c112cb2a221ed91f9 perf tests probe: Exercise the variable and line listing
-e57cc9f841e28691140eea853c5e5b1bc244bfb4 perf tests report: Exercise the TUI browsers
-7d4009768916bf6c9cc025da0b6158a00aa6f522 perf build: Do not print PERF_VERSION with make -s
-46f0c6e1cb2409d80b656ffac70158c181e533d1 perf symbol: Fix symbols__fixup_end() for equal-start zero-sized aliases
-8f4507ce33bfd1f8317b0c4ab627887e06e9e893 perf symbol: Drop num_by_name and sorted_by_name from struct symbols
-db4dba63e03557490f8ca099a2e3b8ae2a85e5f4 perf symbol: Replace sorted boolean with sorted_cnt prefix length
-9df6fb3c03054684db7d2c1400e882e1c547bed5 perf symbol: Add secondary sorted run for dso__insert_symbol()
-e9d37590e24bbe94211eecb112001405d42fb066 perf test symbols: Add sorted insertion and equal-start alias tests
-81a3cbd4a22f354761a546e37264543df82fb827 perf threads: Don't resurrect removed threads in last_match
-59322e251f5976bdd64fc7ffbebb58b4e3a12ff8 perf stat: Skip per-pkg secondary CPUs after computing deltas
-fe80dc9bb3242c9405c66be3193c7be7276ddfab perf metricgroup: Fix realloc() leaks in resolve_metric() and __add_metric()
-114463420e8acafacaecc4f8caf15d544c3801c8 perf pmu: Free alias on error paths in perf_pmu__new_alias()
-77c7cd77d175af59dfb701787074f950b2e9b889 perf build: Do not use the mypy cache
-0c5b14dd4501568d92fe5b61402f2f4b7089f35c perf evsel: Add missing bounds checks in __evsel__parse_sample()
-668cb38260dc60da7a3cae3726d142aed05bdbe3 perf machine: Fix leak when creating host kernel maps fails
-6835187e76faffb5b4400d723730d5ddfc7d8bc6 perf synthetic-events: Fix race on DSO build IDs when synthesizing
-31f19274454da5d7153c8559b0763d35382614f7 perf bench synthesize: Initialize symbols so build IDs can be read
-273241f38d4e756485b200eefc314bc238da95b7 tools headers UAPI: Synchronize linux/fs.h with the kernel sources
-e9d7bddd7e9bca8c39046fa95e2cdf48d487bd86 perf synthetic-events: Use PROCMAP_QUERY to synthesize mmap events
-4931f6f1f1f0506ab031b622d701028c6d0ce49b perf bench synthesize: Add --procmap-query option
-a8f12b3d8ab070014eb2908791e52381ddeff077 perf test: Add test comparing PROCMAP_QUERY and /proc/pid/maps synthesis
-46e5aa8b2960f93eeed2335c4b4636caab50e136 perf jevents: Map cpu_lowpower unit and handle uppercase 0X hex values
-9d673fc48d5268e9b195956200982f5c57f088f4 perf pmu-events: Fix Simplify() and Equals() bugs in metric.py
-e2a0f176b14732dbe7cc2f4d9b0698a1c93045b5 perf pmu-events: Remove 0 * slots simplification exception in metric.py
-52ff09622428730f4383c83dbc96a29b7596561e perf vendor events intel: Update alderlake events and TMA metrics to 5.32
-2fc2faedd0209c78b148a98e66bd3dc6087a0ef0 perf vendor events intel: Update alderlaken events and metrics
-12d6e998f1d4034c6836eec2b6a10b7fd5571ec8 perf vendor events intel: Update arrowlake events and TMA metrics to 5.32
-8c5afab80c6aa44403ea00f1fbca971b2c4472f4 perf vendor events intel: Update broadwell events and TMA metrics to 5.32
-514aa765363aa7c30df635106d40416ff6b9b90e perf vendor events intel: Update broadwellde metrics to TMA 5.32
-1673be27bbc41674354ffae328c36ee2f94c1ddd perf vendor events intel: Update broadwellx events and TMA metrics to 5.32
-91dee579ce0f0aa6a8cc7ffc4284fff4792accb7 perf vendor events intel: Update cascadelakex events and TMA metrics to 5.32
-c13406420319a3dff029a28f9c77efab9a5e7fc9 perf vendor events intel: Update clearwaterforest events and metrics
-e3355b9224d1373ae0a01bc23e63324622a1f400 perf vendor events intel: Add diamondrapids TMA 5.32 metrics and update events
-023f5a3768c46dbd5fd24313127410dc97347f63 perf vendor events intel: Update elkhartlake events
-af31f34b0c00e9fbf516eb1cacda10704c786294 perf vendor events intel: Update emeraldrapids events to 1.26 and TMA metrics to 5.32
-54de2bb144730b74bc4c35ecaa18a053ba252ad4 perf vendor events intel: Update grandridge events and metrics
-49a83296e9a7e7a2d3d848f6fa39e15b226c06e3 perf vendor events intel: Update graniterapids events and TMA metrics to 5.32
-e3c9e988d562e927f2b1f6920d37cc79882a79af perf vendor events intel: Update haswell events and TMA metrics to 5.32
-673828201d42712007e970bc1408e7f06996dbca perf vendor events intel: Update haswellx events and TMA metrics to 5.32
-45745f02319d4690a905132e6fc3ccb79d769a72 perf vendor events intel: Update icelake events and TMA metrics to 5.32
-e3808df3f9bd5e184c3c40974bf0e7303dbd1abb perf vendor events intel: Update icelakex events and TMA metrics to 5.32
-0433462f0016b1577da9d0f438f883aed0e044a0 perf vendor events intel: Update ivybridge metrics to TMA 5.32
-688cfe8c1d8fc9af6d5418151cd2b437a855e847 perf vendor events intel: Update ivytown events and TMA metrics to 5.32
-e81c84ec998848fd9a55a0655414d074fe1dcaf7 perf vendor events intel: Update jaketown events and TMA metrics to 5.32
-a9a4d97fe0a79e758c74e3fe65f85129b043b49e perf vendor events intel: Update knightslanding events
-7dc83649c34454be36ebda30c88bed4cc0cfd7fd perf vendor events intel: Update lunarlake events and TMA metrics to 5.32
-47c293060e2c47235198bd9647f0e25d1ec35eca perf vendor events intel: Update meteorlake events and TMA metrics to 5.32
-5ece2a7ac5ee41e6df5e7d9d82dde7d64dc11bba perf vendor events intel: Update novalake events
-d1e9755b8c37fc55c2dc1e6bbe9d3b62d27a95ea perf vendor events intel: Update pantherlake events
-f98ead52aa260f7079dc13d0c389744b2918c126 perf vendor events intel: Update rocketlake events and TMA metrics to 5.32
-6e883e6f2e4d2aa281065d3320bfbf58c103b6e4 perf vendor events intel: Update sandybridge metrics to TMA 5.32
-0752e60a0fc77d40d33c68cc99eb62a5a49534e7 perf vendor events intel: Update sapphirerapids events to 1.41 and TMA metrics to 5.32
-e016826f8283d8e515950d76d43b0b0e6ef25ee2 perf vendor events intel: Update sierraforest events and metrics
-668861453e9a3b0318884f551027925e0f46f6cc perf vendor events intel: Update skylake events and TMA metrics to 5.32
-5b09a4ef993007c17fea2bcb84c4a3a3c5aee416 perf vendor events intel: Update skylakex events and TMA metrics to 5.32
-4a708be25615ccbfa9035e134aadd6243c5b32c9 perf vendor events intel: Update snowridgex events
-59bee57f28e437087be69807e942eddb7614ebf1 perf vendor events intel: Update tigerlake events and TMA metrics to 5.32
-5526b90b4f3b35c52f808ef462919c874f53673b perf bpf-filter: Fix bpf_link leak by using PERF_EVENT_IOC_SET_BPF
-2b824bad149dd5e70b15a35db355db130c0e7df4 perf python: Accept events larger than union perf_event
-a6df41595ca04cb32379a15fe9a11ce04258ae11 perf test: Use inclusive terminology in perftool-testsuite
-d9d34c8a9ee0657dbb2b394dc3f574a35ea33633 perf test: Fix relative path for 'stderr-allowlist.txt'
-7d7be69e9ebbf1209a99419d19deedbf955e2796 perf test: Use absolute paths in common/settings.sh
-5160052ee8123569e7c8a12487e394f4a934fe28 perf test: Normalize non-zero return in print_overall_results()
-d36948b1d717800969975677726e70b68416ff80 perf test: Narrow test filter in test_test_junit_output.sh
-f2b0d0f6b1b60c89d9b833fc5ca30431c99e9aa8 perf test: Install shell/common/*.sh and base_report/*.txt non-executable
-2dccf7e951386fd74b2fcf14a6e5f169a27025f2 perf test: Lower mlock budget skip messages to pr_debug3
-97945701a066be58701aff910e16a623e395e6f0 perf test: Match subtest descriptions in perf test list
-c002346129df59ac7ba0a2d1f733756e235ae7f6 perf test: Track needs_mlock per test case
-17462c6d0c5ccb4ebebd4d4fabedb01ed02a5093 perf test: Track last printed suite across test passes
-320ad3e15274d54d6c8cbcbb78294a8681739826 perf tests: Create a structure for shell tests
-e9d7cbfb07402cd2968d3a4ee385db4287a9ace4 perf test: Free dynamically allocated script test suites on exit
-6657795e7871cf4a02b1a09867a54f66326c56b5 perf test: Auto-create temporary run directory in common/settings.sh
-72c3e6af8e707317c7dd4dd8b079f04c3c4ff2fc perf test: Check root privileges in base_probe test scripts
-23f5c271df69c656bf475c87b7a75b69c8731f6c perf test: Split base_report into self-contained component subtests
-3dc5484d7309f69647db289939896fe08248ae00 perf test: Remove perftool-testsuite drivers
-9ba186b537013e0a148b265a86737507110bf3db perf test: Install tests/shell/lib/*.json in install-tests
-7f3a16eb23f354db8e6bc5830f2389606338ea1b perf test: Define host metadata variables in common/settings.sh
-39efec36b7221181584b0125c54f15183b36c741 perf build: Track dlfilter compiler and linker flags instead of FORCE
-16660006a7403b5bb2cd2778447bbe85fe6db4a0 perf pmu-events: Ignore backup and non-event JSON files in metric.py
-2937df2a860ccba8b6b0e755464823d08389cc25 perf jevents: Replace ftw() with in-memory tree map and ignore backups
-7c0c8c53eaccac960ab057f9b20d1e8366f2ec99 perf jevents: Support --gen-dir/--gen-manifest overlay
-112d990b7c283e95e41621608c62298f62b590db perf build: Avoid copying pmu-events JSON files into OUTPUT
-1a97ac275e1e4cf462382b8948e9ff52d96e4ddf perf pmu-events: Scope LoadEvents() via mapfile.csv and reset state
-95fbc0b5e5d1e27577b41b5c7c496a3f734d508e perf pmu-events: Add --output-dir batch mode to metric generators
-5a5e47ac29124afa9ad54fbf71d5430d0b338084 perf build: Batch metric JSON generation in pmu-events/Build
-9c875141df0671e15bfa196dcd1a50c674709921 perf build: Run pmu-events tests in parallel with jevents.py
-861bf1c5863296e736daacd42ba7c0589577c28d perf build: Depend on lib*-headers instead of archives in prepare
-210a810a434331dd9ce62461c685c47f1c5f5eaa perf tests make: Only run shellcheck, mypy and pylint in pure builds
-46c0126fe6419f73522b3eda305a7b994d1ce988 perf inject: Don't truncate --known-build-ids ids to 10 bytes
-6f76541dcad6a0d09bb31b5b74c821acb6f25a0d perf tests data: Archive a userspace workload recording
-f3fe85d0caaae0e475360e31ebd9d83e721b5bc4 perf tests data: Check build-id cache missing entries
-712e0cdde6b4f1dfdd2e4f61605f26149002d09a perf tests data: Purge an isolated build-id cache
-f20ed6f0a6b8c6c2454771960961260917511eb5 perf tests data: Verify buildid-list with-hits filtering
-6f160dd8022475205397fb6460c3666273ed8a5a perf tests data: List kernel map build ids
-ab0646b3d28cc6bd0bb6ca7206e0675c21185a7f perf tests data: Inject build ids into a recording
-20e4a6a8b2389d6b4a37911263713684f8da872e perf tests data: Override injected build ids from a list
-f3ea12f38600e1dd98ccfe764a67241637bed213 perf tests: Check perf list options
-bd3a77e2f78f8d324eeca63a55a17c5a4ba89de0 perf annotate-data: Skip the standalone lock prefix line
-7eeb53e299166b85d07ce89ed733485a134a809e perf annotate: Guard the code-with-type setup in symbol__annotate_fprintf2()
-abe2ddb5daa32841b3560f07b8e8da34bf8dab1a perf annotate: Pass the annotated map_symbol to the data type resolution
-fa2e9e0dc1aa2df3815889cea0307bf73abc50a7 perf vendor events arm64: Fix Tegra410 load average latency
-a62bbc1d27d5a2c0a6814307f55ee82a865c416f perf doc: Only warn about missing man page tools when installing
-8b2841121e9c8b4a69d4e2c2527a287c95ee7453 libperf evlist: Update group leader and nr_members in perf_evlist__remove()
-280e53a980e89ca1c3d3d20d3aa3592ae6e1af39 perf script: Keep exited threads for off-cpu events
-916894832f20b2d6b2892f5cd573d07ed5e0c826 perf regs: Add alpha support
-7f095a28d8cb4de97987ad3c09c1857aeae88b58 perf symbol: Use dso__named_symbols() in dso__next_symbol_by_name()
-1cab8c4e2a0dfc57d03c8e6247d120c0bdd8ab87 perf callchain: Return cumulative hits from decay_callchain_node()
-439b93f8b2481dcf2233052dcc01f2dec7c47f01 perf callchain: Fix RC_CHK comparison and make equal-hit tie-breaking deterministic
-ca138f9ce51eafbd1b50d5f353661f5eb8ee763e perf test lazy_load_symbols: Normalize vDSO temp path in report diff
-3a74752c881034932730cad4b8cef08a8fa4f2ea perf disasm: Fix NULL dereference in lock__parse() error path
-19b2ce39b6e99165aaec60dabd28c46263fe10e6 perf disasm: Avoid storing cross-DSO symbol pointers in ins_operands
-6305d101faabfc42583cc65d4e7771dac3727b04 perf thread: Keep addr_location alive across dso__data_read_offset() in thread__memcpy()
-d83bbf237e5dbeadf7389eaf5a589c6432cbfb9d perf dso: Validate is_regular_file() on chroot fallback in __dso__get_filename()
-5287d37766504de1249364d56d57ef6af7816a5a perf symbol: Buffer bulk lazy symbol name reads
-1b62fad3507ce1f7588ba9bfcd182b3e206beeb9 perf symbol: Deduplicate and load lazy aliases from in-memory strtabs
-7f0799f8cb033e32c6bb62d185cafbe122414e3c perf config: Add core.lazy-load-symbols config and CLI options
-0c256bb0454fb17fd514093fc71523efa7b8ac45 perf annotate-data: Split three operand x86 instructions on their last operand
-60a4d69f640271bc546e09fd3a04872a5fc0639d perf test: Exercise the x86 operand parser
-a435435cc377dfc7fc7d128549cb87ae20a06064 perf annotate-data: Include stdio.h and stdlib.h in the data type browser
-5566a461f24fba92ee815add4c06de1e6de9184c perf annotate-data: Free the whole browser entry tree on teardown
-1bff6f13b1202215657c1801a35152faa83130b4 perf tests: Clean up the data type profiling files on the early skips
-47422b83ce7dae9841c9fc979b3df7398aac37b8 perf test: Skip the data symbol test when recording is not permitted
-5ddce8cc4cae1d03f6954b0a71161223a4321e6f perf dso: Add lockless fast path in dso__find_binary_type()
-e8990a74556107be1a58e0c6f4061e096dbd54ff perf intel-pt: Defer auxtrace cache allocation until cache add
-50bfecc94c94d653fe60b513e165a42b240c4dc8 perf dso: Save errno before pr_debug() in do_open()
-d3c23ead76b6f4e0bf57b73f301eafdab40841fe perf dso: Use rw_semaphore for dso_data locking
-5212158d741b9820fbd37f3fbc2ee2f821514f0d perf dso: Add dso__data_status() helper
-59da1ec0fdff479bcf243db99972d0bec74ea88f perf auxtrace: Use dso__data_size() in addr_filter__entire_dso()
-c3987611fb861e75a1332ab36d0af054c5a2875c perf dso: Make dso__data_file_size() static
-fab90b913194fc46cbc68eda3ac7c9d6efd7a177 perf dso: Add dso__data_set_file_size() helper
-4ffd2fe67900aa082e27530e38f0e45da5ecd502 perf dso: Add dso__data_is_open() helper
-d7dc64f23b80c23566db8b657e3653e0dcf3d2e5 perf dso: Pass binary type to internal dso data helpers
-c9f3fa1bee663c04458d36838a6830cfb903bc4d perf stat: Include PMU name and split uncore events per PMU in metric-only JSON output
-69323ac66b029ac2d55f8e99a5e10219ec34e69d perf pmus: Don't skip core PMUs as duplicates
-e455bc75e19f522d17af076388d6023161865f3a perf env: Make lazy perf_env initialization thread-safe
-2205dcc6f485905de2b2e1ec1e5a2ac2208a9b8b perf env: Add host_env() singleton
-6c2cc9676f23033f1e11a8ad38b884f3cc9fd3ae perf pmu: Add from_env parameter to perf_pmu__init()
-be5ea9aaebd2c8cca0ca1c26b7faba7d05b216fb perf pmus: Introduce struct perf_pmus and perf_env__pmus()
-a59dabb2c7bc578e8ebde378388429e4e69ec3b4 perf pmus: Pass struct perf_pmus to find helpers
-467e655cf9a653c5a2090c15ef633410a5b85e58 perf pmus: Pass struct perf_pmus to scan helpers
-4dbfb722a3935d3056e75202cc92f803dfceb421 perf metricgroup: Pass struct perf_pmus to metricgroup__for_each_metric()
-40053e3be77fc54cf3e6f10c3eb7e602c61ebc04 perf dwarf-regs: Add e_machine__same_arch()
-2d59d7caec7bd6d40b1360770cb2877bd01f586e perf pmu-events: Add e_machine to struct pmu_events_map
-237faf4bbae8340259280d8456fadfd83297c0d0 perf pmu-events: Pass e_machine to find_core_*_table()
-70c0f3a74d5ca098583860e9e25c6d6227acf56b perf header: Pass e_machine to strcmp_cpuid_str()
-5abff6d37d6bfe5e59e704e0910f94164186c5c9 perf header: Support CPUID matching across all architectures
-f93d4102cde221313d769b50f782c342375c67c7 perf test: Make the CPUID matching test architecture independent
-01cc7dc888b64521c01c647d1b7e83272310c6e0 perf test: Add CPUID matching tests for other architectures
-ec73d36c669e9f69d0cdea480abc8a6142c4d243 perf pmu: Rename perf_pmu_alias to perf_pmu_event
-db9469ba068e261770f36c4f54524927d98c9be6 perf stat bperf cgroup: Populate maps before attaching and drop dead PERCPU_ARRAY updates
-05ea09167e4e455edafe3bb7d8e2d09e820675bb perf stat bperf cgroup: Transpose events perf_event_array to per-CPU contiguous layout
-29e88a8716d0bda260291fb4d2b21463f2ce10bd perf intel-pt: Fix off-by-one in AUX output hardware ID check
-65df6bd07c34d14b498638598f60ea2d18c4f2f8 perf machine: Account for arm64 leaf_frame_caller in max_stack limit
-c69cabb06b49747bfa9dfdb5d44e482f0bd67889 perf evsel: Handle a group leader without a descriptor
-7015da066b2b55d6f4cb194187d38cf65400c006 perf record: Avoid looping on a weak group that was reset
-58208ad9ac223d528fb595e3136d9ad65a128569 perf stat: Refuse a group mixing tool and kernel events
+f3df24501a238a83cf5bd1f82d2f4924751f81de sched_ext: Remove the foreign CPU check from the kick_sync wait
+21fdf3035bc1a04ddaa6b112d4b1d3c03ded622a selftests/sched_ext: Add class_switch_stall test
+788b494fab1cb2a6462897a524befaf4fa684802 sched_ext: scx_qmap: Drop the compat code
+bbd3a328803509e8639fb7bb87b9e29a68422712 sched_ext: scx_qmap: Queue re-enqueued lowpri tasks on their FIFO
+ebf993609d708610d50de76c95b6278551070886 sched_ext: Regenerate tools autogen enum headers
+b1c2a6b0d90d2d34cbc368fa2575609fbd4fa714 sched_ext: scx_qmap: Read SCX_RESCUE_DISABLE through the enum lookup tables
+dd3b1d9be27c82e136db727ddd5d67e46ef86428 sched_ext: Merge tag 'bpf-next-7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next into for-7.5
+3cf0018712a3f550b204df5a6521b493d7e3233a sched_ext: Don't sign-extend unsigned enums in __COMPAT_read_enum()
+72d7772d1b9f858ad763690748cf90d714138985 sched_ext: Sync tools autogen enum lookup tables from the scx repo
+0a5e9cf2525f5c63330a62b902c05d2b79790436 sched_ext: Sync common and compat headers from the scx repo
+ba57cc3787e3d8867fb3234556a6427af65d48ae sched_ext: Drop stale entries from the enum lookup tables
+e92304919f8104ef1452a6389fc54311e857b953 tools/workqueue/wq_dump.py: Add busy worker inspection and BH pool states
+7f64fdeaf3b738f4c75a6d820032270c6732962e selftests/cgroup: Don't count cgroup.threads in test_cgcore_proc_migration
+63572eb9ab96bed176b33cca4f62c7c95946c812 cgroup/cpuset: Drop redundant no-cpu check in partcmd_update with newmask
+beb427129cbdd0154cdb017a694779963e46b520 sched_ext: Say "hosting" instead of "running" in scx_exec_sched() comments
+5b5d22241ca322fc40b78abfb6a632c3734f74c6 selftests/cgroup: read and write size_t with %zu in test_zswap
+d8de2a732fc471da440ce8e697a086448a5c21fd workqueue: Simplify unbound sysfs attribute registration
+487d46955ecf1e4c3486154042d19316ce025256 workqueue: Separate sysfs mutable vs immutable wq attribute sanitizing
+ea409e90d3422ab72b8d279114ebce33e7b140f0 workqueue: Convert nice value tracking to priority based
+a23c7afbc587fa8afd74f1ddd62247e12aa329d8 workqueue: Add support for real-time workers
+0449f2682b6002d6db7a9a25b702fb770119a4d6 cgroup: Merge tag 'v7.4-rc1' into for-7.5
+79922ba71c838f68e7b3128a1a24e4f1dfbc99c7 selftests/cgroup: convert cg_read_*long*() helpers to s64
+4a9b251f18875f37f7ddcc3c8129cccc39f91ec7 selftests/sched_ext: Fix enable_cmask load failure on older clangs
+a8299f49955177101d3d2132e680c1ebc91a664e tools/sched_ext: scx_flatcg: Reset the stats baseline on restart
+298535ee6b3c4432fb06989b7c587d12a858971d tools/sched_ext: scx_pair: Reset pair_id on restart
+1f732f1571a13e80542e0cd6ad6d0bc1062ea6d4 tools/sched_ext: scx_qmap: Add the missing options to the usage synopsis
+8f8e4aba2f5110abc7fe3195e5d6229dad5b2f98 tools/sched_ext: scx_qmap: Reset the hier stats baseline on restart
+b10f6ee1d03bc0d1cd02e448ffe773c7d2d6a656 tools/sched_ext: scx_userland: Check dispatch buffer slots before inserting
+80bf33fd523ee1df2d265d34970df670a44a2ccd selftests/cgroup: Decode waitid results correctly in clone_reap
+988547eec3498f4624297264eda1537469882e33 selftests/cgroup: Make the object directory an order-only prerequisite
+4f338225cc2a9af081ea1eb20b28895e25b23ed0 workqueue: Skip non-freezable workqueues in freeze and thaw
+c6cc52a72055ef9775b39937d02e39ca358ba042 selftests/sched_ext: Reduce rt_stall measurement noise
+ca97f8d12bb985738394a759552283295e8477ba workqueue: Make alloc_workqueue() unbound by default
+d28d4f5156f9e80d005dac1df746e81a5fac6e08 workqueue: doc: Update WQ_UNBOUND and WQ_BH documentation
+cdfe8545347412da8901a90d6984df4eea5260c1 tools/sched_ext: Add "arena" BTF type tag to the __arena qualifier
+a6ca40399708c4322e87448f6c47da7192d72895 selftests: cgroup: fall back to an unlinked file without O_TMPFILE
+daf13374a06304db6dcf7f3b806888a3ab62b8fc cgroup: Merge branch 'for-7.4-fixes' into for-7.5
+b9d5ae989e8954e2d285bc1b1f6efff639240a4d sched/isolation: Forbid the boot CPU from being domain isolated
+db5a3d08c70b0c656f5455251fadb9b459e9374c cgroup/cpuset: Disallow CPU 0 from being used in isolated partition
+cb31a095aab1209b7bc80e9b7eef8c8fe647c8ce sched_ext: reject oversized exit_dump_len
+7ea7b8e42af2623c360e4354a025d70bb2076a14 workqueue: doc: clarify cancel_work_sync() cross-workqueue behavior
+95a4df9944cd5d57a92662269114ba99cb972394 tools/sched_ext: Document clang requirement for arena schedulers
+3aeec6cbfda2c7e08ea465a346be28ee8d1fef58 cgroup: fix the css parameter names in the descendant iterator docs
+90280f97ae7df180baf3c635a259397a6ff08d68 cgroup/cpuset: Skip the sched domain attribute allocation on v2
+b3b311200e564afb8ed0fb37e0f276e580e874bc cgroup/cpuset: Check v2 partition overlap in a single pass
+5f71972fe875664b88f7aeb2935ca3bc7a200184 cgroup/cpuset: Drop cpusets_overlap()
+d2184674694f407e88b378f1f99b88d20e01d9da cgroup/cpuset: Skip sibling checks for v2 members without exclusive CPUs
+8242489fcf892896c910b912563eaed38deb22b2 sched_ext: Clarify ops.sub_caps_updated() context and intended use
+18a5b2b1cd4492ee2d96f0fa0a137c947cd356f1 sched_ext/idle: Skip nodes without CPUs
+17b6795aedb0a94279d94ac4aaabe8b308a46c52 srcu: Select IRQ_WORK for Tiny SRCU
+47b705184034f16125b2f61ad5a9d902ac920a33 rcu-tasks: Avoid alloc_percpu() failure in rcu_tasks_rude_wait_gp()
+590cdf397a9ea9cfeed88b7baae33fce077e38aa rcu: assert static storage for RCU sync and SRCU definitions
+97f43ce0492b0f4ae0234a7977c30685f6f3cee1 rcu-tasks: Use pr_debug() for callback contend/collapse messages
+8f84a5baafe2b21dfa0713c8d644958d59d73b63 cpuhp: Expedite RCU when toggling system-wide SMT mode
+a66dc46b7d48295f57df30e59cc3afbda1063843 rcu: Mark rcu_read_unlock_special() notrace
+8d6902373fdc3d48de46178d6bd3defe33f8de6e rcu/nocb: Keep lazy timer intact on second lazy callback
+6cc273e4bed8f286c471c5448efc805f4a5be64c rcu-tasks-trace: Let TASKS_TRACE_RCU_NO_MB default on without RCU_EXPERT
+45769d62824d019a6d3523570026f93a7eb17e61 rcu: Print CPU that preempted stalled reader wants to run on
+c0fec48464fd5f50172c4f6598d76b6f59314cba srcu: Record callback registration stack for KASAN
+dd50defe0734e9b917716fdfd9accd48b4cb7c2d srcutiny: Record callback registration stack for KASAN
+adcf4c13da843f5f1097f54b4ade334f484877d2 rcu: Record callback registration stack for Tiny RCU
+2ccd86f88aa6962cb2d071c7d607eeb4c9a3414d srcu: Validate callback arguments
+0410c2d525a3479f087292cec7c0aab5e1d97bc3 rcu: Validate callback arguments in Tiny RCU
+e00c8b5d505a59d21590ffcc9c11f7ac7cef8877 rcu-tasks: Validate callback arguments
+7f7a6706353da437230c7fff70c61d8a52df205b srcu: Detect duplicate callback enqueue at registration
+ea59d1c8222833c8d003ddbdf06053ea423833d7 srcutiny: Detect duplicate callback enqueue
+077dec26626607ad6915d1803748901c2779b816 rcu-tasks: Detect duplicate callback enqueue
+18cd7fa6b5dbb410c2e13778f11893b2cdcdb337 rcu: Improve duplicate callback diagnostics
+87af47de646bdddeb9067c8b524573390773a1b1 doc: Update recent SRCU API additions to whatisRCU.rst
+4394db292811a7bf00db6a5da9bb73be92b10dc9 tools/rcu: Add new APIs to rcu-updaters.sh
+95b288b8ae98d6474f6a7024d6f36c82969e6268 doc: Document atomic SRCU in Design/Requirements/Requirements.rst
+1dcb8342f921f4956ee53a0f6404db87e6fc7ede doc: Fix stale RCU_GP_WAIT_FQS value in stallwarn.rst
+87e1ad0e0fcf9d0d6a9e5781716db9cd20d7bd2b doc: Document additional RCU task-stall dump information
+c295f1bba3ad56b933cfe903f05b84a1ad2d709b doc: Document rcutorture.test_boost_reader_ms
+ad452ed59757d2b2e3fc2b76bd9c383178636f4c Documentation/litmus-tests: Add SRCU fastpath anchor-before-scan test
+1b563efa28fdd5827c226850150fcd0d1e0e48f6 Documentation/litmus-tests: Add SRCU fastpath scan-before-anchor test
+07a0a39e5b66d8388a0bf34502147a363991d4d3 kasan: Avoid an unrelated RCU warning in the callback test
+a96ee50d27b483d4134b02904f99770ac50d7570 rcutorture: Fix busted_srcud crash on module unload
+698483b5ebc7260dc4b3319047d9eb4f8067ff18 rcutorture: Fix suspicious rcu_dereference_check() usage for trivial-preempt
+899ded0f8724093b6d244dc3299f12d1a69eb3e6 rcutorture: Make tasks-tracing support duplicate call testing
+b67095ab5ff473813d9bef2edc03d49606eecf87 rcutorture: Avoid create fwd_prog_tasks for tasks-rude and srcu-atomic
+3c5d20001eff6d9fb5f0a2cd7e980d8e5985f6a3 rcuscale: Consolidate per-writer arrays into struct writer_state
+49721d21ee2086c97d628a85f475489157ead6fc rcuscale: Add srcua scale type
+ab447b2506c6b8fdf53c008d2928a50c8f394e44 scftorture: Reject empty workloads before starting helpers
+ded62761b4c4846f358db2d56cafb2bdaa44b979 scftorture: Protect the initial affinity check from hotplug
+3c73b5843c63336c97da89b83e215ed73f33a2d6 MAINTAINERS: Add scftorture to TORTURE-TEST MODULES
+bc7d00c813edb6877371234f6ed1db7c92c01f9b MAINTAINERS: Add Puranjay Mohan as RCU reviewer
+28b47f3cbf805e2c8a1597b6a9131179231efe02 rcutorture: Enable RCU_BOOST where supported
+c4ef7ba1de1011cbd3a4217b09e1f8ab13f22803 rcutorture: Disable RCU priority boost testing on non-TREE03 scenarios
+5d82ec75a9f2e68bb391914e1c273a8b4d844de8 torture: Forgive SMT-control failures in CPU-hotplug testing
+632c1b1f23d70cd5a98b30ed424a57915288ed93 torture: Avoid duplicate identify_qemu_vcpus calls in torture.sh
+8ed2dfbe74c772b34eadad855fddafba9571ed69 torture: Make kvm.sh ignore empty-string arguments
+583b0a715ae00d7a71f2c8b3681113154804a3d2 torture: Use ${:+} to save a few lines in torture.sh's torture_one()
+e44ea957bd5dba191cec7850a090c45abe16a364 rcutorture: Rewrite RCU priority-boost test around a CPU-hungry reader
+1b443991fa2fc43e071bbbf87a79d19fb4a5db20 rcutorture: Don't try to disable to RT throttling.
+12ae5c9aa6eef8be220346c264cfcaff5d5035a3 rcutorture: Remove unused check_boost_failed hook
+ce5e2501cef8c2a3277d19d5c25181233d85fdc7 rcutorture: Add boost_disable to disable RCU priority boosting
+3ca080d0031f1662da28859e194221161036f47e rcutorture: Make BUSTED-BOOST disable RCU priority boosting
+cb96952118442a5590e7f323bc0f7d982ff89643 rcutorture: Run TREE03 priority-boost and forward-progress tests separately
+110775118c466d491cbea640f0d3e18eb41633f4 workqueue: Fix false leak report when lockdep is turned off
+ea7c81af0e13dbf305b391bbaeb952087ad09564 workqueue: Merge branch 'for-7.4-fixes' into for-7.5
+48097d461700f11cb300460409a6d7128239f186 workqueue: Skip unrelated pools in workqueue_online_cpu()
+631736bcbc3352427be5223a0ce2f2a9ca3ec9cd cgroup: Merge branch 'for-7.4-fixes' into for-7.5
+8e7001b1e5b24a0953700aaef1d45ca3d2e9685e selftests/cgroup: test cgroup.procs reads across a failed migration
+c7a6a40f07148f98a862808478457caa8cd9e0b6 selftests/cgroup: test the frozen state of a cgroup with tasks and children
+13fbbf5706029fbf10c00ca9b85774e88ba8e22c cgroup/cpuset: Use HK_TYPE_DOMAIN_BOOT in prstate_housekeeping_conflict()
+48107c9a789dfe61638d5f72fad80bf10d773175 cgroup: Convert css_set_table to rhashtable
+75231d61596642d777dd17940e27d229316e04b6 cgroup: Move tasks only to new css_sets
+dd2070a41c9d5870ac4afafabcad50a4d1035b41 cgroup: Keep a task count in the cgroup for the freezer
+ccc2e4547ca593bd5f1f56eccf044eb9e38f058f cgroup: Drop the task iterator's css_sets at the end of the walk
+d20a64752adc95821a10de18f2f00f172f8b0ce5 selftests/cgroup: Rebuild cgroup_util.o when its header changes
+f0318c6ff4b3d394c2a69b7b599b010748a155e1 selftests/cgroup: wait for fresh freezer migration events
+057419d70375f570360e7073b67efb8219fdf994 tools/workqueue: emit valid JSON from wq_monitor.py
+bf594461c00895643ca23a0356fe93ad527f2dba tools/workqueue: filter queues before collecting monitor stats
+bda119aed700ac825765c9c49152293d0444d3cf cgroup/cpuset: Separate v1 and v2 sibling exclusivity checks
+ac232ad9b8983d2b2646e7d6393992fefa1f71f7 cgroup/cpuset: Skip v2 sibling checks with an empty exclusive CPU mask
+77a22766975646d5c2ee6f0cd7bde29fd96b115b sched/core: Preserve WF_RQ_SELECTED across queued wakeups
+d7da4e6c87aa2cc3b0f7dbb1e39db10feb495f5e selftests/sched_ext: Test SCX_ENQ_CPU_SELECTED with queued wakeups
+822f7ebbcd14c02358029ac72d5a2f1cedcdaab4 sched_ext, sched/fair: Flush removed fair load on scx_switched_all
+8f376cb673ffc53e79488a83c83e15f3c505b9e9 samples/cgroup: fix iterating over inotify events
+5d3b64b97096309f02a830a40d30f054d64cda29 sched/core: Renumber WF_MIGRATED and WF_RQ_SELECTED consecutively
+afaeb6719b9a33b248254f1fa849dc2b87529f2f sched_ext: Expose WF_CURRENT_CPU as SCX_WAKE_CURRENT_CPU
+1a3b40b00df29bfa5a55400d638af67270f27186 workqueue: improve the draining/destroying warning in __queue_work
+cc6dc53be2ebb526e53f1db22371f4cac8cf23b8 Merge tag 'rcu.release.v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/rcu/linux
+0d1d3648e7331692c29f62632422c39d9555fd85 Merge tag 'sched_ext-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext
+ea6e4a35c4908dc120c020acca80493685e6bfbe Merge tag 'cgroup-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup
+f0457033b41dc8e59db6532666f1f9024c1b4418 Merge tag 'wq-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq
 
---===============0303410930456141416==--
+--===============3252623583347303239==--
