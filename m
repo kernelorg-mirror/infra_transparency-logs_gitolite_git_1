@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5143791462416606661=="
+Content-Type: multipart/mixed; boundary="===============2655752995197632330=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Mon, 21 Dec 2026 07:56:39 -0000
-Message-Id: <179783979944.3439875.17795962708681423892@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 07:56:49 -0000
+Message-Id: <179783980982.3439955.4762562022534033525@gitolite.kernel.org>
 
---===============5143791462416606661==
+--===============2655752995197632330==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,41 +16,36 @@ repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 user: mkl
 git_push_cert_status: E
 changes:
-  - ref: refs/heads/main
-    old: 018bd271a2e3edce570ac5f9f36f2ada7ba3c1c1
+  - ref: refs/heads/testing
+    old: 9ac190f7bee76514770c6b0a88b56c45e2e520e5
     new: 73726e7bf8e67ff0c71e4034a23d16afb6412304
-    log: revlist-018bd271a2e3-73726e7bf8e6.txt
-  - ref: refs/heads/master
-    old: 018bd271a2e3edce570ac5f9f36f2ada7ba3c1c1
-    new: 73726e7bf8e67ff0c71e4034a23d16afb6412304
-    log: revlist-018bd271a2e3-73726e7bf8e6.txt
+    log: revlist-9ac190f7bee7-73726e7bf8e6.txt
 
---===============5143791462416606661==
+--===============2655752995197632330==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Marc Kleine-Budde <mkl@pengutronix.de> 1797839794 +0100
+pusher Marc Kleine-Budde <mkl@pengutronix.de> 1797839806 +0100
 pushee gitolite.kernel.org:pub/scm/linux/kernel/git/mkl/linux-can-next.git
-nonce 1797839793-158583d6773dec49002729e9ef57b84c16a8add8
+nonce 1797839806-c0bdd76bfd50e2bdf7458fbe6b989d9e98359d77
 
-018bd271a2e3edce570ac5f9f36f2ada7ba3c1c1 73726e7bf8e67ff0c71e4034a23d16afb6412304 refs/heads/main
-018bd271a2e3edce570ac5f9f36f2ada7ba3c1c1 73726e7bf8e67ff0c71e4034a23d16afb6412304 refs/heads/master
+9ac190f7bee76514770c6b0a88b56c45e2e520e5 73726e7bf8e67ff0c71e4034a23d16afb6412304 refs/heads/testing
 -----BEGIN PGP SIGNATURE-----
 
-iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCayjbshMcbWtsQHBlbmd1
-dHJvbml4LmRlAAoJEMw6ZPquma3SESQA/0COXPalskdUfvhAps2BjZbDQv/6M5uA
-sLrcsyIQZaodAP0VMcByKPJLgtvDg+PlU9E2jMmYfMCvDYsbbt23CZqADA==
-=LHcA
+iIkEABYKADEWIQSl+MghEFFAdY3pYJLMOmT6rpmt0gUCayjbvhMcbWtsQHBlbmd1
+dHJvbml4LmRlAAoJEMw6ZPquma3SCVAA/j5cMS5lUnZEe+e0CldIjhBPWonReyem
+vyasJJfGIxa7AQCqhV1KWTOod0likwVuGoOaWcd5gYEW7XlEgpxNA7wiBg==
+=D06z
 -----END PGP SIGNATURE-----
 
---===============5143791462416606661==
+--===============2655752995197632330==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-018bd271a2e3-73726e7bf8e6.txt
+Content-Disposition: attachment; filename=revlist-9ac190f7bee7-73726e7bf8e6.txt
 
 980a2488e471028c50d8ce0086d8292cbe69a363 Merge tag 'drm-intel-fixes-2026-12-10' of https://gitlab.freedesktop.org/drm/i915/kernel into drm-fixes
 10d9c52ff957fbafe57b7991d6b20b83b3fe68ae s390/kprobes: Ignore exceptions from user space
@@ -1077,4 +1072,4 @@ e443faf58315b69bf63e8119d774502dac9f0139 net: stmmac: xgmac: enable the timestam
 7ab32a8300afa485a608fe9dd2b16840a47ffe0e Merge branch 'net-stmmac-xgmac-deliver-external-timestamp-events'
 73726e7bf8e67ff0c71e4034a23d16afb6412304 Merge git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
 
---===============5143791462416606661==--
+--===============2655752995197632330==--
