@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 21 Dec 2026 11:50:26 -0000
-Message-Id: <179785382659.3684330.8547422004437002537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 21 Dec 2026 12:04:24 -0000
+Message-Id: <179785466405.3690561.1957668685373642810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/hid/hid
-user: jikos
+repo: pub/scm/linux/kernel/git/ardb/linux
+user: ardb
 changes:
-  - ref: refs/tags/hid-for-linus-2026122101
+  - ref: refs/heads/arm64-unique-syms
     old: 0000000000000000000000000000000000000000
-    new: 38e1856599f11b72da51aa8d1c7514883a5d0ae6
+    new: c932a693dccea18320c37e6ed77fdb3bddc6deac
