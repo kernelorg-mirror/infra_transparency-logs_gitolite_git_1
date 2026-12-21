@@ -1,162 +1,59 @@
-Content-Type: multipart/mixed; boundary="===============3798099597369209103=="
+Content-Type: multipart/mixed; boundary="===============2065237694432350270=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Mon, 21 Dec 2026 10:21:06 -0000
-Message-Id: <179784846627.3516449.12074847019129795709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Mon, 21 Dec 2026 10:28:06 -0000
+Message-Id: <179784888671.3519507.2790611343619724538@gitolite.kernel.org>
 
---===============3798099597369209103==
+--===============2065237694432350270==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
+repo: pub/scm/linux/kernel/git/stable/linux
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/gregkh-fm
-    old: 11776b64e058476d8ff8704aead707c3a8cff620
-    new: 93db6e7cee8765d6661ecb352c50ca345238c26d
-    log: revlist-11776b64e058-93db6e7cee87.txt
+  - ref: refs/heads/linux-rolling-lts
+    old: 9a1cc8e64b07a60b75c33753c7411c57529d2746
+    new: 0f94a0eeca7a55dae4366a66354cb39364d6c902
+    log: |
+         9313bda103f0103e1b16ddd1e05b49888c31a78e Revert "tun: keep the socket filter on the device"
+         b5a17e60eb960adffaf0f6f2c5101222d82a4b21 Revert "net: change sk_filter_reason() to return the reason by value"
+         faea3d7bf80f735e5d82e7aff9702cf9001fdb07 Linux 6.18.70
+         0f94a0eeca7a55dae4366a66354cb39364d6c902 Merge v6.18.70
+         
 
---===============3798099597369209103==
+--===============2065237694432350270==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797848502 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1797848463-c1b2542e183131f4b3e19898013902663ee8bffc
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797848924 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/linux
+nonce 1797848885-3c1c529db2fe983ad39ffff38a660f71953897c3
 
-11776b64e058476d8ff8704aead707c3a8cff620 93db6e7cee8765d6661ecb352c50ca345238c26d refs/heads/gregkh-fm
+9a1cc8e64b07a60b75c33753c7411c57529d2746 0f94a0eeca7a55dae4366a66354cb39364d6c902 refs/heads/linux-rolling-lts
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmso/bYbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+hc8P/18PZm2y2SRAlwzpGlvt
-mdAb9+brZRq+sO73XPtaKi2OqvI2lfW/6VabmMJBnhGsfqG2oes2ysqODtee9fZX
-P4enj5h0ylbKn2sqBN7EdQ9AsqufykVcrLhVU0e8tH2oHved0HKaTC4Csv/oYj/Y
-HZT6qfZqwq1Dq+54p4MJIUcAJp58t6vDf+4bFb7jTo8GirYc7oVx7ghi3IUDwyrH
-fo1MQhIC7uPbw1INz59OBCz9D8JSuY30sA3humikSGkk6phBsOMn0Cya4Fv0mcDa
-QaOZVJ2bqGTnZtTsyMDeppKUKrBu425QwAqOZ/dCtMs5N1JE2pxxh+sqNpZLMayk
-YGvoUHh0s0jSduOMpeC4VmG9zQD2buEFuwCzlImMZYPb28WjxAFbuh5ml+db/5Lo
-2VuccT0CxAcSiLhFFx6cK9CERvdD2EvBS/KbvtUyfqb/hefVj2E/AOaZwuTCarUT
-jHVXsOKi7SFxWje5tuMOcQAW2UQeSVg130t/fDB9MJaR7oLfAYyFsRaVEylVM9Fo
-pFJw7aH8y3G8MxUOoLojpGfUMKw6yVaDCLnnxeBO9ebIN/P6e1ZXq12qT7C0pc8m
-OZLZwvHNWVtyAlc/eddrAN//CmUd2iLWfwHWSSt7m3d31drSQ+7YQqIds1bR82Nz
-3g//vD0EbuSn5jRuOJIGRlYW
-=VMd8
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmso/1wbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pKsQAK/kiqZwO0uAYhd+wcIm
+3NfiKVMAaRRFU09wkYwGKmqq0oUfVhxDoIy0kIgQEYDZ3TAsgWrVvdDw+oc4/WsQ
+ic+SZsYyt7pOHhJVVQ1E/mN0HG2Cp0QOdJ3ucW/iQt08MHe71Jza63ul3+8UP/CY
++Zd6weY5o9tCEerNSYJie/uRruF1zDMj1pkwe+vAf7mbGui0w5nGeLScxOmo8U1w
+sQYBWAE2hxyyTzzQ24JWssuOOyUin7/lvTs8J6DoG5zzx2OSGxvqpto7I4rfUZqW
+BMxXBTrtGVqLTBi9DJjEoSt5RZ9rVpzNcsdCEfuOdrP7B6pX60zcUkTyKFEzm5HU
+GlBd+KP+fMciAF7kF+O6lYXel/l7ZbsigBp4XWFeMIppC3Lf7EOqgxdm1kK6Tgkh
+mrGt16YVtRe5H0cYQAjDIp52FJoyERrcxQIKpcJ6OSxVyEXQ+EX9068wmy7w9+Nm
+I58WJ0UmMHMiDcpg1JRkKK3y/jYSJuXD6ddXzFoqa7nlPlFvPm+p/tNnE3vS8Wcw
+xa5Gfe9t58f91V7O5vXbAw7f1fiXHTepgc2f1V5H4pV9dmbxMvFdOUB37JgzV3tQ
+Koa4C5n58k0ZWfdLvGC8YhDZHuA28Ma/Uwd7cyBqBs1o8v3tFEQyuFZv4E47SYFu
+HTzTYjueubEpQ8dFgOKZgtpx
+=uS7e
 -----END PGP SIGNATURE-----
 
---===============3798099597369209103==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-11776b64e058-93db6e7cee87.txt
-
-b2f1f8f034928810af2763202fbe55f97e092bb4 tools/Cargo.toml: remove warning about unused glob
-53bacd0050b01e1ed49d58214170e6682a67aa2e CVE-2026-145952: Add CVSS 3.1 score (9.1 CRITICAL)
-6f616ee060f666b204573ba34eb942e38a72eda3 CVE-2026-145964: Add CVSS 3.1 score (8.8 HIGH)
-298da1129de98c613d99c949a1a8aac8ac0a34c8 CVE-2026-145951: Add CVSS 3.1 score (7.0 HIGH)
-269f9ab308cb9572907c76b71bdd6d8c60bb4c1b CVE-2026-145983: Add CVSS 3.1 score (7.1 HIGH)
-682f4bcd333819ca7979dc004d1c6726680ca7e9 CVE-2026-145989: Add CVSS 3.1 score (9.1 CRITICAL)
-83847a2c2bb2b256d04f7c999e49b9362d4bec66 CVE-2026-145967: Add CVSS 3.1 score (7.8 HIGH)
-6e87489f03a05bee38e844a9b73a38ac44f49c8d CVE-2026-145927: Add CVSS 3.1 score (8.8 HIGH)
-cb765404e54d9f1b0bffeb4fff851ea09baaaaa6 CVE-2026-145923: Add CVSS 3.1 score (9.3 CRITICAL)
-7d70107a13ec3351099b9b7e53140970f59a681f CVE-2026-145930: Add CVSS 3.1 score (7.8 HIGH)
-6c02486c81fc3b630eb52d0eb6f359922e8cf087 CVE-2026-145924: Add CVSS 3.1 score (8.4 HIGH)
-2050e7b05fe07875c9a99d6f8a7a8957c0762d13 CVE-2026-145925: Add CVSS 3.1 score (8.8 HIGH)
-14532e1149f5bd0f6bfc15cf8dbd3b2ed872a77e CVE-2026-145931: Add CVSS 3.1 score (7.8 HIGH)
-260e84c37c04ad35f8d52fa93b51b01e345d9a89 CVE-2026-146053: Add CVSS 3.1 score (7.8 HIGH)
-68eec6bedf8e50fc69933870cde237c9a2274999 CVE-2026-146233: Add CVSS 3.1 score (7.0 HIGH)
-4b289bd709fbce7df94297a08c6a590f765c935b CVE-2026-146238: Add CVSS 3.1 score (7.8 HIGH)
-a208e54cea2766d6307634b0ea2df2234c9455da CVE-2026-146235: Add CVSS 3.1 score (7.8 HIGH)
-e146936b2ad032b0b436d707461291da929ea684 CVE-2026-146227: Add CVSS 3.1 score (8.1 HIGH)
-e4317db12d88b34a651fb327f1216c893c02c2e2 CVE-2026-146226: Add CVSS 3.1 score (7.0 HIGH)
-330538243b7e90feed0fc00d3de6036ca88c3188 CVE-2026-146221: Add CVSS 3.1 score (8.1 HIGH)
-e1f79bc2c9ba842d93e07cd82591b0b1e2f5e6f3 CVE-2026-146231: Add CVSS 3.1 score (7.8 HIGH)
-acc5d2bcced208b0d65a62e64f02b724423daca6 CVE-2026-146177: Add CVSS 3.1 score (7.8 HIGH)
-1724e8e3e227f2eabbd075f03d696eba9f842b4a CVE-2026-146237: Add CVSS 3.1 score (7.1 HIGH)
-4ae419d695f0869613027f659d78b6e98e3d819b CVE-2026-146232: Add CVSS 3.1 score (7.8 HIGH)
-64dbf462ffb4259660110705f254d7ee4d308087 CVE-2026-146234: Add CVSS 3.1 score (7.8 HIGH)
-38532066373bb0922fefc1189df2d399ce5d404b CVE-2026-146038: Add CVSS 3.1 score (7.8 HIGH)
-8659d13576fde1c9d662a6dbc2c443179d3f77a3 CVE-2026-146186: Add CVSS 3.1 score (7.8 HIGH)
-fe984743f6a59b6b9e5d66f3b0f4a4a40c43b482 CVE-2026-146240: Add CVSS 3.1 score (7.8 HIGH)
-d61bd088b94141c9a3f65d2a2853d80b9231a9e0 CVE-2026-146206: Add CVSS 3.1 score (7.7 HIGH)
-a655fd6ded52b0e3cde4f25a89efce0f7840192d CVE-2026-146217: Add CVSS 3.1 score (7.8 HIGH)
-344ed266d79f035609bd9b5d0b8600c6ac74e403 CVE-2026-146178: Add CVSS 3.1 score (7.8 HIGH)
-16df7d2f4f9b13054102a79352610119060069c3 CVE-2026-146218: Add CVSS 3.1 score (7.5 HIGH)
-615fb37d1caa0fd9934a7e92010d512b68e2086c CVE-2026-146224: Add CVSS 3.1 score (7.1 HIGH)
-800fd926935c8ffc265be0ff653c511b77d4a15f CVE-2026-146200: Add CVSS 3.1 score (7.3 HIGH)
-3d5f8cffb0ed6a163dfd449e3eb448a6f7467474 CVE-2026-146184: Add CVSS 3.1 score (7.8 HIGH)
-174a130509e15a26f429a46d187d8b57381a5eb8 CVE-2026-146183: Add CVSS 3.1 score (7.8 HIGH)
-6fa59dbb9d35a7f69c966811fc1976e2ca90bbf5 CVE-2026-146168: Add CVSS 3.1 score (7.5 HIGH)
-4182e87c75a660f32f23ef8fe1a2c4932d9ab326 CVE-2026-146195: Add CVSS 3.1 score (7.8 HIGH)
-b97c4f4b9afba1f8a68807eefe16b9ae98b734fa CVE-2026-146212: Add CVSS 3.1 score (7.5 HIGH)
-9c2b9e8b88b3b757f4610116f4528b2bffe4fb48 CVE-2026-146197: Add CVSS 3.1 score (7.8 HIGH)
-03e2611f7a1ce5462273d413d3d9f9fcc2b74dad CVE-2026-146182: Add CVSS 3.1 score (7.8 HIGH)
-c6224fd9e5070db92d5e0a855ea2ed18c51fb83e CVE-2026-146166: Add CVSS 3.1 score (7.8 HIGH)
-94982f2d4df0d87107f776133ee4356c7c79ff42 CVE-2026-146170: Add CVSS 3.1 score (7.8 HIGH)
-3a347e48eabeaae81509bbb921d1c659cd4fbfeb CVE-2026-146199: Add CVSS 3.1 score (7.8 HIGH)
-e9a429e598ce60c48c40ba71f396768e56dc1670 CVE-2026-146174: Add CVSS 3.1 score (9.4 CRITICAL)
-f33fed1ff09dea14e834d2bdb59ed147b1a7a74c CVE-2026-146209: Add CVSS 3.1 score (7.8 HIGH)
-96af18c90363342586774d8dfe374e304dd7c42a CVE-2026-146163: Add CVSS 3.1 score (7.8 HIGH)
-e1c8beae59d65d0b35e991269142963657cb16e8 CVE-2026-146211: Add CVSS 3.1 score (7.5 HIGH)
-269ce27cfb10d7abd1510b1097671107b202c619 CVE-2026-146128: Add CVSS 3.1 score (7.1 HIGH)
-ce145ad68371db122323400ce20eeafa4ab21cae CVE-2026-146150: Add CVSS 3.1 score (7.1 HIGH)
-0f4a9845cd91297027a8f7b5c1e0358828d6e1a2 CVE-2026-146180: Add CVSS 3.1 score (7.8 HIGH)
-dc7ce46dc78d7896d43167d723590a895aef145f CVE-2026-146147: Add CVSS 3.1 score (7.8 HIGH)
-989d8b209319cdb7596628c7d1bd38b41cba6031 CVE-2026-146148: Add CVSS 3.1 score (8.4 HIGH)
-760933a0842ded4bc3f1bcc8b4eb76965266ed5b CVE-2026-146153: Add CVSS 3.1 score (7.0 HIGH)
-e62d46b9d234d0c82c52596f26231d2cb03ba20b CVE-2026-146115: Add CVSS 3.1 score (7.8 HIGH)
-47a47decee732672bc17f9f5b33cfc4346a1a39e CVE-2026-146140: Add CVSS 3.1 score (8.0 HIGH)
-2fa819ea37696dd6f61d798a39a5dac5dcbcef44 CVE-2026-146152: Add CVSS 3.1 score (7.0 HIGH)
-a2416cf456b5d5e5b912a89ccb3a876491caa4d9 CVE-2026-146151: Add CVSS 3.1 score (7.0 HIGH)
-bcd2263706ada1931f60ff9fc654a1042d2c75c6 CVE-2026-146079: Add CVSS 3.1 score (7.0 HIGH)
-05e1c057fc79bb8ac8b8714194b5623672dd2a91 CVE-2026-146123: Add CVSS 3.1 score (8.8 HIGH)
-b899f6cc61eead3a6526059de3f260a40665724d CVE-2026-146149: Add CVSS 3.1 score (8.4 HIGH)
-6f099b2fef9ce286faa7e14690562eb99ca1f784 CVE-2026-146131: Add CVSS 3.1 score (7.1 HIGH)
-cd01c1503d0bc8c899f48bee2a241704384f0466 CVE-2026-146082: Add CVSS 3.1 score (7.8 HIGH)
-02223250b900b1f7e6275368b63a1905ffcb8286 CVE-2026-146080: Add CVSS 3.1 score (7.0 HIGH)
-2dad06874b2f4b8755f8498731a681768d7af453 CVE-2026-146107: Add CVSS 3.1 score (8.8 HIGH)
-708866226f3ebe8bbf38a463d561b456f07e2b15 CVE-2026-146105: Add CVSS 3.1 score (7.5 HIGH)
-d2c63f88491b898730eb7fc2aba6fb6987d1be65 CVE-2026-146096: Add CVSS 3.1 score (7.0 HIGH)
-6f4d44353e0c89b02118684f2c9d7b776cc5e2f5 CVE-2026-146061: Add CVSS 3.1 score (7.8 HIGH)
-7aec743168e48d7c9e6a6c9c49bf8f91a819d429 CVE-2026-146029: Add CVSS 3.1 score (9.1 CRITICAL)
-b3f192afc930e67bfb1c26e62cce19b6cdc089ef CVE-2026-146045: Add CVSS 3.1 score (9.8 CRITICAL)
-149903a43e690dd91910c113c5fd5baf2a8f9bbf CVE-2026-146023: Add CVSS 3.1 score (7.5 HIGH)
-fb4b21571d03ce251b11cf51af878b44dd64e3cc CVE-2026-146014: Add CVSS 3.1 score (7.0 HIGH)
-32bcd3c644e06c286af79f838cf8ffbea0c73d81 CVE-2026-146036: Add CVSS 3.1 score (7.8 HIGH)
-a0cb909be643611e2b618908a51ade8cc471d529 CVE-2026-146010: Add CVSS 3.1 score (8.2 HIGH)
-be0f8957c1d7161ab8e17aeb578c050e04866c84 CVE-2026-146001: Add CVSS 3.1 score (7.8 HIGH)
-8df0b5459efe0b89369ad6c4020e4c6d2a360665 CVE-2026-146007: Add CVSS 3.1 score (7.5 HIGH)
-badd433dbaf66868f0c4c07b1e6736e8d7bb07ae Merge branch 'sasha-cvss-important'
-63fe78839a61555e290dd83b19bb0f7d08edb6f9 updates based on new cvss scores
-b9323c001f83fed35befb4a39890c2be9278d856 CVE-2026-145931: Add .vulnerable file
-97c3bae51bb53c1924cacb55802572b2c82af870 CVE-2026-145939: Add .vulnerable file
-e807583afb6818b334ba37a042e9b55fd88d9128 CVE-2026-145952: Add .vulnerable file
-7004609f7e191b29d39627e36590d5ed631aef3a CVE-2026-145970: Add .vulnerable file
-a4b0ec6949480921400f8b08eecdadb2b560b534 CVE-2026-145975: Add .vulnerable file
-56b529d7f0745695dbb1cf4b057beb2599762a0e CVE-2026-146020: Add .vulnerable file
-1ec75a5f7b4637e251971a800bdc39195fd1c7b3 CVE-2026-146060: Add .vulnerable file
-747ac129adaed98fe2ba3e440b8267c3cfb8b7b8 CVE-2026-146061: Add .vulnerable file
-40d0ca7bcc4cc06fd8892f9840344c2ddf873643 CVE-2026-146155: Add .vulnerable file
-0d002754a177a866c0085044b74da0769dc18739 CVE-2026-146159: Add .vulnerable file
-2f8a39e9cb2a078887cf335d6d494d6c98db8aaf CVE-2026-146223: Add .vulnerable file
-4a7043c7af0408cb31f57c20b146d9ddb771d80f CVE-2026-146224: Add .vulnerable file
-41eaecf053987060f4575c5e493c154a09d1e880 updates based on new .vulnerable files
-36f66b2a1e5d3e2ca11b999941f11a5538f895f8 CVE-2026-146061, -146155: add NTFS driver hole
-73e2e24b4cb60eb0f89f0a5bb427ed01cbaf2684 updates based on previous commit.
-e5f17e249d1ffbf8fa38c155fa2c9f97c5e408d7 updates with new stable kernel releases
-581926d8c7a33fa6eda0d57fef07d0385624c503 sasha: review 7.3.10
-282477d5250fec9238db372cdfc0a19eb6335b58 massive update with 7.4 being released
-cb3a99f9480cba4ccc47738df43b2b948cf01e5f proposed: Add Ruiqi's results for v7.3.10
-991fce6042764019b1421234c2ec279647d179bb tools: symbool: initial addition
-dc7393fecef1b4d1244d8a44df516d6574b00135 tools: add run_symbool function
-d3681664aa3598e23e68fc1ab90822f68f8f84fc tools: bippy: add call to symbool
-93db6e7cee8765d6661ecb352c50ca345238c26d tools: scripts: add symbool symlink
-
---===============3798099597369209103==--
+--===============2065237694432350270==--
