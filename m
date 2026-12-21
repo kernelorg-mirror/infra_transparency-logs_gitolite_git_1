@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6375711601215429074=="
+Content-Type: multipart/mixed; boundary="===============2352211075025807738=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Mon, 21 Dec 2026 01:38:25 -0000
-Message-Id: <179781710557.3166442.13648360313601863093@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 01:38:34 -0000
+Message-Id: <179781711439.3166559.16214501146602339655@gitolite.kernel.org>
 
---===============6375711601215429074==
+--===============2352211075025807738==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
 user: jarkko
 changes:
-  - ref: refs/heads/tpm-driver-improvements
-    old: a6eaf6b5c208665efdc8e1de72a6f4fd8a92957a
-    new: 2917012b2b4c0754bdeb260b87ddfd0eefad9b24
-    log: revlist-a6eaf6b5c208-2917012b2b4c.txt
+  - ref: refs/heads/tpm2-policy
+    old: 9f3c30c6f2fd4bd306ee050e372622082c85a92c
+    new: 6c70a107a94f560d642717eca1c3b434c9412454
+    log: revlist-9f3c30c6f2fd-6c70a107a94f.txt
 
---===============6375711601215429074==
+--===============2352211075025807738==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a6eaf6b5c208-2917012b2b4c.txt
+Content-Disposition: attachment; filename=revlist-9f3c30c6f2fd-6c70a107a94f.txt
 
 9af12366007691bfd3d47c0f1db20a06bf984c78 mshv: Don't free overlay pages after a failed unmap
 a2288c27550f4e163ac34ea55c95709d97cb6f5f x86/hyperv: Set irq_retrigger for root partition PCI/MSI irqchip
@@ -512,5 +512,28 @@ f0c0ad35ed173a42f9dfb2738b3cfc9076382e5f tpm: Do HMAC computation in tpm_transmi
 239c60b234469377ae5493f478ee9f3be4d15b39 tcg: Move algorithm identifiers to linux/tcg.h
 5baee508a956da72b469edc5092e6f06de758a4a tcg: Add hash and HMAC helpers for TCG algorithm identifiers
 2917012b2b4c0754bdeb260b87ddfd0eefad9b24 MAINTAINERS: Add an entry for the TCG headers
+c62cf718e6948b78a1a6a082733b263af1e86980 KEYS: trusted: Validate public_len before reading key attributes
+63a79498f9acd573541d377ba88d7304c22f9b68 KEYS: trusted: Always use TPM2_ST_SESSIONS for TPM2_Unseal
+4511e8d03ad00b2f1c7944645d32dc751eb4393e KEYS: trusted: Inline tpm2_buf_append_auth()
+e53f08365b325370b0732b33c57dce6cfe9cd447 tpm2-sessions: Allow unsalted HMAC
+8096b0f196af8e97019534f6dbbae508561cde42 KEYS: trusted: Allow TPM2 blobauth up to the largest name digest
+0c158adb654c32c75668b975e8189f3f20066d21 KEYS: trusted: Allow larger than 32 byte TPMKey ASN.1 blobs
+a5cd2eed43514c41d9cc19de9d17d8e60e0f48f9 KEYS: trusted: Validate the TPM2_Unseal response parameter area
+a361afad0c00adf9dfdde051c33aa4f056dc1473 tpm: Export tpm2_create_primary()
+bfc59c325862153fb226dfbd2e62d6b28ad9d0c8 tpm: Allow persistent hierarchies in tpm2_create_primary()
+3e356996068c6aca1aa3aedc4cb5de4f3f54cbe6 tpm2-sessions: Handle partial output blocks in tpm2_kdfa()
+28f823de8c8c2bec9aa6e2098f52fbf85255d942 tpm2-sessions: Use the session hash for command and response HMACs
+6321b3c8f29bc44bb8998e364fd0dee8de2d39f9 KEYS: trusted: Resolve TPMKey hierarchy parents
+6135182bcacda2ab170da6d348b8402169264827 tpm2-sessions: Select the bus protection hierarchy and hash at boot
+8a5e2ea22403d3ea4f71c7d5898357b043456789 KEYS: trusted: Recognize optional TPMKey fields
+12c7dbe4a0aec16e6bda74512e0b837d2ecff6ad tpm2-sessions: Add policy sessions using the object name algorithm
+dc5b8725b82c05d22493d0fd24b766cb279ba9dd KEYS: trusted: Verify embedded TPMKey policies
+7c13e1cc457b53ec0b8a670e4c052df6971538b8 KEYS: trusted: Decode TPMKey blobs before taking TPM operations
+82d04d36c0bbcb80a31c3d4f0239b38a6892a5e8 KEYS: trusted: Replay embedded TPMKey policies on unseal
+b0a10ba19391a6b019894db5b2e302fd672c55b2 KEYS: trusted: Size payloads for larger TPMKey policies
+9db5c3509a63d307aee834a599215e0fb1817611 KEYS: trusted: Support TPMKey PolicyOR branches
+cd359d04bf8b50cf5b2fb93e4a6c38f20beafe0d KEYS: trusted: Support signed TPMKey policies with PolicyAuthorize
+6ff555fe296a716e56926089721e41ec0b4392e9 docs: trusted-encrypted: Describe TPMKey parents and embedded policies
+6c70a107a94f560d642717eca1c3b434c9412454 selftests: trusted-keys: Exercise TPMKey policies and key recovery
 
---===============6375711601215429074==--
+--===============2352211075025807738==--
