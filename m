@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4501678822867400169=="
+Content-Type: multipart/mixed; boundary="===============0272795735989366421=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 21 Dec 2026 09:44:03 -0000
-Message-Id: <179784624345.3494932.2797285124519895416@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 09:44:17 -0000
+Message-Id: <179784625797.3495090.9662006271681587141@gitolite.kernel.org>
 
---===============4501678822867400169==
+--===============0272795735989366421==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/geert/linux-m68k
 user: geert
 changes:
-  - ref: refs/heads/master
-    old: b190c0549ee15128d25ff6deb0c160cc5776680d
-    new: c5fe6924521216966775fa80f2dd0052cf591322
-    log: revlist-b190c0549ee1-c5fe69245212.txt
+  - ref: refs/heads/m68k-queue
+    old: 34a79726b2485b83a52aee08b681e8bed42296b7
+    new: 8b063d0d6072873bbb7ac039a541abebf832ea91
+    log: revlist-34a79726b248-8b063d0d6072.txt
 
---===============4501678822867400169==
+--===============0272795735989366421==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b190c0549ee1-c5fe69245212.txt
+Content-Disposition: attachment; filename=revlist-34a79726b248-8b063d0d6072.txt
 
 9af12366007691bfd3d47c0f1db20a06bf984c78 mshv: Don't free overlay pages after a failed unmap
 a2288c27550f4e163ac34ea55c95709d97cb6f5f x86/hyperv: Set irq_retrigger for root partition PCI/MSI irqchip
@@ -490,6 +490,26 @@ b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git:/
 5c47761b404470f779cf524b06adf402d7754fe2 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/rmk/linux
 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
 87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
-c5fe6924521216966775fa80f2dd0052cf591322 Merge tag 'v7.4'
+4c1d8ef031fa64e4b098fac447087179cd5f2902 m68k: Handle put_user() faults more carefully
+f30e9740e2efefd43401c46e62d79ce04afc6e84 m68k: atari: Reject bare switches parameter
+71b2b5ba88d7c18679e37b15ba3fcf19d6b49216 m68k: atari: Use strscpy() in atari_switches_setup()
+84e75a1c82c34251337dbc106bc650df53df16a3 m68k: amiga: Mark amiga_model as __initdata
+7d7d7bfeb8759c09d5f22066675186b824e1a4c7 m68k: amiga: Mark sine_data as __initconst
+18c8b788b5cc4da9db8ffc702d781ad371b38284 m68k: amiga: Use clamp() in amiga_mksound()
+338df22129d4bcd7e2497215d15f276aa32051df m68k: irq: Fix irq numbering in m68k_setup_user_interrupt()
+e0904574711dcb5cb8a7cf0a31aa26d5348b1d4e m68k: Preserve fixups during dead code elimination
+f421de1dccf887b9cbe516c2ae0de496af755a39 m68k: Define m68k-specific syscalls with SYSCALL_DEFINEn()
+edd2c81935307980fa843a3850a9024c24332b54 m68k, bpf: Add initial BPF JIT compiler support
+f49af45550dbac8031441e082e2c9e5e5f739a2e m68k: Bound writes in *_get_model() callbacks
+dbc175520a941ce472e2a660060bd0bd0f810925 m68k: mm: Set min_low_pfn to the start of RAM
+9185c4e4bae1698ba2d5a36a878dfdd9dd1cf750 m68k: Use target specific temporary files
+39a4e8d86e244d6946d15d58c875bec5be6f7ca4 m68k: Add and use wrapper for FPU inline asm
+380e0b911f82d998152e4481bd5c38ccc7242f70 m68k: Add and use defines for 68060 PCR register
+36727be2f3d2b70d7a1dd561ff2c29dc33d20e23 m68k: Add helpers to read and write the 68060's PCR
+c315dc2f0e3ae15e7c49fbfe947e713dff93319b m68k: Show the 68060's PCR in /proc/cpuinfo
+5115b10bd114f3c0f60528b709406b558f9fd40c m68k: Handle all six syscall arguments in syscall_[gs]et_arguments()
+ec3d1a3f51e31dd5dc9962c448ff4e54f55213c1 m68k: atari: usb: Add ISP1160 USB host controller support
+d3f30d0f7a023f9a8ba580608bcc47fb10b63e42 m68k: atari: Update Kconfig.bus help text
+8b063d0d6072873bbb7ac039a541abebf832ea91 m68k: defconfig: Enable Atari EtherNAT and NetUSBee USB support
 
---===============4501678822867400169==--
+--===============0272795735989366421==--
