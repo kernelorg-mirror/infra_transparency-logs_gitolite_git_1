@@ -1,59 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============2065237694432350270=="
+Content-Type: multipart/mixed; boundary="===============3214747416945675495=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Mon, 21 Dec 2026 10:28:06 -0000
-Message-Id: <179784888671.3519507.2790611343619724538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 21 Dec 2026 10:29:10 -0000
+Message-Id: <179784895080.3519712.12410593751085256646@gitolite.kernel.org>
 
---===============2065237694432350270==
+--===============3214747416945675495==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/linux
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/linux-rolling-lts
-    old: 9a1cc8e64b07a60b75c33753c7411c57529d2746
-    new: 0f94a0eeca7a55dae4366a66354cb39364d6c902
+  - ref: refs/heads/master
+    old: b6438edf5acfbe9115e69d26f8e66a5d1cecfe61
+    new: afe9658b528f8730a58d4e94dd9251e34a840b7c
     log: |
-         9313bda103f0103e1b16ddd1e05b49888c31a78e Revert "tun: keep the socket filter on the device"
-         b5a17e60eb960adffaf0f6f2c5101222d82a4b21 Revert "net: change sk_filter_reason() to return the reason by value"
-         faea3d7bf80f735e5d82e7aff9702cf9001fdb07 Linux 6.18.70
-         0f94a0eeca7a55dae4366a66354cb39364d6c902 Merge v6.18.70
+         afe9658b528f8730a58d4e94dd9251e34a840b7c fuzz cleanup
          
 
---===============2065237694432350270==
+--===============3214747416945675495==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797848924 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/linux
-nonce 1797848885-3c1c529db2fe983ad39ffff38a660f71953897c3
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797848988 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1797848949-ca108b320b61588159fa2d5decf4094828aa1dda
 
-9a1cc8e64b07a60b75c33753c7411c57529d2746 0f94a0eeca7a55dae4366a66354cb39364d6c902 refs/heads/linux-rolling-lts
+b6438edf5acfbe9115e69d26f8e66a5d1cecfe61 afe9658b528f8730a58d4e94dd9251e34a840b7c refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmso/1wbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pKsQAK/kiqZwO0uAYhd+wcIm
-3NfiKVMAaRRFU09wkYwGKmqq0oUfVhxDoIy0kIgQEYDZ3TAsgWrVvdDw+oc4/WsQ
-ic+SZsYyt7pOHhJVVQ1E/mN0HG2Cp0QOdJ3ucW/iQt08MHe71Jza63ul3+8UP/CY
-+Zd6weY5o9tCEerNSYJie/uRruF1zDMj1pkwe+vAf7mbGui0w5nGeLScxOmo8U1w
-sQYBWAE2hxyyTzzQ24JWssuOOyUin7/lvTs8J6DoG5zzx2OSGxvqpto7I4rfUZqW
-BMxXBTrtGVqLTBi9DJjEoSt5RZ9rVpzNcsdCEfuOdrP7B6pX60zcUkTyKFEzm5HU
-GlBd+KP+fMciAF7kF+O6lYXel/l7ZbsigBp4XWFeMIppC3Lf7EOqgxdm1kK6Tgkh
-mrGt16YVtRe5H0cYQAjDIp52FJoyERrcxQIKpcJ6OSxVyEXQ+EX9068wmy7w9+Nm
-I58WJ0UmMHMiDcpg1JRkKK3y/jYSJuXD6ddXzFoqa7nlPlFvPm+p/tNnE3vS8Wcw
-xa5Gfe9t58f91V7O5vXbAw7f1fiXHTepgc2f1V5H4pV9dmbxMvFdOUB37JgzV3tQ
-Koa4C5n58k0ZWfdLvGC8YhDZHuA28Ma/Uwd7cyBqBs1o8v3tFEQyuFZv4E47SYFu
-HTzTYjueubEpQ8dFgOKZgtpx
-=uS7e
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmso/5wbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+5r8QAMJ1UM8A22FZJH53pKEx
+7ejknHDgc7cYgZaWYIE3u7ti9IGTp28KW2LNrnRJ+cmwZuq7s1pRxTf4MphBB8DX
+fT084XnETztKxnrAfPTUUHHq1uhKr46ipVDEMY1f/l6sNVnwwpzn2cgxMhdbpmn2
+UV6kWkuPN94F/v1k0odoVieJXfW6LH1Yz9MF4vlU7Tbl9GmmymlWff3bRsRRaUiw
+YPjxR+8UqZHiLIEuxGif1m8MQrV1PoCuUsnZha+F212DhBxr3chZRFRJsoztVjAk
+plUF9y/aKZY9w8rF4zXjLBEEgpvEif3vGcbc0Ixsy/v6hoPfslCRGurIX/IYAy17
+yWOdu2EM5X4mRUqdJdUCxppdzG7rBTu0ZON4PfVsCwhx1e7g7zR2sgpVIRv4a4gQ
+ElWbXjZyf3dJlZAZvnX4KHyRWVvcRNCxnMaCSKveK2J3Cl66FT6yfDIg41arfDNh
+X2VALVglpgkA+gMfv5sqSO9gAjOFF2s3BA88MQ20h/OklSuxMhUOjAlfjXwZI3p8
+ae1FChlehsvGThQwt6H5bsQBDlBgLkODtB15MBXe+5G42uX9k/WSrcSPCKDiP55a
+JFXCzcTmT6c3g4AZ5Y7QiB8MeunJEd+409ZkrYGg3zPjhRahBVYhg99GwXzavh7v
+T8Tcxr3r6lNpZH7o6WlyV2ef
+=tZcx
 -----END PGP SIGNATURE-----
 
---===============2065237694432350270==--
+--===============3214747416945675495==--
