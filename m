@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4632889182999431922=="
+Content-Type: multipart/mixed; boundary="===============5069787216519894849=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/gregkh
-Date: Mon, 21 Dec 2026 11:27:51 -0000
-Message-Id: <179785247121.3670588.6526867216041581573@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 11:29:02 -0000
+Message-Id: <179785254243.3670926.4012122744872751174@gitolite.kernel.org>
 
---===============4632889182999431922==
+--===============5069787216519894849==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,46 +16,46 @@ repo: pub/scm/linux/kernel/git/gregkh/gregkh
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
-    old: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
-    new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
-    log: revlist-0c2bc7e77f8a-87b69755cfd3.txt
+  - ref: refs/heads/readfile
+    old: 7a8a720a5b6a71b9ea967187141211f8db2b82df
+    new: 9522809fb2e18316145a7be6e6206aee0a74bfd9
+    log: revlist-7a8a720a5b6a-9522809fb2e1.txt
 
---===============4632889182999431922==
+--===============5069787216519894849==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797852466 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797852521 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/gregkh.git
-nonce 1797852467-f71e3de95123fcd4e7fff7915b55a50b91196119
+nonce 1797852521-182ca14da202a9edbf3258cf7c7a5c09b8a2d14e
 
-0c2bc7e77f8a46125d6da37a048612fe7dd4be24 87b69755cfd30f028f8f8822a7f1ea88036f7d88 refs/heads/main
+7a8a720a5b6a71b9ea967187141211f8db2b82df 9522809fb2e18316145a7be6e6206aee0a74bfd9 refs/heads/readfile
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmspDTIbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+gFoQAIgT9heBRDRVjm/8OO6E
-vZwzL9+cZHD0jhLjRxhW0SAzqaxHYDDvlJr6sar/zgqz1XfBjhDTs3f6fVp6VWNl
-mbPn+QjmkuoFhsxiifl6ahPUVAqpDacMe4bGo+/6G+sMnYEpuy1sYhwzxpbSxj1V
-eG7/deI8VLs/zofZE2FbS0haYsxnlibUJXjk9kqugpY1he/xeYpV9maFUxK31HI3
-zJowEc0Tq2gMWD384Y4hWzM7HJFixCEEzFLWUllF6P1rOhCvIlftwDt1lkSLuvUx
-hJbCaF2z5dyC2zFhWu0afbdlT8TASaUTp5SDyVkrLoZnPNtw5popWIgjjOaimcHh
-FEqMt3quJwQwLVShYMQ1QAsSgzvC1P9IZzU37HhoSyG2p0YZJvBp12jeRfpZWt8S
-UQFvwjy0Ayl4Aeq1iI2mBCn7woXmWO5aqiJ7c8bu80CHIG/i1FJtNtbo70QRr81s
-jOlkK5DIYf2FJboSois8Brxdw27XPEwVtEpWIVo6ZVVCrrgSFoPrtb8jEmfLyz24
-n6jl/bMyYFVSznoK+Ccpys7eTyKnRnQZAuhOFyoZo0cMaxFShJxPBVrfAyGcf5z1
-VJnxgbx+aYaw9tyDUhoNuE0WlbMrpy0BuOQpWFOPtz2etwJBqtNakAtVBiYSg1b8
-RVX07UC3tzVoKlNVP6V3LW9a
-=g4y0
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmspDWkbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+IzcP/ROOAFcRx8ks+id5YusT
+/RvtC4MgQos0FjfyVlieDkUP/w+QPNrHg66m0KLnY8HFRhLW0l3dvEmo2g9pZwhV
+I8iQb/ZI5pG5ZBfUxL+mFIdAipchcCzy7MfDTpiarj+TpSzxQWWno0J3JPBKbjhW
+DTNTldZ7Ag4JEp0bgUTIgvkyUBN6kxj50IO2Qo2VKuUOntan76HuICZ9eWnLKZGd
+C2fviB+YSLtIqebAKhPVQpGwR34xMrGwA6Cpzu2o8kp690FCKKhGvEFQJ2osDzJN
+j2jqFNsgYhbwsd2X7vyaLcRXnWPtTuEhQq02EZp41aDYNpSNT283KmjMJJncRsLE
+k3BuaTqZPrrg3Au+E0V5BSjPxk/N2DbvUO26ayiS1fKrpXaKEP3U28d1EgV1iroa
+SedlumSxs593qOoTVYbs/Avgp19r3FtQh4gT3aQCHcCoIv4Le+ctldJ35K6mnKDZ
+Wv5PZPcTrjDQO4f2q3uRCVAeKGdS7C8QyWZLJTl9DbO6B6psxalB/bIT0Ct+NNKq
+P+m+RwKNJRAzstE0yOQyXvdfJanFMmdBZbh/FW8ANfFmcJiqKy7YqX9MV32dgg1b
+LBAvNnliwLUPwMvm0WkoYqpm1gcI3pETWSqmMoexvz6xMhfhsbDxNlME6PDIA1AA
+svndtNjDTygbSR6kyBVdpAk9
+=zxYj
 -----END PGP SIGNATURE-----
 
---===============4632889182999431922==
+--===============5069787216519894849==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0c2bc7e77f8a-87b69755cfd3.txt
+Content-Disposition: attachment; filename=revlist-7a8a720a5b6a-9522809fb2e1.txt
 
 9af12366007691bfd3d47c0f1db20a06bf984c78 mshv: Don't free overlay pages after a failed unmap
 a2288c27550f4e163ac34ea55c95709d97cb6f5f x86/hyperv: Set irq_retrigger for root partition PCI/MSI irqchip
@@ -521,5 +521,9 @@ b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git:/
 5c47761b404470f779cf524b06adf402d7754fe2 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/rmk/linux
 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
 87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
+31bc8ab04620b47823189b2a07ef7b34e0343ebe readfile: implement readfile syscall
+8fd6a0b43cecebef8db021efbb9e26fc3b25dff8 arch: wire up the readfile syscall
+d8be2353ba22cba1a75cce1db44865f0f035cd7a readfile.2: new page describing readfile(2)
+9522809fb2e18316145a7be6e6206aee0a74bfd9 selftests: add readfile(2) selftests
 
---===============4632889182999431922==--
+--===============5069787216519894849==--
