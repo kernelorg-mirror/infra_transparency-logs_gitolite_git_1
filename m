@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3662890372381763387=="
+Content-Type: multipart/mixed; boundary="===============6479061734298064041=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 21 Dec 2026 22:21:00 -0000
-Message-Id: <179789166047.4025150.4506021683833561532@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 22:21:24 -0000
+Message-Id: <179789168420.4025322.15284982772183531905@gitolite.kernel.org>
 
---===============3662890372381763387==
+--===============6479061734298064041==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,7 +16,7 @@ repo: pub/scm/linux/kernel/git/kees/linux
 user: kees
 git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next/hardening
+  - ref: refs/heads/for-next/kspp
     old: 7d8bbf983c79e2c67ce816fc43bfb9b10dba88ec
     new: 03deed904e36c8b023ed45e68c3793e214bc85b0
     log: |
@@ -27,24 +27,24 @@ changes:
          03deed904e36c8b023ed45e68c3793e214bc85b0 iov: Bypass usercopy hardening for copy_from_iter()
          
 
---===============3662890372381763387==
+--===============6479061734298064041==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher A5C3F68F229DD60F723E6E138972F4DFDC6DC026 1797891659 -0800
+pusher A5C3F68F229DD60F723E6E138972F4DFDC6DC026 1797891683 -0800
 pushee gitolite.kernel.org:pub/scm/linux/kernel/git/kees/linux.git
-nonce 1797891657-9676a58906eeed9a527cf894c8b21e8dc8518126
+nonce 1797891681-d6399f1fbdb58ff278c762d6086f632f6a500b4c
 
-7d8bbf983c79e2c67ce816fc43bfb9b10dba88ec 03deed904e36c8b023ed45e68c3793e214bc85b0 refs/heads/for-next/hardening
+7d8bbf983c79e2c67ce816fc43bfb9b10dba88ec 03deed904e36c8b023ed45e68c3793e214bc85b0 refs/heads/for-next/kspp
 -----BEGIN PGP SIGNATURE-----
 
-iHUEABYKAB0WIQRSPkdeREjth1dHnSE2KwveOeQkuwUCaymmSwAKCRA2KwveOeQk
-uzigAP4lAGc1SOukiROHz1YvqbeFnh0mJ3iOutHfmju4o2fRzAEA3v5egD5fGVvd
-Ke6M1oERmLsMb7s3N/yIPvOiEV3oeQw=
-=FDZZ
+iHUEABYKAB0WIQRSPkdeREjth1dHnSE2KwveOeQkuwUCaymmYwAKCRA2KwveOeQk
+uwojAPwMPfolR0jZNIzVXNO0kTXnvfLPDO1CpYUhBS4fnZAnQAD+OGLfmPXJSkQI
+l7ZdvATc4yzEUIhFC3oENHWr5JKx9go=
+=Qi02
 -----END PGP SIGNATURE-----
 
---===============3662890372381763387==--
+--===============6479061734298064041==--
