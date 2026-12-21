@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Mon, 21 Dec 2026 22:29:44 -0000
-Message-Id: <179789218436.4028493.10674308414727137814@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 22:33:44 -0000
+Message-Id: <179789242449.4031208.17922848702007496112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/utils/grokmirror/grokmirror
 user: mricon
 changes:
   - ref: refs/heads/master
-    old: f589b8c5bcdcbeb735f3e4a30321326efb747f29
-    new: 0d8520130a39f36b87dff1845537b119e0fc213c
+    old: 0d8520130a39f36b87dff1845537b119e0fc213c
+    new: e620f0c5995bab513008c63b5366ead8dc6a1ad4
     log: |
-         0d8520130a39f36b87dff1845537b119e0fc213c grok-fsck: write tip packs straight into the objstore repo
+         e620f0c5995bab513008c63b5366ead8dc6a1ad4 grok-fsck: keep the pack bitmap when the config asks for a midx
          
