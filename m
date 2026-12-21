@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2406425602727875556=="
+Content-Type: multipart/mixed; boundary="===============6878902211529407847=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 21 Dec 2026 10:18:08 -0000
-Message-Id: <179784828807.3513774.12077713821745349297@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 10:18:59 -0000
+Message-Id: <179784833988.3514029.636948000783360835@gitolite.kernel.org>
 
---===============2406425602727875556==
+--===============6878902211529407847==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,51 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 2a88f144f85a4c39b2b9d2fc22a7c0e0b4931d89
-    new: 3e31176ac8826b297849f508351c65a4a8c9df0d
-    log: revlist-2a88f144f85a-3e31176ac882.txt
+    old: 3e31176ac8826b297849f508351c65a4a8c9df0d
+    new: e215e6a9bcc3fe3b376b5ea936e2ae5ca7cd3b43
+    log: revlist-3e31176ac882-e215e6a9bcc3.txt
+  - ref: refs/heads/tip/urgent
+    old: dcfdbe1a92a77c6991c06b0ca54588f51d57c1a0
+    new: 2f4cfaffae713486d99dc6e3f0ded2319e6c9e74
+    log: revlist-dcfdbe1a92a7-2f4cfaffae71.txt
+  - ref: refs/tags/v7.4
+    old: 0000000000000000000000000000000000000000
+    new: bff023e2cc93e997327b43f4526eafbdf1b62eb8
 
---===============2406425602727875556==
+--===============6878902211529407847==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2a88f144f85a-3e31176ac882.txt
+Content-Disposition: attachment; filename=revlist-3e31176ac882-e215e6a9bcc3.txt
+
+2f4cfaffae713486d99dc6e3f0ded2319e6c9e74 Merge branch into tip/master: 'x86/mm'
+423db3d430e233e99b6b1ce13977d2cb85b76398 Merge branch into tip/master: 'core/merge'
+7ee291ef7ea2fa86cf8bf1d3e1ecdbf131b37586 Merge branch into tip/master: 'timers/merge'
+16682c896f640c24d2c86256ea2026260f85d609 Merge branch into tip/master: 'core/rseq'
+e07a1f9d428dd621d6203a76cc8e87f097ed7ac7 Merge branch into tip/master: 'irq/core'
+a27ef9e3004a8f208ee44b19df4f1b16c9f5fa84 Merge branch into tip/master: 'irq/drivers'
+856784c37c0363587f19fc11641764316c7c086f Merge branch into tip/master: 'irq/msi'
+cffcf18f254a4b67cb93da51d1becead0936c635 Merge branch into tip/master: 'locking/core'
+fb3ab6a0c1d8b6c167b12df23f5b80f76d774152 Merge branch into tip/master: 'locking/futex'
+f0290adcb5614b4783bc9c2dcb5dd5e29b2baefe Merge branch into tip/master: 'objtool/core'
+b9dbb332090d7e1028a89f8902935a420c80fd0b Merge branch into tip/master: 'sched/core'
+2a594394ebf508f810ee44424288ea9766c0c34f Merge branch into tip/master: 'timers/clocksource'
+2e1b4a774eb86712ec1f0a431ba49050c3bb4d67 Merge branch into tip/master: 'timers/core'
+be220bacb333fa946c29e3384a7e6330d0b1eb61 Merge branch into tip/master: 'x86/apic'
+ab09a265e6b3823734efe27a4a860ef986ec3a3d Merge branch into tip/master: 'x86/bugs'
+b0911c5ee618f746fa9835c9fdb88020bbfb66e0 Merge branch into tip/master: 'x86/cache'
+8acdc3c5512383fda84ece5210bb82f6362a6413 Merge branch into tip/master: 'x86/cleanups'
+f74fff4e6bc46139edaa0ea9a1923a2d9c1ffae8 Merge branch into tip/master: 'x86/cpu'
+ff3a724ef78289b56bedfec01431316e50894816 Merge branch into tip/master: 'x86/entry'
+31366df1e90bc62b2eeefd22dd438e6b377577bb Merge branch into tip/master: 'x86/misc'
+5a9d10535a4954e90bb73e58bc80da717f91b96e Merge branch into tip/master: 'x86/sev'
+e215e6a9bcc3fe3b376b5ea936e2ae5ca7cd3b43 Merge branch into tip/master: 'x86/tdx'
+
+--===============6878902211529407847==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-dcfdbe1a92a7-2f4cfaffae71.txt
 
 258fdbffa8ec28b63db5fd14d3c0917939236c2d proc: use pid_has_task() in proc_inode_is_dead()
 cffe56e6a818f2b2d50fc8564b6398f8308ae9e8 vfs: add FILE_DEDUPE_RANGE_REPORT_PROGRESS flag to FIDEDUPERANGE
@@ -872,6 +908,6 @@ d2c823670fd9460bdad056a08dc82f7d60784a7e Merge tag 'vfs-7.5-rc1.super' of git://
 fae3e463dac9926c64706e7be700bc83dddaa287 copy_mc_to_user cleanup: move access_ok into the callee
 3d14928eb4e3855233cdd7dcfebe5bfbd484ca9b lib/iov_iter.c: use scoped_user_read_access_size() for iovec user copies
 64d0b2eb8742862beb59c400a33fafcf924f1165 Merge branch 'wait-tail-only'
-3e31176ac8826b297849f508351c65a4a8c9df0d Merge branch 'linus'
+2f4cfaffae713486d99dc6e3f0ded2319e6c9e74 Merge branch into tip/master: 'x86/mm'
 
---===============2406425602727875556==--
+--===============6878902211529407847==--
