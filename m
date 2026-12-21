@@ -1,52 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============4959735296960257954=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
-Date: Mon, 21 Dec 2026 16:09:13 -0000
-Message-Id: <179786935302.3826347.475105034917610389@gitolite.kernel.org>
-
---===============4959735296960257954==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+Date: Mon, 21 Dec 2026 16:13:47 -0000
+Message-Id: <179786962783.3828849.3922555273576104396@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless-next
-user: jberg
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: jejb
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 73726e7bf8e67ff0c71e4034a23d16afb6412304
-
---===============4959735296960257954==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher 7BF9099A 1797869348 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
-nonce 1797869347-71a25297fb237b6633856e78e0b574a687c60459
-
-0000000000000000000000000000000000000000 73726e7bf8e67ff0c71e4034a23d16afb6412304 refs/heads/for-next
------BEGIN PGP SIGNATURE-----
-
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmspTyQACgkQ10qiO8sP
-aAAAUhAApideEVjMq/gsb14+HrOY/Ahhgn3fzkLaDtRaD6o6WOx08KQ3Mj4QylKT
-6tmtv3ek9eqtuVjMDXXWqvw90SdSCULqSxiTr5gzT7/6uxK3tiDmBxXuJdb67wyo
-4h+/3iw5trQFrrgTqN7UAKObF6uPUo985NAg+6NieCsWDUiBOg6gzH+CMio5utx3
-ADbN7kYBi3LIkNP2qMLMB1MM52VtiKhGeak0E8q5rCCL4y3U2f6OTjKsDPjO51Ot
-3jVYcbVfiCbXtt37AgllJ63FOysgr2bmNGZ+gajfc0h/Hse/oxIxYuiFRBgNA2w8
-aGDZOhHwxsBxS6jNcGsS/7PmcwExDKnht5AuXpT44cWNWru7W9yTkbepHvNiZqjn
-rKIUVxOzimuEAOG8f5z+9Bk5XbjF/c4SppgDb1Q8l8LjXux7rHxD+I/9RL5mAmSo
-Fevv7awt2Qp0O0Q395aDrgqFdhrghtXGQ3Lbd1WunED9RemqYLkAZxN9PWHg+/1j
-2o43+8kEnvzuSUiA8Bx5yMpuZj3PMKU74a3Sc4jv1/WQvTxdQXiwgNf0k04BEsIB
-WcdgD3o2GRuvBm6Sc/wV5hUXSruZLFVtGBxb8gg/yu4fcqFuheadQPHkuRoGlzcX
-3q8WBAUoeGxWFSHR1LHBDKWYMaB6XjLkHCXUgPH62Odr0lCnJjM=
-=wfUx
------END PGP SIGNATURE-----
-
---===============4959735296960257954==--
+  - ref: refs/heads/master
+    old: eac806874f9c969a91dd1cdfa67f51b59667d011
+    new: 6dfbdf8815a59bb0d5c798ca881697a2bae0c29c
+    log: |
+         6f54effecf16ed715028c33648149abb22e4a7dc provider: fix key selection bug with OSSL_STORE_load
+         d9955b9d92a5c22ea0d84c881f829f26c41084a7 tpm2-common.c: Fix rsaParent check for deprecated keys
+         c0aac8588cbba7715c68e4493dd54b0c922d76bc tests: ignore local openssl configuration on swtpm start
+         91f9654941edf0306eafaa430646cf80894c9fde tools: add missing short options
+         ae592fd55d2a971f14a8c3258984672fa77636ae provider: fix uninitialized variable
+         25b953a18a60b930f085b962689a5d24256717fc libcommon: fix null seed check
+         54e73ef5bcbd1fcae1f6673316328f02ceba6887 tests: add check for null seed mismatch
+         6dfbdf8815a59bb0d5c798ca881697a2bae0c29c Version 4.4.4
+         
