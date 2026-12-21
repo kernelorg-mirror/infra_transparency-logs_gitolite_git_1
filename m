@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============0211005662440429195=="
+Content-Type: multipart/mixed; boundary="===============8121777156864077443=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Mon, 21 Dec 2026 23:29:31 -0000
-Message-Id: <179789577187.4061058.4623181116458431061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Mon, 21 Dec 2026 23:30:29 -0000
+Message-Id: <179789582987.4063123.18402729002727871356@gitolite.kernel.org>
 
---===============0211005662440429195==
+--===============8121777156864077443==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: f0457033b41dc8e59db6532666f1f9024c1b4418
     log: revlist-64d0b2eb8742-f0457033b41d.txt
 
---===============0211005662440429195==
+--===============8121777156864077443==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -432,4 +432,4 @@ cc6dc53be2ebb526e53f1db22371f4cac8cf23b8 Merge tag 'rcu.release.v7.5' of git://g
 ea6e4a35c4908dc120c020acca80493685e6bfbe Merge tag 'cgroup-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup
 f0457033b41dc8e59db6532666f1f9024c1b4418 Merge tag 'wq-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq
 
---===============0211005662440429195==--
+--===============8121777156864077443==--
