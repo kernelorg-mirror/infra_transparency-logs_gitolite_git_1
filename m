@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1402981709666094476=="
+Content-Type: multipart/mixed; boundary="===============4663269544590876419=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 21 Dec 2026 12:25:34 -0000
-Message-Id: <179785593417.3703053.12096158981747235417@gitolite.kernel.org>
+Date: Mon, 21 Dec 2026 12:25:58 -0000
+Message-Id: <179785595891.3703219.12267827512188531767@gitolite.kernel.org>
 
---===============1402981709666094476==
+--===============4663269544590876419==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 user: rafael
 changes:
-  - ref: refs/heads/testing
+  - ref: refs/heads/bleeding-edge
     old: 7161004595a766697526af856704f9cebad77ff6
     new: 84d19c0118f14e2bee6c4d11f19de15fb0096694
     log: revlist-7161004595a7-84d19c0118f1.txt
 
---===============1402981709666094476==
+--===============4663269544590876419==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -511,4 +511,4 @@ b16c182a5282b9545136d5165e78b745f46b8b12 Merge branch 'acpi' into testing
 834ee051729005f0dc3ce52caa212a89efc101f9 Merge branch 'thermal' into testing
 84d19c0118f14e2bee6c4d11f19de15fb0096694 Merge branch 'platform-profile' into testing
 
---===============1402981709666094476==--
+--===============4663269544590876419==--
