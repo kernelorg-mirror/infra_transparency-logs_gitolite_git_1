@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Mon, 21 Dec 2026 18:01:27 -0000
-Message-Id: <179787608721.3888992.4402253201915484305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Mon, 21 Dec 2026 18:03:53 -0000
+Message-Id: <179787623355.3889344.1268378650703666736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: ulfh
 changes:
-  - ref: refs/tags/mm-next-fixes-2026-12-21
+  - ref: refs/tags/mmc-v7.5
     old: 0000000000000000000000000000000000000000
-    new: fddceac3982dbf2628f58cae348e6d5ed296e2f2
-  - ref: refs/tags/mm-next-2026-12-21
+    new: e717609b5593423efd0d1fc306dd1e221540d526
+  - ref: refs/tags/v7.4
     old: 0000000000000000000000000000000000000000
-    new: 0e4e59a3d2a8aef7a049e83223ae6c23ceaa7311
-  - ref: refs/tags/mm-test-2026-12-21
+    new: bff023e2cc93e997327b43f4526eafbdf1b62eb8
+  - ref: refs/tags/v7.4-rc6
     old: 0000000000000000000000000000000000000000
-    new: 582609c0c3563ce4593e169655c5f59093dd481a
+    new: c189fca927b9daba4e8520239454e925e27c1b85
+  - ref: refs/tags/v7.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 4349abc36a28204def69e83b241e1f9ba566a283
