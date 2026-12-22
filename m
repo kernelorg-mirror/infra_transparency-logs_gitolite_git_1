@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Tue, 22 Dec 2026 06:39:20 -0000
-Message-Id: <179792156062.142104.1928841716301318801@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 07:15:53 -0000
+Message-Id: <179792375312.161650.1036507967899671150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/linux/kernel/git/akpm/25-new
 user: akpm
 changes:
   - ref: refs/heads/master
-    old: 1c70f1bb4fbaadc80dd9b9d818d1f336a61777eb
-    new: 6465ac205b78f937abca8b30da82185d9ae59fad
+    old: 6465ac205b78f937abca8b30da82185d9ae59fad
+    new: caeae3eb61f11b1bb157debe38379a3b24202e87
     log: |
-         6465ac205b78f937abca8b30da82185d9ae59fad foo
+         caeae3eb61f11b1bb157debe38379a3b24202e87 foo
          
