@@ -1,20 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 22 Dec 2026 09:35:08 -0000
-Message-Id: <179793210814.233588.4222301938993826319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Tue, 22 Dec 2026 09:51:48 -0000
+Message-Id: <179793310875.243183.14917621605472811281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/soc/soc
+user: arnd
 changes:
-  - ref: refs/heads/main
-    old: 89b4483e342855899a6771f4858ff0d6e1c1e901
-    new: b50f6f2c307df1b7338fae0122ba8fc37df819e7
-    log: |
-         201e26118a6e1aa871d03c706ccd41701889f6de amlogic: Update w155s2 firmware to version 6b.10
-         b50f6f2c307df1b7338fae0122ba8fc37df819e7 Merge branch 'main' into 'main'
-         
+  - ref: refs/tags/soc-newsoc-7.5
+    old: 0000000000000000000000000000000000000000
+    new: 4347859a16ad84169aa59a40b6be62f6bdcd964a
