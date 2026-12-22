@@ -1,56 +1,56 @@
-Content-Type: multipart/mixed; boundary="===============5420734828686353873=="
+Content-Type: multipart/mixed; boundary="===============4737831933176657742=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Tue, 22 Dec 2026 14:13:13 -0000
-Message-Id: <179794879307.378614.15784333058254325574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Tue, 22 Dec 2026 14:17:58 -0000
+Message-Id: <179794907830.383136.17480733504022517912@gitolite.kernel.org>
 
---===============5420734828686353873==
+--===============4737831933176657742==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
+repo: pub/scm/docs/kernel/website
 user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 3d0171819ebb4872c09569e60d720cf02459f272
-    new: 0742804fceffb40730dbf7ccfa32d03601c2b0c3
+    old: 4e56ea9b9bfca7db26cf77db5ad570e37a8080c9
+    new: 5e27fae6ccecb8d85221c87e600e028eec755dcb
     log: |
-         0742804fceffb40730dbf7ccfa32d03601c2b0c3 fix up CVE-2021-47645 entry
+         5e27fae6ccecb8d85221c87e600e028eec755dcb Show 7.3 will be the next LTS release.
          
 
---===============5420734828686353873==
+--===============4737831933176657742==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797948828 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1797948790-b9bddd22e2aaa7d606a86a495f8d388f3151e269
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797949116 +0100
+pushee gitolite.kernel.org:/pub/scm/docs/kernel/website.git
+nonce 1797949077-64289d1328a444a7977e78f15d4adffe357bb61b
 
-3d0171819ebb4872c09569e60d720cf02459f272 0742804fceffb40730dbf7ccfa32d03601c2b0c3 refs/heads/master
+4e56ea9b9bfca7db26cf77db5ad570e37a8080c9 5e27fae6ccecb8d85221c87e600e028eec755dcb refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsqhZwbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+ewYP/2BuWll25Y7LC8UrQpYs
-pUrFAdjY6BmsKR53K2iCvSQsUNFpbH0OQk7w9LNUanvtZFYfwEvrEQvFlHZHaJoh
-fzNWVt/xIzMTU9/f5DCxa0zra4YPIB9oS6/CXOfOqsKcpgh95HCjIg3HkL1tmprv
-rSoEkCTrWe2dBZFhk16E0tCD3+9ale+Jfxk0xk/gvlmuAsFrobNUstneeSGh2zug
-Bwx14TB6bCG/MOSqXgJuM1aOvqfwz3L2b6bnwHbiRozUxUwEwHcXRp2ACY7UiOcp
-X40Uki2YHCEHVSPbCMkIggdXH5R704xgiOjvnKqD03+Jkuvc9aY5ZhidWfZB9eXs
-pdE+BxpOwHjK/rJarH7HYuPEwFkkgeoS6tIEPhhjnVqA+kNeTerg2gWogyTE97mb
-kSNq2kO71td2HgE7VAKc1yBRDSROzA9jL8+0tXDF/a6SyiMhBJvExTpUO54GLYYS
-66/pthUPU9zPNaSKXq2OGBFVsf823HRlCm/vOY3ZRG8NvxGicurbGiVsB2gjqsKI
-CTKi6sYnasR9Ryf0+XD7afLbbpyTFLkQQ4AYZscRdzcyMlhzPJrG4uqagul3iyg1
-vlBv5q1A5pRtYgoO0ISQR/NzLHwvPaFmSwFdRZqJEm/u0FzVuGlNgvrtGTuwGWIm
-WLtaWXqW8XlKmfWnVdxuUvUc
-=a7TH
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsqhrwbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+2foQANdJTzJtMsHuLz/xQaGP
+L2v4j12Kf1UlYYMNH53D4v/r3da5cNJ7/qacF/In7V2LU9ytslklPFSpvX/43hDP
+RnLLndSL64sbtVbgtThr37r5Xe4/PhVRrX8u/6fQ2LnGd8GwUYPOzhIzrrRNQ3Fp
+dbyjbWUMwSxgbzTVXig0DqqYohEnA1STIMCoEYzI75jyCzz13BYCOzyB90TIrR+A
+w4UL+69o8Qeu8IKopEv07n5GEXv/yqsh1xGY7F7ijcNcMqICd3jVVkF6qO2aF0dq
+QlrT84/Jl1cRFXvzX5GusudagQeSo8svdTWZpFWjugzuLr+7Engqt3q0U/7ufVJX
+41hFbQqjl8ujoqKPoaLO3oFjh0zEAE+zw3EohOjRAvlBtl9VeOxktxtMrcgGY6gp
+bFDefxAnIfaPvCxuWpU5EsIQf3TcSCApUzbRQxvHXatXCBI+flWX/QHCS2x6nNYy
+4dhz2SWKouPnJoxpLRY3e29nVjzE4JyCb3uBmZSPAXVZ/r10jfnX8CeY3DJyW7Ys
+ZKM9pCFyClfkwRRSJAOOtT1tzBNtDLyRW5xSKMZo6jV2mBa6UgY/3HWr0o+SCWuB
+ap0A7KEFmKc2eHDYogWOBBAunqFwQXP+S63L4TbF16Ibx9nWbJXH7EPi3yMF8mLq
+4eqZXeBl3Pagh4vK5urEfrer
+=DL0p
 -----END PGP SIGNATURE-----
 
---===============5420734828686353873==--
+--===============4737831933176657742==--
