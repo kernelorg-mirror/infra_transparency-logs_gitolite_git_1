@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 22 Dec 2026 23:21:54 -0000
-Message-Id: <179798171439.679217.1287832573511030798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/linux-fbdev
+Date: Tue, 22 Dec 2026 23:22:01 -0000
+Message-Id: <179798172192.679312.7553235030398768876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/linux/kernel/git/deller/linux-fbdev
+user: deller
 changes:
-  - ref: refs/heads/main
-    old: 0c64f31787c927a1e7f856159c74bb8af4d0ee3a
-    new: 6e395498bd92bdfb375351c9859ceae6b152e260
-    log: |
-         6e395498bd92bdfb375351c9859ceae6b152e260 mlxsw: core_env: Fix recursive locking when a line card becomes active
-         
+  - ref: refs/tags/fbdev-for-7.5-rc1
+    old: 44c326fc0753ad5d0f370f013656880a38942dde
+    new: 0000000000000000000000000000000000000000
