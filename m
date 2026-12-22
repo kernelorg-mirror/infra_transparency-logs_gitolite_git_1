@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 22 Dec 2026 22:30:35 -0000
-Message-Id: <179797863508.651990.1356427936448453489@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 22:32:42 -0000
+Message-Id: <179797876205.652322.12167515048531732089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,9 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: 11329569f37b83539d891c1ea6431a370ab2329d
-    new: 533fe0736cb2f3234c69ca7e83d38880b7028674
+    old: 533fe0736cb2f3234c69ca7e83d38880b7028674
+    new: ae2e00d8debd09eec15ce49f5f88c6b6c23fdb3e
     log: |
-         533fe0736cb2f3234c69ca7e83d38880b7028674 net: dsa: mt7530: refresh port isolation when joining a bridge
+         6993daa63f84b80739b8d608a8d24d371242eaae net: thunderx: Free the RBDR page cache array on teardown
+         ae2e00d8debd09eec15ce49f5f88c6b6c23fdb3e pfkey: fix kernel stack leak in pfkey_migrate()
          
