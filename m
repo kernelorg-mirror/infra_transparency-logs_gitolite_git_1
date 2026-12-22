@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6278661129276592450=="
+Content-Type: multipart/mixed; boundary="===============0915534461400011017=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 22 Dec 2026 16:47:29 -0000
-Message-Id: <179795804961.463929.16653534106918399449@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 16:48:02 -0000
+Message-Id: <179795808234.464254.15473095110498217224@gitolite.kernel.org>
 
---===============6278661129276592450==
+--===============0915534461400011017==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,26 +15,28 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 user: geert
 changes:
-  - ref: refs/heads/master
-    old: 7d6094c784369f31a0a10becfbe6cd52ea4ee44e
-    new: 1262b56476403f8ba42e083b7058c25a78e70fa1
-    log: revlist-7d6094c78436-1262b5647640.txt
-  - ref: refs/tags/renesas-drivers-2026-12-22-v7.4
-    old: 0000000000000000000000000000000000000000
-    new: 52427d60cb77e20909c990dfcb161933969a54f1
-  - ref: refs/tags/renesas-devel-2026-12-21-v7.4
-    old: 0000000000000000000000000000000000000000
-    new: 565fa844fa5e934a72ca996d50c26fe3ec2fdded
-  - ref: refs/tags/v7.4
-    old: 0000000000000000000000000000000000000000
-    new: bff023e2cc93e997327b43f4526eafbdf1b62eb8
+  - ref: refs/heads/topic/rcar-x5h-ironhide-scmi-cpg-mdlc-remapping-wip
+    old: 6fbec4a57e53d8e0496078f78c2d3b260ae0b81c
+    new: addabf039e32ded29b7852a664f4bbb3faf98d21
+    log: revlist-6fbec4a57e53-addabf039e32.txt
 
---===============6278661129276592450==
+--===============0915534461400011017==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7d6094c78436-1262b5647640.txt
+Content-Disposition: attachment; filename=revlist-6fbec4a57e53-addabf039e32.txt
 
+54be3dc8de94d1ee978ed345bc0fc9a69350afc7 dt-bindings: usb: samsung,exynos-dwc3: Add Exynos7885 support
+0cf5e2f5d3e4d9f353883f210124e0615c069a30 usb: typec: ucsi: Use the Swap to DFP/UFP bits for the data role capability
+807ab26f4e9eb4f6dbab0a804f701ed4772f7f36 dt-bindings: usb: describe the Xiaomi Elish keyboard MCU
+190437dbf86ed6ae20b8d57d45f9c559c49abfe9 usb: misc: onboard_usb_dev: Add Xiaomi Elish keyboard MCU support
+625c0ea03e95be8f61c5fe7a84cdc542b27f5308 PCI: j721e: Check the error of the ACSPCIE syscon lookup
+b3560fd5b1c910f1551cba40b62a3b21b597abfb PCI: cadence: Add flag to disable the Completion Timeout on Root Ports
+7d04a177981725f0d49023c939a0cf3806596a43 PCI: sg2042: Disable the Completion Timeout on Sophgo SG2042 Root Ports
+8a7feb3ed69138f56962513ae57a1438819558c6 PCI: aspeed: Use fsleep() instead of mdelay() in aspeed_host_reset()
+34bb50ce3411bafda7cd9011ec7867cde91aaeda PCI: layerscape-ep: Use threaded IRQ for PME event handler
+00a964980adaea981bebbd46171299220387d058 drm/xe/hwmon: Remove registration_lock
+ade4ef10d91bc06af851189f709cc8a1e68f8380 drm/xe: Fix unused tjmax_fan_control_enable attribute without hwmon
 364c28ac3339f03c87cea4f22a672d9f45cb8a4e drm/xe/ras: Skip page offline processing if page offline policy is disabled
 e2f15cb01d5e00156887231fad2f176cf69a6f19 Bluetooth: btintel: Add TOP silent reset hooks
 f6edf019b992e2eb61c845210c7be6dbd7a46c6f serial: 8250: don't report a wakeup to a closed tty
@@ -809,10 +811,6 @@ e443faf58315b69bf63e8119d774502dac9f0139 net: stmmac: xgmac: enable the timestam
 d38fec6627e2e412506457d1c17f38a68e9bce38 Merge tag 'drm-xe-next-fixes-2026-12-17' of https://gitlab.freedesktop.org/drm/xe/kernel into drm-next
 7f4266b70594042885eea94e5fad353bfbbaaa5d dt-bindings: soc: renesas: Document RZ/T2N (R9A07G076) SoC
 aaa42fd0ac57d49dc468bebc41b5db30fad3b20c arm64: dts: renesas: r9a08g046: Add I3C support
-1c08157c45d955a8ced7ed2d2269fcf26456bf4b clk: renesas: r9a08g046: Add CRU and CSI-2 clocks and resets
-777876f03538fd2881fbaf9aa1ff0abba253536c clk: renesas: r9a08g046: Add MTU3a clock and reset
-0d122063f0d7b384d305dee64e4c7666445c6b53 pinctrl: renesas: rzg2l: Split SoC-specific masks in struct rzg2l_register_masks
-c0a14e5c8f43f49539bede4aad2a809976b5396e pinctrl: renesas: rzg2l: Add RZ/G3L support for selecting I3C power source
 3f7849792212850f87bc2b037663b0980df27b02 Merge tag 'v7.4' into renesas-devel
 e2b26a310ad4aec978dc682188e5c33e71da96dd Merge branch 'renesas-dts-for-v7.6' into renesas-devel
 eb161a4bea1e1e638a6a3f16ebe59b6eb590307c drm/sched: Preserve entity->rq when no schedulers are ready
@@ -928,8 +926,6 @@ c0515eec026021cdaa0b9ac6c04b89062952e95f Merge remote-tracking branch 'auxdispla
 eb49fe653baf72526f80977acff14cb26c8e7f47 Merge remote-tracking branch 'char-misc/char-misc-next' into renesas-drivers
 8e88cad7b5526c397b257ef8f3c1213ed2d64fa8 Merge remote-tracking branch 'scmi/for-linux-next' into renesas-drivers
 0922eaf601ea5190e154f6999bf52e88969038fb Merge remote-tracking branch 'kbuild/kbuild-for-next' into renesas-drivers
-e47d5d3527a702c85716961dd0f5a6adefa2bf0a Merge branch 'renesas-clk-for-v7.6' into renesas-drivers
-51e727df1ffbe6ea3d1960a554e1bcf666c59b22 Merge branch 'renesas-pinctrl-for-v7.6' into renesas-drivers
 2bb899544af9e7277b79841cae2e5da6beafccbf arm64: dts: renesas: ironhide: Enable SCMI devpd, sys, clock, and reset
 7009641b94468198361299bd38e61117ca061aea --- Renesas R-Car X5H Ironhide SCMI remapping support ------------
 b746762aea7e5ff3b7ffa931b89dd07466da2fa3 firmware: arm: scmi: quirk: Handle critical clocks on R-Car X5H
@@ -1054,10 +1050,5 @@ fe8c2a8a2baa600ee9ef78baf272686380e47ce8 pmdomain: renesas: r8a78000: Add USB su
 3c9c8e893b2c0a077bc2ad7b2cb6d89f36606d04 pmdomain: renesas: r8a78000: Add PCS support
 b5d84c2e26a8da13b517d839abdadaed865aa65c --- R-Car X5H MP-MPY preparation ---------------------------------
 addabf039e32ded29b7852a664f4bbb3faf98d21 pmdomain: renesas: r8a78000: Convert to of_dev_clk_get_from_provider()
-c11553d7330e098912010b24d1e67bffd6ac5c8b Merge branch 'topic/rcar-x5h-ironhide-scmi-cpg-mdlc-remapping-wip' into renesas-drivers
-ae7d1f03403459f0146afef782cf92113e3868fc [TEST] soc: renesas: rcar-rst: Enable WDT reset on early R-Car V4M
-407af63dc9d0d304473106e123eff245c3c2e001 ARM: shmobile: defconfig: Update for renesas-drivers
-3d5f062b513293c81e723b297cf48abe3115283e [LOCAL] arm64: renesas: defconfig: Update for renesas-drivers
-1262b56476403f8ba42e083b7058c25a78e70fa1 [LOCAL] riscv: rzfive: defconfig: Update for renesas-drivers
 
---===============6278661129276592450==--
+--===============0915534461400011017==--
