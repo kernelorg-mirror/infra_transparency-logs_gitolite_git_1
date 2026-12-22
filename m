@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6923936194294723877=="
+Content-Type: multipart/mixed; boundary="===============9056873686141453935=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Tue, 22 Dec 2026 00:10:11 -0000
-Message-Id: <179789821154.4086158.12046748998656789417@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 00:10:12 -0000
+Message-Id: <179789821278.4086235.8860386468936341666@gitolite.kernel.org>
 
---===============6923936194294723877==
+--===============9056873686141453935==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/mm-for-next
-    old: 076ff70db310c6ec4c4879de40d05a4e80423b39
-    new: e14fea4267ce9b4d803ec9e33f08870b391fae7c
-    log: revlist-076ff70db310-e14fea4267ce.txt
+  - ref: refs/heads/mm-for-next-fixes
+    old: a7bae87f0c7e360d3dc652de06d9c3554abcfa5f
+    new: 666f336446fb383b19751e7d48f0b16f1e5bbba1
+    log: revlist-a7bae87f0c7e-666f336446fb.txt
 
---===============6923936194294723877==
+--===============9056873686141453935==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-076ff70db310-e14fea4267ce.txt
+Content-Disposition: attachment; filename=revlist-a7bae87f0c7e-666f336446fb.txt
 
 551e73d9e21ee2a6d045736246eafcd79b32d9c4 KVM: arm64: nv: Reset MMIO state when committing a nested exception
 fb92b5981ae3c0c2ecea37c234c73d821cfff005 KVM: arm64: Fix THP block mapping when the PMD level is folded
@@ -104,8 +104,5 @@ eacb8a14086e8f0bfd818954ccc876e1058344ca ARM: 9530/1: amba: Fix race condition d
 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
 87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
 666f336446fb383b19751e7d48f0b16f1e5bbba1 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-2fe8b8363505ab6ae23180ad1c81af2563387548 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git for-linus into for-next
-b231695571dd5d45109f4b9c8597f823258e50cd Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-e14fea4267ce9b4d803ec9e33f08870b391fae7c Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
 
---===============6923936194294723877==--
+--===============9056873686141453935==--
