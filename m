@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2970273620704922610=="
+Content-Type: multipart/mixed; boundary="===============6802561373904773103=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Tue, 22 Dec 2026 21:25:14 -0000
-Message-Id: <179797471486.616905.1227351103328808910@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 21:25:17 -0000
+Message-Id: <179797471742.616981.2910559016976183203@gitolite.kernel.org>
 
---===============2970273620704922610==
+--===============6802561373904773103==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,18 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-2
-    old: 2c1c6a58c9aa4ea6ebacbdf053d561d20f4ab87f
+  - ref: refs/heads/i2c/i2c-next
+    old: 38feee41d117c94c2450b7b44bd748366ee424ad
     new: 0662b78f24f4917e5ee43cb7a8e976e92c3a686b
-    log: revlist-2c1c6a58c9aa-0662b78f24f4.txt
+    log: revlist-38feee41d117-0662b78f24f4.txt
 
---===============2970273620704922610==
+--===============6802561373904773103==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-2c1c6a58c9aa-0662b78f24f4.txt
+Content-Disposition: attachment; filename=revlist-38feee41d117-0662b78f24f4.txt
 
+6ac21e65f3d6f1fa1406e1e50205cac92e56653a hwmon: (dme1737) Use 64-bit jiffies for update timestamps
 804dcf820a6964a3645d91a95e7168fdd2d2a085 hwmon: (ds1621) Use ktime for update timestamp
 193c09722611f30a37e37edbd086c33ce759108c hwmon: (emc2103) Use 64-bit jiffies for update timestamp
 a025075811ee45b012a085eae60ca6b2d752ea6b hwmon: (emc6w201) Use 64-bit jiffies for update timestamp
@@ -237,7 +238,6 @@ fea30653680a160a8c6b923cf7c6b169b556cf5d hwmon: (npcm750-pwm-fan) Fix identifier
 1029e0d896b587000d0c2d2a537a69e68c8761fa hwmon: (npcm750-pwm-fan) Add lock context annotations
 cc857992480e1d4a9a945bbdcc3c63770cac488e hwmon: (npcm750-pwm-fan) Enable compiler context analysis
 d0d767939b4e8d581e6f4947b8b223282b99b8b1 Merge tag 'vfs-7.4-rc8.fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs
-f874f151d44b4468be3bd7c547535ee71ad055ee i2c: mlxbf: Avoid out-of-bounds read in mlxbf_i2c_smbus_write_data()
 4d9a3861bebe7b9f06ceba30bad7027e537759f0 net: bgmac: unregister the fixed PHY on probe failure and removal
 6d1727c1573e687c576cfdc9a49e45450f01df51 net: hso: cap the MTU and drop oversized frames
 ee770889061fb95cc8734bc759c640ea4622f491 Merge tag 'wireless-next-2026-12-17' of https://git.kernel.org/pub/scm/linux/kernel/git/wireless/wireless-next
@@ -1051,4 +1051,4 @@ a6d8a8dfd115df4d72e05cc5b55fda9d54560125 i2c: i801: Add support for Intel Lunar 
 b3611a6a9bd3c72d2722e43fa58f6bef6926c0dc i2c: rcar: release DMA channels in probe cleanup
 0662b78f24f4917e5ee43cb7a8e976e92c3a686b dt-bindings: i2c: use inclusive language in macro name
 
---===============2970273620704922610==--
+--===============6802561373904773103==--
