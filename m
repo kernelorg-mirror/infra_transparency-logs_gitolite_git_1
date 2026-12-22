@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Tue, 22 Dec 2026 10:37:01 -0000
-Message-Id: <179793582118.267459.15801447462311664808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 22 Dec 2026 11:07:47 -0000
+Message-Id: <179793766781.282555.5859200465224424709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/utils/util-linux/util-linux
+user: kzak
 changes:
-  - ref: refs/tags/i2c-7.5-part1
-    old: 0000000000000000000000000000000000000000
-    new: a387276f66b13a9e861ac8faccc4e122cad834b9
+  - ref: refs/heads/master
+    old: 27b7ceb614784ca300867511f21be0a69cdde2c0
+    new: 1bd40cb3c9d873903adf1181b6e40036e0f9eed4
+    log: |
+         c257662be8c87d73217be16e394d2c77b959e0d5 unshare: only match a numeric subid owner field when it is all digits
+         1bd40cb3c9d873903adf1181b6e40036e0f9eed4 Merge branch 'unshare-subuid-owner-match' of https://github.com/solohackerzorg/util-linux
+         
