@@ -1,56 +1,41 @@
-Content-Type: multipart/mixed; boundary="===============3693313332126794874=="
+Content-Type: multipart/mixed; boundary="===============5691126142596271126=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Tue, 22 Dec 2026 10:20:24 -0000
-Message-Id: <179793482483.259252.1574360791711896094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 22 Dec 2026 10:30:32 -0000
+Message-Id: <179793543299.264540.3949772745771116972@gitolite.kernel.org>
 
---===============3693313332126794874==
+--===============5691126142596271126==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/utils/util-linux/util-linux
+user: kzak
 changes:
   - ref: refs/heads/master
-    old: 334342b2207bc4e964996499456b148718141725
-    new: 394b133e51b6a7d740db9f78e88c0a61e6abbf35
-    log: |
-         394b133e51b6a7d740db9f78e88c0a61e6abbf35 proposed: Add Allen's v7.3.10 results
-         
+    old: a9ddc8be6bb4a4da6c5fa47d717526c3cdf3c9fa
+    new: 27b7ceb614784ca300867511f21be0a69cdde2c0
+    log: revlist-a9ddc8be6bb4-27b7ceb61478.txt
 
---===============3693313332126794874==
+--===============5691126142596271126==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-a9ddc8be6bb4-27b7ceb61478.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1797934860 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1797934821-5a0f048fc06b912ba665de87c0c3d0717ef1f1a9
+7d7ecd3020647c387a5e82b22bd5727b99131c9e lib/c_strtod: add c_strtold()
+ab04d5d9874796ed089a3c6918324a5563decc2d libsmartcols: parse filter floats independently on the locale
+83929d42925636ae839a3ec7d5ac6c2dfd8aa269 libsmartcols: convert filter floats to string without "%Lg"
+2f5f30447ada3d631ab692181108033ab360da70 dmesg: write runs of plain ASCII with one fwrite()
+5cf3fa86712405bfc78de9d5994bed2ce611ac8b build-sys: fix typo in libmount namespaces description
+9147755a3e15e7ec92399b5f640020026237b833 lslogins: Fix `--json` output of `--pwd` and `--supp-groups`
+cfbf76329764da7723c466cd8e7f92cb263ac6d1 lib/mbsedit: fix off-by-one buffer overflow in mbs_edit_insert
+bb742e3475d6d984ff0a0efc4f69d662a325017c Merge branch 'PR/smartcols-filter-locale' of https://github.com/karelzak/util-linux-work
+10ac344663151f66a476e28b5ad618167aa4c59d Merge branch 'fix-namepaces-typo' of https://github.com/kyleckc/util-linux
+2b84a3e0ada618d63e9f00f4e1e1fe2e4cbbdff9 Merge branch 'fix-json' of https://github.com/adsr/util-linux
+27b7ceb614784ca300867511f21be0a69cdde2c0 Merge branch 'mbsedit-insert-off-by-one' of https://github.com/nvxbug/util-linux
 
-334342b2207bc4e964996499456b148718141725 394b133e51b6a7d740db9f78e88c0a61e6abbf35 refs/heads/master
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsqTwwbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+2AEQAMDUWRpFc4KMVSLVyOD6
-v+cmo1s7/LwJF6Xsofh6izHrpl5FnErP0/GT6irKO/LMXWbsQ8sW7B6F+2AgztfR
-eibLKU31+58uQiErMAUdonamr/OyjMzS9bhVMYwddF8I8g82nGQ2Ac4+YfosmRp5
-pohjyg7rJ7/OZIv5cKzGvMyreJUHxPYlxHfavsdd2ycQ0G3zSNoh2MuSmcz1x7Gi
-X1w1XXL4b5J9fW5TU5NPicoVqV/3G88Dg3Opb0tK8hfH0vE6kCmh5XMzdmEk+o9U
-RgOqAcEcv6LOvojXbFVJs/GS9ZGRKEOnCscW98cR80ZJfbBHqGwPXyKLVmVYa5PJ
-L2q0Q1ikjI7JSNX4wZD5+iueEqIAnEBCbchvWh5dKH6dF0UZYGi9vmKDYlcEiEYb
-SR3Ia0g/uV0CH/hOQR3Cnzt0dtXXk21jBroKudRWkbnmnL/aafFKVZocEG3apR2O
-se9jp5alrsi+FYtrxakULeegNJSFrcplAK6VCf3KiHfzudqXvydUG//lj9LMrB/N
-BBEB/ohGaPQtkXZLbHCa3EOZEAdfVMl4f2rUUu4hxUVSiYTp8yyJsK2IS0j5Svuz
-MMOs9hkHpeQTr1QRSC9uADP5iXTL3rlWayqaQNajJYH7oalxisNpPmZWYdoX+WhX
-xggE8dMHLuPEArHwzCarLMVJ
-=wvVJ
------END PGP SIGNATURE-----
-
---===============3693313332126794874==--
+--===============5691126142596271126==--
