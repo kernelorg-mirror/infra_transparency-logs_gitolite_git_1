@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3717320650110903497=="
+Content-Type: multipart/mixed; boundary="===============5545580566673938778=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tnguy/next-queue
-Date: Tue, 22 Dec 2026 18:02:05 -0000
-Message-Id: <179796252501.506632.5095857655675620706@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 18:02:11 -0000
+Message-Id: <179796253107.506727.2943926040256774946@gitolite.kernel.org>
 
---===============3717320650110903497==
+--===============5545580566673938778==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/tnguy/next-queue
 user: tnguy
 changes:
-  - ref: refs/heads/1GbE
+  - ref: refs/heads/40GbE
     old: e6e28890172d0a3fb71f2f349e24f463fa3de6bc
     new: 73726e7bf8e67ff0c71e4034a23d16afb6412304
     log: revlist-e6e28890172d-73726e7bf8e6.txt
 
---===============3717320650110903497==
+--===============5545580566673938778==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -429,4 +429,4 @@ e443faf58315b69bf63e8119d774502dac9f0139 net: stmmac: xgmac: enable the timestam
 7ab32a8300afa485a608fe9dd2b16840a47ffe0e Merge branch 'net-stmmac-xgmac-deliver-external-timestamp-events'
 73726e7bf8e67ff0c71e4034a23d16afb6412304 Merge git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net
 
---===============3717320650110903497==--
+--===============5545580566673938778==--
