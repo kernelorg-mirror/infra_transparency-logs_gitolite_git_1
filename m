@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5694671743266011422=="
+Content-Type: multipart/mixed; boundary="===============5947462797893631214=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Tue, 22 Dec 2026 18:49:41 -0000
-Message-Id: <179796538120.531220.2116467534489146797@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 18:51:14 -0000
+Message-Id: <179796547463.533489.15184817446031206322@gitolite.kernel.org>
 
---===============5694671743266011422==
+--===============5947462797893631214==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,32 +15,28 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/pci/pci
 user: helgaas
 changes:
-  - ref: refs/heads/controller/dwc
-    old: bd1bd03146ed4119538989d02358b9ca85af426f
-    new: b31dec372b209686638ed1ec7a38d080165ee73f
-    log: revlist-bd1bd03146ed-b31dec372b20.txt
+  - ref: refs/heads/controller/dwc-rockchip
+    old: 18ece9581b8c4d0de7e6b9c8b1efcd750c817272
+    new: 35e879fd2174d3b91955f28aaefc36ad8cc87507
+    log: revlist-18ece9581b8c-35e879fd2174.txt
 
---===============5694671743266011422==
+--===============5947462797893631214==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-bd1bd03146ed-b31dec372b20.txt
+Content-Disposition: attachment; filename=revlist-18ece9581b8c-35e879fd2174.txt
 
-54e0ed04aae34d99357f4b2bafa9b50b545b6225 PCI: tegra194: Check for 16 GT/s capability before programming
-12d8eeb71a75436d8953f0b3700c83c09f21dae6 PCI: tegra194: Check for L1SS capability before programming
-986c2c2ad46ba597a21a086ef9e9a45242e9a93c PCI: tegra194: Always disable Tegra234 Endpoint L1.2
-88e6ebd0929c4d88a18f7cec3edaef5ba698365c PCI: tegra194: Guard Endpoint PLL-off error path
-3f1b5ab5a335be7bbdaa4f014fa227c1ea010897 PCI: tegra194: Enable core monitor clock after link setup
-ecee9c6b0255da7477a8e886127d57c70001f384 PCI: tegra194: Reject zero MSI interrupt number
-d962b2b09b4cb3f307aadf23b4a36146e2efccc1 PCI: host-common: Fix early bus-walk exit in d3cold_possible()
-d1b416afb715e73883e0278b0828679872526f35 PCI: dwc: Force L2 link entry on shutdown/reboot without D3cold check
-448c5557027e2f41cd6210eb58f5da7e7f8a9a73 PCI: dwc: Add dw_pcie_mask_msi() to mask chained MSI without freeing domain
-9cd19641fadf7796577cfba7f6eaf4ccea6dd246 PCI: qcom: Implement shutdown() callback
-51f7ba0359a920f70b2e870bee8480d8c7595020 PCI: qcom: Power the controller down when hibernating
-9956be06cfe0442452fafe2e04859c113180b053 PCI: dwc: Don't warn when the 32-bit MSI address allocation fails
-f94f6317d346113ef92da18651468203ef245dfd PCI: dwc: Skip suspend if the 'pci->suspended' flag is set
-7b06d4a942ebbba6feb5fa9b55609944326dd2a5 PCI: dwc: Fix extraneous '\n' in dev_info() message
-55ff2eb051c53c17bfc678a4f3963d686b90cd44 PCI: dwc: Skip the empty CFG1 window for a two-bus ECAM range
-b31dec372b209686638ed1ec7a38d080165ee73f PCI: dwc: Synchronise in-flight MSI handlers after clearing chained handlers
+3fdd1dc0ffebd51cb39aaaeb79b5d8478cb60542 PCI: dw-rockchip: Fix LTSSM set functions
+2887452f5b5cac15f9469645eef263cb45c0c6c7 PCI: dw-rockchip: Retain vpcie3v3 regulator handle
+ec3a2ea97c690ea2e81d48011f9862b7f8fcf811 PCI: dw-rockchip: Move devm_phy_get() out of rockchip_pcie_phy_init()
+26a5c3745dd1c9c98002646681f06aab9a9cc979 PCI: dw-rockchip: Add helper function for enhanced LTSSM control mode
+13e85df1e7cb1e867e17794f5224d1ea9b2c68f6 PCI: dw-rockchip: Add helper function for controller mode
+76be6c87945b5204c6cba5895ac71af8e8d9f4dd PCI: dw-rockchip: Add helper function for DLL interrupts
+f1880f591e321cbaf209ecc239e724ec32d3cbf4 PCI: dw-rockchip: Add PME_Turn_Off support
+d0860dc0510a28a3259ca5df7f2f396a5998161c PCI: dw-rockchip: Set broken L1SS resume flag
+bb911631c0a433681fdb0f5772f535d47ede797e PCI: dw-rockchip: Add system PM support
+8be4b88ffebeb359af97f2c53c99009604c36b3a dt-bindings: PCI: rockchip-dw: Allow endpoint supply
+97f47a425848bccebb68fc39e6ed7ca5190b231b PCI: dwc: Fail system suspend if driver PME_Turn_Off fails
+35e879fd2174d3b91955f28aaefc36ad8cc87507 PCI: rockchip-dw: Fix potential stale INTx handler on probe failure
 
---===============5694671743266011422==--
+--===============5947462797893631214==--
