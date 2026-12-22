@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5614672864525275752=="
+Content-Type: multipart/mixed; boundary="===============8180080791440605050=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 22 Dec 2026 22:12:02 -0000
-Message-Id: <179797752207.640826.13668598210026224306@gitolite.kernel.org>
+Date: Tue, 22 Dec 2026 22:12:31 -0000
+Message-Id: <179797755110.641382.4580530378625793067@gitolite.kernel.org>
 
---===============5614672864525275752==
+--===============8180080791440605050==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,16 +16,30 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
-    old: 7a8b0da02630707658b2c15815d39b65bac76314
-    new: aba49a6f9f13fa1f23f58e89ef88813ac6ab9ecf
-    log: revlist-7a8b0da02630-aba49a6f9f13.txt
+    old: aba49a6f9f13fa1f23f58e89ef88813ac6ab9ecf
+    new: 7b2aeed75dd193de377a438b11441e33c9bde071
+    log: |
+         a08558ceed36a32b5b7837ab90a780be9a087749 Merge branch into tip/master: 'timers/merge'
+         231feb0bb46e949e692793206e9b9daee61db063 Merge branch into tip/master: 'core/rseq'
+         b450642c32a22102a39716d7e48b296887201f2f Merge branch into tip/master: 'irq/core'
+         721702097c02978f23c3011a5e96a76941a6fa10 Merge branch into tip/master: 'irq/drivers'
+         9b64a77ec1c72eb484242f86388cdecde8384bd1 Merge branch into tip/master: 'irq/msi'
+         d18978ccaf21f1fd799c2a569c150c06499e5129 Merge branch into tip/master: 'locking/futex'
+         a24334dd0f80affa0f9bbebfce5ce352c183c741 Merge branch into tip/master: 'timers/clocksource'
+         7b2aeed75dd193de377a438b11441e33c9bde071 Merge branch into tip/master: 'timers/core'
+         
+  - ref: refs/heads/tip/urgent
+    old: c912c0c963de8cfd561de2f7711a06eb3a623f6c
+    new: 204d9a62039b78714199e4e77b03d07618af1f3e
+    log: revlist-c912c0c963de-204d9a62039b.txt
 
---===============5614672864525275752==
+--===============8180080791440605050==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7a8b0da02630-aba49a6f9f13.txt
+Content-Disposition: attachment; filename=revlist-c912c0c963de-204d9a62039b.txt
 
+91edea794c9ea22aa652064c25d703912a8433ec Merge tag 'amlogic-drivers-for-v7.5' of https://git.kernel.org/pub/scm/linux/kernel/git/amlogic/linux into soc/drivers
 6e76dfb2759b3f16dceacff42bc5fc8bd032ba85 Merge tag 'tegra-for-7.5-soc' of git://git.kernel.org/pub/scm/linux/kernel/git/tegra/linux into soc/drivers
 1e64172b0b6eec282f0520dc569ceaed23e0ac92 Merge tag 'tegra-for-7.5-firmware' of git://git.kernel.org/pub/scm/linux/kernel/git/tegra/linux into soc/drivers
 8967a4cfb759e386cb9b9339b5f3444f2c296454 Merge tag 'renesas-drivers-for-v7.5-tag1' of git://git.kernel.org/pub/scm/linux/kernel/git/geert/renesas-devel into soc/drivers
@@ -1049,6 +1063,5 @@ d544377548e72e2c9e3e1f30121799f77030d16b Merge tag 'mm-7.5-rc1' of git://git.ker
 453cf5ed1430f5943f319719d9e0136dddd0f75a Merge tag 'mm-nonmm-stable-2026-12-20-23-57' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm
 6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 204d9a62039b78714199e4e77b03d07618af1f3e Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
-aba49a6f9f13fa1f23f58e89ef88813ac6ab9ecf Merge branch 'linus'
 
---===============5614672864525275752==--
+--===============8180080791440605050==--
