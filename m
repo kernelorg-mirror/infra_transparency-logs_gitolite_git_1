@@ -1,43 +1,24 @@
-Content-Type: multipart/mixed; boundary="===============7941104658641698080=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Tue, 22 Dec 2026 22:54:46 -0000
-Message-Id: <179798008620.663709.14030317656300458308@gitolite.kernel.org>
-
---===============7941104658641698080==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 22 Dec 2026 23:08:53 -0000
+Message-Id: <179798093342.671247.10234894089363874295@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-user: ij
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/tags/platform-drivers-x86-v7.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 295f72d8107f18d2688d1d8d119bb85bbf72d0f7
-
---===============7941104658641698080==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
-
-certificate version 0.1
-pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1797980083 +0200
-pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
-nonce 1797980083-c2c72b3bf9337083a3b414f812baf00ed5344c19
-
-0000000000000000000000000000000000000000 295f72d8107f18d2688d1d8d119bb85bbf72d0f7 refs/tags/platform-drivers-x86-v7.5-1
------BEGIN PGP SIGNATURE-----
-
-iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCayr/tgAKCRBZrE9hU+XO
-MVaXAP9N+Urs+UujuHH2phjC0I4/fpA73sw8Yp9VMz8sA55BjwEAidXCNo6qZOpQ
-KLdvZMHozueEy2WKlASgg4LZ4APzdQg=
-=Zr+Q
------END PGP SIGNATURE-----
-
---===============7941104658641698080==--
+  - ref: refs/heads/main
+    old: bbea02cb18cb50e5571cf8f284592394f2efe803
+    new: c7b82bb92b9b00e481e871c080d7b5401c3dddce
+    log: |
+         a050b073d1df9191e40c5a08ca2bb3b1d65c9d63 net/sched: pie: do not let prob exceed MAX_PROB
+         6e4bcf8ffdffe06965407cfec3ff9de1c2cc6df6 tcp: reject connect() of a former listener before TCP_SYN_SENT
+         e3f50b1d538e3f0e0ea723a72af2545d51affb17 net/mlx5e: IPoIB, add the PKEY child underlay QPN rule after opening channels
+         6e47bc68e8d340550dd48e4aba7329aee25d415b net/mlx5e: IPoIB, compare real rx queues when creating a PKEY child
+         3e3dce3e39689c23be83730cb2c41386e2440f1a net/mlx5e: IPoIB, open PKEY child with max_nch channels
+         c7b82bb92b9b00e481e871c080d7b5401c3dddce Merge branch 'net-mlx5e-ipoib-fix-pkey-child-channel_stats-handling-on-rx'
+         
