@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 22 Dec 2026 23:56:57 -0000
-Message-Id: <179798381778.697716.16999552019440217225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/libata/linux
+Date: Tue, 22 Dec 2026 23:57:34 -0000
+Message-Id: <179798385457.697904.2625153581402928276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/linux/kernel/git/libata/linux
+user: dlemoal
 changes:
-  - ref: refs/heads/main
-    old: c2db7ff6d88e137d8ac3d75c858eaf8233b7fcd5
-    new: d7c4f02a852fb3406e95cf3960cc4941eb5762c6
+  - ref: refs/heads/for-7.5-fixes
+    old: fe03416a789e46073bb5e207a96d32ff555b701d
+    new: 81be530d2af91a3dc307cc80f11d535ed08a4dd3
     log: |
-         d7c4f02a852fb3406e95cf3960cc4941eb5762c6 net/mlx5e: Fix check of Socket Direct queue counters in ethtool stats
+         81be530d2af91a3dc307cc80f11d535ed08a4dd3 ata: ahci_st: Resume host if asserting power-down fails during suspend
          
