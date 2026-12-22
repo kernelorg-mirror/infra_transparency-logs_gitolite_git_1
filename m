@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 22 Dec 2026 16:31:57 -0000
-Message-Id: <179795711781.454770.7590557342025830459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/devel
+Date: Tue, 22 Dec 2026 16:32:11 -0000
+Message-Id: <179795713185.454961.14131872879842562100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
+repo: pub/scm/linux/kernel/git/daveh/devel
 user: daveh
 changes:
-  - ref: refs/tags/x86_mm_for_7.5-rc1
+  - ref: refs/tags/test.1797957110.x86_cpu_for_7.5-rc1
     old: 0000000000000000000000000000000000000000
-    new: 8e556d63c78d1eb90907a85f01cc80c69244d1f0
+    new: 85992521ea77b94608fd686b5217a37c6990a3e1
