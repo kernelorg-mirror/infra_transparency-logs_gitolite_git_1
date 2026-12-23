@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4112134594984076792=="
+Content-Type: multipart/mixed; boundary="===============0534705650687249945=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:33:51 -0000
-Message-Id: <179802923111.1343889.14109536055707540817@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:33:53 -0000
+Message-Id: <179802923378.1343974.11538536546704609558@gitolite.kernel.org>
 
---===============4112134594984076792==
+--===============0534705650687249945==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-for-7.5-1
-    old: 1b4fad83ccf0b27695274daf5e39eb2656a8820b
-    new: 6f027ed34ea2c5638842ff257e3777d7aa14c752
-    log: revlist-1b4fad83ccf0-6f027ed34ea2.txt
+  - ref: refs/heads/kernel-7.3/snitzer-nfs-fixes-canary
+    old: 7c1b0e1a2adb000e142c9b08ddfc00589bd349d9
+    new: 54bc69dd17de08db0d005caa52f3ae2f77e61e18
+    log: revlist-7c1b0e1a2adb-54bc69dd17de.txt
 
---===============4112134594984076792==
+--===============0534705650687249945==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1b4fad83ccf0-6f027ed34ea2.txt
+Content-Disposition: attachment; filename=revlist-7c1b0e1a2adb-54bc69dd17de.txt
 
-55c01f9dd43a977e4c406bce890d392f5b0a736a ext4: avoid buffer/folio lock inversion in __ext4_get_inode_loc()
-2623ecd6d63384dcbef83ec9d4922cb5cbff7e36 ext4: fix discard work use-after-free on failed mount
-4fefdc05824c47329c1b9c5cc5c476ff71beef5f ext4: complete dropbehind writeback in task context
 b4f62031fc4c5f3171b7502cacadd9cbceaf8ac5 ext4: Fix maximum orphan file size check
 873aec4177ccd625a30ff833d8405d15210db032 ext4: reject atomic writes on inodes that can't do direct I/O
 f1ac6e123f1d038c677a712804b3191a919f8c86 ext4: fix shrinker scan budget accounting in ext4_es_scan()
@@ -1050,5 +1047,8 @@ dc575ea99506d4aa0f140c26fc1c5e25f0002951 SUNRPC: Discard cached GSS sequence num
 5003c84288536cd65bc06f31bddc2e0b23722466 NFS: accept the 'nosoftreval' mount option
 1ef0d8447204b9e1533a89e1ca48221020c4dc1a pNFS/flexfiles: end a write when a signal interrupts the DS connect
 6f027ed34ea2c5638842ff257e3777d7aa14c752 NFS: don't release the open context from nfs_redirty_request()
+96158e5bbc33680806ff7fe98f358d351d5c65eb SUNRPC: Splice a request's pages into the TCP socket
+a292dbd0c4232e2fb2e7911f9b942ed78736fb79 NFS/localio: wait before a retry of an I/O that failed with DELAY
+54bc69dd17de08db0d005caa52f3ae2f77e61e18 pNFS/flexfiles: restart a write that the NFSv4 error handler retries
 
---===============4112134594984076792==--
+--===============0534705650687249945==--
