@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6141004580486734534=="
+Content-Type: multipart/mixed; boundary="===============0421579267437993552=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:00 -0000
-Message-Id: <179802924019.1344177.9688065688187138920@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:02 -0000
+Message-Id: <179802924288.1344336.5084220823235315969@gitolite.kernel.org>
 
---===============6141004580486734534==
+--===============0421579267437993552==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
-    old: 35c236431697e486fe6444589e2e2dfc7f35062e
-    new: 21b0bd9af2b3ba8ee10661f300e6a6396f6429fd
-    log: revlist-35c236431697-21b0bd9af2b3.txt
+  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
+    old: 845dd0a0d245992c4311bcc902eca4e3f8c5b38d
+    new: eec7fd68261544d2cd2f512caca21cd5406e534b
+    log: revlist-845dd0a0d245-eec7fd682615.txt
 
---===============6141004580486734534==
+--===============0421579267437993552==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-35c236431697-21b0bd9af2b3.txt
+Content-Disposition: attachment; filename=revlist-845dd0a0d245-eec7fd682615.txt
 
-4e76b63fa6727888396e4755086a2554c0438e73 ARM: dts: samsung: exynos4412-p4note: allow powering off the wifi card
-30bbd9f3cb1cb5048b0b67c356506cdf1d02c900 platform/raspberrypi: vchiq: register bus at subsys_initcall
-30a9eddd5f8e8ca4cb99d4407d00cd8390a58d97 sched_ext: Don't route tasks to SCX before __scx_enabled is fully patched
 94b0b9c323040a8fbe9ed20d495d0984b9f42e6a sched/core: Pass ENQUEUE_RQ_SELECTED on initial enqueue
 a58973c7a0c820de1967f4eb011bbdcb2672e9dc sched/core: Don't take the idle fast path while the core is forced idle
 3fd90943aa130dffe8e61a446dceab360a63979c sched/core: Clear a stale rq->core_pick after dequeue
@@ -1050,5 +1047,8 @@ bc2df3024e7b9f613a5a656a6ee1070894d23dd7 fs: port vfs_*() helpers to const mnt_i
 0a923fd8924d628275f9940eedccfdf363eb915e fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
 032ebaf2c009fe1af4684501be39e65dd84b0925 fs: make nop_mnt_idmap and invalid_mnt_idmap const
 21b0bd9af2b3ba8ee10661f300e6a6396f6429fd splice: emit a single fsnotify access event per NFSD READ
+960de755baadac06c9e8e54481489022bad1899b net: add sk_set_nospace() and sk_clear_nospace()
+3e6b028d2eddfc9b1bad2fc69b09238e6bbac2e9 sunrpc: use sk_set_nospace() and sk_clear_nospace()
+eec7fd68261544d2cd2f512caca21cd5406e534b umh, treewide: Explicitly include linux/umh.h where needed
 
---===============6141004580486734534==--
+--===============0421579267437993552==--
