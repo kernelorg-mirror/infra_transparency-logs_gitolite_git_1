@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 23 Dec 2026 00:48:12 -0000
-Message-Id: <179798689281.724670.8039606655963904816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 23 Dec 2026 01:11:39 -0000
+Message-Id: <179798829985.746291.16260538353736554069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/linux/kernel/git/broonie/spi
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: 3c6ab409dff7480e596f2d1e1e5e29bd583e2d26
-    new: c7e9456f54e0ca943a63b627386add955565b9fb
+  - ref: refs/heads/for-7.5
+    old: 42f59c83800974d389e333da97c3254ccedef4f2
+    new: 8f4a659d329c12b8d6ce53a05d82760da57463eb
     log: |
-         908c4d1a98e0b53f543bb21c51b0b27526fc84f3 xsk: retry a busy packet instead of moving the Tx consumer back
-         c7e9456f54e0ca943a63b627386add955565b9fb xsk: use pinned UMEM pages for zero-copy Rx frags
+         8f4a659d329c12b8d6ce53a05d82760da57463eb spi: spi-mem: reject operations once the controller is suspended
          
