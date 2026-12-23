@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Wed, 23 Dec 2026 07:42:38 -0000
-Message-Id: <179801175817.953694.1956001623222462964@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 07:42:40 -0000
+Message-Id: <179801176043.953772.4226785165235356427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-2
-    old: c6ba3dc4bc63a4f3ee18d07117ca24f7caaef7c0
-    new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
+  - ref: refs/heads/i2c/i2c-next
+    old: c383f18e916e6f66a05263a24e8e93cf236bc806
+    new: 7881fa443697da41b170aaa1e3c3948ef1f7f34e
+    log: |
+         7881fa443697da41b170aaa1e3c3948ef1f7f34e i2c: mlxbf: return error code from mlxbf_i2c_reg_slave()
+         
