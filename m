@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0510508113575461542=="
+Content-Type: multipart/mixed; boundary="===============2459391002726839547=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 23 Dec 2026 21:33:13 -0000
-Message-Id: <179806159378.1630497.13759577115369099918@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 21:33:34 -0000
+Message-Id: <179806161435.1630595.5479942560467784476@gitolite.kernel.org>
 
---===============0510508113575461542==
+--===============2459391002726839547==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,18 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/block-pending
-    old: cc529a631210987b58893b4e2654537d4aa78365
-    new: ad013c5a8d97e324b01d877ecdd1ba8e3b909a0f
-    log: revlist-cc529a631210-ad013c5a8d97.txt
+  - ref: refs/heads/x86-pending
+    old: 8fb895763eb4f72ee7b9754897b856d454ff06e0
+    new: a163e9fc1d688c8070bb3ed2a43fed3ebe2ebdf4
+    log: revlist-8fb895763eb4-a163e9fc1d68.txt
 
---===============0510508113575461542==
+--===============2459391002726839547==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-cc529a631210-ad013c5a8d97.txt
+Content-Disposition: attachment; filename=revlist-8fb895763eb4-a163e9fc1d68.txt
 
+d4a6fb5bcf55ddab616a4dd277a12a64afa51963 hwmon: (nct6775) Use 64-bit jiffies for update timestamp
 bc7cd9c1304a4b6d3726da385d1be885ba8ab541 hwmon: (nsa320-hwmon) Use 64-bit jiffies for update timestamp
 8647fac92409e1e3be83995a7c8a081229545fec hwmon: (nzxt-kraken2) Use ktime for status report validity timestamp
 8d1a9c427f02201937822fb4c07926e1ce4c71ef hwmon: (nzxt-kraken3) Use ktime for status report validity timestamp
@@ -1045,10 +1046,9 @@ be3ef4e8a41c3cd987d83a4e04f1c26d1aeec347 Merge tag 'integrity-v7.5' of git://git
 d57ff99adca9850c2675bd5606d874c04f51608d Merge tag 'for-7.5/dm-changes' of git://git.kernel.org/pub/scm/linux/kernel/git/device-mapper/linux-dm
 090fb06e01fdebb19635818006dcc1150b4ec83f Merge tag 'nfsd-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
 86d355d34e65da9a2d131bbebaa247b6b049823a Merge tag 'nfs-for-7.5-1' of git://git.linux-nfs.org/projects/trondmy/linux-nfs
-e21a49f89bf6fe7698393017d78cf85fd3ff27f8 blk-crypto: Use RCU and hlist_nulls for keyslot lookups
-bcfdfbe4ebbb33faaca83af8114f6341c1f7da44 blk-crypto: Add blk_crypto_try_get_keyslot()
-aa2d5dc890efa4f0e2dd8fc777f64bf0b4507584 blk-crypto-fallback: Pass flags=0 to skcipher_request_set_callback()
-fbc0a02298d8b875130ad20a3558dd81a8ed6c28 blk-crypto-fallback: Selectively avoid the kworker for decryption
-ad013c5a8d97e324b01d877ecdd1ba8e3b909a0f blk-crypto: Add KUnit tests for keyslot management
+96f3a1eb6675ac81d87dfba30c7deeaa07b8983b x86/fpu: Check for missing CET_USER xstate component
+0ef56ad2ee38359cc8877695e5e9f11978651786 x86/fpu: Check for missing APX xstate component
+5337f262f2f39534cbaacd3b786ac8938c15fba7 perf/x86/intel: Remove redundant cpu_has_xfeatures() checks
+a163e9fc1d688c8070bb3ed2a43fed3ebe2ebdf4 x86/fpu: Remove cpu_has_xfeatures()
 
---===============0510508113575461542==--
+--===============2459391002726839547==--
