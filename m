@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7559137667574014417=="
+Content-Type: multipart/mixed; boundary="===============1873990549692394684=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 04:09:10 -0000
-Message-Id: <179799895099.841996.13887626744232093776@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 04:09:13 -0000
+Message-Id: <179799895366.842087.15049291651990704634@gitolite.kernel.org>
 
---===============7559137667574014417==
+--===============1873990549692394684==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,49 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/xfs-IOLOCK-NFSD_DIRECT-canary
-    old: 007e22eda37faa1bd5e25c5ff28c8814e7a7c44c
-    new: edf54e23c61fdcb415157c681c826cfca67eb516
-    log: revlist-007e22eda37f-edf54e23c61f.txt
+  - ref: refs/heads/kernel-7.3/NFS-NFSD-XFS-IO500-ior-hard-canary
+    old: 242ff2dae0a6a0b8b20f77dd8ab878dd82f9eb98
+    new: 6194f77bd9278593ebccb3c63f6c4fab9848ed87
+    log: revlist-242ff2dae0a6-6194f77bd927.txt
 
---===============7559137667574014417==
+--===============1873990549692394684==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-007e22eda37f-edf54e23c61f.txt
+Content-Disposition: attachment; filename=revlist-242ff2dae0a6-6194f77bd927.txt
 
-18653ef94a955c8342ffce9716ced78f81653998 NFSD_TCP_WRITE_ZEROCOPY: round 141, the runs: on the path, no gain
-756c3ab42a36668cccb0d43267fdfa5db3fa07fb NFSD_TCP_WRITE_ZEROCOPY: rounds 140 and 141 dropped: the lessons learned
-031541f7d8d85ae1fa642b6ff2b045a79f1f8aab NFSD_TCP_WRITE_ZEROCOPY: round 142, the client's CPU a READ: plan
-65ff0826e6e9ac5cebecd9f85443c48c94e7564e NFSD_TCP_WRITE_ZEROCOPY: round 142, the profile
-4b64d94bf8ac668cde05978d8de584d9b0ad583f NFSD_TCP_WRITE_ZEROCOPY: round 143, the xid hash: plan
-5b0e906209fc9d571015981a609e23dc4c15dbbc NFSD_TCP_WRITE_ZEROCOPY: round 143, the runs: no gain
-3028d69dc37f44b15c28b4cd8827de4f9e9c49b7 NFSD_TCP_WRITE_ZEROCOPY: round 143 dropped: the lesson learned
-ec916ff9f193f07db526a0099105bb83a2c0ce12 NFSD_TCP_WRITE_ZEROCOPY: round 144, the client's misses by line: plan
-042f9fdb16887fc6ca316c80f34e715514c8247d NFSD_TCP_WRITE_ZEROCOPY: round 144, the misses
-baab47c4709d1e38a0e2865313b58701a686a82f NFSD_TCP_WRITE_ZEROCOPY: round 145, the two global lines: plan
-5112071790e59359e24e95445d3bf428fa88d3a3 NFSD_TCP_WRITE_ZEROCOPY: round 145, the runs: 0.55 us a READ less
-8958378e1970b6f5480feea34604723e0729787c NFSD_TCP_WRITE_ZEROCOPY: round 145's fixes in the client's updates/
-244b5e4d0bd367794ee226064a2676b39c74f80b NFSD_TCP_WRITE_ZEROCOPY: round 146, the round-robin walk: plan
-185878cff6938bccd6ff8ce226460e48f04c3728 NFSD_TCP_WRITE_ZEROCOPY: round 146, the less loaded of two: plan
-6bfecad80fd37de462e04ff1417307f47ce8f326 NFSD_TCP_WRITE_ZEROCOPY: round 147, the server's spread: plan
-3ca83ee7b8787699f83c4afaddef6259a0d95f49 NFSD_TCP_WRITE_ZEROCOPY: round 146, the WRITE pass again, queued
-a07abf7a98d968ebbda437a6adbdbb02f9aa8d28 NFSD_TCP_WRITE_ZEROCOPY: round 147, the server's spread: the run
-711888426667a70ef25103ca25be836a21c8a8d6 NFSD_TCP_WRITE_ZEROCOPY: round 148, nconnect 16 against 12: plan
-8b8b0b511d436dee15ffa286036bc532258d0132 NFSD_TCP_WRITE_ZEROCOPY: round 146, the less loaded of two dropped
-bcf17500eea7f1e57326f265a9c72d08df51b7a7 NFSD_TCP_WRITE_ZEROCOPY: round 149, the round-robin array: plan
-693f28ed8150283f494dbde1f54d07d9628c4795 NFSD_TCP_WRITE_ZEROCOPY: round 146, B's WRITE pass beside it
-d2a72b5a1b2a0be5e92c66eee9297e7e27ef1253 NFSD_TCP_WRITE_ZEROCOPY: round 150, the server's CPU a READ: plan, SPE
-2d7151e779d1b6b67e732a695cd3612c191f2086 NFSD_TCP_WRITE_ZEROCOPY: round 150, no SPE: the core's miss events
-2df00d54f0e11fd1d6c786a1b82796223ec234a3 NFSD_TCP_WRITE_ZEROCOPY: round 150, one perf record an event
-6eb6040b5b571ec8737e700c29b535f1aedf8f6b NFSD_TCP_WRITE_ZEROCOPY: round 149, the array kept, in client updates/
-27728ee789ad05a895ecf7a4379ad71f22b2508a NFSD_TCP_WRITE_ZEROCOPY: round 149, the READ pass
-27fb2ab271d4c169fde3582844528a2ea84396bf NFSD_TCP_WRITE_ZEROCOPY: round 150, the server's breakdown
-75ff2e8a493f63046b9da85c8d93b55fb7f99b49 NFSD_TCP_WRITE_ZEROCOPY: round 151, packets a READ
-407cfa1e11e31f135fdc31ef36016f0d211e04f7 NFSD_TCP_WRITE_ZEROCOPY: round 151, the packet count
-f8a3ab1a9f8868e8ec6ea539cb3c5b22a00de350 NFSD_TCP_WRITE_ZEROCOPY: round 152, softnet by CPU group
-2f64cc17f9862e49483b375d84beaef010ea0e86 NFSD_TCP_WRITE_ZEROCOPY: round 152, the RFS hop; XSIGHT-FOLLOWUP X9
-9f77b40e2650d0424a9b66c4038b7f82b351ee37 NFSD_TCP_WRITE_ZEROCOPY: round 153, xeu's paired NAPI and 8 rings
 83192625e701bceb71f225578308ea13570dff7e NFSD_TCP_WRITE_ZEROCOPY: round 153, IOPS only, no passes
 41b2182d7a520ac1f333d494a3eca0e8e30e3559 NFSD_TCP_WRITE_ZEROCOPY: round 153, xeu_release reads rpm's status
 5b0a86eacc45f3f7b50c779a57794753c92c8e3d NFSD_TCP_WRITE_ZEROCOPY: round 153, B on Release 17; rings per second
@@ -1050,5 +1018,37 @@ ffb86cbedb5daa0ba603ad6754266be33f8f5d07 nfs_common: keep a direct write's middl
 a6527415286f648a92bafa313a0389a75ec66dc4 xfs: wait only for overlapping IOCB_NOSERIAL and sync direct writes
 04a5e590cf2926aa728d497e3f5fa0fad8fb776d xfs: add a noserial_range knob for A/B testing
 edf54e23c61fdcb415157c681c826cfca67eb516 xfs: make the noserial knob three-way, with a serial mode
+79e180d05b3cb0ad8273a1f1959ffbdc64b223d6 NFS: Don't wait for other direct I/O after an O_DSYNC direct write
+6d6c069a909bcb8abd1e53bb591ae2f57a86b769 xfs: log lazy timestamps under the shared ILOCK
+096582a8af081f44dc4752462b1f304f40afb736 xfs: log a lazytime iversion bump under the shared ILOCK
+d8bfa4adc37f90cbe402db6f50e3d779e85e465c xfs: list a NOSERIAL buffered write's folio, not the largest one
+f9ee4685a035117a0355b38aa92bada219dfb095 xfs: TEST: allocate zeroed written extents for direct-write holes
+ef07a8d98c0830e21730876e40fae4d57baa65d4 xfs: TEST: zero ahead of the writes to a file with an extent size hint
+194f398da2258ada2e01b42046ce938df9bec660 NFSD_TCP_WRITE_ZEROCOPY: settled.sh audits the sent-page reuse at off
+4fee03b37e2a50eeaa49fe0afb08e801b328cae5 NFSD_TCP_WRITE_ZEROCOPY: round 266, pages reused early on build 565
+628ff081323c949818c07d48fca8d494109bb19f NFSD_TCP_WRITE_ZEROCOPY: round 266, t2-r2251 at N: 77.15
+d8699e276f4279dd07d1554d2d6274efdd27f00b NFSD_TCP_WRITE_ZEROCOPY: round 266, t2-r2252 at Y: 78.21
+65efd52d6f013c1c4d9bb940e812cb168165dbe2 NFSD_TCP_WRITE_ZEROCOPY: round 266, t2-r2253 at N: 77.69
+c387318876c0dbbc2fea8947153d777a0dff5d99 NFSD_TCP_WRITE_ZEROCOPY: round 266, t2-r2254 at Y: 79.00
+087757b5a7e41b82dfc92bafcb9979a73dad9a06 NFSD_TCP_WRITE_ZEROCOPY: round 266, t2-r2255 WRITE at Y: 78.78
+535559ba3bfbd3fcf86643827c18de451c3cf6e1 NFSD_TCP_WRITE_ZEROCOPY: round 266, t2-r2256 IOPS at Y: 4.64 M
+597fd54c99605ffc75d39ed17a11ab1bd19634b3 NFSD_TCP_WRITE_ZEROCOPY: round 266, Y reads 1.2 GB/s faster on 565
+ad40b3ad6f8efe6fd4723ee510d91f77520a58e4 NFSD_TCP_WRITE_ZEROCOPY: settled.sh holds svc_reply_tx_volatile Y
+99a1d21c4cb1b906c0e4e528211ba9c7b001f41b NFSD_TCP_WRITE_ZEROCOPY: round 266, settled at Y
+cedde7ebdc16cc0a4ab3c5353e32b58c9f1cbc78 NFSD_TCP_WRITE_ZEROCOPY: round 266, passes266.sh: the passes at Y
+8704116eccab4ffa8203d193cb56cf2e483a3bb1 NFSD_TCP_WRITE_ZEROCOPY: round 266, WRITE at settled Y: 78.92
+279a6554dd76b144ebe2c6e6f04b2521ab33eddb NFSD_TCP_WRITE_ZEROCOPY: round 266, READ at settled Y: 79.89
+da6f60cd4464157bddb59e1347ea44974ea27201 NFSD_TCP_WRITE_ZEROCOPY: round 266, IOPS at settled Y: 4.56 M
+af7da49b79f7e304702c9f8471812a1682a6eb12 NFSD_TCP_WRITE_ZEROCOPY: round 266, READ again at settled Y: 79.09
+221a483502ae80f888efc8ce81702d7b2883b495 xfs: let a NOSERIAL buffered write past EOF take the IOLOCK shared
+a9a953943f7b67ccb0e051f8e899569f1eef3e7a xfs: let a NOSERIAL buffered write that starts past EOF take the IOLOCK shared
+ca5086ec748d73f5d841d16dcc8edfad84ef466b fixup! xfs: TEST: zero ahead of the writes to a file with an extent size hint
+93c4a69d1a493a911ca2faf92d3f9ff4851f5355 xfs: TEST: combine an inode's unwritten extent conversions
+6423304ec2a0a9cfaac1a63e50086bc31ed4e3e4 xfs: TEST: larger unwritten conversion batches, one converter per kind
+3b4979a05f71d227cf77da7699adbd4b416e495f Revert "xfs: TEST: larger unwritten conversion batches, one converter per kind"
+4bca7b625ee6a028f1e2389c93d30635c9aa231d Revert "xfs: TEST: combine an inode's unwritten extent conversions"
+f45bf936d73f7383f6b9ac3c37f7edb191bb0f3e Revert "fixup! xfs: TEST: zero ahead of the writes to a file with an extent size hint"
+ea9036d88cb6becf2140794d92cbc0f8f48197a3 Revert "xfs: TEST: zero ahead of the writes to a file with an extent size hint"
+6194f77bd9278593ebccb3c63f6c4fab9848ed87 xfs: zero an extsz_zero_alloc extent outside the ILOCK
 
---===============7559137667574014417==--
+--===============1873990549692394684==--
