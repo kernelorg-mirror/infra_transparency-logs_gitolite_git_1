@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0421579267437993552=="
+Content-Type: multipart/mixed; boundary="===============6893684300452353146=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:02 -0000
-Message-Id: <179802924288.1344336.5084220823235315969@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:05 -0000
+Message-Id: <179802924553.1344427.9053221396608169140@gitolite.kernel.org>
 
---===============0421579267437993552==
+--===============6893684300452353146==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/net-7.4-rc1.misc
-    old: 845dd0a0d245992c4311bcc902eca4e3f8c5b38d
-    new: eec7fd68261544d2cd2f512caca21cd5406e534b
-    log: revlist-845dd0a0d245-eec7fd682615.txt
+  - ref: refs/heads/kernel-7.3/nfsd-7.4-1
+    old: 862cc76bbac86713f323ed68ee216837fc9c6df3
+    new: df9350020a245020836b41a88d08abfa9786537c
+    log: revlist-862cc76bbac8-df9350020a24.txt
 
---===============0421579267437993552==
+--===============6893684300452353146==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-845dd0a0d245-eec7fd682615.txt
+Content-Disposition: attachment; filename=revlist-862cc76bbac8-df9350020a24.txt
 
-94b0b9c323040a8fbe9ed20d495d0984b9f42e6a sched/core: Pass ENQUEUE_RQ_SELECTED on initial enqueue
 a58973c7a0c820de1967f4eb011bbdcb2672e9dc sched/core: Don't take the idle fast path while the core is forced idle
 3fd90943aa130dffe8e61a446dceab360a63979c sched/core: Clear a stale rq->core_pick after dequeue
 4b387ab9548003f498c2e6f9d909a83f687c903d sched/deadline: Don't charge core-sched forced idle to the DL servers
@@ -1050,5 +1049,6 @@ bc2df3024e7b9f613a5a656a6ee1070894d23dd7 fs: port vfs_*() helpers to const mnt_i
 960de755baadac06c9e8e54481489022bad1899b net: add sk_set_nospace() and sk_clear_nospace()
 3e6b028d2eddfc9b1bad2fc69b09238e6bbac2e9 sunrpc: use sk_set_nospace() and sk_clear_nospace()
 eec7fd68261544d2cd2f512caca21cd5406e534b umh, treewide: Explicitly include linux/umh.h where needed
+df9350020a245020836b41a88d08abfa9786537c nfsd: unlock the locked parent after crossing a mount in CREATE
 
---===============0421579267437993552==--
+--===============6893684300452353146==--
