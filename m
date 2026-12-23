@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2499490846480341675=="
+Content-Type: multipart/mixed; boundary="===============8791467223352176678=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:33:36 -0000
-Message-Id: <179802921696.1343384.5177772967381975819@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:33:39 -0000
+Message-Id: <179802921956.1343462.2948080217697062993@gitolite.kernel.org>
 
---===============2499490846480341675==
+--===============8791467223352176678==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,42 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/configs
-    old: 47e6d1a369c0095b1b06298ba0330b0423f2446a
-    new: 67cf183860bc600226ace8e7e623f6cc0c6b0014
-    log: revlist-47e6d1a369c0-67cf183860bc.txt
+  - ref: refs/heads/kernel-7.3/block-DIO-alignment-fixes
+    old: 78bb60715572927fd01e54101384a0fcb384aeae
+    new: 86dec3cb075c85fb0b8fcc80b46c772cd1f31e81
+    log: revlist-78bb60715572-86dec3cb075c.txt
 
---===============2499490846480341675==
+--===============8791467223352176678==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-47e6d1a369c0-67cf183860bc.txt
+Content-Disposition: attachment; filename=revlist-78bb60715572-86dec3cb075c.txt
 
+e730ec8f1e6d1015012cdab9ec19dbdf9b1c2252 cgroup/freezer: test the freeze trap bit under siglock
+6380423790191871af6f77f60d03d77f2c61bcd0 netfilter: nfnetlink_queue: drain cleanup work on netns exit
+c8b809027492225d4e1d3f0e149cf735bb67e8fa netfilter: nf_conntrack_reasm: Implement limits on extension header parsing
+860c980366b59865f9ea7e1fe2750e06dd3c1f0b netfilter: nf_conntrack_reasm: do not set transport header to fragment header
+cf389ccfbdf6b83a2560665f393241955c37e387 i2c: sh_mobile: Disable runtime PM on probe failure
+07599a60eb951026c912ee7d136751b68766043d net/mlx5: Enter error state on surprise removal
+9a2144ea521cf75855d1b188a799667d432ee25b gtp: don't account echo responses to the ingress device
+48a47824883c0ab3a33c8fa9e11bfe88540848c3 ice: Fix uninitialized ndlist in ice_lag_rebuild()
+2d6167ff1a7da6c7774607a1150b40689634c45f ipv4: do not trust ICMP-locked PMTU while forwarding
+bf9d5f6aff125921a3a3840ad5d8dcaea9c971f7 net: stmmac: xgmac: fix disabling flexible PPS output
+bd5ca998035ed28fb16d3a02bedc8d6826715345 net: pse-pd: tps23881: Fix FOLDBACK register access width
+87bfe3ef61b532d418c864da5cf8a17a4f18a273 tcp: Don't queue skb to listener's backlog.
+7803b4567e1927792b29dfb7b3dabdb2733b14e8 tun: keep the socket filter on the device
+5ea3d34c178f512585f01d4823a0d3264be9a1e7 net: sparx5/lan969x: don't report host FDB entries to the bridge
+f5a6af318901e3167a30fba13ea2734567d91055 drm/i915/guc: Use a delayed wakeref put in guc_engine_busyness()
+c08ffcc6ac183afe25c9aad3c793158e27d5915e drm/i915/pmu: Use a delayed wakeref put in get_rc6()
+bda708b196085e535df3cded064095017b2adac5 drm/i915/guc: Range check GuC-provided engine class and instance
+cd6100e6e37a50c5e884d2e9c3db6673fa1e86e4 drm/i915/guc: Reject unsolicited deregister-done G2H
+4c6bd889d96420b5a72590a54019437c262a646f ice: lock VF config while changing its MSI-X vector count
+d6f3a3688f10bb512d46561d78f5aaa60ba1f96b ALSA: hda/realtek: Fix incorrect fixup definitions in alc269
+17f643e7879241ed47a1c23c2d0e774ff0266106 drm/stm: select REGMAP_MMIO
+8a4f2b4ba16f659449962d789e2ce5b13a6188f4 bnxt_en: return the RING_FREE status to callers
+f4ed8d1fba4dbe3c1bf2dfde34bcca21c619316f bnxt_en: check HWRM response if completion never arrives
+e57889e0264603d78aafa4626485eaf3fddef57c bnxt_en: stop DMA before releasing rings the firmware did not free
+39f9c45a6db8e1b121507e714d8a4fd142bfee17 bnxt_en: refuse to open a device with stopped DMA
 3943cbed3771bc1a9d70ba732a3bbb20e5217aa6 net: update RX queue kobjects during device unregistration
 25b8fb3909649326bbb5960832a0b45bbc9668c4 gpio: mvebu: use a raw-locked regmap on Armada 7K/8K too
 9359d690ce1913804955f2b597a814a874afc3fa gpio: mvebu: fix Armada XP per-CPU mask register save/restore
@@ -1021,34 +1046,9 @@ ee0801f73f0a0dc46641bf83471ff981ab399c4d kprobes: Do not disarm unhashed optprob
 ea5adf2e9e933a41805de530979d773340ee0cc0 Linux 7.3.10
 5fffd6b557a5c70f0074cc692dde68916ddde021 Merge tag 'v7.3.10' into kernel-7.3/baseline
 5604c39a5860c109aaffc200130c9f1fa13e6cd7 kernel-7.3.10-0
-528f2211642ae9aa04bc4a4f845d368ac8ddea4d redhat: various "fixes" to allow building ARK kernel on EL8 buildhost
-2dee2ac2bbbc67a438b1fad345c9a499e1a720aa redhat: reenable 'with_tools' now that tools compilation is fixed for el8
-29d2e71ef6691b89e6967772140469b8e052521a redhat: fix EL8 build so that it generates symvers.gz
-6f663a9e118e338adb5d23b894c1e28ca069ac58 redhat: add tools-tracing-rtla-fix-el8-compiler-errors.patch
-2a2c61b67d64534817a50469b65fa58e274be286 redhat: various hacks to get kernel.spec.template compatible with EL8
-5d5217af6e3dd6697fd7305d7bfb9fd8cf73d037 redhat/kernel.spec: fix kernel_meta_package
-6d85b29ef4723aece4f8be7ca233de5fb2678312 redhat/kernel.spec: for .el8 verify that gettid() is missing
-cae264b41f504b79a29ea676481b5d6f53f8a322 redhat/configs: enable CONFIG_MLX4 for x86_64 only
-361394357bb7b0d0013dda4a084a85de267cf20c redhat/configs: turn off CONFIG_PSI_DEFAULT_DISABLED
-dcca8a0bb495aeca85bbacbc67490aaabba9c2c5 redhat/configs: enable CONFIG_LATENCYTOP
-19dd7382b5c697a1df753be5a67591840758a15f redhat/configs: switch THP default from always to madvise
-affd309853f027b3c085fd25ff2454374e4cf04c redhat/configs: disable CONFIG_NFS_FSCACHE
-f641cdc14c65bbb6cc468eb79b1b7339af772c61 redhat/configs: disable CONFIG_NFS_V4_0
-76841c6570ac0c0f1c114abb02444182a9fda642 redhat/configs: disable CONFIG_NFSD_V4_POSIX_ACLS
-0c7cbd0bfca05bb9e8834a7fdb36a4b037cfeba1 tools: fix libcpupower Python bindings build to use python3-config
-8ba4b60a6656fae443ab73a94bd64f61af3d85e7 redhat: disable building rt-64k on arm; re-enable building debug kernels
-699045aa95f706891c375e9d0baa0a491ed0bcaa redhat/configs: disable rxrpc and AFS which depends on it
-6e4ec8095d862f8b9714bd134308f0e086195807 Revert "[redhat] configs: Compress UEFI/PE kernels with zstd"
-53fa03551d49debdd6e1e03c653e8842075412bc redhat/configs: sign modules with RSA, not ML-DSA-87
-e0e7878b1772964fbdb7cd6f9e078692b113648d redhat/configs: remove all s390 config infra
-f93a7cfaf86c0c8ade03ce11dfd9279cc4db5cab kernel.spec: remove all s390 files and enablement
-b655844038e6cd6628d7ef0b8d5c6c4b65408ec3 kernel.spec: relax --with tools BuildRequires for libtraceevent-devel
-0dc5a0742273b3464934161760cb5988df9ccdf1 redhat: build the aarch64 rhel config with 16K pages too
-a53552202a9d5f7788b40ff428855008c1388421 redhat/configs: enable PNFS_BLOCK_LAYOUT and PNFS_SCSI_LAYOUT
-76279571fe715b9d0195a641e60fa94457957f24 redhat/configs: remove all riscv config infra
-0f04b8ac82464e84c025ae9a6d94e1c10e80468b kernel.spec: remove all riscv files and enablement
-1959bb93e22fc432eaaa64e35ea57ce5783bee8c Add new config items needed for 7.3.7
-9f28eeb212552b1a431d6984f100785cb2c50354 configs: leave the NFSD state and SUNRPC XDR KUnit tests unset
-67cf183860bc600226ace8e7e623f6cc0c6b0014 Add new config items needed for 7.3.10
+a2b03f73649c9b250e82ff29fd9885ba50fab381 brd: iterate the bio by byte position, not bi_sector
+ea4e63cd93108278d09636eab7394c51b6e1982c zram: handle sub-page bvec segments without corrupting data
+6e39d38d386fe496ea5ca15a9ef0268df46e4616 null_blk: keep each memory-backed copy within one block
+86dec3cb075c85fb0b8fcc80b46c772cd1f31e81 dm-delay: do not round a short delay up to the next timer tick
 
---===============2499490846480341675==--
+--===============8791467223352176678==--
