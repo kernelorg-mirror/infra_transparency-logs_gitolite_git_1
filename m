@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8224024708783254563=="
+Content-Type: multipart/mixed; boundary="===============0510508113575461542=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 23 Dec 2026 21:32:55 -0000
-Message-Id: <179806157587.1630316.6563089844177235034@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 21:33:13 -0000
+Message-Id: <179806159378.1630497.13759577115369099918@gitolite.kernel.org>
 
---===============8224024708783254563==
+--===============0510508113575461542==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,21 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/dm-pending
-    old: 00ddabc15f53c79a038fcee3773d60abdf846759
-    new: b4202eb8ae0054c243549083359bdd2986981b0c
-    log: revlist-00ddabc15f53-b4202eb8ae00.txt
+  - ref: refs/heads/block-pending
+    old: cc529a631210987b58893b4e2654537d4aa78365
+    new: ad013c5a8d97e324b01d877ecdd1ba8e3b909a0f
+    log: revlist-cc529a631210-ad013c5a8d97.txt
 
---===============8224024708783254563==
+--===============0510508113575461542==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-00ddabc15f53-b4202eb8ae00.txt
+Content-Disposition: attachment; filename=revlist-cc529a631210-ad013c5a8d97.txt
 
-059a4dd4928d9b33b7ac16840ef9bf975e9a6e50 hwmon: (max6650) Use 64-bit jiffies for update timestamp
-78dd213e2fb28c8614e086d16c79ee1b93edfcb9 hwmon: (menf21bmc_hwmon) Use 64-bit jiffies for update timestamp
-af6e130ae32b6c682021765304adacddd79317bd hwmon: (nct6683) Use 64-bit jiffies for update timestamp
-d4a6fb5bcf55ddab616a4dd277a12a64afa51963 hwmon: (nct6775) Use 64-bit jiffies for update timestamp
 bc7cd9c1304a4b6d3726da385d1be885ba8ab541 hwmon: (nsa320-hwmon) Use 64-bit jiffies for update timestamp
 8647fac92409e1e3be83995a7c8a081229545fec hwmon: (nzxt-kraken2) Use ktime for status report validity timestamp
 8d1a9c427f02201937822fb4c07926e1ce4c71ef hwmon: (nzxt-kraken3) Use ktime for status report validity timestamp
@@ -1049,6 +1045,10 @@ be3ef4e8a41c3cd987d83a4e04f1c26d1aeec347 Merge tag 'integrity-v7.5' of git://git
 d57ff99adca9850c2675bd5606d874c04f51608d Merge tag 'for-7.5/dm-changes' of git://git.kernel.org/pub/scm/linux/kernel/git/device-mapper/linux-dm
 090fb06e01fdebb19635818006dcc1150b4ec83f Merge tag 'nfsd-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
 86d355d34e65da9a2d131bbebaa247b6b049823a Merge tag 'nfs-for-7.5-1' of git://git.linux-nfs.org/projects/trondmy/linux-nfs
-b4202eb8ae0054c243549083359bdd2986981b0c dm-verity: skip prefetch work when hash blocks are already cached
+e21a49f89bf6fe7698393017d78cf85fd3ff27f8 blk-crypto: Use RCU and hlist_nulls for keyslot lookups
+bcfdfbe4ebbb33faaca83af8114f6341c1f7da44 blk-crypto: Add blk_crypto_try_get_keyslot()
+aa2d5dc890efa4f0e2dd8fc777f64bf0b4507584 blk-crypto-fallback: Pass flags=0 to skcipher_request_set_callback()
+fbc0a02298d8b875130ad20a3558dd81a8ed6c28 blk-crypto-fallback: Selectively avoid the kworker for decryption
+ad013c5a8d97e324b01d877ecdd1ba8e3b909a0f blk-crypto: Add KUnit tests for keyslot management
 
---===============8224024708783254563==--
+--===============0510508113575461542==--
