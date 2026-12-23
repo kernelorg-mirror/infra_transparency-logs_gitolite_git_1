@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0936502056539497937=="
+Content-Type: multipart/mixed; boundary="===============1669547388086555117=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:16 -0000
-Message-Id: <179802925634.1344775.1215774362026875033@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:18 -0000
+Message-Id: <179802925897.1344850.17083612419913315623@gitolite.kernel.org>
 
---===============0936502056539497937==
+--===============1669547388086555117==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-for-7.5-1-svc
-    old: 417a4051648c3d13e4e54dc645c1c530622a8030
-    new: a7c3d094bddbe53a339f738066a3c5f0c19d6461
-    log: revlist-417a4051648c-a7c3d094bddb.txt
+  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
+    old: 95d130d7d68b2e01b0165fa2eb46c3e9f2063677
+    new: 4907aebfaf27d649a4676809b8660417b62d0936
+    log: revlist-95d130d7d68b-4907aebfaf27.txt
 
---===============0936502056539497937==
+--===============1669547388086555117==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-417a4051648c-a7c3d094bddb.txt
+Content-Disposition: attachment; filename=revlist-95d130d7d68b-4907aebfaf27.txt
 
-bd34ccb6e4c237d94f45b3ea0f9438e6cceb7d14 drm/amdkfd: return the memory violation data to the debugger
-ddd7159e8c48be3fb00017f46c6620b40f06e5c8 drm/amdkfd: Swap order of svm_range_dma_unmap_dev and migrate_vma_finalize
-47f547be3309a5ffa7a63615ac3ccc28933b463f drm/amdkfd: test copy_from_user() directly in kfd_criu_restore_svm()
-9f288f69f8c12e0f9701223950bc6534df78a63f drm/amdkfd: Correctly handle multi-xcc mqd size in CRIU restore
-4afc09794f034dc7d99a9a72ec9beeb84664ed9a drm/amdkfd: Check ownership of device pages for DMA mapping
-12a418e4fff8a61d607dd2f24b419f35021883c3 drm/amdkfd: don't give a GPU access to SVM ranges when no VM
-d1bbe462986d3b6b6452e3c8106eeb2b1565a1e2 drm/amdkfd: Fix leaked PTL disable request on process exit
 ece37a683664cb0f9ad5fb847f72f7cf2f7bac5d drm/amdkfd: invalidate destroyed events and track all active waiters
 44a443d4c3b497246ca6e77d05e81f50d1eda3c4 drm/amdkfd: lock event_mutex while counting events for CRIU
 a84c641c09b3b0c1f2bd6f3adb399cafa152f2c3 drm/edid: Don't mark DisplayID Type VII YCbCr 4:2:0 timings preferred
@@ -1049,6 +1042,13 @@ fb8741784b2260171ec91c963e0d9b00da1d0397 NFSD: Verify the target directory last 
 3efaced6092c314f8f5f3a78c056dcc709f1e69c SUNRPC: Add svc_rqst_set_arg_len()
 ea31e76ed1e5f8e3e9d7efdfe1484f7cefe1ebf1 SUNRPC: Move the receive bvec iterator setup out of svcsock
 5cc99a97e1a9bc3e82c2b64723e3c2bf2ef58e1c SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
-a7c3d094bddbe53a339f738066a3c5f0c19d6461 SUNRPC: Bound a backchannel reply by its buffer length
+faacca49dbefa74f4bdf1a489e0998a8647ed688 ksmbd: fix named stream write and EOF handling
+e52ace26e1ad2ad61dde046f37be0d2353e799d6 ksmbd: use the existing xattr name for a named stream
+17fc063056efbc3e212543f67cf15e24bf7514f9 ksmbd: look up stream size by exact xattr name
+5bf1fb376b464234d6252d7dc4a9a3672e43b0d2 ksmbd: return complete and aligned stream information
+a1f8e9c2c172446d4b0777a00c35b144a0718351 mm/shmem: honour F_SEAL_EXEC when an ACL is set
+f27f1f8dd65aabf922c72b53053674bac4c99a4f fuse: preserve ENOTCONN after failed initialization and disconnect
+46373a4374748c6c8cabe0888068f18fcfcec99e ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES
+4907aebfaf27d649a4676809b8660417b62d0936 ksmbd: pin parent dentries in SMB2 CREATE ACL path
 
---===============0936502056539497937==--
+--===============1669547388086555117==--
