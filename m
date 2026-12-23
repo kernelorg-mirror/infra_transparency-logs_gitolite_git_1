@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0812163539804848819=="
+Content-Type: multipart/mixed; boundary="===============0936502056539497937=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:13 -0000
-Message-Id: <179802925381.1344705.16365812479188248136@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:16 -0000
+Message-Id: <179802925634.1344775.1215774362026875033@gitolite.kernel.org>
 
---===============0812163539804848819==
+--===============0936502056539497937==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.5
-    old: 086d952d44d3302f683982cbf8eee296400cac4a
-    new: 5cc99a97e1a9bc3e82c2b64723e3c2bf2ef58e1c
-    log: revlist-086d952d44d3-5cc99a97e1a9.txt
+  - ref: refs/heads/kernel-7.3/nfs-for-7.5-1-svc
+    old: 417a4051648c3d13e4e54dc645c1c530622a8030
+    new: a7c3d094bddbe53a339f738066a3c5f0c19d6461
+    log: revlist-417a4051648c-a7c3d094bddb.txt
 
---===============0812163539804848819==
+--===============0936502056539497937==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-086d952d44d3-5cc99a97e1a9.txt
+Content-Disposition: attachment; filename=revlist-417a4051648c-a7c3d094bddb.txt
 
-9f94cb6acac1f41e7c2c7aaf18ae22c14a7e8dda drm/amdkfd: preserve the byte address when removing retry faults
 bd34ccb6e4c237d94f45b3ea0f9438e6cceb7d14 drm/amdkfd: return the memory violation data to the debugger
 ddd7159e8c48be3fb00017f46c6620b40f06e5c8 drm/amdkfd: Swap order of svm_range_dma_unmap_dev and migrate_vma_finalize
 47f547be3309a5ffa7a63615ac3ccc28933b463f drm/amdkfd: test copy_from_user() directly in kfd_criu_restore_svm()
@@ -1050,5 +1049,6 @@ fb8741784b2260171ec91c963e0d9b00da1d0397 NFSD: Verify the target directory last 
 3efaced6092c314f8f5f3a78c056dcc709f1e69c SUNRPC: Add svc_rqst_set_arg_len()
 ea31e76ed1e5f8e3e9d7efdfe1484f7cefe1ebf1 SUNRPC: Move the receive bvec iterator setup out of svcsock
 5cc99a97e1a9bc3e82c2b64723e3c2bf2ef58e1c SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+a7c3d094bddbe53a339f738066a3c5f0c19d6461 SUNRPC: Bound a backchannel reply by its buffer length
 
---===============0812163539804848819==--
+--===============0936502056539497937==--
