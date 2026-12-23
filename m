@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1947503408649691892=="
+Content-Type: multipart/mixed; boundary="===============3275559040629036638=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:38 -0000
-Message-Id: <179802927878.1345530.1869198487774778547@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:41 -0000
+Message-Id: <179802928171.1345608.17062314351088066312@gitolite.kernel.org>
 
---===============1947503408649691892==
+--===============3275559040629036638==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
-    old: b5a45260939f9077107dba64fa4bd43f24f2cc14
-    new: 372ea5273ff2ed63799673d725baf95e8a2375cd
-    log: revlist-b5a45260939f-372ea5273ff2.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
+    old: fd4d288207dd7c4f6b36b0a78d9ee5948a6431dd
+    new: 54ff09f48edfa4f15f0656ab5793ca3cd8918d4e
+    log: revlist-fd4d288207dd-54ff09f48edf.txt
 
---===============1947503408649691892==
+--===============3275559040629036638==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b5a45260939f-372ea5273ff2.txt
+Content-Disposition: attachment; filename=revlist-fd4d288207dd-54ff09f48edf.txt
 
-ed067b06fe30ee5433ff123b36f331b11ab24995 ext4: never fall back to buffered I/O for atomic direct writes
-3d796844ddb5c7bbfb4fbcb6df8d5d69ed3cc17b ext4: propagate errors from fast commit block cleanup
-6d4a96c6cf284d997388644ea795cc2e6a0e2671 ext4: check return value of blkdev_issue_flush() when starting a fast commit
-bc8d8286fa5fa638591111e62637c1177c4d1d16 ext4: drop tmp inode ownership before migration cleanup
-bf3d434601cfced3e5ee3acccaf49341dbb8c345 ext4: don't advertise atomic writes for DAX inodes
-e12dfb92fe2d77a9248aefd5a3f92ec3f9e81e36 ext4: fix the logical block counter overflow in indirect migration
-683ecb1c7b6c281436ef9e168f8c15a4161223e3 ext4: add inode to orphan list before extent conversion
 16796c119aa96f93f77872aab5a73bb336314f93 jbd2: fix shrinker scan budget accounting in jbd2_journal_shrink_scan()
 1b4be1ef75798c34d5c25d51c6f3e4180e405b22 jbd2: check return value of blkdev_issue_flush() when committing
 d27d32b28d78a3ea90dfc0cc5f01abba8a3daca0 jbd2: check return value of blkdev_issue_flush() for async commits
@@ -1050,5 +1043,12 @@ db8fb98427b9655e004c0ddf5ae7bbc78f6ce71c NFS: check for a delegated atime before
 e982079af48b8263ac038b802d699f17afb17ea6 NFS: skip inode->i_lock when a delegated timestamp is already current
 21687f5355ae30516ac4471674f2914ea5d9132d pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 372ea5273ff2ed63799673d725baf95e8a2375cd pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+af06113c35e5232fcadf28af146174e822d4acb0 pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+1ea833efcfd60e3a65d6cf6d03ea1393fc7828f6 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+7bfc9f4dd9a57dc250b6dea9e8fb8f0f346a44a4 NFS: finish stable O_DIRECT writes without the nfsiod round trip
+1ece26d905b062b333bea61e09a7d84a60dae4f2 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+93892f80db745935b3d549a88527c5cebf3f4edf pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+3d57b36ea04b0a5a475584a192434c50bafc2e9a pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
+54ff09f48edfa4f15f0656ab5793ca3cd8918d4e pNFS: hand the page I/O descriptor's layout segment reference to the header
 
---===============1947503408649691892==--
+--===============3275559040629036638==--
