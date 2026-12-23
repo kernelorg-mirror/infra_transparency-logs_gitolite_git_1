@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6056589017633232728=="
+Content-Type: multipart/mixed; boundary="===============3609917971712446806=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 23 Dec 2026 02:23:20 -0000
-Message-Id: <179799260023.783760.11568646598236388933@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 02:23:40 -0000
+Message-Id: <179799262066.783925.5792610527195835244@gitolite.kernel.org>
 
---===============6056589017633232728==
+--===============3609917971712446806==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/crypto-pending
-    old: c7f5e54b2669f43d32f4975a89e54d750e24ff19
-    new: 964f63f74233405db4d75ec097da476d7d2f2566
-    log: revlist-c7f5e54b2669-964f63f74233.txt
+  - ref: refs/heads/random-pending
+    old: aa298b96eb2bf9c554b33a24d3504207d97b809e
+    new: 2cfb36ec9fe23e45c3213daf4f561ba5588a1e40
+    log: revlist-aa298b96eb2b-2cfb36ec9fe2.txt
 
---===============6056589017633232728==
+--===============3609917971712446806==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c7f5e54b2669-964f63f74233.txt
+Content-Disposition: attachment; filename=revlist-aa298b96eb2b-2cfb36ec9fe2.txt
 
-cc638b912c9b62ccf7867f8a26468a2d6638ca05 hwmon: (adt7462) Use 64-bit jiffies for update timestamps
 bfd35047f8eb65bf32d78dd15e1f4f142bed2610 hwmon: (adt7470) Use 64-bit jiffies for update timestamps
 65e2e757f467f580d86ba3969050866a2dec8820 hwmon: (adt7475) Use 64-bit jiffies for measurement timestamp
 7a297f3abb7491738bab7b890360d32dca6e3def hwmon: (aquacomputer_d5next) Use ktime for status update timestamp
@@ -1049,6 +1048,7 @@ d544377548e72e2c9e3e1f30121799f77030d16b Merge tag 'mm-7.5-rc1' of git://git.ker
 453cf5ed1430f5943f319719d9e0136dddd0f75a Merge tag 'mm-nonmm-stable-2026-12-20-23-57' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm
 6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 204d9a62039b78714199e4e77b03d07618af1f3e Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
-964f63f74233405db4d75ec097da476d7d2f2566 crypto: af_alg - Register af_alg_restrict at boot even if af_alg is modular
+97e6e5ed3568856755256de75f40531f7d85b829 random: fix cpumask buffer overflow in try_to_generate_entropy()
+2cfb36ec9fe23e45c3213daf4f561ba5588a1e40 random: fix missed callback race in execute_with_initialized_rng()
 
---===============6056589017633232728==--
+--===============3609917971712446806==--
