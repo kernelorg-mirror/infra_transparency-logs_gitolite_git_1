@@ -1,23 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 23 Dec 2026 01:34:53 -0000
-Message-Id: <179798969361.758186.6902829890789733629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 23 Dec 2026 01:35:05 -0000
+Message-Id: <179798970579.759556.15288497348226292998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 user: broonie
 changes:
   - ref: refs/heads/for-7.5
-    old: 3b7a6f2845d761a77529f704e58a75dd6aa97a04
-    new: 2aa6132695113fd2d704d38a28cca2c86d5af065
+    old: 8f4a659d329c12b8d6ce53a05d82760da57463eb
+    new: 212b7d35fe0ef84186d9019883a93b795ad66ceb
     log: |
-         94986461cecad18317c6f1096d402092426db9a7 ASoC: tac5xx2-sdw: fix vol down button detection
-         06e606f47e8874ca7be23446dda5345ca8f4c701 ASoC: dt-bindings: nxp,tfa989x: Add TFA9887
-         4cf81cb4bdef023d35327e03da8459ff0715a14d ASoC: cs35l35: Replace static rate constraint with SNDRV_PCM_RATE_* mask
-         7ba1e1177f78267a126834ad0a491e68c32129ae ASoC: rt1320-sdw: Update temperature calibration setting to fix no-sound issue
-         2aa6132695113fd2d704d38a28cca2c86d5af065 ASoC: simple-card-utils: Fix use-after-free of c2c_params on re-bind
+         0dd33470b2d100a1d4ccd6dd10c425196b16170e spi: ma35d1-qspi: Drop a pure software limitation
+         4b0a3b8482e8f4b9402c73b1c052667e147f2598 spi: ma35d1-qspi: Reschedule during long PIO transfers
+         ce7b5c08f2794dd6a19fa2f23f03884b8d6d8ee2 MAINTAINERS: Add myself as Nuvoton MA35D1 SPI controller driver maintainer
+         212b7d35fe0ef84186d9019883a93b795ad66ceb spi: ma35d1-qspi: Fix continuous reads
          
