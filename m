@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5304158394513819306=="
+Content-Type: multipart/mixed; boundary="===============8361788913924225364=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:33:45 -0000
-Message-Id: <179802922547.1343695.2519102674480625783@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:33:48 -0000
+Message-Id: <179802922821.1343795.11007339651072907991@gitolite.kernel.org>
 
---===============5304158394513819306==
+--===============8361788913924225364==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,44 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-for-7.4-1
-    old: 58f8d04c4e7a9176af93a5f4972988795a71de3d
-    new: 76d8fc9f7320dfdf60cb9f5d1da84e4bcd85e6fe
-    log: revlist-58f8d04c4e7a-76d8fc9f7320.txt
+  - ref: refs/heads/kernel-7.3/nfs-for-7.4-2
+    old: f0736336890f863e373e1977cbd3dd65cc8e725b
+    new: 03a23eef649f5cf6f1510d5d76f0f0d98b314c2a
+    log: revlist-f0736336890f-03a23eef649f.txt
 
---===============5304158394513819306==
+--===============8361788913924225364==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-58f8d04c4e7a-76d8fc9f7320.txt
+Content-Disposition: attachment; filename=revlist-f0736336890f-03a23eef649f.txt
 
-4f07b6310cc7842ae215e8461b74e6977def28ad team: validate the length of U32 and S32 option data
-681bf1383740e111c9d44556bfd0a37268e4367f virtio_net: Disable AF_XDP pools on queues above curr_queue_pairs
-a6663f5c339eb899198708a711a095b83e772a7e sctp: validate SACK pull length against chunk length, not skb length
-b641c139dcb6dcd7d9dff45149b2d03656ef1380 drm/vmwgfx: Fix NULL vs error pointer bug in vmw_prime_import_sg_table()
-ec818f7a084b1d7b83751c8937b07f91428c3f7f net/mlx5: IFC, enlarge active_port field to support 8 port LAG
-2f61b1c2cbfa6925573794aafd6cc15a77c84987 tools: gpio: gpio-watch: do not clobber errno on read error
-09acca361a91a70cbf2279574806e51f0f4982c7 ALSA: hda/realtek: Don't apply the Legion Slim 7 quirk to Lenovo V14 G2 ITL
-d11194842228ad9a86b1bc29ac029efc9f6b463c bonding: reject IEEE 802.15.4 and 6LoWPAN devices in bond_enslave
-ba21a62cbcfd70e08ca3670335e7102c86521e0a pinctrl: ocelot: use a raw spinlock for the GPIO regmap
-3da3cd5df417e07ae51f86f76c4f65cfc222db3a pinctrl: ocelot: do not use the chained irqchip behind a sleeping bus
-6886c2c1713ada1ed2453711845aaeec63c11a2d regulator: axp20x: AXP313A: set ramp_delay
-fbcf84cf7a6938e2d98725468bbd357a859f4a2e net/mlx5e: rep, Fix races between devcom PAIR event and uplink close
-91962378d2e20ec85b5c9ef077e4c7e0bf7c81c7 ASoC: mediatek: mt8195: Fix ETDM3_OUT DAI startup error
-0d0b1ec676b27208075367d581b1008db51c30b8 Bluetooth: btintel: Don't log unsupported debug features as an error
-b057cfc03a05fd1f5467eff1ef04636426d5daa3 Bluetooth: hci_conn: Free the unset handle when adding a connection fails
-19b62a224dd99e4868cac9b437fb73347d8d4899 Bluetooth: hci_sync: Disable connection works before draining
-8c3a9c790ccc4e7ee1631d118d65a41a8d13fef2 Bluetooth: hci_mrvl: Leave the serdev port lifetime to hci_serdev
-c2565275d64b0a5c2fb71d91e2123b71e56b0b65 accel/rocket: Check allocations before use
-5e6908c16bfc27b6d349b52855ec3bc4e8144011 accel/rocket: Keep scheduler allocation in rocket_file_priv
-1c68e5704a311ec97da720f4b05f362c375d9d3a cxl/test: Free the decoder registry when cxl_test_init() fails
-9cffcb632c37c1faae3478df30e30bd0fefe4152 cxl/port: Fix endpoint RAS error unmasking
-9fe5ab9e692969c535b90aceaf38b0bbb5b23e1a nvdimm/namespace: Nest mapping locks under the bus lock
-db1668bc28583d1f418e335b99869588940d0e3f net: stmmac: Clear DMA errors for multi-channel interrupts
-3c91ba6e8816e7fb4a8b49a1a792b966bd70e4fc net: ena: avoid double-counting TX DMA mappings on failure
-e3b90df2eadb18b245005188c56e51bf9b4a6033 net: ena: set admin device pointer before queue allocations
-5f6d591adfad8293fe36eff35e52db08dd591eaa net: spacemit: Fix TX timeout work deadlocking on itself
-8789751fb462a521a16cead9cfdccee1c78f728f net: spacemit: Hold RTNL lock in emac_resume() and emac_suspend()
 455cb0b38b48fe8cb7637878edacef7679b06cd3 tun: disallow setting ARPHRD_MCTP link type via TUNSETLINK
 4f5d376d78f9677e928da63f514182a740b54662 net/mlx5e: Fix XSK pool corruption when switching channels
 12d69dfcdc9a7fc906631f9baebdb2692433c80e net: sparx5: fix RX ring stall on frames from inactive ports
@@ -1050,5 +1023,32 @@ fe1e04c27b86e9b2a39e7b118e14ee4673ad8e16 NFSv4: Fix a regression in the handling
 97f21d4da3b0bd5e4831423eb582a6c201f1d549 xprtrdma: Fix Write chunk payload corruption on a short reply header
 6f042bfecf4a441f1b20fcbfcb825e24aac850b5 NFS: use TCP for MOUNT when xprtsec= selects TLS
 76d8fc9f7320dfdf60cb9f5d1da84e4bcd85e6fe NFS: Fix stale negative cache on failed nfs_mkdir()
+b5b378561ea6679860cffe82d1765e2d6e80441e xprtrdma: fix up the nfs/nfs-anna merge of the Write chunk head trim
+e776b7ddb48d7a3649f676a2de668413b8f1b9cc NFSv4.1: retain MDS I/O until both thresholds are met
+451fc965fcd2510f434bff91063919266bc97742 NFS: honor UTIME_NOW atime with explicit mtime
+03609bdc95fa800df24f6eaac8a926e714872b8f NFS: update ctime for atime-only UTIME_NOW requests
+26b5dca438b463048a67903db45086ae04e0e8f6 NFS: Fix inverted cross-directory rename check
+e15fe566f31609d37c4afc4aaa75d1c8ab2c9d78 NFS: restore directory index when resuming readdir
+3d9a6b196099c73265f763e09480ddd1ec1f064d SUNRPC: wake poll waiters when an empty pipe is unlinked
+c8767b334513e8f9402ec5a5f2acc74a0046618a sunrpc: instantiate rpc_pipefs dentry before publishing it
+25593ee7601cc0eead3d38d0c632531945402642 SUNRPC: preserve fatal network errors during RPC binding
+a2cbc82054d9fec1928fbc58c4906281ff2f35bd SUNRPC: preserve timeout policy when cloning clients
+4553ab17a1b48a8e2f3388336bb7d933dd69ce20 SUNRPC: preserve transport security policy when cloning clients
+f632985efc57fa04c0527e0a8ecf513cf7509893 SUNRPC: Fix TCP-with-TLS transport class identification
+c3c81003576bdd9b59854261cc4e2ad4c1e5bf31 SUNRPC: Balance switch queue length on transport removal
+b1fedd8fdf41b148479347def6c63c606a7633fe SUNRPC: Balance queue accounting when relocating a task
+23a73885c5a83d0f17d0989f37c64b90f708d8e9 NFS/localio: hold the client across an asynchronous LOCALIO probe
+43c0c3efbb75b7e09a24fd212fd24d356489b25e NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
+e71a9d3e40450b48d7f7bbab0d349b447955e089 NFS/localio: give the LOCALIO probe a short timeout of its own
+e5ef34748b8c82c203eceea896cae1b6f586d93f NFS: don't let delegated c/mtime stamps go backward
+ebe7cc71c43c65c1457ab525638d04dd4d67c799 NFS: stamp after the server's ctime when truncating under delegated times
+40fadde9d69ff4f102949f4c457af8ab0f11a7de NFS: stamp after the server's ctime following a CLONE
+b7bfbc0d71b77d90fb689ed661409585c576c1cf NFSv4: wake blocking lock waiters when a delegated lock is released
+637e75f943a762ed216e54613a6c9570d91df870 NFSv4: remember that the server may send CB_NOTIFY_LOCK
+3528166b7996f479c087e3947b7f997f36c6a850 xprtrdma: serialize unmap_sync with xprt_disconnect
+a30e3be94cf71d62375bff270865ad5962a3ae9c pNFS: avoid repeatedly cancelling I/O for the same lseg
+d84928dd765bf715004f0a6fdb159fb04874ca69 SUNRPC: add request-scoped disconnects when cancelling tasks
+b937ac73e49270d535728569becfdc2aa7c219fc NFSv4/flexfiles: limit transport disconnects when cancelling I/O
+03a23eef649f5cf6f1510d5d76f0f0d98b314c2a NFSv4: Prevent indefinite waits for out-of-order OPEN stateids
 
---===============5304158394513819306==--
+--===============8361788913924225364==--
