@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2088703514002763361=="
+Content-Type: multipart/mixed; boundary="===============6141004580486734534=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:33:56 -0000
-Message-Id: <179802923687.1344075.14764864600560361357@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:00 -0000
+Message-Id: <179802924019.1344177.9688065688187138920@gitolite.kernel.org>
 
---===============2088703514002763361==
+--===============6141004580486734534==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,45 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-7.4
-    old: e9351f2ac5be3f1dc4703343de739cc98f194ddb
-    new: acb2967a76d469877976fc0950f39c8697cca884
-    log: revlist-e9351f2ac5be-acb2967a76d4.txt
+  - ref: refs/heads/kernel-7.3/vfs-7.4-rc1.idmap-and-misc
+    old: 35c236431697e486fe6444589e2e2dfc7f35062e
+    new: 21b0bd9af2b3ba8ee10661f300e6a6396f6429fd
+    log: revlist-35c236431697-21b0bd9af2b3.txt
 
---===============2088703514002763361==
+--===============6141004580486734534==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e9351f2ac5be-acb2967a76d4.txt
+Content-Disposition: attachment; filename=revlist-35c236431697-21b0bd9af2b3.txt
 
-f1ac6e123f1d038c677a712804b3191a919f8c86 ext4: fix shrinker scan budget accounting in ext4_es_scan()
-0a8c5aafdeb637a0eca05aa75a2555f2ac908836 ext4: save converted extent before merging
-986b1645eb90032d5f33415d198668c66333e75a ext4: skip eof zeroing when the zero range covers the eof block
-1151d9f75797c51012851e85dd68f6f04ca552e7 ext4: propagate errors from fast commit create replay
-ada3ecf82632e778063789a19440b9d5cd522ad0 ext4: return an error when a journal block is not mapped
-3cbc3131dda248c89f487b7f3c657c4734802b7f ext4: add bounds check for e_value_offs in ext4_read_inline_data
-9815c25dbbfa91719856b1818637650fcdceff10 ext4: free fast commit replay state on failed mounts
-e15a440d2f41fa3e70c2fe73ab450efefe6477e1 ext4: don't free the tmp_inode tree after a partial migration swap
-a28255ec382f71c1067c02df1330866fbbfca1e4 ext4: drop extra ea_inode ref in cached-block reuse path
-eecb3019aa24a8f236c15dc84497194e43731dd4 ext4: propagate errors from fast commit bitmap rebuild
-14f3fc090bd349bdb9d30e34024112b30d34690c ext4: check return value of blkdev_issue_flush() when initializing inode tables
-532ef42c4a488965e240ae760939437ab0257611 ext4: propagate errors from fast commit i_blocks replay
-deea1d0bc8b8d192afb15b8b63a1e6f1b8d04954 ext4: fix WARNING in ext4_journalled_invalidate_folio
-ed067b06fe30ee5433ff123b36f331b11ab24995 ext4: never fall back to buffered I/O for atomic direct writes
-3d796844ddb5c7bbfb4fbcb6df8d5d69ed3cc17b ext4: propagate errors from fast commit block cleanup
-6d4a96c6cf284d997388644ea795cc2e6a0e2671 ext4: check return value of blkdev_issue_flush() when starting a fast commit
-bc8d8286fa5fa638591111e62637c1177c4d1d16 ext4: drop tmp inode ownership before migration cleanup
-bf3d434601cfced3e5ee3acccaf49341dbb8c345 ext4: don't advertise atomic writes for DAX inodes
-e12dfb92fe2d77a9248aefd5a3f92ec3f9e81e36 ext4: fix the logical block counter overflow in indirect migration
-683ecb1c7b6c281436ef9e168f8c15a4161223e3 ext4: add inode to orphan list before extent conversion
-16796c119aa96f93f77872aab5a73bb336314f93 jbd2: fix shrinker scan budget accounting in jbd2_journal_shrink_scan()
-1b4be1ef75798c34d5c25d51c6f3e4180e405b22 jbd2: check return value of blkdev_issue_flush() when committing
-d27d32b28d78a3ea90dfc0cc5f01abba8a3daca0 jbd2: check return value of blkdev_issue_flush() for async commits
-748eb219cd74b07d56023da0b1c61bf7572161bc btrfs: don't wait for ordered extents in nowait buffered writes
-5856f61f3b7b11d23561f86f1578eb66e8d0d2d2 btrfs: fix a livelock in wait_for_commit() on PREEMPT_RT
-c7574f5c6910a153e94068b7b6fa4eef6f358644 btrfs: fix double release of data space on failed direct IO COW write
-e9a06c36cf2b6bd2d7a7aae7192261b3584a6d63 btrfs: zoned: skip missing devices when releasing active zone reservations
-a35354402a298daf7ef8511bbb9b40ae0ae758df btrfs: fix loss of fsynced file after link into new dir and unlink
 4e76b63fa6727888396e4755086a2554c0438e73 ARM: dts: samsung: exynos4412-p4note: allow powering off the wifi card
 30bbd9f3cb1cb5048b0b67c356506cdf1d02c900 platform/raspberrypi: vchiq: register bus at subsys_initcall
 30a9eddd5f8e8ca4cb99d4407d00cd8390a58d97 sched_ext: Don't route tasks to SCX before __scx_enabled is fully patched
@@ -1050,5 +1022,33 @@ d74029d48e132543235fabe2c1c80ff96bceff1f NFSD: Add a streaming directory reader
 6d960ea9ada0411ce2215d93eebc566e4e5cd2bf NFSD: Use xdrgen XDR functions for NFSv2 READDIR results
 cf5334530c4a046c029889513987e80678e379f2 nfsd: Fix id-to-name cache entry leak in idtoname_parse()
 acb2967a76d469877976fc0950f39c8697cca884 SUNRPC: use assign_bit() where applicable
+bc4f3865af131e24db17954674f18a08447948b7 userns: pass const uid_gid_map in lookup helpers
+a436b88bb91c16f9b10df839fb99816a9107013f fs: port mnt_idmap_{get,put}() to const mnt_idmap
+23d3128ace88081869677f76d456375719cdd129 fs: port vfs{g,u}id helpers to const mnt_idmap
+3d7eec53a1873563f23421962cf6840742acb0f8 fs: port fs{g,u}id helpers to const mnt_idmap
+7ad87bf684df31bdfb8f0954c732f1868f555ecb fs: port i_{g,u}id_into_vfs{g,u}id() to const mnt_idmap
+82782bd479533cd4f6da0d9146af242152564884 fs: port i_{g,u}id_{needs_}update() to const mnt_idmap
+e5f0581359b2fbbefceb689bc97db9fbe9eac430 quota: port to const mnt_idmap
+6af4ff23f1172ecae69f511b487b8340ed3bb64c fs: port privilege checking helpers to const mnt_idmap
+b3c0278448f679a0af6a8a6114ff2f3ab0a20c07 fs: port inode_owner_or_capable() to const mnt_idmap
+05221e00da4f9abd13096e979d5d01aa3d989020 fs: port inode_init_owner() to const mnt_idmap
+5e227515fc71252a95e3209010c59438d43fc584 fs: port acl to const mnt_idmap
+2861d9a3a70b1000ee44b42a172c6c9cefe83eb2 fs: port ->permission() to pass const mnt_idmap
+a6791f0bece77ba4d10229bd895e79f5c790d110 fs: port xattr to const mnt_idmap
+2eee33f60b32bfc7e7f4b5c56d4bb46c782836e9 fs: port ->fileattr_set() to pass const mnt_idmap
+d1c590d1296ceaba6a3bc353a72b05ef91afa866 fs: port ->set_acl() to pass const mnt_idmap
+a46a855091da77f87e039a1ea91aa1532331e2a2 fs: port ->get_acl() to pass const mnt_idmap
+9b7f4288416285cc65453d935951f53157bc5246 fs: port ->tmpfile() to pass const mnt_idmap
+28ea6892694acad57d2a2bd83fccb82331eba35c fs: port ->mknod() to pass const mnt_idmap
+e51e098a98c0d7f5e9c34798dc6738dbce1bd457 fs: port ->rename() to pass const mnt_idmap
+be92def0f1988b919bba79ca09c6371524fd4f99 fs: port ->mkdir() to pass const mnt_idmap
+e712f5f3178bebc0cec8be6a2120683854cefdea fs: port ->symlink() to pass const mnt_idmap
+6c7bae0876a91e9355c7a4c2113d5fa53508def3 fs: port ->create() to pass const mnt_idmap
+43d5f845264021e7f659e73a98aa2c51361f6f63 fs: port ->getattr() to pass const mnt_idmap
+d20e9ca81aa8f77fe9d2b95b89a0c3c94b0e69a8 fs: port ->setattr() to pass const mnt_idmap
+bc2df3024e7b9f613a5a656a6ee1070894d23dd7 fs: port vfs_*() helpers to const mnt_idmap
+0a923fd8924d628275f9940eedccfdf363eb915e fs: port mnt_idmap() and file_mnt_idmap() to const mnt_idmap
+032ebaf2c009fe1af4684501be39e65dd84b0925 fs: make nop_mnt_idmap and invalid_mnt_idmap const
+21b0bd9af2b3ba8ee10661f300e6a6396f6429fd splice: emit a single fsnotify access event per NFSD READ
 
---===============2088703514002763361==--
+--===============6141004580486734534==--
