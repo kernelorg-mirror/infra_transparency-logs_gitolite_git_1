@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8799451980353631207=="
+Content-Type: multipart/mixed; boundary="===============0645856674138093196=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 04:08:36 -0000
-Message-Id: <179799891641.840253.9020549450587040508@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 04:08:38 -0000
+Message-Id: <179799891885.840355.6732837315035270284@gitolite.kernel.org>
 
---===============8799451980353631207==
+--===============0645856674138093196==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 24684dded55158036dd2ac34f45954b87295a077
-    new: 10a2166d97e314211af3b637af1605cae9fe3841
-    log: revlist-24684dded551-10a2166d97e3.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: cbd10b76c373db2de4aaf7d98eefbd1a3e199679
+    new: a20b7e91277036dbca35969eb00c494154df388b
+    log: revlist-cbd10b76c373-a20b7e912770.txt
 
---===============8799451980353631207==
+--===============0645856674138093196==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-24684dded551-10a2166d97e3.txt
+Content-Disposition: attachment; filename=revlist-cbd10b76c373-a20b7e912770.txt
 
-112ef38d1fd2725fde9e841bcdcd6da243d49842 NFSD: Return NFS4ERR_IO when a payload overflows the Write chunk
-afd8a7c6b57f6b05def8bd843e2b21031892b116 NFSD: Place a word-unaligned direct READ's XDR pad in the tail
-13a26d504e21d0f60e9ead4c223d3566564a1f3b SUNRPC: Account for page_base when encoding into the reply pages
-a3fb7455b7d845579d79119653ee33feceff4e18 SUNRPC: Add KUnit tests for encoding after a nonzero page_base
-7a20455719e17d8b124169887f74be00c61ab73c SUNRPC: Restore the auth slack before encoding the integrity MIC
-bb9011e3a92a8a2a085a6c4cd293f0265d913658 NFSD: Round the session's reply limit down to a word
-5810eeb294921ff9f43cd6585b1f0c2d557dd1a6 NFSD: Account for page_base in reply-space decisions
 98cfdc1f3e94eb965f44d6c075639a69a1c168c3 NFSD: Allow a word-aligned direct READ in any COMPOUND position
 1636278c1d2cd4e838e31fec2d031dbd83b0297f NFSD: Do not truncate an operation that reported an out-of-space error
 f7f4ecf3e2ba91782fb66e3d21b18b0708a5f0b0 SUNRPC: Load the GSS module by OID only when the mechanism is missing
@@ -1050,5 +1043,12 @@ f25fc90c4129cb593e132230ebc093806cf2fa08 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 43794911054bebd9bbb58215e1f74791497e3e44 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 f81b2848564be4fdbcb98ec65b13df69cdae9da4 AGENTS.md: the series regrouped and on v7.3-11
 10a2166d97e314211af3b637af1605cae9fe3841 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+23a3e77e9ea39f1530f31ac2a1972ba4225f58e8 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+caa008a2c7537c07b8c4a73da0621f87bc92df06 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+990c90685df6c9b5574ef501175c1b414be755b4 NFS: allow nconnect up to 128
+a9189667663717a56e7f8e5f07c8e74c41666b69 SUNRPC: hand a sent task from sending to pending without a requeue
+50b73fdb7d52951098e5322d57b08752f3025f2b SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+f07e15468c0323ae8f625ea007b8dd114f11ea29 SUNRPC: make rpciod a per-CPU workqueue
+a20b7e91277036dbca35969eb00c494154df388b nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============8799451980353631207==--
+--===============0645856674138093196==--
