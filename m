@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8988271930688201309=="
+Content-Type: multipart/mixed; boundary="===============3193070536615307894=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 23 Dec 2026 19:25:36 -0000
-Message-Id: <179805393673.1564989.17328044463583883883@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 19:25:45 -0000
+Message-Id: <179805394591.1565106.16953175309114962255@gitolite.kernel.org>
 
---===============8988271930688201309==
+--===============3193070536615307894==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/libcrypto-next
-    old: 994605127bfdccd0a0616e44b89289b35a4302f8
+  - ref: refs/heads/crc-next
+    old: 966e6c049ab23652786b849afde92984fc90d3ae
     new: c4a6ad67fcaf6744b69c18b4019d6e1a7a385308
-    log: revlist-994605127bfd-c4a6ad67fcaf.txt
+    log: revlist-966e6c049ab2-c4a6ad67fcaf.txt
 
---===============8988271930688201309==
+--===============3193070536615307894==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-994605127bfd-c4a6ad67fcaf.txt
+Content-Disposition: attachment; filename=revlist-966e6c049ab2-c4a6ad67fcaf.txt
 
 80bfdaf02079b6a59b79f30d6cad0280f777dd7b hwmon: (it87) Use 64-bit jiffies for update timestamp
 3443f0107ed245c91afbae3f99e54d7f52057b7d hwmon: (kbatt) Use 64-bit jiffies for update deadline
@@ -1051,4 +1051,4 @@ bc3dcf3703a9317588fe68af371657375a4943ca Merge tag 'docs-7.5' of git://git.kerne
 ad1042f8fe42c16cc3370c9de3b45537abc243d3 Merge tag 'linux_kselftest-next-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/shuah/linux-kselftest
 c4a6ad67fcaf6744b69c18b4019d6e1a7a385308 Merge tag 'perf-tools-for-v7.5-2026-12-21' of git://git.kernel.org/pub/scm/linux/kernel/git/perf/perf-tools
 
---===============8988271930688201309==--
+--===============3193070536615307894==--
