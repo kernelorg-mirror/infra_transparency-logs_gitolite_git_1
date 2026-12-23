@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 23 Dec 2026 06:27:15 -0000
-Message-Id: <179800723585.915014.13366635127590399992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
+Date: Wed, 23 Dec 2026 06:32:22 -0000
+Message-Id: <179800754294.917570.12111262280366124665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/ebiggers/linux
-user: ebiggers
+repo: pub/scm/linux/kernel/git/andi.shyti/linux
+user: andi.shyti
 changes:
-  - ref: refs/heads/crypto-pending
-    old: 964f63f74233405db4d75ec097da476d7d2f2566
-    new: 65a52b04c1191a91eadc323cd5ee5c15e3e4b454
+  - ref: refs/heads/i2c/i2c
+    old: 0662b78f24f4917e5ee43cb7a8e976e92c3a686b
+    new: c383f18e916e6f66a05263a24e8e93cf236bc806
     log: |
-         65a52b04c1191a91eadc323cd5ee5c15e3e4b454 crypto: aspeed/hash - Remove broken software fallback
+         74dd20fa75fc6715d505d553df93cd3ac2d623c7 i2c: qcom-cci: Hold a runtime PM reference while halting in remove()
+         c383f18e916e6f66a05263a24e8e93cf236bc806 i2c: qcom-cci: Free the interrupt before disabling the clocks on probe error
          
