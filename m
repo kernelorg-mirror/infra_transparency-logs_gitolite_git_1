@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Wed, 23 Dec 2026 10:48:00 -0000
-Message-Id: <179802288086.1169824.151981584131835493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Wed, 23 Dec 2026 10:55:12 -0000
+Message-Id: <179802331255.1174525.2774694011050019737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: klassert
 changes:
-  - ref: refs/heads/i2c/i2c-next
-    old: 817e51ecd6e05351e0d667254eb587c48519eab5
-    new: 9de66aa574af8a2ae13e0045c57ad35f249da4fe
+  - ref: refs/heads/ipsec-next-eesp-v8
+    old: 0c0b27044d9e1d9222665552b274b612b4542690
+    new: d41009e26405177ac20a721144eff6d4823f4d9e
     log: |
-         9de66aa574af8a2ae13e0045c57ad35f249da4fe i2c: designware: Release slave SCL hold in __i2c_dw_disable()
+         1ee68199fd685910453858084294dbcacf8be2a3 xfrm: derive EESP Sub SA keys with an SSKDF
+         d41009e26405177ac20a721144eff6d4823f4d9e selftests/net: add EESP SSKDF test coverage
          
