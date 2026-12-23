@@ -1,31 +1,224 @@
-Content-Type: multipart/mixed; boundary="===============4408860811736795875=="
+Content-Type: multipart/mixed; boundary="===============4318272838279393214=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 23 Dec 2026 05:13:32 -0000
-Message-Id: <179800281228.876952.7510371972044369916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Wed, 23 Dec 2026 05:14:30 -0000
+Message-Id: <179800287003.877273.17758013351259342342@gitolite.kernel.org>
 
---===============4408860811736795875==
+--===============4318272838279393214==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/damon-hack
-    old: 6c9868efff9a549da7ea85416ba135a2ec047dfc
-    new: 96ca980061d8609f30ff8ed06c5b3bc55e7e906c
-    log: revlist-6c9868efff9a-96ca980061d8.txt
+  - ref: refs/heads/baseline
+    old: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
+    new: 204d9a62039b78714199e4e77b03d07618af1f3e
+    log: revlist-0c2bc7e77f8a-204d9a62039b.txt
 
---===============4408860811736795875==
+--===============4318272838279393214==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6c9868efff9a-96ca980061d8.txt
+Content-Disposition: attachment; filename=revlist-0c2bc7e77f8a-204d9a62039b.txt
 
+d4e4ea7fcc986178e3a321b9d7836e510d51bda5 hwmon: (adt7411) Use 64-bit jiffies for vref update deadline
+cc638b912c9b62ccf7867f8a26468a2d6638ca05 hwmon: (adt7462) Use 64-bit jiffies for update timestamps
+bfd35047f8eb65bf32d78dd15e1f4f142bed2610 hwmon: (adt7470) Use 64-bit jiffies for update timestamps
+65e2e757f467f580d86ba3969050866a2dec8820 hwmon: (adt7475) Use 64-bit jiffies for measurement timestamp
+7a297f3abb7491738bab7b890360d32dca6e3def hwmon: (aquacomputer_d5next) Use ktime for status update timestamp
+efa71671707440960dc45dc8a6521d7f4dcb5cf4 hwmon: (asb100) Use 64-bit jiffies for update timestamp
+687a6efd78319173cff7d54fd0400de085ad7173 hwmon: (asc7621) Use 64-bit jiffies for update timestamps
+8ce8d2f3737b8774b4c1940cd5e92a666fdbf019 hwmon: (asus_atk0110) Use 64-bit jiffies for sensor cache timestamp
+6028a456bf3991371ca94f5ec895d062e71efa29 hwmon: (asus_rog_ryujin) Use ktime for status validity timestamp
+f8a9eb8cd4eddcc57853e6b5438d7f6262926dd0 hwmon: (asus_wmi_sensors) Use 64-bit jiffies for source cache timestamps
+f606b531ee4db864754e6c39c5c7d87273bcac18 hwmon: (atxp1) Use 64-bit jiffies and record update timestamp
+6ac21e65f3d6f1fa1406e1e50205cac92e56653a hwmon: (dme1737) Use 64-bit jiffies for update timestamps
+804dcf820a6964a3645d91a95e7168fdd2d2a085 hwmon: (ds1621) Use ktime for update timestamp
+193c09722611f30a37e37edbd086c33ce759108c hwmon: (emc2103) Use 64-bit jiffies for update timestamp
+a025075811ee45b012a085eae60ca6b2d752ea6b hwmon: (emc6w201) Use 64-bit jiffies for update timestamp
+88de06415fdb9439b6f86454759956c9e00aaa73 hwmon: (f71805f) Use 64-bit jiffies for update timestamps
+70b3796637016e07ebc3536e74b85d17e751512d hwmon: (f71882fg) Use 64-bit jiffies for update timestamps
+a4bc64553fc12b2efa2203c19ae6d5e6d3184b6c hwmon: (fschmd) Use 64-bit jiffies for update timestamp
+a23187ce9c26b9acb49e0a4b3efa8d0de0369f63 hwmon: (ftsteutates) Use 64-bit jiffies for update timestamp
+eefa3d75c2867972aec3b7b87e15d715fa7a942d hwmon: (g760a) Use 64-bit jiffies for update timestamp
+e4eaf6584612f2da29bdbf387a2ceb0a49c47b99 hwmon: (g762) Use 64-bit jiffies for update timestamp
+59377e0d1b66e8db2b9500c89e62551cffac07bc hwmon: (gigabyte_waterforce) Use ktime for status validity timestamp
+47fac12d885716c6015e8ad07b7f8ab072e58ed7 hwmon: (gl518sm) Use 64-bit jiffies for update timestamp
+e98a45697d80dbd07fd4c71e11061adc9cfca4e7 hwmon: (gl520sm) Use 64-bit jiffies for update timestamp
+02dfb954f9b93f0e5f2b17d4f5b7f904bfbf9b61 hwmon: (hih6130) Use 64-bit jiffies for update timestamp
+17e4fc9efc508349335e26b735442bd417de4d03 hwmon: (hp-wmi-sensors) Use 64-bit jiffies for sensor cache timestamps
+6cd280bbe0458ba312158ee22bc191842af5cf3d hwmon: (ibmaem) Use 64-bit jiffies and record update timestamps
+06885991f5a8097b8e8bf49a15441121b14303d1 hwmon: (ibmpex) Use 64-bit jiffies for update timestamp
+159f89276b753ad3568a3ec672ce151561d5a33a hwmon: (ina209) Use ktime for update timestamp
+80bfdaf02079b6a59b79f30d6cad0280f777dd7b hwmon: (it87) Use 64-bit jiffies for update timestamp
+3443f0107ed245c91afbae3f99e54d7f52057b7d hwmon: (kbatt) Use 64-bit jiffies for update deadline
+c7688dcbc8266fc61a498c02699507881b7a4029 hwmon: (lineage-pem) Use 64-bit jiffies for update timestamp
+2ad89730f4230789e6a4eb45c3ca09d78b533d7e hwmon: (lm63) Use ktime for update timestamps
+987f7a9a989445b51c69c73001e1eb08e571aca4 hwmon: (lm77) Use 64-bit jiffies for update timestamp
+2d71325200a157b9a291f8f07b1d951e559fea42 hwmon: (lm78) Use 64-bit jiffies for update timestamp
+0d8318e8dbbf3e2e9f9f7611904ce13deeb521d1 hwmon: (lm80) Use 64-bit jiffies for update timestamp
+e1708c5ddb88bf57797002d7ae0c4da9a1fdd2da hwmon: (lm85) Use 64-bit jiffies for update timestamps
+3e04718589921d7e59c6de4878042262729c406d hwmon: (lm87) Use 64-bit jiffies for update timestamp
+a0c9f1b6587f9385b362a8f1e833a3065b2c3246 hwmon: (lm90) Use ktime for update timestamps
+20dde1720c5b5549ef24ca4751f0cbb9d6edd77c hwmon: (lm93) Use 64-bit jiffies for update timestamp
+a3028a6ce86aa850bc30e5b6479951043df52d28 hwmon: (lm95241) Use ktime for update timestamp
+34f6c46f4ce7196eba3ebe1b7652cc3dba8f22d6 hwmon: (ltc4151) Use ktime for update timestamp
+7f48b58a2c0be94ae8f28830221c36844ee0baf6 hwmon: (ltc4215) Use ktime for update timestamp
+5552d49616771f8edb79c4a2ab987adaef313b8b hwmon: (ltc4245) Use 64-bit jiffies for update timestamp
+4421e6a73e0e4daf607b36cb6d6c8f47e4e9dff2 hwmon: (ltc4261) Use ktime for update timestamp
+85bb7ce305c4aa55be6668d3032ecfbeebb9e3da hwmon: (max16065) Use 64-bit jiffies for update timestamp
+c6862ecf217fff32df725d9105986e80bfa40e88 hwmon: (max31790) Use 64-bit jiffies for update timestamp
+d20bdf7935806dcad9eb98043d916a08646469bb hwmon: (max6620) Use 64-bit jiffies for update timestamp
+059a4dd4928d9b33b7ac16840ef9bf975e9a6e50 hwmon: (max6650) Use 64-bit jiffies for update timestamp
+78dd213e2fb28c8614e086d16c79ee1b93edfcb9 hwmon: (menf21bmc_hwmon) Use 64-bit jiffies for update timestamp
+af6e130ae32b6c682021765304adacddd79317bd hwmon: (nct6683) Use 64-bit jiffies for update timestamp
+d4a6fb5bcf55ddab616a4dd277a12a64afa51963 hwmon: (nct6775) Use 64-bit jiffies for update timestamp
+bc7cd9c1304a4b6d3726da385d1be885ba8ab541 hwmon: (nsa320-hwmon) Use 64-bit jiffies for update timestamp
+8647fac92409e1e3be83995a7c8a081229545fec hwmon: (nzxt-kraken2) Use ktime for status report validity timestamp
+8d1a9c427f02201937822fb4c07926e1ce4c71ef hwmon: (nzxt-kraken3) Use ktime for status report validity timestamp
+3e7cd4f6a91e59d26332510254dc743d8e624ea7 hwmon: (occ) Use 64-bit jiffies for poll and safe-state timestamps
+8a367a79d3f8de67540bf1a255b68e36f9b37e02 hwmon: (pc87360) Use 64-bit jiffies for update timestamp
+183f6b2e7907f29066ab268aa362aa8662fc794d hwmon: (pc87427) Use 64-bit jiffies for update timestamp
+a31791e768ddfeb4e7718c41fc18a88223e0ccc1 hwmon: (peci) Use 64-bit jiffies for sensor update timestamps
+168dfe8eb0055c026628475574902162145dc3ca hwmon: (powr1220) Use 64-bit jiffies for ADC update timestamps
+30298c8816f0cbe5fa51e5dffc81f46e0c459886 hwmon: (sch5627) Use 64-bit jiffies for update timestamps
+7eb8e43402ad45bf71b35e1cc47cfe2b807eaece hwmon: (sch5636) Use 64-bit jiffies for update timestamp
+8f5720bcdfccbadd18863de8c930220593685275 hwmon: (sht15) Use 64-bit jiffies for status and measurement timestamps
+ee084d1737d9dfd4b5298936b9df9a05e87003c7 hwmon: (sht21) Use ktime for measurement update timestamp
+780c9c7c41496f712d22a6892a5e6d902bf7861d hwmon: (sht3x) Use ktime for periodic mode update timestamp
+0446baad0433694fd64b084e698e3f1e06eae93f hwmon: (sht4x) Use 64-bit jiffies for poll timestamp
+eaaa68736cfe46be54a0b86d281ecb55da14064a hwmon: (shtc1) Use ktime for measurement update timestamp
+5546b03e346b8c54e887f6bc15233aff5d056060 hwmon: (sis5595) Use 64-bit jiffies for update timestamp
+4b1a26e103e54a70dfdce528fcc5c34fe7497629 hwmon: (smsc47b397) Use 64-bit jiffies for update timestamp
+ff5d170d8be55c64d4b350cbf15e7f8707e21da9 hwmon: (smsc47m1) Use 64-bit jiffies for update timestamp
+eab37f24be2a7747d2a120f4fc7b5880a820dd58 hwmon: (smsc47m192) Use 64-bit jiffies for update timestamp
+85f5721dafa7e04be0cb762a36ef5d04aa2bc146 hwmon: (stts751) Use ktime for temperature and alert cache timestamps
+8ad698c6531a9d5a0eddfb45d614f30f813fa2cf hwmon: (tc654) Use 64-bit jiffies for update timestamp
+b9b3da2ec28708e3701331a72c83507be3774fc4 hwmon: (tc74) Use ktime for temperature cache timestamp
+fa19164bb95e6562b73ed1368b4500fc845e55c5 hwmon: (thmc50) Use ktime for register cache timestamp
+e73ac7b4d1efd3930ebda6c3d630c89c0505953b hwmon: (tmp421) Use ktime for temperature cache timestamp
+d23af5b986f27e0ab7c76a794301851f735a1370 hwmon: (tmp464) Use ktime for fault register cache timestamp
+5823ed61f7d39e7d9e34390fa86e0374e620d1be hwmon: (via686a) Use 64-bit jiffies for update timestamp
+c077551c3462445630db6a0d1a744c2c6d60b2ce hwmon: (vt1211) Use 64-bit jiffies for update timestamp
+e498d21a17e387d4b37f399af8a782d492f382c0 hwmon: (vt8231) Use 64-bit jiffies for update timestamp
+d9d5933d69fb257ce4e39fccc857b785fe3351f9 hwmon: (w83627ehf) Use 64-bit jiffies for update timestamp
+3b84335d397cdb4d46170bf4ea87c349a8cf9ec0 hwmon: (w83627hf) Use 64-bit jiffies for update timestamp
+ee06dc8f8068899e40add7924a6a61b5f546ac00 hwmon: (w83781d) Use 64-bit jiffies for update timestamp
+7fe877233ec51fe479e93749de4892c4c9238bda hwmon: (w83791d) Use 64-bit jiffies for update timestamp
+f5e0d4ccfbc5007410b8e038a451f2f0a75e46df hwmon: (w83792d) Use 64-bit jiffies for update timestamp
+f3d1744492d533aab5dbb47c50c7f5232f6906ed hwmon: (w83793) Use 64-bit jiffies for update timestamps
+3955e0d93568b967988142c813d3b662c9e3157a hwmon: (w83795) Use 64-bit jiffies for update timestamp
+fcc015d14f21a011b99e619c44802d86af22475c hwmon: (w83l785ts) Use 64-bit jiffies for update timestamp
+ab76ca3d27524e517beeb70318acdea22aae62ba hwmon: (w83l786ng) Use 64-bit jiffies for update timestamp
+3ccfbaad9470da39e97f9ab79bcdc3fc2ed0d76a hwmon: (asus_rog_ryujin) Use ktime for pump source change timestamp
+35af402690ddacb931397865c02ec04846d6a5b8 dt-bindings: hwmon: Add TDK FS160x and FS1006
+94cf9a138ac6c39c0e92784e5a272e6e7b5b84a8 hwmon: (fs1603) Add driver for TDK FS160x and FS1006 uPOL converters
+5363258f3c786b61e63a5b74ae2d83ac637bf659 dt-bindings: hwmon: max20830: Add MAX20810, MAX20815, LTM4739, LTM4740
+9c09179304cc4bd13446c9897c3d4a166fd1ad5a hwmon: (pmbus/max20830) Add support for MAX20810, MAX20815, LTM4739, LTM4740
+16d61285a4b7f812006554efa5d8a8b13cd27a1a hwmon: (asus_rog_ryujin) Update cached duty cycle after cooler PWM write
+4fda65157ea7c79af03a1766dfcd4a73a8bf94ac hwmon: Add driver for MSI Mystic Light controller voltage sensors
+6a48e665f4246f8baec34e87366240249cf83213 hwmon: (nct6683) Remove the 32 mV voltage scale
+0f96ca353b9368034863910b075efc28fb111f6b hwmon: (msi_mystic_light) Rearrange code to simplify adding per-board read functions
+76ca55b83005e84c0f080c244ae036a43e1b1b1d hwmon: (msi_mystic_light) Stop calling hid_hw_power()
+a877aa68f1bf0c9673b20bc6b8d39b3064152cf7 hwmon: (msi_mystic_light) Make sensor read function board specific
+65da7382664331e9782e9cf4cc58f17afa7d1cfa hwmon: (msi_mystic_light) Add support for additional boards
+1f5020ab8f57dc312625259603c37f55f62a7a90 hwmon: (nct6775) Avoid reading nonexistent PWM-mode registers
+b719eba4fe3ebbd29876de1327eb3eb792cbe40f hwmon: (nct6775) Add support for NCT5525
+a684a276e43fd259f7031133a66eb41c194b596a hwmon: (nct6683) Restore manual fan control after resume
+13f22e21507189c429b974f897538f161bc62392 hwmon: (nct6683) Report the fan curves of MSI boards with NCT6687D-R
+94c41ad656b8dc00597ef0a1affb1c14460881d3 hwmon: (pmbus/core) Add a vout_command debugfs entry
+2cdd136fa41fb4ae0ce9f7302e4f43f019a1ef9e hwmon: ads7828: remove pdata based probing
+f1efb6808dd745ae596e6d3721acc3a78cabf73a hwmon: (emc2305) Drop platform data support
+d34e6a8ba788882452192655767a4d5567d37e8d hwmon: (g762) Drop platform data support
+b78911eda34820510f740846bf5dfa57432790e7 hwmon: (gsc-hwmon) Drop platform data support
+f88a64a2ee4e16b336e2ffaf16832c315624a910 hwmon: (ltc4245) Drop platform data support
+8055f694c798f256fef0a488724171804abfa688 hwmon: mcp3021: remove platform_data probe support
+f4eabd20a95dee9ceb721b41a2f8afb08317df63 hwmon: shtc1: remove platform_data based probing
+806fb549ba6e7b6071709b104436f1ebb37db71c hwmon: (max197) Remove driver
+162fcce6fcbe9ce50a8d46d592b68880684ea621 hwmon: remove unused f75375s
+d36ce91ff0840e93c6d27eba5788b410a8438f24 hwmon: Remove unused ds620 driver
+46aecd9eed95d22cbae1b47dfbff7b5f910b69ca hwmon: (emc1403) Fix table name to match driver
+09e181b202aebe883434d80fc4315785fe596868 hwmon: (nct6683) Factor out the NCT6687D-R fan configuration transaction
+09d63a78dc6966ac32c06f91d72487d7dfe7e34c hwmon: (nct6683) Make the fan curves of NCT6687D-R writable
+854f1f8b42ae8974ac88b066b4a2c00d79721e75 hwmon: (nct6683) Add customer ID for ASRock B850 Steel Legend WiFi
+dbc7124aa3fd84680aaf73d9cc7c91ae8104e8b1 hwmon: (nct6683) Restore automatic fan control on driver removal
+3abede3e535bbac2953b093298f73a47eac91b3c hwmon: (nct6683) Enable fan control on ASRock B850 Steel Legend WiFi
+c83a38cbdef93891bf15d6b102f0857ad83256f5 hwmon: (nct6683) Enable fan control on ASRock BC-250
+fbca6442b39600b714447c405f617596896385b7 hwmon: (nct6683) Add customer ID for ASRock X600DC-ITX
+610662d264c13c82b3161f43d440f57ece7df8f9 dt-bindings: hwmon: fan-common: reject zero pulses per revolution
+d2ec676cc46288e22cab5bb1816678707809742a dt-bindings: hwmon: add Microchip LAN969x fan controller
+21425ea588871bb76ef6d0bf6952bedfb2ae4a12 hwmon: Add Microchip LAN969x fan controller driver
+36c43d47951346aad4a4796cd398b9ff10d29900 hwmon: (dell-smm) Add Dell Pro Precision 7 16 PW716260 to fan control whitelist
+5856ad13093a284813923bd322012634fda715ab hwmon: (pmbus/xdp710) Use dev_err_probe()
+7eaaa3748f4601a578f4963f8b8f23bade61d0d4 hwmon: (asus-ec-sensors) Add support for PRIME Z590-A
+ff5a45054099e462fbc9feaa65e88ee31d083daf hwmon: (asus-ec-sensors) add ROG CROSSHAIR X870E DARK HERO
+9784ac756f9696d6ff33499547f2661f9142ab7b hwmon: (asus-ec-sensors) add ROG STRIX X670E-F GAMING WIFI
+88edd0e705ca39c6fc7c10e1e25ea53f4a2a3ba8 hwmon: Add driver for the NCT6801D EC sensor window
+91019b002f54854d4aa3a614952fba1e51ff9cbb hwmon: Document the lenovo-shm-sensors driver
+6d0741866ec66b0a43217c6532a8002e235dabfc hwmon: (ltc2947) Make ltc2947.h self-contained
+431792b464b553bc3fefd9048f87e613d12ca83e hwmon: (nct6775) Add support for NCT5525-S
+b8d0ac1307ef14a5e544eb86e03641baba315b38 dt-bindings: hwmon: ltc2978: Add support for LT7175 and LT7176P
+81490203bb460cb28c3ff24bea6215a0b0c147ce hwmon: (pmbus/ltc2978) Add support for LT7175 and LT7176P
+13ed1520fcb625e37080be31a124f560b4c40c55 hwmon: ltc2978: Document LT7175 and LT7176P support
+095484b42399feab2a4b2ef89a2eeb7f5564df88 hwmon: ltc2978: Remove LT7170 and LT7171 from curr1 iin documentation
+ae1f1958b604b4048f899114d64bb46adc2fb689 hwmon: (coretemp) Remove unused for_each_sibling() and name_attr
+c376372784331868d44c9eab1eb6094cbb41fcd8 hwmon: simatic-ipc-ec-sensors: add BX-54A EC driver
+1887ac733372115c35bccd144384d7ed18a3ffec docs: hwmon: introduce simatic-ipc-ec-sensors
+7a00147dbd5c7d921ff03d56b4ce4f5abf7a8d64 hwmon: (pmbus/max16601) Support byte data writes on VSA rail
+d24c776c8b3b225cf4748d716da137445bbb2f89 hwmon: (pmbus) Clear only CML command and data faults during probe
+40b6c372b9784aa0d44af49e32f8824da15bf9d2 hwmon: (dell-smm) Add Dell XPS 15 9550 to fan control whitelist
+fab929f273091e4b89c71a06ef4632eeccd41c6a hwmon: (pmbus/core) Keep cached page and phase in sync with the chip
+e206f758e7d92098294254125d31d1e3c7627d92 hwmon: (pmbus/core) Add PMBUS_FORCE_PAGE_CHANGE flag
+4dabd88b424fee879dc524d6aac4212c17070536 hwmon: (pmbus/mp2975) Use PMBUS_FORCE_PAGE_CHANGE
+c6f2b1764aa03c2dcb45c334075be198a270e33f hwmon: (it87) Add support for IT8686E
+f63b8ec958e8bdb85e1ff601d57ec3ed9a180a04 hwmon: (yogafan) Add support for Lenovo Yoga 9 2-in-1 14ILL10
+c0097752fdf9d4ff08a4d44c409a646e352e7bb9 hwmon: (yogafan) Support more than two fans and add 3rd fan for Legion Pro 7 16AFR10H
+ed4ded735f05b0cd484f48303ac57c852e71c158 hwmon: (yogafan) Add support for additional Lenovo laptops
+b13b468f7c983ceaff9201cf5e6ffc04b533cd92 hwmon: (nct6683) Make pwmN_auto_channels_temp of NCT6687D-R writable
+2aad2260f8362848ca00fa74aa6455c252fe5feb MAINTAINERS: List branches associated with the hardware monitoring subsystem
+ab8a114a81b8877230470d35df39e6d5af1c79bc hwmon: (nct6683) Document manual mode on unload and MSI-only fan curves
+46b2acc3b3a46e1b01c71ec47d471ef1a048b395 hwmon: (nct6683) Report the step up and step down times of NCT6687D-R fans
+b6d3e4de9675525b96b0620c37553acfc3278d27 hwmon: (nct6683) Return -EBUSY if a fan curve is no longer supported
+7ff05c784f11721efd8b9ed8a372e2f159d592b1 hwmon: (nct6683) Add customer ID for ASRock Z790 PG-ITX/TB4
+991466bc207733200f2aba95f22939600a15d3e0 hwmon: (nct6775) Add WS C246 PRO to ASUS WMI monitoring list
+8824920ee2a9f6ce48af748e5670b0f4ba52f3e3 dt-bindings: hwmon: ti,tmp401: Add channel nodes with label property
+1adcb1a221d9db7f49318c39aee221fa76ee6119 hwmon: (tmp401) add channel label support
+92b7ad726039cbd2d329e9ba750c172950fdd3bb dt-bindings: hwmon: ltc2978: Add LT7170L and LT7171L
+277bcb4a5bd3d4e00f8e78336763c0925b668c6a hwmon: (pmbus/ltc2978) Add support for LT7170L and LT7171L
+ceeb3bc8143a783d8de08f3db4193384f45a0ba1 hwmon: ltc2978: Document LT7170L and LT7171L support
+30ba1f0636ea37194a3d1434cffe2f6a811273fe hwmon: (nct6683) Keep the manual duty cycle if manual mode is set again
+db6b008457e987e362b61ad7770d1bccda300904 hwmon: (coretemp) Keep core temp_data on a list
+a947d545a625c00445c9b809440f4a7ce57aba79 hwmon: ina2xx: document INA232 support
+8fcdbd894024755d5faaa45820c220095de48e1b dt-bindings: hwmon: ina2xx: add ti,ina236 compatible
+d8dc689c05a53a2fd6e58040158dde9fb90d822a hwmon: ina2xx: add support for TI INA236 power monitor
+753775e69b93c1f11395222de0ddcc3e3d4554c6 dt-bindings: trivial-devices: add maxim,max20754 compatible
+34b9ed96174b3bfda129c3d0c0cbe6c802493f98 hwmon: (max20751): Add support for MAX20754
+6464dcae43cf3754d505d1f5dab197d6b5c3d5c5 hwmon: (max20751): Add OF device ID table
+845e3c850e47a67c0768c537c65eb5ef171bea38 dt-bindings: hwmon: pmbus/rtq2886b: Add Richtek RTQ2886B support
+b82bc02ba7e325a149dc86cf22f34dd1ba1b7611 hwmon: (pmbus/rtq2886b) Add driver for Richtek RTQ2886B
+1f87e61a60e93d1f25026b867b983c027ed86e5f dt-bindings: trivial-devices: Add MPS MP9946
+e211070194abd83df1fbd4eb2d582e9a48aba8c6 hwmon: (pmbus/mp9945) Add support for MP9946
+fbd2e3ccd2cf99863f54acc04fcbe59038ea1d49 hwmon: (coretemp) Add Panther Lake and Wildcat Lake to the docs
+7e7e7f69e1987b99b6a9f57e890b39ca72fc69b0 MAINTAINERS: Add myself as reviewer of the coretemp driver
+a58912aa6736e0e365b796848764490401491cba MAINTAINERS: Add Aveline Noir as coretemp maintainer
+ecdbfe3d9145ebb10fa64cc3096642b436f6c8be MAINTAINERS: Drop explicit entry for MAX6650
+ebeeef274ee99f4623cb468366acdc4f25160bd1 MAINTAINERS: Change my coretemp entry from reviewer to maintainer
+827e44e17ab002764c2c88afee3e676a69570903 hwmon: Add Razer PWM PC Fan Controller driver
+2c2733f76fbee5cd98f110841a8803117076896b hwmon: corsair-psu: use pm_ptr() instead of #ifdef CONFIG_PM
+9981d12961c3c86522d98b92ce6eea993018ccc2 hwmon: jc42: use pm_sleep_ptr() and DEFINE_SIMPLE_DEV_PM_OPS
+7168abfddd47e9dcd0a2120ea300e14cd0e915c3 hwmon: lm75: use pm_sleep_ptr() and DEFINE_SIMPLE_DEV_PM_OPS
+c89fbae0e3a29c041387e0cd9b2b105c89e2ea50 hwmon: nzxt-kraken3: use pm_ptr() instead of #ifdef CONFIG_PM
+dec6b57e7952347114a0adbe1e234e341f5a1e82 hwmon: nzxt-smart2: use pm_ptr() instead of #ifdef CONFIG_PM
+a9453abd88ca71085ccbe7c89c11ba0c22cf1aa1 hwmon: w83627hf: use pm_sleep_ptr() and DEFINE_SIMPLE_DEV_PM_OPS
+2c6e1a403d6194052e7dc863b5e516002b2f29d9 hwmon: nct6683: use pm_sleep_ptr() and DEFINE_SIMPLE_DEV_PM_OPS
+2ad319cd94877f249289ba222c31ae543ef74b3a hwmon: (dell-smm) Add Dell OptiPlex Micro Plus 7010 to fan control whitelist
+3bf1e349340c693fe1f3656f916cdf0ba1b30e3f hwmon: (surface_fan) Expose fan1_min when minimum-speed command is supported
+db9426a9f9b3eab410ed3b67026a0156011146b4 hwmon: (arctic_fan_controller) Serialize reset_resume against probe/remove
 6da070dc09116beda46a03a1f6d6e658cebd3547 hwmon: (corsair-psu) Serialize resume against probe, remove, and hwmon/debugfs
 db3c96defaffa7eee2778ea84c1d3a0884f6ed10 hwmon: (nzxt-kraken3) Serialize reset_resume against probe/remove
 1eb07f86acd6592e2c68c6f7c8cf885b9bbffea1 hwmon: (nzxt-smart2) Serialize reset_resume against probe, remove, and hwmon
@@ -857,198 +1050,5 @@ d544377548e72e2c9e3e1f30121799f77030d16b Merge tag 'mm-7.5-rc1' of git://git.ker
 453cf5ed1430f5943f319719d9e0136dddd0f75a Merge tag 'mm-nonmm-stable-2026-12-20-23-57' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm
 6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 204d9a62039b78714199e4e77b03d07618af1f3e Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
-618c90bed05cd580022f2deb61d0ba4e18fc0c11 === damon/for-next-fixes ===
-1adeb194bad5ef36974ea883fcc3190d3da866f9 === damon/for-next ===
-3a1911b0a06a924cd6021d5974191807ee58fe40 === mm ===
-79b67e2f9b6530de4231de6a9557ba46aa6e05f0 ==== mm-hotfixes-stable ====
-9d31989c6d80598abf9fd7540739f8c5377a96de mm/damon/sysfs: skip registration if DAMON core init fails
-4d9b2acbe5b7b3ae706d165f05807da000f1f5ea mm/damon/paddr: prevent address wrap in pageout walks
-caf216d46c98e7b151be9bd1e2b960fcddac4ef2 mm/damon/paddr: prevent address wrap in LRU action walks
-8b0ee8e136916505f936b5d7804095aa36586f56 mm/damon/paddr: prevent address wrap in migration walks
-1c016ac745542addd18434a496a460d8a38e1e98 mm/damon/paddr: prevent address wrap in stat walks
-8311208d59e14721b2d875ec00eb366673c4d7f9 ==== mm-stable ====
-ccd64ca05b58e63ba0c067e4981b5b246ecc7e5f ==== squash-merge other mm patches ====
-1b11e486dbc64cbb18e0e893d4118e103764b4fd merge mm/for-next-fixes
-f1c23ca71a3c7c0df55973a9d0ce62dbf7378df5 === hotfix review ===
-6acfca4c0b863b476ac4f7899d47d7e61fa3ad30 === hotfix rfc review ===
-5eeb223b897e0b734348a0302c89e89772029c50 === non-hotfix review ===
-64bb889498b65f547515700a6a33df5618f165d6 ==== for 7.6-rc1, from mm-new ====
-a4ea4f2114306b00732b64d370fb6f367386439f mm/damon/paddr: skip non-LRU folios as a whole in pageout
-6adff6161095f65370e57916fe32711572c8f011 mm/damon/core: skip apply_probes() when no probes are installed
-59a0b5be8c7bb31da80932ab5b5dba354767bb20 selftests/damon/damos_quota: skip the last sample when counting exceeds
-c9aac7a31497c599457e5cc4cd7d2e24d3ae8a5c mm/damon/tests/core-kunit: add test for damon_call()
-65717e18995504f3bb7b025b1a8ee4c02b976bba ==== for 7.6-rc1 ====
-b172da5a6b410a27e2d2532419acdd8a6741162c mm/damon/core: preserve deadlines when tuned intervals are unchanged
-0ef4e61f2215407d967f066397f51bf81d3dbcb0 selftests/damon/sysfs.sh: fix typos in test messages
-bee0a55289fd3e4cb03dbe60d7988641bac7d83d selftests/damon/access_memory: disable THP for deterministic access pattern
-f26d23375bd23db8822cf7bc1e4f5b9293c08fb0 mm/damon/{core,stat}: fix typo and whitespace
-c317b2e118b1259e951e1b27d5105d337febb1ed mm/damon/core: fix typo and grammar in damos_apply_target() comment
-6a29808196669e1f1ec788dd9d06c438533c818d selftests/damon/wss_estimation: handle early access_memory exit
-6cdf8b5c959ed2e5570bfbea6b096feff8625171 selftests/damon/damos_apply_interval: handle early access_memory exit
-f2166a9e47de7e167d27362e77785783cb7d480c mm/damon/core: add kernel-doc for damon_set_target_pid()
-480ac887e31bdc848ea3d4bc34b7058796555fad selftests/damon/_damon_sysfs: support 32-bit systems for size range
-24f9d528908c3c9490ba5154af8a92e947636bd4 selftests/damon: support 32-bit systems for access pattern age
-08b1536b16256e8cc993f16a3af9501431f70e7e mm/damon/core: fix 32-bit overflow in age conversion
-6d0a0d2d0bd5341df18202a496a02c59c38e17b5 mm/damon/core: fix 32-bit overflow in intervals score
-4e88d4c304d3ae4d126eb9b0fe24b8736d6f552a mm/damon/core: fix 32-bit overflow in nr_accesses weighted average
-406f236171a44a684c1daef2be05c141bb9495cf mm/damon/core: fix 32-bit overflow in age weighted average
-3a215ffc706c0fe1ec54f49b8dae1772c0a74676 mm/damon/core: fix 32-bit overflow in probe_hits weighted average
-a1a4a33152f4a818f340cd8064bc7c595116163b selftests/damon/damos_quota_goal: warn about untested scores
-76bd09b071dde82a2fe927c3e0c45d16a1a208c2 selftests/damon: skip drgn-dependent tests when drgn dump fails
-6329fa1ce9e6f2f3f7b8c794c4b3017501e3e385 === non-hotfix rfc reivew ===
-c4815fc41efbc11edce72a30ec3397bce1a10a1d ==== damon_reclaim default param vals update ====
-2c01bbff00ce60ef7c43ae77ed4760f2285b0de7 mm/damon/reclaim: enable monitoring intervals auto-tune by default
-efd16d50a194ff3579bcdb737955b2fd07643658 mm/damon/reclaim: set memory PSI 0.05% as default quota goal
-1761f598a478197aa374cb6f5d99ca49223c7cf0 mm/damon/reclaim: disable watermarks by default
-7cdaf53d4816185ef5fb08aa027a0ab01b26b47f Docs/admin-guide/mm/damon/reclaim: update for changed default parameters
-2f088caef86ef49099b56c1e47b2708bdd14ca00 === hacks in progress ===
-39c6c3990bf3e50c3836764061023e38b5c135c2 ==== selftest ensure DAMON termination ====
-436f2130bb4b7c421c8ee74240748566fe2fe3e4 selftests/damon/access_memory: cleanup allocated memory before exit
-9dfd3943236d337d0797d24501c7e099c9c274fe selftests/damon/access_memory: handl malloc() failure
-3811ebb1548708923bf0496561d1b1db73baca3f selftests/damon: add a common module for vaddr-based sysfs test cleanup
-c736046e37ef5d59e68ce5ac166b34ecf56b25d2 selftests/damon/damos_apply_interval: ensure DAMON and childs cleanup
-b684aa45cecd2c2cb929543db3053f45bf1d995d selftests/damon/damos_tried_regions: ensure DAMON and childs cleanup
-c3b17b82dd9cb1f50616a67f7c2ea89ffe7cc052 selftests/damon/damos_quota: ensure DAMON and childs cleanup
-ba1ab58b073dfe3e98be01a0ac6b98410754d6b1 selftests/damon/damos_quota_goal: ensure DAMON and childs cleanup
-631c623e94514aadfe1d0dddb18faaba234590b5 selftests/damon/damon_nr_regions: ensure DAMON and childs cleanup
-d173bf7c635b7c200541174b71cb43a9d8fd9d9c selftests/damon/wss_estimation: ensure DAMON and childs cleanup
-b2c1a63c19c7bfd95a514825c232d2c33b1b184f selftests/damon/sysfs_no_op_commit_break: print kdamonds stop error
-8ad00e57e32da613f71d0fb35d8a99e7dff3dc52 selftests/damon/sysfs_refresh: use cleanup_vaddr()
-04c467d070cb3b25bf34503a8eafba828b45df7b selftests/damon/update_schemes_tried_regions_hang: use cleanup_vaddr()
-60bccb09aa30d88ea980be262739ed68b1105ca3 ==== misc fixups ====
-4adf5543782ca26e85f7da9e14150bedb64c289d Docs/mm/damon/maintainer-profile: clarify revisioning time guide
-1ee0f08ca2918d246674f185f960bdb0556cd5d6 Docs/admin-guide/mm/damon/usage: rewrite context directory
-850b4be76d3090ae66845fe969697606752ffd3c mm/damon/core: compare probe_hits in damos_apply_target() region merge
-8655c2c7eb5571885c054ef45f3e0e5fc9e3e740 mm/damon/tests/paddr-kunit: use human readable numbers
-9909e5e1e2292a7cdce36c99379c9c189ffbe55f Docs/mm/damon/design: clarify addr_unit is also applied to size params
-d6ba2b72678484497b44b6e03728ff132feb5025 selftests/damon/access_memory_even: disable THP
-f070aec403082ce62db39794af3283303ff20b5b ==== CONFIG_DAMON_AUTOTUNE_PARAMS ====
-7f41234248f51e2a0f8de5bd6229d8ac99e9e344 mm/damon/Kconfig: add CONFIG_DAMON_AUTOTUNE_PARAMS
-d6ff09e3633c2ce4384f6136ba100dba00efc616 ==== fault/report-based monitoring for per-cpu and write ====
-0e1500d7c1ee520f38c64b85667bdba61f157599 mm/damon/core: implement damon_report_access()
-ba1ed39eb9a338e7a71ac4bee4ed50b2db68f1e6 mm/damon: (fixup) fix typos
-86131effa255934693651006ce3d6779e87f9342 mm/damon: define struct damon_sample_control
-85cbb3c2af8c89cb432b2b31926d706ab56e30c7 mm/damon/core: commit damon_sample_control
-3508e2a5fdadfe6c0ec60c67784aa67893b9ca7f mm/damon/core: implement damon_report_page_fault()
-1e6b3d4783cbe9e6c28858310012bd1368591f5d mm/{mprotect,memory}: (no upstream-aimed hack) implement MM_CP_DAMON
-7812279fb259a8539eef1c9906d3201b9e830cc9 mm/damon/paddr: support page fault access check primitive
-d0145850ce525580cbdb467c65b338fcf6ae394d mm/damon/core: apply access reports to high level snapshot
-8a928368386badb97d453e125cc552f5d95435fa mm/damon/sysfs: implement monitoring_attrs/sample/ dir
-b994aa89cf382b65c7040503a1565903b894f56b mm/damon/sysfs: implement sample/primitives/ dir
-a0ea32f123859b7a71fb99fdb9ff3d2177e5325c mm/damon/sysfs: connect primitives directory with core
-763a79a41f550f93bc02c8d9d09d64b0953e9b6a Docs/mm/damon/design: document page fault sampling primitive
-72126585dd9e80386603122f3e49431d2c7c1cc9 Docs/admin-guide/mm/damon/usage: document sample primitives dir
-439ec2726d55d5661673fa8673feb6d0e5b52d51 mm/damon: extend damon_access_report for origin CPU reporting
-bd37af39130bfbc274c3139f9c2874c8be889eef mm/damon/core: report access origin cpu of page faults
-292dc01fded551089d5b22cd8c43ffd58a32b7e2 mm/damon: implement sample filter data structure for cpus-only monitoring
-48cf5ed5e98bf0e8e77d3d89d3635d5ecb6af1eb mm/damon/core: implement damon_sample_filter manipulations
-635a9a9a4133a8d3358bdc1d7a9ed4688ea8a31d mm/damon/core: commit damon_sample_filters
-96f7d53c31a62e94defa6efae2074b2e93febdbd mm/damon/core: apply sample filter to access reports
-5ede261c8f790d58c18287e50aaed2a49d61b641 mm/damon/sysfs: implement sample/filters/ directory
-1228fee63edd590899323e27e6997b10b43bcce4 mm/damon/sysfs: implement sample filter directory
-f40ce078ef13b89b7abf9522af77f91831adf14a mm/damon/sysfs: implement type, matching, allow files under sample filter dir
-97ff1cb0502b0bfc9fba13bd94ebd5ab52af757a mm/damon/sysfs: implement cpumask file under sample filter dir
-62e176b2c8f5c21c062975ce4dc88b50566dbf26 mm/damon/sysfs: connect sample filters with core layer
-c08aa3efc4b14f774c2147fa40402921e3fd0778 Docs/mm/damon/design: document sample filters
-a7a3a0d84cc1cd9bcbe42268f6f8eaa6ffe39635 Docs/admin-guide/mm/damon/usage: document sample filters dir
-29345512feab26bdc6b2f76ed1ced529c502d750 mm/damon: extend damon_access_report for access-origin thread info
-4cf9785ffc023228169368b0099024883692edb6 mm/damon/core: report access-generated thread id of the fault event
-0754536a9319fbd74b1655d59d3e3f8b6ddecac2 mm/damon: extend damon_sample_filter for threads
-79d8f86be8d43b2546d2645f4392a8e9a3911c93 mm/damon/core: support threads type sample filter
-df3d16b8e5c52ce7d2d6ded246388179e25a937e mm/damon/sysfs: support thread based access sample filtering
-3f0bd99faba6cebfbd79f0e36027917af751db5e Docs/mm/damon/design: document threads type sample filter
-0126a1deb9f91662f8ada2f9507e937ba7118632 Docs/admin-guide/mm/damon/usage: document tids_arr file
-4a343ffc135f1a3a7cc341b4cc51c32d241e13c0 mm/damon: support reporting write access
-d3d84c9fda28b5daa7260f2b07aa7b77bb8ffa44 mm/damon/core: report whether the page fault was for writing
-7432a40cfb478b36385017fef7a08b211bc07902 mm/damon/core: support write access sample filter
-e94a01af852607b7726ed77617becb110798fbd7 mm/damon/sysfs: support write-type access sample filter
-6a800380c25d8a5cec4e7406530dceb8f9e7001f Docs/mm/damon/design: document write access sample filter type
-a800795ed8b7d3f17f29ae2ee6d6286eade7a283 mm/damon/core: elaborate access reports dropping behavior
-25f6eb06e1dee05394a39616e8d8042627849823 ===== fault-based vaddr monitoring =====
-9a135bb94998cfb082436b50556ee2b0f0b9e80a mm/damon: rename damon_access_report->addr to ->paddr
-e9a09154756d3479457d264179e980b968d41f9f mm/damon: extend damon_access_report for virtual address
-82490060a3651a5314cbd9f8c62f8000b24c56f4 mm/damon/core: set damon_access_report->vaddr from page fault report
-2e4303c38ffc4f9244a0e78dea1b61f21dfd7f8e mm/damon/core: support vaddr reports
-782a79c0fef8f23e10e6136f353e63611efd8785 mm/damon/sysfs: move sample directory code to sysfs-sample.c
-d6588463e44a04c041513e204d5d1ea26a98788b ==== docs for DAMON and mm ====
-b11cd6930eb39ca0e99477b788b67885280a26bc Docs/mm/damon/design: add table of contents for overall and DAMOS
-bf285e25706b9ef448ba174d34ed32bf575b7618 Docs/process/2.Process: Update mm tree URL
-e7596d243931c2e753540921543daadeccfa9946 Docs/mm/damon/design: add API link to damon_ctx
-ebe0ebb8840fe5b55792d4a268f2d8195bb3693f ==== ACMA ====
-1d7391f6a9ff15b7444dc86518ff275f983fa416 mm/damon: implement DAMOS actions for access-aware contiguous memory allocation
-2025cc27d16fafe35728dfa42930aa2e565f5eff mm/damon: add the initial part of access/contiguity-aware memory auto-scaling module
-29252fbf2414e7b9d0904e5c6d532c96425d515d mm/page_reporting: implement a function for reporting specific pfn range
-172f1124cca3e47a9f8d4a3f6dbe7bbdc0966289 mm/damon/acma: implement scale down feature
-46e90422d7c672ba4f445233c1d17b8947ca50d6 mm/damon/acma: implement scale up feature
-bfdcc5d92521dd006174ffa183abd5809c2b8e92 drivers/virtio/virtio_balloon: integrate ACMA and ballooning
-a725935ed027660b0b20e5ab4968b9b0852fe53e mm/damon/acma: assume damon_stop() to always succeed
-2db8b47ce2e42774ef6196ac7a8db6b4af94c946 ==== idle_ms_pcts() and estimated_bw() in core ====
-950abfc4f864e0c79f14fca216f06d01fb94ce6a mm/damon/core: introduce damon_estimated_memory_bandwidth()
-2df4f30dce898245121fd0c73176a8f02ea222e5 mm/damon/stat: use damon_estimated_bw()
-c0713baef4986d40b78a80134428a8fc785d3680 mm/damon/core: introduce damon_idletime_pcts()
-6fc6f55cc9f68fc30c8f21e2c36dfc9ea6be2a47 mm/damon/stat: use damon_idletime_pcts()
-bbe59e3e9269c38f7e9e32343064792c8547c754 Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles
-0a02addd368b527435a1b60c9d8c5afd3b66aefa Revert "Docs/admin-guide/mm/damon/usage: update for sysfs bw and idletime percentiles"
-81b127bdee698d3a015daec3b300f31ddc871e47 Docs/admin-guide/mm/damon/usage: update for estimated_bw
-e8c96aac3d50ec35187a864a1459ef6992265d53 Docs/admin-guide/mm/damon/usage: update for idle_ms_percentiles
-2ccac0db00aba4b5b189dc923c3d748bc4a69a37 === report system fixes ====
-e6e70ea11048c3c6cb14483dff56cacad54361ff Docs/admin-guide/mm/damon/usage: link producers/ hierarchy and section
-d1d1492e78f77d7047a895204189321e25f2a03c mm/damon/sysfs: setup default producer report type as user_report
-9936c364cf3869d0153a6d37c844663aa680d9f2 mm/damon/vaddr: support REPORT_MADE type probe filters
-b6faa13485eba8c74e45e8bea9aac232b2494a21 ==== lock-free damon report read ====
-0b4fb606d40ea9c124a6d65b5c0d46ebdc726ea5 mm/damon/api: introduce DAMON_REPORT_TYPE_NONE
-3374cfeb76315e67528c59c5754d2ccfc0955468 mm/damon/core: mark initial reports in report queue as invalid
-fcf070fc032a13c22a3f84f8f83ac1372ac4fcd0 mm/damon/core: make damon_report_exist() read all valid reports
-e229d8e89fb9bea58df9899f1a198e42266ecbdc mm/damon/core: do not update damon_report_queue->nr_reports
-40718e6d3f5eaaf32fff599e0a4b01812d2fe60a mm/damon/core: remove damon_report_queue->nr_reports
-7b8feb1afdba1c57efc18ff1f0c4d3dfd7b3f708 mm/damon/api: introduce damon_report->seq
-bfc8ac197055ecad2d9dddb7fa26e91eefa16556 mm/damon/core: initialize damon_report->seq
-1fe2a63b95d3dfdc25d4b332d823d15ef45a92ff mm/damon/core: use dst_report in damon_submit_report()
-0233e53990af67cc0a5c6c78dd9ff622587f8782 mm/damon/core: increase damon_report->seq in submit_report()
-b93412c308752e1a78df9118736d35178afbd55a mm/damon/core: use damon_report->seq from damon_report_exist()
-7dcf262f11f138ba7c9f906810110413fb3256d8 mm/damon/core: make report_queue->tail atomic_t
-0283c3ccd98cc7415c438150440a8923514eaaf6 mm/damon/core: make damon_report_exist() lock-free
-4529fa70d7c1bbfe13a2bafeef8a9f86a15eeaf8 ==== dedup core to pa conversion ====
-7ed534e10c799dc96c596ae6f46a6a4937c36121 mm/damon/core: export damon_phys_addr()
-78808e827da13c10bb59ae804b93d6b83283ad19 mm/damon/tests/core-kunit: add damon_phys_addr() test
-13a73aff9cf12a3b0708fcd5dbc61e359a932445 mm/damon/test/paddr-kunit: remove damon_pa_phys_addr() test
-1f2b79bdaaa715b7a007c9e055ea2cf7401e6a14 mm/damon/paddr: use damon_phys_addr()
-b7cd1553ef072edb31c1c830a965108902284a4a mm/damon/paddr: remove damon_pa_phys_addr()
-0767b3f1a6443e65bec9991c60cd95426d321da0 ==== pa folio walk refactoring ====
-aa2e16b22b11e80124dae42604028e0170519e96 mm/damon/paddr: introduce damos_pa_folio_walk()
-04fd81f29ffc9c1bc22fde2eb1d07aa5fec1fbaf mm/damon/paddr: use damos_pa_walk_folio() in damon_pa_pageout()
-aaafbb5e18defd8654eb5720abf8cfe09669a4f9 mm/damon/paddr: use damos_pa_walk_folio() in damon_pa_de_activate()
-a39a3b1acb53f479805d3a2c71c702382b966f3e mm/damon/paddr: use damos_pa_walk_folio() in damon_pa_de_activate()
-c77fcf579aa211905b09c0445e933d049ff3cd6f mm/damon/paddr: use damos_pa_walk_folio() in damon_pa_migrate()
-135357fdc239a15d19dd1ec8e10f5ee525b4059a mm/damon/paddr: use damon_pa_walk_folio() in damon_pa_stat()
-7f9f24d3ebc4a6de1e7106042b5903dff067eafe mm/damon/paddr: introduce damos_pa_get_stat_folio()
-b38026f908864b180e0f95c50e31e2b4321dae2e mm/damon/paddr: use damos_pa_get_stat_folio() for pageout
-370e1be16748cae48ee34e766af6dfb89fcbac61 mm/damon/paddr: use damos_pa_get_stat_folio() for [de]activate
-ac6d65e65f4ab834bbeece2b5b514cb236684cae mm/damon/paddr: use damos_pa_get_stat_folio() for migrate
-e1aef0dd66ec4a54e2a74a3edd517e05cb5dcfe4 mm/damon/paddr: use damos_pa_get_stat_folio() for stat
-2de0c3182b063ce9eb631b58c0d1bf828a4816db categorize core to pa conversion dedup
-105363ec35cbff0b31208fb4a18860e4c086999a ==== uncategorized ====
-95c4b0cbe59f8c61b7c1f2506f6c5ae568a1a334 mm/damon/core: add an hacking idea concept interface prototype
-d877fa1a811a7f511a36ed3ca936f18260db81bd mm/damon/core: restrict total_charged_{sz,ns} to avoid overflows
-10d642ab13ff9fd2534b7cdabe0dca9fa148af7f mm/damon: unconditionally trace damon_region_aggregated
-1d74bef4f14417290eb2f1de9a403b411d5ead42 mm/internal: update vma_address_end() comment for removed vma_address()
-25e64c2605d1fa5b761ad58840cb1522ebfb4d21 mm/damon: introduce DAMON_PREP_SET_FLUSH_PGIDLE
-83a0c286436e3aaf85579d946bf6e06fb40f0d2e mm/damon/core: handle invalid target in damos_fix_stale_charge_pointers()
-cf93c7380976b6ded576111431aa297c5eae147b selftests/damon/_damon_sysfs: implement ReportProducer class
-8eea4c26b93806ff2804282c208c004e1e32bd7c selftests/damon/_damon_sysfs: implement ReportProducers class
-c13cebd554f8b1ada9b1b0f7cdb831c2a4961abd selftests/damon/_damon_sysfs: implement ReportProducer.submit()
-a99a792877df939518cab5401317d82359921ed5 selftests/damon: add a program for artificial user report submissions
-4a54f05272bddf884dd6b53b37cdc48d90679a9d selftests/damon/_damon_sysfs: fixup ReportProducer.write()
-340677d2804247c07d759574ca13c50b17e7ff30 selftest/damon/access_memory: use bool for repeat mode
-dff50461b30fa5a35a5e27ceacd1ab02d481050b selftests/damon: introduce a test purpose memory fault program
-964def6a33d6c69b8e456f5721c19fffdf222662 mm/damon/core: cond_resched() in damos_calc_eligible_bytes() every 100ms
-9e5d6b7661678cc6df6e27ee7f0973225d2f6531 mm/damon/core: define damon_report_record
-70a8341fa09d3a7c9fdb10a443e0ca7c731432dd mm/damon/core: add damon_report_queue->records
-07d76956effdf3dd2da5bc3cd5afcd2cc380695f mm/damon/core: initialize damon_report_queue->records
-18fe1199944594e94cfb036efe0dfecc98efb6bd mm/damon/core: use records in damon_submit_report()
-8fdd3cb0580f56b0b2f48bd844ad84233522ac07 mm/damon/core: use damon_record_report in damon_report_exist()
-600ce44210a1716bb3962f6558fa46db45ecb0a9 mm/damon/core: do not initailize damon_report_queue->reports
-5ad9e495a31c7a063fb3c2fad6978cc0840b5e85 mm/damon/core: drop damon_report_queue->reports
-96ca980061d8609f30ff8ed06c5b3bc55e7e906c mm/damon/api: drop private fields from damon_report
 
---===============4408860811736795875==--
+--===============4318272838279393214==--
