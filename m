@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3464691602935621437=="
+Content-Type: multipart/mixed; boundary="===============2619128312804088225=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 03:36:36 -0000
-Message-Id: <179799699692.823018.2213613818835108070@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 03:36:39 -0000
+Message-Id: <179799699940.823133.11008385015784669825@gitolite.kernel.org>
 
---===============3464691602935621437==
+--===============2619128312804088225==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
-    old: 9d411ff1f50367e3bacb6fa44ca23f9da0692539
-    new: 33b15e421163b57608a7d8a2cb799d2c533d9e17
-    log: revlist-9d411ff1f503-33b15e421163.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO
+    old: 783f9fa7555dae5416b6a35337b2a5b0f22cdd6d
+    new: 8a842c708e402236d7d84c2a74e7190c05c7514f
+    log: revlist-783f9fa7555d-8a842c708e40.txt
 
---===============3464691602935621437==
+--===============2619128312804088225==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-9d411ff1f503-33b15e421163.txt
+Content-Disposition: attachment; filename=revlist-783f9fa7555d-8a842c708e40.txt
 
 4d24eec6819d424c91b61e439adb44b898696bbd SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
 fdb54dd691bbc98533d94b90393e6217bcf1ec96 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
@@ -240,5 +240,14 @@ a652466ef7198d443cae6d49f362a15973a68601 iomap: add IOCB_DONTCACHE_DELAYED to ke
 a6a0b091795f1e4a2c1245cef5c2de0d637dc191 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
 52412d39e217f2377bdb7396dabfb39a168c0800 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
 33b15e421163b57608a7d8a2cb799d2c533d9e17 mm: trim the oldest DONTCACHE_DELAYED folios past the threshold
+405ca3381123a9e0844166cf1d28098e83912697 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
+f1b1a18717422c95779cb6cf169b8c6a9a00aadd NFS: invalidate LOCALIO direct-write post-op attributes at completion
+a40f58cac09c239efdc67dd115ebd30d193977bc nfs_common: share the direct I/O write split
+8b4c190dbca07180f589c948ce82a84d341e94a7 nfs_common: share the rule for persisting a split direct write once
+e101d1b8333438cd7997cbed059f23de55612f6a NFS/localio: split direct writes using NFSD provided nfs_common code
+7e1d0b262582fe98591abdd452643d3501d1c4a4 NFS/localio: persist a synchronous direct write once, after all its segments
+a1cb1ea93913d168d47ed7d46d920fa3ea02e93c nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+04d65d5e96ebcd81021d68297f107a6d549b84a9 nfs_common: drop a whole-file write's DONTCACHE pages at once
+8a842c708e402236d7d84c2a74e7190c05c7514f NFS/localio: complete a direct write that shares a page before it returns
 
---===============3464691602935621437==--
+--===============2619128312804088225==--
