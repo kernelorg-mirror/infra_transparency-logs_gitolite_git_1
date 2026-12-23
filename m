@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 23 Dec 2026 19:07:35 -0000
-Message-Id: <179805285545.1555170.8766542703088204336@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 19:11:55 -0000
+Message-Id: <179805311534.1557582.7877457093201976004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,10 +11,9 @@ service: git-receive-pack
 repo: pub/scm/virt/kvm/kvm
 user: bonzini
 changes:
-  - ref: refs/tags/kvm-7.5-1
-    old: 86c7f7edf4600f756e0b9eb9924a3cfed2fd4c5c
-    new: 66b12006e880c19ab3dc6a012a3721272270e5f1
+  - ref: refs/heads/queue
+    old: ca078f01ec15ace0075f083b16c9e2b9d0e88566
+    new: 62d0cd4b2d48081c17b44f343cf1135aea14fa5c
     log: |
-         89401448a632429c0b25fe8862475b14538a2e47 Merge tag 'kvm-x86-uaccess-7.5' of https://github.com/kvm-x86/linux into HEAD
-         dac9b004693f68b02a2848ead4a70c190233fdb2 Merge branch 'kvm-multivcpu-ipi-fixes' into HEAD
+         62d0cd4b2d48081c17b44f343cf1135aea14fa5c KVM: x86: Read YMM registers only after checking that AVX is usable
          
