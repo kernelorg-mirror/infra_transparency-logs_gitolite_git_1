@@ -1,18 +1,18 @@
-Content-Type: multipart/mixed; boundary="===============5908368783934352210=="
+Content-Type: multipart/mixed; boundary="===============3470219461955732550=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
-Date: Wed, 23 Dec 2026 20:28:19 -0000
-Message-Id: <179805769942.1595935.8406166204917347052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
+Date: Wed, 23 Dec 2026 20:28:23 -0000
+Message-Id: <179805770343.1596047.12091228721898537348@gitolite.kernel.org>
 
---===============5908368783934352210==
+--===============3470219461955732550==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/utils/trace-cmd/trace-cmd
+repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
 user: rostedt
 changes:
   - ref: refs/heads/master
@@ -20,7 +20,7 @@ changes:
     new: 8e45b4382e63e43b375f62202582e83b7e9002d3
     log: revlist-7c3f25fb278d-8e45b4382e63.txt
 
---===============5908368783934352210==
+--===============3470219461955732550==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -65,4 +65,4 @@ e60fcb0f421bb3513f4ec9ca7e2a655e4583cd10 trace-cmd dump: Prevent out-of-bound wr
 8e8bbfc9e6ab82fd80ab6f09e9024d73dacfc62a libtracecmd: Don't ignore failures in msg_recv_trace_req_proxy()
 8e45b4382e63e43b375f62202582e83b7e9002d3 trace-cmd record: Fix use-after-free of instance->msg_handle
 
---===============5908368783934352210==--
+--===============3470219461955732550==--
