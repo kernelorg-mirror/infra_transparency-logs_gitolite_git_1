@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5211433075470890196=="
+Content-Type: multipart/mixed; boundary="===============3464691602935621437=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 03:36:34 -0000
-Message-Id: <179799699447.822941.13517512816772389422@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 03:36:36 -0000
+Message-Id: <179799699692.823018.2213613818835108070@gitolite.kernel.org>
 
---===============5211433075470890196==
+--===============3464691602935621437==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
-    old: 94f1925c5e3d41a3c8c02d9896053be5376f310b
-    new: b77a67638b6aac21910b537648ff00ea6887d1db
-    log: revlist-94f1925c5e3d-b77a67638b6a.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 9d411ff1f50367e3bacb6fa44ca23f9da0692539
+    new: 33b15e421163b57608a7d8a2cb799d2c533d9e17
+    log: revlist-9d411ff1f503-33b15e421163.txt
 
---===============5211433075470890196==
+--===============3464691602935621437==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-94f1925c5e3d-b77a67638b6a.txt
+Content-Disposition: attachment; filename=revlist-9d411ff1f503-33b15e421163.txt
 
 4d24eec6819d424c91b61e439adb44b898696bbd SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
 fdb54dd691bbc98533d94b90393e6217bcf1ec96 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
@@ -230,5 +230,15 @@ d437df96f425a562fd5c3b3b1ca607536f431a88 NFSD: Use each export's credentials for
 75c05bbafd1dc304b787e5c09ae916fa542d9aff NFSD: don't recall a LOCALIO client's own delegations
 51c9dd90fc74a87349a59b9d975e866eacb1a0b9 NFS: tell nfsd which client a LOCALIO open is for
 b77a67638b6aac21910b537648ff00ea6887d1db pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+e81327ae4bd4dd3df76f1b5d3c456a87ea3d6c77 mm: move clearing the dropbehind flag of a found folio into a helper
+93f506d3a8eaa1950344f7c594aabf3172bbc33e mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+e477535dc7e723828af215bf6eaadb383b7ed545 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+b7ec31fe7c80d94b2765f3ba89fcce04331f9a80 fs: let a DONTCACHE writer that syncs the range itself skip the kick
+5598174e83578066dcf96f28ea55558a1c8da8cc NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+1b2b675f282d6ba941c5fc33b15489f0eae26f90 mm: add folio_mark_dropbehind()
+a652466ef7198d443cae6d49f362a15973a68601 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+a6a0b091795f1e4a2c1245cef5c2de0d637dc191 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+52412d39e217f2377bdb7396dabfb39a168c0800 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+33b15e421163b57608a7d8a2cb799d2c533d9e17 mm: trim the oldest DONTCACHE_DELAYED folios past the threshold
 
---===============5211433075470890196==--
+--===============3464691602935621437==--
