@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1074580862363976110=="
+Content-Type: multipart/mixed; boundary="===============0088695024317943316=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 23 Dec 2026 21:34:56 -0000
-Message-Id: <179806169668.1631351.6627776228721436629@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 21:35:00 -0000
+Message-Id: <179806170095.1631504.776975898555445209@gitolite.kernel.org>
 
---===============1074580862363976110==
+--===============0088695024317943316==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/libcrypto-next
+  - ref: refs/heads/crc-next
     old: c4a6ad67fcaf6744b69c18b4019d6e1a7a385308
     new: 86d355d34e65da9a2d131bbebaa247b6b049823a
     log: revlist-c4a6ad67fcaf-86d355d34e65.txt
 
---===============1074580862363976110==
+--===============0088695024317943316==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -426,4 +426,4 @@ d57ff99adca9850c2675bd5606d874c04f51608d Merge tag 'for-7.5/dm-changes' of git:/
 090fb06e01fdebb19635818006dcc1150b4ec83f Merge tag 'nfsd-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
 86d355d34e65da9a2d131bbebaa247b6b049823a Merge tag 'nfs-for-7.5-1' of git://git.linux-nfs.org/projects/trondmy/linux-nfs
 
---===============1074580862363976110==--
+--===============0088695024317943316==--
