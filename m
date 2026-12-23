@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3275559040629036638=="
+Content-Type: multipart/mixed; boundary="===============3004045508019613315=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:41 -0000
-Message-Id: <179802928171.1345608.17062314351088066312@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:44 -0000
+Message-Id: <179802928456.1345684.8641490927968831741@gitolite.kernel.org>
 
---===============3275559040629036638==
+--===============3004045508019613315==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,28 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
-    old: fd4d288207dd7c4f6b36b0a78d9ee5948a6431dd
-    new: 54ff09f48edfa4f15f0656ab5793ca3cd8918d4e
-    log: revlist-fd4d288207dd-54ff09f48edf.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-rdma
+    old: 4d26e3c635b9ea2c989d658a367e79272a18cba4
+    new: 12b3330fd08afc996fdca961f6acf4cf18da94cc
+    log: revlist-4d26e3c635b9-12b3330fd08a.txt
 
---===============3275559040629036638==
+--===============3004045508019613315==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fd4d288207dd-54ff09f48edf.txt
+Content-Disposition: attachment; filename=revlist-4d26e3c635b9-12b3330fd08a.txt
 
+eecb3019aa24a8f236c15dc84497194e43731dd4 ext4: propagate errors from fast commit bitmap rebuild
+14f3fc090bd349bdb9d30e34024112b30d34690c ext4: check return value of blkdev_issue_flush() when initializing inode tables
+532ef42c4a488965e240ae760939437ab0257611 ext4: propagate errors from fast commit i_blocks replay
+deea1d0bc8b8d192afb15b8b63a1e6f1b8d04954 ext4: fix WARNING in ext4_journalled_invalidate_folio
+ed067b06fe30ee5433ff123b36f331b11ab24995 ext4: never fall back to buffered I/O for atomic direct writes
+3d796844ddb5c7bbfb4fbcb6df8d5d69ed3cc17b ext4: propagate errors from fast commit block cleanup
+6d4a96c6cf284d997388644ea795cc2e6a0e2671 ext4: check return value of blkdev_issue_flush() when starting a fast commit
+bc8d8286fa5fa638591111e62637c1177c4d1d16 ext4: drop tmp inode ownership before migration cleanup
+bf3d434601cfced3e5ee3acccaf49341dbb8c345 ext4: don't advertise atomic writes for DAX inodes
+e12dfb92fe2d77a9248aefd5a3f92ec3f9e81e36 ext4: fix the logical block counter overflow in indirect migration
+683ecb1c7b6c281436ef9e168f8c15a4161223e3 ext4: add inode to orphan list before extent conversion
 16796c119aa96f93f77872aab5a73bb336314f93 jbd2: fix shrinker scan budget accounting in jbd2_journal_shrink_scan()
 1b4be1ef75798c34d5c25d51c6f3e4180e405b22 jbd2: check return value of blkdev_issue_flush() when committing
 d27d32b28d78a3ea90dfc0cc5f01abba8a3daca0 jbd2: check return value of blkdev_issue_flush() for async commits
@@ -1035,20 +1046,9 @@ fdddeba029ed405cc1384cc67d6c0de63f178988 NFSv4/flexfiles: drop NFS4_FF_MIRROR_ST
 f3032c19ddca922b042dfc25aef173d5a4528251 NFSv4/flexfiles: rotate LAYOUTSTATS reporting across a mirror's stripes
 f96a3450526769a534aa69ea673c4e93271d0e52 NFSv4/flexfiles: share one helper for the start of a read and a write
 2857afd1935daf1ab0215a08d65c7d10b4500bcd NFS: Commit O_DIRECT writes to the DS when the layout came late
-968a545d3d92a63510d43a254226d2530ed69465 NFS: don't take inode->i_lock twice per direct I/O for the opening owner
-7eef8c66c5facdd9966c8929052f0e9a6dd491cf NFS: take inode->i_lock in O_DIRECT write completion only when needed
-02497abd258f9f764ac71323df4a6a2cadf7dec5 NFS: skip inode->i_lock for WRITE replies that cannot change the inode
-9d52e90d88ca6797ca07126c2adb7669c2cb2fe0 NFS: don't take inode->i_lock to re-mark a stale atime
-db8fb98427b9655e004c0ddf5ae7bbc78f6ce71c NFS: check for a delegated atime before taking inode->i_lock
-e982079af48b8263ac038b802d699f17afb17ea6 NFS: skip inode->i_lock when a delegated timestamp is already current
-21687f5355ae30516ac4471674f2914ea5d9132d pNFS/flexfiles: don't take inode->i_lock to release empty commit info
-372ea5273ff2ed63799673d725baf95e8a2375cd pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-af06113c35e5232fcadf28af146174e822d4acb0 pNFS/flexfiles: don't dirty the layout segment on every data server RPC
-1ea833efcfd60e3a65d6cf6d03ea1393fc7828f6 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
-7bfc9f4dd9a57dc250b6dea9e8fb8f0f346a44a4 NFS: finish stable O_DIRECT writes without the nfsiod round trip
-1ece26d905b062b333bea61e09a7d84a60dae4f2 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
-93892f80db745935b3d549a88527c5cebf3f4edf pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
-3d57b36ea04b0a5a475584a192434c50bafc2e9a pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
-54ff09f48edfa4f15f0656ab5793ca3cd8918d4e pNFS: hand the page I/O descriptor's layout segment reference to the header
+1c2981e8c005049f6a0e11d8a78e5b3b65c65eba xprtrdma: Allow reclaim when allocating a transport's initial requests
+d8bd1fff6bc98610a81df5a5579aad4a635f3b4a SUNRPC: Do not abandon the remaining nconnect transports after one fails
+4f08b7cfaecc61c747cd63647958802919008df9 pNFS: Report a data server left on a non-preferred transport
+12b3330fd08afc996fdca961f6acf4cf18da94cc xprtrdma: do not clamp the FRWR depth below one chunk
 
---===============3275559040629036638==--
+--===============3004045508019613315==--
