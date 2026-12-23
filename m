@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1310983517312754411=="
+Content-Type: multipart/mixed; boundary="===============2764416586696606092=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 16:33:17 -0000
-Message-Id: <179804359797.1471851.5799576236612154217@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 16:33:20 -0000
+Message-Id: <179804360073.1472003.1488234367549052382@gitolite.kernel.org>
 
---===============1310983517312754411==
+--===============2764416586696606092==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: 10a2166d97e314211af3b637af1605cae9fe3841
-    new: 3c5f9e5a4978252f7c6f1f383c5c0178ac5b3566
-    log: revlist-10a2166d97e3-3c5f9e5a4978.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: a20b7e91277036dbca35969eb00c494154df388b
+    new: fa04fb5f1a32ffff5ad44b09d644c2b32256bc3a
+    log: revlist-a20b7e912770-fa04fb5f1a32.txt
 
---===============1310983517312754411==
+--===============2764416586696606092==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-10a2166d97e3-3c5f9e5a4978.txt
+Content-Disposition: attachment; filename=revlist-a20b7e912770-fa04fb5f1a32.txt
 
-bb79fcdd8312ea87b6c1b288a69e9a2e21b409f2 NFSD: Make nn->boot_time strictly increase across state starts
-94d9143e8a77b86eda85b68e9cb844f5d05fb061 NFSD: Give each client a display id independent of cl_id
-63cb8d20338ca5a1ea07fc3e5ed137d0250a76eb NFSD: Generate the clientid at random instead of from a counter
-3479eb05146e731a845b5cb919bec18b49862f9d NFSD: Stop disclosing the conflicting lock holder in a lock denial
-12aa2c2bf03a3e98a81d5099b4fe2f9a1b5760b9 NFSD: Destroy the COPY_NOTIFY stateid IDR at netns teardown
-874074fa0404e2d472d36d4a57650d2d7cf8db01 NFSD: Put a random word in each COPY_NOTIFY stateid
-82771cf2b9766ff0cf67e1896f859fcaadb3e285 NFSD: Fill the session ID's sequence and reserved words at random
 3ac4630f6c55cb8535b9c5e6d3565bf7360ef946 NFSD: Add KUnit tests for the random identifier generators
 567e4f391a793b4c2e6f890b310da92fb6e47bd8 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 40a59b3fd75d0e56e4d023081d0e71fd27230d35 NFSD: Check the secure-port policy when entering an export
@@ -1050,5 +1043,12 @@ e5821547165860b9c34c8d5cc1e7069bd7d44808 NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 114315d9ca270f66424bf12803005049ee561b1c NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 8e170b97e0fc5e65624a69a0a862f58bb72f5a7f AGENTS.md: the series regrouped and on v7.3-11
 3c5f9e5a4978252f7c6f1f383c5c0178ac5b3566 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+c611e759c89ae99804f5697a3f72fa212a3b2439 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+e78c56e44f9bd955db8e17e66f6a743459cfc141 NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+c7a5556974e5d31b3580137a64f00d5161fdc26e NFS: allow nconnect up to 128
+50ac6e88f3b357e20178b9a7844873207eba2f27 SUNRPC: hand a sent task from sending to pending without a requeue
+553ba8bf5fb396902c2988572c427ea99c806d46 SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+5e6778676216bd23796913b056e65cccffa1d96a SUNRPC: make rpciod a per-CPU workqueue
+fa04fb5f1a32ffff5ad44b09d644c2b32256bc3a nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============1310983517312754411==--
+--===============2764416586696606092==--
