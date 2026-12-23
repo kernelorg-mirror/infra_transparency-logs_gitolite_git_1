@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5283313123129990194=="
+Content-Type: multipart/mixed; boundary="===============7954860180024011447=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:23 -0000
-Message-Id: <179802926383.1345048.7003703252144075816@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:26 -0000
+Message-Id: <179802926643.1345128.7322745918804930555@gitolite.kernel.org>
 
---===============5283313123129990194==
+--===============7954860180024011447==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,27 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
-    old: b77a67638b6aac21910b537648ff00ea6887d1db
-    new: 7a1d17b2dd3436918db04558eccb8acda078c1ac
-    log: revlist-b77a67638b6a-7a1d17b2dd34.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache
+    old: 33b15e421163b57608a7d8a2cb799d2c533d9e17
+    new: df7a5d362c30f2bdfbcee0c5a43ab0dea6372bb7
+    log: revlist-33b15e421163-df7a5d362c30.txt
 
---===============5283313123129990194==
+--===============7954860180024011447==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b77a67638b6a-7a1d17b2dd34.txt
+Content-Disposition: attachment; filename=revlist-33b15e421163-df7a5d362c30.txt
 
-47f547be3309a5ffa7a63615ac3ccc28933b463f drm/amdkfd: test copy_from_user() directly in kfd_criu_restore_svm()
-9f288f69f8c12e0f9701223950bc6534df78a63f drm/amdkfd: Correctly handle multi-xcc mqd size in CRIU restore
-4afc09794f034dc7d99a9a72ec9beeb84664ed9a drm/amdkfd: Check ownership of device pages for DMA mapping
-12a418e4fff8a61d607dd2f24b419f35021883c3 drm/amdkfd: don't give a GPU access to SVM ranges when no VM
-d1bbe462986d3b6b6452e3c8106eeb2b1565a1e2 drm/amdkfd: Fix leaked PTL disable request on process exit
-ece37a683664cb0f9ad5fb847f72f7cf2f7bac5d drm/amdkfd: invalidate destroyed events and track all active waiters
-44a443d4c3b497246ca6e77d05e81f50d1eda3c4 drm/amdkfd: lock event_mutex while counting events for CRIU
-a84c641c09b3b0c1f2bd6f3adb399cafa152f2c3 drm/edid: Don't mark DisplayID Type VII YCbCr 4:2:0 timings preferred
-dc0fe44065c0e23f86a46e35f66dc338d4f92cb4 drm/exynos: hdmi: put bridge reference on probe failure
-066a93b94d5280a2192d80e414040722f93681b2 drm/etnaviv: Release context id on failure
 ab8c66bf1f076ce0bc5616c0de9cf21984ad02b7 drm/etnaviv: Check drm_sched_entity_init() return value
 1c3c6744d14e12505d24e083801abaf5e4643098 drm/i915/alpm: Track the configured transcoder lifetime
 4212b2fb000fcc1c897bb9b128c6bf993451d817 drm/i915/backlight: Convert GOP PWM level to nits for VESA luminance
@@ -1050,5 +1040,15 @@ ea31e76ed1e5f8e3e9d7efdfe1484f7cefe1ebf1 SUNRPC: Move the receive bvec iterator 
 c590e857938445a749df431b5181e45a45dbd319 NFSD: don't recall a LOCALIO client's own delegations
 a76c0a988158ff39835d6afd2eb564b210ef6a5b NFS: tell nfsd which client a LOCALIO open is for
 7a1d17b2dd3436918db04558eccb8acda078c1ac pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+f01086766d37ddb0f2ed08af6a4724da381ca7e2 mm: move clearing the dropbehind flag of a found folio into a helper
+de44acf3e22fc7ef5d04d502c038f44f609b677c mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+a95cac915b5ecd38426a3aee72c83fdc1d744c0f mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+849892f3e5e9dcb83ad50ec8d76fcd9a29049fd0 fs: let a DONTCACHE writer that syncs the range itself skip the kick
+03bca08e61ab2bee60facc606a50ee623ee58370 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+7ce8e75760c1c4ea7fd07d1dc43b9e924b85588e mm: add folio_mark_dropbehind()
+0b5df2f7c99961da8f77f9ed10be5763df351bf0 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+4fc41d3746c50ee6b9e2295205883eca19e97adc mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+55a14436715f4d8ba4f7853375218eb3dde8024f NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+df7a5d362c30f2bdfbcee0c5a43ab0dea6372bb7 mm: trim the oldest DONTCACHE_DELAYED folios past the threshold
 
---===============5283313123129990194==--
+--===============7954860180024011447==--
