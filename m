@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 23 Dec 2026 17:54:05 -0000
-Message-Id: <179804844527.1516741.14854900299699025300@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 17:55:09 -0000
+Message-Id: <179804850907.1518692.14166733416507538600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 repo: pub/scm/virt/kvm/mst/qemu
 user: mst
 changes:
-  - ref: refs/heads/kvm-tcg/loongarch64
-    old: e8dfb2fd48a81f594b91ce0d730d3d8a0291537d
-    new: 120cf6c43b3cd12444a1530236c7cdf05905c686
+  - ref: refs/heads/kvm-tcg/mips64el
+    old: 2d8e334fe4060c4ec1f86bb414e0370329fa3777
+    new: 03deb34b861534d159049e75f54b3d1d211a2bac
     log: |
-         120cf6c43b3cd12444a1530236c7cdf05905c686 target/loongarch: emulate the LVZ guest mode for nested KVM under TCG
+         03deb34b861534d159049e75f54b3d1d211a2bac target/mips: emulate the VZ guest mode for nested KVM under TCG
          
