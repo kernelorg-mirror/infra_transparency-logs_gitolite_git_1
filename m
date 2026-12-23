@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7434914658084980913=="
+Content-Type: multipart/mixed; boundary="===============5211433075470890196=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 03:36:32 -0000
-Message-Id: <179799699209.822867.1201779989881668247@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 03:36:34 -0000
+Message-Id: <179799699447.822941.13517512816772389422@gitolite.kernel.org>
 
---===============7434914658084980913==
+--===============5211433075470890196==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: a474d2637544a4eab949c5f8301e54f3a26e0d36
-    new: 086d952d44d3302f683982cbf8eee296400cac4a
-    log: revlist-a474d2637544-086d952d44d3.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
+    old: 94f1925c5e3d41a3c8c02d9896053be5376f310b
+    new: b77a67638b6aac21910b537648ff00ea6887d1db
+    log: revlist-94f1925c5e3d-b77a67638b6a.txt
 
---===============7434914658084980913==
+--===============5211433075470890196==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a474d2637544-086d952d44d3.txt
+Content-Disposition: attachment; filename=revlist-94f1925c5e3d-b77a67638b6a.txt
 
 4d24eec6819d424c91b61e439adb44b898696bbd SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
 fdb54dd691bbc98533d94b90393e6217bcf1ec96 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
@@ -227,5 +227,8 @@ d437df96f425a562fd5c3b3b1ca607536f431a88 NFSD: Use each export's credentials for
 9d7a13e2ec24ddcdfef41a688de90bd584f13d2f SUNRPC: Add svc_rqst_set_arg_len()
 9cb7fe73ec6a465cda6ae8f46910bea9bce17066 SUNRPC: Move the receive bvec iterator setup out of svcsock
 086d952d44d3302f683982cbf8eee296400cac4a SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+75c05bbafd1dc304b787e5c09ae916fa542d9aff NFSD: don't recall a LOCALIO client's own delegations
+51c9dd90fc74a87349a59b9d975e866eacb1a0b9 NFS: tell nfsd which client a LOCALIO open is for
+b77a67638b6aac21910b537648ff00ea6887d1db pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 
---===============7434914658084980913==--
+--===============5211433075470890196==--
