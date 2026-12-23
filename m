@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2209595545814830035=="
+Content-Type: multipart/mixed; boundary="===============3373285781640261916=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 23 Dec 2026 00:18:10 -0000
-Message-Id: <179798509031.708972.2050245493944970633@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 00:18:15 -0000
+Message-Id: <179798509512.709069.4526365512571406207@gitolite.kernel.org>
 
---===============2209595545814830035==
+--===============3373285781640261916==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/bpf/bpf-next
 user: ast
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/for-next
     old: 6eb627effe3d01088c29ad34b9d9434141efd8a3
     new: 204d9a62039b78714199e4e77b03d07618af1f3e
     log: revlist-6eb627effe3d-204d9a62039b.txt
 
---===============2209595545814830035==
+--===============3373285781640261916==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ d544377548e72e2c9e3e1f30121799f77030d16b Merge tag 'mm-7.5-rc1' of git://git.ker
 6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 204d9a62039b78714199e4e77b03d07618af1f3e Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 
---===============2209595545814830035==--
+--===============3373285781640261916==--
