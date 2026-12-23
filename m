@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
-Date: Wed, 23 Dec 2026 17:45:22 -0000
-Message-Id: <179804792210.1513549.5731237152670791499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 23 Dec 2026 17:53:24 -0000
+Message-Id: <179804840435.1516550.9671208481921205467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/livepatching/livepatching
-user: pmladek
+repo: pub/scm/virt/kvm/mst/qemu
+user: mst
 changes:
-  - ref: refs/tags/livepatching-for-7.5
-    old: 0000000000000000000000000000000000000000
-    new: 2ec0edd0e1a5b69e5140c6bc7c2d1130aa127f8f
+  - ref: refs/heads/kvm-tcg/s390x
+    old: 9000193eb40277b25c83403f35c454f13f2eed5c
+    new: f3fe80a6594e71820788c059e80ba2fe34e8bc6e
+    log: |
+         02b5f681efffe627f1d7e083868717031575da9a s390x: offer enhanced-DAT, guarded storage, CRDTE and PFMF under TCG
+         f3fe80a6594e71820788c059e80ba2fe34e8bc6e s390x: emulate the SIE instruction for TCG
+         
