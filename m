@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 23 Dec 2026 22:29:19 -0000
-Message-Id: <179806495934.1659727.7678833087195853180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 23 Dec 2026 22:38:04 -0000
+Message-Id: <179806548436.1664610.10547041384954302112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/devel/pahole/pahole
-user: almagui
+repo: pub/scm/linux/kernel/git/tip/tip
+user: tglx
 changes:
-  - ref: refs/heads/next
-    old: 9ddfd95e111057c38f6862c601448324625d26e7
-    new: dce039deb38c6322a48cba339340bfd9135b675a
-    log: |
-         dce039deb38c6322a48cba339340bfd9135b675a pahole: Sync with libbpf mainline
-         
+  - ref: refs/tags/timers-core-2026-12-23
+    old: 0000000000000000000000000000000000000000
+    new: 70008db85fff8005433c8b16d8eaa9a9aa77775a
