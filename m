@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4706237455978980519=="
+Content-Type: multipart/mixed; boundary="===============0036578445713790728=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:50 -0000
-Message-Id: <179802929023.1345911.10026242088335858359@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:52 -0000
+Message-Id: <179802929272.1345989.12277997143361183853@gitolite.kernel.org>
 
---===============4706237455978980519==
+--===============0036578445713790728==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,29 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/changelog
-    old: 605df1214dabe2a4e1315974cb8cad6769b04805
-    new: b178a8f2d662b1d11cbdd8179ab9abb76e4e7122
-    log: revlist-605df1214dab-b178a8f2d662.txt
+  - ref: refs/heads/kernel-7.3/baseline
+    old: f80af8165743ffedeacd7aa8a49f0c1865199d84
+    new: 5604c39a5860c109aaffc200130c9f1fa13e6cd7
+    log: revlist-f80af8165743-5604c39a5860.txt
 
---===============4706237455978980519==
+--===============0036578445713790728==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-605df1214dab-b178a8f2d662.txt
+Content-Disposition: attachment; filename=revlist-f80af8165743-5604c39a5860.txt
 
+3d837a39f734f8d43681e210e11a6b84fc01c382 drm/verisilicon: nuke planes' atomic_disable hooks
+fcd5d392fdfafa59cff9311378f2e7ece10c701b tools/bootconfig: Preserve arrays starting with an empty value
+e6b47efb55017bca68ab3efbfc67abe955623a7d tools/bootconfig: Reject extra positional operands
+6a95bc4f1d082c15328e6cd4793bc9de5adccfe2 drm/meson: constrain the DW-HDMI regmap range
+e730ec8f1e6d1015012cdab9ec19dbdf9b1c2252 cgroup/freezer: test the freeze trap bit under siglock
+6380423790191871af6f77f60d03d77f2c61bcd0 netfilter: nfnetlink_queue: drain cleanup work on netns exit
+c8b809027492225d4e1d3f0e149cf735bb67e8fa netfilter: nf_conntrack_reasm: Implement limits on extension header parsing
+860c980366b59865f9ea7e1fe2750e06dd3c1f0b netfilter: nf_conntrack_reasm: do not set transport header to fragment header
+cf389ccfbdf6b83a2560665f393241955c37e387 i2c: sh_mobile: Disable runtime PM on probe failure
+07599a60eb951026c912ee7d136751b68766043d net/mlx5: Enter error state on surprise removal
+9a2144ea521cf75855d1b188a799667d432ee25b gtp: don't account echo responses to the ingress device
+48a47824883c0ab3a33c8fa9e11bfe88540848c3 ice: Fix uninitialized ndlist in ice_lag_rebuild()
 2d6167ff1a7da6c7774607a1150b40689634c45f ipv4: do not trust ICMP-locked PMTU while forwarding
 bf9d5f6aff125921a3a3840ad5d8dcaea9c971f7 net: stmmac: xgmac: fix disabling flexible PPS output
 bd5ca998035ed28fb16d3a02bedc8d6826715345 net: pse-pd: tps23881: Fix FOLDBACK register access width
@@ -1038,17 +1050,5 @@ ee0801f73f0a0dc46641bf83471ff981ab399c4d kprobes: Do not disarm unhashed optprob
 ea5adf2e9e933a41805de530979d773340ee0cc0 Linux 7.3.10
 5fffd6b557a5c70f0074cc692dde68916ddde021 Merge tag 'v7.3.10' into kernel-7.3/baseline
 5604c39a5860c109aaffc200130c9f1fa13e6cd7 kernel-7.3.10-0
-13df95584544a104b97de31fb6be8bdf2b864d25 backfill redhat/kernel.changelog-9.99 updates from previous kernels
-5f0575f2cc192ae1be05e62ca60bcaa3d452744b backfill changelog updates from previous 7.0.10 kernels
-c67d69b7d61515bd13ebf6ab0a8397d103ad4c0a backfill changelog updates from previous 7.1.5 kernels
-63906cfb380ed9f31c5eb688faa036148c7720e7 backfill changelog updates from previous 7.1.8 kernels
-293d0ae4ef2681694c1cb3863fd3af552238b2c2 redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-1f4b9c1e610d7fba69c2348305f3efab957c3afb backfill changelog updates from previous 7.1.13 kernels
-66b3cee3692535b1c923e05b81e3a16870736ca8 backfill changelog updates from previous 7.3 kernels
-5642c5dfb7323a41bb209961f6213cd524911423 backfill changelog updates from previous 7.3.3 kernels
-7078f33c8e2421d4fdddf24aa8a0c7da4359b224 backfill changelog updates from previous 7.3.7 kernels
-e396ea85ea3554d652a1e9f5e2b0d7885b074e72 backfill changelog updates from previous 7.3.8 kernels
-d3d8924acb63bb9c2969c4b251c09dd2b2f138a7 backfill changelog updates from previous 7.3.9 kernels
-b178a8f2d662b1d11cbdd8179ab9abb76e4e7122 kernel-7.3.10-30
 
---===============4706237455978980519==--
+--===============0036578445713790728==--
