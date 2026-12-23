@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 23 Dec 2026 23:08:18 -0000
-Message-Id: <179806729827.1681338.2324141185779062169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 23 Dec 2026 23:15:57 -0000
+Message-Id: <179806775733.1686104.4658400140275392939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/tip/tip
-user: tglx
+repo: pub/scm/linux/kernel/git/broonie/spi
+user: broonie
 changes:
-  - ref: refs/tags/timers-vdso-2026-12-23
-    old: 0000000000000000000000000000000000000000
-    new: 9e4d5c8416b6f949d911539053c693a8c97d09de
+  - ref: refs/heads/for-7.5
+    old: 212b7d35fe0ef84186d9019883a93b795ad66ceb
+    new: 8319d07fc5faed97583fb44655895c1e15909288
+    log: |
+         8319d07fc5faed97583fb44655895c1e15909288 spi: pxa2xx: Load idma64 before the controller drivers
+         
