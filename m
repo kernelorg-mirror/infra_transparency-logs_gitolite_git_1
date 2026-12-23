@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4275898065207039935=="
+Content-Type: multipart/mixed; boundary="===============7688579176544506267=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 04:08:15 -0000
-Message-Id: <179799889566.840056.4159683275552136156@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 04:08:18 -0000
+Message-Id: <179799889828.840159.10990549261133284429@gitolite.kernel.org>
 
---===============4275898065207039935==
+--===============7688579176544506267==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,37 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-nfs_common-XFS-IOLOCK-and-async-DIO-middle
-    old: a9cd27eb9e46735f2d317bbcaeb3b394326f4738
-    new: 9ab2912d8c6040c7d05ccdca0374d0e6cfd3e7a1
-    log: revlist-a9cd27eb9e46-9ab2912d8c60.txt
+  - ref: refs/heads/kernel-7.3/nfs-localio-performance-canary
+    old: 44c581fa37e2951cd16b51c79962893a8eb18323
+    new: e8a76f0f0b372eb9476d24f55c77c286c5c97472
+    log: revlist-44c581fa37e2-e8a76f0f0b37.txt
 
---===============4275898065207039935==
+--===============7688579176544506267==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a9cd27eb9e46-9ab2912d8c60.txt
+Content-Disposition: attachment; filename=revlist-44c581fa37e2-e8a76f0f0b37.txt
 
+7d9f7563d7072956725c84e3913c6d31dba7abe0 NFS: Commit O_DIRECT writes to the DS when the layout came late
+3402eb46509a2355b58d24a3fef379c148356dcb xprtrdma: Allow reclaim when allocating a transport's initial requests
+eedd46b3258212b6aefe30a97191fa289abcd33b SUNRPC: Do not abandon the remaining nconnect transports after one fails
+4d2c761b9b9f96d7b45f19f2445307fac821d770 pNFS: Report a data server left on a non-preferred transport
+4d26e3c635b9ea2c989d658a367e79272a18cba4 xprtrdma: do not clamp the FRWR depth below one chunk
+1b21ddb95a3ec901872fa336993aa83d94e57d1d NFS: don't take inode->i_lock twice per direct I/O for the opening owner
+563a1f1e9df279a203bda42f137cfd0bcfdc1218 NFS: take inode->i_lock in O_DIRECT write completion only when needed
+e61e1987c8005d7cdaecc12c284dd88ed9d62dba pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+1f13f3231c9b2f5eb91226664fe701ff1d1c8817 NFS: skip inode->i_lock for WRITE replies that cannot change the inode
+a946ce426640fb26a8872b6f42c5c2857150ef4b NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+a0927703561df3b6db18c090f2bffa3d0ad2c6ed NFS: don't take inode->i_lock to re-mark a stale atime
+b1392a68d1b54d6f50dec0dbe5dd319a25f3eef7 NFS: finish stable O_DIRECT writes without the nfsiod round trip
+5d009f8a31dccf077461f68dece7592d5d6b303e NFS: check for a delegated atime before taking inode->i_lock
+1899f239ada8c4d2756b88527da49e18af509952 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+daafb64a677c4bf5bc4a679bfddc1a2df2259b4f NFS: skip inode->i_lock when a delegated timestamp is already current
+15dd7975b42ecc4ab3d484b5ad4f4541c5e3ba34 pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+bbd4bb36a341cd6afcf9c1c87080e0f53f943e97 pNFS/flexfiles: don't take inode->i_lock to release empty commit info
+921d012ec8fbc09fd7f45d210e8767cbcdc77be0 pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
+b5a45260939f9077107dba64fa4bd43f24f2cc14 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+fd4d288207dd7c4f6b36b0a78d9ee5948a6431dd pNFS: hand the page I/O descriptor's layout segment reference to the header
 4d24eec6819d424c91b61e439adb44b898696bbd SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
 fdb54dd691bbc98533d94b90393e6217bcf1ec96 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
 14626400ba906c3b973eadf75490a3fc47bc0ac3 svcrdma: fix a page leak in backchannel sends
@@ -227,33 +247,82 @@ d437df96f425a562fd5c3b3b1ca607536f431a88 NFSD: Use each export's credentials for
 9d7a13e2ec24ddcdfef41a688de90bd584f13d2f SUNRPC: Add svc_rqst_set_arg_len()
 9cb7fe73ec6a465cda6ae8f46910bea9bce17066 SUNRPC: Move the receive bvec iterator setup out of svcsock
 086d952d44d3302f683982cbf8eee296400cac4a SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
-75c05bbafd1dc304b787e5c09ae916fa542d9aff NFSD: don't recall a LOCALIO client's own delegations
-51c9dd90fc74a87349a59b9d975e866eacb1a0b9 NFS: tell nfsd which client a LOCALIO open is for
-b77a67638b6aac21910b537648ff00ea6887d1db pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 e81327ae4bd4dd3df76f1b5d3c456a87ea3d6c77 mm: move clearing the dropbehind flag of a found folio into a helper
 93f506d3a8eaa1950344f7c594aabf3172bbc33e mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
-e477535dc7e723828af215bf6eaadb383b7ed545 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
-b7ec31fe7c80d94b2765f3ba89fcce04331f9a80 fs: let a DONTCACHE writer that syncs the range itself skip the kick
-5598174e83578066dcf96f28ea55558a1c8da8cc NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
-1b2b675f282d6ba941c5fc33b15489f0eae26f90 mm: add folio_mark_dropbehind()
-a652466ef7198d443cae6d49f362a15973a68601 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
-a6a0b091795f1e4a2c1245cef5c2de0d637dc191 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
-52412d39e217f2377bdb7396dabfb39a168c0800 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
-33b15e421163b57608a7d8a2cb799d2c533d9e17 mm: trim the oldest DONTCACHE_DELAYED folios past the threshold
 405ca3381123a9e0844166cf1d28098e83912697 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
+9d84b9cdce7fd1275bd8474a615d8eeb2e3dc001 ksmbd: fix named stream write and EOF handling
+e477535dc7e723828af215bf6eaadb383b7ed545 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
 f1b1a18717422c95779cb6cf169b8c6a9a00aadd NFS: invalidate LOCALIO direct-write post-op attributes at completion
+c9f96f13caa738330fa8e88db1f40d972f9f8cdc ksmbd: use the existing xattr name for a named stream
+b7ec31fe7c80d94b2765f3ba89fcce04331f9a80 fs: let a DONTCACHE writer that syncs the range itself skip the kick
 a40f58cac09c239efdc67dd115ebd30d193977bc nfs_common: share the direct I/O write split
+64db01cc768021e61276ed233d2214410cdbcea4 ksmbd: look up stream size by exact xattr name
+5598174e83578066dcf96f28ea55558a1c8da8cc NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
 8b4c190dbca07180f589c948ce82a84d341e94a7 nfs_common: share the rule for persisting a split direct write once
+c0fe26bed05653ce83e7705b3b8b8528a7489f32 ksmbd: return complete and aligned stream information
+1b2b675f282d6ba941c5fc33b15489f0eae26f90 mm: add folio_mark_dropbehind()
 e101d1b8333438cd7997cbed059f23de55612f6a NFS/localio: split direct writes using NFSD provided nfs_common code
+e1da4295e90ae68bad026ebd33cbbb197a1db4bf mm/shmem: honour F_SEAL_EXEC when an ACL is set
+a652466ef7198d443cae6d49f362a15973a68601 iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
 7e1d0b262582fe98591abdd452643d3501d1c4a4 NFS/localio: persist a synchronous direct write once, after all its segments
+dfa98e208a44a3b6ae8fb258b4e940095b60d83a fuse: preserve ENOTCONN after failed initialization and disconnect
+75c05bbafd1dc304b787e5c09ae916fa542d9aff NFSD: don't recall a LOCALIO client's own delegations
+a6a0b091795f1e4a2c1245cef5c2de0d637dc191 mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
 a1cb1ea93913d168d47ed7d46d920fa3ea02e93c nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+9a48625e9c01bf742a96784a4ef494d60d6d6ee5 ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES
+51c9dd90fc74a87349a59b9d975e866eacb1a0b9 NFS: tell nfsd which client a LOCALIO open is for
+52412d39e217f2377bdb7396dabfb39a168c0800 NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
 04d65d5e96ebcd81021d68297f107a6d549b84a9 nfs_common: drop a whole-file write's DONTCACHE pages at once
+417a4051648c3d13e4e54dc645c1c530622a8030 SUNRPC: Bound a backchannel reply by its buffer length
+95d130d7d68b2e01b0165fa2eb46c3e9f2063677 ksmbd: pin parent dentries in SMB2 CREATE ACL path
+b77a67638b6aac21910b537648ff00ea6887d1db pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
+33b15e421163b57608a7d8a2cb799d2c533d9e17 mm: trim the oldest DONTCACHE_DELAYED folios past the threshold
+1913061326e1658dd2732def6bb9a42192e15757 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 8a842c708e402236d7d84c2a74e7190c05c7514f NFS/localio: complete a direct write that shares a page before it returns
+17f6b91f164f87ebc0ec696706f3c93169eac6d6 Merge branch 'kernel-7.3/block-DIO-alignment-fixes' into kernel-7.3/main
+6281e838f81b74044c4e7f635ab9c7e52fca10aa Merge branch 'kernel-7.3/baseline-reverts' into kernel-7.3/main
+85e0fe09860e66b205f440997013266211084b1d Merge branch 'kernel-7.3/nfs-for-7.4-1' into kernel-7.3/main
+4b18574a9ed2e72750a8a77f0e1192ecd5008f95 Merge branch 'kernel-7.3/nfs-for-7.4-2' into kernel-7.3/main
+3ebc217cf2a5f667a6b31855ace7cef3df24eb74 Merge branch 'kernel-7.3/nfs-for-7.5-1' into kernel-7.3/main
+b053efa563952c05242d86f3038a34d520fcc33d Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/main
+e5ed6af27fc792c97b94f6cf23987ad1c830ffea Merge branch 'kernel-7.3/nfsd-7.4' into kernel-7.3/main
+036f8ead9816f901dfd6bd7b7ef2cdf16acda3a3 Merge branch 'kernel-7.3/vfs-7.4-rc1.idmap-and-misc' into kernel-7.3/main
+136bd336b7c60438dc4e1af5cfaba9adf2dd3923 Merge branch 'kernel-7.3/net-7.4-rc1.misc' into kernel-7.3/main
+ade0f3e36620eb0c953232115786ba1ba5dcf914 Merge branch 'kernel-7.3/nfsd-7.4-1' into kernel-7.3/main
+89c50a3c4257a133a9fed6216420bfc38a385bfc Merge branch 'kernel-7.3/nfsd-7.4-2' into kernel-7.3/main
+01ea31c60ba5b064a1a4b14717f53c3f94a015cd Merge branch 'kernel-7.3/nfsd-7.4-3' into kernel-7.3/main
+4a2d068d4878e700987667ddd95e0c718a83d271 Merge branch 'kernel-7.3/nfsd-7.5' into kernel-7.3/main
+6f556b1a29099574d1f4dab871e0418bbe8ab752 Merge branch 'kernel-7.3/nfs-for-7.5-1-svc' into kernel-7.3/main
+b5aec64c8790d0f4c41e9dfb613b56b7e45d371e Merge branch 'kernel-7.3/fixes-from-stable-baseline' into kernel-7.3/main
+0d396219144089436607423dad8bad024ae18460 Merge branch 'kernel-7.3/nfsd-testing-canary' into kernel-7.3/main
+4aa506acf89b06b2255c3476a79589876bbbb8a7 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache' into kernel-7.3/main
+1e77ff31f6b82db294d05c94e1a1ac1838f5d4c7 Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/main
+605df1214dabe2a4e1315974cb8cad6769b04805 kernel-7.3.9-29
+3a2dfcf2fb758f7a1b28196155fdd658cc54f178 Merge branch 'kernel-7.3/nfs-testing-canary' into kernel-7.3/main
+f53e401b0c23562f6d2d0e55081ee093ffdbfebe Merge branch 'kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO' into kernel-7.3/main
+b1aa464ae779c0210292da94758eef7d904bce36 Merge branch 'kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention' into kernel-7.3/main
+ac3145ee9203519bced5b2fc8dde7a58ac000145 Merge branch 'kernel-7.3/nfs-testing-canary-rdma' into kernel-7.3/main
+f3055a6456e93c6d0f1bee0f4bb5b28a63bb8b2e Merge branch 'kernel-7.3/nfs-testing-canary-nfs4_acl-passthru' into kernel-7.3/main
+5d70625ad3068bce947252c56d544605fe695594 Merge branch 'kernel-7.3/changelog' into kernel-7.3/main
 265c6f2659632a0e220cfd93943d7c45bd9950a0 NFSD: issue the direct middle of a split WRITE as an async kiocb
 520fa4df7dccede1ce0e61f9e4f120742376dfef NFS/localio: let a direct segment that is not last release the IOLOCK while in flight
 119c511e76eef722b429261f107917f24409bbac fs: add IOCB_NOSERIAL
 dc2fdb6ce10df2b89392e2afd8ff94b6ef346816 xfs: take the IOLOCK shared for an IOCB_NOSERIAL buffered write within one folio
 3f6090a1bdbfe0718616e342607b9afcd8afc9fa nfs_common: mark the misaligned ends of a split write IOCB_NOSERIAL
 9ab2912d8c6040c7d05ccdca0374d0e6cfd3e7a1 xfs: serialise IOCB_NOSERIAL buffered writes with each other and sync DIO
+453b33f421b86902f21e0187fa7da73b68fc7b37 Merge branch 'kernel-7.3/nfsd-testing-canary-nfs_common-XFS-IOLOCK-and-async-DIO-middle' into kernel-7.3/canary
+b7eaad5236537144372fd03406457d8518b15f45 NFS: wait for direct I/O before fsync
+31021d03d96660966814c5595db8becefa118798 nfs/localio: direct-write durability policy, default dsync
+577400a844692f155e1161b5f8f3d0049e03fc17 NFS/localio: restore task flags with memalloc_flags_restore() in workers
+906a5384b77378386ba03d1f33537f11c0e05110 NFSv3: cache only a nonzero READ reply header size
+0fb691445f9803e9fe004d33bd1abd60227a5e78 NFS/localio: admit each I/O through a per-CPU reference, not shared locks
+e083eedf6bda0f98470679ea5abfe7f4f8af29ef NFS: io_uring NOWAIT admission for NFSv3 O_DIRECT I/O
+809163d551b453511f723b35b9e7ec98f658f4fb NFS/localio: hold freeze protection until an async write completes
+721655d647ac33ce9e7b520ce10687ab6e736eb1 NFS/localio: default-off O_DIRECT request batching
+cdfdef38a1b7a547d5e5aa69bc01a9d88b540fc9 task_work: export task_work_add and task_work_run for NFS LOCALIO
+9ceb0f821a4c00759f1438382e3d0e810188fef7 NFS/localio: complete LOCALIO I/O without the nfsiod hop
+0df625716d74a2c343b414c876a4e290e2fb2520 NFS/localio: KUnit tests for the completion CPU choice
+e4dd34bbf4fcc5b51a242eda2d16fb485b7b326c NFS/localio: re-issue a short read or write from the workqueue
+e8a76f0f0b372eb9476d24f55c77c286c5c97472 NFS: nowait_writable defaults to N
 
---===============4275898065207039935==--
+--===============7688579176544506267==--
