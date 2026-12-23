@@ -1,26 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============6308534944402775999=="
+Content-Type: multipart/mixed; boundary="===============4737088147611530563=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 23 Dec 2026 07:10:32 -0000
-Message-Id: <179800983233.937520.17022047812123753932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Wed, 23 Dec 2026 07:11:32 -0000
+Message-Id: <179800989238.937869.8251274771480466673@gitolite.kernel.org>
 
---===============6308534944402775999==
+--===============4737088147611530563==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/damon-hack
+  - ref: refs/heads/hack
     old: 96ca980061d8609f30ff8ed06c5b3bc55e7e906c
     new: 36dcbf3fe3345bc72bd170bfb3b6b0f5cf780976
     log: revlist-96ca980061d8-36dcbf3fe334.txt
 
---===============6308534944402775999==
+--===============4737088147611530563==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -42,4 +42,4 @@ bb77924af2f1b8207be1d6525852f494ffc81c91 mm/damon/lru_sort: use addr_unit/min_re
 6a63987823b6b826ac7c5033e71a535c1f136b77 mm/damon/sysfs: use addr_unit/min_region_sz helpers
 36dcbf3fe3345bc72bd170bfb3b6b0f5cf780976 mm/damon/core: ensure damon_submit_report() non-preemptible
 
---===============6308534944402775999==--
+--===============4737088147611530563==--
