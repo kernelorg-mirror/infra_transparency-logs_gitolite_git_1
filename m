@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8137022220247831118=="
+Content-Type: multipart/mixed; boundary="===============7434914658084980913=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 03:36:29 -0000
-Message-Id: <179799698988.822758.233773463316122013@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 03:36:32 -0000
+Message-Id: <179799699209.822867.1201779989881668247@gitolite.kernel.org>
 
---===============8137022220247831118==
+--===============7434914658084980913==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/fixes-from-stable-baseline
-    old: c4db1ecc794373b4ae9fae618b0f0cc93518e896
-    new: 95d130d7d68b2e01b0165fa2eb46c3e9f2063677
-    log: revlist-c4db1ecc7943-95d130d7d68b.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing
+    old: a474d2637544a4eab949c5f8301e54f3a26e0d36
+    new: 086d952d44d3302f683982cbf8eee296400cac4a
+    log: revlist-a474d2637544-086d952d44d3.txt
 
---===============8137022220247831118==
+--===============7434914658084980913==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c4db1ecc7943-95d130d7d68b.txt
+Content-Disposition: attachment; filename=revlist-a474d2637544-086d952d44d3.txt
 
 4d24eec6819d424c91b61e439adb44b898696bbd SUNRPC: fire svc_xprt_free tracepoint before dropping the netns
 fdb54dd691bbc98533d94b90393e6217bcf1ec96 SUNRPC: fire svc_defer_queue tracepoint before publishing the request
@@ -227,13 +227,5 @@ d437df96f425a562fd5c3b3b1ca607536f431a88 NFSD: Use each export's credentials for
 9d7a13e2ec24ddcdfef41a688de90bd584f13d2f SUNRPC: Add svc_rqst_set_arg_len()
 9cb7fe73ec6a465cda6ae8f46910bea9bce17066 SUNRPC: Move the receive bvec iterator setup out of svcsock
 086d952d44d3302f683982cbf8eee296400cac4a SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
-9d84b9cdce7fd1275bd8474a615d8eeb2e3dc001 ksmbd: fix named stream write and EOF handling
-c9f96f13caa738330fa8e88db1f40d972f9f8cdc ksmbd: use the existing xattr name for a named stream
-64db01cc768021e61276ed233d2214410cdbcea4 ksmbd: look up stream size by exact xattr name
-c0fe26bed05653ce83e7705b3b8b8528a7489f32 ksmbd: return complete and aligned stream information
-e1da4295e90ae68bad026ebd33cbbb197a1db4bf mm/shmem: honour F_SEAL_EXEC when an ACL is set
-dfa98e208a44a3b6ae8fb258b4e940095b60d83a fuse: preserve ENOTCONN after failed initialization and disconnect
-9a48625e9c01bf742a96784a4ef494d60d6d6ee5 ksmbd: let the parent's DACL grant DELETE and FILE_READ_ATTRIBUTES
-95d130d7d68b2e01b0165fa2eb46c3e9f2063677 ksmbd: pin parent dentries in SMB2 CREATE ACL path
 
---===============8137022220247831118==--
+--===============7434914658084980913==--
