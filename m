@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3819150015624819236=="
+Content-Type: multipart/mixed; boundary="===============5283313123129990194=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Dec 2026 12:34:21 -0000
-Message-Id: <179802926131.1344953.10913258119118674836@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 12:34:23 -0000
+Message-Id: <179802926383.1345048.7003703252144075816@gitolite.kernel.org>
 
---===============3819150015624819236==
+--===============5283313123129990194==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing
-    old: 086d952d44d3302f683982cbf8eee296400cac4a
-    new: 5cc99a97e1a9bc3e82c2b64723e3c2bf2ef58e1c
-    log: revlist-086d952d44d3-5cc99a97e1a9.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary
+    old: b77a67638b6aac21910b537648ff00ea6887d1db
+    new: 7a1d17b2dd3436918db04558eccb8acda078c1ac
+    log: revlist-b77a67638b6a-7a1d17b2dd34.txt
 
---===============3819150015624819236==
+--===============5283313123129990194==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-086d952d44d3-5cc99a97e1a9.txt
+Content-Disposition: attachment; filename=revlist-b77a67638b6a-7a1d17b2dd34.txt
 
-9f94cb6acac1f41e7c2c7aaf18ae22c14a7e8dda drm/amdkfd: preserve the byte address when removing retry faults
-bd34ccb6e4c237d94f45b3ea0f9438e6cceb7d14 drm/amdkfd: return the memory violation data to the debugger
-ddd7159e8c48be3fb00017f46c6620b40f06e5c8 drm/amdkfd: Swap order of svm_range_dma_unmap_dev and migrate_vma_finalize
 47f547be3309a5ffa7a63615ac3ccc28933b463f drm/amdkfd: test copy_from_user() directly in kfd_criu_restore_svm()
 9f288f69f8c12e0f9701223950bc6534df78a63f drm/amdkfd: Correctly handle multi-xcc mqd size in CRIU restore
 4afc09794f034dc7d99a9a72ec9beeb84664ed9a drm/amdkfd: Check ownership of device pages for DMA mapping
@@ -1050,5 +1047,8 @@ fb8741784b2260171ec91c963e0d9b00da1d0397 NFSD: Verify the target directory last 
 3efaced6092c314f8f5f3a78c056dcc709f1e69c SUNRPC: Add svc_rqst_set_arg_len()
 ea31e76ed1e5f8e3e9d7efdfe1484f7cefe1ebf1 SUNRPC: Move the receive bvec iterator setup out of svcsock
 5cc99a97e1a9bc3e82c2b64723e3c2bf2ef58e1c SUNRPC: Receive UDP datagrams into rq_pages through a bvec iterator
+c590e857938445a749df431b5181e45a45dbd319 NFSD: don't recall a LOCALIO client's own delegations
+a76c0a988158ff39835d6afd2eb564b210ef6a5b NFS: tell nfsd which client a LOCALIO open is for
+7a1d17b2dd3436918db04558eccb8acda078c1ac pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 
---===============3819150015624819236==--
+--===============5283313123129990194==--
