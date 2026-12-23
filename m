@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1458147924761145215=="
+Content-Type: multipart/mixed; boundary="===============2583803428381869226=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/fscrypt/linux
-Date: Wed, 23 Dec 2026 21:34:18 -0000
-Message-Id: <179806165850.1630928.16866992495283630365@gitolite.kernel.org>
+Date: Wed, 23 Dec 2026 21:34:21 -0000
+Message-Id: <179806166180.1631006.3269800932284058324@gitolite.kernel.org>
 
---===============1458147924761145215==
+--===============2583803428381869226==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/fs/fscrypt/linux
 user: ebiggers
 changes:
-  - ref: refs/heads/for-next
-    old: 48dea64bd9503746bf030628c4720b777d9abf14
+  - ref: refs/heads/for-current
+    old: b6a9fa34ce4187cb69d3c588a4bbffc31ce5db8f
     new: 86d355d34e65da9a2d131bbebaa247b6b049823a
-    log: revlist-48dea64bd950-86d355d34e65.txt
+    log: revlist-b6a9fa34ce41-86d355d34e65.txt
 
---===============1458147924761145215==
+--===============2583803428381869226==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-48dea64bd950-86d355d34e65.txt
+Content-Disposition: attachment; filename=revlist-b6a9fa34ce41-86d355d34e65.txt
 
 d20bdf7935806dcad9eb98043d916a08646469bb hwmon: (max6620) Use 64-bit jiffies for update timestamp
 059a4dd4928d9b33b7ac16840ef9bf975e9a6e50 hwmon: (max6650) Use 64-bit jiffies for update timestamp
@@ -1051,4 +1051,4 @@ d57ff99adca9850c2675bd5606d874c04f51608d Merge tag 'for-7.5/dm-changes' of git:/
 090fb06e01fdebb19635818006dcc1150b4ec83f Merge tag 'nfsd-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux
 86d355d34e65da9a2d131bbebaa247b6b049823a Merge tag 'nfs-for-7.5-1' of git://git.linux-nfs.org/projects/trondmy/linux-nfs
 
---===============1458147924761145215==--
+--===============2583803428381869226==--
