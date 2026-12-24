@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1924429410327668197=="
+Content-Type: multipart/mixed; boundary="===============1881958148153600495=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:14 -0000
-Message-Id: <179808781445.1872332.13096431211868477442@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:16 -0000
+Message-Id: <179808781693.1872439.6617266513013021107@gitolite.kernel.org>
 
---===============1924429410327668197==
+--===============1881958148153600495==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
-    old: 4db73a09bab4e6a643784e404c1d3b46645df2b0
-    new: 339fad248a89b3d435af2dac7a65f7bf5364b02d
-    log: revlist-4db73a09bab4-339fad248a89.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
+    old: 53bcea3216560ab64d21fcc2eac52bf28cb634e3
+    new: e3dd7284990c35181b04420e25d83b62982db5f0
+    log: revlist-53bcea321656-e3dd7284990c.txt
 
---===============1924429410327668197==
+--===============1881958148153600495==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4db73a09bab4-339fad248a89.txt
+Content-Disposition: attachment; filename=revlist-53bcea321656-e3dd7284990c.txt
 
-b89ce7788bef3ae342fb7cd5198cecb853930aef ext4: do not report inline conversion allocation failures as fs errors
 7f12f7800a1d8a33290cf62417e4bfe579ba3097 jbd2: don't start a fast commit while the journal is marked empty
 1ab6af73dafe4376b71628e6521b88c6e0b2c568 jbd2: check return value of blkdev_issue_flush() when checkpointing
 b069fdb819f5e347e60454a94731f213f33da88c ext4: skip holes when shrinking the extent tree in fast commit replay
@@ -1050,5 +1049,6 @@ bc52b16cfc9db711c5794bf0d1a4061a5f283416 NFS: fix writeback in presence of error
 bbdc843bd7ff48cc5d2a46e2809866c365e4df43 NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
 b089aa10dccf95ffdd282f721269ce8626379c0d NFS: remove redundant __private attribute from nfs_page_class
 339fad248a89b3d435af2dac7a65f7bf5364b02d NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
+e3dd7284990c35181b04420e25d83b62982db5f0 NFS: write_completion: dereference loop-local req, not hdr->req
 
---===============1924429410327668197==--
+--===============1881958148153600495==--
