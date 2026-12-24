@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2688358579627017222=="
+Content-Type: multipart/mixed; boundary="===============1268320989923294199=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:16 -0000
-Message-Id: <179814151625.103911.8481652179987999882@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:18 -0000
+Message-Id: <179814151849.103993.14143124567948644689@gitolite.kernel.org>
 
---===============2688358579627017222==
+--===============1268320989923294199==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
-    old: 339fad248a89b3d435af2dac7a65f7bf5364b02d
-    new: e57811281cc5772fb6969a8866ceedb0939890d5
-    log: revlist-339fad248a89-e57811281cc5.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
+    old: e3dd7284990c35181b04420e25d83b62982db5f0
+    new: ed3ad4458c103c4826a1d38e6f69a1c664311fb4
+    log: revlist-e3dd7284990c-ed3ad4458c10.txt
 
---===============2688358579627017222==
+--===============1268320989923294199==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-339fad248a89-e57811281cc5.txt
+Content-Disposition: attachment; filename=revlist-e3dd7284990c-ed3ad4458c10.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -106,5 +106,6 @@ b91676dad1c447bde61401ef2efd95ec97d97886 NFS: fix writeback in presence of error
 49a54c81670a8463540afbab68d597b3f8eb01e1 NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
 d689210b470e0f48eafc4a11e71b04ca112b4124 NFS: remove redundant __private attribute from nfs_page_class
 e57811281cc5772fb6969a8866ceedb0939890d5 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
+ed3ad4458c103c4826a1d38e6f69a1c664311fb4 NFS: write_completion: dereference loop-local req, not hdr->req
 
---===============2688358579627017222==--
+--===============1268320989923294199==--
