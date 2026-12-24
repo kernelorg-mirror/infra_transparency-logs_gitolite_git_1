@@ -1,45 +1,57 @@
-Content-Type: multipart/mixed; boundary="===============1240406424933354339=="
+Content-Type: multipart/mixed; boundary="===============6954380755980086136=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Thu, 24 Dec 2026 21:47:25 -0000
-Message-Id: <179814884564.176442.16937979898602982536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
+Date: Thu, 24 Dec 2026 21:48:37 -0000
+Message-Id: <179814891799.176749.16323742309241105258@gitolite.kernel.org>
 
---===============1240406424933354339==
+--===============6954380755980086136==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
-user: xiang
+repo: pub/scm/linux/kernel/git/vfs/vfs
+user: brauner
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/dev
-    old: 0538bc065ae05b2714dca9e9a13e26a04bfb48ad
-    new: f50650e1ae620b85ac80e2d60498f60c8bbe5dd4
-    log: revlist-0538bc065ae0-f50650e1ae62.txt
+  - ref: refs/heads/work.dentry.atomic
+    old: d72bf4eddd989c5f2ec1cb89b35bb02ef633d3c7
+    new: 0553cf8ee8a612cf1b981c30c248016e1fe6f1a9
+    log: |
+         e343e8f4d001e9a80d239a5a0673cc126d64b112 dcache: switch to an atomic reference count
+         4b4f1f246cdab4c1383a76005d3608ce8be1d4c2 dcache: don't take rcu_read_lock() in fast_dput()
+         0553cf8ee8a612cf1b981c30c248016e1fe6f1a9 dcache: scale the reference count
+         
 
---===============1240406424933354339==
+--===============6954380755980086136==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0538bc065ae0-f50650e1ae62.txt
+Content-Disposition: attachment; filename=git-push-certificate.txt
 
-ba243f34bb6154ffd557b171b46452027dfb117f erofs-utils: lib: add qcow2 file-delta support
-8d61630b5777ef078dfb0e67c51ea8a492f52591 erofs-utils: mkfs: support --no-discard
-636f81da04fe7d3bdd0047961b7748dcc2900898 erofs-utils: lib: use 48-bit chunk indexes for block UINT32_MAX
-8582a714544ac43f34ccca1192d184380415408c erofs-utils: lib: fix in-place chunk index conversion on 32-bit hosts
-0ac05578f9c6972309d5fabdf3897aca06383644 erofs-utils: lib: avoid overflow in erofs_chunk_apply_deltas()
-924bce20a4bbd2770b126438205182333c8ccf71 erofs-utils: lib: fix spurious DBG_BUGON() on large block addresses
-0c6cf7da47370be4888068c071545a36a6355bb9 erofs-utils: lib: fix error handling in erofs_mkfs_handle_nondirectory()
-3cc5796e797fd3ef56323d5c6a91d3f40d5cb329 erofs-utils: lib: fix block addressing for flat inodes
-cf1feef5f5fbdbc691e497da3677058723159d17 erofs-utils: mkfs: reject -m and --MZ for blob-index rebuilds
-424df201041260a31e150d15c0c9235e0a59f1d1 erofs-utils: lib: support FLAT_PLAIN in erofs_chunk_apply_deltas()
-4b097ea4e854ce88309a111b2fe8a037fad5d536 erofs-utils: lib: keep FLAT_PLAIN inodes in blob-index rebuilds
-6b25c38a4d04f1fec2a4498ef1373610d5014cfa erofs-utils: lib: limit FLAT_PLAIN to 48-bit blob-index rebuilds
-3f6ea74a05bcc51bc9aec7f0266be1098831c2f5 erofs-utils: lib: fix 48-bit addressing detection for large tarballs
-ffbeb04f3520cbe6e52ced583bd9fe571d431398 erofs-utils: lib: use 8-byte chunk indexes for 48-bit block addresses
-f50650e1ae620b85ac80e2d60498f60c8bbe5dd4 erofs-utils: lib: fix incremental builds without `-z`
+certificate version 0.1
+pusher 0x8EB056D53EECB12D! 1798148915 +0100
+pushee gitolite.kernel.org:pub/scm/linux/kernel/git/vfs/vfs
+nonce 1798148914-b4f8be99b0a6803f9883777a78652b4e5bfacba0
 
---===============1240406424933354339==--
+d72bf4eddd989c5f2ec1cb89b35bb02ef633d3c7 0553cf8ee8a612cf1b981c30c248016e1fe6f1a9 refs/heads/work.dentry.atomic
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAABCgAdFiEE7btrcuORLb1XUhEwjrBW1T7ssS0FAmstkzMACgkQjrBW1T7s
+sS2jaRAAxyWT1t4AzE9Ij06W7mzf80g0RfLemDKCyG8irXYwEgYBz3XQCyZNki5a
+BBKLtbT0JbieKf4gfIJpowCe8klwBPPL8qZUtpFFbooAeX/A29y3jwWhFXtFto1U
+GWx8b3EFxd8x5Aw5vjUyLfN+/iBMO2166NojcbKH72QfO59TtC5QmJJhlJIMxs5N
+o/V/DxeQ31p5dNt+vHjigbBfSmf/fiiuppFF8Psd89j7sVoyjL232J4pMow3KuYs
+NV1REnNa093aSw2AMtiq/VLLTTas2eIUkP1Mbo7GznjUnBScECqXEpMsDnZmD5H4
+drdO+7Ki+G8m0XmZsuhIiDsC6YqMfWqd1oxyEDECAjf5m4IfLP1mlIh2mJFkOpNr
+Oi2ZBixbiqCX47ybpH0uarNeGWge5/WXNpWpmZtwH3kNME8DgI3PdbTaw862IqRt
+33HD9qfHvhHPUAnOki463Jc9ruDtfQPWf6xuXkas1qxBpesD5NDMd7TR2KBs5b/k
+q4SX5DUlRZc9hJpickLZR4QfW+Bi1Ud4JNWsEwDNRyGEcmHo9NNLAMpdiDdCOj7C
+YepYCSbcKBqVDQVWX4tKp0FzsPy5XmW3UixOvBHhIAzTb2WthJ+FawS+nWgPEZYL
+Janq611/j+7YKEpibmEnLUv2ztEm1jjgsBMD/C0XG6lzbhBuhic=
+=G7Bd
+-----END PGP SIGNATURE-----
+
+--===============6954380755980086136==--
