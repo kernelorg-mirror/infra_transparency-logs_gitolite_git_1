@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3838975279728299926=="
+Content-Type: multipart/mixed; boundary="===============2626273244640894571=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:51:37 -0000
-Message-Id: <179808789750.1875032.5803529940536284975@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:51:39 -0000
+Message-Id: <179808789997.1875113.15774765807264859476@gitolite.kernel.org>
 
---===============3838975279728299926==
+--===============2626273244640894571==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/changelog
-    old: a638c0b5e357f0780ca7b6287cca6cb2b726c1a6
-    new: d861740e7583de249ea0f4f8267e96a669f33e97
-    log: revlist-a638c0b5e357-d861740e7583.txt
+  - ref: refs/heads/kernel-6.12/baseline
+    old: f48e2859a3c6d92a6f7248dcfddcba162ac23370
+    new: 8c8703bf9c5e9ac61b729d49c8a71cbb95b1396b
+    log: revlist-f48e2859a3c6-8c8703bf9c5e.txt
 
---===============3838975279728299926==
+--===============2626273244640894571==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a638c0b5e357-d861740e7583.txt
+Content-Disposition: attachment; filename=revlist-f48e2859a3c6-8c8703bf9c5e.txt
 
 5ffa5043393a8cdf73b4dcf5ebc9a8b18b4aef66 block: remove bio_add_zone_append_page
 0e946311f189ac0dc0f50d887ebd4a4c651ffcd4 nvmet: bound zone append to BIO_MAX_VECS segments
@@ -779,18 +779,5 @@ d5cebeb9bbf068d107cb5b4edecf0c14d2f67718 gve: do not verify the XDP configuratio
 013075f5de70b3c9e3d12bd3fd15e18faad91552 Linux 6.12.123
 8d7167b5e1a45b2e1b42c6c1a0a27723edc5535c Merge tag 'v6.12.123' into kernel-6.12/baseline
 8c8703bf9c5e9ac61b729d49c8a71cbb95b1396b kernel-6.12.123-0
-39f061768c84f3728b0724f1bee974345388b467 backfill redhat/kernel.changelog-9.99 updates from previous 6.12.76 kernels
-f5747179679f136f43913a6d286ecf97aaeb5e56 backfill redhat/kernel.changelog-9.99 updates from previous 6.12.85 kernels
-3b01ae395ddbc87da08ab1c0184688145366aed7 backfill redhat/kernel.changelog-9.99 updates from previous 6.12.87 kernels
-87b6f8e7406b68e3f7790b5f500584f8e6785f13 backfill changelog updates from previous 6.12.93 kernels
-35e998e569165bbd7088fe805c17d3a4cc5a1ec7 redhat: move .gitlab-ci.yml to redhat/upstream-ci.yml.disabled
-2fab230ef350076c2caf674ef28714f229c6bc8f backfill changelog updates from previous 6.12.110 kernels
-a5bd401a3d132606b3d46da30156645a0b883dfa backfill changelog updates from previous 6.12.111 kernels
-6dd675b1703d8ceee35958660541499e1666c21a backfill changelog updates from previous 6.12.113 kernels
-73bcfb83468afd90615bb71ac0d85b7329ac3aa5 backfill changelog updates from previous 6.12.114 kernels
-5fdb9ee5f41e6174e93012ad7cdcc4af79d1227b backfill changelog updates from previous 6.12.116 kernels
-a1c4e75c32dd82173c1a48de17cbf6b83583bdb0 backfill changelog updates from previous 6.12.121 kernels
-5c8a7ac43c65ccfb2768ceec109af00d6b218c09 backfill changelog updates from previous 6.12.122 kernels
-d861740e7583de249ea0f4f8267e96a669f33e97 kernel-6.12.123-21
 
---===============3838975279728299926==--
+--===============2626273244640894571==--
