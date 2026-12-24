@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1184513348792648833=="
+Content-Type: multipart/mixed; boundary="===============7167137263597575688=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:46 -0000
-Message-Id: <179808784664.1873399.10756641300150276343@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:49 -0000
+Message-Id: <179808784929.1873485.8734870611856059578@gitolite.kernel.org>
 
---===============1184513348792648833==
+--===============7167137263597575688==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19
-    old: 90c28154067565de5ab20a80a48e8ce035fd6afb
-    new: f83ea2f4b3e0826422b6072cb1fb71eede19faba
-    log: revlist-90c281540675-f83ea2f4b3e0.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-1
+    old: 7c3c170de86b80581c4bc1a9852e4855438095eb
+    new: c2b302798b7a714fe5e876c4116461740f8b5365
+    log: revlist-7c3c170de86b-c2b302798b7a.txt
 
---===============1184513348792648833==
+--===============7167137263597575688==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-90c281540675-f83ea2f4b3e0.txt
+Content-Disposition: attachment; filename=revlist-7c3c170de86b-c2b302798b7a.txt
 
-800c7b0b6c1d90419c801376c4b6e16a552c8292 tcp: bound the rto_min of a route in tcp_rto_min()
-e60f81d509e181207576d5eb3cacf513bbe4826b virtiofs: use GFP_NOFS when enqueuing request through kworker
 47db49e8a3ffcc6e7b039dcbd70248ad459991d4 virtiofs: zero the reply region of the argument buffer
 7bdb7b28fd07a317f7a45d5f7fabaff8c928a2bf tracing: Restrict perf filters that read kernel strings
 ca1950066fcab571a6956869d0723f77ffeabf70 tracing/hwlat: Do the latency calculations in nanoseconds
@@ -1050,5 +1048,7 @@ f064a00bae08c55daee5f0f9de9c4166cab2bf77 NFSD: Add trace point for SCSI fencing 
 e52bbbca6234d8170766e60c3aeec578c7d38ca1 NFSD: Add toctree entry for NFSD IO modes docs
 82388d09fd0af97b33d749a39c9164b9f5f5d980 NFSD: nfsd-io-modes: Wrap shell snippets in literal code blocks
 f83ea2f4b3e0826422b6072cb1fb71eede19faba NFSD: nfsd-io-modes: Separate lists
+435177847cdf04549a2ad6cef664ff171a176249 nfsd: fix memory leak in nfsd_create_serv error paths
+c2b302798b7a714fe5e876c4116461740f8b5365 NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
 
---===============1184513348792648833==--
+--===============7167137263597575688==--
