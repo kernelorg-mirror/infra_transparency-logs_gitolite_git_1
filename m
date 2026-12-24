@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2174106269386665222=="
+Content-Type: multipart/mixed; boundary="===============5652216606230403943=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:41 -0000
-Message-Id: <179808778114.1869250.5209420147549932205@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:49:44 -0000
+Message-Id: <179808778476.1869362.16828996155227794518@gitolite.kernel.org>
 
---===============2174106269386665222==
+--===============5652216606230403943==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/net-ixgbe-E610-support
-    old: 48fd9c3140f3835ee5a191fdb14e8cc3815bd038
-    new: 264d03fbd365eb91be9d18b0fe52e373451c4158
-    log: revlist-48fd9c3140f3-264d03fbd365.txt
+  - ref: refs/heads/kernel-6.12/localio-thru-nfs-for-6.14-1
+    old: 132fdec312442091972c0d4bc3c8ae13689d55d0
+    new: 817f9ffaeeaabf650786e4b6bf84b3d8496fbc45
+    log: revlist-132fdec31244-817f9ffaeeaa.txt
 
---===============2174106269386665222==
+--===============5652216606230403943==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-48fd9c3140f3-264d03fbd365.txt
+Content-Disposition: attachment; filename=revlist-132fdec31244-817f9ffaeeaa.txt
 
 5ffa5043393a8cdf73b4dcf5ebc9a8b18b4aef66 block: remove bio_add_zone_append_page
 0e946311f189ac0dc0f50d887ebd4a4c651ffcd4 nvmet: bound zone append to BIO_MAX_VECS segments
@@ -837,49 +837,104 @@ e0efe9fa772d39d2a121e318abaae0d3ebc687e6 Revert "nfsd: widen nfsd_genl_rqstp add
 c337dbe0d0843b9c7204459b2d7904fb4ec3e651 Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 79c154b6e58f18f85dd95ada5c37f8f3820c808c Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 cb97f8aac0f8388874709dfbc657f92093744cf7 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
-fdb1e2d39448af158ddcbd680369899cdeba0787 ixgbe: Break include dependency cycle
-5726da224215012be1a1e38c15f07b1bf8a0f329 ixgbe: Add support for E610 FW Admin Command Interface
-24218393d57a061ca0536d097b1649f96a9e3242 ixgbe: Add support for E610 device capabilities detection
-2138caed8ec7b007b9801de92295ea5486fb367a ixgbe: Add link management support for E610 device
-1c7a93bf24359f0e4792e5ebe635bc6921f59f1e ixgbe: Add support for NVM handling in E610 device
-994933c18a01ffa1a4894f8242d733a63cdc88c0 ixgbe: Add support for EEPROM dump in E610 device
-abf944db2d38a79032f505a17ebe900743e2c8f1 ixgbe: Add ixgbe_x540 multiple header inclusion protection
-9f95733f8195e88a7ddaa0a52f416a2c152de5d8 ixgbe: Clean up the E610 link management related code
-f63470b914d5b2c20880269480c9999fb156b668 ixgbe: Enable link management in E610 device
-9ad1853be7b94216aae136e429981e102f3d582c ixgbe: fix media cage present detection for E610 device
-b83ce08d632ec9d20c776a898fbd59ff637ac828 ixgbe: add PTP support for E610 device
-c1e15d7f4d6b0560ea223033cbcc2c63bc03fe36 ixgbe: add support for thermal sensor event reception
-3823b9bdc7225be0b0be0939a193ad60a388f6cf ixgbe: fix media type detection for E610 device
-1699fab567aef24bcd3053abb9ac2d0f3dfabbc3 ixgbe: wrap netdev_priv() usage
-5bc0de6224775f183ea65374b8167a7b2e995a09 ixgbe: add initial devlink support
-6a6539f3ef6bbb4b8009435e86c9c61b47b81062 ixgbe: add handler for devlink .info_get()
-ccaca147dd777d6179a267130c60650816c9a262 ixgbe: add E610 functions for acquiring flash data
-b0704e263ebbe397d40e7a0aa3653fe1b583b28f ixgbe: read the OROM version information
-1c0a1460ff96586b625ff8f4715fb5a6a97ea54e ixgbe: read the netlist version information
-7e4cafa9428779f46ceae898601cbb71c1a52cf8 ixgbe: add .info_get extension specific for E610 devices
-e64ad0c2fad685adeabf5bded363511723dde5ff ixgbe: add E610 functions getting PBA and FW ver info
-9b5bdeb1db70b1d489cc483ba377622c94c9da66 ixgbe: extend .info_get() with stored versions
-12a3259feb526df1a1d1104cd10f1802784cf7e5 ixgbe: add device flash update via devlink
-52ce1b44bc70b8676f4c4a9b847686526421edc7 ixgbe: add support for devlink reload
-ef75bdd2c20554ff5ea2ba99d161221b4c3dc31a ixgbe: add FW API version check
-dea143a139d8201c995dc1b69f5769463c4886e0 ixgbe: add E610 implementation of FW recovery mode
-e1f3eb0e0d3d785c4082857b00df7238a15cffbe ixgbe: add support for FW rollback mode
-e9c38c22f1b07a6cd90fa58213d8fed78177065f ixgbe: create E610 specific ethtool_ops structure
-97c62d7498205402e4f4cc87ea643511752e81f1 ixgbe: add support for ACPI WOL for E610
-3455f2e0e58ac83c1807c202b49cc4dffca1c968 ixgbe: apply different rules for setting FC on E610
-a270975b46907cc741d30c5bc4f5ca70ef3d8826 ixgbe: add E610 .set_phys_id() callback implementation
-25ec59cd1ae76aa1921a1dcd96c0fd626c5c025d ixgbe: devlink: add devlink region support for E610
-2cef44e3ba84bf3de69b78f03ed4a7f07d387aad devlink: let driver opt out of automatic phys_port_name generation
-2df51c31e7f124ac4760f4f6c0c4ca86c735e87d ixgbe: prevent from unwanted interface name changes
-1e820480248237c39e262958de7fcd5cc24886ae ixgbe: fix ixgbe_orom_civd_info struct layout
-6ba7875d524dd2a695b8fa1952fdd4467d160e78 ixgbe: initialize aci.lock before it's used
-a3459240405090aac163173cf153895aa409ff49 ixgbe: destroy aci.lock later within ixgbe_remove path
-affb30a38ebb3230ab06db2b26272c37a21839b3 ixgbe: add the 2.5G and 5G speeds in auto-negotiation for E610
-13e6f03c67234c99c518be64e3843fd94ac448fe ixgbe: reduce number of reads when getting OROM data
-fcb1c0fc32eecc916f929293f9cd0e5a72712338 ixgbe: fix too early devlink_free() in ixgbe_remove()
-d2e35395422bbf6125f48ad9836e4e09c8a714b0 ixgbe: fix memory leak and use-after-free in ixgbe_recovery_probe()
-e5836e041745d2c4d4756070481c401b53bf8a12 ixgbe: fix memory leaks in the ixgbe_recovery_probe() path
-90242f296d69b10605ba0788999646759f429821 ixgbe: don't initialize aci lock in ixgbe_recovery_probe()
-264d03fbd365eb91be9d18b0fe52e373451c4158 ixgbe: stop re-reading flash on every get_drvinfo for e610
+f3facd009b678a3f8aa415ab316dfa7bf86a1b38 redhat/kernel.spec: fix kernel_meta_package
+cf0b6654451148220e902023d88cb60e9b728bc1 redhat/kernel.spec: for .el8 verify that gettid() is missing
+9f9643897b4e3d5c2cf485083b0f79b36fe4605f Revert "NFSD: net ref data still needs to be freed even if net hasn't startup"
+32f1ee4af48717d73520a03743dc05cd6b2f4c3e Revert "nfsd: fix memory leak in nfsd_create_serv error paths"
+b8f63a4775f22daac7b986b8d3809db6709df9e4 Revert "nfsd: rename nfsd_serv_ prefixed methods and variables with nfsd_net_"
+72cbac7baf8b5785015f5d24852708686afca7c5 Revert "nfsd: update percpu_ref to manage references on nfsd_net"
+f8bba7250a556327fdc08db327d126fc01d1cc5b Revert "NFS/localio: use GFP_NOIO and non-memreclaim workqueue in nfs_local_commit"
+65aac7be6eafb75839af6cecc3da0eae93a1f74d Revert "nfs/localio: eliminate unnecessary kref in nfs_local_fsync_ctx"
+d61fed7055990f8170fcfe58e4933b42b33d5226 Revert "nfs/localio: restore creds before releasing pageio data"
+0845223a8e7652b1abb75acaea09ce620c4e5b65 Revert "nfs/localio: add direct IO enablement with sync and async IO support"
+205f43b014462f5c245626f2bc44953ff9bd86a0 Revert "nfs/localio: remove extra indirect nfs_to call to check {read,write}_iter"
+de534afb360ed858a7aa2499f16a4129cd5b6a26 NFSD: Remove unnecessary posix_acl_entry pointer initialization
+b022accdd4dce0df84f91310fabb2bfb24e193df NFSD: Remove unused function parameter
+183ad8339c62efdc39a19e08513cd3a3386d5786 xdrgen: Exit status should be zero on success
+ee311360d413b9b0ea7dc5a3fff8857648477880 xdrgen: Clean up type_specifier
+5941d97360ede57a7813ec5e0aa50a74945fb66c xdrgen: Rename "variable-length strings"
+2523435a91a3273ecca57262c25c14076b5de8b3 xdrgen: Rename enum's declaration Jinja2 template
+8ef2d3c8e671fabcf8f365742d8f2dffa91b3880 xdrgen: Refactor transformer arms
+6ab2e7e516990c92359139e380a768ad8a05f3bc xdrgen: Track constant values
+51e147b2c2313e6842062e5f0bc6b7d13585669a xdrgen: Keep track of on-the-wire data type widths
+1209ae2e66ea4ad433fe38dc05032b3deca91741 xdrgen: XDR widths for enum types
+8daf45f5e57336ff2f9a2f14bafe47ff5b75e937 xdrgen: XDR width for fixed-length opaque
+5d989f8553292b6dcd70552e41e1a0b2a0989575 xdrgen: XDR width for variable-length opaque
+c626e06f57769cd9e34fbec166b9458526b8700d xdrgen: XDR width for a string
+0b9c570dd6c7fbbb52dfc030c542dfa04eb224d3 xdrgen: XDR width for fixed-length array
+6f80712ac539e4e21c4efa1514826cc6c586a077 xdrgen: XDR width for variable-length array
+3530ffe31ef11ec744af640c0a5899a7e9982375 xdrgen: XDR width for optional_data type
+76fa3039ba43e4a157951d2eecbcba2cee38dcc8 xdrgen: XDR width for typedef
+eb77790cf8923b9fced029d6526cb6d0299be4f0 xdrgen: XDR width for struct types
+59002cfaa92fdb519d0a9e77dac1c378a3760979 xdrgen: XDR width for pointer types
+674286e58b774e26bab9eec99476f378fd7ad3d8 xdrgen: XDR width for union types
+9159ffa7ad0857b7423d8b87de9105358e7c4d43 xdrgen: Add generator code for XDR width macros
+3d2c40eaa5f5bb32df97b1ac34f97025d43a1f04 xdrgen: emit maxsize macros
+926e3d16f5028f36203c30afef1bb129c8998faf nfsd: drop the ncf_cb_bmap field
+d241dbe1dd51e52e0f918266aafc018c250c1e66 nfsd: drop the nfsd4_fattr_args "size" field
+182a4308c34e8fa64be0e00f96d23c729849d13d nfsd: have nfsd4_deleg_getattr_conflict pass back write deleg pointer
+dc47cb997950ee49ae05cb80da8e2fc04f4bb918 nfsd: new tracepoint for after op_func in compound processing
+43f500d7dcb4e4817d76ea81c3f5f51b6ba302af lockd: Fix comment about NLMv3 backwards compatibility
+38c96d15e9ddef0335a83e7ff20de4380b4c0a24 nfsd: Fill NFSv4.1 server implementation fields in OP_EXCHANGE_ID response
+ac542ae02a208958a9440a9a561c68a62242f4a7 xdrgen: Add a utility for extracting XDR from RFCs
+f88126200c330f7e0584308a91175580735220b1 nfsd: replace call_rcu by kfree_rcu for simple kmem_cache_free callback
+b813bf721859dbb4d0eaf1c82bc30d3644f7a416 NFSD: Remove dead code in nfsd4_create_session()
+d11a7a270df3967c5cb9285ce954a26ea1b10b59 NFSD: Remove a never-true comparison
+64e5d272d081695e471232f7173be52e8ec1cfd8 NFSD: Prevent NULL dereference in nfsd4_process_cb_update()
+96524fa9bcf0f4f755edf3ace6c7edcb6e59450e NFSD: Remove unused results in nfsd4_encode_pathname4()
+d486eb1002bec59627dae46d9223ea594d8aeac4 NFSD: Remove unused values from nfsd4_encode_components_esc()
+fee34f89b6bd861d159d3541fd86a8f0fe537a3b lockd: Remove unused typedef
+17b02071253de8fcdfa45586be0e7813848acfdd lockd: Remove unnecessary memset()
+f11ec71230466245ea5e8ac90b54067d2ebeb27d lockd: Remove some snippets of unfinished code
+7939c861191f4a1ead2516a3c56353242fb1dea6 lockd: Remove unused parameter to nlmsvc_testlock()
+49d9d8bf632be2bada9e900cb5cb25821d165de3 lockd: Remove unneeded initialization of file_lock::c.flc_flags
+50d4f944d99658a8300fab86c703959498d1d56f nfsd: release svc_expkey/svc_export with rcu_work
+558b27ac1d37235fb27c4284da1bcbe10afd9b2f xdrgen: Remove tracepoint call site
+801ba08da73c04dc3e4de47c9fc139abedd3882b xdrgen: Remove check for "nfs_ok" in C templates
+229927657d9ae4a388121054f1202b056a6b24f2 xdrgen: Update the files included in client-side source code
+9103c85d98149d76ee0f631577f0087c0fdf0e3b xdrgen: Remove program_stat_to_errno() call sites
+c42eb9ec9ef30a1710d9205e80a0a7b6fff3b7ba nfsd: Don't fail OP_SETCLIENTID when there are too many clients.
+e2905bd0d933e83b5300845ba095f9bbd34d464b nfsd: make use of warning provided by refcount_t
+dfffcac43aec707484cd0c943096aadbd91e7996 nfsd: remove nfsd4_session->se_bchannel
+5efc8189353566468960419707e92b10107f06fe nfsd: make nfsd4_session->se_flags a bool
+d45fc22be73ee10fae08cbe357a2a5489aa487d8 NFSD: Add a tracepoint to record canceled async COPY operations
+7af6dc6bff97ead43b7ff7465c58a76e28c3a546 NFSD: Free async copy information in nfsd4_cb_offload_release()
+20e8640c6456233f25d0a9930d1088613cf63041 NFSD: Handle an NFS4ERR_DELAY response to CB_OFFLOAD
+5cd962b3974099ffbe97931cc8fb9f813ec75b52 NFSD: Block DESTROY_CLIENTID only when there are ongoing async COPY operations
+fc299b83d8be5208af3820c27bd2045e2a7d3928 NFSD: Add a laundromat reaper for async copy state
+6c738fdc5adbbc926bb04010b622cdfe4ec3e45e NFSD: Add nfsd4_copy time-to-live
+8070cb37f0a455b98339e56e7595c7771f3f3166 nfsd: get rid of include ../internal.h
+e346178815425436ff0d5aa732958e26dc5f52b9 nfsd: allow for up to 32 callback session slots
+6fd3265faf9827bb3a9ab750413c98019b549a05 NFS: Clean up locking the nfs_versions list
+5e92ea1b758cc86c485cc6cec9e38cfd110204ba NFS: Convert the NFS module list into an array
+d4fd8cc9ffd8ab4e2a6093e87e174577eda9efad NFS: Rename get_nfs_version() -> find_nfs_version()
+7c808e5b328a16975c1dbc5b09eb13b4cfbc0e6d NFS: Clean up find_nfs_version()
+397489ed39d4507d8b89a43f7c7daaa6e3ba9559 NFS: Implement get_nfs_version()
+665213ab657ecf60b8378e319cb3de046deff36c nfs/localio: remove redundant suid/sgid handling
+87dc8632e7f8d0ba08ccf97a212e51f4f2c2c3c3 nfs/localio: eliminate unnecessary kref in nfs_local_fsync_ctx
+2af9cbdd08b93218a354e0e9fedb6277e5f6a022 nfs/localio: eliminate need for nfs_local_fsync_work forward declaration
+ddcaf9043b6175f5d378f12cab5b1a1239aa2842 nfs: Annotate struct pnfs_commit_array with __counted_by()
+22d5dd4b5708317c881336897a5a361e7432a576 sunrpc: remove newlines from tracepoints
+99fa0e49cd0e2c3d1337d15e8779590e75e22bb7 SUNRPC: Fix a hang in TLS sock_close if sk_write_pending
+b119ce4d5175ef0c3f60bfe8b907f0d9c989b95d NFSv4.0: Fix the wake up of the next waiter in nfs_release_seqid()
+0a78ddda47e8a45dcaf629094a9379f7ca0d72f6 Revert "fs: nfs: fix missing refcnt by replacing folio_set_private by folio_attach_private"
+7c9367dae21f90e7f605ca81bb5680bb90f78264 nfsd: Revert "nfsd: release svc_expkey/svc_export with rcu_work"
+0c8c93e9c02c8efdba6e5124a854081f92f9bca3 NFSD: fix management of pending async copies
+1cd216a758660b1ce3ee645543a48c0d241ff25e nfsd: restore callback functionality for NFSv4.0
+4600c09b2ba821e2c38ea4d2686529c265bade96 SUNRPC: only put task on cl_tasks list after the RPC call slot is reserved.
+bc3aa3f79849a7f0881da2a2dbf0e095ed41d97c SUNRPC: display total RPC tasks for RPC client
+9c8daf6195543d379f48f358c7d1d093fbaec1d6 nfs/localio: remove extra indirect nfs_to call to check {read,write}_iter
+8d90977e0693f804c3c801109b4e94fbc49b7a49 nfs/localio: add direct IO enablement with sync and async IO support
+74192262af2d6fdaffed692aef4359cee28b9cc1 nfs_common: move localio_lock to new lock member of nfs_uuid_t
+8d5a71ce7f6ea4765daea29f8397be40c4d629ab nfs: cache all open LOCALIO nfsd_file(s) in client
+6902bc25608adf5eb467a34cd35df53097944793 nfsd: update percpu_ref to manage references on nfsd_net
+c788e42b460f457bc05958546a6d81f59e37984a nfsd: rename nfsd_serv_ prefixed methods and variables with nfsd_net_
+1339d10a7859440c533e464346e67377479ea295 nfsd: nfsd_file_acquire_local no longer returns GC'd nfsd_file
+9452ba1f43c9c02ab1dcbc2d2d637310f5d2d355 nfs_common: rename nfslocalio nfs_uuid_lock to nfs_uuids_lock
+68d6c7750c2b4afb9e5f53f2d9eebba90453d5b1 nfs_common: track all open nfsd_files per LOCALIO nfs_client
+d8ed9f08cd26efbc4fa889c34d3396bb7206f991 nfs_common: add nfs_localio trace events
+336f79373a11794e085760edaecca252460ccdec nfs/localio: remove redundant code and simplify LOCALIO enablement
+c52b819dba92022c143d23d2f493869de13a1396 nfs: probe for LOCALIO when v4 client reconnects to server
+817f9ffaeeaabf650786e4b6bf84b3d8496fbc45 nfs: probe for LOCALIO when v3 client reconnects to server
 
---===============2174106269386665222==--
+--===============5652216606230403943==--
