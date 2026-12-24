@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4085310763714543208=="
+Content-Type: multipart/mixed; boundary="===============6984291390083547217=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:03:39 -0000
-Message-Id: <179813541944.37954.1956459482047373397@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:03:41 -0000
+Message-Id: <179813542180.38057.14726104812250220933@gitolite.kernel.org>
 
---===============4085310763714543208==
+--===============6984291390083547217==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
-    old: 994238158ce42f3768312fe0121232589f8a0df0
-    new: c3e5cebd1f5642efc8cd5f4352a935bea1d04ab0
-    log: revlist-994238158ce4-c3e5cebd1f56.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
+    old: e9c187d2741f67baf1fc3cdef26f3aaf8539cca0
+    new: fc889a530a911d4ca86ad20de22de849ddbf232e
+    log: revlist-e9c187d2741f-fc889a530a91.txt
 
---===============4085310763714543208==
+--===============6984291390083547217==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-994238158ce4-c3e5cebd1f56.txt
+Content-Disposition: attachment; filename=revlist-e9c187d2741f-fc889a530a91.txt
 
 af7a2f97e8b566cb6f0ff2e153be72efef6dd6f3 SUNRPC: Split recv_lock out of xprt->queue_lock
 b991234c72e4b079023a221fa2e12ed9b5e9925a SUNRPC: Set WQ_SYSFS on rpciod and xprtiod
@@ -87,5 +87,11 @@ b031e3a08119dba430d2102444d2e7f9f72d7bbb NFS: skip inode->i_lock for WRITE repli
 f3ed46eb2e3ef518fbb3d95effb5f8f407be35e7 NFS: skip inode->i_lock when a delegated timestamp is already current
 9a614da406afb443d3d4ede1d6433a7b781a497e pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 c3e5cebd1f5642efc8cd5f4352a935bea1d04ab0 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+dbbc411fc243017cff354603fd8f284b63ab5006 pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+cdb96b492049a07db6d90a4a44a565252930afea NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+d9a246d219994a61868ebf568fafd7d73ac4fd48 NFS: finish stable O_DIRECT writes without the nfsiod round trip
+a150880da9a2ed0880808ad8bd5b75ef067bd621 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+5c24961f0d8eabb7988c0fc847145ea0e6577698 pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+fc889a530a911d4ca86ad20de22de849ddbf232e pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
 
---===============4085310763714543208==--
+--===============6984291390083547217==--
