@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Thu, 24 Dec 2026 15:27:14 -0000
-Message-Id: <179812603446.2203271.834757521621477451@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 15:28:28 -0000
+Message-Id: <179812610861.2203494.9732432284787578652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,57 +11,54 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/pci/pci
 user: helgaas
 changes:
-  - ref: refs/heads/aer
-    old: a8ef41db75c4c66a625ff146418339be9bc24f35
+  - ref: refs/heads/controller/altera
+    old: e5b8af7c98f184590b82d505f8ade025ba7cafae
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/aspm
-    old: 8190bbad3da9c42f8941208448db370f60c6583e
+  - ref: refs/heads/controller/apple
+    old: d50831842cbe646f49b418bb30d0a194935f8bfd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/cardbus
-    old: 2adc0765abf12004c615672320d12a73d9f2a93e
+  - ref: refs/heads/controller/aspeed
+    old: 8a7feb3ed69138f56962513ae57a1438819558c6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/endpoint
-    old: 214b67779a2abb1d8d5559c4741fd6db06392a8f
+  - ref: refs/heads/controller/cadence
+    old: 7d04a177981725f0d49023c939a0cf3806596a43
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/enumeration
-    old: 6c0838fa163316fc5a07d8904635c1de86dbcd5d
+  - ref: refs/heads/controller/dwc
+    old: 703c672c7d2684f61767d9003be138e459b5e069
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/hotplug
-    old: ef61a25b3d7f586dcc7834445260cf6522312127
+  - ref: refs/heads/controller/hv
+    old: e6d1f3449423ecf9d2e86f909754ff8bd35b1334
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/misc
-    old: 4b3f034886815b625ff550b4e1392b6afe706b67
+  - ref: refs/heads/controller/iproc
+    old: a15ebdfe1d4dc698dc5854fc6a8cd359848b7285
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/of
-    old: c5454b5b632a736d78a64e47671dc5ba5953131b
+  - ref: refs/heads/controller/mediatek
+    old: 051f418924f472ff800425829889f63ad4fec694
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/p2pdma
-    old: 993b7f3275fcdf98dd836fe7b9f1726b7129384f
+  - ref: refs/heads/controller/mediatek-gen3
+    old: 78b62050105a27f8a7cef9834334b6ba0f2d2f0e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm
-    old: 7704353e682343e6498a7bf42dcb7fd56a9cdd58
+  - ref: refs/heads/controller/microchip
+    old: b92d6c701dfb87a723b674c06b3da93f2a77706d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/ptm
-    old: 10eb64dc8934b575023733696b1eece173f22d3c
+  - ref: refs/heads/controller/misc
+    old: 3acea48585839409483d4ba245da85259aa31d61
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pwrctrl
-    old: 768dd5261d5309b50f0a5005ecf173af88e96a00
+  - ref: refs/heads/controller/mobiveil
+    old: 4c29bf8cbbb9cf34b7a4ad112448125cae71aa75
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/reset
-    old: 28699d968d416f160e941e6a51149eb7c9c1e2b7
+  - ref: refs/heads/controller/mt7621
+    old: 2f8af638116192b9f5f0924f6ff472036195ddfb
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/resource
-    old: ad6a20c6f7bd9da057de570423887ea4431376a6
+  - ref: refs/heads/controller/rcar-host
+    old: 53bf862f48e27c1c4e4fb7e2f515d999eaf1df55
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/switchtec
-    old: 28ca588893b7bf6b3b3748704787dde0682ce0e9
+  - ref: refs/heads/controller/rockchip
+    old: abc53e14b57aa29fb0ec822a2a9eb5b279cd05b0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sysfs
-    old: 898e924c2c1d69fea395b90a4958e1461cfbde7f
+  - ref: refs/heads/controller/rzg3s-host
+    old: 0b51a490695bb71b31d7cf09d33023e056a06bdf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/vga
-    old: ce4d9b606cd6ca876ddaef208fe20255310f5f5b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/virtualization
-    old: 29fd721b31e44df5235ab6729fc5073e21f03416
+  - ref: refs/heads/controller/vmd
+    old: b3a34af62785fa1268be05bba461322d84e3d09d
     new: 0000000000000000000000000000000000000000
