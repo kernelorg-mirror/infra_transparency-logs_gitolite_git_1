@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Thu, 24 Dec 2026 15:37:51 -0000
-Message-Id: <179812667199.2209007.11084980120778268265@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 15:38:41 -0000
+Message-Id: <179812672140.2209212.7914347145009706957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,16 +11,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/axboe/linux
 user: axboe
 changes:
-  - ref: refs/heads/for-next
-    old: 120fe498c8e1846930d54a73e763799f7cbf7de6
-    new: 5620b1d66519ea40d6ab7d4bb8845f5da938a362
+  - ref: refs/heads/block-7.5
+    old: 922c671f6e6763b954ad6953f0bd6a5c4f1ebe0b
+    new: ed11d728cf3c2a9223f8bf2ef2b4970afa7a44f0
     log: |
-         2ea6d3a374a4c1636e951c596c160a267ada1ef7 io_uring: point the tctx node at the tctx rather than the task
-         5620b1d66519ea40d6ab7d4bb8845f5da938a362 Merge branch 'io_uring-7.5' into for-next
+         ed11d728cf3c2a9223f8bf2ef2b4970afa7a44f0 blk-mq-sched: preserve nr_requests and async_depth across nr_hw_queues updates
          
-  - ref: refs/heads/io_uring-7.5
-    old: d8d90e5c1d36b6f92921781642adf3e9986d152a
-    new: 2ea6d3a374a4c1636e951c596c160a267ada1ef7
+  - ref: refs/heads/for-next
+    old: 5620b1d66519ea40d6ab7d4bb8845f5da938a362
+    new: 16fe2ed4af0fd09d033ebe1a07f4160ad72881e3
     log: |
-         2ea6d3a374a4c1636e951c596c160a267ada1ef7 io_uring: point the tctx node at the tctx rather than the task
+         ed11d728cf3c2a9223f8bf2ef2b4970afa7a44f0 blk-mq-sched: preserve nr_requests and async_depth across nr_hw_queues updates
+         16fe2ed4af0fd09d033ebe1a07f4160ad72881e3 Merge branch 'block-7.5' into for-next
          
