@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0927493436320214862=="
+Content-Type: multipart/mixed; boundary="===============8932939884182223068=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:58 -0000
-Message-Id: <179808779867.1869955.7638284653086735464@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:01 -0000
+Message-Id: <179808780138.1870055.3698150582088521181@gitolite.kernel.org>
 
---===============0927493436320214862==
+--===============8932939884182223068==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,74 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.17-3
-    old: bc6eb549b3314e3edd75a4c0d2351bd74acdcb26
-    new: ece3be82d84e706ea9f951efde4aceecaafd51e2
-    log: revlist-bc6eb549b331-ece3be82d84e.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.18-3
+    old: 3e54c1271aa1aabff42ed73686aa84605027aa14
+    new: 6a851460bc14be846481164e135d7b758af56888
+    log: revlist-3e54c1271aa1-6a851460bc14.txt
 
---===============0927493436320214862==
+--===============8932939884182223068==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-bc6eb549b331-ece3be82d84e.txt
+Content-Disposition: attachment; filename=revlist-3e54c1271aa1-6a851460bc14.txt
 
-16317a49c01106c20ae14937468a9ec7fab3e5ff gpio: mvebu: use a raw-locked regmap on Armada 7K/8K too
-079d302b079d01f22cad50896e376cc7deb16fa7 gpio: mvebu: fix Armada XP per-CPU mask register save/restore
-c6aed37b6fdaa94a572a6049225fef4a3b2b597b gpio: mvebu: restore suspend-time irq masks under gc->lock
-f1caeb42e72b3619c0d63e5a930bfedb8f2099be gpio: mvebu: don't re-mask irqs unmasked during early resume
-2865c339c3ac1a9cbb6cc75d9fb91f2959fd3705 gpio: mvebu: don't request the PWM GPIO under a spinlock
-f15ad757cbf078391f853472bfe0a6c6effae64b gpio: mvebu: report the PWM line's own enable bit
-017c78634c6dbd5b86895faa55b00f456b1be1c6 ASoC: tas2781: Fix wrong config count used in fw header parsing
-e18af1be5bb2fdebf2a41306900f0e28f3ca49d5 tracing: Order var_set against the variable value in tracing_map
-d86e5db41be53f4beb1c36846e31f164c727deff ipv6: rpl: fix skb->csum updates in ipv6_rpl_srh_rcv()
-fc89e577b7ae128eec30e014a6a6536c869dae8b ipv6: rpl: unclone the skb before modifying the packet
-96e9316b10ffb0d19b986fdc62de3ab03e16bb7e tipc: fix memory leak on error path in tipc_mcast_xmit()
-f2f721bc6f7b0b0417f840daaa2f4f79c9e5d9de tipc: check the monitor record length before reading it
-640f6957bc9df36cb5cccf59e858fb814a966b07 tracing/probes: Fix race between probe execution and event file removal
-a981866fb1d63bd349aa0d4b53f20a0f140730d2 tipc: reject implicit connection using service-range sent from connection-oriented socket
-6e60853aa591fb75de8e8c646b9a9d90a4512230 tipc: reject SYN sent from a connection-oriented socket to a datagram server
-97355e768d38d1f6989fffc5da857f5a0e98c29f sctp: use GFP_ATOMIC for ASCONF primitives
-1ec2b31cc215bc6cd1c42ad55dedca2e8085fb69 fou: unclone skb before changing the outer header on receive
-4e4e90d7448125c7c39516a0e87162f258a9b1fb perf/core: Preserve parent lost counts in inherited group reads
-c9bb7ee66ec7c014fb7ed7b6605af791374cb3fc perf: Fix use-after-free read of ctx->task in event_function_call()
-f97df80c2fd5226ab7f17ff64c43801390511ea9 btrfs: fix zeroing tail of copied inline extent when reflinking
-34b357541413afcbde65c77d5487d7c952348f3b btrfs: zoned: fix possible race for reserved_active_zones
-003cacee30a3b13d3f0e1b4cf663c0ac1becddfe media: videobuf2: Attach deduplicated DMA-buf using maximum plane length
-ba75e16dd09776c8be67cc1cb6f6cc7216843d1e media: videobuf2: Fix dma_buf reference leak on __prepare_dmabuf() error path
-97a82d23d3a620cbbe830028ea7526e9d6aa0bb6 tracing: Mark TRACE_SYSTEM_STRING as __maybe_unused
-e7d2693a37fcb87d1a8cf1e7f4ddd169266d9d06 tools/bootconfig: Makefile: Create destination directory
-d511144a189734f0d0fbf208f5075d468ab363b4 iio: common: cros_ec_sensors: use sensor_scale union member for CALIBSCALE
-000f83be23d6376bf5b06e446ceef985a7577c8e iio: dac: ad5758: Fix the 4 mA to 20 mA current range
-ea76a49588876781a4867d546553bc6b7bd686e2 iio: adc: mcp3564: reject devices without match data
-de6b321b744017a7322cdfc7a209eae4d6744b1e iio: light: hid-sensor-als: Don't read past the end of short fields
-5b5a53fda1191d037904115c1070d734ea984bdf IB/usnic: fix wild pointer dereference in usnic_ib_qp_grp_dump_rows()
-ef94e7ed32e87590bdde717b2f6fe99a3d372bfc RDMA/mthca: Fix off-by-one in mthca_map_user_db()
-b195fd246e97b63a41e35912c92c2cf4593e5557 RDMA/bnxt_re: Clear stale RCFW resp pointer when wait ends
-fec360db17d0ff6c9721d9c26f9be1834eb8b255 RDMA/bnxt_re: Honor a completion that races with a wait timeout
-0499ae6a67a8399b3f4d8c4e1337067e5e9c6cd0 RDMA/bnxt_re: Do not treat CQ error notification as a command completion
-5bed037918f3346f630d77669703862f841cc766 RDMA/bnxt_re: Drop RCFW completions for cookies with no outstanding command
-81ecb2de2174cfb3bb7650eeac2e87fd8655828f RDMA/bnxt_re: Reset cqe pointer each poll_cq iteration
-549a511a9d500f044eafce13a1e52c52dd9cf5e0 RDMA/bnxt_re: Remove shared page mmap entry on alloc_ucontext failure
-4c4e3ccd148e0d7769a22ddcb7f735fd55626bcc RDMA/mlx4: Fix stale umem and MTT state after rereg_mr failures
-88feed3e7a1dcaf7892f39d3f942cffea7f84fc5 RDMA/irdma: Do not allow rereg_mr to revive defunct MRs
-bc4f27baf572920b3d616544ebc22190233422cc RDMA/nldev: Reply to RDMA_NLDEV_CMD_PORT_GET with its own command
-f00a5ad8df123c75782e8750429d6cac050fe3f1 RDMA/nldev: Reply to RDMA_NLDEV_CMD_STAT_DEL with its own command
-b9b0e3ab887f04558b4e0a73af5637a6f55eb978 pinctrl: mediatek: common-v2: Fix of_iomap() error check
-801c710ac0f22ab3810b311b24f862270f34e646 bpf, sockmap: Write sg.start when recvmsg() faults
-48a91847f0af6953154c6437fb21458e448eec4e bpf, sockmap: Don't let an SK_DROP verdict stick
-6a1970b29e0a2588481c9ca0cf59c0d51323cc71 bpf, sockmap: Don't let an SK_PASS verdict cover the next message
-16f75055769277461e998662f27c691288f98786 bpf, sockmap: Subtract all dropped bytes from the return value
-c5262ead56b64f3a0794245bc322a01d3a1b8b97 bpf, sockmap: Clear the resume state of a stopped psock
-0be09eee4ff709f20b918f486f1d40380efc9f22 bpf, sockmap: Give no progs to a TCP listener
-f37703665f1c4bedce54f0fa71f2ef4ec3b01536 bpf, sockmap: Check the target of an egress redirect before each send
-fac3b4a3ae848091234665420987f939bae5d6a0 net: Leave sk_stream_wait_memory() once the socket is dead
-f06aa0972ba4e512435646b01db0ee90a70d34fc bpf, sockmap: Check the TCP state in recvmsg()
-613665de19461cb0eb2ff2e0d12c1c07934cb0a1 tcp_bpf: Fix copied value in tcp_bpf_sendmsg
-b4342f9ada658b7434c2059f027861bfded9b035 bpf, sockmap: Don't copy 0 bytes into a full cork
-d66636e12db4a53a97489a1b255b0055bc4922bc bpf, sockmap: Clear the redirect target before the sk_msg prog runs
-5d4722584dfb51ebcda86d80b1487dafce5b5bc2 bpf, sockmap: Check that the redirected message is the cork
-a555493717650151d96c282501f22bae97415689 bpf, sockmap: Keep the rest of the cork after a redirect
-ce563ef9e6045ede3aae1fc725f8667d2eb3cbc9 riscv: mm: Define PAGE_KERNEL_RO
 8e5717deba09aa9612f0b76b8b24bb65425631c2 nvme-pci: shut down the controller if disabling the HMB fails on suspend
 a5b9c241a13fd3016cff1aade719534f4ef1a226 nvme-tcp: wait for in-flight TLS handshake callback
 22e72a485210b18ff4a38ba24280c0eb29f5dbae nvmet: accept ANA group ID NVMET_MAX_ANAGRPS in configfs
@@ -1050,5 +993,62 @@ d8c308226f1e2e62299d5a37fc97a153ea6b6e3f NFS: Protect against 'eof page pollutio
 f00535cd70604e6d5e7e74dc8ef3ed92c2a88f65 NFS: Fix the marking of the folio as up to date
 9f4b6823f33db5fb60a821fd9c7eb33353259cfb Revert "SUNRPC: Don't allow waiting for exiting tasks"
 ece3be82d84e706ea9f951efde4aceecaafd51e2 nfs/localio: restore creds before releasing pageio data
+38003512a56af85d6e7bbd89b2fb78f0abc4a7b4 block: check for valid bio while splitting
+d33bb877bba9043a8326e99bdbd6459b8f0d2f89 block: add size alignment to bio_iov_iter_get_pages
+c8ed407a56de2a89a0fe3d39103660a5f5b004bb block: align the bio after building it
+34eb425c69a662a80cc46479f9c2707699644b77 block: simplify direct io validity check
+e84b4560aee54be292e9e35cf18ae15ccee1a708 iomap: simplify direct io validity check
+9bee06fa78aac8ba6cd17db0b3e559307f6847c1 block: remove bdev_iter_is_aligned
+3ad38f260f95a98f7efcfeb096b8717ea6d69b42 iov_iter: remove iov_iter_is_aligned
+20dc0ac846723e747fef533e496b270236e93d19 nfs: add tracepoints to nfs_file_read() and nfs_file_write()
+18688d668ad5f26e40b292f0781d7f39fcf1bdc6 nfs: new tracepoints around write handling
+fc07c8caa0bfdcd8b70fdf838c559c2c3c03e800 nfs: more in-depth tracing of writepage events
+98f569706b176350ef96f7978542d850788786e6 nfs: add tracepoints to nfs_writepages()
+16de186db453adf71ce8b57692b97279f37c1a99 nfs: cleanup tracepoint declarations
+800b1bec957c0c000c8d8605f320118df9dc5231 sunrpc: remove dfprintk_cont() and dfprintk_rcu_cont()
+0f2c45fafe0445fb9dcd4ae5cd0381cec959d45b sunrpc: add a Kconfig option to redirect dfprintk() output to trace buffer
+f7d58950f29474a6a5ad0139c7a46e734ee29b6f NFSv4: fix "prefered"->"preferred"
+e82d19128a99fa91fe172860aa17d51298903dd9 NFS: Remove rpcbind cleanup for NFSv4.0 callback
+86d804ce1fcfa1f7be49f648d43fcb85235c6787 SUNRPC: Move the svc_rpcb_cleanup() call sites
+c98e2f4dd4e00748b16af8bf8ced6e6f0f49cef1 nfs: remove NFS_WBACK_BUSY()
+2437d371917face2e719d73106d07bed2806c9c1 SUNRPC: Remove redundant __GFP_NOWARN
+554f37c18e5d8562fbd6c4a4533d756435d2ae3b NFS: Update readdir to use a scratch folio
+1559f0e860fb03fe94950cc5747038ff0d140378 NFS: Update getacl to use xdr_set_scratch_folio()
+33f604d275736dce379aab54e9d5a73e56aeb48e NFS: Update listxattr to use xdr_set_scratch_folio()
+00ea0320599bf713d5e8e6a767cc4fa942e3b1bb NFS: Update the blocklayout to use xdr_set_scratch_folio()
+bd16e68382d88d659e747fcac2c3527834fd76d9 NFS: Update the filelayout to use xdr_set_scratch_folio()
+d64fbeb5b4d1533718134b9bc64adb924e9f2077 NFS: Update the flexfilelayout driver to use xdr_set_scratch_folio()
+82b23a6cb17efd70e7c281d98238c7a2e556a361 SUNRPC: Update gssx_accept_sec_context() to use xdr_set_scratch_folio()
+5614ef27afb1005b7a3598c3848efb8a7e1527a1 sunrpc: unexport rpc_malloc() and rpc_free()
+e2c4d7483a9b94cd93426e3b3e40411dc56bb2f4 NFSD: filecache: add STATX_DIOALIGN and STATX_DIO_READ_ALIGN support
+15a14e59745c6cbd55f9c5ef0207a7023ccf0986 nfs/localio: make trace_nfs_local_open_fh more useful
+f5f734c3d49a2d949abdade224c5903858764450 nfs/localio: avoid issuing misaligned IO using O_DIRECT
+eaf91f9035617de8724958778edf6cb1312fd7a8 nfs/localio: refactor iocb and iov_iter_bvec initialization
+3378aa6738078672429bf30f8936eb44f9f636a7 nfs/localio: refactor iocb initialization
+6800818a39172bf7eacd4404c5e58dde3ed8b980 nfs/localio: add proper O_DIRECT support for READ and WRITE
+eb67ad3412bc2060bf259f9748773e1affebd37d nfs/localio: add tracepoints for misaligned DIO READ and WRITE support
+fdc03a9a483144b7b77e701a615093e160a8ef08 NFS: add basic STATX_DIOALIGN and STATX_DIO_READ_ALIGN support
+5aa6c091e160daceb0fdf003dace9789fc96962b Add CONFIG_SUNRPC_DEBUG_TRACE=n to default config
+731279f72131dfabbe4fc00dda6c1f68036ef071 NFSv4/flexfiles: Use ds_commit_idx when marking a write commit
+0ecafa634c9c50ead34cdf81b6a71e7365a3aba5 NFSv4/flexfiles: Update low level helper functions to be DS stripe aware.
+de81402d1ed102669a509fc116842ff93636ccd7 NFSv4/flexfiles: Read path updates for striped layouts
+bbfb2e53d744ba404ace0a2d1339407584691e9c NFSv4/flexfiles: Commit path updates for striped layouts
+7fa53864f14a662aa9e31be36398fbdf956891f6 NFSv4/flexfiles: Write path updates for striped layouts
+33e3606b553f2c30c1fc115dfb77a947331ac400 NFSv4/flexfiles: Update layout stats & error paths for striped layouts
+d3059b4a44667b914629bbb5685e539cd9163f10 NFSv4/flexfiles: Add support for striped layouts
+a84ce7a7c1a1fc988628b97c59d9263ee04b9d1c pnfs: Fix TLS logic in _nfs4_pnfs_v3_ds_connect()
+d6b891ab5824fa350b36f6c76438be3dc807765a NFS: Check the TLS certificate fields in nfs_match_client()
+413746633ec6fe2c3bb507de59a26972ddebfe57 nfs/localio: remove unecessary ENOTBLK handling in DIO WRITE support
+22ce53c225dac75c3d6c65017307fc870a5dc34d nfs/localio: add refcounting for each iocb IO associated with NFS pgio header
+1b27d92b34dc08b3832d53989b589ec16782a7d3 nfs/localio: backfill missing partial read support for misaligned DIO
+4de593131b1bcf163db27932c0d782ee89596070 nfs/localio: Ensure DIO WRITE's IO on stable storage upon completion
+ae8a7840a1b3c235721b32e15d55920e3bf2870e nfs/localio: do not issue misaligned DIO out-of-order
+10ce683128565db7917afe18d47218fe010d13c6 9p: simplify v9fs_vfs_atomic_open()
+82cd1ba2864f98b9e88c93674070c26ac87e7399 9p: simplify v9fs_vfs_atomic_open_dotl()
+813890cdb2fdc8a944eda2d7a2bcebb5dc30d37e simplify cifs_atomic_open()
+d7e4669f4b81ceb18f8c091b8d7e5b06bf870950 simplify vboxsf_dir_atomic_open()
+40f6b2b4c2dfd20354b9326b6fbd53320b70135a simplify fuse_atomic_open()
+e7ef25af4523b3dfeff2d69804c2999d95694e40 simplify gfs2_atomic_open()
+6a851460bc14be846481164e135d7b758af56888 slightly simplify nfs_atomic_open()
 
---===============0927493436320214862==--
+--===============8932939884182223068==--
