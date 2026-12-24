@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7547614859724322335=="
+Content-Type: multipart/mixed; boundary="===============3195086771868834784=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:35 -0000
-Message-Id: <179808777504.1869034.3837446709844501547@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:49:37 -0000
+Message-Id: <179808777767.1869109.14686519097148701450@gitolite.kernel.org>
 
---===============7547614859724322335==
+--===============3195086771868834784==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nvme
-    old: af261c9eff397713023377a5c837d0b98f282377
-    new: 28b131354898e2dec0fd0fb9bf3d867a5bf859af
-    log: revlist-af261c9eff39-28b131354898.txt
+  - ref: refs/heads/kernel-6.12/mm
+    old: 526cad199349fced0e3e117a23c5d294bffa9511
+    new: ffab61a1583ed282b6ce6c1605550ec3fe39c969
+    log: revlist-526cad199349-ffab61a1583e.txt
 
---===============7547614859724322335==
+--===============3195086771868834784==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-af261c9eff39-28b131354898.txt
+Content-Disposition: attachment; filename=revlist-526cad199349-ffab61a1583e.txt
 
 5ffa5043393a8cdf73b4dcf5ebc9a8b18b4aef66 block: remove bio_add_zone_append_page
 0e946311f189ac0dc0f50d887ebd4a4c651ffcd4 nvmet: bound zone append to BIO_MAX_VECS segments
@@ -837,9 +837,10 @@ e0efe9fa772d39d2a121e318abaae0d3ebc687e6 Revert "nfsd: widen nfsd_genl_rqstp add
 c337dbe0d0843b9c7204459b2d7904fb4ec3e651 Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 79c154b6e58f18f85dd95ada5c37f8f3820c808c Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 cb97f8aac0f8388874709dfbc657f92093744cf7 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
-f3facd009b678a3f8aa415ab316dfa7bf86a1b38 redhat/kernel.spec: fix kernel_meta_package
-cf0b6654451148220e902023d88cb60e9b728bc1 redhat/kernel.spec: for .el8 verify that gettid() is missing
-5d76c1c388b348ec7a72e5bff8a491be77946cc0 Reapply "nvme: make keep-alive synchronous operation"
-28b131354898e2dec0fd0fb9bf3d867a5bf859af Revert "nvme-fabrics: fix kernel crash while shutting down controller"
+c72dbc5061219ef46c451ba8127c4799a16598d1 redhat/kernel.spec: fix kernel_meta_package
+043addd368d866c79f78434a8b0a58c2ddb50acb redhat/kernel.spec: for .el8 verify that gettid() is missing
+6cb6d4233aa2c12309d01285fc5b5e2ac7aebac4 filemap: filemap_read() should check that the offset is positive or zero
+5c4bcaf26bbf998f0466c10bf3ec4e9a8c40b3f1 mm/filemap: don't call folio_test_locked() without a reference in next_uptodate_folio()
+ffab61a1583ed282b6ce6c1605550ec3fe39c969 filemap: move prefaulting out of hot write path
 
---===============7547614859724322335==--
+--===============3195086771868834784==--
