@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0599024913415072843=="
+Content-Type: multipart/mixed; boundary="===============3495336212337588626=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:11 -0000
-Message-Id: <179814151168.103728.16646426376820822695@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:13 -0000
+Message-Id: <179814151391.103812.17581032647333901833@gitolite.kernel.org>
 
---===============0599024913415072843==
+--===============3495336212337588626==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-1
-    old: d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234
-    new: 6bca63f068562b0e52f8dee5ae5411cf8e6ca61e
-    log: revlist-d1c870a7124b-6bca63f06856.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
+    old: 8e3a091c317627c432606d31ddd0e3068d7e2b1e
+    new: 5e3e2bdccfbe5a1cc7dfeda0f7a14849f44f6264
+    log: revlist-8e3a091c3176-5e3e2bdccfbe.txt
 
---===============0599024913415072843==
+--===============3495336212337588626==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d1c870a7124b-6bca63f06856.txt
+Content-Disposition: attachment; filename=revlist-8e3a091c3176-5e3e2bdccfbe.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -89,5 +89,6 @@ ca85f03a384d5ba9de68fb03eb1fad648943de74 nfs: unify security_inode_listsecurity(
 5c2276b8d2443c7c034fa7cf6016f09fc2f3d46a sunrpc: rpc_debug and others are defined even if CONFIG_SUNRPC_DEBUG unset
 acd34dfee246a89713b414e21ffee102d16e32d0 SUNRPC: Change list definition method
 6bca63f068562b0e52f8dee5ae5411cf8e6ca61e nfs: nfs4proc: Convert comma to semicolon
+5e3e2bdccfbe5a1cc7dfeda0f7a14849f44f6264 NFS: Fix NFS KConfig typos
 
---===============0599024913415072843==--
+--===============3495336212337588626==--
