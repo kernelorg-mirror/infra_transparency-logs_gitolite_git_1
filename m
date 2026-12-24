@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5780615978528625894=="
+Content-Type: multipart/mixed; boundary="===============5999357416149356191=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:51:06 -0000
-Message-Id: <179808786657.1874021.18116022149732602854@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:51:09 -0000
+Message-Id: <179808786929.1874102.8041611164032679160@gitolite.kernel.org>
 
---===============5780615978528625894==
+--===============5999357416149356191==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,29 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.1-2
-    old: 741476fa949f97e1e1a54c9944c64e4699a20f71
-    new: 75c535ed1786226e70872fcbdc7a5338571ae8a4
-    log: revlist-741476fa949f-75c535ed1786.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.2
+    old: 4ab1dc43a079aa1099576ada078fe76b30ea2fec
+    new: 664fe2a09e0597491e05b025a58175f45f362413
+    log: revlist-4ab1dc43a079-664fe2a09e05.txt
 
---===============5780615978528625894==
+--===============5999357416149356191==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-741476fa949f-75c535ed1786.txt
+Content-Disposition: attachment; filename=revlist-4ab1dc43a079-664fe2a09e05.txt
 
-3df9c46b4aa529a024d0e15cd4810a9b7736b494 can: isotp: reject socket options while a transfer is active
-85c545afadd68e9d9f99aa7dfda9f3df86545f18 can: mcp251x: deliver the TX echo before RX frames of the same pass
-07d0078d0e2f46bad904beb07566445f76182a02 can: j1939: avoid address-claim timer deadlock
-8a87611507feda8c08df1ca0214efcbdd1d954ce can: j1939: do not pass a NULL skb to the socket layer
-07587c8ca1c764118aa3d39a80efe05ba9fb506d ionic: reject Tx ring sizes below the minimum
-299390a1634989c672eedc0627b21798d025213e net: init shinfo->gso_segs from qdisc_pkt_len_init()
-3c97680f0d97d9621ec84b8d2ca23385e46041d6 ionic: limit TSO segments to the minimum Tx ring size
-8f6dbbea09c3be9b212fb67d46040c983cf70de1 wifi: ath10k: fix status of bundled mgmt tx completions
-e65e09782d04f0f9b79d3ff68a0557684be0574f wifi: ath9k: fix beacon slot selection once TSF exceeds 2^39 us
-0ec24d351dc8790068c3c5efe305777c724be2fd wifi: ath9k_htc: fix beacon slot selection once TSF exceeds 2^42 us
-f0e9791e3fd4e0214c12e8d3ba7e1e48a489f833 sctp: preserve stream scheduler across outq teardown
-e03abf8e556b46aa75149071f1c54b6062c57663 hwmon: (aquacomputer_d5next) Fix collection check for Aquaero devices
 d1d28a74e7281e8f895b9596dbd8128e4534563c hwmon: (it87) Lock the device while reading the temperature sensor type
 ef3716c9b42f20cd7256cc1fb29fc7d4fe3c1a33 hwmon: (tmp513) avoid divide by zero from rounded-down current LSB
 b3a4d3e0393cd8f0ac64a82d42b1ba9074f0d32a hwmon: (emc2305) fix division by zero for a small tach reading
@@ -1050,5 +1038,17 @@ b4f7bee6639909e2074b6fc6565f846ac7465062 nfsd: update mtime/ctime on CLONE in pr
 8cc808f564d9f21bbe5ff8f846d54a295730a03f sunrpc: start cache request seqno at 1 to fix netlink GET_REQS
 5a62868fe2f09dbfb3872cbbeb3d190d0c52e689 sunrpc: prevent out-of-bounds read in __cache_seq_start()
 75c535ed1786226e70872fcbdc7a5338571ae8a4 NFSD: Report whether fh_key was actually updated
+5767e69cb4c8bf4881f81ea73ef5a49785723a3c sunrpc: skip svc_xprt_enqueue when no work is pending
+cf1943b97ce4e0d257cc4c9edc828d508740fcb8 sunrpc: skip svc_xprt_enqueue in svc_xprt_received when idle
+a4f553ac0f095fa07d3c824a4591d5f0f2cd0478 sunrpc: skip svc_xprt_enqueue when transport is busy
+8147929818447fd873bf35d75c19fe621a6d6c19 nfsd: move struct nfsd_genl_rqstp to nfsctl.c
+6a43af68a404fcb34318227bfb45edfef6c0c806 NFSD: Increase the default max_block_size to 4MB
+68fb6d3a2796cbec2f171ed8ad9f4c887788a6ea svcrdma: Release write chunk resources without re-queuing
+78dce53dfc28a6787658ca872c42a75531fdd173 Revert "NFSD: Defer sub-object cleanup in export put callbacks"
+ed58d101adcf20680158dae28a7dc7230fda87e2 SUNRPC: Return an error from xdr_buf_to_bvec() on overflow
+492c65083ad628b2e48b36580816d7cff20960d5 sunrpc: harden rq_procinfo lifecycle to prevent double-free
+cc3d883b6ea96be3e844dab5cb02b3359a898c4f nfsd: fix dead ACL conflict guard in nfsd4_create
+76d28aaf169926c4a52aeb7f7039843d7b39cff6 nfsd: fix inverted cp_ttl check in async copy reaper
+664fe2a09e0597491e05b025a58175f45f362413 svcrdma: wake sq waiters when the transport closes
 
---===============5780615978528625894==--
+--===============5999357416149356191==--
