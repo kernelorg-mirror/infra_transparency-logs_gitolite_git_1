@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1451239767796144845=="
+Content-Type: multipart/mixed; boundary="===============4085310763714543208=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:03:37 -0000
-Message-Id: <179813541727.37878.5966681809846809116@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:03:39 -0000
+Message-Id: <179813541944.37954.1956459482047373397@gitolite.kernel.org>
 
---===============1451239767796144845==
+--===============4085310763714543208==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
-    old: f0c1e6022113c72a0bb9b7cb1ea7acef50189a88
-    new: 1a1b00a2d56164b8f0ea3a1288d796f33fc3fa8d
-    log: revlist-f0c1e6022113-1a1b00a2d561.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
+    old: 994238158ce42f3768312fe0121232589f8a0df0
+    new: c3e5cebd1f5642efc8cd5f4352a935bea1d04ab0
+    log: revlist-994238158ce4-c3e5cebd1f56.txt
 
---===============1451239767796144845==
+--===============4085310763714543208==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f0c1e6022113-1a1b00a2d561.txt
+Content-Disposition: attachment; filename=revlist-994238158ce4-c3e5cebd1f56.txt
 
 af7a2f97e8b566cb6f0ff2e153be72efef6dd6f3 SUNRPC: Split recv_lock out of xprt->queue_lock
 b991234c72e4b079023a221fa2e12ed9b5e9925a SUNRPC: Set WQ_SYSFS on rpciod and xprtiod
@@ -87,15 +87,5 @@ b031e3a08119dba430d2102444d2e7f9f72d7bbb NFS: skip inode->i_lock for WRITE repli
 f3ed46eb2e3ef518fbb3d95effb5f8f407be35e7 NFS: skip inode->i_lock when a delegated timestamp is already current
 9a614da406afb443d3d4ede1d6433a7b781a497e pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 c3e5cebd1f5642efc8cd5f4352a935bea1d04ab0 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
-d3089cd89f7ce2144f4039182663d4d5319178c7 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
-b94ec2bd6d848ba7d46377a80ae897fb7a79363b NFS: invalidate LOCALIO direct-write post-op attributes at completion
-772d66e499a4b86f677451851cf14a8ee965595d nfs_common: share the direct I/O write split
-0583c16d0c385e95ac4a8f6f18ef5c9ab7574d45 nfs_common: share the rule for persisting a split direct write once
-0e51cbb677e0703c20a31d3f676b824bcc8f5739 NFS/localio: split direct writes using NFSD provided nfs_common code
-63b0f5002156133df47cea1442bdca52ca928fc1 NFS/localio: persist a synchronous direct write once, after all its segments
-046e7d15c968ae82e3222ee01c355046639c7d9e nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
-20f5a3fb6db3bb6665062bbf1f1bf4d4e8d274d2 nfs_common: drop a whole-file write's DONTCACHE pages at once
-471096df0e2606d06d092faa824a202cc1ba9a94 NFS/localio: complete a direct write that shares a page before it returns
-1a1b00a2d56164b8f0ea3a1288d796f33fc3fa8d Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 
---===============1451239767796144845==--
+--===============4085310763714543208==--
