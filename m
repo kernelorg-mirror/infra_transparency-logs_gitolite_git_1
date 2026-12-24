@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5397606556468098332=="
+Content-Type: multipart/mixed; boundary="===============1599029590251548936=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:20 -0000
-Message-Id: <179814152082.104084.18318984167434506414@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:23 -0000
+Message-Id: <179814152317.104183.7492745595547877307@gitolite.kernel.org>
 
---===============5397606556468098332==
+--===============1599029590251548936==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
-    old: 11b4765000c915b6fc18e579eef7a723c6b53844
-    new: 2f157a4815b56479de6eb2bf535570dbb258c14c
-    log: revlist-11b4765000c9-2f157a4815b5.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.3-fixes
+    old: 892d312b214a185e3f1ffd4bd50ef0a31a011469
+    new: e8c177958490c1715ac450537d8afd06886e3c36
+    log: revlist-892d312b214a-e8c177958490.txt
 
---===============5397606556468098332==
+--===============1599029590251548936==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-11b4765000c9-2f157a4815b5.txt
+Content-Disposition: attachment; filename=revlist-892d312b214a-e8c177958490.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -113,5 +113,13 @@ ed3ad4458c103c4826a1d38e6f69a1c664311fb4 NFS: write_completion: dereference loop
 940b08c0bef1816f6ed7c5ffbc3253eaeb91842f NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
 f44bc7eec9af6426027e40f07188c4780bc5cf4d NFS: correct CONFIG_NFS_V4 macro name in #endif comment
 2f157a4815b56479de6eb2bf535570dbb258c14c NFS: Use common error handling code in nfs_alloc_server()
+7a05c20765060b2f197bd7374b5966eda1acdf44 NFS: Return a delegation the client fails to record
+fde43c07e5f2838560218dbf06178dfca454929e NFS: fix folio dereference before NULL check in nfs_inode_remove_request()
+ea897ccca30f709d5915e58a361daf9f897649b4 NFS: Fix delayed delegation return list handling
+6f19667b5e3cd2f3f87281d98b973955d4da017e NFS/localio: issue IO inline when not in a memory-reclaim context
+cfffa89c1444d743b3a18ff9db6eaa7ca8fd5e85 NFS/localio: remove dead FLUSH_SYNC handling from nfs_local_commit
+26dd2031cde44db9ee0f9088f5130efb5e086251 NFS/localio: issue commit inline when not in a memory-reclaim context
+c55592839526b369ff37254d012bf7c5ab91519d NFS: fix delegation_hash_table leak when nfs4_server_common_setup() fails
+e8c177958490c1715ac450537d8afd06886e3c36 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
 
---===============5397606556468098332==--
+--===============1599029590251548936==--
