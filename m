@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Thu, 24 Dec 2026 19:24:12 -0000
-Message-Id: <179814025219.89578.11480968134995844156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/android-os
+Date: Thu, 24 Dec 2026 19:43:43 -0000
+Message-Id: <179814142321.101545.12358177700656919098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-user: jejb
+repo: pub/scm/linux/kernel/git/iwlwifi/android-os
+user: mkorenbl
 changes:
-  - ref: refs/heads/master
-    old: 6dfbdf8815a59bb0d5c798ca881697a2bae0c29c
-    new: 3ddc912ef5767b69c70e6ea3dd4e87f775e0dc34
-    log: |
-         3ddc912ef5767b69c70e6ea3dd4e87f775e0dc34 doc: clarify the exact format of CommandPolicy
-         
+  - ref: refs/heads/release/core24.90_3
+    old: 0000000000000000000000000000000000000000
+    new: 904c60bccae0614842ab27cf1621350478dc913c
+  - ref: refs/tags/core24.90-2026-12-24
+    old: 0000000000000000000000000000000000000000
+    new: b8418e4c621a70beea103874df4650b511530bec
