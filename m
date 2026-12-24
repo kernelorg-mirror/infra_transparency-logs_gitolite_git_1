@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1268320989923294199=="
+Content-Type: multipart/mixed; boundary="===============5397606556468098332=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:18 -0000
-Message-Id: <179814151849.103993.14143124567948644689@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:20 -0000
+Message-Id: <179814152082.104084.18318984167434506414@gitolite.kernel.org>
 
---===============1268320989923294199==
+--===============5397606556468098332==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
-    old: e3dd7284990c35181b04420e25d83b62982db5f0
-    new: ed3ad4458c103c4826a1d38e6f69a1c664311fb4
-    log: revlist-e3dd7284990c-ed3ad4458c10.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
+    old: 11b4765000c915b6fc18e579eef7a723c6b53844
+    new: 2f157a4815b56479de6eb2bf535570dbb258c14c
+    log: revlist-11b4765000c9-2f157a4815b5.txt
 
---===============1268320989923294199==
+--===============5397606556468098332==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e3dd7284990c-ed3ad4458c10.txt
+Content-Disposition: attachment; filename=revlist-11b4765000c9-2f157a4815b5.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -107,5 +107,11 @@ b91676dad1c447bde61401ef2efd95ec97d97886 NFS: fix writeback in presence of error
 d689210b470e0f48eafc4a11e71b04ca112b4124 NFS: remove redundant __private attribute from nfs_page_class
 e57811281cc5772fb6969a8866ceedb0939890d5 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 ed3ad4458c103c4826a1d38e6f69a1c664311fb4 NFS: write_completion: dereference loop-local req, not hdr->req
+0391bf9e46a869357ba96f98919d0701c0001882 sunrpc: Fix error handling in rpc_sysfs_xprt_switch_add_xprt_store()
+161e46c62641bddd957296e3f1cdac9c62b00b34 NFS: show redacted cert_serial and privkey_serial in mount options
+22f2df698f1a3412be4f6819ced5f2e53b9d71cc sunrpc: fix uninitialized xprt_create_args structure
+940b08c0bef1816f6ed7c5ffbc3253eaeb91842f NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
+f44bc7eec9af6426027e40f07188c4780bc5cf4d NFS: correct CONFIG_NFS_V4 macro name in #endif comment
+2f157a4815b56479de6eb2bf535570dbb258c14c NFS: Use common error handling code in nfs_alloc_server()
 
---===============1268320989923294199==--
+--===============5397606556468098332==--
