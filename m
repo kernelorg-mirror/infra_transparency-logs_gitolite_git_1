@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4735668193560182045=="
+Content-Type: multipart/mixed; boundary="===============5414034783367667112=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:04 -0000
-Message-Id: <179808780418.1871055.13512226293990269539@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:06 -0000
+Message-Id: <179808780669.1872000.10259195705822140072@gitolite.kernel.org>
 
---===============4735668193560182045==
+--===============5414034783367667112==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,20 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-1
-    old: d71768559e5b42ef5413e9438b57759d7fd61a6e
-    new: d0c6ea61bffc16442c50eba2a1a2622901d5109c
-    log: revlist-d71768559e5b-d0c6ea61bffc.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-2
+    old: 1a01c3817c2262ea05002d9d76d93637bd96c064
+    new: 327c44713e06fe216d752845d164530ceab18ac5
+    log: revlist-1a01c3817c22-327c44713e06.txt
 
---===============4735668193560182045==
+--===============5414034783367667112==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d71768559e5b-d0c6ea61bffc.txt
+Content-Disposition: attachment; filename=revlist-1a01c3817c22-327c44713e06.txt
 
-d7810bc4d7a9c18bd0ec0188d2e8014a3cbc4876 bpf: Include <linux/prandom.h> instead of <linux/random.h>
-4bab942f595b8903a3a12ec9a07e2bbf3f9dbe8b bpf: Use dedicated workqueue for freeing BPF programs
-d9d13502b680c3accea024025e78102ca43b4fc1 pinctrl: scmi: map the schmitt trigger enable to its SCMI type
 34cf0992eaab396066daabab5760bf65eefed3f8 accel/qaic: Harden checks in BO execute and wait IOCTLs
 9ddf8426d2280922b1b97feb49094d8bc4aa3a7e bpf, lsm: Mark backing_file_alloc/free LSM hooks as untrusted
 d8b3745d31742598dc9b91a4b3bb1099afbc8c06 bpf: Fix verifier model mismatch on __sk_buff.remote_port narrow read
@@ -1050,5 +1047,8 @@ c02df69af6ab37deadd6d1d353d1a26f20e10fb6 NFSv4.1: pass transport for callback sh
 3dfcc011f346d53a388ba52b5d19a25e229834d7 nfs/localio: fix regression due to out-of-order __put_cred
 c1136f2fb2bf4a83d86ef77e6913a140e757ce1c nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
 d0c6ea61bffc16442c50eba2a1a2622901d5109c nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
+27ee4056027606b5f38938935d80df6204b6d2d7 NFS/localio: Stop further I/O upon hitting an error
+a899edd3e304633ca647b3002a8d28fb82a8cee4 NFS/localio: Deal with page bases that are > PAGE_SIZE
+327c44713e06fe216d752845d164530ceab18ac5 NFS: Fix size read races in truncate, fallocate and copy offload
 
---===============4735668193560182045==--
+--===============5414034783367667112==--
