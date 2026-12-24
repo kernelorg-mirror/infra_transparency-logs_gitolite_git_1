@@ -1,20 +1,43 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 24 Dec 2026 03:41:20 -0000
-Message-Id: <179808368048.1831579.11964532179428197607@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============5482681949858170057=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 24 Dec 2026 04:07:15 -0000
+Message-Id: <179808523516.1844414.687691567861905782@gitolite.kernel.org>
+
+--===============5482681949858170057==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/stable/stable-queue
-user: sashal
+repo: pub/scm/linux/kernel/git/snitzer/linux
+user: snitzer
 changes:
-  - ref: refs/heads/master
-    old: c658a41e171af4a20212c4ae8297c3c917ba541d
-    new: a14b3eb91be446eb4003ddcf4f6785ea0f3bf1e0
-    log: |
-         96b582b120dfe25dee681f3769b17a196512f5e6 drop 6 patches from 6.6 and 6.1 based on RC review feedback
-         a14b3eb91be446eb4003ddcf4f6785ea0f3bf1e0 Fixes for all trees
-         
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary
+    old: 2857afd1935daf1ab0215a08d65c7d10b4500bcd
+    new: 715c144680711d6923ad7de881b23350143f6878
+    log: revlist-2857afd1935d-715c14468071.txt
+
+--===============5482681949858170057==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-2857afd1935d-715c14468071.txt
+
+4fbba51a383dd64ef716548a3103d185a21d56c9 NFS: Restore O_DIRECT error reporting for a failed pNFS resend
+aee8fa63d757014f80463716a5ca148c2371b414 NFS: Factor nfs_direct_write_reschedule_reqs() out of reschedule_io
+e43ff566f6eca4ca3d19f6e526bd2b4aef7dc76e NFS: Report O_DIRECT requests that a pageio descriptor drops
+90d5f5796f7bc603edaa0d0561a30cccf4c0aaed NFS: send every mirror when one of them can take no more
+ef03b53892bbc3c14208455aaf5fa2088e08ac36 pNFS/flexfiles: don't switch a busy mirrored write descriptor to the MDS
+b4017d34af0e83703c097234c34182c58bf8961d NFS: make the O_DIRECT write work a delayed_work
+9f082bde23f9cc5ad18bf9910fb06be6c6c53c5c NFS: wait before resending an O_DIRECT write that was refused again
+f76d7b49e1761b3566306c26e2857b0b2110ad03 pNFS/flexfiles: look for a deviceid in the layout's segments
+b88f7e0c610c3e77c33048ea7fc3ba0731401ae8 pNFS: add a layout segment hold that doesn't keep the layout in use
+dcd30cacf4966c0333f78495f9fe1e7b7675bdbc pNFS: don't keep a layout in use from an idle pageio descriptor
+249db8bcf0aa2e7c21800258aa6ac31c8ca42b5d pNFS: don't keep a layout in use from a commit bucket
+36b5e6740254f9a743bab5e40bcd885b3ad82ba0 NFS: wait and resend a folio refused with -EAGAIN in nfs_wb_folio()
+715c144680711d6923ad7de881b23350143f6878 pNFS: answer a file recall with NFS4ERR_DELAY while I/O drains
+
+--===============5482681949858170057==--
