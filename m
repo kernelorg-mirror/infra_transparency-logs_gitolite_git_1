@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4505424393606216726=="
+Content-Type: multipart/mixed; boundary="===============0745000292947405701=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:19:28 -0000
-Message-Id: <179813636893.46573.16357772746581194427@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:19:31 -0000
+Message-Id: <179813637197.46797.17208716146083001464@gitolite.kernel.org>
 
---===============4505424393606216726==
+--===============0745000292947405701==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,24 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/NFSD_TCP_WRITE_ZEROCOPY-canary
-    old: b86a293d9a1a9da077491020380f3ce6faa226e1
-    new: c778dfc9e286b5b01cc8729d651a858a572ebde2
-    log: revlist-b86a293d9a1a-c778dfc9e286.txt
+  - ref: refs/heads/kernel-7.3/nfs-and-nfsd-performance-canary-client
+    old: 454a7526b0faf113fb7dd2368d522c9c34b76734
+    new: fbbed34aede50ba5e0f5f889f4a72967eddb194f
+    log: revlist-454a7526b0fa-fbbed34aede5.txt
 
---===============4505424393606216726==
+--===============0745000292947405701==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b86a293d9a1a-c778dfc9e286.txt
+Content-Disposition: attachment; filename=revlist-454a7526b0fa-fbbed34aede5.txt
 
-b0893e5cdd543ca1b8d8b57a107c9d69c9a09938 pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
-f0c045b8d260717b863187a4af3f93d89b0edefd pNFS: Fix use-after-free of layout header in pnfs_update_layout()
-ada6ff37673f3ec168c7757e22744f5e4e3106c6 NFSv4: Fix nr_active_delegations underflow on a duplicate delegation
-e6dfc98097fcd25508cf1f120260d81af31e17a5 NFS/localio: complete a write outside of file_start_write()
-fde592fc4e1751cde0234c0dd169adaab58e72ab SUNRPC: Fix integer overflow in gss_unwrap_resp_integ() bounds check
-4a7ad1bcbd8f312cf04ae6cbca43c953594402df SUNRPC: Discard cached GSS sequence numbers on credential renewal
-e27b7727c1bbefbcea623ae88dbbfaf127d13100 SUNRPC: Check a GSS reply body against the verifier's sequence number
 539bd2bc248b2767484b1443da63d36ffdd585f7 SUNRPC: Limit the size of a GSS reply checksum
 c2d71a78c3713fdd62b14d0bb36e1783aa8cbd87 NFS: accept the 'nosoftreval' mount option
 6c9ffc682bda0e5f2bd16f0c371db1ec17a78052 pNFS/flexfiles: end a write when a signal interrupts the DS connect
@@ -1050,5 +1043,12 @@ e7a8db388492888d1039b49b6ea2ad485c06c86c NFSD_TCP_WRITE_ZEROCOPY: FLAMEGRAPH rou
 73e13b4b2160970a3bd8b11047e1a4b9a607c008 NFSD_TCP_WRITE_ZEROCOPY: xeu-rig: round 61 done, where it ended
 82aff8bcb98ffb777fea613effe9c3f422973843 AGENTS.md: the series regrouped and on v7.3-11
 c778dfc9e286b5b01cc8729d651a858a572ebde2 NFS/localio: cache the segment boundary for NOWAIT direct I/O
+36434ae5b4a1b977b500c8d9d5cca47e12058438 nfs/localio: pass kernel bvec fragments through direct I/O and count every copy
+735a031376bb1f774542ef1313cf273f6b72c1cb NFS: NOWAIT direct write over RPC defers request build and issue to a workqueue
+e228843025c5a0f15b0c40c6c15f38796ff2499f NFS: allow nconnect up to 128
+080590aac9fba2eeba4e2e680acbde1cbe1342a5 SUNRPC: hand a sent task from sending to pending without a requeue
+6bddb9826939ef1ae8366e84bccf818a603773ca SUNRPC: let NFS pgio and commit run the first RPC leg in the caller
+ef124551bf94d4f0c68f8455a8ec7eec47e88ce3 SUNRPC: make rpciod a per-CPU workqueue
+fbbed34aede50ba5e0f5f889f4a72967eddb194f nfs/localio: split on a real file in the copy-classification KUnit tests
 
---===============4505424393606216726==--
+--===============0745000292947405701==--
