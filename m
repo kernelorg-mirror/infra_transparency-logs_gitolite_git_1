@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4750258154671202062=="
+Content-Type: multipart/mixed; boundary="===============2783456415084764090=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:07:19 -0000
-Message-Id: <179808523999.1844570.3037702483856061014@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:07:22 -0000
+Message-Id: <179808524228.1844648.9871916030368178160@gitolite.kernel.org>
 
---===============4750258154671202062==
+--===============2783456415084764090==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention
-    old: 372ea5273ff2ed63799673d725baf95e8a2375cd
-    new: 994238158ce42f3768312fe0121232589f8a0df0
-    log: revlist-372ea5273ff2-994238158ce4.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-ff-layout-contention
+    old: 54ff09f48edfa4f15f0656ab5793ca3cd8918d4e
+    new: e9c187d2741f67baf1fc3cdef26f3aaf8539cca0
+    log: revlist-54ff09f48edf-e9c187d2741f.txt
 
---===============4750258154671202062==
+--===============2783456415084764090==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-372ea5273ff2-994238158ce4.txt
+Content-Disposition: attachment; filename=revlist-54ff09f48edf-e9c187d2741f.txt
 
 4fbba51a383dd64ef716548a3103d185a21d56c9 NFS: Restore O_DIRECT error reporting for a failed pNFS resend
 aee8fa63d757014f80463716a5ca148c2371b414 NFS: Factor nfs_direct_write_reschedule_reqs() out of reschedule_io
@@ -47,5 +47,11 @@ dcd30cacf4966c0333f78495f9fe1e7b7675bdbc pNFS: don't keep a layout in use from a
 9a2a9873c2bd1a1f714e47a27fd3203032055143 NFS: skip inode->i_lock when a delegated timestamp is already current
 733db157960bc11a9c5c1d369885be1268a022ae pNFS/flexfiles: don't take inode->i_lock to release empty commit info
 994238158ce42f3768312fe0121232589f8a0df0 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+5ab27154843f549312b8e15ffb00e2bf621f5205 pNFS/flexfiles: don't dirty the layout segment on every data server RPC
+de92affba99a9da0a2757e1f307e82806db0cc66 NFS: only account read_io/write_io when an I/O mdsthreshold is in use
+50d9b88ce613e49327dd250386163d7f441ffda3 NFS: finish stable O_DIRECT writes without the nfsiod round trip
+9f2db1a06228544979c97b448d17c29249d25c50 NFS: admit O_DIRECT I/O without taking inode->i_rwsem
+a0f5687f0545b0bb22c973346114f28705cdabad pNFS/flexfiles: give the read-mostly layout segment fields their own cacheline
+e9c187d2741f67baf1fc3cdef26f3aaf8539cca0 pNFS/flexfiles: bound data server RPCs with pg_bsize instead of a per-page test
 
---===============4750258154671202062==--
+--===============2783456415084764090==--
