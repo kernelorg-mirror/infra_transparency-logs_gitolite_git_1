@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7167137263597575688=="
+Content-Type: multipart/mixed; boundary="===============0000104066474864138=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:49 -0000
-Message-Id: <179808784929.1873485.8734870611856059578@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:51 -0000
+Message-Id: <179808785196.1873558.10016569196451793905@gitolite.kernel.org>
 
---===============7167137263597575688==
+--===============0000104066474864138==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,19 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-1
-    old: 7c3c170de86b80581c4bc1a9852e4855438095eb
-    new: c2b302798b7a714fe5e876c4116461740f8b5365
-    log: revlist-7c3c170de86b-c2b302798b7a.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-2
+    old: 399f827d843bc49b65cd34d89117e4d8e89089f7
+    new: 8edb1d912db556dd100ab4195495dd818926bf62
+    log: revlist-399f827d843b-8edb1d912db5.txt
 
---===============7167137263597575688==
+--===============0000104066474864138==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-7c3c170de86b-c2b302798b7a.txt
+Content-Disposition: attachment; filename=revlist-399f827d843b-8edb1d912db5.txt
 
-47db49e8a3ffcc6e7b039dcbd70248ad459991d4 virtiofs: zero the reply region of the argument buffer
-7bdb7b28fd07a317f7a45d5f7fabaff8c928a2bf tracing: Restrict perf filters that read kernel strings
 ca1950066fcab571a6956869d0723f77ffeabf70 tracing/hwlat: Do the latency calculations in nanoseconds
 b8ab40826b3347ba535b9204bb18757072c3f4fa ftrace: Use guard for match_records()
 60f7d1a43e37a864cd1a2d5b2822442aaa188d04 tracing: Properly match strings that start with numbers
@@ -1050,5 +1048,7 @@ e52bbbca6234d8170766e60c3aeec578c7d38ca1 NFSD: Add toctree entry for NFSD IO mod
 f83ea2f4b3e0826422b6072cb1fb71eede19faba NFSD: nfsd-io-modes: Separate lists
 435177847cdf04549a2ad6cef664ff171a176249 nfsd: fix memory leak in nfsd_create_serv error paths
 c2b302798b7a714fe5e876c4116461740f8b5365 NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
+580ef81098f679275004f5f6b13012f982cc54d0 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
+8edb1d912db556dd100ab4195495dd818926bf62 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
 
---===============7167137263597575688==--
+--===============0000104066474864138==--
