@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8314950383093782594=="
+Content-Type: multipart/mixed; boundary="===============2856817484565547051=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:51:25 -0000
-Message-Id: <179808788584.1874637.5924086544596940112@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:51:29 -0000
+Message-Id: <179808788902.1874733.10490687750464888797@gitolite.kernel.org>
 
---===============8314950383093782594==
+--===============2856817484565547051==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,32 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-testing-canary
-    old: dc947ef592958ac8a0afc0cf79fcd3df34dc4678
-    new: 788fda0e6e30cca246111853a1f51e74c3044194
-    log: revlist-dc947ef59295-788fda0e6e30.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache
+    old: fbfe36c3acbe56e7c3739ff75b0cca77180eb114
+    new: 3b99f1ed8daac14fcdfa566f935030426285e381
+    log: revlist-fbfe36c3acbe-3b99f1ed8daa.txt
 
---===============8314950383093782594==
+--===============2856817484565547051==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-dc947ef59295-788fda0e6e30.txt
+Content-Disposition: attachment; filename=revlist-fbfe36c3acbe-3b99f1ed8daa.txt
 
-c8337a795f47f058f14e5b3b3c69771fa581a9ef drm/amdgpu: wait for queued user submissions at suspend
-a55e0790a7a2bb6978f7047cf3022e912fa66fd1 drm/amdkfd: fix units when unmapping a PROT_NONE VMA from GPUs
-9d7074256ad0b0b6a3dc7c041ee747288d7c82c5 drm/amdkfd: return the memory violation data to the debugger
-b3da91e5bbec152c97e7c262849bab54582824a6 drm/amdkfd: test copy_from_user() directly in kfd_criu_restore_svm()
-e6feebe0bc6c0ecd98401da75dd8ca582aff2193 drm/amdkfd: Check ownership of device pages for DMA mapping
-3dc2501ae9981a458fe815357e8ec95a061e16ab drm/amdkfd: don't give a GPU access to SVM ranges when no VM
-aa8348752da0e02f1e463422e77aece99e503178 drm/amdkfd: lock event_mutex while counting events for CRIU
-197f72d611676596820b152dd223018b7279600a drm/etnaviv: Release context id on failure
-1eafaf4dcaad8de8b7c5c755d0b88f2b5317c5b4 drm/i915/dsc: Fix QP table index calculation for bpp selection
-d61778e8b7c1fb61b292fb8310d25026b0438557 drm/i915/gem: Free sg table on failure to acquire second folio
-0756b583ba86cddfaee9de299b3987bada033b1b drm/i915: Reject relocation writes to RO userptr
-8bad2b55f26c0a708ab98b540b9fed8269564d6b drm/imagination: Destroy the common FW object when HWRT data setup fails
-ab649208a9f31a7f7556792115ad8d9958320008 drm/imagination: Don't truncate the layer count in max_rts
-7c5903662f398c0e3f072b8166648b8acaf75900 drm/mediatek: dsi: Fix handling of long packet reads
-1e067ca78eab51880ecdab9b03372738bd924bba drm/mediatek: Keep the mutex node reference across deferred binds
 5d4ac4b2907b54259378677b6f3909cfe740bf5f drm/msm/devfreq: Record idle_time at GPU idle onset
 3bb2bfb24de200a93b557eec5dc3b690d26daaf9 drm/msm/a6xx: Fix GMU shutdown idle check
 b8fb86aa051ba6503d388bb6044eb66d2d3be468 drm/msm: Fix sched_prio inversion within a ring
@@ -1050,5 +1035,20 @@ e51ce8aa23bd0c6c563004afe2aef89de36ab7de svcrdma: set WQ_HIGHPRI flag for the sv
 3278ff392998804f025421c371a712d5f4484260 NFS: tell nfsd which client a LOCALIO open is for
 b9724bb9787efeea3613f21da73c3fa946d7fcf3 pNFS/flexfiles: tell nfsd which client a LOCALIO data server open is for
 788fda0e6e30cca246111853a1f51e74c3044194 NFSD: Fix a dentry reference leak in nfsd_unlink()
+ef0df455e14052b6454fd21ddc87dbebf9031d42 filemap: Add a helper for filesystems implementing dropbehind
+49261cee1c9ad56b20d479c49947127240baddb9 mm: rename filemap_fdatawrite_range_kick to filemap_flush_range
+7c1f74aab1821216c4ea8713d57810a02a06f6a9 mm: track DONTCACHE dirty pages per bdi_writeback
+2db5b27113b3c712f756f966628d54899dcd3409 mm: kick writeback flusher for IOCB_DONTCACHE with targeted dirty tracking
+85cd7d70b8b495373471487b001b49bb27fdeaf6 mm: move clearing the dropbehind flag of a found folio into a helper
+5cee002f1ab7de38ae283ac3658434b4e2685317 mm: take a folio off WB_DONTCACHE_DIRTY only if it was counted there
+e0a5ec30b0d857267960caae51ab330c85e88d46 mm: expose WB_DONTCACHE_DIRTY in bdi debugfs stats
+32ca4a64de49338ad10a3daeeacf7cee12ea23f8 fs: let a DONTCACHE writer that syncs the range itself skip the kick
+0912679fa89cce6a35517a9015818218ed4968a8 NFSD: do not kick DONTCACHE writeback for a WRITE that NFSD syncs
+7f9a006109d769644ca892d6bb0013efe78d674f mm: add folio_mark_dropbehind()
+90a5814bfd9f4c438131361d2035c735ebdf952b iomap: add IOCB_DONTCACHE_DELAYED to keep partially written folios
+3b1a4c0ec7764391920ef1d05fb98cad0a73b63a mm, iomap: drop a DONTCACHE_DELAYED folio that is never fully written
+411465ca5f9f39984b343cc93c59767f06fcf12c NFSD: keep the pages that a split WRITE shares with subsequent WRITEs
+3eae0e8b305c46212815b5b105e362a2dc002ca7 nfsd: fetch direct I/O alignment for files handed to the filecache
+3b99f1ed8daac14fcdfa566f935030426285e381 mm: trim the oldest DONTCACHE_DELAYED folios past the threshold
 
---===============8314950383093782594==--
+--===============2856817484565547051==--
