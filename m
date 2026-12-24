@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8118018834069613418=="
+Content-Type: multipart/mixed; boundary="===============7265882389522041581=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Thu, 24 Dec 2026 00:49:39 -0000
-Message-Id: <179807337976.1733511.1930313265382894719@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 00:50:49 -0000
+Message-Id: <179807344927.1735532.8218386228108600851@gitolite.kernel.org>
 
---===============8118018834069613418==
+--===============7265882389522041581==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,32 +16,32 @@ repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
 user: ij
 git_push_cert_status: E
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/review-ilpo-next
     old: eab8db4c8fd6cf14372469c2103d80e13bb2327b
     new: 47c288728a64eb14e1a8f739bcb6309dcb0173e7
     log: revlist-eab8db4c8fd6-47c288728a64.txt
 
---===============8118018834069613418==
+--===============7265882389522041581==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1798073376 +0200
+pusher 82494C117704CD2F6321681959AC4F6153E5CE31! 1798073446 +0200
 pushee ssh://gitolite.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git
-nonce 1798073375-af10f7e5cf617130310fdb5ee485147a24e2f0f0
+nonce 1798073445-33021670eea331b8fc0a0adb9cb7a560b5b90aca
 
-eab8db4c8fd6cf14372469c2103d80e13bb2327b 47c288728a64eb14e1a8f739bcb6309dcb0173e7 refs/heads/for-next
+eab8db4c8fd6cf14372469c2103d80e13bb2327b 47c288728a64eb14e1a8f739bcb6309dcb0173e7 refs/heads/review-ilpo-next
 -----BEGIN PGP SIGNATURE-----
 
-iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCayxsIgAKCRBZrE9hU+XO
-MXauAQDkQ5gS/O9eu0j+I3G5wjhih7fFOI625MS9mmMIOz9+kwD8CniIIOL5CLuD
-KJEaLo70z/SMhIhKKopfYicDn2w4+gg=
-=LBLa
+iHUEABYKAB0WIQSCSUwRdwTNL2MhaBlZrE9hU+XOMQUCayxsZwAKCRBZrE9hU+XO
+MdXYAP9NLEIfAi5Yu7GSTk2iWTcSTCP3HABlOjO8Hgb60VTVaAD/fjvvfhTyzhMp
+iCvg1AOI9dc8wojgwY0GC0iZlOTXygM=
+=KhIK
 -----END PGP SIGNATURE-----
 
---===============8118018834069613418==
+--===============7265882389522041581==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1072,4 +1072,4 @@ aca89b54b46de919b4053961cd97e95cf21e6db7 Merge tag 'trace-latency-v7.5' of git:/
 e6b0eb46651d498776aabd3d00e438187db6f289 Merge tag 'bootconfig-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace
 47c288728a64eb14e1a8f739bcb6309dcb0173e7 Merge tag 'platform-drivers-x86-v7.5-1' of git://git.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
 
---===============8118018834069613418==--
+--===============7265882389522041581==--
