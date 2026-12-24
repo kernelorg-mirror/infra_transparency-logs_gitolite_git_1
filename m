@@ -1,21 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 24 Dec 2026 16:05:06 -0000
-Message-Id: <179812830669.2226713.2814125000483652469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
+Date: Thu, 24 Dec 2026 16:08:49 -0000
+Message-Id: <179812852911.2228465.1633890105409617271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/broonie/ci
+user: broonie
 changes:
-  - ref: refs/heads/main
-    old: 423cb2b020172ae8c2e0a37d8210d65db2330d1e
-    new: 1526ce5cd69f337e82a1d46205ad37f39685652a
+  - ref: refs/heads/asoc-7.5
+    old: f5feef45669532b24ad68123e3747e4bcec4641f
+    new: f0c110f765ceafb3e899298d80b6db61e607f8da
     log: |
-         f2f19779ac7f803ac3e085d29751ff4d7a3622f2 linux-firmware: update firmware for MT7920 WiFi device
-         e70b95e2135967e2fc21e739ef559b4fff59b01d mediatek MT7920: update bluetooth firmware to 20261207091145
-         1526ce5cd69f337e82a1d46205ad37f39685652a Merge branch 'mediatek' into 'main'
+         de8d51d60ab0b9af6a20764ee699aa8e7e68e789 ASoC: rt5682s: Use the I2S1 data length value for 8-bit on AIF1
+         689ee4adecd16c4effb7c50dd5278b9fedad24c3 ASoC: rt5682: Use the I2S1 data length value for 8-bit on AIF1
+         0e0b63160d7723374e1e61f73ee6b80424a29d32 ASoC: rt5668: Use the I2S1 data length value for 8-bit on AIF1
+         b00a6f50d398be81e36ca418d027cbcf4056a48e ASoC: rt5682s, rt5682, rt5668: Fix the I2S1 data length for 8-bit
+         f0c110f765ceafb3e899298d80b6db61e607f8da ASoC: codecs: wcd938x: quiet impedance ramp errors
          
