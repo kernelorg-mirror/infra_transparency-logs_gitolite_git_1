@@ -1,22 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
-Date: Thu, 24 Dec 2026 15:25:10 -0000
-Message-Id: <179812591022.2202811.2836697650166599439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
+Date: Thu, 24 Dec 2026 15:27:14 -0000
+Message-Id: <179812603446.2203271.834757521621477451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/linux
-user: david
+repo: pub/scm/linux/kernel/git/pci/pci
+user: helgaas
 changes:
-  - ref: refs/tags/mm-next-fixes-2026-12-24
-    old: 0000000000000000000000000000000000000000
-    new: c272bf833a5e5521b4898e8373a474775c0ff2cb
-  - ref: refs/tags/mm-next-2026-12-24
-    old: 0000000000000000000000000000000000000000
-    new: 957868f90864ad084dacdcab566defa5d63906a8
-  - ref: refs/tags/mm-test-2026-12-24
-    old: 0000000000000000000000000000000000000000
-    new: bc5ef630a935211a96428daa46e934f8c9e1f477
+  - ref: refs/heads/aer
+    old: a8ef41db75c4c66a625ff146418339be9bc24f35
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/aspm
+    old: 8190bbad3da9c42f8941208448db370f60c6583e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/cardbus
+    old: 2adc0765abf12004c615672320d12a73d9f2a93e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/endpoint
+    old: 214b67779a2abb1d8d5559c4741fd6db06392a8f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/enumeration
+    old: 6c0838fa163316fc5a07d8904635c1de86dbcd5d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hotplug
+    old: ef61a25b3d7f586dcc7834445260cf6522312127
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/misc
+    old: 4b3f034886815b625ff550b4e1392b6afe706b67
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/of
+    old: c5454b5b632a736d78a64e47671dc5ba5953131b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/p2pdma
+    old: 993b7f3275fcdf98dd836fe7b9f1726b7129384f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm
+    old: 7704353e682343e6498a7bf42dcb7fd56a9cdd58
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ptm
+    old: 10eb64dc8934b575023733696b1eece173f22d3c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pwrctrl
+    old: 768dd5261d5309b50f0a5005ecf173af88e96a00
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/reset
+    old: 28699d968d416f160e941e6a51149eb7c9c1e2b7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/resource
+    old: ad6a20c6f7bd9da057de570423887ea4431376a6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/switchtec
+    old: 28ca588893b7bf6b3b3748704787dde0682ce0e9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sysfs
+    old: 898e924c2c1d69fea395b90a4958e1461cfbde7f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vga
+    old: ce4d9b606cd6ca876ddaef208fe20255310f5f5b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/virtualization
+    old: 29fd721b31e44df5235ab6729fc5073e21f03416
+    new: 0000000000000000000000000000000000000000
