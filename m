@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8607928565195835862=="
+Content-Type: multipart/mixed; boundary="===============1924429410327668197=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:11 -0000
-Message-Id: <179808781186.1872177.3546325633954190718@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:14 -0000
+Message-Id: <179808781445.1872332.13096431211868477442@gitolite.kernel.org>
 
---===============8607928565195835862==
+--===============1924429410327668197==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,33 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
-    old: 6b19a056ec3f3dc72fb6e01a1d46df558746d8e4
-    new: 8e3a091c317627c432606d31ddd0e3068d7e2b1e
-    log: revlist-6b19a056ec3f-8e3a091c3176.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
+    old: 4db73a09bab4e6a643784e404c1d3b46645df2b0
+    new: 339fad248a89b3d435af2dac7a65f7bf5364b02d
+    log: revlist-4db73a09bab4-339fad248a89.txt
 
---===============8607928565195835862==
+--===============1924429410327668197==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-6b19a056ec3f-8e3a091c3176.txt
+Content-Disposition: attachment; filename=revlist-4db73a09bab4-339fad248a89.txt
 
-47db49e8a3ffcc6e7b039dcbd70248ad459991d4 virtiofs: zero the reply region of the argument buffer
-7bdb7b28fd07a317f7a45d5f7fabaff8c928a2bf tracing: Restrict perf filters that read kernel strings
-ca1950066fcab571a6956869d0723f77ffeabf70 tracing/hwlat: Do the latency calculations in nanoseconds
-b8ab40826b3347ba535b9204bb18757072c3f4fa ftrace: Use guard for match_records()
-60f7d1a43e37a864cd1a2d5b2822442aaa188d04 tracing: Properly match strings that start with numbers
-b207aa246ffa356bfaaab8aa2434f8e015b3e2e8 gpio: omap: do not unprepare the debounce clock twice on probe failure
-cdbc963ad633e50579256cd0ebe4d32aef1f43a4 tracing/filters: Fix MATCH_END_ONLY on dynamic char arrays
-95f6f9e91ae54f0c1498926734ebd8e3699b79ae mm/mmap: fix VMA iterator range after a failed retry merge in __mmap_region()
-eaa730efa4b99404734c6781feb74da3b0b0f0d5 drm/xe/oa: Zero OA buffer at allocation
-92bc615f2d6eedf11b9041f6eda06ef334bd7b0d fs/ntfs3: disable readahead for compressed files
-f3bf41ed9c316913831ddeb3267cb294d1d063e4 test_maple_tree: test maple_range_64 node in RCU mode
-6b3b5396e9ba4f54eccfbb766c7e7a3db928c6f7 maple_tree: test emptying tree while RCU reading
-dca0c4f655d7941eeb12ad9a6f23386434c6d600 perf: Fix perf_remove_from_context() event scheduling
-86cdb84f7a64903e79ec8081e2e108e24c086745 ext4: fix extent status cache clearing when truncating inline data
-266ef7a1892024956b3f5d5f3c4c46aa8f47fa47 ext4: report unwritten extent conversion failures as writeback errors
-d1ed1071e06071c8e533a2db6128811334224605 ext4: validate inode block references during fast commit replay
 b89ce7788bef3ae342fb7cd5198cecb853930aef ext4: do not report inline conversion allocation failures as fs errors
 7f12f7800a1d8a33290cf62417e4bfe579ba3097 jbd2: don't start a fast commit while the journal is marked empty
 1ab6af73dafe4376b71628e6521b88c6e0b2c568 jbd2: check return value of blkdev_issue_flush() when checkpointing
@@ -1050,5 +1034,21 @@ fa3cce7215173074a35a612b190e4739de55761c NFSv4: pass lease period in seconds to 
 cfc6fac5ccc82905783bb5c5e6ca56b30c2ac342 SUNRPC: Change list definition method
 d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234 nfs: nfs4proc: Convert comma to semicolon
 8e3a091c317627c432606d31ddd0e3068d7e2b1e NFS: Fix NFS KConfig typos
+69580ed0e89845e7d063a514f64320464d7f05ef NFSv4/pnfs: If the server is down, retry the layout returns on reboot
+dc7f82a5754b6c14227c4494760cd8637fc0e834 NFS: improve "Server wrote zero bytes" error
+d989bef0d1d6b5e3b17d8f306ddb5b827d44faa8 nfs: fix utimensat() for atime with delegated timestamps
+cc93fb87dc6eb8c7be6461185bd45edc656554e9 nfs: update inode ctime after removexattr operation
+f523b89a89f7b99a820b2490cef94f1ee633ba05 xprtrdma: Close sendctx get/put race that can block a transport
+363ccf664ef0643ebd583d93e916bce814ae3c60 xprtrdma: Decouple frwr_wp_create from frwr_map
+98fad47aa64afaf0b3e3cb129dd90b5919a25889 xprtrdma: Replace rpcrdma_mr_seg with xdr_buf cursor
+5eae17b3ae6d9b2ac315ed79039fb26cfa221527 xprtrdma: Scale receive batch size with credit window
+4ce76559367af4fe5a0fbf4960eec7d7712e8a33 NFS/blocklayout: print each device used for SCSI layouts
+40e47c00b0370d6af8cb35947fee71bb95428c8b pnfs/flexfiles: validate ds_versions_cnt is non-zero
+52881147fffdf6230056608c1eaa04deb8dfd350 NFSv4.1: Apply session size limits on clone path
+223d37cfedbd3c0965d66d7746434b374d47c809 nfs: use memcpy_and_pad in decode_fh
+bc52b16cfc9db711c5794bf0d1a4061a5f283416 NFS: fix writeback in presence of errors
+bbdc843bd7ff48cc5d2a46e2809866c365e4df43 NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
+b089aa10dccf95ffdd282f721269ce8626379c0d NFS: remove redundant __private attribute from nfs_page_class
+339fad248a89b3d435af2dac7a65f7bf5364b02d NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 
---===============8607928565195835862==--
+--===============1924429410327668197==--
