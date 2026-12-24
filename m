@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6738911262479673060=="
+Content-Type: multipart/mixed; boundary="===============1451239767796144845=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:03:34 -0000
-Message-Id: <179813541486.37790.10350432297761358468@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:03:37 -0000
+Message-Id: <179813541727.37878.5966681809846809116@gitolite.kernel.org>
 
---===============6738911262479673060==
+--===============1451239767796144845==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfs-testing-canary
-    old: 715c144680711d6923ad7de881b23350143f6878
-    new: 4fbace28829b24584b3d5213d082f01951521cd2
-    log: revlist-715c14468071-4fbace28829b.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
+    old: f0c1e6022113c72a0bb9b7cb1ea7acef50189a88
+    new: 1a1b00a2d56164b8f0ea3a1288d796f33fc3fa8d
+    log: revlist-f0c1e6022113-1a1b00a2d561.txt
 
---===============6738911262479673060==
+--===============1451239767796144845==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-715c14468071-4fbace28829b.txt
+Content-Disposition: attachment; filename=revlist-f0c1e6022113-1a1b00a2d561.txt
 
 af7a2f97e8b566cb6f0ff2e153be72efef6dd6f3 SUNRPC: Split recv_lock out of xprt->queue_lock
 b991234c72e4b079023a221fa2e12ed9b5e9925a SUNRPC: Set WQ_SYSFS on rpciod and xprtiod
@@ -79,5 +79,23 @@ c8e22d192acf4280c937af0b68aac99b58c700fe pNFS: don't keep a layout in use from a
 53f85acd2573771776514340863ae21cff497e59 pNFS: answer a file recall with NFS4ERR_DELAY while I/O drains
 7a1e6b6f1574b7023a84990319369224613fa5b2 pNFS: Don't queue lsegs from an old layout stateid for return
 4fbace28829b24584b3d5213d082f01951521cd2 pNFS: Don't request a return for an lseg from an old layout stateid
+3cffca2284b7ba663b31b6375c3090b511415dbb NFS: don't take inode->i_lock twice per direct I/O for the opening owner
+10101e6836d50a7c86c49683d40cea2a7d6d9967 NFS: take inode->i_lock in O_DIRECT write completion only when needed
+b031e3a08119dba430d2102444d2e7f9f72d7bbb NFS: skip inode->i_lock for WRITE replies that cannot change the inode
+0c2c249b6c6fddbdfb05751c531cc64938feebfa NFS: don't take inode->i_lock to re-mark a stale atime
+6e9e230baa457d921c314de73a85c93f56ff49e1 NFS: check for a delegated atime before taking inode->i_lock
+f3ed46eb2e3ef518fbb3d95effb5f8f407be35e7 NFS: skip inode->i_lock when a delegated timestamp is already current
+9a614da406afb443d3d4ede1d6433a7b781a497e pNFS/flexfiles: don't take inode->i_lock to release empty commit info
+c3e5cebd1f5642efc8cd5f4352a935bea1d04ab0 pNFS/flexfiles: look up the cached layout segment without inode->i_lock
+d3089cd89f7ce2144f4039182663d4d5319178c7 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
+b94ec2bd6d848ba7d46377a80ae897fb7a79363b NFS: invalidate LOCALIO direct-write post-op attributes at completion
+772d66e499a4b86f677451851cf14a8ee965595d nfs_common: share the direct I/O write split
+0583c16d0c385e95ac4a8f6f18ef5c9ab7574d45 nfs_common: share the rule for persisting a split direct write once
+0e51cbb677e0703c20a31d3f676b824bcc8f5739 NFS/localio: split direct writes using NFSD provided nfs_common code
+63b0f5002156133df47cea1442bdca52ca928fc1 NFS/localio: persist a synchronous direct write once, after all its segments
+046e7d15c968ae82e3222ee01c355046639c7d9e nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+20f5a3fb6db3bb6665062bbf1f1bf4d4e8d274d2 nfs_common: drop a whole-file write's DONTCACHE pages at once
+471096df0e2606d06d092faa824a202cc1ba9a94 NFS/localio: complete a direct write that shares a page before it returns
+1a1b00a2d56164b8f0ea3a1288d796f33fc3fa8d Merge branch 'kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO' into kernel-7.3/nfs-testing-canary-reduce-i_lock-contention-LOCALIO
 
---===============6738911262479673060==--
+--===============1451239767796144845==--
