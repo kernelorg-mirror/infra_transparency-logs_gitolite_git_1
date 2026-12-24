@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5999357416149356191=="
+Content-Type: multipart/mixed; boundary="===============2984234505233254397=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:51:09 -0000
-Message-Id: <179808786929.1874102.8041611164032679160@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:51:12 -0000
+Message-Id: <179808787208.1874205.2952379074901691173@gitolite.kernel.org>
 
---===============5999357416149356191==
+--===============2984234505233254397==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,36 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.2
-    old: 4ab1dc43a079aa1099576ada078fe76b30ea2fec
-    new: 664fe2a09e0597491e05b025a58175f45f362413
-    log: revlist-4ab1dc43a079-664fe2a09e05.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.3-fixes
+    old: a21129b75595f42564c756c8b749258f7e01c70f
+    new: dc04172af94481f06d0f4e77710b24b6f32f008b
+    log: revlist-a21129b75595-dc04172af944.txt
 
---===============5999357416149356191==
+--===============2984234505233254397==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4ab1dc43a079-664fe2a09e05.txt
+Content-Disposition: attachment; filename=revlist-a21129b75595-dc04172af944.txt
 
-d1d28a74e7281e8f895b9596dbd8128e4534563c hwmon: (it87) Lock the device while reading the temperature sensor type
-ef3716c9b42f20cd7256cc1fb29fc7d4fe3c1a33 hwmon: (tmp513) avoid divide by zero from rounded-down current LSB
-b3a4d3e0393cd8f0ac64a82d42b1ba9074f0d32a hwmon: (emc2305) fix division by zero for a small tach reading
-16708f70fd126475ad9baca837f4549050a98e34 hwmon: (xdp710) export the OF module alias
-1c419a09fa928122ffd3922c684cdbc8d87faa67 hwmon: (da9052) Tie the tsiref regulator to the hwmon device
-3bc51f1108a4940457f2bbfdd46b5c3f1714973d hwmon: (vexpress) use IS_ENABLED() for CONFIG_REGULATOR_VEXPRESS
-2e9972942362ded61c7a0dadadb2907e7b100b8a hwmon: (lan966x) Select the MMIO regmap backend
-a834b67d787104e374da3d1069885e3884ed7735 hwmon: (ltq-cputemp) depend on HWMON=y
-5c253c3b8a94c1d3386872dd55c567004a3dd05b hwmon: (it87) Clamp limit values before converting them
-38c7ea73315193fdff623416f815f78f05e43722 hwmon: (it87) Fix the pwm4 to pwm6 automatic fan control attributes
-6813ecbcf3c50b87da8ce90f66f45f2232883751 scsi: scsi_dh_alua: Set handler_data before alua_initialize()
-52a0d0eb46324c2e193397c4048b86d0618f19ca scsi: libfc: Fix rport kref leak in fc_rport_enter_ready()
-f776fc15f7b2cd4f09c1e07fd2e3fe644332f740 scsi: ufs: ufs-pci: Check hba->vops in system PM callbacks
-480644eba4cb24fd5d673c875cc9ad3e462ca2f6 scsi: mpt3sas: Validate data_out size before SMP link-reset check
-fc217d03f40e3f45e0e87543996793e0ff33dbb5 scsi: mpt3sas: Fix out-of-bounds cpu_msix_table read on CPU hotplug
-632ff24c2e30d77cd901f7afc6fe4c2611b74cf4 scsi: ufs: core: Disable exception work before removing hwmon
-983c50f5773453bbb58fb3d2cd792af7b81d93ba scsi: core: Clear cmd->flags for terminal queuing error
-a0fa14e0b25ff5570a49fb4ddf76dcd0cea8ac3b scsi: target: iscsi: Queue login_work under sk_callback_lock
-c39ef6739161d6647562bba872f3e237faa33a8b arm64: pi: Add an ISB after mapping the FDT in the initial ID map
 3bec35d1309b9511cdbdac48a37177913d8759c0 arm64: mm: Add an ISB after remapping the KPTI page-table slot
 0e8b277a407f0893bb7cd81a44a04c7e93cdbe2c arm64: tegra: Override ethernet FIFO sizes on Tegra194
 9ad3e9d3badec570e65478373138eb21fbd8b0d6 efi/zboot: arm64: Add missing barrier after cache maintenance
@@ -1050,5 +1031,24 @@ ed58d101adcf20680158dae28a7dc7230fda87e2 SUNRPC: Return an error from xdr_buf_to
 cc3d883b6ea96be3e844dab5cb02b3359a898c4f nfsd: fix dead ACL conflict guard in nfsd4_create
 76d28aaf169926c4a52aeb7f7039843d7b39cff6 nfsd: fix inverted cp_ttl check in async copy reaper
 664fe2a09e0597491e05b025a58175f45f362413 svcrdma: wake sq waiters when the transport closes
+382d8a730d5be16a4ad53482fa6f1bba7e3dbbf4 nfsd: fix possible fh_compose of wrong dentry in nfsd4_create_file()
+16965ed32b9904a8ebec535c59c51fa4e050c118 nfsd: ensure nfsd_file_do_acquire() does not use a non-opened file
+730226def4eb064a5576f29322fc39054ba55643 nfsd: don't free session slots that are still in use
+d8a656a691cc972028609da56354fac21021d98b nfsd: fix partial-write detection in nfsd_direct_write
+35648c691858853307903a12237a38eef62fd603 nfsd: cap decoded POSIX ACL count to bound sort cost
+77d860308bc6768c673115f2928ddc0661aa23c6 nfsd: release OPEN-decoded posix ACLs via op_release
+39dd817d00175d1427d6054963cac418c01d67a4 nfsd: hold rcu across localio cmpxchg retry
+438c3b4675af71eeaae075d5da531d593dd95926 NFS/localio: fix ref leak on nfs_uuid_add_file failure
+8d863a89d07d1d1f1d5405bbb58c5cabd6f5ca53 nfsd: fix refcount leak in nfsd_file_lru_add on insertion failure
+bfdac37db68d9a6ab6b87e93b193fdbc5a33f78d nfsd: fix fcache_disposal UAF by inlining dispose state into nfsd_net
+2d9d521295ff175f5376fe78aee11647466a9f71 nfsd: close shrinker/GC/fsnotify vs per-net shutdown race in filecache
+687139fe34853b9db03469dd2122a39de034442f NFSD: fix up error returned by write_threads()
+54762fea56e80fed153f80030299f4541fa9be42 nfsd: fix null dereference in nfsd4_setattr for deleg timestamp attrs
+2c12b6e801435505bb58185ba64bf787ace798c7 nfsd: validate nseconds in TIME_DELEG decode paths
+144e26c56bdd644903983909633fc90ff46599a3 nfsd: fix FL_SLEEP being set unconditionally for all LOCK types
+f9ef2859d3fb93131f98d9ae0407e337a46f22a4 nfsd: move nfsd_debugfs_init() after nfsd4_init_slabs() in init_nfsd()
+dbee714d78aedf252fe38ea0d1efab4552c423e2 NFSD: Prevent post-shutdown use-after-free in unlock_filesystem
+67351dd10a4ab94adbbcc5bbb63ecd3d743f8a3b nfsd: fix UAF in async copy cancel and shutdown
+dc04172af94481f06d0f4e77710b24b6f32f008b xdrgen: Add XDR width macros for short integer types
 
---===============5999357416149356191==--
+--===============2984234505233254397==--
