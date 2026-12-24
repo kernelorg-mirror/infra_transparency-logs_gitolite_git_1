@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Thu, 24 Dec 2026 13:20:13 -0000
-Message-Id: <179811841311.2133650.3786248928253498203@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 13:20:17 -0000
+Message-Id: <179811841788.2133753.373905799642109118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c
+  - ref: refs/heads/i2c/i2c-next
     old: 6224f09f98faffe6427475a722218a0ebcc85685
     new: cf3cc1e3da3a03aed56b09fc91d9667aad103e89
     log: |
