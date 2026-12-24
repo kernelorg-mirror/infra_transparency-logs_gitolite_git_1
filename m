@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0332585822006023639=="
+Content-Type: multipart/mixed; boundary="===============8852469737255134551=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:48 -0000
-Message-Id: <179808778827.1869479.5412676481102828565@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:49:50 -0000
+Message-Id: <179808779085.1869627.14263335425930188525@gitolite.kernel.org>
 
---===============0332585822006023639==
+--===============8852469737255134551==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,44 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-thru-nfs-for-6.17-1
-    old: 9ecd23bdc16666afb45fe3f71d1eea358fccd6c2
-    new: a0fd88968fb45250ebac55421c5e12ff84e67976
-    log: revlist-9ecd23bdc166-a0fd88968fb4.txt
+  - ref: refs/heads/kernel-6.12/dontcache
+    old: 646fd33b89d792444029a23bf8c120bd32957a5e
+    new: e626454cef4f0f4c3340d0e0b9ff88ec62d3239f
+    log: revlist-646fd33b89d7-e626454cef4f.txt
 
---===============0332585822006023639==
+--===============8852469737255134551==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-9ecd23bdc166-a0fd88968fb4.txt
+Content-Disposition: attachment; filename=revlist-646fd33b89d7-e626454cef4f.txt
 
-e7cdbfc54e56be4175ecc921c49f295faf8fb325 drm/v3d: Serialize the scheduler timeout handlers
-08940bc27ee8da3ec9841d2431998be7c6b05c69 smb: client: fix UAF and buffer leak in cifs_check_trans2() for malformed secondary T2
-19f29ed3f2d1bacfecbf6bed4d8f50767b8eba49 ipv6: fix potential UAF caused by ip6_forward_proxy_check()
-d7a65b594a36a41a2134212802d5e16907857004 Bluetooth: hci_serdev: Fix use-after-free in hci_uart_unregister_device()
-29be1065f5d4901c51b3a778f9abe4b822b8f0dd vfio: Reject a second cdev open before mutating shared device state
-c0f2811baa46dbe44366e754946727b20a96e73c smb: move create_durable_reconn to common/smb2pdu.h
-2215883e860bf4b7a41193a6457b2893317d4f37 ksmbd: fix durable reconnect context parsing
-e65081644742989bc298d7fd170683ac11216eef io_uring/sqpoll: report an RCU Tasks quiescent state from the SQPOLL loop
-03026ea9d8c7b2b280b0752e4137cb8406f5103a io_uring/net: recheck buffer exhaustion after bundled receives
-ef514f906fa9716c6b32e8efd561b29b49e7953c io_uring/rsrc: export io_check_coalesce_buffer
-33e539f144deb2d0696218d4e58418fad0c4ad54 io_uring: don't vmap single page regions
-775605450df956a4c0b1678056b875802bedec71 io_uring/rsrc: don't coalesce folios that don't fit in a bvec
-ae024645fa1b9b3707ddf41ddcbbc62013a7462d batman-adv: clear skbuff timestamp on send
-c147bb890307b2d32f3c80a06f59d7c45294037b tee: optee: allocate a bitmap for all valid notification keys
-dbfd2cd50c552147ce57faee75fdb84eaabef485 arm64: dts: ti: k3-j722s-evm: Fix USB2.0_MUX_SEL hog polarity for Type-C
-e43e67056b118004d3bd5942ca6bafd2b2fd84d8 wifi: mac80211: use owner vif for AP VLAN station TXQs
-9f603c00c98ca09f886ee419fae418a93e1ecf26 wifi: mac80211: Handle AP_VLAN in station link changes
-34a8430854a0bd064732c1fdc11a0eacf9258711 wifi: mac80211: Return NEG_TTLM_RES_REJECT when sdata is not in driver
-96c55149d59f60062a2f8aa1309ad1fe0d510585 wifi: cfg80211: unlink hidden SSID members of the merged BSS on CSA
-d339e6d4305e32f6a634e18507fa3b856102a197 scsi: ufs: ufs-sprd: Fix vdd-mphy regulator leak on probe failure and remove
-945bfe77af4a9ba8fa1622aa62f11551d5ab5012 s390/kdump: Write protect the crash kernel memory by its virtual address
-b719d4f6aa5ac60d9ae531eb7216fe306167adc8 spi: spi-zynqmp-gqspi: Initialize padding in partial TX FIFO words
-c208858fce6549044bf0214b72a41b4687cd7a48 xhci: check for halted host before accessing virt devices in xhci_check_args()
-8177934ad706e0da334daf5eddcc319470ef16ee ice: ptp: serialize E825 PHY timer start with PTP lock and incval
-e01b370f5f1bb093f37ab776c7625fb6616fa2d3 scsi: target: tcmu: Fix inode use-after-free in global data block pool
-8fb1c83c1e7bfeb74c471f0904e0a9ea60e6b6c6 slimbus: messaging: hold lock until transaction is completed
-e84f3c499b32d128dd8901693d3f441f446c1007 ipv4: keep scanning the leaf when a nexthop object is unusable
 e0c60fa0e4fa379268dee17dee955a30b93e0fe4 tcp: fix division by zero in tcp_cong_avoid_ai()
 fe8ab5fa13d04a7a86a6704de4e5b2c6dd760575 net/mlx5e: Initialize IPsec XArrays with XA_FLAGS_LOCK_BH
 65164ec95c8d9b122d819ecb6300e79f58c6c327 net/mlx5: hw counters: Make fc_stats & fc_pool private
@@ -1050,5 +1023,32 @@ bb10814baca5718178fe6cdcd215b59dfb2a3a8e nfs_localio: protect race between nfs_u
 cb8ed843061adbde7aa3281e56e22216c87ae1a3 NFSD: Avoid corruption of a referring call list
 db0408503b41edade460ae44610f9d0752ed3a64 SUNRPC: Cleanup/fix initial rq_pages allocation
 a0fd88968fb45250ebac55421c5e12ff84e67976 sunrpc: fix loop in gss seqno cache
+9ca501c2ae066e0b2079369131ae12336d06a470 mm/filemap: change filemap_create_folio() to take a struct kiocb
+a7e5b8110b84567c3d2960017ccf038c8eeef0b7 mm/filemap: use page_cache_sync_ra() to kick off read-ahead
+9e796b8d8b1e07b85d2e0344f8c66e69337bc15e mm/readahead: add folio allocation helper
+f95ae18581fc81159ac0d88dbd43b18f4bc53843 mm: add PG_dropbehind folio flag
+b38c98b5fc4fa404883151f9edc8f12fe1019084 mm/readahead: add readahead_control->dropbehind member
+3489c481bc576cd6051e1899ffc8a1a66ceedcda mm/truncate: add folio_unmap_invalidate() helper
+c63f6c345729f4b438f439cbd4be8948a73d3e54 fs: add RWF_DONTCACHE iocb and FOP_DONTCACHE file_operations flag
+febe2e5855afc6b72a42591e294a09737c621505 mm/filemap: add read support for RWF_DONTCACHE
+ebb7f97f7aee68548fc4c288775594b5d688b8c5 mm/filemap: drop streaming/uncached pages when writeback completes
+db019565744aba37ffa1c09726b11d4575628600 mm/filemap: add filemap_fdatawrite_range_kick() helper
+456d49ef920e03bacb9656ae6ec3e0f5a17e4e9a mm: call filemap_fdatawrite_range_kick() after IOCB_DONTCACHE issue
+249e9a55d9a79936b43cd6dba4fcd98b84f4179c mm: add FGP_DONTCACHE folio creation flag
+47e414d3f16d8da44bda4aa4f38c8f617419a5fd iomap: make buffered writes work with RWF_DONTCACHE
+b5f430371029c26e3cbe8a4b7a2aec1faf80646f xfs: flag as supporting FOP_DONTCACHE
+5097c834647ea78f17c6b4eb87e0c42b1e804e59 Disable FOP_DONTCACHE for now due to bugs
+d6e91a7d641dc3507a76d854998866421a5f8e73 mm/filemap: gate dropbehind invalidate on folio !dirty && !writeback
+71053e1411bd1254e5b385a5090e10edca447e02 mm/filemap: use filemap_end_dropbehind() for read invalidation
+f83372bd259baa7f2b249ae5efb2129434687412 Revert "Disable FOP_DONTCACHE for now due to bugs"
+036432c9c0fdec5ce9ed4ad7427222754668aa5e mm/filemap: unify read/write dropbehind naming
+e0b37925c4ca43c6b8a98dc28a370af66435a3e1 mm/filemap: unify dropbehind flag testing and clearing
+f98daa2426a3c5f21cd110476686098a2f1a64dc iomap: don't lose folio dropbehind state for overwrites
+dcd67ef425c0fd58318dc1e828e25285b6d78f89 fs: reformat the statx definition
+cac9ebd49783b5c0242312cc5ca26caa91acaf29 fs: add STATX_DIO_READ_ALIGN
+b6ae995cd7618b867317750839589b9e610ee5d2 xfs: cleanup xfs_vn_getattr
+69582252e5a7296d6f3367eb01477a2f3244dc68 xfs: report the correct read/write dio alignment for reflinked inodes
+233baea2abfaf0ca22b7fb79dae6f085c543325e xfs: report larger dio alignment for COW inodes
+e626454cef4f0f4c3340d0e0b9ff88ec62d3239f mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
 
---===============0332585822006023639==--
+--===============8852469737255134551==--
