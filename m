@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7819103803450080720=="
+Content-Type: multipart/mixed; boundary="===============0456207282963553505=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:51:17 -0000
-Message-Id: <179808787755.1874386.8530145408720403019@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:51:20 -0000
+Message-Id: <179808788026.1874480.15722973302670946786@gitolite.kernel.org>
 
---===============7819103803450080720==
+--===============0456207282963553505==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next
-    old: 3ddaefe8f1d90fd55f068b5b1055dd7b5013cfc9
-    new: 1c21a1deb5df45ba5f0c73117c953d5b904a1102
-    log: revlist-3ddaefe8f1d9-1c21a1deb5df.txt
+  - ref: refs/heads/kernel-6.12/nfsd-fixes-from-stable-baseline
+    old: 93331bc44c71bb36b207651963c7462ef0124833
+    new: 60355dd506f45136964ad19b2a0aaea925fd5e5f
+    log: revlist-93331bc44c71-60355dd506f4.txt
 
---===============7819103803450080720==
+--===============0456207282963553505==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-3ddaefe8f1d9-1c21a1deb5df.txt
+Content-Disposition: attachment; filename=revlist-93331bc44c71-60355dd506f4.txt
 
-2e1219d70dcf5f3f1115db7ca04d022cf1e665e1 drm/amd/display: Power up eDP when detect link
-8e71153543835a04d43de529bc6459fe9ec5b6fa drm/amd/display: guard NULL secondary pipe in dcn_validate_bandwidth()
-6849e5fafe2c5de9a4582e2a88c0e947a935ef73 drm/ast: Add an option to disable Write-Combine
-aba87c5ecabc5a92aa795fa7225c1fd404528339 drm/amdgpu: fix NULL deref in error path
-a1e742a41cd9637f4262cc1000f23349286c17d0 drm/amdgpu: post the ASIC after the reset done at init time
-a75b1e4fe4b9ce56e6357a35c67abdd4ed86f45e drm/amdgpu: Fix potential stale ACP domain on initialization failure
-6530eb67fcc17da46edd4e69ce1616f6b145ad11 drm/amdgpu: Fix timestamp misordering
-f993381b23c03550af583ca9df87fa20835da935 drm/amdgpu: reject userptr BOs at address 0
-c8337a795f47f058f14e5b3b3c69771fa581a9ef drm/amdgpu: wait for queued user submissions at suspend
-a55e0790a7a2bb6978f7047cf3022e912fa66fd1 drm/amdkfd: fix units when unmapping a PROT_NONE VMA from GPUs
-9d7074256ad0b0b6a3dc7c041ee747288d7c82c5 drm/amdkfd: return the memory violation data to the debugger
-b3da91e5bbec152c97e7c262849bab54582824a6 drm/amdkfd: test copy_from_user() directly in kfd_criu_restore_svm()
-e6feebe0bc6c0ecd98401da75dd8ca582aff2193 drm/amdkfd: Check ownership of device pages for DMA mapping
-3dc2501ae9981a458fe815357e8ec95a061e16ab drm/amdkfd: don't give a GPU access to SVM ranges when no VM
-aa8348752da0e02f1e463422e77aece99e503178 drm/amdkfd: lock event_mutex while counting events for CRIU
-197f72d611676596820b152dd223018b7279600a drm/etnaviv: Release context id on failure
-1eafaf4dcaad8de8b7c5c755d0b88f2b5317c5b4 drm/i915/dsc: Fix QP table index calculation for bpp selection
-d61778e8b7c1fb61b292fb8310d25026b0438557 drm/i915/gem: Free sg table on failure to acquire second folio
-0756b583ba86cddfaee9de299b3987bada033b1b drm/i915: Reject relocation writes to RO userptr
-8bad2b55f26c0a708ab98b540b9fed8269564d6b drm/imagination: Destroy the common FW object when HWRT data setup fails
-ab649208a9f31a7f7556792115ad8d9958320008 drm/imagination: Don't truncate the layer count in max_rts
-7c5903662f398c0e3f072b8166648b8acaf75900 drm/mediatek: dsi: Fix handling of long packet reads
 1e067ca78eab51880ecdab9b03372738bd924bba drm/mediatek: Keep the mutex node reference across deferred binds
 5d4ac4b2907b54259378677b6f3909cfe740bf5f drm/msm/devfreq: Record idle_time at GPU idle onset
 3bb2bfb24de200a93b557eec5dc3b690d26daaf9 drm/msm/a6xx: Fix GMU shutdown idle check
@@ -1050,5 +1028,27 @@ a70b1487401d267a925a9762a0ad4a2ad6f38a4c NFSD: Do not truncate an operation that
 91a7a4f24a3130a70888d37b999fea05c4cbee02 NFSD: Check machine credentials before expiring a client in DESTROY_CLIENTID
 bd68aed3515c1df609138e1c92b7f1ff48d2f6c6 NFSD: Refuse a direct READ whose aligned range exceeds the reply pages
 1c21a1deb5df45ba5f0c73117c953d5b904a1102 NFSD: Verify the target directory last in nfsd_link()
+67cf82ee1266740f4bf896fd90a6508fdf2fafc3 nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown
+600c5e87f2979f534ceda128a3126c44f9c752e0 nfsd: dedup nfs4_client_to_reclaim inserts
+bb846ff04076a7993bba03a1cd2be4359273d73d nfsd: widen nfsd_genl_rqstp address fields to sockaddr_storage
+2b1d803af59a756b51401699af2c925007b4a1c7 nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()
+582e94f5339532549e08e63d3d04c78ba22e492b nfsd: fix clock domain mismatch in clients_still_reclaiming()
+bd639eea913557103e23aaeca018f7495278f47a NFSD: Prevent client use-after-free during admin state revocation
+0cc845381104107e2f626c72298da0a4d02e111f NFSD: Prevent client use-after-free during delegation revoke
+86cd01d9ea93ae96fc1977ab551d66cf5256d9d5 NFSD: Guard admin state-revocation walks with NFSD_NET_UP
+db5880cb1df8de925c5417044b8ec740eaef9bc2 NFSD: Consolidate the revocation-path client unpin
+c58315b13d4541ca3c18bfd65af21fe75cc9f850 NFSD: Prevent client use-after-free during blocked-lock reaping
+7159aef4a232ed22631f47a0ba8d36e8ddf37e2d NFSD: Prevent client use-after-free during close_lru reaping
+c16cc5774cb572cc5957d2d789c1731731b1e629 nfsd: fix stale s2s_cp_stateids IDR entry for async COPY
+754a9cfc7bdf0a5d349b048d1f9ba07881bff648 svcrdma: Clear sc_cm_id when ADDR_CHANGE replacement fails
+175aae53afd722909761ce92bcd991443119da08 nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths
+09d0b04793a472d25f2be89dfdc5048d193f5585 NFSD: Fix out-of-bounds read in the rpc_status dump
+3d429e01cc43296676d865954902b079011c2048 nfsd: defer setting NFSD4_CALLBACK_RUNNING in deleg_reaper
+5ca179c5c61fe73d7635f89be0fa39c14945e3a2 NFSD: Count the delegations held by each client
+de1e829c10fcb8790692511c9b6a3a9c0309c0a3 NFSD: Send a meaningful CB_RECALL_ANY keep count
+c777de8f1feaaa936b59eab575320868e4222e5d nfsd: clear CALLBACK_RUNNING on failed delegation recall queue
+8eb919ba5d1de4159685dea2dba38f9e7a76b38d NFSD: Map flex file layout IDs through the request's user namespace
+af3d900f7375d5d7e7808b172859b439bca07eb0 nfsd: convert nfsd_net boolean flags to unsigned long flags word
+60355dd506f45136964ad19b2a0aaea925fd5e5f nfsd: use test_and_clear_bit for somebody_reclaimed to prevent lost update
 
---===============7819103803450080720==--
+--===============0456207282963553505==--
