@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3603309505254398592=="
+Content-Type: multipart/mixed; boundary="===============3332740150870430269=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:24 -0000
-Message-Id: <179808782452.1872661.13418693485695101507@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:27 -0000
+Message-Id: <179808782710.1872735.11219932467322181207@gitolite.kernel.org>
 
---===============3603309505254398592==
+--===============3332740150870430269==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,29 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.3-fixes
-    old: a0e90f9119d66e6eb63b9a42cf46073d34982e63
-    new: 892d312b214a185e3f1ffd4bd50ef0a31a011469
-    log: revlist-a0e90f9119d6-892d312b214a.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.4-fixes
+    old: cf3a49a1760db79825354f318cffcb74342cafeb
+    new: 69cffee82ea4e5b533a619c2faf3409e99493a2a
+    log: revlist-cf3a49a1760d-69cffee82ea4.txt
 
---===============3603309505254398592==
+--===============3332740150870430269==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a0e90f9119d6-892d312b214a.txt
+Content-Disposition: attachment; filename=revlist-cf3a49a1760d-69cffee82ea4.txt
 
-90b0ce1f97191eff19644b26a6781a39fdabad65 ext4: cap migration extent length at EXT_INIT_MAX_LEN
-7333307b26db3115afc3371a06e7e1364120111a ext4: avoid buffer/folio lock inversion in __ext4_get_inode_loc()
-7613504b71b659100c5d9936a1697e19bf38bae1 ext4: fix discard work use-after-free on failed mount
-a2cc6c1ac48de004e4877850d593f97e2004726b ext4: Fix maximum orphan file size check
-0e71899ed9f3128aec8c90609d6613b9549e9550 ext4: fix shrinker scan budget accounting in ext4_es_scan()
-f1f8ad167fae40c851e13eee835ea004038c6c30 ext4: propagate errors from fast commit create replay
-0d1a0933735229f394c364e56228e1b5c5cb2dfc ext4: add bounds check for e_value_offs in ext4_read_inline_data
-4fea6faa5e6e500ee5c8ed70346a2799b1154304 ext4: don't free the tmp_inode tree after a partial migration swap
-8ce699fe0365812da3461888871cbb71694f6fe1 ext4: propagate errors from fast commit bitmap rebuild
-0f9dafa90ba07033be2c1c0db24288bc2ef7a247 ext4: check return value of blkdev_issue_flush() when initializing inode tables
-aacfbab2bf527d1c612c042f17f7466ae775db33 ext4: propagate errors from fast commit i_blocks replay
-f15a81d58cbd5e74200aaae327f03b298544bd23 ext4: fix WARNING in ext4_journalled_invalidate_folio
 b0c73f9b8144fa249d88f44c497eabf71254c3ae ext4: propagate errors from fast commit block cleanup
 10e72373a6f3bbac18a114660eb52c4ff87e2cd6 ext4: check return value of blkdev_issue_flush() when starting a fast commit
 827c48530a6d780325d34812f922415ea8ffd19a ext4: drop tmp inode ownership before migration cleanup
@@ -1050,5 +1038,17 @@ abaaf52006f0f373825deaaab31fd3c3b84be102 NFS: Fix delayed delegation return list
 f78f2de425cfa467e5915f3c861a5ea7d8a83a2b NFS/localio: issue commit inline when not in a memory-reclaim context
 7f2c464ed99fd46eb438ea5e6fe2269eb06c1850 NFS: fix delegation_hash_table leak when nfs4_server_common_setup() fails
 892d312b214a185e3f1ffd4bd50ef0a31a011469 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
+6f66bfc811d76a8956b11d5c52c1f905e0d22ba6 NFSv4/flexfiles: Use the full 64-bit stripe_unit
+241fb03abb334c97e10910a03082f963e89534e5 NFSv4/flexfiles: Use the full 64-bit offset for read DS selection
+38b58be8222fa6cbe472d3d358427a8d87c6f608 NFSv4/flexfiles: Bound page coalescing on the absolute stripe offset
+064a2faed7e83b2d3c07470fe4ebc0ea720376a9 NFS/localio: fix nfs_local_dio_misaligned tracepoint
+4fb5abe767f1a6d9b45cbb9f4e4d8b6e2b7aadcc NFS/localio: detect a short read or write before the iterator has moved
+47a678a9d3399d65789bc8bbb7031588fb22062e NFS/localio: report the stability a DIO WRITE actually has
+cded1942d96bc12aafa33240ad71b5f747fc757f nfs/localio: pin UUIDs during global invalidation
+051ad349e7620cd231b2beae12a8eda849b7ffa8 NFSv4: Fix a regression in the handling of CB_RECALL_ANY
+9215d3d4eaa42f2c735c6575f0eb030eefc14d9c SUNRPC: preserve fatal network errors during RPC binding
+e3e7970991809a040ff34d46850d8fe6ae559ff2 NFS/localio: hold the client across an asynchronous LOCALIO probe
+e3b88d875d68e7ac8598f3ca5e6938af06e3abb0 NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
+69cffee82ea4e5b533a619c2faf3409e99493a2a NFS/localio: give the LOCALIO probe a short timeout of its own
 
---===============3603309505254398592==--
+--===============3332740150870430269==--
