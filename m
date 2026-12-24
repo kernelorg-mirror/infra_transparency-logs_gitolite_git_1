@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3703408938100665427=="
+Content-Type: multipart/mixed; boundary="===============0927493436320214862=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:56 -0000
-Message-Id: <179808779602.1869864.16825130022928082117@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:49:58 -0000
+Message-Id: <179808779867.1869955.7638284653086735464@gitolite.kernel.org>
 
---===============3703408938100665427==
+--===============0927493436320214862==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,55 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.17-1
-    old: e5483615819153b734ab47daddb65aa820ab44a3
-    new: a8f21ad917bd809ce91173a2a0ced0425b7039f8
-    log: revlist-e54836158191-a8f21ad917bd.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.17-3
+    old: bc6eb549b3314e3edd75a4c0d2351bd74acdcb26
+    new: ece3be82d84e706ea9f951efde4aceecaafd51e2
+    log: revlist-bc6eb549b331-ece3be82d84e.txt
 
---===============3703408938100665427==
+--===============0927493436320214862==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e54836158191-a8f21ad917bd.txt
+Content-Disposition: attachment; filename=revlist-bc6eb549b331-ece3be82d84e.txt
 
-871e6e396ff51d44fdca5b3d33133bd1dd1bb5ab drm/i915/pxp: access the component data under lock when sending stream messages
-833f7b48778245dd68c20916ccb0d75963257e53 drm/i915/alpm: Fix tCDS multiplier in AUX-less wake time
-70b32fae28411d303d3dc8789d0a680c7ee747c8 ASoC: qcom: audioreach: Fix payload_size in audioreach_shmem_set_media_format()
-844096611fcf5ef0f3bbcc7ac63da5806a207bba virtiofs: retry request submission from the worker on -ENOMEM
-70d1342214fa1b10848698b08782b932341ff1d0 tcp: Skip active TFO blackhole detection for passive sockets.
-c804686962c5ece7c86ac26b8c860a82e834dd1b net/mlx5e: Move async ICOSQ lock into ICOSQ struct
-d7ad64ca2376bf5e894bb5850b45a4b7f7cee0e1 net/mlx5e: Use regular ICOSQ for triggering NAPI
-ad067277f760606a4a6cbdba8e64759e33c6010a net/mlx5e: RX, Drop ICOSQ padding NOPs on UMR allocation failure
-072fffdb2944ed5ac3bb86a8efe4a8f5694de9ee af_packet: prepare the virtio header before reserving an RX frame
-1d0cc2bed80d7a846cb1b07b6752ac652048aebb tcp: Correct wscale mismatch in tcp_acceptable_seq().
-4964017931d273cd373d574b5f17aecb4ce11729 s390/sclp: Bail out on invalid GDS entry
-bb4121b181f03b3d738c99591fb7d1c035120c6a s390/sclp_tty: Bail out on invalid GDS entry
-907ca4e4d6aceb7b2b0ebf0b52f943747f12c2a1 s390/sclp_ocf: Fix calculation GDS values length
-db4bbbf328ca2e9daf7406c904ca264e3fbae4eb tools/bootconfig: Preserve arrays starting with an empty value
-99e489f6152ae012cd574d45a348e150460c5f56 tools/bootconfig: Reject extra positional operands
-f06d50fd0b497fef907d52999c3c75d03e307012 drm/meson: constrain the DW-HDMI regmap range
-6846ec7dc36d856c2d624fb7d8dbf96cf9cf9eb9 cgroup/freezer: test the freeze trap bit under siglock
-0b8771b305420afc617c87672872dca874b85c30 netfilter: nfnetlink_queue: drain cleanup work on netns exit
-73e434c1884c5595f1f3e4bec270bf7ff858b83e netfilter: nf_conntrack_reasm: Implement limits on extension header parsing
-d2335c72c2e8504fcfc9aa0081c1ac77c74103fa netfilter: nf_conntrack_reasm: do not set transport header to fragment header
-ecb9c2cc7b3755b512cf4cf828269f0a0acb483d i2c: sh_mobile: Disable runtime PM on probe failure
-0c6ad468bc7ea7057b16f45f5558f472dcb93b30 net/mlx5: Enter error state on surprise removal
-3daef3e4f487a407c36b893931a29743189c2f1f gtp: don't account echo responses to the ingress device
-68f1390bc2495e5e8835e541bb9bd58f569b19cb ice: Fix uninitialized ndlist in ice_lag_rebuild()
-ff0b68cc2fb81380ffa09367d1b0612a398a9707 ipv4: do not trust ICMP-locked PMTU while forwarding
-9d25959e14b02867f712325329179488ff66d6da net: stmmac: xgmac: fix disabling flexible PPS output
-82c6ed26efb717b8c965ecf3abe5738cdd5b285d net: sparx5/lan969x: don't report host FDB entries to the bridge
-c57eb5caa42d2ce38d8154d91b6def85b79c457e drm/i915/guc: Use a delayed wakeref put in guc_engine_busyness()
-8b6e34415a7373dbbc35755aa17ba2c26b749c22 drm/i915/pmu: Use a delayed wakeref put in get_rc6()
-a9dd13402b60fa724b71d124326a5d04512ae624 drm/i915/guc: Range check GuC-provided engine class and instance
-1914aa1d93102fcbf30906fa762dc88e6c775e2f drm/i915/guc: Reject unsolicited deregister-done G2H
-15827f95a594723dbbc7ae7276bbe9d589b2b224 ice: avoid rebuilding if MSI-X vector count is unchanged
-405974c1a6917daf5f74900566ade8725719ad1c ice: lock VF config while changing its MSI-X vector count
-edafb638b608a2b5b64a995255784eaf804ecb9c ALSA: hda/realtek: Fix incorrect fixup definitions in alc269
-22c49f8ac631b93f819bd71e31b63f3c3450d10f drm/stm: select REGMAP_MMIO
-b78c57cf997062aa8c7c96833e7150146dd28684 bnxt_en: Refactor TX ring free logic
-601505135e07f1aad83e1f030c9fe6bd9c856dcf bnxt_en: return the RING_FREE status to callers
-581a5a1f32e626417e910f8bc6ac23ac1a4c1381 bnxt_en: check HWRM response if completion never arrives
 16317a49c01106c20ae14937468a9ec7fab3e5ff gpio: mvebu: use a raw-locked regmap on Armada 7K/8K too
 079d302b079d01f22cad50896e376cc7deb16fa7 gpio: mvebu: fix Armada XP per-CPU mask register save/restore
 c6aed37b6fdaa94a572a6049225fef4a3b2b597b gpio: mvebu: restore suspend-time irq masks under gc->lock
@@ -1050,5 +1012,43 @@ db35b31a520865763356a767029b83462c0a7a55 sunrpc: return better error in svcauth_
 42b11c480fbce57b436f38f77807862257ffce2a sunrpc: make svc_tcp_sendmsg() take a signed sentp pointer
 b9b1144aba9f7605241543927241a86c383fc089 nfsd: don't set the ctime on delegated atime updates
 a8f21ad917bd809ce91173a2a0ced0425b7039f8 nfsd: avoid ref leak in nfsd_open_local_fh()
+0135fae7c45eb66178027ec0d2f6c0e2ac8150bb nfs: Add timecreate to nfs inode
+9ff2461373e0fc5b53280320c6b0ee708fff5d88 NFS: Return the file btime in the statx results when appropriate
+517b2bfe3044a0ad1196657f3ee582e34284254a nfs: use lock_two_nondirectories()
+b24d71425ff10e1857aac6f532ba2cca86a462e8 pnfs: add pnfs_ds_connect trace point
+9c3443dddcf2aa990d46bf94457d62ed25bf079c NFS: remove unused wpages field from struct nfs_server
+80bacbb3b3a2b8e6916c7c0f4759858164c7cf1c NFS: remove unused time_delta field from struct nfs_server
+03dce4f1153b188dfa195ed0fa03084b9f465353 NFS: remove unused pnfs_ld_data field from struct nfs_server
+b4ad4f5d8d75904c236588854cc639c086243089 nfs: add cache_validity to the nfs_inode_event tracepoints
+357a33f1c3c7142bb9aa9c9ef3b2b048c981ff76 nfs: add a tracepoint to nfs_inode_detach_delegation_locked
+7614ec22827712766ef73a20c58d7d4c9619d598 nfs: new tracepoint in nfs_delegation_need_return
+eb4fb50d584e3dc6a749ea037a153acbce4aa869 nfs: new tracepoint in match_stateid operation
+125b06c197506f4b28f9815fbf67382160975a03 NFS: Allow folio migration for the case of mode == MIGRATE_SYNC
+cf57fc18c2f0379021924c987cc5d5ffeaca0a8f NFS: support the kernel keyring for TLS
+5d3bc39fae06fb02fe2da36750ed33456c1246bb nfs: create a kernel keyring
+e133e2edaaac9874d91dd064f9e0495a6c8a9922 SUNRPC: Remove unused xdr functions
+b6fa460937b3aff89b3b3acd4b82942e8649bc95 NFS: Remove unused function nfs_umount
+6c0ce7af385a9a066e7b95e85d2bf3e0dc16d61e pNFS: Fix extent encoding in block/scsi layout
+038946af23f03594e9610f7522d55d27d029f4f0 pNFS: Add prepare commit trace to block/scsi layout
+dca14524212e547ba7cc8cab62660067b5f394bc NFS: pass struct nfs_client_initdata to nfs4_set_client
+9733757534008c17ef8aeb6adef2561e93faf8cf NFS: drop __exit from nfs_exit_keyring
+7b44dc95f45cc4dcabae7efd813d1e8ce73e1b2d NFS: cleanup error handling in nfs4_server_common_setup
+a95a8828fbea680a0c0cd75a3891c04b601be89e NFS: cleanup nfs_inode_reclaim_delegation
+40ebb03b53b8b6bddbb81a2803f7d32cb3ddce45 NFS: move the delegation_watermark module parameter
+165361fda93f82ca624b9a7cb2d1fde03df6aa7e NFS: track active delegations per-server
+6f2c808ccf681401c2083974d3fa572d435decb4 NFS: use a hash table for delegation lookup
+42aa07a67f4a2a59495dd799beb1664104e68968 NFS: Clean up pnfs_put_layout_hdr()/pnfs_destroy_layout_final()
+b9f590d83eea55397c03ffea35a95acdc1f5ed25 SUNRPC: Silence warnings about parameters not being described
+682efc0ee0ca4ab05836ed1a91a3b714bf6825e5 nfs/localio: use read_seqbegin() rather than read_seqbegin_or_lock()
+20b7e075d5e4cf5c842e42c4f862db1b1b39cfa7 NFSv4: Remove duplicate lookups, capability probes and fsinfo calls
+47c56958878e10969178903df59b5ec7cd4c1387 NFS/localio: nfs_close_local_fh() fix check for file closed
+d39585130785c38a0eec2ca2f1dd86abefb301de NFS/localio: nfs_uuid_put() fix races with nfs_open/close_local_fh()
+9a87e0bd4d5413378997f2cbc445007314f5a81b NFS/localio: nfs_uuid_put() fix the wake up after unlinking the file
+878143b35dcdf6cbef3b631e0d5d2ea26a5b5003 nfs/localio: avoid bouncing LOCALIO if nfs_client_is_local()
+d8c308226f1e2e62299d5a37fc97a153ea6b6e3f NFS: Protect against 'eof page pollution'
+7bbfd831f11c88a9fe0d184723f0503db28e1fc4 NFSv4.2: Protect copy offload and clone against 'eof page pollution'
+f00535cd70604e6d5e7e74dc8ef3ed92c2a88f65 NFS: Fix the marking of the folio as up to date
+9f4b6823f33db5fb60a821fd9c7eb33353259cfb Revert "SUNRPC: Don't allow waiting for exiting tasks"
+ece3be82d84e706ea9f951efde4aceecaafd51e2 nfs/localio: restore creds before releasing pageio data
 
---===============3703408938100665427==--
+--===============0927493436320214862==--
