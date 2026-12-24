@@ -1,22 +1,24 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
-Date: Thu, 24 Dec 2026 20:40:58 -0000
-Message-Id: <179814485879.142321.4484949971256359877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 24 Dec 2026 21:36:47 -0000
+Message-Id: <179814820743.170895.14653510916829830477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/damon-hack
-user: sj
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulmck
 changes:
-  - ref: refs/heads/master
-    old: 6d8bbb22c805491442e11a7261b19e9a6f43c956
-    new: 268ceceaeb25f735dc025368837dab1cda6ad116
+  - ref: refs/heads/dev
+    old: bde38f05dfb2e944767d02a3e1d3cf9a916cf4d1
+    new: 6aa8ed96a29a1105dd9cb62afb179d4226f92175
     log: |
-         b84f59d36e59dd23e0d4b6ddf0dca6df778491be scripts: add a python version push_branches
-         1927b8c0f0962dfefaa69269f952e3c7c0902c4e scripts: remove push_branches.sh
-         33b1e23bae7cfc9cef2edba6487a1347a189b1fa scripts/push_branches: add missed commas
-         268ceceaeb25f735dc025368837dab1cda6ad116 scripts/push_branches: print remote name
+         9c1c91699747312715f70f8ce23d1c623601a23d rcu: Add rcu_assign_pointer_release()
+         cab0764bcdd8aaf6fd2b4b631c404c267dcb70e4 rcu: Inline PREEMPT_RCU __rcu_read_lock() and __rcu_read_unlock()
+         6aa8ed96a29a1105dd9cb62afb179d4226f92175 srcutree: Restrict the updater's non_block annotation to task context
          
+  - ref: refs/heads/dev.2026.12.17a
+    old: 0000000000000000000000000000000000000000
+    new: bde38f05dfb2e944767d02a3e1d3cf9a916cf4d1
