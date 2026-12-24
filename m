@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0556351493535583741=="
+Content-Type: multipart/mixed; boundary="===============9095315149950307049=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:03:21 -0000
-Message-Id: <179813540178.37518.4296186657726709723@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:03:32 -0000
+Message-Id: <179813541215.37672.5195789971334536653@gitolite.kernel.org>
 
---===============0556351493535583741==
+--===============9095315149950307049==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/snitzer-nfs-fixes-canary
-    old: 54bc69dd17de08db0d005caa52f3ae2f77e61e18
-    new: 2e59087d74a6a45da6e7793d8554869d8087d319
-    log: revlist-54bc69dd17de-2e59087d74a6.txt
+  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO
+    old: db98c08f99d2363f84264f1f22f186cc2b961adc
+    new: 471096df0e2606d06d092faa824a202cc1ba9a94
+    log: revlist-db98c08f99d2-471096df0e26.txt
 
---===============0556351493535583741==
+--===============9095315149950307049==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-54bc69dd17de-2e59087d74a6.txt
+Content-Disposition: attachment; filename=revlist-db98c08f99d2-471096df0e26.txt
 
 af7a2f97e8b566cb6f0ff2e153be72efef6dd6f3 SUNRPC: Split recv_lock out of xprt->queue_lock
 b991234c72e4b079023a221fa2e12ed9b5e9925a SUNRPC: Set WQ_SYSFS on rpciod and xprtiod
@@ -57,5 +57,14 @@ c2d71a78c3713fdd62b14d0bb36e1783aa8cbd87 NFS: accept the 'nosoftreval' mount opt
 f4779d966deb92344f3317ca911f9acf5ab852c8 SUNRPC: Splice a request's pages into the TCP socket
 79f5e8d065a2c476479af2393795842880ed599d NFS/localio: wait before a retry of an I/O that failed with DELAY
 2e59087d74a6a45da6e7793d8554869d8087d319 pNFS/flexfiles: restart a write that the NFSv4 error handler retries
+d3089cd89f7ce2144f4039182663d4d5319178c7 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
+b94ec2bd6d848ba7d46377a80ae897fb7a79363b NFS: invalidate LOCALIO direct-write post-op attributes at completion
+772d66e499a4b86f677451851cf14a8ee965595d nfs_common: share the direct I/O write split
+0583c16d0c385e95ac4a8f6f18ef5c9ab7574d45 nfs_common: share the rule for persisting a split direct write once
+0e51cbb677e0703c20a31d3f676b824bcc8f5739 NFS/localio: split direct writes using NFSD provided nfs_common code
+63b0f5002156133df47cea1442bdca52ca928fc1 NFS/localio: persist a synchronous direct write once, after all its segments
+046e7d15c968ae82e3222ee01c355046639c7d9e nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+20f5a3fb6db3bb6665062bbf1f1bf4d4e8d274d2 nfs_common: drop a whole-file write's DONTCACHE pages at once
+471096df0e2606d06d092faa824a202cc1ba9a94 NFS/localio: complete a direct write that shares a page before it returns
 
---===============0556351493535583741==--
+--===============9095315149950307049==--
