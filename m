@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6068861655859311834=="
+Content-Type: multipart/mixed; boundary="===============7853131965126306161=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:41 -0000
-Message-Id: <179814154107.104783.7175838530887988324@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:50 -0000
+Message-Id: <179814155006.105057.14029615529030931539@gitolite.kernel.org>
 
---===============6068861655859311834==
+--===============7853131965126306161==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-fixes-from-nfsd
-    old: 70fa00687079278c2facf742c883715d0b3bf9b9
-    new: efd0a81e6a23608fbae02405caafe56db26f8f80
-    log: revlist-70fa00687079-efd0a81e6a23.txt
+  - ref: refs/heads/kernel-6.12/nfsd-testing-canary-dontcache-LOCALIO
+    old: 4e0231776efb699bcfffcbafd3856809893da7c7
+    new: 91ccec32037668cda8930bbfdfc9ab9b30c2a373
+    log: revlist-4e0231776efb-91ccec320376.txt
 
---===============6068861655859311834==
+--===============7853131965126306161==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-70fa00687079-efd0a81e6a23.txt
+Content-Disposition: attachment; filename=revlist-4e0231776efb-91ccec320376.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -121,7 +121,96 @@ cfffa89c1444d743b3a18ff9db6eaa7ca8fd5e85 NFS/localio: remove dead FLUSH_SYNC han
 26dd2031cde44db9ee0f9088f5130efb5e086251 NFS/localio: issue commit inline when not in a memory-reclaim context
 c55592839526b369ff37254d012bf7c5ab91519d NFS: fix delegation_hash_table leak when nfs4_server_common_setup() fails
 e8c177958490c1715ac450537d8afd06886e3c36 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
-94bfca822e5bb215261ee778327df074ed7f89c3 Merge branch 'kernel-6.12/nfsd-next-thru-nfsd-7.0-2' into kernel-6.12/nfs-fixes-from-nfsd base
-efd0a81e6a23608fbae02405caafe56db26f8f80 SUNRPC: close backchannel before destroying callback service
+33b760f9752ef7f74a0e6d717e10702d667ccffe NFSv4/flexfiles: Use the full 64-bit stripe_unit
+c67c205f2591cabe04bd1dc509f9192add423d6c NFSv4/flexfiles: Use the full 64-bit offset for read DS selection
+fe97aa9da608c497aace1c578903a75abd54bfa3 NFSv4/flexfiles: Bound page coalescing on the absolute stripe offset
+cccc9c091fe4a529f82117913a0d758a2b62a05d NFS/localio: fix nfs_local_dio_misaligned tracepoint
+3f73d4a4e0416e5272abc75dd91d80a655f7c9c0 NFS/localio: detect a short read or write before the iterator has moved
+76c47083e905095e3116a5b7faa9771639405a48 NFS/localio: report the stability a DIO WRITE actually has
+e8c7efebfaeddf2e45bbe8ee3a986533694d883d nfs/localio: pin UUIDs during global invalidation
+82dba3e44fe33931fa7b1b02dcf9c149267da559 NFSv4: Fix a regression in the handling of CB_RECALL_ANY
+c81f84fff7477ca30648eb98d12559c8b142e893 SUNRPC: preserve fatal network errors during RPC binding
+c78b10c6136663006e1354673dc9bb10d1cbfb2d NFS/localio: hold the client across an asynchronous LOCALIO probe
+e0af04f2a338e5a2c9dd2d71c839b7580d23a944 NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
+ad0ae832d96c1d403a63db52feab6f4eb51001d5 NFS/localio: give the LOCALIO probe a short timeout of its own
+c4269c1877e465c084f6a3a1dd35a98ce89f5f86 SUNRPC: Handle short record fragments
+6279d454ec736c2f13ecc57747f89384a0d9035a NFS: sysfs: fix use-after-free on delayed kobject release
+4e0fa6778d6799cf9f0eb0dc646650d62833b587 SUNRPC: restrict integrity replies to authenticated payload
+008195a1b0982d5a848d793c0200f6dcef4371d9 SUNRPC: Use TASK_FREEZABLE_UNSAFE in __rpc_execute()
+1b64d3d24cf31a6e8fc4498783d9e36fa29a5877 NFSv4.1: reject a minor version 0 CB_COMPOUND on the backchannel
+d976bdfca31becb5c6c110d79d72e827ae5a30d5 SUNRPC: account for reply size in TCP backchannel allocation
+e6ea5e73b3d1418674b724ab7f5694891d33237a sunrpc: fix null-ptr-deref Read in xprt_reserve
+200e3201619cd5a8cf69174206d30989c13f4895 pnfs/blocklayout: don't mark extents committed after a failed LAYOUTCOMMIT
+8e1d6d66db51fd4beb8ac6ac8e74faf07c005d05 pnfs/blocklayout: report data lost to a failed LAYOUTCOMMIT
+4c4b74d0d79c6856bd1a716e14ac7a6a7acce739 pnfs/blocklayout: don't let a READ layout hide written extents
+55aa761ab71d0060744400b257201c05683d166d pNFS: clear NFS_LAYOUT_BULK_RECALL when an invalid layout's last segment is freed
+1d69f607433a49a1a51db04113a043cec19987e3 pNFS: don't leak layout segments when prepare_layoutcommit fails
+de1295f8bbca34ee78eb6550fb573bd45c283152 pNFS: don't send _NOMATCHING_LAYOUT if still doing IO on a layout
+6a18602c961fe0bfce10fa13d21d680db0a28c3c NFS: don't release the open context of a failed write from writeback
+38bb8121b3b873486dd687cfb1a7be1df58837fe NFS: don't run the release of a WRITE or COMMIT in the submitter
+a4644062afddeefc67c9f11e42b07f356d69b205 NFSv4/pnfs: don't run the release of a LAYOUTCOMMIT in the submitter
+494d31175719e84e4f04ea51b90f4b474f1d14a3 NFS/localio: don't run the release of a failed COMMIT in the submitter
+c9d29e5a59617486dd3912a82c359dd7beea0ec6 NFS: don't raise i_size for DEALLOCATE in _nfs42_proc_fallocate()
+cbc5b7103fc99c18576a17231454db3035449ea6 pnfs/blocklayout: commit the layout before reading through the MDS
+cbd1e3e4cdd06a5528fc767648ef7a6afbc0eea3 lockd: drop the host reference if the reclaimer cannot be started
+ac22f7b802d6f13023d537589116f131902334d5 nfs: release the state owner reference in __nfs42_ssc_open()
+975d00aacb472b8ef5e98d20c66bd8c0ffc3bdd0 NFS: blocklayout: reject oversized SCSI designators
+b4eb42ba1faacf4eedda79f59351d94126733114 nfs: fix cl_acceptor replacement racing the callback reader
+5b6e3b91c8c88d100739a2d0c175890a1ca1cda8 sunrpc: Remove unused rpc_socket_reset_connection tracepoint
+5759eca571c1740de83cf0194411466b41774caf NFS: Destroy callback transports on initialization failure
+b9201ca49d83604950e251d50252305a6657f066 NFS: only fall back to the legacy read path when fscache is absent
+dc3aedcb580b366bca700754650ddb06ae2ccc92 pNFS/flexfiles: don't delay or restart an rpc_task that LOCALIO never ran
+2ead1193b31bbd8fb70cf36af12f7057b11262da pNFS/flexfiles: read the layout hdr under i_lock in pg_get_mirror_count_write
+ad4f6959684dee5f911d023d86d236f1d69f31ad NFSv4/pNFS: Don't cancel I/O when re-checking a deferred layoutreturn
+0830e7c969eecad8e930724077aafa2ec5410bc3 NFS/flexfiles: Don't treat a locally aborted read as a DS failure
+1da57b075928d2e7f418ae373fcb0f5f3888772a NFS: don't use a mirror after pg_init can free it
+b237dc34eb266495059081eb82dc2e2c659d5ecc xprtrdma: Retire the connection generation when a connect attempt fails
+b24b4b41457bed4e60d591f501de605019671223 rpcrdma: Serialize notification registration with device removal
+97e22e213c8d0501583a671c497a313b4a64c68a rpcrdma: Serialize removal callbacks with unregister
+762a697af974145242f01af0d805c448e5640458 NFSv4: Remove unused nfs4_rename tracepoint
+4a2494033273951294790f74e5cb9050e8da4150 nfs/blocklayout: use div64_u64() for chunk_size in bl_map_stripe()
+3018d7427ff53b25acf689e2ce2a60910f4cc1cc SUNRPC: serialize pipedir removal on the rpc_client_register() error path
+2c09aebb04f155102152a12a06babf2e0fcbdabf SUNRPC: Set WQ_SYSFS on rpciod and xprtiod
+22c5d217bd316a506a20d150f2e4db21c3bbe390 pNFS: don't set NFS_LAYOUT_DRAIN when there is nothing to drain
+7797644229c023c0f08261002828e30923f7f8c9 NFS: Return NFS4ERR_BADXDR for a callback with a short op header
+a122ac6a4db145e616dfe9e7fd0bf8ace91e06c5 NFS: Return NFS4ERR_DELAY when CB_SEQUENCE decoding runs out of memory
+c65f4515f07a1054c4548231d320f50062962b78 NFS: Return NFS4ERR_BADXDR for a callback with truncated arguments
+9bcca51c3c2e72348275306c5293b97c1d2d9f62 NFS: Return NFS4ERR_REP_TOO_BIG for an oversized NFSv4.1 callback reply
+ac980176ce4c58939987b7f7263ee3d364b1ad3b NFS: Discard a partial callback result when encoding fails
+ffd6ddcff56a6bac8bce61b4200e55d6eb2a5e18 NFS: Require room for a result header before executing a callback
+4c6fdb7264b5a8c9873ca4c6a60f175f8666b4bd SUNRPC: Bound a backchannel reply by its buffer length
+9f6fc3e118dc9a542028958f65986ee2c085b6bf pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
+7659de4e5206db3b56846243a8a5d095e811f8c1 pNFS: Fix use-after-free of layout header in pnfs_update_layout()
+ff5416944f8b8cf20104671b16e07b567b8ebe4a NFSv4: Fix nr_active_delegations underflow on a duplicate delegation
+83a8cc443275b7733835707a6f773572f5a0ecf0 NFS/localio: complete a write outside of file_start_write()
+3526c3f5909b97c73f1a28bd65e8141ea2fd5a08 SUNRPC: Fix integer overflow in gss_unwrap_resp_integ() bounds check
+87364799b1afb8043f2a11451329fc4fee63df48 SUNRPC: Discard cached GSS sequence numbers on credential renewal
+cf6bcfebb27672937981213251efd4e53796703d SUNRPC: Check a GSS reply body against the verifier's sequence number
+f1c31e3b925ad54311a453adcc196fe3dace2525 SUNRPC: Limit the size of a GSS reply checksum
+a0754152006732df385a8d6a3fadc2328155fc27 NFS: accept the 'nosoftreval' mount option
+b37e183d7a4e68ad72ac2e0c3b4533e14a22a738 NFSv4/flexfiles: fix NULL dereference for NFSv4.0 data servers
+a99bd6471621bfaf048a01e72e36f42d35436756 NFS: update ctime for atime-only UTIME_NOW requests
+984977a5c1dc6fbfc562b42bac2b95464694f12c xprtrdma: serialize unmap_sync with xprt_disconnect
+44058e9eeaa9ccdef6631ed5fa0714a685f3908c pNFS: avoid repeatedly cancelling I/O for the same lseg
+e398c55bc0cc843be6e22b65beb229a97e96f0bf SUNRPC: Splice a request's pages into the TCP socket
+c339dcfa8816face7a07dfb2647748dc589f2a84 NFS/localio: wait before a retry of an I/O that failed with DELAY
+1d51ac4c209dd5a962226fa9235c2aec44d68086 pNFS/flexfiles: restart a write that the NFSv4 error handler retries
+daa08eca1ba1eb9b17d7d81f4009386c50d3df15 NFS: Commit O_DIRECT writes to the DS when the layout came late
+4cac08e4a0e05dc0936673d90e9222bc36c87da7 nfs: introduce nfs_release_request_list helper
+4dac26e512ebeb9cb3516224fde87e7a61fce60d NFS: Restore O_DIRECT error reporting for a failed pNFS resend
+dbe0331adafa332e2d3c50066bc75842ef8665fd NFS: Factor nfs_direct_write_reschedule_reqs() out of reschedule_io
+412839b4c828e0747e1b0462706b07f9d45b698e NFS: Report O_DIRECT requests that a pageio descriptor drops
+6cecfb761330b71af8d5c5d0eedac206cf82365e pNFS: Don't queue lsegs from an old layout stateid for return
+a70101efa3f396482e28db2f14c614478baf66ce pNFS: Don't request a return for an lseg from an old layout stateid
+4eb30782a156da1bb7c32223b8368c88c9d6c0cd Merge branch 'kernel-6.12.113/nfs-testing-canary' into kernel-6.12.113/nfsd-testing-canary-dontcache-LOCALIO base
+3a6bad91ae26f6d09afb0618ec235913ca7616db nfs/localio: remove the localio_O_DIRECT_semantics documentation
+7dc2bb73a7cfcdd64747a6ad9d9a7177ccbf8b86 NFS: invalidate LOCALIO direct-write post-op attributes at completion
+40d22f5bb3c3a81ed65ecf3f86f1195ee8c5c342 nfs_common: share the direct I/O write split
+00893276984b33e31efad5869ca57df3437a6f71 nfs_common: share the rule for persisting a split direct write once
+05ea62b409fa167c07f2c81d61b157331255e21c NFS/localio: split direct writes using NFSD provided nfs_common code
+50dd4905e88b6f898f48e713e9e6e27d5b3ceb73 NFS/localio: persist a synchronous direct write once, after all its segments
+335600ec790c4011feada8254e1c2612d4a56709 nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
+9f9aa94e50ba71f08eabb7abc683b991920c0ad7 nfs_common: drop a whole-file write's DONTCACHE pages at once
+91ccec32037668cda8930bbfdfc9ab9b30c2a373 NFS/localio: complete a direct write that shares a page before it returns
 
---===============6068861655859311834==--
+--===============7853131965126306161==--
