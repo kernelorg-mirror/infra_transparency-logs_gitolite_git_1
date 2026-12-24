@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6437219182465935186=="
+Content-Type: multipart/mixed; boundary="===============1805562088124717336=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:54 -0000
-Message-Id: <179808785458.1873636.7223449318360316392@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:58 -0000
+Message-Id: <179808785833.1873733.420813708513502038@gitolite.kernel.org>
 
---===============6437219182465935186==
+--===============1805562088124717336==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,56 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-3
-    old: 807747c992a370df3aa051f7fb03b47690829c32
-    new: 26a7bdb0d91e7c2135f87c63f72142642a694ef3
-    log: revlist-807747c992a3-26a7bdb0d91e.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-7.0-2
+    old: fe91f8081a9c1672bf1ceb2f8352c564c11a226a
+    new: 067a79ae5dbdeb1567e4149f1d97ab0cd8f3a1e5
+    log: revlist-fe91f8081a9c-067a79ae5dbd.txt
 
---===============6437219182465935186==
+--===============1805562088124717336==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-807747c992a3-26a7bdb0d91e.txt
+Content-Disposition: attachment; filename=revlist-fe91f8081a9c-067a79ae5dbd.txt
 
-b8ab40826b3347ba535b9204bb18757072c3f4fa ftrace: Use guard for match_records()
-60f7d1a43e37a864cd1a2d5b2822442aaa188d04 tracing: Properly match strings that start with numbers
-b207aa246ffa356bfaaab8aa2434f8e015b3e2e8 gpio: omap: do not unprepare the debounce clock twice on probe failure
-cdbc963ad633e50579256cd0ebe4d32aef1f43a4 tracing/filters: Fix MATCH_END_ONLY on dynamic char arrays
-95f6f9e91ae54f0c1498926734ebd8e3699b79ae mm/mmap: fix VMA iterator range after a failed retry merge in __mmap_region()
-eaa730efa4b99404734c6781feb74da3b0b0f0d5 drm/xe/oa: Zero OA buffer at allocation
-92bc615f2d6eedf11b9041f6eda06ef334bd7b0d fs/ntfs3: disable readahead for compressed files
-f3bf41ed9c316913831ddeb3267cb294d1d063e4 test_maple_tree: test maple_range_64 node in RCU mode
-6b3b5396e9ba4f54eccfbb766c7e7a3db928c6f7 maple_tree: test emptying tree while RCU reading
-dca0c4f655d7941eeb12ad9a6f23386434c6d600 perf: Fix perf_remove_from_context() event scheduling
-86cdb84f7a64903e79ec8081e2e108e24c086745 ext4: fix extent status cache clearing when truncating inline data
-266ef7a1892024956b3f5d5f3c4c46aa8f47fa47 ext4: report unwritten extent conversion failures as writeback errors
-d1ed1071e06071c8e533a2db6128811334224605 ext4: validate inode block references during fast commit replay
-b89ce7788bef3ae342fb7cd5198cecb853930aef ext4: do not report inline conversion allocation failures as fs errors
-7f12f7800a1d8a33290cf62417e4bfe579ba3097 jbd2: don't start a fast commit while the journal is marked empty
-1ab6af73dafe4376b71628e6521b88c6e0b2c568 jbd2: check return value of blkdev_issue_flush() when checkpointing
-b069fdb819f5e347e60454a94731f213f33da88c ext4: skip holes when shrinking the extent tree in fast commit replay
-fa65199364078d7ffe56e06c81bb9024443b733a ext4: don't fail journal recovery on an incomplete fast commit
-c4ffe93c36fba99aebfc31279087e1b5df5fd19e ext4: don't cache unzeroed blocks as written after a failed zeroout
-d8858c58e58a9d653fc9dc4a6e149985c55b3960 ext4: record writeback error when discarding pages on failed delalloc
-e4f95414fbb3a4871095e5385b09164b3da924b4 ext4: clear in-inode xattr space before adding the first xattr
-255211718d9d0eb7edaa71a6186459b544f9b6f7 ext4: fix failed migrate freeing extent tree blocks
-4cf61ef9afd1b13c3dff0b101e663a50fa0e856c ext4: don't read past the UAPI struct in GROUP_ADD
-ae6b46880f58a76cb39012579c6bf1228c324014 ext4: fix buffer_head leak in ext4_ind_map_blocks() error path
-3a9f4c86f9407398af7c7e50c2ac316e96f2ae83 ext4: fix readdir position truncation on 32-bit kernels
-84e8e22bd6b42475e4fa4d333a6b5c525702e261 ext4: clear journal restart indication after inserting extent
-07494a3bb7b06c91c33db32a472ff209949c98bf ext4: don't clobber the migration error in ext4_ext_migrate()
-90b0ce1f97191eff19644b26a6781a39fdabad65 ext4: cap migration extent length at EXT_INIT_MAX_LEN
-7333307b26db3115afc3371a06e7e1364120111a ext4: avoid buffer/folio lock inversion in __ext4_get_inode_loc()
-7613504b71b659100c5d9936a1697e19bf38bae1 ext4: fix discard work use-after-free on failed mount
-a2cc6c1ac48de004e4877850d593f97e2004726b ext4: Fix maximum orphan file size check
-0e71899ed9f3128aec8c90609d6613b9549e9550 ext4: fix shrinker scan budget accounting in ext4_es_scan()
-f1f8ad167fae40c851e13eee835ea004038c6c30 ext4: propagate errors from fast commit create replay
-0d1a0933735229f394c364e56228e1b5c5cb2dfc ext4: add bounds check for e_value_offs in ext4_read_inline_data
-4fea6faa5e6e500ee5c8ed70346a2799b1154304 ext4: don't free the tmp_inode tree after a partial migration swap
-8ce699fe0365812da3461888871cbb71694f6fe1 ext4: propagate errors from fast commit bitmap rebuild
-0f9dafa90ba07033be2c1c0db24288bc2ef7a247 ext4: check return value of blkdev_issue_flush() when initializing inode tables
-aacfbab2bf527d1c612c042f17f7466ae775db33 ext4: propagate errors from fast commit i_blocks replay
-f15a81d58cbd5e74200aaae327f03b298544bd23 ext4: fix WARNING in ext4_journalled_invalidate_folio
 b0c73f9b8144fa249d88f44c497eabf71254c3ae ext4: propagate errors from fast commit block cleanup
 10e72373a6f3bbac18a114660eb52c4ff87e2cd6 ext4: check return value of blkdev_issue_flush() when starting a fast commit
 827c48530a6d780325d34812f922415ea8ffd19a ext4: drop tmp inode ownership before migration cleanup
@@ -1050,5 +1011,44 @@ c2b302798b7a714fe5e876c4116461740f8b5365 NFSD: Clear TIME_DELEG in the suppattr_
 580ef81098f679275004f5f6b13012f982cc54d0 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
 8edb1d912db556dd100ab4195495dd818926bf62 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
 26a7bdb0d91e7c2135f87c63f72142642a694ef3 NFSD: net ref data still needs to be freed even if net hasn't startup
+2ef038e09f76725d2555d8dfd62585582445e71a NFSD: Clean up nfsd4_check_open_attributes()
+8426b2f3638461ea17879d9da9cf03bd3e042299 xdrgen: improve error reporting for invalid void declarations
+02af1e12675980d7b78b91c6c0557c339b35b07d NFSD: Add instructions on how to deal with xdrgen files
+b0f0c80f147cabc9d62c449f6842a08ae8accee6 xdrgen: Generate "if" instead of "switch" for boolean union enumerators
+b6b0661a4b9e93a565c5fc66c663a4d365b719db locks: ensure vfs_test_lock() never returns FILE_LOCK_DEFERRED
+92ffda43874d1106a73910076780002487bd3463 nfsd: prefix notification in nfsd4_finalize_deleg_timestamps() with "nfsd: "
+2ad12a9721c336241d301faf1920ef74b2721184 xdrgen: Emit the program number definition
+554331f8db5cbb9e863a86730779db0bc9b63263 nfsd: use workqueue enable/disable APIs for v4_end_grace sync
+41d22f87079faef9c46fab40f2733fffccecc77a xdrgen: Implement short (16-bit) integer types
+46578ad80f77161d3d7b8252369ff2f39ed96c95 NFSD: fix setting FMODE_NOCMTIME in nfs4_open_delegation
+7e1628e61b7046b597e040c58cf5f0a14db93a8d xdrgen: Remove inclusion of nlm4.h header
+e63c1dd9afebd70e997729eb72d1fc35fb9760f3 xdrgen: Improve parse error reporting
+5059cc9322fa57d7f77d39114844b8b88ae82ffd xdrgen: Extend error reporting to AST transformation phase
+7e320a61abece2c3907c62f85dd8192d544b58c8 xdrgen: Emit a max_arg_sz macro
+6857f051c2f29f47bdce7956e254d68a60abe760 xdrgen: Add enum value validation to generated decoders
+4594ae9d14334e66acc548a6ef4c98052f1dde96 sunrpc: split svc_set_num_threads() into two functions
+9164fe3679d5f8278e5e62d8237ffd173e6ec709 sunrpc: remove special handling of NULL pool from svc_start/stop_kthreads()
+05755d349a324c54123bf89797609235eece9e8e sunrpc: track the max number of requested threads in a pool
+8b32328542d2f39975404055f5d59df07dcb5184 sunrpc: introduce the concept of a minimum number of threads per pool
+a8f35d4bb6d82059bf1e0e0e33375a727b438ebb sunrpc: split new thread creation into a separate function
+f666823555104f8027974de8e3170ad0b2afc6e2 sunrpc: allow svc_recv() to return -ETIMEDOUT and -EBUSY
+7679a9338351ec869f2001df9b97426324926ff7 nfsd: adjust number of running nfsd threads based on activity
+d6f1bcf024efca7b7f91a16fa9e3745b7d2eba44 nfsd: add controls to set the minimum number of threads per pool
+b5904ca60377bc27e178079e139ef1fb36f5b78b nfsd: cancel async COPY operations when admin revokes filesystem state
+4518f97551f04aa7bfa93d26525f58720e4c020b xdrgen: Implement pass-through lines in specifications
+17a4cbc41edd2de2844cfa2d1ea689dfdd63f757 NFSD: Add a Kconfig setting to enable support for NFSv4 POSIX ACLs
+d50411d8e4b8e31d0c1261ded23c075e1e21a399 Add RPC language definition of NFSv4 POSIX ACL extension
+af0cb243fd70d7c769bba492f34381ee672f4fcf NFSD: Add nfsd4_encode_fattr4_acl_trueform
+e77982bac10e6706b4bb84297eace70388dbce9c NFSD: Add nfsd4_encode_fattr4_acl_trueform_scope
+b8bef9dc68e1fac830fe5c98066e270f3c26f214 NFSD: Add nfsd4_encode_fattr4_posix_default_acl
+8737735f876c028477f68b88a10499527c38c0a6 NFSD: Add nfsd4_encode_fattr4_posix_access_acl
+5e5f023e2813b5c65a9b3a0695902955e2ab2f79 NFSD: Do not allow NFSv4 (N)VERIFY to check POSIX ACL attributes
+15fcf80cba4f9bd9a591a634b0004de21b5d4263 NFSD: Refactor nfsd_setattr()'s ACL error reporting
+1fec3308af660690dbadb794ee5b389aa0ebe815 NFSD: Add support for XDR decoding POSIX draft ACLs
+0811ece7d04d27e6f6c3be60fd96787abd533988 NFSD: Add support for POSIX draft ACLs for file creation
+810d06c0f2d75c394f436d57ffe5f8ec8179c957 NFSD: Add POSIX draft ACL support to the NFSv4 SETATTR operation
+c133e9ef2bd9357ac005ca73786f9572c2a13ecb NFSD: Add POSIX ACL file attributes to SUPPATTR bitmasks
+6765c4bfebe541535df966b896e835f9c96fe893 nfsd: report the requested maximum number of threads instead of number running
+067a79ae5dbdeb1567e4149f1d97ab0cd8f3a1e5 NFSD: Defer sub-object cleanup in export put callbacks
 
---===============6437219182465935186==--
+--===============1805562088124717336==--
