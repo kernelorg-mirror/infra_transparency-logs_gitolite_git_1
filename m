@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9095315149950307049=="
+Content-Type: multipart/mixed; boundary="===============6738911262479673060=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:03:32 -0000
-Message-Id: <179813541215.37672.5195789971334536653@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:03:34 -0000
+Message-Id: <179813541486.37790.10350432297761358468@gitolite.kernel.org>
 
---===============9095315149950307049==
+--===============6738911262479673060==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO
-    old: db98c08f99d2363f84264f1f22f186cc2b961adc
-    new: 471096df0e2606d06d092faa824a202cc1ba9a94
-    log: revlist-db98c08f99d2-471096df0e26.txt
+  - ref: refs/heads/kernel-7.3/nfs-testing-canary
+    old: 715c144680711d6923ad7de881b23350143f6878
+    new: 4fbace28829b24584b3d5213d082f01951521cd2
+    log: revlist-715c14468071-4fbace28829b.txt
 
---===============9095315149950307049==
+--===============6738911262479673060==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-db98c08f99d2-471096df0e26.txt
+Content-Disposition: attachment; filename=revlist-715c14468071-4fbace28829b.txt
 
 af7a2f97e8b566cb6f0ff2e153be72efef6dd6f3 SUNRPC: Split recv_lock out of xprt->queue_lock
 b991234c72e4b079023a221fa2e12ed9b5e9925a SUNRPC: Set WQ_SYSFS on rpciod and xprtiod
@@ -57,14 +57,27 @@ c2d71a78c3713fdd62b14d0bb36e1783aa8cbd87 NFS: accept the 'nosoftreval' mount opt
 f4779d966deb92344f3317ca911f9acf5ab852c8 SUNRPC: Splice a request's pages into the TCP socket
 79f5e8d065a2c476479af2393795842880ed599d NFS/localio: wait before a retry of an I/O that failed with DELAY
 2e59087d74a6a45da6e7793d8554869d8087d319 pNFS/flexfiles: restart a write that the NFSv4 error handler retries
-d3089cd89f7ce2144f4039182663d4d5319178c7 Merge branch 'kernel-7.3/snitzer-nfs-fixes-canary' into kernel-7.3/nfsd-testing-canary-dontcache-LOCALIO base
-b94ec2bd6d848ba7d46377a80ae897fb7a79363b NFS: invalidate LOCALIO direct-write post-op attributes at completion
-772d66e499a4b86f677451851cf14a8ee965595d nfs_common: share the direct I/O write split
-0583c16d0c385e95ac4a8f6f18ef5c9ab7574d45 nfs_common: share the rule for persisting a split direct write once
-0e51cbb677e0703c20a31d3f676b824bcc8f5739 NFS/localio: split direct writes using NFSD provided nfs_common code
-63b0f5002156133df47cea1442bdca52ca928fc1 NFS/localio: persist a synchronous direct write once, after all its segments
-046e7d15c968ae82e3222ee01c355046639c7d9e nfs_common: fix the skip accounting in nfs_dio_iter_aligned()
-20f5a3fb6db3bb6665062bbf1f1bf4d4e8d274d2 nfs_common: drop a whole-file write's DONTCACHE pages at once
-471096df0e2606d06d092faa824a202cc1ba9a94 NFS/localio: complete a direct write that shares a page before it returns
+b3270adfefda541f0d18e26ac2acc78c707f6427 nfs4.2: add UNCACHEABLE_DIRENT_METADATA attribute support
+5e1ec48a898b31dd06dc5c6a767e22bb8236ca99 nfs4.2: request UNCACHEABLE_DIRENT_METADATA only for directories
+cb522ba062a5806f758b266d7fe9ab8fa22588ba nfs4.2: honor UNCACHEABLE_DIRENT_METADATA by refetching readdir
+e46e0e194d09bf98327f234d2cdc17a309e5d673 NFSv4/flexfiles: drop NFS4_FF_MIRROR_STAT_AVAIL
+10c497776d36e48ca2568765fe39197307fac502 NFSv4/flexfiles: rotate LAYOUTSTATS reporting across a mirror's stripes
+768ad91d06f8b39e2caefc9bfad87b6ac571f48f NFSv4/flexfiles: share one helper for the start of a read and a write
+d9f768164e5105381852baba9ab20ef684e5bb4c NFS: Commit O_DIRECT writes to the DS when the layout came late
+b5d5bc32b359ce6b81d8baebb542384344f66e66 NFS: Restore O_DIRECT error reporting for a failed pNFS resend
+c3a08c0753dd7c007637153b6d3c5ae9cd20d3c8 NFS: Factor nfs_direct_write_reschedule_reqs() out of reschedule_io
+2362924bcc2841b36c75c65b9c01e9c9f2f63d12 NFS: Report O_DIRECT requests that a pageio descriptor drops
+37dcb697dc546922d07d76d9ebc225293cee4cf0 NFS: send every mirror when one of them can take no more
+c3d5ac9899ffd01aee859ab93d3c6fef5a66f438 pNFS/flexfiles: don't switch a busy mirrored write descriptor to the MDS
+16160de97e91a2e6d033a3c1b38538023e3bd710 NFS: make the O_DIRECT write work a delayed_work
+267a2713fe1dd43ca9e50a2ab5b244a7729f79cc NFS: wait before resending an O_DIRECT write that was refused again
+5aedd716502a9a21f601752a929ef76e74dc36b7 pNFS/flexfiles: look for a deviceid in the layout's segments
+9e9dcb7f8ee57346ffd4d2794be23cbd4e8434e2 pNFS: add a layout segment hold that doesn't keep the layout in use
+c8e22d192acf4280c937af0b68aac99b58c700fe pNFS: don't keep a layout in use from an idle pageio descriptor
+6c92aede92ce8c30ab6c807bd7628ba4acea1f44 pNFS: don't keep a layout in use from a commit bucket
+7f246dbadea780c26fe3900a97af197ab8b211f4 NFS: wait and resend a folio refused with -EAGAIN in nfs_wb_folio()
+53f85acd2573771776514340863ae21cff497e59 pNFS: answer a file recall with NFS4ERR_DELAY while I/O drains
+7a1e6b6f1574b7023a84990319369224613fa5b2 pNFS: Don't queue lsegs from an old layout stateid for return
+4fbace28829b24584b3d5213d082f01951521cd2 pNFS: Don't request a return for an lseg from an old layout stateid
 
---===============9095315149950307049==--
+--===============6738911262479673060==--
