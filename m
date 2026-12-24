@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1599029590251548936=="
+Content-Type: multipart/mixed; boundary="===============0716714696358522715=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:23 -0000
-Message-Id: <179814152317.104183.7492745595547877307@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:25 -0000
+Message-Id: <179814152557.104354.6246059236375058635@gitolite.kernel.org>
 
---===============1599029590251548936==
+--===============0716714696358522715==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.3-fixes
-    old: 892d312b214a185e3f1ffd4bd50ef0a31a011469
-    new: e8c177958490c1715ac450537d8afd06886e3c36
-    log: revlist-892d312b214a-e8c177958490.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.4-fixes
+    old: 69cffee82ea4e5b533a619c2faf3409e99493a2a
+    new: ad0ae832d96c1d403a63db52feab6f4eb51001d5
+    log: revlist-69cffee82ea4-ad0ae832d96c.txt
 
---===============1599029590251548936==
+--===============0716714696358522715==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-892d312b214a-e8c177958490.txt
+Content-Disposition: attachment; filename=revlist-69cffee82ea4-ad0ae832d96c.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -121,5 +121,17 @@ cfffa89c1444d743b3a18ff9db6eaa7ca8fd5e85 NFS/localio: remove dead FLUSH_SYNC han
 26dd2031cde44db9ee0f9088f5130efb5e086251 NFS/localio: issue commit inline when not in a memory-reclaim context
 c55592839526b369ff37254d012bf7c5ab91519d NFS: fix delegation_hash_table leak when nfs4_server_common_setup() fails
 e8c177958490c1715ac450537d8afd06886e3c36 workqueue: Fix NULL current_pwq deref in mem-reclaim helper
+33b760f9752ef7f74a0e6d717e10702d667ccffe NFSv4/flexfiles: Use the full 64-bit stripe_unit
+c67c205f2591cabe04bd1dc509f9192add423d6c NFSv4/flexfiles: Use the full 64-bit offset for read DS selection
+fe97aa9da608c497aace1c578903a75abd54bfa3 NFSv4/flexfiles: Bound page coalescing on the absolute stripe offset
+cccc9c091fe4a529f82117913a0d758a2b62a05d NFS/localio: fix nfs_local_dio_misaligned tracepoint
+3f73d4a4e0416e5272abc75dd91d80a655f7c9c0 NFS/localio: detect a short read or write before the iterator has moved
+76c47083e905095e3116a5b7faa9771639405a48 NFS/localio: report the stability a DIO WRITE actually has
+e8c7efebfaeddf2e45bbe8ee3a986533694d883d nfs/localio: pin UUIDs during global invalidation
+82dba3e44fe33931fa7b1b02dcf9c149267da559 NFSv4: Fix a regression in the handling of CB_RECALL_ANY
+c81f84fff7477ca30648eb98d12559c8b142e893 SUNRPC: preserve fatal network errors during RPC binding
+c78b10c6136663006e1354673dc9bb10d1cbfb2d NFS/localio: hold the client across an asynchronous LOCALIO probe
+e0af04f2a338e5a2c9dd2d71c839b7580d23a944 NFS/localio: probe again for LOCALIO when localio_enabled is set to Y
+ad0ae832d96c1d403a63db52feab6f4eb51001d5 NFS/localio: give the LOCALIO probe a short timeout of its own
 
---===============1599029590251548936==--
+--===============0716714696358522715==--
