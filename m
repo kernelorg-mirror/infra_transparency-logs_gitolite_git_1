@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1067895933515254753=="
+Content-Type: multipart/mixed; boundary="===============0113543276123348530=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:33 -0000
-Message-Id: <179808783393.1872960.15941850355871757928@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:36 -0000
+Message-Id: <179808783685.1873074.9363432634484602705@gitolite.kernel.org>
 
---===============1067895933515254753==
+--===============0113543276123348530==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,25 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-testing
-    old: f05b658ffb29cd9d580fa49124242398f1768bee
-    new: ccea1fd39bdd4b273013764ce67802afdb17bdd5
-    log: revlist-f05b658ffb29-ccea1fd39bdd.txt
+  - ref: refs/heads/kernel-6.12/nfs-testing-canary
+    old: 2b63d78fea1993267de4c995e00a92768d79b6af
+    new: b7ad395df2b36b17b6fe974ac2ab5904f98149e1
+    log: revlist-2b63d78fea19-b7ad395df2b3.txt
 
---===============1067895933515254753==
+--===============0113543276123348530==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f05b658ffb29-ccea1fd39bdd.txt
+Content-Disposition: attachment; filename=revlist-2b63d78fea19-b7ad395df2b3.txt
 
-1c419a09fa928122ffd3922c684cdbc8d87faa67 hwmon: (da9052) Tie the tsiref regulator to the hwmon device
-3bc51f1108a4940457f2bbfdd46b5c3f1714973d hwmon: (vexpress) use IS_ENABLED() for CONFIG_REGULATOR_VEXPRESS
-2e9972942362ded61c7a0dadadb2907e7b100b8a hwmon: (lan966x) Select the MMIO regmap backend
-a834b67d787104e374da3d1069885e3884ed7735 hwmon: (ltq-cputemp) depend on HWMON=y
-5c253c3b8a94c1d3386872dd55c567004a3dd05b hwmon: (it87) Clamp limit values before converting them
-38c7ea73315193fdff623416f815f78f05e43722 hwmon: (it87) Fix the pwm4 to pwm6 automatic fan control attributes
-6813ecbcf3c50b87da8ce90f66f45f2232883751 scsi: scsi_dh_alua: Set handler_data before alua_initialize()
-52a0d0eb46324c2e193397c4048b86d0618f19ca scsi: libfc: Fix rport kref leak in fc_rport_enter_ready()
 f776fc15f7b2cd4f09c1e07fd2e3fe644332f740 scsi: ufs: ufs-pci: Check hba->vops in system PM callbacks
 480644eba4cb24fd5d673c875cc9ad3e462ca2f6 scsi: mpt3sas: Validate data_out size before SMP link-reset check
 fc217d03f40e3f45e0e87543996793e0ff33dbb5 scsi: mpt3sas: Fix out-of-bounds cpu_msix_table read on CPU hotplug
@@ -1050,5 +1042,13 @@ b478b5bf20d6f3c89038e70a5415fbe507f509ce SUNRPC: Fix integer overflow in gss_unw
 a14df1cab1a03d60ac36cda67de857a54b73b5bb SUNRPC: Check a GSS reply body against the verifier's sequence number
 e3ea5375b994af725b84c8d6a06b92d69cc662c9 SUNRPC: Limit the size of a GSS reply checksum
 ccea1fd39bdd4b273013764ce67802afdb17bdd5 NFS: accept the 'nosoftreval' mount option
+37766dd4b0f5e764c8d89b53ee4a4db678b3e17d SUNRPC: Splice a request's pages into the TCP socket
+ae4eadf224c6165b946ca3b064ef682ac2125167 NFS/localio: wait before a retry of an I/O that failed with DELAY
+da3bbc8b98e609b2aa263b33589ecb63c1febcb6 pNFS/flexfiles: restart a write that the NFSv4 error handler retries
+67a7c70e15178ef5285a35d305e3cd34a2e6c81e NFS: Commit O_DIRECT writes to the DS when the layout came late
+c4900227e20710182b3e58b670d54d73fb0b9d8b nfs: introduce nfs_release_request_list helper
+04cdee157a752ce45e512b154a0d610598d10a45 NFS: Restore O_DIRECT error reporting for a failed pNFS resend
+4b3e710e216dc19c3247186fb7694873e89c749a NFS: Factor nfs_direct_write_reschedule_reqs() out of reschedule_io
+b7ad395df2b36b17b6fe974ac2ab5904f98149e1 NFS: Report O_DIRECT requests that a pageio descriptor drops
 
---===============1067895933515254753==--
+--===============0113543276123348530==--
