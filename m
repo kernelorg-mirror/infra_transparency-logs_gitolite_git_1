@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2530467215913993761=="
+Content-Type: multipart/mixed; boundary="===============3909615370164695991=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:19 -0000
-Message-Id: <179808781947.1872519.2659472371167242984@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:21 -0000
+Message-Id: <179808782196.1872589.14398284982831070345@gitolite.kernel.org>
 
---===============2530467215913993761==
+--===============3909615370164695991==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
-    old: 72cce36b415d0c0bc95ec5d7de61f90e240e8f9c
-    new: 11b4765000c915b6fc18e579eef7a723c6b53844
-    log: revlist-72cce36b415d-11b4765000c9.txt
+  - ref: refs/heads/kernel-6.12/nfs-fixes-from-stable-baseline
+    old: e3cb2c770ad7b71ff2d601e30d08ee54c827fc0d
+    new: 4ba5247d12bb2843ea07488d63c2f2b58323f6d0
+    log: revlist-e3cb2c770ad7-4ba5247d12bb.txt
 
---===============2530467215913993761==
+--===============3909615370164695991==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-72cce36b415d-11b4765000c9.txt
+Content-Disposition: attachment; filename=revlist-e3cb2c770ad7-4ba5247d12bb.txt
 
-e4f95414fbb3a4871095e5385b09164b3da924b4 ext4: clear in-inode xattr space before adding the first xattr
-255211718d9d0eb7edaa71a6186459b544f9b6f7 ext4: fix failed migrate freeing extent tree blocks
-4cf61ef9afd1b13c3dff0b101e663a50fa0e856c ext4: don't read past the UAPI struct in GROUP_ADD
-ae6b46880f58a76cb39012579c6bf1228c324014 ext4: fix buffer_head leak in ext4_ind_map_blocks() error path
-3a9f4c86f9407398af7c7e50c2ac316e96f2ae83 ext4: fix readdir position truncation on 32-bit kernels
 84e8e22bd6b42475e4fa4d333a6b5c525702e261 ext4: clear journal restart indication after inserting extent
 07494a3bb7b06c91c33db32a472ff209949c98bf ext4: don't clobber the migration error in ext4_ext_migrate()
 90b0ce1f97191eff19644b26a6781a39fdabad65 ext4: cap migration extent length at EXT_INIT_MAX_LEN
@@ -1050,5 +1045,10 @@ d471edbbba021aaa19d7141849efb147ffaebbc8 sunrpc: fix uninitialized xprt_create_a
 edf05617ff73c9c4a2a434bc83bb9b99530da70d NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
 b9ea4a41c2d0754c1a487a57e7cc0334fb6e1814 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
 11b4765000c915b6fc18e579eef7a723c6b53844 NFS: Use common error handling code in nfs_alloc_server()
+d88507f2e88e03da6a0abf599a6b15cc43fcfdbb NFS: Return a delegation the client fails to record
+8f53553a8baaa3b457643e76a9e9589fed639876 NFSv4/flexfiles: fix NULL dereference for NFSv4.0 data servers
+0450a080f622669eda1e4a27c3b927825adee8c0 NFS: update ctime for atime-only UTIME_NOW requests
+1f47820470212d24f6ee27ee32d75097e69297e3 xprtrdma: serialize unmap_sync with xprt_disconnect
+4ba5247d12bb2843ea07488d63c2f2b58323f6d0 pNFS: avoid repeatedly cancelling I/O for the same lseg
 
---===============2530467215913993761==--
+--===============3909615370164695991==--
