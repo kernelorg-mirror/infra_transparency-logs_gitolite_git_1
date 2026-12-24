@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2984234505233254397=="
+Content-Type: multipart/mixed; boundary="===============6888177827952663489=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:51:12 -0000
-Message-Id: <179808787208.1874205.2952379074901691173@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:51:14 -0000
+Message-Id: <179808787471.1874284.10916688737986412297@gitolite.kernel.org>
 
---===============2984234505233254397==
+--===============6888177827952663489==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,22 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-7.3-fixes
-    old: a21129b75595f42564c756c8b749258f7e01c70f
-    new: dc04172af94481f06d0f4e77710b24b6f32f008b
-    log: revlist-a21129b75595-dc04172af944.txt
+  - ref: refs/heads/kernel-6.12/nfsd-7.4-fixes
+    old: e94ff31365395f79309c8983c19999a4b7608edf
+    new: 4eccdb414c585d3394d84849c5714de9b899de02
+    log: revlist-e94ff3136539-4eccdb414c58.txt
 
---===============2984234505233254397==
+--===============6888177827952663489==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a21129b75595-dc04172af944.txt
+Content-Disposition: attachment; filename=revlist-e94ff3136539-4eccdb414c58.txt
 
-3bec35d1309b9511cdbdac48a37177913d8759c0 arm64: mm: Add an ISB after remapping the KPTI page-table slot
-0e8b277a407f0893bb7cd81a44a04c7e93cdbe2c arm64: tegra: Override ethernet FIFO sizes on Tegra194
-9ad3e9d3badec570e65478373138eb21fbd8b0d6 efi/zboot: arm64: Add missing barrier after cache maintenance
-9a250c523c6cef3baeedd0ae3c2ab3c17b2ede4a efi: Don't destroy runtime workqueue on efisubsys_init() failure
-b6d879532aba094187bdec15f4547606c68dd594 efi: efivars: Don't dereference NULL __efivars in efivar_lock()
 878951718e3a2bd9319f112f433eadfa86a5cc0d efi: pstore: Make pstore_disable parameter read-only again
 9b28ac1503434bde53d1ef80d32a31afedc54648 efivarfs: fix off-by-one in efivar_validate() variable name matching
 ae2d99cb3b635cc6d724145e4cda98c05abfbee4 dma-buf: dma-fence: Fix timestamp misordering
@@ -1050,5 +1045,10 @@ f9ef2859d3fb93131f98d9ae0407e337a46f22a4 nfsd: move nfsd_debugfs_init() after nf
 dbee714d78aedf252fe38ea0d1efab4552c423e2 NFSD: Prevent post-shutdown use-after-free in unlock_filesystem
 67351dd10a4ab94adbbcc5bbb63ecd3d743f8a3b nfsd: fix UAF in async copy cancel and shutdown
 dc04172af94481f06d0f4e77710b24b6f32f008b xdrgen: Add XDR width macros for short integer types
+feb063bac388958b9f014b0dd255a872091fc1be NFS: Move definition of enum nfs3_stable_how
+8b6dd56b471ce5fb1369d022aa9f7944fb3dcf7e NFSD: Replace nfsd_write()'s "stable" argument with "iocb_flags"
+d0b69798270a203da6525996ac15c2499dbb3068 nfsd: fix race between client_info_show() and free_client()
+d9c8f9da6ff60c29b989e36ba92b3e611533a259 NFSD: Move version-specific ACCESS maps into per-version code
+4eccdb414c585d3394d84849c5714de9b899de02 NFSD: Fix POSIX ACL leak in unexecuted NFSv4 COMPOUND operations
 
---===============2984234505233254397==--
+--===============6888177827952663489==--
