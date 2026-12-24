@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3495336212337588626=="
+Content-Type: multipart/mixed; boundary="===============2688358579627017222=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:13 -0000
-Message-Id: <179814151391.103812.17581032647333901833@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:16 -0000
+Message-Id: <179814151625.103911.8481652179987999882@gitolite.kernel.org>
 
---===============3495336212337588626==
+--===============2688358579627017222==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
-    old: 8e3a091c317627c432606d31ddd0e3068d7e2b1e
-    new: 5e3e2bdccfbe5a1cc7dfeda0f7a14849f44f6264
-    log: revlist-8e3a091c3176-5e3e2bdccfbe.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.1-1
+    old: 339fad248a89b3d435af2dac7a65f7bf5364b02d
+    new: e57811281cc5772fb6969a8866ceedb0939890d5
+    log: revlist-339fad248a89-e57811281cc5.txt
 
---===============3495336212337588626==
+--===============2688358579627017222==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-8e3a091c3176-5e3e2bdccfbe.txt
+Content-Disposition: attachment; filename=revlist-339fad248a89-e57811281cc5.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -90,5 +90,21 @@ ca85f03a384d5ba9de68fb03eb1fad648943de74 nfs: unify security_inode_listsecurity(
 acd34dfee246a89713b414e21ffee102d16e32d0 SUNRPC: Change list definition method
 6bca63f068562b0e52f8dee5ae5411cf8e6ca61e nfs: nfs4proc: Convert comma to semicolon
 5e3e2bdccfbe5a1cc7dfeda0f7a14849f44f6264 NFS: Fix NFS KConfig typos
+aefa0280a4214834c9daaea651e79e5090cd274c NFSv4/pnfs: If the server is down, retry the layout returns on reboot
+94ade6f5dd1a10342212e3927f8f70c7fe40c57b NFS: improve "Server wrote zero bytes" error
+52aab50b773d8edfa1c1e75c7024dfd409968e1f nfs: fix utimensat() for atime with delegated timestamps
+04324abca3960906e7759bcfdec0d07477397f10 nfs: update inode ctime after removexattr operation
+c0b6a1deee267436daebd376d72cbb2ab9bf64ea xprtrdma: Close sendctx get/put race that can block a transport
+2c4607505ebe6b0040963c66661edd0897ec3b01 xprtrdma: Decouple frwr_wp_create from frwr_map
+d3b414cc5f394df83013618a2506012bcc6eea64 xprtrdma: Replace rpcrdma_mr_seg with xdr_buf cursor
+1032d5ebb79a6df2f9944b823d60821fb5d57c12 xprtrdma: Scale receive batch size with credit window
+52d7a9119ee55bcd07f52589f48a560d30a11389 NFS/blocklayout: print each device used for SCSI layouts
+d2ff05432a1c7ae12f50e7adaa8197f3c2bd553f pnfs/flexfiles: validate ds_versions_cnt is non-zero
+b0e3fbd07b588807cdaf476715f94edab5565c36 NFSv4.1: Apply session size limits on clone path
+539a9e032499781fdf41d6968b95bf73335c932d nfs: use memcpy_and_pad in decode_fh
+b91676dad1c447bde61401ef2efd95ec97d97886 NFS: fix writeback in presence of errors
+49a54c81670a8463540afbab68d597b3f8eb01e1 NFSv4.2: fix CLONE/COPY attrs in presence of delegated attributes
+d689210b470e0f48eafc4a11e71b04ca112b4124 NFS: remove redundant __private attribute from nfs_page_class
+e57811281cc5772fb6969a8866ceedb0939890d5 NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 
---===============3495336212337588626==--
+--===============2688358579627017222==--
