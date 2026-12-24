@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5515743515148473738=="
+Content-Type: multipart/mixed; boundary="===============8607928565195835862=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:09 -0000
-Message-Id: <179808780943.1872102.16200812392960718154@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:11 -0000
+Message-Id: <179808781186.1872177.3546325633954190718@gitolite.kernel.org>
 
---===============5515743515148473738==
+--===============8607928565195835862==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-1
-    old: ebb45c77d1fe9ff021c9773f61a785cb5f18f198
-    new: d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234
-    log: revlist-ebb45c77d1fe-d1c870a7124b.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-2
+    old: 6b19a056ec3f3dc72fb6e01a1d46df558746d8e4
+    new: 8e3a091c317627c432606d31ddd0e3068d7e2b1e
+    log: revlist-6b19a056ec3f-8e3a091c3176.txt
 
---===============5515743515148473738==
+--===============8607928565195835862==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ebb45c77d1fe-d1c870a7124b.txt
+Content-Disposition: attachment; filename=revlist-6b19a056ec3f-8e3a091c3176.txt
 
-e60f81d509e181207576d5eb3cacf513bbe4826b virtiofs: use GFP_NOFS when enqueuing request through kworker
 47db49e8a3ffcc6e7b039dcbd70248ad459991d4 virtiofs: zero the reply region of the argument buffer
 7bdb7b28fd07a317f7a45d5f7fabaff8c928a2bf tracing: Restrict perf filters that read kernel strings
 ca1950066fcab571a6956869d0723f77ffeabf70 tracing/hwlat: Do the latency calculations in nanoseconds
@@ -1050,5 +1049,6 @@ fa3cce7215173074a35a612b190e4739de55761c NFSv4: pass lease period in seconds to 
 4ef2e4a7f04e89e5186b35b6d0a3113263954164 sunrpc: rpc_debug and others are defined even if CONFIG_SUNRPC_DEBUG unset
 cfc6fac5ccc82905783bb5c5e6ca56b30c2ac342 SUNRPC: Change list definition method
 d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234 nfs: nfs4proc: Convert comma to semicolon
+8e3a091c317627c432606d31ddd0e3068d7e2b1e NFS: Fix NFS KConfig typos
 
---===============5515743515148473738==--
+--===============8607928565195835862==--
