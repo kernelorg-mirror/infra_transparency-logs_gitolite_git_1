@@ -1,9 +1,13 @@
+Content-Type: multipart/mixed; boundary="===============0599024913415072843=="
+MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:09 -0000
-Message-Id: <179814150933.103640.2069348626565363248@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:11 -0000
+Message-Id: <179814151168.103728.16646426376820822695@gitolite.kernel.org>
+
+--===============0599024913415072843==
+Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
@@ -11,14 +15,79 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-2
-    old: 327c44713e06fe216d752845d164530ceab18ac5
-    new: 9e3f0ef20b6f67f6b9958b1b5f2384c74228294c
-    log: |
-         bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
-         ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
-         dabebd0c65490ce985438b21f67b4fcd88f2bbd5 nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
-         c9d5bbe3c9ab72d6babb093693f3e7d027b6f43d NFS/localio: Stop further I/O upon hitting an error
-         07d81e5e473c595d3404e5336ed899b9a1c9b8eb NFS/localio: Deal with page bases that are > PAGE_SIZE
-         9e3f0ef20b6f67f6b9958b1b5f2384c74228294c NFS: Fix size read races in truncate, fallocate and copy offload
-         
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-1
+    old: d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234
+    new: 6bca63f068562b0e52f8dee5ae5411cf8e6ca61e
+    log: revlist-d1c870a7124b-6bca63f06856.txt
+
+--===============0599024913415072843==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-d1c870a7124b-6bca63f06856.txt
+
+bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
+ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
+dabebd0c65490ce985438b21f67b4fcd88f2bbd5 nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
+c9d5bbe3c9ab72d6babb093693f3e7d027b6f43d NFS/localio: Stop further I/O upon hitting an error
+07d81e5e473c595d3404e5336ed899b9a1c9b8eb NFS/localio: Deal with page bases that are > PAGE_SIZE
+9e3f0ef20b6f67f6b9958b1b5f2384c74228294c NFS: Fix size read races in truncate, fallocate and copy offload
+adcffc00cda7794a807e5d52fe61007e352af599 NFS: remove __nfs_client_for_each_server
+1df57df3dddd08ad9eaab10eeaff2ab54d6aece8 NFS: remove nfs_client_mark_return_unused_delegation_types
+d0b20dce07611ea3b7d9e4b1b54d598a6349f6a0 NFS: remove nfs_client_mark_return_all_delegations
+45a72c8bacfaa4ad0336121ea92d44cd90912125 NFS: remove the NULL inode check in nfs4_inode_return_delegation_on_close
+bc74734c9c01dd221e0915d13298e93fb523fa89 NFS: remove nfs_inode_detach_delegation
+b3bf61ba6ffa781c3b1d617fbe47cc7c693daaae NFS: remove nfs_start_delegation_return
+585bacee61b5f095f90712bae669ec38d8a5feb7 NFS: assert rcu_read_lock is held in nfs_start_delegation_return_locked
+e4912403ed9259a7023fc610802a1d5068b854b8 NFS: drop the _locked postfix from nfs_start_delegation_return
+d8437ea36959844be711eb303a927c47cc868a42 NFS: remove NFS_DELEGATION_INODE_FREEING
+1cf027b3d84488f43b0d8c882628cbfa8b627db0 NFS: open code nfs_delegation_need_return
+cce0b8bda29b26903b253c7b375162a584e3c94a NFS: remove nfs_free_delegation
+6b9d255d551b2abf2ddef65bd56e3dd5d380517b NFS: rewrite nfs_delegations_present in terms of nr_active_delegations
+157865f3da9a580ee7949325c7a6773aad6d81d0 NFS: move delegation lookup into can_open_delegated
+d890e7760c25fe6fcc45fee48626ffe8d3c1915e NFS: return bool from nfs_detach_delegation{,_locked}
+4c9e4624a2f2e77e401e306b47284f36436c2b6a NFS: move the deleg_cur check out of nfs_detach_delegation_locked
+73bc0b5411df6373d8c5f186f6fba2f75bcf965f NFS: simplify the detached delegation check in update_open_stateid
+c4a1c7ea4a2011011d92fc73f1bb87bd04b93300 NFS: take a delegation reference in nfs4_get_valid_delegation
+59a3559f3aceaa747e2e0e19383a4b4ea6b59497 NFS: don't consume a delegation reference in nfs_end_delegation_return
+cab309cbd5172608634c220b292e71863de7b66c NFS: use refcount_inc_not_zero nfs_start_delegation_return
+9ed1d3d556089fcf2a9072f088f392f3cd95ed86 NFS: use a local RCU critical section in nfs_start_delegation_return
+bfe48d70cbb9575c65df4e86149b78d3fd793374 NFS: reformat nfs_mark_delegation_revoked
+8346f6acc9920ae1d97c997336737893202e887c NFS: add a separate delegation return list
+cd2afe63287a9915128859bd0b01d44b587a935c NFS: return delegations from the end of a LRU when over the watermark
+0b71788a99a76c4a880c3bcb782bf4c04f148afd NFS: make nfs_mark_return_unreferenced_delegations less aggressive
+1d47bd01d966de06542cce91f84d33284e15e266 NFS/localio: Handle short writes by retrying
+ae13f614f83bac7d889edd23aef212f7e5e37ce2 NFS/localio: Cleanup the nfs_local_pgio_done() parameters
+bb688f325560976ac23d87e4311733184d86ffef NFS/localio: prevent direct reclaim recursion into NFS via nfs_writepages
+b0bb69732a90169dca22ddda26a3bc0c2dd8639d NFS/localio: use GFP_NOIO and non-memreclaim workqueue in nfs_local_commit
+18dd5c8ed7765f1f0425970f7479ece052b4ee58 NFS/localio: remove -EAGAIN handling in nfs_local_doio()
+0bdfa3d5cef1470049e0fa8537e77889cf1831d1 NFS/localio: switch nfs_local_do_read and nfs_local_do_write to return void
+0c9f034700864fc1765e7d7acc7f5386a5a61d83 NFS: Move nfs40_call_sync_ops into nfs40proc.c
+2672c47d8a6b3cae0ce7b70e6030dbe2994873fb NFS: Split out the nfs40_reboot_recovery_ops into nfs40client.c
+a1b88373cad3ed31516a0164f7b57d7e35ba083b NFS: Split out the nfs40_nograce_recovery_ops into nfs40proc.c
+a4c4b4ca51548ce0519523f1bb4f87cc799e1570 NFS: Split out the nfs40_state_renewal_ops into nfs40proc.c
+354af21a62ef2d10a65bfaf5d736d65f7487f845 NFS: Split out the nfs40_mig_recovery_ops to nfs40proc.c
+5a275308505dfa7e0cba25da558365d3e3c71e76 NFS: Move the NFS v4.0 minor version ops into nfs40proc.c
+905fffc8e814e72c035d090383df73bae4a36e9f NFS: Make the various NFS v4.0 operations static again
+3a829264ea2fd9f48fc069c9fc0efae1d2b5b738 NFS: Move nfs40_shutdown_client into nfs40client.c
+0af8c36e72ed96e7e26c8027f31f5338f148ce2a NFS: Move nfs40_init_client into nfs40client.c
+6a72d470f0f3422719a34975929ceca2aa703eaa NFS: Move NFS v4.0 pathdown recovery into nfs40client.c
+d6cae5d988253dd5e74c8c8577b0c68426519ada NFS: Pass a struct nfs_client to nfs4_init_sequence()
+4cf96bd706dc3cab5de8c5deede66fe78bc1e4d5 NFS: Move sequence slot operations into minorversion operations
+fb1070ce6c88c4701fc42ecd3686eeb784435286 NFS: Add a way to disable NFS v4.0 via KConfig
+174c85aad62b2dbaf8aa6a3a9501b075d9117a62 NFS: Merge CONFIG_NFS_V4_1 with CONFIG_NFS_V4
+25972e2d0cc1cd1618ba68209d6c28b227bb2bd2 NFS: return void from nfs4_inode_make_writeable
+7f10a7907dd3a5fced75ab6a6cd78bbb0facf0fc NFS: return void from ->return_delegation
+45882895faf248fb8e2934d09e8117209b7d5720 NFS: use bool for the issync argument to nfs_end_delegation_return
+72fe9e71421426893f7ed2b97eb2fb204b9c8187 NFS: remove the delegation == NULL check in nfs_end_delegation_return
+4ef47dfe08ba56ed91874e42ffa923feb3937f70 NFS: fold nfs_abort_delegation_return into nfs_end_delegation_return
+adcf375a15c5610825bc3c26eb0e32bfef8f24dc NFS: simplify error handling in nfs_end_delegation_return
+7b45ebda10c20819a8a272f4610da896e208aaa4 NFS: fix delayed delegation return handling
+ca85f03a384d5ba9de68fb03eb1fad648943de74 nfs: unify security_inode_listsecurity() calls
+76ef8ffa2fb23a430508efa0f79cc1029d21df67 NFSv4: pass lease period in seconds to nfs4_set_lease_period()
+2b82ee159107637135bfe0c905c258a2c9772c9a NFSv4: limit lease period in nfs4_set_lease_period()
+5c2276b8d2443c7c034fa7cf6016f09fc2f3d46a sunrpc: rpc_debug and others are defined even if CONFIG_SUNRPC_DEBUG unset
+acd34dfee246a89713b414e21ffee102d16e32d0 SUNRPC: Change list definition method
+6bca63f068562b0e52f8dee5ae5411cf8e6ca61e nfs: nfs4proc: Convert comma to semicolon
+
+--===============0599024913415072843==--
