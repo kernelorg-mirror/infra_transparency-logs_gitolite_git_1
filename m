@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0000104066474864138=="
+Content-Type: multipart/mixed; boundary="===============6437219182465935186=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:51 -0000
-Message-Id: <179808785196.1873558.10016569196451793905@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:54 -0000
+Message-Id: <179808785458.1873636.7223449318360316392@gitolite.kernel.org>
 
---===============0000104066474864138==
+--===============6437219182465935186==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-2
-    old: 399f827d843bc49b65cd34d89117e4d8e89089f7
-    new: 8edb1d912db556dd100ab4195495dd818926bf62
-    log: revlist-399f827d843b-8edb1d912db5.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19-3
+    old: 807747c992a370df3aa051f7fb03b47690829c32
+    new: 26a7bdb0d91e7c2135f87c63f72142642a694ef3
+    log: revlist-807747c992a3-26a7bdb0d91e.txt
 
---===============0000104066474864138==
+--===============6437219182465935186==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-399f827d843b-8edb1d912db5.txt
+Content-Disposition: attachment; filename=revlist-807747c992a3-26a7bdb0d91e.txt
 
-ca1950066fcab571a6956869d0723f77ffeabf70 tracing/hwlat: Do the latency calculations in nanoseconds
 b8ab40826b3347ba535b9204bb18757072c3f4fa ftrace: Use guard for match_records()
 60f7d1a43e37a864cd1a2d5b2822442aaa188d04 tracing: Properly match strings that start with numbers
 b207aa246ffa356bfaaab8aa2434f8e015b3e2e8 gpio: omap: do not unprepare the debounce clock twice on probe failure
@@ -1050,5 +1049,6 @@ f83ea2f4b3e0826422b6072cb1fb71eede19faba NFSD: nfsd-io-modes: Separate lists
 c2b302798b7a714fe5e876c4116461740f8b5365 NFSD: Clear TIME_DELEG in the suppattr_exclcreat bitmap
 580ef81098f679275004f5f6b13012f982cc54d0 nfsd: fix nfsd_file reference leak in nfsd4_add_rdaccess_to_wrdeleg()
 8edb1d912db556dd100ab4195495dd818926bf62 nfsd: use ATTR_DELEG in nfsd4_finalize_deleg_timestamps()
+26a7bdb0d91e7c2135f87c63f72142642a694ef3 NFSD: net ref data still needs to be freed even if net hasn't startup
 
---===============0000104066474864138==--
+--===============6437219182465935186==--
