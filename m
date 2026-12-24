@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0173144320347977461=="
+Content-Type: multipart/mixed; boundary="===============2400824031190024822=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 18:19:44 -0000
-Message-Id: <179813638488.47395.8717939025126454579@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 18:19:47 -0000
+Message-Id: <179813638749.47485.17601627589087665457@gitolite.kernel.org>
 
---===============0173144320347977461==
+--===============2400824031190024822==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-7.3/jflynn-io500-canary-client
-    old: a44215f8602449c02b7d227636eb4e3302bda6af
-    new: 684966267264025ace0f4d336299e28c6170528e
-    log: revlist-a44215f86024-684966267264.txt
+  - ref: refs/heads/kernel-7.3/jflynn-io500-canary
+    old: c0b0c5e2a949a7ec3754d05ad80e4e55248b3b1f
+    new: 78ad628ae1197b5bef897d91b123ff8b07f28f66
+    log: revlist-c0b0c5e2a949-78ad628ae119.txt
 
---===============0173144320347977461==
+--===============2400824031190024822==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a44215f86024-684966267264.txt
+Content-Disposition: attachment; filename=revlist-c0b0c5e2a949-78ad628ae119.txt
 
-775466d6b8ee13ddf240c3f5969196b6d89a6ae7 nfsd: exhaustively test receive bvec consumers
-2e5a9897b10804b2c2ffd0126432827035a433b1 SUNRPC: test authoritative XDR bvec reads
-dc9a888f00fb44b240a5761f91d86e7789408f28 SUNRPC: exhaustively test authoritative XDR bvecs
-e7a843bae7425099ebecd67bfad37cb2c91f31fc SUNRPC: exhaustively test TCP receive page loans
-4993df821fc8021456eea9cd78aaa0f3976d481e nfsd: split NFSv4 receive bvec KUnit module
-79acfbfd4a7f6d16f0d53f700920082baf456fa7 nfsd: qualify NFSv4 compound receive bvecs
 5c8af0ee5ddde6edfbe6526a5fab2b9dcd3cb92b SUNRPC: test back-to-back locked heads in the svcsock KUnit suite
 1c128e7ce7856300eec563e202fefe30944ec459 nfsd: test the direct I/O segment boundary in the receive-bvec KUnit suite
 887bcb8dad6603e966e573299d6950d1b14930af nfsd: test the segment-boundary translation in the receive-bvec KUnit suite
@@ -1050,5 +1044,11 @@ f54ccfaabf13f5a01bec88d7dc7905f85224f34c SUNRPC: Shard the rpc_clnt task list to
 fcb4a7cf5cf6b380fde8d1835f5142a8eb0508be NFS: Add trace events for O_DIRECT read completion
 7ac15f35c6342da3202726c4689c5f446ae76138 NFSv4/pnfs: send the last close's LAYOUTCOMMIT in the CLOSE compound
 684966267264025ace0f4d336299e28c6170528e LAB ONLY: make the CLOSE-compound LAYOUTCOMMIT settable at run time
+686effe7da0477d164e67fd04d4489b64f4ead14 svcrdma: spread each device's connections one per core of its NUMA node
+418d89ddcd969126625fff1033b46fcbb53b5366 svcrdma: place each client's connections on distinct cores
+aee374d236b22c9ffded4884bb510b6657dc4412 SUNRPC: LAB ONLY switch to keep a pool's work on its own threads
+f7892842243ac01d03e97152eeaa723dcd46b1b8 SUNRPC: queue a placed transport's work on its home CPU's pool
+cfcd1b946e111a0025f1f5b61356a04b1d898df1 SUNRPC: under svc_pool_siblings=N, hand a drained pool's work to its server
+78ad628ae1197b5bef897d91b123ff8b07f28f66 svcrdma: release a connection's core when its client disconnects
 
---===============0173144320347977461==--
+--===============2400824031190024822==--
