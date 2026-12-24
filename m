@@ -1,41 +1,19 @@
-Content-Type: multipart/mixed; boundary="===============2953458688879556606=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 24 Dec 2026 17:40:04 -0000
-Message-Id: <179813400448.26127.8400867724047828677@gitolite.kernel.org>
-
---===============2953458688879556606==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Thu, 24 Dec 2026 17:43:30 -0000
+Message-Id: <179813421062.27485.12463440644652452257@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/torvalds/linux
-user: torvalds
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
   - ref: refs/heads/master
-    old: 569b416e51045662d8990c9619fd7cc340ce06ce
-    new: a79543c10b2022bbe6bc557a4c2f945f3b959e9e
-    log: revlist-569b416e5104-a79543c10b20.txt
-
---===============2953458688879556606==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-569b416e5104-a79543c10b20.txt
-
-72a6c93d8b17670afd4d608cdb7736d8e8dddb50 gfs2: Fix freeze sysfs interface
-a63ca2ee76035610cbdd724d0452f47319f27877 gfs2: gfs2_trans_remove_revoke cleanup
-1d0daf5acef55ddb9db3e969247ed1769475ef67 gfs2: Fix NULL pointer dereference in gfs2_seek_data/gfs2_seek_hole
-d88e297086e3639b871f3f15df2fb420ec81d78b gfs2: wait for bio in gfs2_write_log_header
-94d6ee5515c0b7316325873337efe57fb2be9b0c gfs2: free page leak on gfs2_write_log_header error path
-a71bd36f6e4399ad45b074ccd2e8d3948a7c4a67 gfs2: Fix the inverted barrier mount option
-cbb5d0199078d4d127ea6fb6677e90ba12a0f942 gfs2: minor punch_hole error path cleanup
-be816495513214fe3d5459b793c04d449202d7ce gfs2: Revalidate the cached writeback mapping after a punch
-6abcd2fa16f1c8a54a8d90841c184d559daf4968 gfs2: validate lf_depth against inode depth in get_leaf()
-8252bbf0d6b58349ed2e246cca139bf5430c1002 gfs2: Annotate lockless gl_state heuristic read in fast_to_acquire()
-a79543c10b2022bbe6bc557a4c2f945f3b959e9e Merge tag 'gfs2-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/gfs2/linux-gfs2
-
---===============2953458688879556606==--
+    old: b361aa4ccccff5e8678e6b94b4fb1da4beb928b3
+    new: 24d9d52210c654d2cb5bd7b426fd62d91c4f929f
+    log: |
+         24d9d52210c654d2cb5bd7b426fd62d91c4f929f Update to modern hash digest preferences for 2011 key.
+         
