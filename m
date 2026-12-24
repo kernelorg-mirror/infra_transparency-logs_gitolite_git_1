@@ -1,27 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 24 Dec 2026 23:28:52 -0000
-Message-Id: <179815493253.231017.7557589675688544109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
+Date: Thu, 24 Dec 2026 23:30:59 -0000
+Message-Id: <179815505983.233174.14159608169341413640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/regulator
-user: broonie
+repo: pub/scm/linux/kernel/git/andi.shyti/linux
+user: andi.shyti
 changes:
-  - ref: refs/heads/for-linus
-    old: 0d68419e91569dbd54561885ba093edb15452d12
-    new: 8875eda9b5e8ac5dc55b538e7209a5c0c4ea4c89
+  - ref: refs/heads/i2c/i2c
+    old: 98beb131354e47108c126b39ef1b29305a2523a3
+    new: 111c5758f04db99006081b2d7401fc5278d7e0a1
     log: |
-         25fb50b66bccffb9d5fa72a8c6a9affa375d7cdb regulator: core: Respect is_locked when disabling supply on enable failure
-         8875eda9b5e8ac5dc55b538e7209a5c0c4ea4c89 Merge regulator/for-7.4 into regulator-linus
-         
-  - ref: refs/heads/for-next
-    old: 0d68419e91569dbd54561885ba093edb15452d12
-    new: 8875eda9b5e8ac5dc55b538e7209a5c0c4ea4c89
-    log: |
-         25fb50b66bccffb9d5fa72a8c6a9affa375d7cdb regulator: core: Respect is_locked when disabling supply on enable failure
-         8875eda9b5e8ac5dc55b538e7209a5c0c4ea4c89 Merge regulator/for-7.4 into regulator-linus
+         111c5758f04db99006081b2d7401fc5278d7e0a1 i2c: cadence: Fix unbalanced clock disable on removal
          
