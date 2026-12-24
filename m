@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
-Date: Thu, 24 Dec 2026 12:17:33 -0000
-Message-Id: <179811465394.2100459.14546122779099879156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
+Date: Thu, 24 Dec 2026 12:33:10 -0000
+Message-Id: <179811559067.2108250.8986902737318186168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/smb
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/andi.shyti/linux
+user: andi.shyti
 changes:
-  - ref: refs/heads/ksmbd-for-next
-    old: be8a00e8dd1c0891210bb01d1b2f2ae626e52571
-    new: a7d0bbf322f05eff5c875cec15387adad2821fcd
+  - ref: refs/heads/i2c/i2c
+    old: d72f2068d52e58cb0f74326e53c05a5d2f1fa023
+    new: 34eb0d0236811322f3ad175a2dd19d6ac78af3d0
     log: |
-         164c989283518a3789d023628e1f2f419227cd20 ksmbd: keep the file position of a handle out of f_pos
-         a7d0bbf322f05eff5c875cec15387adad2821fcd ksmbd: require FILE_WRITE_DATA to fill holes when clearing sparse
+         0c1a4bbbae06817596661c1f2197707f7180678d i2c: imx-lpi2c: fix SMBus block read with PEC
+         34eb0d0236811322f3ad175a2dd19d6ac78af3d0 i2c: imx-lpi2c: don't treat a NACK in SMBus block read as an error
          
