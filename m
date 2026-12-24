@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2465204176340533437=="
+Content-Type: multipart/mixed; boundary="===============3650827474553903231=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 24 Dec 2026 00:27:33 -0000
-Message-Id: <179807205362.1722924.4329735656187980587@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 00:27:43 -0000
+Message-Id: <179807206328.1723016.16260691233850587258@gitolite.kernel.org>
 
---===============2465204176340533437==
+--===============3650827474553903231==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,20 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/sound
 user: broonie
 changes:
-  - ref: refs/heads/for-7.5
-    old: 037b7fa66631434b0f08a431f6de4a686cbe1dcc
-    new: 7a0582e0c1e80eb678743e3559af3a1bd5808bbc
-    log: revlist-037b7fa66631-7a0582e0c1e8.txt
+  - ref: refs/heads/for-linus
+    old: 8baff53197b8c909912e649ff7df54936b25977e
+    new: 62c222565af6c8af3b2cee6ce60ff7b53606b60b
+    log: revlist-8baff53197b8-62c222565af6.txt
+  - ref: refs/heads/for-next
+    old: 8baff53197b8c909912e649ff7df54936b25977e
+    new: 62c222565af6c8af3b2cee6ce60ff7b53606b60b
+    log: revlist-8baff53197b8-62c222565af6.txt
 
---===============2465204176340533437==
+--===============3650827474553903231==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-037b7fa66631-7a0582e0c1e8.txt
+Content-Disposition: attachment; filename=revlist-8baff53197b8-62c222565af6.txt
 
 af084d8372fec9f4af4f712a6c361702b5b7c328 ASoC: nau8810: Turn the PLL on when it is programmed
 fcf8a69f53a8f1b9043df582a61da2d4a4bd3178 ASoC: nau8810: Turn the PLL off when freq_out is zero
@@ -45,5 +49,6 @@ b858a59ef79474565d4978fbeb30abdb456a23c2 ASoC: codecs: aw88461: keep the stop er
 b0a1c8a5ad048b69f148e1095d9e88be8ede8d4c ASoC: codecs: aw88461: name registers and masks consistently
 32acf971e2391a5bf5aebf81ca8e227fccafd454 ASoC: aw88461: fixes and cleanups on top of the applied series
 7a0582e0c1e80eb678743e3559af3a1bd5808bbc ASoC: Intel: sof_sdw: Fix sof_ends leak on aux allocation failure
+62c222565af6c8af3b2cee6ce60ff7b53606b60b Merge asoc/for-7.4 into asoc-linus
 
---===============2465204176340533437==--
+--===============3650827474553903231==--
