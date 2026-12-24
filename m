@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5414034783367667112=="
+Content-Type: multipart/mixed; boundary="===============5515743515148473738=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:06 -0000
-Message-Id: <179808780669.1872000.10259195705822140072@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:09 -0000
+Message-Id: <179808780943.1872102.16200812392960718154@gitolite.kernel.org>
 
---===============5414034783367667112==
+--===============5515743515148473738==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,74 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-2
-    old: 1a01c3817c2262ea05002d9d76d93637bd96c064
-    new: 327c44713e06fe216d752845d164530ceab18ac5
-    log: revlist-1a01c3817c22-327c44713e06.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-7.0-1
+    old: ebb45c77d1fe9ff021c9773f61a785cb5f18f198
+    new: d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234
+    log: revlist-ebb45c77d1fe-d1c870a7124b.txt
 
---===============5414034783367667112==
+--===============5515743515148473738==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1a01c3817c22-327c44713e06.txt
+Content-Disposition: attachment; filename=revlist-ebb45c77d1fe-d1c870a7124b.txt
 
-34cf0992eaab396066daabab5760bf65eefed3f8 accel/qaic: Harden checks in BO execute and wait IOCTLs
-9ddf8426d2280922b1b97feb49094d8bc4aa3a7e bpf, lsm: Mark backing_file_alloc/free LSM hooks as untrusted
-d8b3745d31742598dc9b91a4b3bb1099afbc8c06 bpf: Fix verifier model mismatch on __sk_buff.remote_port narrow read
-c5de36baafa6eb97cbd3eb44021db7bf66715f6f ipvs: update flags and seqs in backup server under lock
-f0788907e81555148972d2c7f35720eab9d70b29 ipvs: do not create conns from packets with port 0
-961aa8001d42ebc977ca7adc5178bdfa82732d73 drm/imagination: use appropriate poll function for non-iomem
-30468154cc215e0a667b550b62c6c4a761af34b6 ALSA: compress: Set metadata_set only after successful callback
-7063fc214fc8e8e36f70fb83394b9921a5a30ef4 nvmet: clean up DH group state on initialization failure
-21e23a75690124a16e52b202af968c6eaffdad24 nvmet: reject invalid write-protect feature values
-2a477c86e23052c1626ba6b3f0a05ef9b60d0a84 nvme-pci: merge duplicate 1d97:2263 entries in nvme_id_table
-32c89bf0e6ac05f8528338e7080502c93ba0b4d1 ALSA: usx2y: Account for every period a URB completes
-afbbf0a45c7616ca41f870871eb73c95668c6dd8 Bluetooth: L2CAP: clear the SDU before the receive callback
-c72b02b7978789eab3177a9dca62ae3c7972f7b5 Bluetooth: 6lowpan: Always consume the skb in chan_recv_cb
-eeb769754756d556126bbc05c5f7ee0739084916 drm/vmwgfx: Never destroy STDU zero's Screen Target
-8717bcc1b911d88ce9bc15ec0ed97309a9ab4f1b drm/vmwgfx: Check whether CRTC is active when updating planes
-fcf4628fa7ffec15a5507cb6bd6cf79b6a667d41 ASoC: add common snd_soc_ret() and use it
-f1c9ac0e82c9a39ffe03b8880377d773d81bb647 ASoC: meson: aiu-fifo: prevent sleeping when spinlock is held
-d2ed2b83db780939ee11000f40d9536fd61c318e regulator: tps65132: Fix incorrect bits for VNEG/VPOS discharge
-7048f01ba91217a5b67a071c2a7b0f546db1f63d cxl/region: Restore a target's position from its slot after sorting
-18bc617c91a8e0f3c5a2829bd43d6d8c47cb9fd3 cxl/region: Reject a repeat write of an endpoint decoder to targetN
-180f1a99184968204fbc138bb75a8493014fe9fb ipv6: ioam6: do not modify shared tuninfo eh.nexthdr
-0e1483e26e30847eb56a607b19720dd4a5bee540 net: dcb: flush rewrite table on device unregister
-9bec7e50cf70d566fa0e22caa5fe4ca7286eb955 team: validate the length of U32 and S32 option data
-9f5edd77fe26117d246b452095465e64fdc67b7a virtio_net: Disable AF_XDP pools on queues above curr_queue_pairs
-beb2a6fadbc140d25c08eaeb5056bd3b826e8771 sctp: validate SACK pull length against chunk length, not skb length
-0ad32b30ddf60f1e3407f1da9e288fe5ecf9a1ba drm/vmwgfx: Fix NULL vs error pointer bug in vmw_prime_import_sg_table()
-74a171b1c4925686b6cbe347712cab05bb1062b2 net/mlx5: IFC, enlarge active_port field to support 8 port LAG
-a1539d9b1d343f1e36227358db713a569e531ce1 tools: gpio: gpio-watch: do not clobber errno on read error
-0ee1650e4f6e659e9399503fefc764ec08878b99 bonding: reject IEEE 802.15.4 and 6LoWPAN devices in bond_enslave
-d195a0d75983364a5ca1ebf9d6710aa8b0ab4d7f pinctrl: ocelot: use a raw spinlock for the GPIO regmap
-91de4f774dcf76bb703f1fe49c4dbac2f54e5c7a pinctrl: ocelot: do not use the chained irqchip behind a sleeping bus
-dd737744e0ba2164f61e79948f0a51002fa2bddc regulator: axp20x: AXP313A: set ramp_delay
-6b1a31ce5544d334f3b3218ebc4a43d0e9752235 net/mlx5e: rep, Fix races between devcom PAIR event and uplink close
-d33c49fc5cda9421ac58cdc10cb5c649a847069f ASoC: mediatek: mt8195: Fix ETDM3_OUT DAI startup error
-dcb66b93b0f1815c8cf6a60f7853859fb28deaf4 Bluetooth: btintel: Don't log unsupported debug features as an error
-76655c38c407cf9841f77d522a8c5c1e44a29557 Bluetooth: hci_sync: Disable connection works before draining
-5fae2ac71649b4a64219c0bfb6c10abb0c25a7ae Bluetooth: hci_mrvl: Leave the serdev port lifetime to hci_serdev
-0881bf243200acca0f0b75056bb25fad4309abe2 nvdimm/namespace: Nest mapping locks under the bus lock
-f81bae40e1874e8888ae960553310f9397806348 net: ena: avoid double-counting TX DMA mappings on failure
-1fb433c88e54b4e366d8e56782d9eae299008ddd net: ena: set admin device pointer before queue allocations
-d6f4b76abde4e2ee8f50e529d1b56d5b32a48c3e tun: disallow setting ARPHRD_MCTP link type via TUNSETLINK
-12c5e4aa6a30c7660925b7ddbd619df1ceb08436 net: sparx5: fix RX ring stall on frames from inactive ports
-92b6314dd925c83ea34fc0fd6f44990bba13fe23 drm/vc4: dsi: Register the PHY clock provider with devm
-dd58f74d6c02fdc3096a022f24daa9c1e092e1ba drm/vc4: dsi: Set the transfer result before completing the transfer
-732e0969d1d92e2f4f946844768646ab9f941a84 ring-buffer: Do not WARN when trace_rb_cpu_prepare() fails to allocate
-5ffb739d4be98f305850f77c311192a986c3544e ASoC: codecs: wcd934x: keep MCLK enabled so init writes reach the codec
-d60be33b0b63449b189d0711e63a585e9f26e836 zonefs: check multiplication overflow in zonefs_fname_to_fno()
-8c8210dd13a9ce075cf784216a2a792ce258e919 net/mlx5e: Hold sync_lock while resetting VXLAN ports
-c257585da381ff115ee66ce314ae421319668944 amt: require an exact IPv4-sized IFLA_AMT_{LOCAL,DISCOVERY}_IP
-fe3ede0c85254cf4ba335f78725d92cf9d1763e6 amt: make pre-query report drops visible
-fcc35dc9b9475835860107a0cb9b22656cab988e gpio: omap: handle debounce clock preparation failure
-683dab6ccf7908f50e2dfaa4f97926afd610e456 veth: wake a stopped peer txq beyond real_num_tx_queues
-dd9e28fdb424136c77c6ec061cbc1f8cfe3420b3 veth: wake the peer txq when deleting NAPI
-d1a756d91cec4beb22bbb2e92dcee123bfd95a94 net: make room for the tunnel header in skb_segment_list()
-78b3cdbcef7667da9e4c151e1f4a1a52ebc25948 ALSA: memalloc: Fix DMA allocation retry cleanup
-5d6655afc8bc35efd422b0f6f6cb936b4e4e0af3 tcp: don't let __tcp_set_rto() return 0
-800c7b0b6c1d90419c801376c4b6e16a552c8292 tcp: bound the rto_min of a route in tcp_rto_min()
 e60f81d509e181207576d5eb3cacf513bbe4826b virtiofs: use GFP_NOFS when enqueuing request through kworker
 47db49e8a3ffcc6e7b039dcbd70248ad459991d4 virtiofs: zero the reply region of the argument buffer
 7bdb7b28fd07a317f7a45d5f7fabaff8c928a2bf tracing: Restrict perf filters that read kernel strings
@@ -1050,5 +993,62 @@ d0c6ea61bffc16442c50eba2a1a2622901d5109c nfs/localio: remove 61 byte hole from n
 27ee4056027606b5f38938935d80df6204b6d2d7 NFS/localio: Stop further I/O upon hitting an error
 a899edd3e304633ca647b3002a8d28fb82a8cee4 NFS/localio: Deal with page bases that are > PAGE_SIZE
 327c44713e06fe216d752845d164530ceab18ac5 NFS: Fix size read races in truncate, fallocate and copy offload
+120ff90ee761f2fb287715a379e378e9c96b8939 NFS: remove __nfs_client_for_each_server
+6d1dd2d8d545729eb4dcc08d51ecf1230aa579c7 NFS: remove nfs_client_mark_return_unused_delegation_types
+3eaeb95aeb86a160eea34d7139b6d2d4516738cf NFS: remove nfs_client_mark_return_all_delegations
+8ced0cc4ee0f0af0957fc9bc92eab13b6a4dee11 NFS: remove the NULL inode check in nfs4_inode_return_delegation_on_close
+9c0d149d1d2f279a3e1bed44f2d0431859dc5f4e NFS: remove nfs_inode_detach_delegation
+27e5aad6d5514f4da39ad1365d6e09cc03e7af7b NFS: remove nfs_start_delegation_return
+66a5fc05f1a66a013ef2cb4014f6f69dbc242c48 NFS: assert rcu_read_lock is held in nfs_start_delegation_return_locked
+c1ccf874a741ce979cabbc205393d665857dd123 NFS: drop the _locked postfix from nfs_start_delegation_return
+20395523ae84fdc2cb2327c58bb9137e8b13227f NFS: remove NFS_DELEGATION_INODE_FREEING
+76d5b7583838fc357312967e102bf06271c49411 NFS: open code nfs_delegation_need_return
+a240c54c68854ff13535d09f592bb6c6d0fb0fcb NFS: remove nfs_free_delegation
+99c9df1fbf2f1e34e43bc6830fca9fd79f0cdc74 NFS: rewrite nfs_delegations_present in terms of nr_active_delegations
+8d04ea65754d91ae586737c191c143ac30bb859f NFS: move delegation lookup into can_open_delegated
+ad68ea73b9b0e50c17069a537684326fc7cd8055 NFS: return bool from nfs_detach_delegation{,_locked}
+9e442e3c7e7f1002e6f2482c2f76dd86c035b7b9 NFS: move the deleg_cur check out of nfs_detach_delegation_locked
+dec5ec0f377cd000d083c40050a5ff40e3a47d76 NFS: simplify the detached delegation check in update_open_stateid
+0526df25ee0f39fb5afd049997928f1e68a55671 NFS: take a delegation reference in nfs4_get_valid_delegation
+182cae9a04e573c2ac91d49e57890dc9c1ae62e2 NFS: don't consume a delegation reference in nfs_end_delegation_return
+40e1ca28d8f9dc310e881b0a33e8e2c7a61698cc NFS: use refcount_inc_not_zero nfs_start_delegation_return
+5b361becbc43980f3427c195126e06697298bd79 NFS: use a local RCU critical section in nfs_start_delegation_return
+36ea76916e3452b8d38c85774f379f43902fcec3 NFS: reformat nfs_mark_delegation_revoked
+ccb29ad14b7b5f899b60fd8e1db5a3361cbae271 NFS: add a separate delegation return list
+dcb13e81c3e8c51f940794d21054b3ae912f3d56 NFS: return delegations from the end of a LRU when over the watermark
+4a9d7fc9c0a1f9df05175daf558d071b9b70e849 NFS: make nfs_mark_return_unreferenced_delegations less aggressive
+2184878ce2a9dd154171aeee319cf34ba08fb2ac NFS/localio: Handle short writes by retrying
+e02e386badcaa37bc9c0a9487d404431be5370f9 NFS/localio: Cleanup the nfs_local_pgio_done() parameters
+f6d3dbc687c52ca9d8033c479df5520f21f79ee4 NFS/localio: prevent direct reclaim recursion into NFS via nfs_writepages
+f5ea9bbd68f25993af79aeb12df1bd8419bb8800 NFS/localio: use GFP_NOIO and non-memreclaim workqueue in nfs_local_commit
+b710f75159aaddd4dfe4b830dce93a2ddc3bc23b NFS/localio: remove -EAGAIN handling in nfs_local_doio()
+4ada117b3d8ec88333948731ee838464192f59e0 NFS/localio: switch nfs_local_do_read and nfs_local_do_write to return void
+811da9a125cf9efa20d56051c813d9adf519d3ed NFS: Move nfs40_call_sync_ops into nfs40proc.c
+f374604d81a7fbeef86139e5465c14ead19439e2 NFS: Split out the nfs40_reboot_recovery_ops into nfs40client.c
+a373328b16a81d596c99b86557383016594952a7 NFS: Split out the nfs40_nograce_recovery_ops into nfs40proc.c
+cd6564af016f58cae78e572ec1edc74bead093fb NFS: Split out the nfs40_state_renewal_ops into nfs40proc.c
+856e573e9ffdb9320b4d5f413eb5152983887cec NFS: Split out the nfs40_mig_recovery_ops to nfs40proc.c
+a2ff89f5aac22e49e752f7698447cec218f31507 NFS: Move the NFS v4.0 minor version ops into nfs40proc.c
+dd14e9b358bde9483e005f20638c326b306ec067 NFS: Make the various NFS v4.0 operations static again
+511a521fca4e102a0a76de53523a819ed31e73ef NFS: Move nfs40_shutdown_client into nfs40client.c
+fea08dba188c47a24a78a26f1849dcb02cae02cd NFS: Move nfs40_init_client into nfs40client.c
+aed0c0455705f1d4b2dfe33d060d8b4d2a6c6754 NFS: Move NFS v4.0 pathdown recovery into nfs40client.c
+9ad33a4566d4c4070fb0a7754fa692af2ebbde0b NFS: Pass a struct nfs_client to nfs4_init_sequence()
+56f319e01f96634340598405462c8d43270a6949 NFS: Move sequence slot operations into minorversion operations
+e82bde5b765ebe90e53f0acdc6357953155c0045 NFS: Add a way to disable NFS v4.0 via KConfig
+fcafb7a13a7b29986d91041b24ea2466da2d5203 NFS: Merge CONFIG_NFS_V4_1 with CONFIG_NFS_V4
+73dd64425b0933cc5fdae7a3fc8ff2b2bde211fc NFS: return void from nfs4_inode_make_writeable
+33cfeba641b4064a49f1870fb7d04339eab211b9 NFS: return void from ->return_delegation
+597cff20b0e894829c1855129920864a3352dc90 NFS: use bool for the issync argument to nfs_end_delegation_return
+8bc996fb613868b9da093227ea912327fe10c9b9 NFS: remove the delegation == NULL check in nfs_end_delegation_return
+20857ef303cc80c42c2b27f311c460f86de5b724 NFS: fold nfs_abort_delegation_return into nfs_end_delegation_return
+0aa3118f77dbe1e4da0cfa24c5c09ff2ee9023fa NFS: simplify error handling in nfs_end_delegation_return
+995f60e716ae892a0064edbb9ad6f9265ca72855 NFS: fix delayed delegation return handling
+ee21fc4b40f0c27aa5faa8e5e2cd1b9a667884d2 nfs: unify security_inode_listsecurity() calls
+fa3cce7215173074a35a612b190e4739de55761c NFSv4: pass lease period in seconds to nfs4_set_lease_period()
+9dddbe083c5f2d5fb5fa92e682e9dfe80a43a106 NFSv4: limit lease period in nfs4_set_lease_period()
+4ef2e4a7f04e89e5186b35b6d0a3113263954164 sunrpc: rpc_debug and others are defined even if CONFIG_SUNRPC_DEBUG unset
+cfc6fac5ccc82905783bb5c5e6ca56b30c2ac342 SUNRPC: Change list definition method
+d1c870a7124b7b659ebdaf6a7d2d2e9afbf45234 nfs: nfs4proc: Convert comma to semicolon
 
---===============5414034783367667112==--
+--===============5515743515148473738==--
