@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2350689150063721534=="
+Content-Type: multipart/mixed; boundary="===============6803997214632430207=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Thu, 24 Dec 2026 19:16:01 -0000
-Message-Id: <179813976101.86139.6874788517423441095@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:16:02 -0000
+Message-Id: <179813976291.86228.9826993408856787813@gitolite.kernel.org>
 
---===============2350689150063721534==
+--===============6803997214632430207==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,19 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/mm-for-next
-    old: 16fc897f152067159e382728edbf865c666a4704
-    new: da16f4b85218d73125e188c66f51a6af79a0bda3
-    log: revlist-16fc897f1520-da16f4b85218.txt
+  - ref: refs/heads/mm-for-next-fixes
+    old: c4a2c0a082d516b1ef715dbceabd6dfcee4aa33d
+    new: fae6ed06132af15e63fb8bc586119f92d60e497a
+    log: revlist-c4a2c0a082d5-fae6ed06132a.txt
 
---===============2350689150063721534==
+--===============6803997214632430207==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-16fc897f1520-da16f4b85218.txt
+Content-Disposition: attachment; filename=revlist-c4a2c0a082d5-fae6ed06132a.txt
 
+90e3ad48d2072c53b2fd406b1de34b39e94cfdfc hwmon: (lm75) add MAX31875 documentation
+0d0f892e5b91511ff17918212bcf6b07413f13ae hwmon: (lm75) add MAX31875 support
 10fdf30fe7730d59bf0be7a972eeaa25223934ab hwmon: (nct6775) Add ASUS PRIME B760M-K
 557ecd062b4be8eee4d951bb7f323861582f7a5c hwmon: (asus-ec-sensors) add MAXIMUS IX EXTREME
 01046f253b2d268dce1151d1d37d0b3993224e0e dt-bindings: vendor-prefixes: Add TDK Corporation
@@ -1046,9 +1048,7 @@ d544377548e72e2c9e3e1f30121799f77030d16b Merge tag 'mm-7.5-rc1' of git://git.ker
 6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 204d9a62039b78714199e4e77b03d07618af1f3e Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 4781294bf6186ba4e89c233882fa438ce08e0b65 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
-f95226a367d1b581c98769a6383715b0e9a86629 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
-1f3b1c63dae9746ad025133f14d0ebbc9e8e7a70 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
-d0a13fe76056064f1fe3bbb2d95bf6f7e74f77ce Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
-da16f4b85218d73125e188c66f51a6af79a0bda3 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-unstable into for-next
+18f28d73743d89f78d911657a10ed0b7ac07e48f Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+fae6ed06132af15e63fb8bc586119f92d60e497a Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
 
---===============2350689150063721534==--
+--===============6803997214632430207==--
