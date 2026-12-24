@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8932939884182223068=="
+Content-Type: multipart/mixed; boundary="===============4735668193560182045=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:01 -0000
-Message-Id: <179808780138.1870055.3698150582088521181@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:04 -0000
+Message-Id: <179808780418.1871055.13512226293990269539@gitolite.kernel.org>
 
---===============8932939884182223068==
+--===============4735668193560182045==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,39 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.18-3
-    old: 3e54c1271aa1aabff42ed73686aa84605027aa14
-    new: 6a851460bc14be846481164e135d7b758af56888
-    log: revlist-3e54c1271aa1-6a851460bc14.txt
+  - ref: refs/heads/kernel-6.12/nfs-next-thru-nfs-for-6.19-1
+    old: d71768559e5b42ef5413e9438b57759d7fd61a6e
+    new: d0c6ea61bffc16442c50eba2a1a2622901d5109c
+    log: revlist-d71768559e5b-d0c6ea61bffc.txt
 
---===============8932939884182223068==
+--===============4735668193560182045==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-3e54c1271aa1-6a851460bc14.txt
+Content-Disposition: attachment; filename=revlist-d71768559e5b-d0c6ea61bffc.txt
 
-8e5717deba09aa9612f0b76b8b24bb65425631c2 nvme-pci: shut down the controller if disabling the HMB fails on suspend
-a5b9c241a13fd3016cff1aade719534f4ef1a226 nvme-tcp: wait for in-flight TLS handshake callback
-22e72a485210b18ff4a38ba24280c0eb29f5dbae nvmet: accept ANA group ID NVMET_MAX_ANAGRPS in configfs
-1bd3b3f263a224c3d371c13366a93289e784e0cb perf intel-pt: Free the old snapshot reference array after growing it
-86bf016a88a986d641661e952aff38df30a742e2 perf intel-bts: Free the old snapshot reference array after growing it
-1273a98ac22cbe43926c41183c016f291ffc3f29 perf hist: Fix branch_info index for sample weight
-4388f5ac00a68070ac6a85da11b0b86747a86613 perf vendor events arm64 AmpereOneX: Deprecate BPU_FLUSH_MEM_FAULT
-c63a2a17ba4ec0d048bc8962ff9becded20ac8a2 perf jevents: Don't encode MSRs with no value
-7335f6726173a85c6a1dea4faffa10effbbeb8e6 perf record: Skip affinity for per-thread mmap buffers
-5b0af4ff05dd408a2318637d23d33aa9453a7e91 xarray: clear the new head's parent before freeing the old head
-f2b67d63acf4bfae972fe85233d5fd7d2bad9b6b iomap: don't punch delalloc under a dirty EOF block
-04f6550f79bbf74db00348229cb47450036f20c8 Bluetooth: L2CAP: validate MPS and MTU in ECRED connection response
-e5a39d80974096971486e7b652b5da4bdcd39694 Bluetooth: hci_conn: Initialize the device before hash insertion
-22e51e0f057bf3ef2759678c9c8c2a34fc9a4cd2 Bluetooth: vhci: Flush suspend work after removing debugfs
-497fe895871af8fde3e37ffcabfe54f4e5ae7fb5 Bluetooth: vhci: Serialize packet reception with device creation
-9c0d6d24abfc0d5b2f894fbf845844e704853c23 selftests/powerpc: override EMIT_TESTS instead of the emit_tests rule
-6638a11ce6b3aae1ed5a4cd424685da59d401de4 Bluetooth: hci_sync: Set random address on the set's handle
-3fa87e4639deb8e16a186cd3ca6af6fe8d72a828 Bluetooth: hci_sync: Remove an advertising set by its handle
-51dac8ef4497e072f5a35502779a85eed0148a39 Bluetooth: SMP: Fail if local and remote public key X coords match
-a56de6c12ad46b89a32fcb4a64f0a82681dee8ad Bluetooth: hci_sync: Drop the command's sk reference
-3fa20919fce6bf76069666bd5c22f56c3e3d0a72 Bluetooth: L2CAP: Fix size check for receive buffer space
-474f49544cb110b0047ef475534386631e6665fc bpf, sockmap: Fix ring capacity invariant break in bpf_msg_push_data()
 d7810bc4d7a9c18bd0ec0188d2e8014a3cbc4876 bpf: Include <linux/prandom.h> instead of <linux/random.h>
 4bab942f595b8903a3a12ec9a07e2bbf3f9dbe8b bpf: Use dedicated workqueue for freeing BPF programs
 d9d13502b680c3accea024025e78102ca43b4fc1 pinctrl: scmi: map the schmitt trigger enable to its SCMI type
@@ -1050,5 +1028,27 @@ d7e4669f4b81ceb18f8c091b8d7e5b06bf870950 simplify vboxsf_dir_atomic_open()
 40f6b2b4c2dfd20354b9326b6fbd53320b70135a simplify fuse_atomic_open()
 e7ef25af4523b3dfeff2d69804c2999d95694e40 simplify gfs2_atomic_open()
 6a851460bc14be846481164e135d7b758af56888 slightly simplify nfs_atomic_open()
+fb70ece30af02963becf254e38597d9f7b463475 fs/nfs: fix missing declaration of nfs_idmap_cache_timeout
+663712ed46307c35c1639d857dbb211ee0a4e0d1 Pass parent directory inode and expected name to ->d_revalidate()
+9f938c0d491de939d172af34baf8c3628ab8c5b9 afs_d_revalidate(): use stable name and parent inode passed by caller
+3b7f5ea82dc680d50d5fa0ae88efe6dd8f1eb2be ceph_d_revalidate(): use stable parent inode passed by caller
+7ddc09d20051fcea354ff481a02bd806e4c3b651 ceph_d_revalidate(): propagate stable name down into request encoding
+1cb968000cfa134d2b546fd5a3bc1cf2b00d3b0f fscrypt_d_revalidate(): use stable parent inode passed by caller
+33d47e80634fc5732801e28168f3bc7271c75427 exfat_d_revalidate(): use stable parent inode passed by caller
+e2fabd27dd1676fe5fbc68dcb32004ce556a3f75 vfat_revalidate{,_ci}(): use stable parent inode passed by caller
+c117f6144764eb8d73d6b6a854fa08ad7b1ea4b3 fuse_dentry_revalidate(): use stable parent inode and name passed by caller
+2f02fbd9dfa9e70cc018f145e74fdc274da72fb7 gfs2_drevalidate(): use stable parent inode and name passed by caller
+ae7b1dc13cbbe343a41e7536079e7ddd9bba4a43 nfs{,4}_lookup_validate(): use stable parent inode passed by caller
+573e7cb085d665d7321c8ee74a31e3ea5e44f4b1 nfs: fix ->d_revalidate() UAF on ->d_name accesses
+f52a28c15bde6df6e03cea8e93305e46e0343136 ocfs2_dentry_revalidate(): use stable parent inode and name passed by caller
+e7692e4700480bb61057f6090f86d6a4d8014a8e orangefs_d_revalidate(): use stable parent inode and name passed by caller
+be8dcd2f79a97d069d01c36847509847381749f3 nfs: constify path argument of __vfs_getattr()
+c02df69af6ab37deadd6d1d353d1a26f20e10fb6 NFSv4.1: pass transport for callback shutdown
+999e3daa62ab1d45d29f120f6b54f96d1824ad36 SUNRPC: cleanup common code in backchannel request
+2c98f2cf881334dd0af888e4e5ed10637639e0d2 SUNRPC: new helper function for stopping backchannel server
+3dba4bce9aca96effaacc125ec7c98dc1bf40bc1 NFSv4.1: protect destroying and nullifying bc_serv structure
+3dfcc011f346d53a388ba52b5d19a25e229834d7 nfs/localio: fix regression due to out-of-order __put_cred
+c1136f2fb2bf4a83d86ef77e6913a140e757ce1c nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
+d0c6ea61bffc16442c50eba2a1a2622901d5109c nfs/localio: remove 61 byte hole from needless ____cacheline_aligned
 
---===============8932939884182223068==--
+--===============4735668193560182045==--
