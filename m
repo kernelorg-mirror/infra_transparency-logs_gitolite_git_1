@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Thu, 24 Dec 2026 13:31:35 -0000
-Message-Id: <179811909528.2142594.15335134195210471272@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 13:31:46 -0000
+Message-Id: <179811910663.2142710.12552360977466784814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,7 +11,7 @@ service: git-receive-pack
 repo: pub/scm/devel/pahole/pahole
 user: almagui
 changes:
-  - ref: refs/heads/tmp.next
+  - ref: refs/heads/next
     old: dce039deb38c6322a48cba339340bfd9135b675a
     new: 775c5587a25c17e54ff2759a8555acc872b3e971
     log: |
