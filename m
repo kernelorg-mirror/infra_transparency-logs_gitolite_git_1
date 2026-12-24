@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pci/pci
-Date: Thu, 24 Dec 2026 15:28:28 -0000
-Message-Id: <179812610861.2203494.9732432284787578652@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 15:29:33 -0000
+Message-Id: <179812617359.2203785.8724970521697404505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,54 +11,39 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/pci/pci
 user: helgaas
 changes:
-  - ref: refs/heads/controller/altera
-    old: e5b8af7c98f184590b82d505f8ade025ba7cafae
+  - ref: refs/heads/controller/dwc-fu740
+    old: 9bda93c212e9d3bf0ad4c1f3d09eca5d2796bfcc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/apple
-    old: d50831842cbe646f49b418bb30d0a194935f8bfd
+  - ref: refs/heads/controller/dwc-histb
+    old: 8d340910eefc1398b137c564d56128e40aadb9a3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/aspeed
-    old: 8a7feb3ed69138f56962513ae57a1438819558c6
+  - ref: refs/heads/controller/dwc-imx6
+    old: 7d85a7415b7b98dfc50eca7dfdfdd35fdec0e725
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/cadence
-    old: 7d04a177981725f0d49023c939a0cf3806596a43
+  - ref: refs/heads/controller/dwc-keembay
+    old: 7c6ef10ba55de5a1161584f30626d298d178637c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/dwc
-    old: 703c672c7d2684f61767d9003be138e459b5e069
+  - ref: refs/heads/controller/dwc-keystone
+    old: cc2410f75c8c19936a50f3e0824116df7c4127cd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/hv
-    old: e6d1f3449423ecf9d2e86f909754ff8bd35b1334
+  - ref: refs/heads/controller/dwc-layerscape
+    old: 34bb50ce3411bafda7cd9011ec7867cde91aaeda
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/iproc
-    old: a15ebdfe1d4dc698dc5854fc6a8cd359848b7285
+  - ref: refs/heads/controller/dwc-qcom
+    old: 902d517ba14610c02e9f9f615f7d693e1926ba5a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/mediatek
-    old: 051f418924f472ff800425829889f63ad4fec694
+  - ref: refs/heads/controller/dwc-rcar-gen4
+    old: 7c2b491c855d5203d5ce43cc068c2a4d694d8fc0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/mediatek-gen3
-    old: 78b62050105a27f8a7cef9834334b6ba0f2d2f0e
+  - ref: refs/heads/controller/dwc-rockchip
+    old: b1e5ec0cb558a59ff2b6cf83fe1cf30e6bef05af
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/microchip
-    old: b92d6c701dfb87a723b674c06b3da93f2a77706d
+  - ref: refs/heads/controller/dwc-spacemit
+    old: d44ddd3ff8ce68ad9bdfdff05660c065e6f18cdf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/misc
-    old: 3acea48585839409483d4ba245da85259aa31d61
+  - ref: refs/heads/controller/dwc-stm32
+    old: fe31a86499e9d812c0c3fcb46eb2a4dfaf883dc8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/mobiveil
-    old: 4c29bf8cbbb9cf34b7a4ad112448125cae71aa75
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/mt7621
-    old: 2f8af638116192b9f5f0924f6ff472036195ddfb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/rcar-host
-    old: 53bf862f48e27c1c4e4fb7e2f515d999eaf1df55
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/rockchip
-    old: abc53e14b57aa29fb0ec822a2a9eb5b279cd05b0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/rzg3s-host
-    old: 0b51a490695bb71b31d7cf09d33023e056a06bdf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/controller/vmd
-    old: b3a34af62785fa1268be05bba461322d84e3d09d
+  - ref: refs/heads/v7.5-merge
+    old: d236cb1ce2ab630a968dcae6bf07a90b497e9ac6
     new: 0000000000000000000000000000000000000000
