@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8852469737255134551=="
+Content-Type: multipart/mixed; boundary="===============8408438860652757532=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:50 -0000
-Message-Id: <179808779085.1869627.14263335425930188525@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:49:53 -0000
+Message-Id: <179808779341.1869750.14899283719596876214@gitolite.kernel.org>
 
---===============8852469737255134551==
+--===============8408438860652757532==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/dontcache
-    old: 646fd33b89d792444029a23bf8c120bd32957a5e
-    new: e626454cef4f0f4c3340d0e0b9ff88ec62d3239f
-    log: revlist-646fd33b89d7-e626454cef4f.txt
+  - ref: refs/heads/kernel-6.12/xfs
+    old: 35cd64801d3741afbac81636aa5f45989d6222fe
+    new: d58f916e5997024be37640bcd86d4c2cc34687c1
+    log: revlist-35cd64801d37-d58f916e5997.txt
 
---===============8852469737255134551==
+--===============8408438860652757532==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-646fd33b89d7-e626454cef4f.txt
+Content-Disposition: attachment; filename=revlist-35cd64801d37-d58f916e5997.txt
 
-e0c60fa0e4fa379268dee17dee955a30b93e0fe4 tcp: fix division by zero in tcp_cong_avoid_ai()
-fe8ab5fa13d04a7a86a6704de4e5b2c6dd760575 net/mlx5e: Initialize IPsec XArrays with XA_FLAGS_LOCK_BH
-65164ec95c8d9b122d819ecb6300e79f58c6c327 net/mlx5: hw counters: Make fc_stats & fc_pool private
-7a167163964b90a110f8b7296b2d4965fb8fbed2 net/mlx5: hw counters: Use kvmalloc for bulk query buffer
-516082d40b90e209b04200697ec429c95d4b5a39 net/mlx5: hw counters: Replace IDR+lists with xarray
-fadf19b5c635c15a78bfb9a13abb3ddb241b0e3d net/mlx5: fs, add counter object to flow destination
 34e0e2058192e711b087df411e606ca07409924f net/mlx5e: Stop counting packets dropped by IPsec RX SA rules
 50dc3df8b24fd843bbdee903e03b3abdebf0f313 net/mlx5e: Fix IPsec SA modify/stats update race
 63eecebf57eb4a9f6e8a51f32ca7a43ba4ff7ac0 net/mlx5e: Copy back only replay_esn after an IPsec ESN update
@@ -1050,5 +1044,11 @@ b6ae995cd7618b867317750839589b9e610ee5d2 xfs: cleanup xfs_vn_getattr
 69582252e5a7296d6f3367eb01477a2f3244dc68 xfs: report the correct read/write dio alignment for reflinked inodes
 233baea2abfaf0ca22b7fb79dae6f085c543325e xfs: report larger dio alignment for COW inodes
 e626454cef4f0f4c3340d0e0b9ff88ec62d3239f mm/filemap: fix miscalculated file range for filemap_fdatawrite_range_kick()
+2c499e7818da838ddf5081be705ed3cbea6816f3 xfs: apply rt extent alignment constraints to CoW extsize hint
+35b0ad77e6300f9930a2ef3627ea76acf4df89ba xfs: rearrange code in xfs_inode_item_precommit
+6e0c234746e41f7f49073a90ab36ba8f44da9d89 xfs: rework datasync tracking and execution
+cb9c5ba31194fd7f8d2d64d92ec78da9e4ce9ad7 xfs: eliminate lockdep false positives in xfs_attr_shortform_list
+48656a807e605b8e9c510f07d06df60a1b756bbd xfs: avoid dquot buffer pin deadlock
+d58f916e5997024be37640bcd86d4c2cc34687c1 xfs: remove unused trace event xfs_dqreclaim_dirty
 
---===============8852469737255134551==--
+--===============8408438860652757532==--
