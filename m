@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7980936886408787740=="
+Content-Type: multipart/mixed; boundary="===============7547614859724322335=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:49:32 -0000
-Message-Id: <179808777250.1868955.11892537165336580993@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:49:35 -0000
+Message-Id: <179808777504.1869034.3837446709844501547@gitolite.kernel.org>
 
---===============7980936886408787740==
+--===============7547614859724322335==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/improvements
-    old: c15f118a9bf5381be18188a549ff655d9d7591f5
-    new: f43b6eaed1417e8dc8d05ba3209f4d143d2de926
-    log: revlist-c15f118a9bf5-f43b6eaed141.txt
+  - ref: refs/heads/kernel-6.12/nvme
+    old: af261c9eff397713023377a5c837d0b98f282377
+    new: 28b131354898e2dec0fd0fb9bf3d867a5bf859af
+    log: revlist-af261c9eff39-28b131354898.txt
 
---===============7980936886408787740==
+--===============7547614859724322335==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-c15f118a9bf5-f43b6eaed141.txt
+Content-Disposition: attachment; filename=revlist-af261c9eff39-28b131354898.txt
 
 5ffa5043393a8cdf73b4dcf5ebc9a8b18b4aef66 block: remove bio_add_zone_append_page
 0e946311f189ac0dc0f50d887ebd4a4c651ffcd4 nvmet: bound zone append to BIO_MAX_VECS segments
@@ -837,28 +837,9 @@ e0efe9fa772d39d2a121e318abaae0d3ebc687e6 Revert "nfsd: widen nfsd_genl_rqstp add
 c337dbe0d0843b9c7204459b2d7904fb4ec3e651 Reapply "NFSD: Remove the cap on number of operations per NFSv4 COMPOUND"
 79c154b6e58f18f85dd95ada5c37f8f3820c808c Revert "NFSD: Make nfsd_genl_rqstp::rq_ops array best-effort"
 cb97f8aac0f8388874709dfbc657f92093744cf7 Revert "nfsd: check nfsd4_acl_to_attr() return value in nfsd4_create()"
-c72dbc5061219ef46c451ba8127c4799a16598d1 redhat/kernel.spec: fix kernel_meta_package
-043addd368d866c79f78434a8b0a58c2ddb50acb redhat/kernel.spec: for .el8 verify that gettid() is missing
-b16e44b3a659efa19f9316234a85b86d9bdadcfa PCI: Batch BAR sizing operations
-4fd79d6e1c6baf3adcaedb950f41166f11641b2b PCI: Fix BUILD_BUG_ON usage for old gcc
-fcaea734bef2d8755f97af477ac9eb8040affbb3 arm/bL_switcher: Use kthread_run_on_cpu()
-2f4b9206d17f1b8bb2d52f1caf965504f33fc764 soc/qman: test: Use kthread_run_on_cpu()
-10c0baa2533bcc822d57f916d126a375a60b0e47 kallsyms: Use kthread_run_on_cpu()
-d0273a5df3baf0f93da33513ec15eb9716064489 lib: test_objpool: Use kthread_run_on_cpu()
-cc9dec4378075df488b5124203a2655d63dbf5e7 arm64: Exclude nohz_full CPUs from 32bits el0 support
-c522509f5af3df1614f116275affc40895456241 sched,arm64: Handle CPU isolation on last resort fallback rq selection
-9402f9627f5eff5a85f7f13dd418bf4d9ff79e38 kthread: Make sure kthread hasn't started while binding it
-61648472f2952562d80074bbce0acdffcefabedd kthread: Default affine kthread to its preferred NUMA node
-5536785143eb9567f4db7aaa2cfef19181d4ac1f mm: Create/affine kcompactd to its preferred node
-c7ed7c76ff9384eeb4b2a2357dc6d336ac8009de mm: Create/affine kswapd to its preferred node
-4d1343a6d02dc084d34fbbf1a3d7b975eb8b16b9 kthread: Implement preferred affinity
-a429e7ce5ef7a4974a2ce3b510813e7c666b9c3a rcu: Use kthread preferred affinity for RCU boost
-908168bb05d09aaccde87fa127b9322e5bca4356 kthread: Unify kthread_create_on_cpu() and kthread_create_worker_on_cpu() automatic format
-92a85e276b83e4d911cae5537fce9c78e8856cbe treewide: Introduce kthread_run_worker[_on_cpu]()
-eec50069f7738a518727d33167d23f8486019962 rcu: Use kthread preferred affinity for RCU exp kworkers
-23f8718432bfaf844228b35686c719fe461f58d2 kthread: modify kernel-doc function name to match code
-8fda48f9fe72d357373dc9e9ebaeb368fab6816d crypto: x86/crc32c - simplify code for handling fewer than 200 bytes
-fd7f05e08517750249d1faf898ebbe2c3d51fde0 crypto: x86/crc32c - access 32-bit arguments as 32-bit
-f43b6eaed1417e8dc8d05ba3209f4d143d2de926 crypto: x86/crc32c - eliminate jump table and excessive unrolling
+f3facd009b678a3f8aa415ab316dfa7bf86a1b38 redhat/kernel.spec: fix kernel_meta_package
+cf0b6654451148220e902023d88cb60e9b728bc1 redhat/kernel.spec: for .el8 verify that gettid() is missing
+5d76c1c388b348ec7a72e5bff8a491be77946cc0 Reapply "nvme: make keep-alive synchronous operation"
+28b131354898e2dec0fd0fb9bf3d867a5bf859af Revert "nvme-fabrics: fix kernel crash while shutting down controller"
 
---===============7980936886408787740==--
+--===============7547614859724322335==--
