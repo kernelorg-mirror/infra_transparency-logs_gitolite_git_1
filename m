@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4371448070175676465=="
+Content-Type: multipart/mixed; boundary="===============1177102279011381072=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 19:45:30 -0000
-Message-Id: <179814153062.104539.12325837562614674331@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 19:45:33 -0000
+Message-Id: <179814153327.104649.14607831735470682293@gitolite.kernel.org>
 
---===============4371448070175676465==
+--===============1177102279011381072==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-fixes-from-stable-baseline
-    old: 4ba5247d12bb2843ea07488d63c2f2b58323f6d0
-    new: 44058e9eeaa9ccdef6631ed5fa0714a685f3908c
-    log: revlist-4ba5247d12bb-44058e9eeaa9.txt
+  - ref: refs/heads/kernel-6.12/nfs-testing-canary
+    old: b7ad395df2b36b17b6fe974ac2ab5904f98149e1
+    new: a70101efa3f396482e28db2f14c614478baf66ce
+    log: revlist-b7ad395df2b3-a70101efa3f3.txt
 
---===============4371448070175676465==
+--===============1177102279011381072==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-4ba5247d12bb-44058e9eeaa9.txt
+Content-Disposition: attachment; filename=revlist-b7ad395df2b3-a70101efa3f3.txt
 
 bb0d3acde7cda13ec2d47369b5dd7967bcf53eb7 nfs/localio: fix regression due to out-of-order __put_cred
 ac81b53c2fa51721e5f0959779e6cda903a8d55e nfs/localio: remove alignment size checking in nfs_is_local_dio_possible
@@ -192,5 +192,15 @@ b37e183d7a4e68ad72ac2e0c3b4533e14a22a738 NFSv4/flexfiles: fix NULL dereference f
 a99bd6471621bfaf048a01e72e36f42d35436756 NFS: update ctime for atime-only UTIME_NOW requests
 984977a5c1dc6fbfc562b42bac2b95464694f12c xprtrdma: serialize unmap_sync with xprt_disconnect
 44058e9eeaa9ccdef6631ed5fa0714a685f3908c pNFS: avoid repeatedly cancelling I/O for the same lseg
+e398c55bc0cc843be6e22b65beb229a97e96f0bf SUNRPC: Splice a request's pages into the TCP socket
+c339dcfa8816face7a07dfb2647748dc589f2a84 NFS/localio: wait before a retry of an I/O that failed with DELAY
+1d51ac4c209dd5a962226fa9235c2aec44d68086 pNFS/flexfiles: restart a write that the NFSv4 error handler retries
+daa08eca1ba1eb9b17d7d81f4009386c50d3df15 NFS: Commit O_DIRECT writes to the DS when the layout came late
+4cac08e4a0e05dc0936673d90e9222bc36c87da7 nfs: introduce nfs_release_request_list helper
+4dac26e512ebeb9cb3516224fde87e7a61fce60d NFS: Restore O_DIRECT error reporting for a failed pNFS resend
+dbe0331adafa332e2d3c50066bc75842ef8665fd NFS: Factor nfs_direct_write_reschedule_reqs() out of reschedule_io
+412839b4c828e0747e1b0462706b07f9d45b698e NFS: Report O_DIRECT requests that a pageio descriptor drops
+6cecfb761330b71af8d5c5d0eedac206cf82365e pNFS: Don't queue lsegs from an old layout stateid for return
+a70101efa3f396482e28db2f14c614478baf66ce pNFS: Don't request a return for an lseg from an old layout stateid
 
---===============4371448070175676465==--
+--===============1177102279011381072==--
