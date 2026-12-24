@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1923802285510636475=="
+Content-Type: multipart/mixed; boundary="===============1184513348792648833=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:43 -0000
-Message-Id: <179808784335.1873264.1111147583847570347@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:46 -0000
+Message-Id: <179808784664.1873399.10756641300150276343@gitolite.kernel.org>
 
---===============1923802285510636475==
+--===============1184513348792648833==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,49 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.18-3
-    old: 76bf3d84b6470fbdc78cbf25a0c9827534d4d66b
-    new: 12ac5764fcef7256ab63ef1e600c3914a4d61409
-    log: revlist-76bf3d84b647-12ac5764fcef.txt
+  - ref: refs/heads/kernel-6.12/nfsd-next-thru-nfsd-6.19
+    old: 90c28154067565de5ab20a80a48e8ce035fd6afb
+    new: f83ea2f4b3e0826422b6072cb1fb71eede19faba
+    log: revlist-90c281540675-f83ea2f4b3e0.txt
 
---===============1923802285510636475==
+--===============1184513348792648833==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-76bf3d84b647-12ac5764fcef.txt
+Content-Disposition: attachment; filename=revlist-90c281540675-f83ea2f4b3e0.txt
 
-beb2a6fadbc140d25c08eaeb5056bd3b826e8771 sctp: validate SACK pull length against chunk length, not skb length
-0ad32b30ddf60f1e3407f1da9e288fe5ecf9a1ba drm/vmwgfx: Fix NULL vs error pointer bug in vmw_prime_import_sg_table()
-74a171b1c4925686b6cbe347712cab05bb1062b2 net/mlx5: IFC, enlarge active_port field to support 8 port LAG
-a1539d9b1d343f1e36227358db713a569e531ce1 tools: gpio: gpio-watch: do not clobber errno on read error
-0ee1650e4f6e659e9399503fefc764ec08878b99 bonding: reject IEEE 802.15.4 and 6LoWPAN devices in bond_enslave
-d195a0d75983364a5ca1ebf9d6710aa8b0ab4d7f pinctrl: ocelot: use a raw spinlock for the GPIO regmap
-91de4f774dcf76bb703f1fe49c4dbac2f54e5c7a pinctrl: ocelot: do not use the chained irqchip behind a sleeping bus
-dd737744e0ba2164f61e79948f0a51002fa2bddc regulator: axp20x: AXP313A: set ramp_delay
-6b1a31ce5544d334f3b3218ebc4a43d0e9752235 net/mlx5e: rep, Fix races between devcom PAIR event and uplink close
-d33c49fc5cda9421ac58cdc10cb5c649a847069f ASoC: mediatek: mt8195: Fix ETDM3_OUT DAI startup error
-dcb66b93b0f1815c8cf6a60f7853859fb28deaf4 Bluetooth: btintel: Don't log unsupported debug features as an error
-76655c38c407cf9841f77d522a8c5c1e44a29557 Bluetooth: hci_sync: Disable connection works before draining
-5fae2ac71649b4a64219c0bfb6c10abb0c25a7ae Bluetooth: hci_mrvl: Leave the serdev port lifetime to hci_serdev
-0881bf243200acca0f0b75056bb25fad4309abe2 nvdimm/namespace: Nest mapping locks under the bus lock
-f81bae40e1874e8888ae960553310f9397806348 net: ena: avoid double-counting TX DMA mappings on failure
-1fb433c88e54b4e366d8e56782d9eae299008ddd net: ena: set admin device pointer before queue allocations
-d6f4b76abde4e2ee8f50e529d1b56d5b32a48c3e tun: disallow setting ARPHRD_MCTP link type via TUNSETLINK
-12c5e4aa6a30c7660925b7ddbd619df1ceb08436 net: sparx5: fix RX ring stall on frames from inactive ports
-92b6314dd925c83ea34fc0fd6f44990bba13fe23 drm/vc4: dsi: Register the PHY clock provider with devm
-dd58f74d6c02fdc3096a022f24daa9c1e092e1ba drm/vc4: dsi: Set the transfer result before completing the transfer
-732e0969d1d92e2f4f946844768646ab9f941a84 ring-buffer: Do not WARN when trace_rb_cpu_prepare() fails to allocate
-5ffb739d4be98f305850f77c311192a986c3544e ASoC: codecs: wcd934x: keep MCLK enabled so init writes reach the codec
-d60be33b0b63449b189d0711e63a585e9f26e836 zonefs: check multiplication overflow in zonefs_fname_to_fno()
-8c8210dd13a9ce075cf784216a2a792ce258e919 net/mlx5e: Hold sync_lock while resetting VXLAN ports
-c257585da381ff115ee66ce314ae421319668944 amt: require an exact IPv4-sized IFLA_AMT_{LOCAL,DISCOVERY}_IP
-fe3ede0c85254cf4ba335f78725d92cf9d1763e6 amt: make pre-query report drops visible
-fcc35dc9b9475835860107a0cb9b22656cab988e gpio: omap: handle debounce clock preparation failure
-683dab6ccf7908f50e2dfaa4f97926afd610e456 veth: wake a stopped peer txq beyond real_num_tx_queues
-dd9e28fdb424136c77c6ec061cbc1f8cfe3420b3 veth: wake the peer txq when deleting NAPI
-d1a756d91cec4beb22bbb2e92dcee123bfd95a94 net: make room for the tunnel header in skb_segment_list()
-78b3cdbcef7667da9e4c151e1f4a1a52ebc25948 ALSA: memalloc: Fix DMA allocation retry cleanup
-5d6655afc8bc35efd422b0f6f6cb936b4e4e0af3 tcp: don't let __tcp_set_rto() return 0
 800c7b0b6c1d90419c801376c4b6e16a552c8292 tcp: bound the rto_min of a route in tcp_rto_min()
 e60f81d509e181207576d5eb3cacf513bbe4826b virtiofs: use GFP_NOFS when enqueuing request through kworker
 47db49e8a3ffcc6e7b039dcbd70248ad459991d4 virtiofs: zero the reply region of the argument buffer
@@ -1050,5 +1018,37 @@ dc7342d5375901fae86bd2cbab1f8c4a9f818975 nfsd: Avoid strlen conflict in nfsd4_en
 fa37ec94c815c93f01409ad72dadd8f9301b2bde NFSD: Never cache a COMPOUND when the SEQUENCE operation fails
 6585c0e0321efc732ba41c53ce1c14c0aac2e890 nfsd: ensure SEQUENCE replay sends a valid reply.
 12ac5764fcef7256ab63ef1e600c3914a4d61409 Revert "SUNRPC: Make RPCSEC_GSS_KRB5 select CRYPTO instead of depending on it"
+6dc3d5073b3fc910800a0610010a5f3bba332f44 nfsd: switch the default for NFSD_LEGACY_CLIENT_TRACKING to "n"
+2ca5152c42b9e32f0b8567f4264eca8da6a74b51 NFSD: Add array bounds-checking in nfsd_iter_read()
+ff4f8e8ceb1875c690ed5394868f86c8f6c46eb4 nfsd: delete unreachable confusing code in nfs4_open_delegation()
+9c2b412930851a161ae53b26eb7cd64540c3d8fd NFSD: Update comment documenting unsupported fattr4 attributes
+cd88183402201ebb2b8be7989adf9ea671118e57 svcrdma: Increase the server's default RPC/RDMA credit grant
+002618abe2ba9f78cd86122a2572fd07b9929035 NFSD/blocklayout: Extract extent mapping from proc_layoutget
+6e33f9e8af65c6edfa734918f805d18754c8532a NFSD/blocklayout: Introduce layout content structure
+9daf4ac9c1c3aa028abd75911bf476f83e5a69bc NFSD/blocklayout: Support multiple extents per LAYOUTGET
+d42cc210f17bfc8acf92cf5fa30abab5ec3d952a NFSD: Relocate the xdr_reserve_space_vec() call site
+bfbbc483c6cc4175f3310b1f7894ea68ecdd59f2 NFSD: Implement NFSD_IO_DIRECT for NFS READ
+faacefbeebcdde8d3ea2dbe1beb23a105773ed48 SUNRPC: Improve "fragment too large" warning
+ea3610cb57eed8da05965fa7dd681c854798c4d7 NFSD: Add a subsystem policy document
+92d2260c06d11aba8661abcc210fe03107c69e35 NFS: nfsd-maintainer-entry-profile: Inline function name prefixes
+39dbf412207f6713fb406c92b80cc67db49b128c nfsd: stop pretending that we cache the SEQUENCE reply.
+8d1ecd6c6f26e0cf82743038fc74455f2d2aad25 lib/crypto: md5: Add MD5 and HMAC-MD5 library functions
+e08ec4f421ccf60cd2f9a012a302015fedb8de59 crypto: md5 - rename the shash ops to crypto_md5_*
+99f88b9e203a8b92e1c8264edc2ff32c2f8b891a nfsd: Use MD5 library instead of crypto_shash
+6e01b207991ef1f5164a5faa32cddecdd81a09d9 MAINTAINERS: add a nfsd blocklayout reviewer
+cff2df39e646d9a235ad9c688c986828933a7a69 lockd: don't allow locking on reexported NFSv2/3
+a009636314fa293ccf8cc423733a3b5ba7357da0 xdrgen: Generalize/harden pathname construction
+fb1b263f626e7cc7c5bc1541453ba953adb31c7c xdrgen: Make the xdrgen script location-independent
+bf93792bc16566d3debb3dd3bb8ccffc43e3fb04 xdrgen: Fix the variable-length opaque field decoder template
+53a0f48767a9f181172b951912c4c53ca1cd6df3 xdrgen: handle _XdrString in union encoder/decoder
+e7bc57ddbecacc9851fc349951a102d13cdf1f68 NFSD: don't start nfsd if sv_permsocks is empty
+72e706c3287242f941223e4fe3b67511531d9c5f xdrgen: Don't generate unnecessary semicolon
+f064a00bae08c55daee5f0f9de9c4166cab2bf77 NFSD: Add trace point for SCSI fencing operation.
+019e785ad5ca78ea894cdd45b4d730e364686f45 NFSD: Make FILE_SYNC WRITEs comply with spec
+9c488321d7378cbc7b05ca95a05cb2c2a5b074cd NFSD: Implement NFSD_IO_DIRECT for NFS WRITE
+7963bdb606398e95c9386966ecf81389c223a46f NFSD: add Documentation/filesystems/nfs/nfsd-io-modes.rst
+e52bbbca6234d8170766e60c3aeec578c7d38ca1 NFSD: Add toctree entry for NFSD IO modes docs
+82388d09fd0af97b33d749a39c9164b9f5f5d980 NFSD: nfsd-io-modes: Wrap shell snippets in literal code blocks
+f83ea2f4b3e0826422b6072cb1fb71eede19faba NFSD: nfsd-io-modes: Separate lists
 
---===============1923802285510636475==--
+--===============1184513348792648833==--
