@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1881958148153600495=="
+Content-Type: multipart/mixed; boundary="===============2530467215913993761=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:16 -0000
-Message-Id: <179808781693.1872439.6617266513013021107@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:19 -0000
+Message-Id: <179808781947.1872519.2659472371167242984@gitolite.kernel.org>
 
---===============1881958148153600495==
+--===============2530467215913993761==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,23 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-for-7.1-2
-    old: 53bcea3216560ab64d21fcc2eac52bf28cb634e3
-    new: e3dd7284990c35181b04420e25d83b62982db5f0
-    log: revlist-53bcea321656-e3dd7284990c.txt
+  - ref: refs/heads/kernel-6.12/nfs-for-7.2-fixes
+    old: 72cce36b415d0c0bc95ec5d7de61f90e240e8f9c
+    new: 11b4765000c915b6fc18e579eef7a723c6b53844
+    log: revlist-72cce36b415d-11b4765000c9.txt
 
---===============1881958148153600495==
+--===============2530467215913993761==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-53bcea321656-e3dd7284990c.txt
+Content-Disposition: attachment; filename=revlist-72cce36b415d-11b4765000c9.txt
 
-7f12f7800a1d8a33290cf62417e4bfe579ba3097 jbd2: don't start a fast commit while the journal is marked empty
-1ab6af73dafe4376b71628e6521b88c6e0b2c568 jbd2: check return value of blkdev_issue_flush() when checkpointing
-b069fdb819f5e347e60454a94731f213f33da88c ext4: skip holes when shrinking the extent tree in fast commit replay
-fa65199364078d7ffe56e06c81bb9024443b733a ext4: don't fail journal recovery on an incomplete fast commit
-c4ffe93c36fba99aebfc31279087e1b5df5fd19e ext4: don't cache unzeroed blocks as written after a failed zeroout
-d8858c58e58a9d653fc9dc4a6e149985c55b3960 ext4: record writeback error when discarding pages on failed delalloc
 e4f95414fbb3a4871095e5385b09164b3da924b4 ext4: clear in-inode xattr space before adding the first xattr
 255211718d9d0eb7edaa71a6186459b544f9b6f7 ext4: fix failed migrate freeing extent tree blocks
 4cf61ef9afd1b13c3dff0b101e663a50fa0e856c ext4: don't read past the UAPI struct in GROUP_ADD
@@ -1050,5 +1044,11 @@ bbdc843bd7ff48cc5d2a46e2809866c365e4df43 NFSv4.2: fix CLONE/COPY attrs in presen
 b089aa10dccf95ffdd282f721269ce8626379c0d NFS: remove redundant __private attribute from nfs_page_class
 339fad248a89b3d435af2dac7a65f7bf5364b02d NFS: Fix RCU dereference of cl_xprt in nfs_compare_super_address
 e3dd7284990c35181b04420e25d83b62982db5f0 NFS: write_completion: dereference loop-local req, not hdr->req
+4bb08a78b576f8e23668dd0b1090335dbdca26ab sunrpc: Fix error handling in rpc_sysfs_xprt_switch_add_xprt_store()
+cce7dea723a15badc7a75ee5bf9f310acaa0da75 NFS: show redacted cert_serial and privkey_serial in mount options
+d471edbbba021aaa19d7141849efb147ffaebbc8 sunrpc: fix uninitialized xprt_create_args structure
+edf05617ff73c9c4a2a434bc83bb9b99530da70d NFSv4.1/pNFS: fix LAYOUTCOMMIT retry loop on OLD_STATEID
+b9ea4a41c2d0754c1a487a57e7cc0334fb6e1814 NFS: correct CONFIG_NFS_V4 macro name in #endif comment
+11b4765000c915b6fc18e579eef7a723c6b53844 NFS: Use common error handling code in nfs_alloc_server()
 
---===============1881958148153600495==--
+--===============2530467215913993761==--
