@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Thu, 24 Dec 2026 18:52:53 -0000
-Message-Id: <179813837325.66078.2920715171755052915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
+Date: Thu, 24 Dec 2026 19:14:06 -0000
+Message-Id: <179813964646.83533.17812113525821083179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/sj/linux
+user: sj
 changes:
-  - ref: refs/heads/master
-    old: 24d9d52210c654d2cb5bd7b426fd62d91c4f929f
-    new: 56a1bce66fc8eb645485d4a4acc22eaa403f1e19
-    log: |
-         56a1bce66fc8eb645485d4a4acc22eaa403f1e19 pam_cap: keep capability config records intact
-         
+  - ref: refs/heads/damon-hack-baseline
+    old: 0000000000000000000000000000000000000000
+    new: 204d9a62039b78714199e4e77b03d07618af1f3e
