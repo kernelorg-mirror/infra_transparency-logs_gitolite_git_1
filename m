@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Thu, 24 Dec 2026 12:48:05 -0000
-Message-Id: <179811648565.2115808.3749108385195543130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Thu, 24 Dec 2026 12:55:40 -0000
+Message-Id: <179811694056.2120402.13264126003579115572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/heads/regulator-7.5
-    old: e6581ea5f055e3bdbe2d8333c477f8c4f939e49f
-    new: a88cef7e29dc163a29cba28c523e30e9247305ed
+  - ref: refs/heads/ntfs-next
+    old: ac9b790b8ed2d225382caa0d815b68bcdf4bac1e
+    new: 39f4523cbdc8f1480575ca7e4cb702adcc612620
     log: |
-         a88cef7e29dc163a29cba28c523e30e9247305ed regulator: max20086: Fix double put of the enable GPIO
+         39f4523cbdc8f1480575ca7e4cb702adcc612620 ntfs: check attribute header length before reading length
          
