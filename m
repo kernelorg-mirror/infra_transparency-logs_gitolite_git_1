@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4388960692383298801=="
+Content-Type: multipart/mixed; boundary="===============1067895933515254753=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Dec 2026 04:50:31 -0000
-Message-Id: <179808783114.1872846.2719339961155653429@gitolite.kernel.org>
+Date: Thu, 24 Dec 2026 04:50:33 -0000
+Message-Id: <179808783393.1872960.15941850355871757928@gitolite.kernel.org>
 
---===============4388960692383298801==
+--===============1067895933515254753==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,25 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/snitzer/linux
 user: snitzer
 changes:
-  - ref: refs/heads/kernel-6.12/nfs-next
-    old: 5c4725e139506bb6e498c41220ae367dd0146899
-    new: 890f25c2d62a52d623a26661d96bbb8a731434fe
-    log: revlist-5c4725e13950-890f25c2d62a.txt
+  - ref: refs/heads/kernel-6.12/nfs-testing
+    old: f05b658ffb29cd9d580fa49124242398f1768bee
+    new: ccea1fd39bdd4b273013764ce67802afdb17bdd5
+    log: revlist-f05b658ffb29-ccea1fd39bdd.txt
 
---===============4388960692383298801==
+--===============1067895933515254753==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-5c4725e13950-890f25c2d62a.txt
+Content-Disposition: attachment; filename=revlist-f05b658ffb29-ccea1fd39bdd.txt
 
-e65e09782d04f0f9b79d3ff68a0557684be0574f wifi: ath9k: fix beacon slot selection once TSF exceeds 2^39 us
-0ec24d351dc8790068c3c5efe305777c724be2fd wifi: ath9k_htc: fix beacon slot selection once TSF exceeds 2^42 us
-f0e9791e3fd4e0214c12e8d3ba7e1e48a489f833 sctp: preserve stream scheduler across outq teardown
-e03abf8e556b46aa75149071f1c54b6062c57663 hwmon: (aquacomputer_d5next) Fix collection check for Aquaero devices
-d1d28a74e7281e8f895b9596dbd8128e4534563c hwmon: (it87) Lock the device while reading the temperature sensor type
-ef3716c9b42f20cd7256cc1fb29fc7d4fe3c1a33 hwmon: (tmp513) avoid divide by zero from rounded-down current LSB
-b3a4d3e0393cd8f0ac64a82d42b1ba9074f0d32a hwmon: (emc2305) fix division by zero for a small tach reading
-16708f70fd126475ad9baca837f4549050a98e34 hwmon: (xdp710) export the OF module alias
 1c419a09fa928122ffd3922c684cdbc8d87faa67 hwmon: (da9052) Tie the tsiref regulator to the hwmon device
 3bc51f1108a4940457f2bbfdd46b5c3f1714973d hwmon: (vexpress) use IS_ENABLED() for CONFIG_REGULATOR_VEXPRESS
 2e9972942362ded61c7a0dadadb2907e7b100b8a hwmon: (lan966x) Select the MMIO regmap backend
@@ -1050,5 +1042,13 @@ ac41c26c5b6bb6010455d0c20ef73a337f00866a NFS: Discard a partial callback result 
 f8cc862ff9e2022d881b11ebaed8b1d1dab2bd31 NFS: Require room for a result header before executing a callback
 515fd97fc5e02bd00c20199f7beccb8db119035f SUNRPC: Bound a backchannel reply by its buffer length
 890f25c2d62a52d623a26661d96bbb8a731434fe pnfs/blocklayout: include linux/pagemap.h in extent_tree.c
+1d58d7e4a443f5efe2353d47f3c726c1bc6f6e78 pNFS: Fix use-after-free of layout header in pnfs_update_layout()
+4050e0595ad301e8ec17984c1406babbf93d92b1 NFSv4: Fix nr_active_delegations underflow on a duplicate delegation
+a67c850621f8e3563d086041c032e50b7653beef NFS/localio: complete a write outside of file_start_write()
+b478b5bf20d6f3c89038e70a5415fbe507f509ce SUNRPC: Fix integer overflow in gss_unwrap_resp_integ() bounds check
+0f4667d9194afb58e30d1d76633ea349b8b55303 SUNRPC: Discard cached GSS sequence numbers on credential renewal
+a14df1cab1a03d60ac36cda67de857a54b73b5bb SUNRPC: Check a GSS reply body against the verifier's sequence number
+e3ea5375b994af725b84c8d6a06b92d69cc662c9 SUNRPC: Limit the size of a GSS reply checksum
+ccea1fd39bdd4b273013764ce67802afdb17bdd5 NFS: accept the 'nosoftreval' mount option
 
---===============4388960692383298801==--
+--===============1067895933515254753==--
