@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Fri, 25 Dec 2026 01:19:55 -0000
-Message-Id: <179816159533.301820.6580899625387656566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Fri, 25 Dec 2026 01:43:54 -0000
+Message-Id: <179816303477.314761.11527877136978829434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
 user: linkinjeon
 changes:
-  - ref: refs/heads/ntfs-next
-    old: 39fad384484d560b2447551c1003fc480c198da7
-    new: 87e8200db58096dbce2703465ab1acd41ca7cd91
+  - ref: refs/heads/ksmbd-for-next
+    old: 82cebc277a5308a438f61d6a6bf00cf67bb12c26
+    new: 688b26a0ced550b55bcd19627608796168ae9a92
     log: |
-         87e8200db58096dbce2703465ab1acd41ca7cd91 ntfs: validate index entry node flags and VCN bounds
+         c3ee24fab54e95fe1d7ecb2176c33fb44d64b985 ksmbd: match SIDs exactly in the DACL access check
+         688b26a0ced550b55bcd19627608796168ae9a92 ksmbd: add a KUnit test for SIDs that match a DACL ACE by prefix
          
