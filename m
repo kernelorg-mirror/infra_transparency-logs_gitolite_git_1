@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Fri, 25 Dec 2026 23:16:34 -0000
-Message-Id: <179824059454.998159.5742970729737656965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Fri, 25 Dec 2026 23:35:07 -0000
+Message-Id: <179824170715.1008455.13465392852083948450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/i2c/i2c-next-2
-    old: b03c55ec7818b1e2d64af7aecc017ffddb920078
-    new: 978fedb18d4433a15b445fce452118dd3988e868
+  - ref: refs/heads/ksmbd-for-next
+    old: d22e11cbcd39ef6febc060dd043a0c98518c5b65
+    new: 77633aa6d1cdda99a1279d2697a6c525937a5b56
     log: |
-         978fedb18d4433a15b445fce452118dd3988e868 i2c: designware: Add ACPI ID MSFT0006 for Microsoft Cobalt SoCs
+         77633aa6d1cdda99a1279d2697a6c525937a5b56 ksmbd: use str_enabled_disabled() for RDMA encryption status
          
