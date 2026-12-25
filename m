@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Fri, 25 Dec 2026 02:14:56 -0000
-Message-Id: <179816489645.331222.1967134087098952521@gitolite.kernel.org>
+Date: Fri, 25 Dec 2026 02:17:44 -0000
+Message-Id: <179816506492.333507.12600737500624659343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,10 @@ repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
 user: linkinjeon
 changes:
   - ref: refs/heads/ntfs-next
-    old: 7190ff899ef4a0a9e90c8106e62fd7797ca2d5ed
-    new: 0f93b531f58b357291642780a757cf6da1946607
+    old: 0f93b531f58b357291642780a757cf6da1946607
+    new: d1245691d9dbf6e3c596f67a4c47f1800d0af0af
     log: |
-         0f93b531f58b357291642780a757cf6da1946607 ntfs: validate collation rule of view indexes
+         befa16242b8f03535d3341d842eb2736e82b281e ntfs: validate index entry node flags and VCN bounds
+         aa7733f24f0bd5235de88cbabb1b99bc356e62dc ntfs: remove the extents when collapse range frees all clusters
+         d1245691d9dbf6e3c596f67a4c47f1800d0af0af ntfs: validate collation rule of view indexes
          
