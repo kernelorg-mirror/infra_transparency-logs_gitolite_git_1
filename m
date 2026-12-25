@@ -1,26 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============8559314038740599327=="
+Content-Type: multipart/mixed; boundary="===============8489107264835242886=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Fri, 25 Dec 2026 23:37:54 -0000
-Message-Id: <179824187423.1009039.1606292193927252937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Fri, 25 Dec 2026 23:38:23 -0000
+Message-Id: <179824190336.1009381.16777378986341285062@gitolite.kernel.org>
 
---===============8559314038740599327==
+--===============8489107264835242886==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/damon-hack
+  - ref: refs/heads/hack
     old: 4c8693570ada37f4e9349f9c05faee0765780fba
     new: d58d9167ea0abfa597d71993c8c8f3faf3404b90
     log: revlist-4c8693570ada-d58d9167ea0a.txt
 
---===============8559314038740599327==
+--===============8489107264835242886==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -183,4 +183,4 @@ b630ad0fc5fb748e7513114ffb8c48a1d837d2c6 Docs/mm/damon/design: rename DAMON to D
 bac6c107bb3a592773f9861450fd7656194307b5 mm/damon/core: disallow addr_unit use on !paddr ops
 d58d9167ea0abfa597d71993c8c8f3faf3404b90 mm/damon/sysfs: remove addr_unit on [f]vaddr handling
 
---===============8559314038740599327==--
+--===============8489107264835242886==--
