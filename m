@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5942673103943116374=="
+Content-Type: multipart/mixed; boundary="===============7810856276703981119=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Fri, 25 Dec 2026 15:44:54 -0000
-Message-Id: <179821349449.756526.294943393372649114@gitolite.kernel.org>
+Date: Fri, 25 Dec 2026 15:47:01 -0000
+Message-Id: <179821362192.758720.7014215689819021530@gitolite.kernel.org>
 
---===============5942673103943116374==
+--===============7810856276703981119==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,34 +15,38 @@ service: git-receive-pack
 repo: pub/scm/fs/xfs/xfstests-dev
 user: zlang
 changes:
-  - ref: refs/heads/master
-    old: 71641219a506ac62bfa231592394265ca812670e
-    new: 51346b3cce8c5a8b60b1ad890fa8773b558d0369
-    log: revlist-71641219a506-51346b3cce8c.txt
+  - ref: refs/heads/for-next
+    old: 51346b3cce8c5a8b60b1ad890fa8773b558d0369
+    new: a4e24f0a007b57bb9f910dbd83e645ae331a87e0
+    log: revlist-51346b3cce8c-a4e24f0a007b.txt
 
---===============5942673103943116374==
+--===============7810856276703981119==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-71641219a506-51346b3cce8c.txt
+Content-Disposition: attachment; filename=revlist-51346b3cce8c-a4e24f0a007b.txt
 
-6c318c74a9bba9d9b5b1c40bbc6dfaa03d1888d8 generic: test overlayfs casefold flag changes
-21e23cdc82054b8c277f7e12120e02331738036f generic: test whiteouts on casefolded overlay layers
-7a38c0ccaea53e356bf4127e1e28749c24dc3f31 overlay: add a test for redirect_dir=followdata
-d713c0cef1e38fa93226bf34efce1ce077e6e8a2 overlay: test that syncfs and unmount persist all changes
-36fbf4abaf1f71d639ca06c5ebfc81c105d2e53a overlay: accept EIO for metacopy files with missing lazy data
-65478b0af491fbcca14d8d119e9ffc0528e5a8a5 xfs: test that swapext waits for in-flight direct I/O
-a9493111e5b48a8b98c824eb8761ec23f3a03874 xfs/654: don't complain if the healthmon xfs_io already exited
-de86ae74d69dbc8a5b6d31d8a256da407cc31fce src/t_dir_offset2: do not check d_ino of a stale first entry
-78fc19eb47790fa9c4c6c906ef54dd76d3a9a740 overlay: test d_ino of hard links in an impure dir
-2978c5bef7d8067d4f84b2dc3bb99b606fbb04f0 xfs: test that statfs does not report negative free blocks
-d99f49c91afbba0c9310e585ebc00849682a2571 xfs/438: retry failed metadata writes again
-e41d3aa14088639a32613f78c06f33e3743e5542 xfs/438: fail metadata writes with the buf_ioerror error tag
-dcf24c4a49a2dbad64244606170edc49eb21b074 ext4: test reserved GID block allocation
-797ca4a9a76c292b23103bb3a60691f417e561da generic: test that fsync on zoned doesn't fail with -EAGAIN
-e7970a7da5d27fb024e7f8c6e7d29be536d49d8a xfs: add tests using xfs_admin to the admin group
-9268c3c869d3aedfa3af8c791d8d024a24486bf6 common/overlay: fix _check_overlay_feature for default-on param-less options
-32ca1b0b01931ae9ce35733bea8bae1144d1fac4 generic: add test for garbled stat output from negative nanoseconds
-51346b3cce8c5a8b60b1ad890fa8773b558d0369 btrfs: test an incremental send scenario with hole punching
+c645d69aebd98b9c7afd2d9a6cdc7e1d38a65cdc xfs: test that a remount keeps inode32 and max_atomic_write
+f328edbd7b7b89a50e5b02893d63568545f3c558 xfs/177: let bulkstat finish before reclaim runs
+3b236bfbd5460440148c4831e565a79c7d4823e9 xfs/841: compare the tree once, after the last mkfs
+c5e1353a06a896f1ca4149aab1c02671651c4152 generic: test that insert range respects RLIMIT_FSIZE
+a6558d0937fc0650ca6becc9d306af2c62a7f1f9 common/rc: require file_attr program in _require_file_attr{,_special}
+d23f42eadec91ca916c9cc39d8b41fea687bde8c xfs: test same-inode exchange range to EOF
+9d97841575c3e8526664e5d6f5d5f81dc1cf9c57 generic: test fsync of file written with direct IO after inode eviction
+c75ec99f4d3c486776060fda0f06be69c3fa127a generic/572: remove check for EBUSY
+7a39e8d63f5074aad230f109556b7cda59bfdb39 btrfs: call _btrfs_get_fsid instead of findmnt
+22cedaa6ce381ed65ca318e4f08b3f72977d5f1f btrfs: test rename exchange with subvolume stubs
+ce82fd89c816ce6a6eacaf88136d28a6ad039ad1 generic: punch a hole past EOF over preallocated blocks
+604e814452d8fc6ff549a52688170944782ecc9f overlay: test ACL changes on files from a ramfs lower
+5b83a6540c8b75f8d78d5093bffddb896c9fde0f common/populate: avoid test directory space exhaustion from metadump caching
+7dae5b0e7cd146621c0655c3b0a3eafa38343786 xfs/601: skip test if TEST_DEV has insufficient space
+cb856301822a4752f797ecca94fb0f42f68ba1c4 xfs/633: check that rdump restores xattr values
+326cfd04bb9a0023080357128650eda8a7e40daf generic/804: look up the last sector instead of calculating it
+97c80aaab151370255e0545b37fcfcf201179f4f generic: kill a truncate just before it zeroes the EOF block
+4fa345ea61dbbf845190271db6ad6d30ed0e1e29 generic: test fsync of a file in a new direcory with a hardlink removed
+ebb45de07b220b04d1f0b1d43f343f053123493e check: add long aliases --iterate and --iterate-while-successful
+841799386dadfaae895d9f91a8fadba081ce84f5 check: add --loop option to run each test multiple times
+ab192a46f57686d0275795612a1d23a5bbb30f36 check: add --loop-on-fail long alias for -L
+a4e24f0a007b57bb9f910dbd83e645ae331a87e0 check: add --loop-while-successful option
 
---===============5942673103943116374==--
+--===============7810856276703981119==--
