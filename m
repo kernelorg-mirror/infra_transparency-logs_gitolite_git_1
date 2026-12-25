@@ -1,107 +1,236 @@
-Content-Type: multipart/mixed; boundary="===============6323787825241391064=="
+Content-Type: multipart/mixed; boundary="===============7251780845401887662=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linus-next
-Date: Fri, 25 Dec 2026 18:09:39 -0000
-Message-Id: <179822217984.833139.16936025608781635529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-next
+Date: Fri, 25 Dec 2026 18:48:04 -0000
+Message-Id: <179822448487.853953.2615090961150187408@gitolite.kernel.org>
 
---===============6323787825241391064==
+--===============7251780845401887662==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sashal/linus-next
+repo: pub/scm/linux/kernel/git/sashal/linux-next
 user: sashal
 changes:
-  - ref: refs/heads/linus-next
-    old: a93cbe4f00c63a2027bba6021f1e1fbf47ed3e2b
-    new: cc2a0b03bde0cebf04df093d13829fdd1c03e39a
-    log: revlist-a93cbe4f00c6-cc2a0b03bde0.txt
+  - ref: refs/heads/all-next
+    old: cc2a0b03bde0cebf04df093d13829fdd1c03e39a
+    new: f8fced510d7009444a1584276b043fb6201867b8
+    log: revlist-cc2a0b03bde0-f8fced510d70.txt
+  - ref: refs/heads/fixes-next
+    old: 3f43d3ac4331bf33b0cdb6855226e03b3913e53c
+    new: 7aef229efca75f0a6a8eb0545724da6a64eda1c1
+    log: revlist-3f43d3ac4331-7aef229efca7.txt
+  - ref: refs/heads/mm-next
+    old: 488e66ded9490eb349f4ccabc8ece952fd084b8c
+    new: daf49089b7612d01315274d809a4edb9f065a8c5
+    log: revlist-488e66ded949-daf49089b761.txt
 
---===============6323787825241391064==
+--===============7251780845401887662==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a93cbe4f00c6-cc2a0b03bde0.txt
+Content-Disposition: attachment; filename=revlist-cc2a0b03bde0-f8fced510d70.txt
 
-0a208afebed8f6f7b5acbedb94c8e46231fc40b3 selftests/bpf: Enable instruction array test for LoongArch
-63a363285adbf9ef8f7311b6a8abd8c8f875b815 selftests/bpf: Enable callx related testcases for LoongArch
-2d3ef91327dd74e41176abeb139e9e181e4e1822 selftests/bpf: Enable 2 KiB private stack test for LoongArch
-49707d6e8cd5c5e907b9e4ce71a7a8c52073712a selftests/bpf: Enable struct_ops private stack tests for LoongArch
-1157ee96436faf88a579f79c1e9072f8b58fd6e3 selftests/bpf: Enable arena LDSX tests for LoongArch
-f1ad6ce22dc10e772df981efb6c0658db737377e selftests/bpf: Enable arena atomics tests for LoongArch
-2e776dbff0f60554ee49924e7b1937578d0b31a9 ntfs: fix mft_zone_multiplier being rejected on first mount
-b77e4c15132642f769a1d26b65154b039c5e59a6 Merge 'printk' from https://git.kernel.org/pub/scm/linux/kernel/git/printk/linux.git (for-next)
-c4184dfe36bc49ffa37fe9b61886074984081065 Merge 'kexec' from https://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux.git (kexec-next)
-0ce43218509cf09e3de94bca88d0e44447c4d464 Merge 'liveupdate' from https://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux.git (next)
-4efc0efbd8b0a567a67ec60c46630bcaf6341642 Merge 'paulmck' from https://git.kernel.org/pub/scm/linux/kernel/git/paulmck/linux-rcu.git (non-rcu/next)
-7420549ae745436026d9b42e1d8e7492c1d5d66f Merge 'workqueues' from https://git.kernel.org/pub/scm/linux/kernel/git/tj/wq.git (for-next)
-bd57b453d611ae971e709436d7a76c38f402fd6e Merge 'cgroup' from https://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup.git (for-next)
-faeb22138be14affeada6af4e7aa2e12416bea1e Merge 'livepatching' from https://git.kernel.org/pub/scm/linux/kernel/git/livepatching/livepatching.git (for-next)
-4736b2b4b7c19b8e29e12d78e5d4a39a88d92bbf Merge 'execve' from https://git.kernel.org/pub/scm/linux/kernel/git/kees/linux.git (for-next/execve)
-2ab1d3c99f0e1a10b504155a257822be8f8725b5 Merge 'loongarch' from https://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson.git (loongarch-next)
-a71ae1becbbe32c6525db3879bf21cc037d7bd68 Merge 'ext4-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git (fixes)
-09af8970ed74dbd33441309f11ddcc381ec6ccd4 Merge 'btrfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git (next-fixes)
-4941082962a875597597dfbbecc8b723a35d1d22 Merge 'vfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git (fixes)
-1e3710b255d85a091ae0d41365109e32e348dfe6 Merge 'overlayfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/overlayfs/vfs.git (ovl-fixes)
-aa052042157eef6b9a2581f0f5c3885f0a27968a Merge 'btrfs' from https://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git (for-next)
-0aa78fcfdd0148b7102ee382ea0c480b1e1834c4 Merge 'ceph' from https://github.com/ceph/ceph-client.git (master)
-668ac541da930e6b6f9b1be0736951aebb9db007 Merge 'ecryptfs' from https://git.kernel.org/pub/scm/linux/kernel/git/tyhicks/ecryptfs.git (next)
-42adb45d87bc2c612d553bdb63a339ab69b24f61 Merge 'exfat' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat.git (dev)
-1ec6f164c44eb1578000394f008aefcc5c1f23af Merge 'ext3' from https://git.kernel.org/pub/scm/linux/kernel/git/jack/linux-fs.git (for_next)
-9df4fb7e7741cf31d7049a55fdd188657976199d Merge 'f2fs' from https://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs.git (dev)
-03f8b9cb0f04bdbfb6a62a46a470536a9dd72882 Merge 'ksmbd' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb.git (ksmbd-for-next)
-53035358656269b705110dda8099e209a5a8e675 Merge 'ntfs' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs.git (ntfs-next)
-4f468f42c74e90f991e17f5439b1debb4a7eb9ec Merge 'ntfs3' from https://github.com/Paragon-Software-Group/linux-ntfs3.git (master)
-0f57766037e597fc92a9247db26181bf8a48cf7a Merge 'v9fs' from https://github.com/martinetd/linux (9p-next)
-9b2cc4971d5f05bcfd3ad0351a5e2f2e251955e4 Merge 'vfs-brauner' from https://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs.git (vfs.all)
-8e145175dc6b56e54f62f2a5845786623df11259 Merge 'vfs' from https://git.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git (for-next)
-bbad55567c813f34fa6f69d56b39e273f6a48775 Merge branch 'arch-next' into all-next
-d2454413f707040d29c70d729ac5b6b74afc8db7 Merge branch 'block-next' into all-next
-9f602767404f1ab73e8f8d4b072d2d4151e1a42a Merge branch 'bpf-next' into all-next
-1c8c9efec3539eda07e508bc349d6e2f347e97eb Merge branch 'bus-next' into all-next
-230b5cd11980696b8303429d3a56568423582703 Merge branch 'clock-next' into all-next
-07a10ef5cbde306fd56908aca754fa68d3bb35d3 Merge branch 'cluster-next' into all-next
-c7b51bf6b033b8a0a07cf1e238c78c322aa12b79 Merge branch 'core-next' into all-next
-cbc557475653b2b367c372f77feb5c22ff90bbf5 Merge branch 'crypto-next' into all-next
-9f71c97cec23cf2ff92bc107665b82174a223cfb Merge branch 'debug-next' into all-next
-8f9dd3f6f711a3bbf3524d834904bbf52f19a575 Merge branch 'docs-next' into all-next
-1a3b6dc1ac9b749935d7131642f0459c2874e096 Merge branch 'dt-next' into all-next
-21d15d38851dfbae1231441cde543cc9f9623478 Merge branch 'firmware-next' into all-next
-078b46366d7ef4eceef5804c2f1c435ec7893761 Merge branch 'fixes-next' into all-next
-6624dad6602c3aa1e8dc9bec3bb549fd2082cc2f Merge branch 'fpga-next' into all-next
-a51e16bf41d3f05eeddfe0996a112d4dfd566719 Merge branch 'fs-next' into all-next
-ad52984f59eda947e25c81bc9f905978f1d009f4 Merge branch 'gpio-next' into all-next
-6e3344737165000e5cdb8e58a52b4355f4ded403 Merge branch 'graphics-next' into all-next
-747650a5f9f025fb8b3aef8e69b8136c9639e0f5 Merge branch 'hwmon-next' into all-next
-6ddf8c90c276e229cffb9be367864062d4c34cf5 Merge branch 'iio-next' into all-next
-f717fdc4b340640279efa145fad16670e25ee463 Merge branch 'input-next' into all-next
-a5f55b322b1c1bf6fcb5cd0a232c4f1e6bfd9b69 Merge branch 'kbuild-next' into all-next
-3a6482149faa83f36a813e89431168f8c8c73af5 Merge branch 'lib-next' into all-next
-b73737adc5856332b5f25193abb95c464a9f90ed Merge branch 'media-next' into all-next
-a2f942f76d743e9e6ad34e6ab311b370ce143940 Merge branch 'misc-next' into all-next
-ccab0b70f5bb891c892f46fa8bc5d7d0af80c6de Merge branch 'mm-next' into all-next
-8ca186cf118827c3f7e7dc57f69c78f7dd80c1dd Merge branch 'net-next' into all-next
-52e1f8037b8828051b7fa0d953999c66a1af14db Merge branch 'platform-next' into all-next
-a368b1a14873b178103ef1c8d757f16b929c78e3 Merge branch 'pm-next' into all-next
-62678ff51437bba28d77548cb494140bc8c2bb09 Merge branch 'power-next' into all-next
-3202135a235170724152483522911de63c96dbed Merge branch 'ras-next' into all-next
-f2fbbfd8bb1748a8a95568b7e006c27401f43731 Merge branch 'rust-next' into all-next
-057ed597bf88671643343342f4c0a27812180efc Merge branch 'sched-next' into all-next
-48ae0036ba7495881b2a2c8d9653b58c2a9dff8e Merge branch 'security-next' into all-next
-671a47b8f460275e4bdcbaafc0bdc96ea3ce07a7 Merge branch 'soc-next' into all-next
-62c34819e93130bf1c2f25b372c5f3d8d8374200 Merge branch 'sound-next' into all-next
-150779956c6d3d43d0bc906312c677968c30dddd Merge branch 'staging-next' into all-next
-3c6ce037ca5ed806a653ef798e94dca8c4cca73c Merge branch 'storage-next' into all-next
-b968a128e68f21147a6e5f7a8259b8ebb857c08b Merge branch 'subsystem-next' into all-next
-47c83688fda75cb90d4b4e6eb30b6685a4760cb0 Merge branch 'testing-next' into all-next
-0770492020c9b891dc9c404b212002e95baf57a2 Merge branch 'thermal-next' into all-next
-11aeb490084baad15117716de75dd330c52f41d5 Merge branch 'tools-next' into all-next
-1b69d89b63558d655fa3aeaeeff19fea44e514e0 Merge branch 'tracing-next' into all-next
-7af2d00325ba4cc9d59e0b88008ee130d3975260 Merge branch 'virt-next' into all-next
-595c171d9a3f9b97655bbc5369bbe14aceff8b4b Merge branch 'wireless-next' into all-next
-cc2a0b03bde0cebf04df093d13829fdd1c03e39a Add merge report for 2026-12-25 (3 interventions)
+2ee154cee442f7f24ec587ce421d5b5a0d771875 mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork
+147bd5b8d575b786a917bb3b6f4e36cdb03d4728 mm: support PFN remap mmap actions on nommu
+c9a03adb8216e1223aa024b67808e8e81a7aaeec mm/mprotect: do not add error to page count on page table alloc failure
+18b6d86bbacb931ff114849127f1efee3a5b9f57 fs/proc/task_mmu: stop PAGEMAP_SCAN walk on partial hugetlb page
+805e6804ba466cd7683880656a9321a22d5b6562 mm/mlock: cap mlock_count at 1 for batched mlocks
+19c8ccfeb3c68eb91a22a4967bab7bf0a10946b2 mm/mlock: don't mlock ZONE_DEVICE folios
+520fb697875348aa9436e1a7b93bd87c462521ce mm/madvise: don't hold zapped pages over a uffd wait
+daee94ec8ad54eb86fbf6a5b6bcdb18b7ba8ea9f mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal
+31c1c9bfdbc2aabb44cbe5b09857a6d5e1bf041c mm/damon/sysfs: skip registration if DAMON core init fails
+3836b82b76de051f01732087e9cc52b61d72fe3f MAINTAINERS: add Harry as reviewer for the page allocator
+2c89790cafc459990584d75e599fe2272cc68751 MAINTAINERS: add Harry as reviewer for memcg
+d314b80eef88662e955c2a7f7379cce7e44f84c6 mm, memcg: memcg is tracking changes through a dedictated git tree
+a8828f8f9aaa8c26dc4ceba8b42649ca65a54760 mm/damon/paddr: prevent address wrap in pageout walks
+fa55d2824b78cbee76fdde81609f5f3592207f56 mm/damon/paddr: prevent address wrap in LRU action walks
+663c5cf6e577f5b3b23a780b7e024bc5618162e4 mm/damon/paddr: prevent address wrap in migration walks
+fbb2a2976f49ac9426ee6ac48b8007a9bdcec266 mm/damon/paddr: prevent address wrap in stat walks
+090dd81fa082a29ac9597373793a8d7ac4ebec68 mm/vmalloc: bail out if in softirq context
+221a9ed3c8f68c218327bf89c017fa669bde25d0 .mailmap: add entry for Kavita Kavita
+870716f929656616c2cf4ec8be0aa9fe4aceb46f mailmap: map all Icenowy Zheng's mail addresses
+8d299178e9066ac56039b49292cc9429b12ed134 mailmap: add entries for PJ Waskiewicz
+ec388a3c4689febac937d723871cfbdd1a143e08 oom: oom patches will be routed through a git tree
+dc513b992f7a7370eb61ff27f0a2986313dc3b80 mm/swap: skip swap areas without a block device for hibernation
+84fecb0cd0391ab5bdf6cdcdf2f8ec51b0eb9002 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
+a04e98c214a60814edcb9ced412794d8131a1c05 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+a3e0c0ad3f2c32b2d7b2de9e842af8aa6a7dfc58 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+51adca70da2ce6ddc034e30e62c1df0fb3425dd9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
+956cf4231bb7f5a78b327130a9bb6949180f32dd Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+13aa4138ee54020861013dfb33c6e5ea65cac1da Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+2e8b9e2e3472eff4d4e0695972a5c6838e694e60 Merge 'ext4-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git (fixes)
+556dd5a77913eec9365bd3ec93ddf385a07cc9e0 Merge 'btrfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git (next-fixes)
+fed74c38e2775e303bcf44f287204a8b22d70fbb Merge 'vfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git (fixes)
+b34f0d0933c52355a5d18f662e8daf4c19806c0d Merge 'overlayfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/overlayfs/vfs.git (ovl-fixes)
+22e3b8316efded29fca16bf6707fb2ae43b56a13 Merge 'mm-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git (for-next-fixes)
+378d411dfe9a88f5f44c86ec5907e3a12e4883f9 Merge 'arm-soc-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/soc/soc.git (arm/fixes)
+e02afdabb472431abd5bb88f54f9a89062e3d6f0 Merge 'net' from https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net.git (main)
+c029a9563f8b2ac786985277b7e3d5cc601b0181 Merge 'iwlwifi' from https://git.kernel.org/pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next.git (fixes)
+8a2b0504ce794f57ca7ce031e9b4c1e70f4cc401 Merge 'sound-asoc-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/broonie/sound.git (for-linus)
+3e30be4230c39ddaef9814827398067dae8b9306 Merge 'regulator-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/broonie/regulator.git (for-linus)
+bc0f52a573d23aa240b1cec639ad8c81ee67eefc Merge 'spi-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/broonie/spi.git (for-linus)
+6f8bedb14ee980b54e5c651c690a9f25712a981d Merge 'usb-serial-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/johan/usb-serial.git (usb-linus)
+c60ef78ebffa4787500b27889a1403c34ff117a3 Merge 'iio-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/jic23/iio.git (fixes-togreg)
+c56b77b6e5d5fa0966b629371954cdc00c5962a2 Merge 'counter-current' from https://git.kernel.org/pub/scm/linux/kernel/git/wbg/counter.git (counter-current)
+26dccb7c0537404d8f35f017c0219ec39ed59b7e Merge 'input-current' from https://git.kernel.org/pub/scm/linux/kernel/git/dtor/input.git (for-linus)
+5d98e2efe30ebaa8c7beb319e6de58f06985dc35 Merge 'libcrypto-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux.git (libcrypto-fixes)
+a7b3ed227d0cd3c26562a3fd8d0c19abb7f4029b Merge 'mm-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git (for-next-fixes)
+5c9d980afb23bbbfe4098a36a76636dbc4ad4f20 Merge 'mm-nonmm-hotfixes-unstable' from https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm (mm-nonmm-hotfixes-unstable)
+0d8ce334fdc72e3f2dc88ff94e3c3ebe1daa3622 Merge 'mm' from https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git (for-next)
+7db120b1d742ba946b108b74d477bcca04e11b7a Merge 'mm-nonmm-unstable' from https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm (mm-nonmm-unstable)
+76ba88792726014216c5c1572ecb39c28a069f5f Merge 'drivers-memory' from https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux-mem-ctrl.git (for-next)
+bb1720e5a0ff3eb49e4192c7628a9f503a3f0a5d Merge 'liveupdate' from https://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux.git (next)
+3a6443712ddd5882045cf2e7cfc7b8d32dd77dde Merge 'dmaengine' from https://git.kernel.org/pub/scm/linux/kernel/git/vkoul/dmaengine.git (next)
+daf49089b7612d01315274d809a4edb9f065a8c5 Merge 'pagemap-headers' from git://git.infradead.org/users/willy/pagecache.git (headers)
+3f55791eed14b7099e9a5e67821009b534b46189 Merge 'tegra-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/tegra/linux.git (fixes)
+650fa16c8d5457951a0b92b299e2aad19c407e6f Merge 'samsung-krzk-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git (fixes)
+d45406d7708bd4784f50c8b41efee2226a35b945 Merge 'nfc-fixes' from https://codeberg.org/linux-nfc/linux.git (for-linus)
+e774f379fd0bb424baff9dba50aea3b9cc9602a7 Merge 'mm-nonmm-hotfixes-unstable' from https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm (mm-nonmm-hotfixes-unstable)
+7aef229efca75f0a6a8eb0545724da6a64eda1c1 Merge 'drm-tip-fixes' from https://gitlab.freedesktop.org/drm/tip.git (drm-for-linux-next-fixes)
+d73fa9c03efc9d50548eee284d80f8b26e46d6bf Merge branch 'arch-next' into all-next
+27f63a90680141b7898f6c7a7c0d958721340044 Merge branch 'block-next' into all-next
+45f35e1d4df1c5e3cef7818fbd1593f2b4a29ec3 Merge branch 'bpf-next' into all-next
+883464ffcc3c8b95902f041bd3ee5bdceb2486b3 Merge branch 'bus-next' into all-next
+4febb17c35322df1f2741010dcc63b3aac4b1b24 Merge branch 'clock-next' into all-next
+4a3416e3278ab1f09e58cd0c507cbfece5f964b1 Merge branch 'cluster-next' into all-next
+c6c1f53f50d7384f84467bb37186beaa6ebcd19a Merge branch 'core-next' into all-next
+b4f5d6ebb667faf1d66ceaedac2f9058a8207ee1 Merge branch 'crypto-next' into all-next
+acac60e9c5cc8e6c6cda3f42d9a1e26237155034 Merge branch 'debug-next' into all-next
+c5ab9ad019be996ba0efa5856048d0521e56db87 Merge branch 'docs-next' into all-next
+6c9d7df44ed2ddc324c64a13774205c043ad89f3 Merge branch 'dt-next' into all-next
+3dfcc63d482edd174323a77cc0b1a4c4c9aa7ccf Merge branch 'firmware-next' into all-next
+a6cda086718d6f66d6ddbdc6075d685f6d1f2e50 Merge branch 'fixes-next' into all-next
+cf272403ee7a62e0d7fdaa1e7dc40f980aac6e74 Merge branch 'fpga-next' into all-next
+865bbe1cd81b4b493364597ad42e2153c75004f5 Merge branch 'fs-next' into all-next
+2a511966ae096ef5d6d188e31aacd627e7346d3a Merge branch 'gpio-next' into all-next
+2c8da8c8a45c58e6ae0dcc8a651e5cff9cd8461d Merge branch 'graphics-next' into all-next
+0761e72dea0d665e13ee471a36cceb2cdd158739 Merge branch 'hwmon-next' into all-next
+eb1a13d98fccf26f8505de37ec4f834df065e173 Merge branch 'iio-next' into all-next
+a85e50d36bdde716f1d19b80a183f5b4cbb6edc7 Merge branch 'input-next' into all-next
+fd5ae68d160e7347628a35ef4f0fe9326e62b862 Merge branch 'kbuild-next' into all-next
+a971424d0bdf3b9566754e5110de57e148a5eb9c Merge branch 'lib-next' into all-next
+bb9193c87032723e5e45fa850e004d657077b072 Merge branch 'media-next' into all-next
+7bc6a26a46684c234275de44aa983da50790beb3 Merge branch 'misc-next' into all-next
+cc5e2aaf3f7f06980da8800aeb519172f4a2f202 Merge branch 'mm-next' into all-next
+83a9b2dacbb4f32bb2a9f59613e35401b49c1413 Merge branch 'net-next' into all-next
+61495802393b8950a21b7962f1a24a5c656dbbc9 Merge branch 'platform-next' into all-next
+7ef2f02e68dda672a7ab1bb0fdca7f90a8934d18 Merge branch 'pm-next' into all-next
+20c8f7e0884ff9ccd519f3c888f37b30fdb9c244 Merge branch 'power-next' into all-next
+c7656d6164d99709276dcfc4d85197a357d517e6 Merge branch 'ras-next' into all-next
+803b9b57556db9753cfb98bd2fbd41d33595bd6f Merge branch 'rust-next' into all-next
+22a292eb8d3e3c9f71152163ecd1f0d84143ca82 Merge branch 'sched-next' into all-next
+ef00cecaa09e6246a644a6a96ceefe5982b34213 Merge branch 'security-next' into all-next
+5b314fb2cda571abfe0c7a8d43229940b966cc0e Merge branch 'soc-next' into all-next
+d8f678d84a9cd022d0946abeba286079a5f2d967 Merge branch 'sound-next' into all-next
+f06b0333e39e5a47f11b47c09bf53ae322d9738e Merge branch 'staging-next' into all-next
+e3e3e6e73dd6cb7d96bacbadc093a2b613365944 Merge branch 'storage-next' into all-next
+416d365c7e9823d36922007d52758d209084ea51 Merge branch 'subsystem-next' into all-next
+096cd3a91a26280e2cd5b67095443aa1b50618ef Merge branch 'testing-next' into all-next
+fd0e6485ddff24aa5e1dfd36d437587fc85a5329 Merge branch 'thermal-next' into all-next
+2005e766c1138ac31bbe3f577e8b962df26deefa Merge branch 'tools-next' into all-next
+a9652a4b4ebab0070632b72dcda2528de644eebd Merge branch 'tracing-next' into all-next
+c9885bdf2a61a65a411bef03dd6cef5a9da31aae Merge branch 'virt-next' into all-next
+b0c1c8264619e1084cd0c82660f0be1fc4c440e2 Merge branch 'wireless-next' into all-next
+f8fced510d7009444a1584276b043fb6201867b8 Add merge report for 2026-12-25 (4 interventions)
 
---===============6323787825241391064==--
+--===============7251780845401887662==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-3f43d3ac4331-7aef229efca7.txt
+
+2ee154cee442f7f24ec587ce421d5b5a0d771875 mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork
+147bd5b8d575b786a917bb3b6f4e36cdb03d4728 mm: support PFN remap mmap actions on nommu
+c9a03adb8216e1223aa024b67808e8e81a7aaeec mm/mprotect: do not add error to page count on page table alloc failure
+18b6d86bbacb931ff114849127f1efee3a5b9f57 fs/proc/task_mmu: stop PAGEMAP_SCAN walk on partial hugetlb page
+805e6804ba466cd7683880656a9321a22d5b6562 mm/mlock: cap mlock_count at 1 for batched mlocks
+19c8ccfeb3c68eb91a22a4967bab7bf0a10946b2 mm/mlock: don't mlock ZONE_DEVICE folios
+520fb697875348aa9436e1a7b93bd87c462521ce mm/madvise: don't hold zapped pages over a uffd wait
+daee94ec8ad54eb86fbf6a5b6bcdb18b7ba8ea9f mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal
+31c1c9bfdbc2aabb44cbe5b09857a6d5e1bf041c mm/damon/sysfs: skip registration if DAMON core init fails
+3836b82b76de051f01732087e9cc52b61d72fe3f MAINTAINERS: add Harry as reviewer for the page allocator
+2c89790cafc459990584d75e599fe2272cc68751 MAINTAINERS: add Harry as reviewer for memcg
+d314b80eef88662e955c2a7f7379cce7e44f84c6 mm, memcg: memcg is tracking changes through a dedictated git tree
+a8828f8f9aaa8c26dc4ceba8b42649ca65a54760 mm/damon/paddr: prevent address wrap in pageout walks
+fa55d2824b78cbee76fdde81609f5f3592207f56 mm/damon/paddr: prevent address wrap in LRU action walks
+663c5cf6e577f5b3b23a780b7e024bc5618162e4 mm/damon/paddr: prevent address wrap in migration walks
+fbb2a2976f49ac9426ee6ac48b8007a9bdcec266 mm/damon/paddr: prevent address wrap in stat walks
+090dd81fa082a29ac9597373793a8d7ac4ebec68 mm/vmalloc: bail out if in softirq context
+221a9ed3c8f68c218327bf89c017fa669bde25d0 .mailmap: add entry for Kavita Kavita
+870716f929656616c2cf4ec8be0aa9fe4aceb46f mailmap: map all Icenowy Zheng's mail addresses
+8d299178e9066ac56039b49292cc9429b12ed134 mailmap: add entries for PJ Waskiewicz
+ec388a3c4689febac937d723871cfbdd1a143e08 oom: oom patches will be routed through a git tree
+dc513b992f7a7370eb61ff27f0a2986313dc3b80 mm/swap: skip swap areas without a block device for hibernation
+84fecb0cd0391ab5bdf6cdcdf2f8ec51b0eb9002 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
+956cf4231bb7f5a78b327130a9bb6949180f32dd Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+13aa4138ee54020861013dfb33c6e5ea65cac1da Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+2e8b9e2e3472eff4d4e0695972a5c6838e694e60 Merge 'ext4-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git (fixes)
+556dd5a77913eec9365bd3ec93ddf385a07cc9e0 Merge 'btrfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git (next-fixes)
+fed74c38e2775e303bcf44f287204a8b22d70fbb Merge 'vfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git (fixes)
+b34f0d0933c52355a5d18f662e8daf4c19806c0d Merge 'overlayfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/overlayfs/vfs.git (ovl-fixes)
+22e3b8316efded29fca16bf6707fb2ae43b56a13 Merge 'mm-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git (for-next-fixes)
+378d411dfe9a88f5f44c86ec5907e3a12e4883f9 Merge 'arm-soc-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/soc/soc.git (arm/fixes)
+e02afdabb472431abd5bb88f54f9a89062e3d6f0 Merge 'net' from https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net.git (main)
+c029a9563f8b2ac786985277b7e3d5cc601b0181 Merge 'iwlwifi' from https://git.kernel.org/pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next.git (fixes)
+8a2b0504ce794f57ca7ce031e9b4c1e70f4cc401 Merge 'sound-asoc-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/broonie/sound.git (for-linus)
+3e30be4230c39ddaef9814827398067dae8b9306 Merge 'regulator-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/broonie/regulator.git (for-linus)
+bc0f52a573d23aa240b1cec639ad8c81ee67eefc Merge 'spi-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/broonie/spi.git (for-linus)
+6f8bedb14ee980b54e5c651c690a9f25712a981d Merge 'usb-serial-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/johan/usb-serial.git (usb-linus)
+c60ef78ebffa4787500b27889a1403c34ff117a3 Merge 'iio-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/jic23/iio.git (fixes-togreg)
+c56b77b6e5d5fa0966b629371954cdc00c5962a2 Merge 'counter-current' from https://git.kernel.org/pub/scm/linux/kernel/git/wbg/counter.git (counter-current)
+26dccb7c0537404d8f35f017c0219ec39ed59b7e Merge 'input-current' from https://git.kernel.org/pub/scm/linux/kernel/git/dtor/input.git (for-linus)
+5d98e2efe30ebaa8c7beb319e6de58f06985dc35 Merge 'libcrypto-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux.git (libcrypto-fixes)
+3f55791eed14b7099e9a5e67821009b534b46189 Merge 'tegra-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/tegra/linux.git (fixes)
+650fa16c8d5457951a0b92b299e2aad19c407e6f Merge 'samsung-krzk-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git (fixes)
+d45406d7708bd4784f50c8b41efee2226a35b945 Merge 'nfc-fixes' from https://codeberg.org/linux-nfc/linux.git (for-linus)
+e774f379fd0bb424baff9dba50aea3b9cc9602a7 Merge 'mm-nonmm-hotfixes-unstable' from https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm (mm-nonmm-hotfixes-unstable)
+7aef229efca75f0a6a8eb0545724da6a64eda1c1 Merge 'drm-tip-fixes' from https://gitlab.freedesktop.org/drm/tip.git (drm-for-linux-next-fixes)
+
+--===============7251780845401887662==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-488e66ded949-daf49089b761.txt
+
+2ee154cee442f7f24ec587ce421d5b5a0d771875 mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork
+147bd5b8d575b786a917bb3b6f4e36cdb03d4728 mm: support PFN remap mmap actions on nommu
+c9a03adb8216e1223aa024b67808e8e81a7aaeec mm/mprotect: do not add error to page count on page table alloc failure
+18b6d86bbacb931ff114849127f1efee3a5b9f57 fs/proc/task_mmu: stop PAGEMAP_SCAN walk on partial hugetlb page
+805e6804ba466cd7683880656a9321a22d5b6562 mm/mlock: cap mlock_count at 1 for batched mlocks
+19c8ccfeb3c68eb91a22a4967bab7bf0a10946b2 mm/mlock: don't mlock ZONE_DEVICE folios
+520fb697875348aa9436e1a7b93bd87c462521ce mm/madvise: don't hold zapped pages over a uffd wait
+daee94ec8ad54eb86fbf6a5b6bcdb18b7ba8ea9f mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal
+31c1c9bfdbc2aabb44cbe5b09857a6d5e1bf041c mm/damon/sysfs: skip registration if DAMON core init fails
+3836b82b76de051f01732087e9cc52b61d72fe3f MAINTAINERS: add Harry as reviewer for the page allocator
+2c89790cafc459990584d75e599fe2272cc68751 MAINTAINERS: add Harry as reviewer for memcg
+d314b80eef88662e955c2a7f7379cce7e44f84c6 mm, memcg: memcg is tracking changes through a dedictated git tree
+a8828f8f9aaa8c26dc4ceba8b42649ca65a54760 mm/damon/paddr: prevent address wrap in pageout walks
+fa55d2824b78cbee76fdde81609f5f3592207f56 mm/damon/paddr: prevent address wrap in LRU action walks
+663c5cf6e577f5b3b23a780b7e024bc5618162e4 mm/damon/paddr: prevent address wrap in migration walks
+fbb2a2976f49ac9426ee6ac48b8007a9bdcec266 mm/damon/paddr: prevent address wrap in stat walks
+090dd81fa082a29ac9597373793a8d7ac4ebec68 mm/vmalloc: bail out if in softirq context
+221a9ed3c8f68c218327bf89c017fa669bde25d0 .mailmap: add entry for Kavita Kavita
+870716f929656616c2cf4ec8be0aa9fe4aceb46f mailmap: map all Icenowy Zheng's mail addresses
+8d299178e9066ac56039b49292cc9429b12ed134 mailmap: add entries for PJ Waskiewicz
+ec388a3c4689febac937d723871cfbdd1a143e08 oom: oom patches will be routed through a git tree
+dc513b992f7a7370eb61ff27f0a2986313dc3b80 mm/swap: skip swap areas without a block device for hibernation
+84fecb0cd0391ab5bdf6cdcdf2f8ec51b0eb9002 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
+a04e98c214a60814edcb9ced412794d8131a1c05 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+a3e0c0ad3f2c32b2d7b2de9e842af8aa6a7dfc58 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+51adca70da2ce6ddc034e30e62c1df0fb3425dd9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
+956cf4231bb7f5a78b327130a9bb6949180f32dd Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+13aa4138ee54020861013dfb33c6e5ea65cac1da Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+a7b3ed227d0cd3c26562a3fd8d0c19abb7f4029b Merge 'mm-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git (for-next-fixes)
+5c9d980afb23bbbfe4098a36a76636dbc4ad4f20 Merge 'mm-nonmm-hotfixes-unstable' from https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm (mm-nonmm-hotfixes-unstable)
+0d8ce334fdc72e3f2dc88ff94e3c3ebe1daa3622 Merge 'mm' from https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git (for-next)
+7db120b1d742ba946b108b74d477bcca04e11b7a Merge 'mm-nonmm-unstable' from https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm (mm-nonmm-unstable)
+76ba88792726014216c5c1572ecb39c28a069f5f Merge 'drivers-memory' from https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux-mem-ctrl.git (for-next)
+bb1720e5a0ff3eb49e4192c7628a9f503a3f0a5d Merge 'liveupdate' from https://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux.git (next)
+3a6443712ddd5882045cf2e7cfc7b8d32dd77dde Merge 'dmaengine' from https://git.kernel.org/pub/scm/linux/kernel/git/vkoul/dmaengine.git (next)
+daf49089b7612d01315274d809a4edb9f065a8c5 Merge 'pagemap-headers' from git://git.infradead.org/users/willy/pagecache.git (headers)
+
+--===============7251780845401887662==--
