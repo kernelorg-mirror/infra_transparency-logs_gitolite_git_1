@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4624860628579473169=="
+Content-Type: multipart/mixed; boundary="===============7112697290728288879=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Fri, 25 Dec 2026 22:48:14 -0000
-Message-Id: <179823889422.982205.7900973407457826793@gitolite.kernel.org>
+Date: Fri, 25 Dec 2026 22:48:16 -0000
+Message-Id: <179823889666.982288.17676378885479564450@gitolite.kernel.org>
 
---===============4624860628579473169==
+--===============7112697290728288879==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-fixes
+  - ref: refs/heads/i2c/i2c-fixes-2
     old: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
-    new: 10810086dca85c9193a4dd5465615f7c30eff784
-    log: revlist-87b69755cfd3-10810086dca8.txt
+    new: e29f2386c625c57de7def205d274974281687542
+    log: revlist-87b69755cfd3-e29f2386c625.txt
 
---===============4624860628579473169==
+--===============7112697290728288879==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-87b69755cfd3-10810086dca8.txt
+Content-Disposition: attachment; filename=revlist-87b69755cfd3-e29f2386c625.txt
 
-117c2ebf910e2a5461839b0a7dad0457370e27e0 hwmon: (pmbus/max20730) use 4-argument i2c_smbus_read_block_data()
 db5f606476539d3e725a625d90184d50fef8987d hwmon: (pmbus/mp5920) use 4-argument i2c_smbus_read_block_data()
 f55a84456a04db489c1014001f0f2618b2aeae21 hwmon: (pmbus/pim4328) use 4-argument i2c_smbus_read_block_data()
 752bbe153e85790a291276e0bcfca70567686c7d hwmon: (pmbus) use 4-argument i2c_smbus_read_block_data()
@@ -1050,5 +1049,6 @@ f513a7313c11351a0115f7e618c75c819ae576b1 Merge tag 'mtd/for-7.5' of git://git.ke
 c742a59363fba2ef3928a97666b22cc0edc132c6 Merge tag 'cxl-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/cxl/cxl
 fe170b1a7daad1432c56b296415ea9ddbea44ce7 Merge tag 'libnvdimm-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/nvdimm/nvdimm
 10810086dca85c9193a4dd5465615f7c30eff784 Merge tag 'i2c-7.5-part1' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
+e29f2386c625c57de7def205d274974281687542 i2c: mlxbf: Fix master GW corruption from unmasked SMBus flags
 
---===============4624860628579473169==--
+--===============7112697290728288879==--
