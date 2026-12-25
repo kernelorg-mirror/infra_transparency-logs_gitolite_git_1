@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 25 Dec 2026 00:43:29 -0000
-Message-Id: <179815940957.273331.17530843502257628453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
+Date: Fri, 25 Dec 2026 00:46:49 -0000
+Message-Id: <179815960947.276232.178510373420756471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
-user: jwboyer
+repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
+user: linkinjeon
 changes:
-  - ref: refs/notes/signatures/tar
-    old: de154ec1a606ba96725d9c95cb025f7b898ea72d
-    new: 23bd67dbf56b94c4d24011b2aad31ddf609c57e8
+  - ref: refs/heads/ntfs-next
+    old: 39f4523cbdc8f1480575ca7e4cb702adcc612620
+    new: 0618f15b7787f81c6082ae0f1e802f357ef42ad1
     log: |
-         23bd67dbf56b94c4d24011b2aad31ddf609c57e8 Notes added by 'git notes add'
+         d2e33af3e3b9fca5823355cbe8273367190db83d ntfs: accept old mapping pairs in an attribute that ntfs3 emptied
+         0618f15b7787f81c6082ae0f1e802f357ef42ad1 ntfs: accept $BadClus:$Bad covering the last partial cluster
          
