@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Fri, 25 Dec 2026 22:01:49 -0000
-Message-Id: <179823610928.957976.10474201331255659491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 25 Dec 2026 22:25:53 -0000
+Message-Id: <179823755398.971040.8007265332601724786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
-  - ref: refs/heads/i2c/i2c-next-2
-    old: 6a8e09ec6f5b08ea235af9b1d106212d919b3b37
-    new: c890d765ac4c43fae0c0b412e3dde1a58ecef3fe
+  - ref: refs/heads/master
+    old: ceb1e260a47c3308a40056202350922546e1ca38
+    new: 56908054c73e57ee8bd1f3c1c1bc0c14b6f48ded
     log: |
-         c890d765ac4c43fae0c0b412e3dde1a58ecef3fe i2c: hisi: Add I2C bus recovery support
+         56908054c73e57ee8bd1f3c1c1bc0c14b6f48ded Fixes for all trees
          
