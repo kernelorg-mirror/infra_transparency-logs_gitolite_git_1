@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Fri, 25 Dec 2026 21:12:02 -0000
-Message-Id: <179823312295.931130.69555927372819681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
+Date: Fri, 25 Dec 2026 21:31:41 -0000
+Message-Id: <179823430147.941641.2563160798256675482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
-user: klassert
+repo: pub/scm/linux/kernel/git/andi.shyti/linux
+user: andi.shyti
 changes:
-  - ref: refs/heads/ipsec-next-eesp-v8
-    old: 311d0fc4a86fa7159fef82898510c28afe0512e8
-    new: 72ae548cddf3e005dbf71827c78c00c17a09e4f8
+  - ref: refs/heads/i2c/i2c-2
+    old: f515d85110eb6c9c5a99731928bf6d04e73eace0
+    new: 6a8e09ec6f5b08ea235af9b1d106212d919b3b37
     log: |
-         72ae548cddf3e005dbf71827c78c00c17a09e4f8 eesp: add GRO support
+         6a8e09ec6f5b08ea235af9b1d106212d919b3b37 dt-bindings: i2c: i2c-cbus-gpio: Convert to DT schema
          
