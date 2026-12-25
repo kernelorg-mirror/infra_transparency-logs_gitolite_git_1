@@ -1,38 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============6704149648270853681=="
+Content-Type: multipart/mixed; boundary="===============4911105387513118219=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-next
-Date: Fri, 25 Dec 2026 05:14:45 -0000
-Message-Id: <179817568535.424966.3611649592078942610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linus-next
+Date: Fri, 25 Dec 2026 05:14:48 -0000
+Message-Id: <179817568889.425078.17510475249317996046@gitolite.kernel.org>
 
---===============6704149648270853681==
+--===============4911105387513118219==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sashal/linux-next
+repo: pub/scm/linux/kernel/git/sashal/linus-next
 user: sashal
 changes:
-  - ref: refs/heads/all-next
+  - ref: refs/heads/linus-next
     old: 1d93f60ecc9dc90ac46236f7dae9667b1a65b5f5
     new: a93cbe4f00c63a2027bba6021f1e1fbf47ed3e2b
     log: revlist-1d93f60ecc9d-a93cbe4f00c6.txt
-  - ref: refs/heads/fs-next
-    old: b944bc674e9f5d2139d2f1a2eb30d25700f4d16f
-    new: 4e998227284cf46edc1902b103fc784f329be625
-    log: revlist-b944bc674e9f-4e998227284c.txt
-  - ref: refs/heads/input-next
-    old: 75df0f9a9b4e29dc43bf22b117a7fcb5bb4077f2
-    new: 20f9d5b51d2b322106cc9fd10db61023cbf6361c
-    log: |
-         f693165e46d1e437381fbaac627144ec526cbda5 dt-bindings: input: syna,rmi4: Allow wakeup-source
-         3bfda387372dbf0fb6aca8d59d1dc16eab36c874 Input: synaptics-rmi4 - keep supplies on in suspend if wakeup is enabled
-         20f9d5b51d2b322106cc9fd10db61023cbf6361c Merge 'input' from https://git.kernel.org/pub/scm/linux/kernel/git/dtor/input.git (next)
-         
 
---===============6704149648270853681==
+--===============4911105387513118219==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -107,31 +95,4 @@ dee8b5e7a73aefe5f9191969d3f7c4b45bb568ad Merge branch 'tracing-next' into all-ne
 42f68246d37be78fcdb0bbc88f032b6f014d11c6 Merge branch 'wireless-next' into all-next
 a93cbe4f00c63a2027bba6021f1e1fbf47ed3e2b Add merge report for 2026-12-25 (3 interventions)
 
---===============6704149648270853681==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-b944bc674e9f-4e998227284c.txt
-
-befa16242b8f03535d3341d842eb2736e82b281e ntfs: validate index entry node flags and VCN bounds
-aa7733f24f0bd5235de88cbabb1b99bc356e62dc ntfs: remove the extents when collapse range frees all clusters
-d1245691d9dbf6e3c596f67a4c47f1800d0af0af ntfs: validate collation rule of view indexes
-9c4ec93ac577020748b969f3c3d2ce96f78f3630 ntfs: fix mft_zone_multiplier being rejected on first mount
-f263e43a392545e85a5ac0236fc15d09e5ad1bbd Merge 'ext4-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/tytso/ext4.git (fixes)
-541b20138209ab3f08d825354f42b5d1c9ddfd69 Merge 'btrfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git (next-fixes)
-734dfa876c285e364154d2e2ed941841e736f04b Merge 'vfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git (fixes)
-bd138007c0a722bc96baa8cc5ba19d777419713d Merge 'overlayfs-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/overlayfs/vfs.git (ovl-fixes)
-2030179dc1406b2080add90a2d9845ca02d557d6 Merge 'btrfs' from https://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux.git (for-next)
-7b5c24f869a96f03c7bf6e7502f4a096411401f9 Merge 'ceph' from https://github.com/ceph/ceph-client.git (master)
-5c5f349aeb42f204911fd27f823c7808d61e8231 Merge 'ecryptfs' from https://git.kernel.org/pub/scm/linux/kernel/git/tyhicks/ecryptfs.git (next)
-1fd32707c4e33c1097829dcdd23b4611f37e86e5 Merge 'exfat' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat.git (dev)
-c73bdb746b10f3703ab010d9549cb12e503fa116 Merge 'ext3' from https://git.kernel.org/pub/scm/linux/kernel/git/jack/linux-fs.git (for_next)
-1e49fa3f037923b901cd71d5e6f871eea41a2bd0 Merge 'f2fs' from https://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs.git (dev)
-3f73832edc622a5a279e69cfe5d1df9f33e29445 Merge 'ksmbd' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb.git (ksmbd-for-next)
-6e84d152ad6a1070962783b3525c94dedce97552 Merge 'ntfs' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs.git (ntfs-next)
-47b85868b01c6328fff41702cb46d9c41ce3720a Merge 'ntfs3' from https://github.com/Paragon-Software-Group/linux-ntfs3.git (master)
-0f4eac8e10ceeecd1d5fd0c63caa5df458be74a4 Merge 'v9fs' from https://github.com/martinetd/linux (9p-next)
-f8acd9ceeaaa9b6a50b8f0e9a19eb39bb92ad842 Merge 'vfs-brauner' from https://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs.git (vfs.all)
-4e998227284cf46edc1902b103fc784f329be625 Merge 'vfs' from https://git.kernel.org/pub/scm/linux/kernel/git/viro/vfs.git (for-next)
-
---===============6704149648270853681==--
+--===============4911105387513118219==--
