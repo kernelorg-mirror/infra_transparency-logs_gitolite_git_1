@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0188775637050093977=="
+Content-Type: multipart/mixed; boundary="===============7399440370841025833=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Fri, 25 Dec 2026 21:07:21 -0000
-Message-Id: <179823284116.927996.8895733146126529828@gitolite.kernel.org>
+Date: Fri, 25 Dec 2026 21:07:22 -0000
+Message-Id: <179823284270.928148.9552181481396603016@gitolite.kernel.org>
 
---===============0188775637050093977==
+--===============7399440370841025833==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,18 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/mm-for-next-fixes
-    old: fae6ed06132af15e63fb8bc586119f92d60e497a
-    new: 13aa4138ee54020861013dfb33c6e5ea65cac1da
-    log: revlist-fae6ed06132a-13aa4138ee54.txt
+  - ref: refs/heads/mm-for-next
+    old: da16f4b85218d73125e188c66f51a6af79a0bda3
+    new: 51adca70da2ce6ddc034e30e62c1df0fb3425dd9
+    log: revlist-da16f4b85218-51adca70da2c.txt
 
---===============0188775637050093977==
+--===============7399440370841025833==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fae6ed06132a-13aa4138ee54.txt
+Content-Disposition: attachment; filename=revlist-da16f4b85218-51adca70da2c.txt
 
-5526b90b4f3b35c52f808ef462919c874f53673b perf bpf-filter: Fix bpf_link leak by using PERF_EVENT_IOC_SET_BPF
 fa24f871aa15441dc509b2642318b82d7f5bbf0d ipmi: ssif_bmc: Fix response loss on empty read polling
 1a7ea952d5f17dc59c9efb4fd7d06fda090dbdab s390/sae: Prepare handling host interrupts during SAE execution
 36671d962bc716c3e15281a933d0a2723a8ec648 s390/sae: Add sae_entry and sae_exit symbols
@@ -1048,7 +1047,8 @@ fbb2a2976f49ac9426ee6ac48b8007a9bdcec266 mm/damon/paddr: prevent address wrap in
 ec388a3c4689febac937d723871cfbdd1a143e08 oom: oom patches will be routed through a git tree
 dc513b992f7a7370eb61ff27f0a2986313dc3b80 mm/swap: skip swap areas without a block device for hibernation
 84fecb0cd0391ab5bdf6cdcdf2f8ec51b0eb9002 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
-956cf4231bb7f5a78b327130a9bb6949180f32dd Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
-13aa4138ee54020861013dfb33c6e5ea65cac1da Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+a04e98c214a60814edcb9ced412794d8131a1c05 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+a3e0c0ad3f2c32b2d7b2de9e842af8aa6a7dfc58 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+51adca70da2ce6ddc034e30e62c1df0fb3425dd9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
 
---===============0188775637050093977==--
+--===============7399440370841025833==--
