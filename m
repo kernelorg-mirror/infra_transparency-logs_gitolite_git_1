@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
-Date: Sat, 26 Dec 2026 16:30:43 -0000
-Message-Id: <179830264383.1549237.2837558685079405321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Sat, 26 Dec 2026 17:45:49 -0000
+Message-Id: <179830714979.1588288.3001734430958153514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/i3c/linux
-user: abelloni
+repo: pub/scm/linux/kernel/git/hyperv/linux
+user: hamza
 changes:
-  - ref: refs/heads/i3c/next
-    old: 4fdd9e7d00509d3916f005f1d465763627a60ec2
-    new: 8704e453a7451fd290345f9f3e0f53cfbf638718
-    log: |
-         8704e453a7451fd290345f9f3e0f53cfbf638718 i3c: Make bus rate constants unsigned long
-         
+  - ref: refs/tags/dv.20251119
+    old: 7bfe3b8ea6e30437e01fcb8e4f56ef6e4d986d0f
+    new: 0000000000000000000000000000000000000000
