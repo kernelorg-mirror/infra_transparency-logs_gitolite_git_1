@@ -1,26 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Sat, 26 Dec 2026 23:26:32 -0000
-Message-Id: <179832759223.1769849.2464110875167089648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sat, 26 Dec 2026 23:26:38 -0000
+Message-Id: <179832759835.1769951.14319367214566094668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/for-next
-    old: b485422bd3fe66b94f45f920e506f96eed2ca79f
-    new: 571defaebb22d0843c0ee98eb3080b10bf35d311
+  - ref: refs/heads/main
+    old: d1073e098336e9e00a8621ca7b39ea029e87bc31
+    new: a2d966927fb203ab521aa99103e1a984a41820b4
     log: |
-         757af928ff20df438be1a60cccac9232e6f5a777 io_uring/net: require IOSQE_BUFFER_SELECT for IORING_RECVSEND_BUNDLE
-         571defaebb22d0843c0ee98eb3080b10bf35d311 Merge branch 'io_uring-7.5' into for-next
-         
-  - ref: refs/heads/io_uring-7.5
-    old: e4274a98e393384aa4d56c063b6acd31389fe97f
-    new: 757af928ff20df438be1a60cccac9232e6f5a777
-    log: |
-         757af928ff20df438be1a60cccac9232e6f5a777 io_uring/net: require IOSQE_BUFFER_SELECT for IORING_RECVSEND_BUNDLE
+         87e599b26e19ab28f59c57860922769e71c99515 ice: clear stale rate_node pointers in ice_tear_down_devlink_rate_tree()
+         4e6860454183bb75feeaf8960075531d1c744108 ice: don't block on locks in ice_tear_down_devlink_rate_tree()
+         a2d966927fb203ab521aa99103e1a984a41820b4 Merge branch 'ice-fix-devlink-rate-tree-teardown-from-dcb-mqprio'
          
