@@ -1,43 +1,30 @@
-Content-Type: multipart/mixed; boundary="===============3707076462277562918=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linus-next
-Date: Sat, 26 Dec 2026 01:10:39 -0000
-Message-Id: <179824743907.1058647.15355818064578035468@gitolite.kernel.org>
-
---===============3707076462277562918==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Sat, 26 Dec 2026 04:17:51 -0000
+Message-Id: <179825867116.1158191.4850036714225179786@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sashal/linus-next
-user: sashal
+repo: pub/scm/linux/kernel/git/axboe/linux
+user: axboe
 changes:
-  - ref: refs/heads/linus-next
-    old: f8fced510d7009444a1584276b043fb6201867b8
-    new: a49b95bba18dd86b45d55596c10d3c67cd9f99b2
-    log: revlist-f8fced510d70-a49b95bba18d.txt
-
---===============3707076462277562918==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f8fced510d70-a49b95bba18d.txt
-
-e29f2386c625c57de7def205d274974281687542 i2c: mlxbf: Fix master GW corruption from unmasked SMBus flags
-49bb47cc895a53ebcc71d227dec2947ba01ab6e1 Merge branch 'i2c/i2c-fixes' into i2c/i2c-next
-77633aa6d1cdda99a1279d2697a6c525937a5b56 ksmbd: use str_enabled_disabled() for RDMA encryption status
-7e1c2e1c17659d6ad39e9145d073f725b354256b Merge 'i2c-andi-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux.git (i2c/i2c-fixes)
-c1b9ebe6a8fb0b0b394de1205a5a9f4543d45bb1 Merge 'i2c-andi' from https://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux.git (i2c/i2c-next)
-1cb09e3569564fe3d4e5eae99e9d19fe1ccf2251 Merge 'ksmbd' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb.git (ksmbd-for-next)
-66adeb69477ccc86a3dacaffbd1c20c3deffeb35 Merge 'ksmbd' from https://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb.git (ksmbd-for-next)
-196b4f7839bfef4c93c3e4a17e21aa4effe918d2 Merge 'i2c-andi-fixes' from https://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux.git (i2c/i2c-fixes)
-7c5dc1d87ce9a0b793c58649679b7eaaa01d43f2 Merge branch 'bus-next' into all-next
-c86992b2347127864d396fe13d044d00c0cdbdbe Merge branch 'fixes-next' into all-next
-85c9e6d2ce9589166593348c167f4fff19709ee8 Merge branch 'fs-next' into all-next
-0524e2bb00da9a1488175a58bbffc911b6437437 Merge branch 'net-next' into all-next
-a49b95bba18dd86b45d55596c10d3c67cd9f99b2 Add merge report for 2026-12-26 (0 interventions)
-
---===============3707076462277562918==--
+  - ref: refs/heads/for-next
+    old: 16fe2ed4af0fd09d033ebe1a07f4160ad72881e3
+    new: b1a2b6b9e475f256f3b9d0946e26888047519f11
+    log: |
+         6a3c25e545e481f632ea564c2e7a7fb4848e9c8b io_uring/msg_ring: don't pass IORING_CQE_F_32 to CQE32 rings
+         b8d0f9b9c426a4a647e4292f1ac5c79f8f5d0244 io_uring: don't get stuck on a 32b CQE in a 2 entry CQE_MIXED ring
+         d59d080b706162750e685b1c94bbedec2396fed7 io_uring/timeout: post the CQE before starting the next link
+         b1a2b6b9e475f256f3b9d0946e26888047519f11 Merge branch 'io_uring-7.5' into for-next
+         
+  - ref: refs/heads/io_uring-7.5
+    old: 2ea6d3a374a4c1636e951c596c160a267ada1ef7
+    new: d59d080b706162750e685b1c94bbedec2396fed7
+    log: |
+         6a3c25e545e481f632ea564c2e7a7fb4848e9c8b io_uring/msg_ring: don't pass IORING_CQE_F_32 to CQE32 rings
+         b8d0f9b9c426a4a647e4292f1ac5c79f8f5d0244 io_uring: don't get stuck on a 32b CQE in a 2 entry CQE_MIXED ring
+         d59d080b706162750e685b1c94bbedec2396fed7 io_uring/timeout: post the CQE before starting the next link
+         
