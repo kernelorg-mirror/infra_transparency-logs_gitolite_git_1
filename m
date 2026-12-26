@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sat, 26 Dec 2026 23:23:28 -0000
-Message-Id: <179832740846.1767407.17330665955565831551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sat, 26 Dec 2026 23:25:32 -0000
+Message-Id: <179832753253.1769519.10097048843793468773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/master
-    old: 796eed0e08f6496ad944422109b7a9bacf8f7b05
-    new: 16f335abf71a3ffb8c5e241d2e695514b04b4846
+  - ref: refs/heads/main
+    old: d5d4de7f1c2d3e1405f6738b6455fbcbc47bf338
+    new: d1073e098336e9e00a8621ca7b39ea029e87bc31
     log: |
-         fafa2b56fce5ea6880f4d32eddfe6f50b5c3d3cb cap_extint: fail closed on NULL and oversized external sets
-         264a79eb018aefc86d1ccbd1512bd6b05d1c7e71 cap_extint: check oversized set before cap_init (no leak)
-         16f335abf71a3ffb8c5e241d2e695514b04b4846 cap_test: cover cap_copy_int NULL and oversized external sets
+         963f19e64c4a45f363f0c822dc83988d8ae80bab ptp: Annotate lockless max_vclocks reads and updates with READ_ONCE()/WRITE_ONCE()
+         d1073e098336e9e00a8621ca7b39ea029e87bc31 octeontx2-pf: Fix unlock of unheld mbox lock in VF VLAN setting
          
