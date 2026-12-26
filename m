@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sat, 26 Dec 2026 23:27:03 -0000
-Message-Id: <179832762353.1770197.11146005806445868490@gitolite.kernel.org>
+Date: Sat, 26 Dec 2026 23:28:13 -0000
+Message-Id: <179832769385.1770629.3503157925897663508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: a2d966927fb203ab521aa99103e1a984a41820b4
-    new: fa3fe4f8b22e2cb8b1e3b53e54f4fb6b4566ad02
+    old: fa3fe4f8b22e2cb8b1e3b53e54f4fb6b4566ad02
+    new: cd0241bce9a27f7a1fce3ba50c6b03fea443d1ba
     log: |
-         fa3fe4f8b22e2cb8b1e3b53e54f4fb6b4566ad02 net/smc: keep the read of the urgent byte inside the RMB
+         cd0241bce9a27f7a1fce3ba50c6b03fea443d1ba net: marvell: prestera: Fix double destruction of FIB hash tables
          
