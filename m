@@ -1,16 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Sat, 26 Dec 2026 19:52:42 -0000
-Message-Id: <179831476217.1655323.3957540262010838713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Sat, 26 Dec 2026 20:44:49 -0000
+Message-Id: <179831788974.1681758.8449486529687079624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/andi.shyti/linux
-user: andi.shyti
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/tags/i2c-7.5-part2
-    old: 0000000000000000000000000000000000000000
-    new: a2e5d88a3b80b9e4479682704a1a0effc5139823
+  - ref: refs/heads/master
+    old: c0f3c7a2380967b870b847add421c7cf2daeb7ad
+    new: ffedef104fd5d7b95e663a4c7af514b0845db779
+    log: |
+         3cc171f311ff324452e187bfd1f3a154ed70ba9e setcap: fail -v when file capabilities can't be read
+         ffedef104fd5d7b95e663a4c7af514b0845db779 Recognize more strict comparisons of capabilities with setcap -v.
+         
