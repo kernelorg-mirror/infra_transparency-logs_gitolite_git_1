@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Sun, 27 Dec 2026 08:52:28 -0000
-Message-Id: <179836154818.2069163.11430777576547560969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sun, 27 Dec 2026 10:21:40 -0000
+Message-Id: <179836690010.2115743.11631420060695753741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-user: egrumbach
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: xiang
 changes:
-  - ref: refs/heads/master
-    old: 7f248960f095bd2b1f85a4331c078f5fc50423e5
-    new: c8d046698b51437e393f75dbf45cb27a72455274
+  - ref: refs/heads/experimental
+    old: 84af3c8d5ddb7208472ec17cd3287563cf669cc3
+    new: 61dd6e414a89f69b6b55a16a47545f42066b906c
     log: |
-         c8d046698b51437e393f75dbf45cb27a72455274 [BUGFIX] wifi: iwlwifi: mvm: don't sync RX queues on a stopped device
+         61dd6e414a89f69b6b55a16a47545f42066b906c erofs-utils: lib: hide older layers below non-directory entries
          
