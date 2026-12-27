@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sun, 27 Dec 2026 21:26:01 -0000
-Message-Id: <179840676175.2465863.11673161779020738122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Sun, 27 Dec 2026 21:39:55 -0000
+Message-Id: <179840759559.2471923.16183228952612014609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/master
-    old: e19b59d14aa9ff4b5af816cdca092cc8fe9bcf16
-    new: 404b2a539dcdeba07d9950cbd3332f033be6f533
+  - ref: refs/heads/ksmbd-for-next
+    old: 77633aa6d1cdda99a1279d2697a6c525937a5b56
+    new: 5e79ab209b4bddb2b75a16b4591e24d759a0387d
     log: |
-         404b2a539dcdeba07d9950cbd3332f033be6f533 cap_set_file: do not block opening a FIFO
+         5e79ab209b4bddb2b75a16b4591e24d759a0387d smb: smbdirect: size send queues for RDMA I/O without MRs
          
