@@ -1,20 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Sun, 27 Dec 2026 10:55:32 -0000
-Message-Id: <179836893211.2133840.8374030230338391076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/mm
+Date: Sun, 27 Dec 2026 11:10:38 -0000
+Message-Id: <179836983895.2141815.14101125793771061555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-user: egtvedt
+repo: pub/scm/linux/kernel/git/akpm/mm
+user: akpm
 changes:
-  - ref: refs/heads/avr32-cleanup
-    old: 834b02fbd82ebe9c2e65d69f2923ae240677bd2a
-    new: 206c906eda19b6449c3eece88372d598714e1423
-    log: |
-         c75685dfca41850f1d5f6992889cb5f44dbe95c6 net:cadence: remove bitfields only used by AVR32
-         206c906eda19b6449c3eece88372d598714e1423 sound:atmel: remove comment about non-existing AVR32 architecture
-         
+  - ref: refs/tags/mm-everything-2026-10-27-01-38
+    old: c10f4d1e9bd4424bade63f87184d5824aa1f2aa7
+    new: 0000000000000000000000000000000000000000
