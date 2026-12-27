@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6113947002806804565=="
+Content-Type: multipart/mixed; boundary="===============1329089307407288821=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
-Date: Sun, 27 Dec 2026 22:35:27 -0000
-Message-Id: <179841092757.2502534.10637684716228758328@gitolite.kernel.org>
+Date: Sun, 27 Dec 2026 22:35:33 -0000
+Message-Id: <179841093392.2502637.15522340207761484660@gitolite.kernel.org>
 
---===============6113947002806804565==
+--===============1329089307407288821==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/driver-core/driver-core
 user: dakr
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 35eaa53af173f9a52366eecf53205906e6e7415c
+  - ref: refs/heads/driver-core-linus
+    old: aebb7274476403040d582c61478df8f4a7bf9cd3
     new: f2ff61f518c31c511059a2891418024190ad34ae
-    log: revlist-35eaa53af173-f2ff61f518c3.txt
+    log: revlist-aebb72744764-f2ff61f518c3.txt
 
---===============6113947002806804565==
+--===============1329089307407288821==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-35eaa53af173-f2ff61f518c3.txt
+Content-Disposition: attachment; filename=revlist-aebb72744764-f2ff61f518c3.txt
 
 616bb446d4e8801e5c2b17d2bcd5c252a11287c4 hwmon: (abituguru3) Use 64-bit jiffies for update timestamp
 a9fdc4c78234ce290ad854a2ddda36c179032429 hwmon: (acpi_power_meter) Use ktime for sensor sampling interval
@@ -1051,4 +1051,4 @@ fe170b1a7daad1432c56b296415ea9ddbea44ce7 Merge tag 'libnvdimm-for-7.5' of git://
 3850b2126add4333cb73b1db02984c549b1b850c Merge tag 'devicetree-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/robh/linux
 f2ff61f518c31c511059a2891418024190ad34ae Merge tag 'driver-core-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/driver-core/driver-core
 
---===============6113947002806804565==--
+--===============1329089307407288821==--
