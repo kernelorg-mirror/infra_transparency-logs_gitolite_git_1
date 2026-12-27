@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1329089307407288821=="
+Content-Type: multipart/mixed; boundary="===============2152678703031181990=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
-Date: Sun, 27 Dec 2026 22:35:33 -0000
-Message-Id: <179841093392.2502637.15522340207761484660@gitolite.kernel.org>
+Date: Sun, 27 Dec 2026 22:35:40 -0000
+Message-Id: <179841094004.2502716.16690608359899816232@gitolite.kernel.org>
 
---===============1329089307407288821==
+--===============2152678703031181990==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/driver-core/driver-core
 user: dakr
 changes:
-  - ref: refs/heads/driver-core-linus
+  - ref: refs/heads/main
     old: aebb7274476403040d582c61478df8f4a7bf9cd3
     new: f2ff61f518c31c511059a2891418024190ad34ae
     log: revlist-aebb72744764-f2ff61f518c3.txt
 
---===============1329089307407288821==
+--===============2152678703031181990==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1051,4 +1051,4 @@ fe170b1a7daad1432c56b296415ea9ddbea44ce7 Merge tag 'libnvdimm-for-7.5' of git://
 3850b2126add4333cb73b1db02984c549b1b850c Merge tag 'devicetree-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/robh/linux
 f2ff61f518c31c511059a2891418024190ad34ae Merge tag 'driver-core-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/driver-core/driver-core
 
---===============1329089307407288821==--
+--===============2152678703031181990==--
