@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 27 Dec 2026 17:51:11 -0000
-Message-Id: <179839387184.2352627.8763657292365008523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Sun, 27 Dec 2026 18:34:06 -0000
+Message-Id: <179839644675.2373943.12601925697998239876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
-user: deller
+repo: pub/scm/linux/kernel/git/broonie/regulator
+user: broonie
 changes:
-  - ref: refs/tags/parisc-for-7.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8ea824af16e1b42c56623ec3b42d2b4a86480a17
+  - ref: refs/heads/for-7.5
+    old: 25fb50b66bccffb9d5fa72a8c6a9affa375d7cdb
+    new: f2f1193e9868c7b178babe0823c2d4456d2f87c3
+    log: |
+         f2f1193e9868c7b178babe0823c2d4456d2f87c3 regulator: core: Fix suspend_*_state sysfs output
+         
