@@ -1,26 +1,26 @@
-Content-Type: multipart/mixed; boundary="===============7309430348541059344=="
+Content-Type: multipart/mixed; boundary="===============2804540312532285300=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Sun, 27 Dec 2026 23:41:21 -0000
-Message-Id: <179841488195.2536950.3520740422123044079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Sun, 27 Dec 2026 23:41:53 -0000
+Message-Id: <179841491370.2537244.2840139762053722646@gitolite.kernel.org>
 
---===============7309430348541059344==
+--===============2804540312532285300==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/damon-hack
+  - ref: refs/heads/hack
     old: 568f275daf1d5f96dafed43d4c05e3d0790161dd
     new: 74e78d3f7d09a9d19dd1cb27b9352cbfadd27071
     log: revlist-568f275daf1d-74e78d3f7d09.txt
 
---===============7309430348541059344==
+--===============2804540312532285300==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -47,4 +47,4 @@ a421139077d54499f43f731ce5aa10415cd2ec96 mm/damon: move perf event handling from
 f45ba1cb07492011d6ab8e81dc207c39ba0ba2f0 mm/damon/sysfs: enable/disable cpu cycle sampling
 74e78d3f7d09a9d19dd1cb27b9352cbfadd27071 mm/damon/sysfs: drop __maybe_unused
 
---===============7309430348541059344==--
+--===============2804540312532285300==--
