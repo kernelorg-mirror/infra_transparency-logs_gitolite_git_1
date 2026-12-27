@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0460762067525004325=="
+Content-Type: multipart/mixed; boundary="===============5631810351277665392=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Sun, 27 Dec 2026 06:59:30 -0000
-Message-Id: <179835477058.2009142.16299710680744724347@gitolite.kernel.org>
+Date: Sun, 27 Dec 2026 07:05:20 -0000
+Message-Id: <179835512046.2013846.13374735735905078811@gitolite.kernel.org>
 
---===============0460762067525004325==
+--===============5631810351277665392==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,36 +16,27 @@ repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 user: westeri
 changes:
   - ref: refs/heads/wip
-    old: d49ddcd1190cd4601fe10307af37365c911e04d3
-    new: 017c473f71b611a9f5a83b67368d47d221069305
-    log: revlist-d49ddcd1190c-017c473f71b6.txt
+    old: 017c473f71b611a9f5a83b67368d47d221069305
+    new: 5350261f7f48a67dbf6abc8a8d9654e679be80f2
+    log: revlist-017c473f71b6-5350261f7f48.txt
 
---===============0460762067525004325==
+--===============5631810351277665392==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d49ddcd1190c-017c473f71b6.txt
+Content-Disposition: attachment; filename=revlist-017c473f71b6-5350261f7f48.txt
 
-82be6b5a235bed37c7b59db93065323532d0cb9c thunderbolt: Call usb4_port_retimer_unset_inbound_sbtx() for all retimers
-2657c2c518fc6249154c81e2c1ec3aa75445c144 thunderbolt: debugfs: Initialize margining with tb->lock held
-ca9f883ebc36f14a319a43e20fa7b723d6dcc3c0 thunderbolt: Update XDomain link attributes with tb->lock held
-237c579c41e664ba80607cc41f6ee8e9723bfcd3 thunderbolt: debugfs: Fix deadlock when router is removed
-6d7f8eae8f0e70450a1b8cd891ebc5c262f54fc5 thunderbolt: Do not write vendor defined bits of PCIe adapter
-ba249c66ce8ba958f999a3291b31334ca9db02b7 thunderbolt: Fix deadlock when USB4 port is removed
-afaa9e16f03fd62d78a2070619493b360066312f thunderbolt: Initialize metadata in usb4_switch_nvm_sector_size()
-16109278aae012fc95cce1b74ad95934b3bd9b96 thunderbolt: Expand tracing support for DMA rings
-a387d5010449705348898399a6d4d186bc3a8a0c thunderbolt: debugfs: Add managed attribute
-040aeb69999a3659e2b25f919fe8738021556e21 thunderbolt: Count total number of retimers on the USB4 link
-2742c3ad81e842c380a0461c42ff5419cc66a1ac thunderbolt: Add support for AUX-less Advanced Link Power Management
-c618daa16fea86df5d95a7e2f833ff242f425b1f thunderbolt: Add support for DPTX ranking
-5457c08e8e6268c8e011fd6778f6f0f1f711baba thunderbolt: Resolve PM secondary after CL state support is confirmed
-6f073b1f0fbd7f654017a0d016e30a8b8ab89694 thunderbolt: Enable CL-states for embedded USB4 link
-91d08c7d69cf49a09b147ea888bf70cf0f9bc766 thunderbolt: Add support for BPF
-6585164832abb2178fed4e1cc8cee53772128dc3 thunderbolt: Get rid of tb_port_is_enabled()
-e3ce7b1986109e9382b1713c55d7a5fefd8e34fa thunderbolt: Align USB3 naming with the latest USB4 spec changes
-23b1fc9917394c8effdebc08731a45f4794af132 thunderbolt: Add support for USB3 Gen T tunneling
-7ae2df4186f2aae624897a000250451bd79fbf1e thunderbolt: debugfs: Add USB3 Gen T adapter capability
-c43db7a0e343e99e0c8eb43139ff29615da32bb7 thunderbolt: Add KUnit tests for USB3 Gen T tunneling
-017c473f71b611a9f5a83b67368d47d221069305 thunderbolt: Add support for Preferred Single Data Path DROM entry
+ce544ed554ea119e0a57424cd0137110da7df373 thunderbolt: Count total number of retimers on the USB4 link
+431fc604ef1722d613e6656378223bc9e8149f58 thunderbolt: Add support for AUX-less Advanced Link Power Management
+92b319834c5b3318761636e1d894836aa3310366 thunderbolt: Add support for DPTX ranking
+4bab3a8cc02a25a91bee979d083339dd1a17c707 thunderbolt: Resolve PM secondary after CL state support is confirmed
+e9119aa46c1c67a62c5c06b9e0a6c053cefe4388 thunderbolt: Enable CL-states for embedded USB4 link
+177dcad6a4af6ff64e288b9fec51afdcc0ecb3a5 thunderbolt: Add support for BPF
+c5041c6eff2cdf9bfc79464088c6ab9abbc12133 thunderbolt: Get rid of tb_port_is_enabled()
+0390133504b508de739dae98176bde9c912574bc thunderbolt: Align USB3 naming with the latest USB4 spec changes
+1da289144c39935ebdf74e26ec03a3fc7e81637d thunderbolt: Add support for USB3 Gen T tunneling
+7da19059de4024e7fc7b650780a59eba64b5c069 thunderbolt: debugfs: Add USB3 Gen T adapter capability
+1d5002a6906639d4107460d0246e863a59eb16bc thunderbolt: Add KUnit tests for USB3 Gen T tunneling
+5350261f7f48a67dbf6abc8a8d9654e679be80f2 thunderbolt: Add support for Preferred Single Data Path DROM entry
 
---===============0460762067525004325==--
+--===============5631810351277665392==--
