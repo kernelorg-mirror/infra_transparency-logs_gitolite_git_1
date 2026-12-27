@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Sun, 27 Dec 2026 00:59:17 -0000
-Message-Id: <179833315751.1821250.10294467239399992472@gitolite.kernel.org>
+Date: Sun, 27 Dec 2026 01:17:38 -0000
+Message-Id: <179833425859.1831530.2680343365115234627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,17 +12,17 @@ repo: pub/scm/linux/kernel/git/broonie/ci
 user: broonie
 changes:
   - ref: refs/heads/asoc-7.5
-    old: d7970f83a759ff3eff9172542f86c79c940fdb96
-    new: bee7bfbc39b2936a712c3973b5f784936f897937
+    old: bee7bfbc39b2936a712c3973b5f784936f897937
+    new: bab809c3e0770e3bed494c98da2a36a83a5e1b2e
     log: |
-         007f276441a1840227b68b6394386fabb4cc742f ASoC: ak5558: Wait for register access on runtime resume
-         a8ce1d5af6f423effdfa81e97186955f002bf662 ASoC: rt715-sdca: Fix event generation in gain and switch put
-         fe9b5bad5c7f9d84554c8f4812744c2280863f95 ASoC: codecs: wcd939x: Use gpiod_set_value_cansleep() for the reset GPIO
-         bee7bfbc39b2936a712c3973b5f784936f897937 ASoC: nau8822: Disable the supplies after unregistering the component
+         ec92a4f1439d5b05850ec438306f04333d629daa ASoC: ak4458: Wait for register access after PDN release
+         b691bae6b136255892dd0ab5e64c610f0b760649 ASoC: SOF: sof-client-probes: Fix probe_points debugfs leak on unbind
+         161e0e2061bcea43304eca4dca4bc6378395c5d8 ASoC: aw88395: Fix firmware bin header array overflow
+         bab809c3e0770e3bed494c98da2a36a83a5e1b2e ASoC: fsl-asoc-card: Exclude S20_3LE for S/PDIF
          
-  - ref: refs/heads/regulator-7.5
-    old: 25fb50b66bccffb9d5fa72a8c6a9affa375d7cdb
-    new: f2f1193e9868c7b178babe0823c2d4456d2f87c3
+  - ref: refs/heads/spi-7.5
+    old: 1018f2cf242faa02d8244bb8bd93e976d6287c17
+    new: e3c0d3dc8b1d956e724e45a0a0ba04ea10c4581e
     log: |
-         f2f1193e9868c7b178babe0823c2d4456d2f87c3 regulator: core: Fix suspend_*_state sysfs output
+         e3c0d3dc8b1d956e724e45a0a0ba04ea10c4581e spi: amlogic: spifc-a4: unmap the data buffer before freeing it
          
