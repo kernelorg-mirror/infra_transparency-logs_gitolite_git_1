@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Sun, 27 Dec 2026 23:42:39 -0000
-Message-Id: <179841495943.2537686.15085269798604211783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ukleinek/linux
+Date: Sun, 27 Dec 2026 23:44:06 -0000
+Message-Id: <179841504674.2538020.2294281981741005547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/ukleinek/linux
+user: ukleinek
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: c2048fd43c3d6e53fe1acf99fa1452a000c4a374
-    new: 0fcc51ec70657aee948379604c7bf80ed1fbbcf5
+  - ref: refs/heads/pwm/fixes
+    old: 9fc2e359e62c7ec5712215a280cf4e01eeee3d9c
+    new: b25e4944ccb8445706bfbf5163f8166a51a3fb95
     log: |
-         0fcc51ec70657aee948379604c7bf80ed1fbbcf5 ASoC: tas2781: add ACPI ID TXNW8501 for TAS8501
-         
-  - ref: refs/heads/spi-7.5
-    old: 76ce248ea6ec0d3b3a1d7796bc8cc20d4cd722ce
-    new: d134d81cf0fa17e78e471e65fe0a1900b3de24b7
-    log: |
-         d134d81cf0fa17e78e471e65fe0a1900b3de24b7 spi: imx: Disable interrupts on PIO transfer timeout
+         b25e4944ccb8445706bfbf5163f8166a51a3fb95 pwm: Don't read the chip after dropping the reference in __pwm_put()
          
