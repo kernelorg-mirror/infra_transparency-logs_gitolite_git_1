@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Mon, 28 Dec 2026 10:33:45 -0000
-Message-Id: <179845402598.2886810.7991554801368237918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Mon, 28 Dec 2026 10:39:34 -0000
+Message-Id: <179845437421.2889705.6069603694665593003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
-user: xiang
+repo: pub/scm/linux/kernel/git/mst/vhost
+user: mst
 changes:
-  - ref: refs/heads/experimental
-    old: 61dd6e414a89f69b6b55a16a47545f42066b906c
-    new: 099d7165c027db201575c1518f5a4eaf947b5044
-    log: |
-         099d7165c027db201575c1518f5a4eaf947b5044 erofs-utils: rebuild: size inline xattrs before compressed indexes
-         
+  - ref: refs/tags/for_linus
+    old: 8c3aa1dbcac6454ac9e9038a49c0284db87bd1e7
+    new: da0b82b66b3e353e58feb32f6803e6f1b449aab3
