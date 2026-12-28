@@ -1,39 +1,40 @@
-From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/memcg
-Date: Mon, 28 Dec 2026 13:50:27 -0000
-Message-Id: <179846582788.3053676.7233127090189772694@gitolite.kernel.org>
+Content-Type: multipart/mixed; boundary="===============3438959271532445516=="
 MIME-Version: 1.0
-Content-Type: text/plain; charset="utf-8"
+From: Gitolite <devnull@kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
+Date: Mon, 28 Dec 2026 13:59:02 -0000
+Message-Id: <179846634227.3056997.3348606945528322685@gitolite.kernel.org>
+
+--===============3438959271532445516==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/memcg
-user: mhocko
+repo: pub/scm/linux/kernel/git/cel/linux
+user: cel
 changes:
-  - ref: refs/heads/oom/for-7.5
-    old: 6bf3c301db0ed5e034ddd92b9351afd30fe81d10
-    new: cbb1e2133625794f43836339d0fa8bdf585a943e
-    log: |
-         7949171a5d158e632aa445cae75d72f39cffb359 mm/oom_kill: don't trace the raw value of a kuid_t
-         e2a476ab527c1b00d37ec8ab8803263c4eb3907f memcg-v1, oom: do not sleep in worker contexts
-         f110a8f53f8e3b6c9771edca5083a6659a3c7b0c mm/oom_kill: keep the allocating mm eligible
-         8dd377f0de59924d7880aea35eff5774017a464d mm, oom: do not panic on constrained OOMs
-         6b13add09d87f6ba026029a66ff189f88024c2f4 mm/oom_kill: ratelimit memcg OOM reports with no victim
-         8460a52f275b1d404b99416f437e586e426a7eec mm, oom: thaw tasks sharing the mm with the oom victim
-         84ccebf630cf800d7803ce59dc4954fe790d2847 mm, oom: check oom victims prior to numa placement
-         cbb1e2133625794f43836339d0fa8bdf585a943e memcg: wake v1 OOM lock contenders on unlock
-         
-  - ref: refs/heads/oom/for-next-fixes
-    old: 6bf3c301db0ed5e034ddd92b9351afd30fe81d10
-    new: cbb1e2133625794f43836339d0fa8bdf585a943e
-    log: |
-         7949171a5d158e632aa445cae75d72f39cffb359 mm/oom_kill: don't trace the raw value of a kuid_t
-         e2a476ab527c1b00d37ec8ab8803263c4eb3907f memcg-v1, oom: do not sleep in worker contexts
-         f110a8f53f8e3b6c9771edca5083a6659a3c7b0c mm/oom_kill: keep the allocating mm eligible
-         8dd377f0de59924d7880aea35eff5774017a464d mm, oom: do not panic on constrained OOMs
-         6b13add09d87f6ba026029a66ff189f88024c2f4 mm/oom_kill: ratelimit memcg OOM reports with no victim
-         8460a52f275b1d404b99416f437e586e426a7eec mm, oom: thaw tasks sharing the mm with the oom victim
-         84ccebf630cf800d7803ce59dc4954fe790d2847 mm, oom: check oom victims prior to numa placement
-         cbb1e2133625794f43836339d0fa8bdf585a943e memcg: wake v1 OOM lock contenders on unlock
-         
+  - ref: refs/heads/nfsd-testing
+    old: 2c3a1a8ee630a7bde7587b05a84ce955324b1406
+    new: 9b6df8616b0211c1df788b84ce2a107902c38095
+    log: revlist-2c3a1a8ee630-9b6df8616b02.txt
+
+--===============3438959271532445516==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-2c3a1a8ee630-9b6df8616b02.txt
+
+52fde7f35ca8d2ff9eaa1da99c85a980cf736a08 svcrdma: allow initialization when sysctl is disabled
+ef6c6c36982b259e6bf0545f8c16860f9979b707 nfsd: replace smp_mb__after_atomic() with smp_rmb() in nfsd4_check_conflicting_opens()
+ee3adacb14524f824f12fd920dfd7bfc01792bc2 NFSD: Mark the lockless accesses to fi_fds[]
+f10c3d76b404d70564ebd7941c9c05770a009ab6 SUNRPC: avoid quadratic Kerberos RRC rotation
+bad1211287865c03a03a1f93fd4b3463ac53645e NFSD: Don't expire a client twice when the laundromat is reaping it
+9b993614997d81eb32d3d3896d72df23488c73be nfsd: split two helpers out of the layout recall code
+acadeb48245fc2805e084770030496cedd597797 nfsd: keep a layout whose recall has no backchannel to go out on
+34e81deeb7b908c153b8a8551c42bfb43d264f1e nfsd: ask again when a layout recall gets NFS4ERR_RETRY_UNCACHED_REP
+fe699c89a1903bdc82e718b4640e7742d293dcc1 nfsd: read a crossed READDIR entry as its own export's user
+9b6df8616b0211c1df788b84ce2a107902c38095 SUNRPC: hash auth.unix.ip entries with a keyed hash of the whole address
+
+--===============3438959271532445516==--
