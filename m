@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2145702681237078674=="
+Content-Type: multipart/mixed; boundary="===============0942897380349030372=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 28 Dec 2026 10:31:37 -0000
-Message-Id: <179845389729.2886107.14612794112919195174@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 10:32:18 -0000
+Message-Id: <179845393873.2886471.16370605175303258336@gitolite.kernel.org>
 
---===============2145702681237078674==
+--===============0942897380349030372==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mst/vhost
 user: mst
 changes:
-  - ref: refs/tags/for_linus
-    old: 22137c945654d514329003f720661db84710eb2c
-    new: 8c3aa1dbcac6454ac9e9038a49c0284db87bd1e7
-    log: revlist-22137c945654-8c3aa1dbcac6.txt
+  - ref: refs/heads/linux-next
+    old: c0f021db1b769f90eab75dfee49010a09b4c5fcc
+    new: 0951f79f835e75d03762da1576904f139428b098
+    log: revlist-c0f021db1b76-0951f79f835e.txt
 
---===============2145702681237078674==
+--===============0942897380349030372==
 Content-Type: text/plain; charset="utf-8"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-Content-Disposition: attachment; filename=revlist-22137c945654-8c3aa1dbcac6.txt
+Content-Disposition: attachment; filename=revlist-c0f021db1b76-0951f79f835e.txt
 
 fd535e97a1f3718bb744a6da9ba83ec80c6beb54 bpf: Reject raw tracepoint links on coming modules
 3d6bc938760f3c228307df6a6e5989d057ed7781 bpf: Reject kprobe_multi links on coming modules
@@ -1051,4 +1051,4 @@ dc71785473f69fb521a3634184513bbdb18539a4 iommu/virtio: bound the probe-property 
 ae297b243ed514d441bfbda1d178f773fb9d1d8a vhost-net: return the descriptors of a failed TX batch
 0951f79f835e75d03762da1576904f139428b098 virtio_blk: validate zone append sector from device
 
---===============2145702681237078674==--
+--===============0942897380349030372==--
