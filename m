@@ -1,53 +1,43 @@
-Content-Type: multipart/mixed; boundary="===============4992955129801480035=="
+Content-Type: multipart/mixed; boundary="===============3904628030268558110=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 28 Dec 2026 13:26:03 -0000
-Message-Id: <179846436355.3040440.2438234815049896226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 28 Dec 2026 13:30:43 -0000
+Message-Id: <179846464306.3042988.13445368952331312283@gitolite.kernel.org>
 
---===============4992955129801480035==
+--===============3904628030268558110==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/usb
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: westeri
 changes:
-  - ref: refs/tags/usb-7.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 6312a1c0a24dc8fea7553508a0b1bb9ffb162f26
+  - ref: refs/heads/wip
+    old: 9d31f37e0f157732376729b6ee412b7974142188
+    new: 264e8599fa68014f23976f865d7e32bdc3bf6a8e
+    log: revlist-9d31f37e0f15-264e8599fa68.txt
 
---===============4992955129801480035==
+--===============3904628030268558110==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-9d31f37e0f15-264e8599fa68.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798464392 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1798464356-fa70d6a76c1a96b3438a99dc1566d31fdb367caf
+e93216b7e51792f7f2960d109f63a6b46194e916 thunderbolt: debugfs: Add managed attribute
+a5af9b58df0cf5eca60e480f94d362c16cf809c7 thunderbolt: Count total number of retimers on the USB4 link
+83d9af57fccf778272cf5c3e6b93c47a7a33af31 thunderbolt: Add support for AUX-less Advanced Link Power Management
+ea5df30a22d5c214a90efcbdade6cb32d24fb08a thunderbolt: Add support for DPTX ranking
+f1b9333cc26ce2d339d0aec58e72c28c670bb791 thunderbolt: Resolve PM secondary after CL state support is confirmed
+a16ed76a0e4decc98f7ae99e3cba9b7a1cd02afb thunderbolt: Enable CL-states for embedded USB4 link
+11dc162f5a39ae4e616aa087310977ea25cd8978 thunderbolt: Add support for BPF
+8a8df88e5fe3f4f69bc8c21a1b35bc80ae2ea103 thunderbolt: Get rid of tb_port_is_enabled()
+f83e44b6922fbf819d01ed74500eb0aa15fbd07c thunderbolt: Align USB3 naming with the latest USB4 spec changes
+c50721697113585e5e1d2b59d2518bdff139d8ee thunderbolt: Add support for USB3 Gen T tunneling
+4f810d4b80493a9b9f1f465f2acd97282a28592d thunderbolt: debugfs: Add USB3 Gen T adapter capability
+c4fdb30f441fe1a4d7987580d08d7739b176cb28 thunderbolt: Add KUnit tests for USB3 Gen T tunneling
+264e8599fa68014f23976f865d7e32bdc3bf6a8e thunderbolt: Add support for Preferred Single Data Path DROM entry
 
-0000000000000000000000000000000000000000 6312a1c0a24dc8fea7553508a0b1bb9ffb162f26 refs/tags/usb-7.5-rc1
------BEGIN PGP SIGNATURE-----
-
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsyY4gbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+MGAQANBFhnv7DHwrp9Pay+8a
-k/jRiStHw5oLuj1Ope5fB+f2TI7whoetoR0yrVPqpD/ejHVEouEzOgYoIbOsh5uv
-Pm5HbZ7q1Z3p6HnAn0nfuyWxfn01QSBxeAFdmb0lNKwKIPeHvoxYI/cbRTXPt1CW
-nx9Sm8kf5idfdZHRdY2RThoJTKSzBdIMb/bFZ1idEQ6YimGYlWcWDez3x9Fyk0Hf
-CtXTAP7Z/GTFRx9/41L+qeSDSat9skDBJZ1hbtwytPJsTwCgcwgbBLJ/yW/2KHpd
-vhDPeJvD7h0LFrs4NHBUYnO76y0aZIF1J2wJ9g0w7PRzqX2ffkl1cMho+znnLW5w
-1MI05yh6tVSJFy7XrTlYkZBNIvD0hO4D1MAYSGSNYql0MQXvFCy60UHyIZqnp7tM
-CphRt34DrHHdajocXXNIXFw8eg0zYaVdn+K+/rLCuZ8QshxC5b3uU329ohaolyv3
-PrCeqsJBUc4H7r9fSL79uP12b9nuI7CNHQYY+fgEvz+yYGMU98LSSrZ6haSko3nG
-vp4CEWgDJEa4hoUf7TkzGFIHUH0NZZNsVDTXH7kEGipT6XFwTYKxNHrnBg1pVWCo
-W+ipqWTGP/IJYJSMuJdJ6ZvYaon4QhjjpnLQrsn/oZgHa7Y+EFSOIlsEA73PKMSe
-iLNGnjbkntnIWFFEldroglTl
-=QSWs
------END PGP SIGNATURE-----
-
---===============4992955129801480035==--
+--===============3904628030268558110==--
