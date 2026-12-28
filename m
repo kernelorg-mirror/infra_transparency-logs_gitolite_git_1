@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5328481933579687335=="
+Content-Type: multipart/mixed; boundary="===============3652395912438580375=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 28 Dec 2026 23:05:36 -0000
-Message-Id: <179849913609.3355212.8330224632803534735@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 23:05:53 -0000
+Message-Id: <179849915377.3355301.2092818346173299989@gitolite.kernel.org>
 
---===============5328481933579687335==
+--===============3652395912438580375==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,22 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/broonie/sound
 user: broonie
 changes:
-  - ref: refs/heads/for-7.5
-    old: 007f276441a1840227b68b6394386fabb4cc742f
-    new: 0d79990ae89a82574a4065c9df22a1c106b1a7e7
-    log: revlist-007f276441a1-0d79990ae89a.txt
+  - ref: refs/heads/for-linus
+    old: 15f4f7a83fc9080678d04991e00865fcc5fc3535
+    new: d496a20e49f7b4fe3c376e9364d70e107600b9a4
+    log: revlist-15f4f7a83fc9-d496a20e49f7.txt
+  - ref: refs/heads/for-next
+    old: 15f4f7a83fc9080678d04991e00865fcc5fc3535
+    new: d496a20e49f7b4fe3c376e9364d70e107600b9a4
+    log: revlist-15f4f7a83fc9-d496a20e49f7.txt
 
---===============5328481933579687335==
+--===============3652395912438580375==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-007f276441a1-0d79990ae89a.txt
+Content-Disposition: attachment; filename=revlist-15f4f7a83fc9-d496a20e49f7.txt
 
+007f276441a1840227b68b6394386fabb4cc742f ASoC: ak5558: Wait for register access on runtime resume
 a8ce1d5af6f423effdfa81e97186955f002bf662 ASoC: rt715-sdca: Fix event generation in gain and switch put
 fe9b5bad5c7f9d84554c8f4812744c2280863f95 ASoC: codecs: wcd939x: Use gpiod_set_value_cansleep() for the reset GPIO
 bee7bfbc39b2936a712c3973b5f784936f897937 ASoC: nau8822: Disable the supplies after unregistering the component
@@ -46,5 +51,6 @@ d7e940e9b248ad5b7e362408fe40a9c099ee926e ASoC: qcom: sdm845: Extract sdm845_jack
 aa54e372bf38b66d0c3a35506db312c4fbbc3082 ASoC: qcom: sdm845: Extract sdm845_slim_port_setup() helper
 16875e99550cd23a23d996aa7a3b8397b1b4cf7d ASoC: qcom: sdm845: Only attach headset jack on RX DAI links
 0d79990ae89a82574a4065c9df22a1c106b1a7e7 ASoC: qcom: Fix WCD MBHC false jack detection on jackless boards
+d496a20e49f7b4fe3c376e9364d70e107600b9a4 Merge asoc/for-7.4 into asoc-linus
 
---===============5328481933579687335==--
+--===============3652395912438580375==--
