@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0369035737109428228=="
+Content-Type: multipart/mixed; boundary="===============2274878194744932463=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 28 Dec 2026 22:42:07 -0000
-Message-Id: <179849772782.3342219.17854212795668358414@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 22:42:10 -0000
+Message-Id: <179849773044.3342310.9428848033779312214@gitolite.kernel.org>
 
---===============0369035737109428228==
+--===============2274878194744932463==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,19 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-fixes
-    old: e2807ac2893c99b2bea166078556938d3c9b246a
-    new: 4535c040ac4a3ca924846ae144bf874c01ad5321
-    log: revlist-e2807ac2893c-4535c040ac4a.txt
+  - ref: refs/heads/i2c/i2c-fixes-2
+    old: 10810086dca85c9193a4dd5465615f7c30eff784
+    new: 69f3c82228c459545d24bba5726f2c5f136a4857
+    log: revlist-10810086dca8-69f3c82228c4.txt
 
---===============0369035737109428228==
+--===============2274878194744932463==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-e2807ac2893c-4535c040ac4a.txt
+Content-Disposition: attachment; filename=revlist-10810086dca8-69f3c82228c4.txt
 
+243a6b62524d569ed134aee87afb8d25a66da042 ASoC: codecs: pm4125: use request_threaded_irq() for watchdog IRQs
+67f3abdc30ae90c48ffd68679a07c827b54b7a90 ASoC: ma5311: don't use snd_soc_dpcm_mutex_lock()
 c6b9536f4ad2a99b4ac30c5e05f816282dd893d7 ASoC: soc-component: add soc_component_{to/from}_member()
 00715abaca1dce5cb5897ef1029594bb32182667 ASoC: soc-core: move snd_soc_fixup_dai_links_platform_name() to soc-core.c
 97697495fbb0d7832e82b86b9e6942e70fe8b1de ASoC: soc-card: move snd_soc_card_mutex_xxx() to soc-card.c
@@ -1048,7 +1050,5 @@ f4926f2c984cb8a3c6c769eaefe443f1f144c3e0 Merge tag 'parisc-for-7.5-rc1' of git:/
 2e14f3d14478dd9bc4382b3721dbf23214f3e8d6 Merge tag 'loongarch-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson
 256ab066618e6a2d747aba4747cc0ab08d82668a Merge tag 'hyperv-next-signed-20261226' of git://git.kernel.org/pub/scm/linux/kernel/git/hyperv/linux
 69f3c82228c459545d24bba5726f2c5f136a4857 Merge tag 'i2c-7.5-part2' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
-18b7b12fd1042dd3387ec5669df3b82932c1d586 i2c: mlxbf: Fix master GW corruption from unmasked SMBus flags
-4535c040ac4a3ca924846ae144bf874c01ad5321 i2c: rk3x: Only combine messages to the same address
 
---===============0369035737109428228==--
+--===============2274878194744932463==--
