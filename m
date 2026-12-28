@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6417469869487656876=="
+Content-Type: multipart/mixed; boundary="===============3447743232479551579=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Mon, 28 Dec 2026 02:52:59 -0000
-Message-Id: <179842637923.2645046.15080842725524076869@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 02:53:02 -0000
+Message-Id: <179842638279.2645162.14386605033095654688@gitolite.kernel.org>
 
---===============6417469869487656876==
+--===============3447743232479551579==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,45 +16,45 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/mkp-scsi-staging
-    old: d333525d527c0e4743ce86a156734ce94c69f37f
-    new: ce6ed9fb6607a5f2ffab2e236852e8437bc7ea0e
-    log: revlist-d333525d527c-ce6ed9fb6607.txt
+  - ref: refs/heads/7.5/scsi-staging
+    old: e9eeb9739955a406775a13bea042ef1c34a7815c
+    new: 21570d97dc77bd5a214289f944b14106923e1275
+    log: revlist-e9eeb9739955-21570d97dc77.txt
 
---===============6417469869487656876==
+--===============3447743232479551579==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1798426377 -0500
+pusher 75C5DE3D 1798426381 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1798426377-84030ee47f9273f1eb0c4d1a5105adcc8fc87887
+nonce 1798426381-420119dc08d2ee1ffb7ee1e45fbaeae401cf5e9a
 
-d333525d527c0e4743ce86a156734ce94c69f37f ce6ed9fb6607a5f2ffab2e236852e8437bc7ea0e refs/tags/mkp-scsi-staging
+e9eeb9739955a406775a13bea042ef1c34a7815c 21570d97dc77bd5a214289f944b14106923e1275 refs/heads/7.5/scsi-staging
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsxzwkACgkQ7ulgGnXF
-3j37ag/+Idufb7uH9+sd87yTdemukT+1rU7SMU9xjo04g9eRPtr654yUUGzhzzVH
-o4CSlOpaYKOws+1XyPH1pQbVy/0fzWpAiIr6PMtSM98T4Q8fwVJS97Ikit7J+Ja7
-7GUpfBuYSMPGZSNoTglNkD/23jP/2TW0AgNpmJHLZot/kvxKuZNjySgs7wSJUWTK
-hPVuZPRAQicBtQw2toTTtOgH9qkklAgFEgcRa9gP7gEw5VSG4Q0NpHIg3+7tUX6N
-Qx9UDW7t7skW3QhhtA+Veppq15VLqmhYkqcoFwul368NyHgL/fbukRZ30VcL7tfk
-wFfl8bB88RC6N4wsrSilOXRdzmgmcC9lvAw8/yQpTBqmSWt8hOeNXxhKadqOQQ9H
-cqD2EdZlJsmaNH1Y1CXlcZqtEK/glFsx3phCrM/XlbckfMIBlYhTroiSY7Ieo7Gw
-ZzDMqXTsLlewWwu/gGDtftaUt0N261nVYWxz7Gk1vbpjF3G6jAgWGmN0e38I4Hju
-MuNYOEKPfkK4I+J+f57GRh/0VqkPJNp5MxlfaFJ3nPMSm3nwvxZYbU93vQI9GyPR
-hfb8mQ3gzzB58fbi+CU6tbc6/OdSPU6ws3N4SpUyQLPDMU7ft+sN2cO25loVu0wI
-l+u6VMpaci3KhMMitnMvzhgwlH21ZbDwWIsqro8dsAIva7ZsJYU=
-=C6fJ
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsxzw0ACgkQ7ulgGnXF
+3j1p6g/+M39mr2dMr7lUL+v6FBUA7FIN4JSEM9tUngocaOVspDSUUQqFDejgpc6F
+9zX2jbxGa7ja5ZL8BYTHIIP2On07tKHrQe8uy4wmpsWpE7NFsZiU8mDaTJYIBYbN
+j+KSCkiRbXopHikT7VxpMCVHn+cwKA1wPRQ3E3hinjxlQY1Fbs7RUKBBqQOxB4sp
+C5Ka9WVoeSjFCHNrw8kbeeE+NmJUCE1RpflGN1Fyio8Aw95e+3wMqUmeNoPyszK7
+ETNRES7iBdGRLle5VfPqSTfzN9reZcE56+SSmscC9o1XU4Ih2aeVhLBjS1qsno/B
+MX6ALTfNUiu4PjPqaLDSPCk7Kq7jvN+n+NgFCx60MFoU3CZ67NI6LR+qoDezQ8qX
+9fl1g973xeTV7yyVfHN41nXX0eIFm6zvsYh+pfXHeeyqP5AAnkfjW6tV1Bvpr8/3
+4DA3B0jCX5iUO6nVMqTkID5GhR2oPlQ2x3vjdJFguoen+/ICnvAYlNuTT4yQHYKr
+NxUMXqnWDEuRYxEz2gxh47yUv5aI4huQpBSwxZZKULjbLBKpJyZGrx89p94TUh+q
+3QpMiWsYbOluYUhAtfMKLpuy/MpLIRl8ygYYkmWm7VHkTHvEvPftlqnkBCex2yvl
+kmYNJJOEH40oDeGSlMptFh3NVq803k23IvhAJs8dOEQjDE5aekY=
+=NHsF
 -----END PGP SIGNATURE-----
 
---===============6417469869487656876==
+--===============3447743232479551579==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-d333525d527c-ce6ed9fb6607.txt
+Content-Disposition: attachment; filename=revlist-e9eeb9739955-21570d97dc77.txt
 
 b0349a316f80145f1172cfd5c32a051553e028d7 scsi: ufs: qcom: Keep the PHY powered while the link is active
 52ff14d9e527e9e0ee392b4ecc99181ed5f38e40 scsi: ufs: dt-bindings: qcom,sc7180-ufshc: Document the Camano UFS Controller
@@ -78,4 +78,4 @@ e1612496c7dc77c22ff6c9e7103dbf5677710263 scsi: target: alua: Don't wait for a gr
 adbc13a9e5d3693ee2b6ff40fd779bcd3d1ea831 scsi: core: Include scsi_proto.h in scsi_dbg.h
 21570d97dc77bd5a214289f944b14106923e1275 scsi: mpt3sas: Fix use-after-free when dead IOC removal races with hotplug
 
---===============6417469869487656876==--
+--===============3447743232479551579==--
