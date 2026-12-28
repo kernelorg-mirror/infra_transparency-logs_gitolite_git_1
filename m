@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2250673022835708381=="
+Content-Type: multipart/mixed; boundary="===============0284608479366767408=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Mon, 28 Dec 2026 21:59:47 -0000
-Message-Id: <179849518706.3317911.1275790348467379588@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 21:59:50 -0000
+Message-Id: <179849519076.3318000.5268640873805532283@gitolite.kernel.org>
 
---===============2250673022835708381==
+--===============0284608479366767408==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,9 +16,9 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/tags/mkp-scsi-queue
-    old: 8e1574c72f9404fdc90033c74db92c844175514b
-    new: 5fb2f78d269f5336fb5e04c2c0be7c4972de8840
+  - ref: refs/heads/7.5/scsi-queue
+    old: e9eeb9739955a406775a13bea042ef1c34a7815c
+    new: f9fa2918348b315b033921e1eb0662b7918986ff
     log: |
          b0349a316f80145f1172cfd5c32a051553e028d7 scsi: ufs: qcom: Keep the PHY powered while the link is active
          52ff14d9e527e9e0ee392b4ecc99181ed5f38e40 scsi: ufs: dt-bindings: qcom,sc7180-ufshc: Document the Camano UFS Controller
@@ -29,33 +29,33 @@ changes:
          f9fa2918348b315b033921e1eb0662b7918986ff scsi: lib: Make LIBMULTIPATH invisible
          
 
---===============2250673022835708381==
+--===============0284608479366767408==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1798495185 -0500
+pusher 75C5DE3D 1798495189 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1798495185-7a009243893b3533a7a2a7390a3f3999529a404b
+nonce 1798495188-535177d65a536b8fbb5391748d3817098b91f934
 
-8e1574c72f9404fdc90033c74db92c844175514b 5fb2f78d269f5336fb5e04c2c0be7c4972de8840 refs/tags/mkp-scsi-queue
+e9eeb9739955a406775a13bea042ef1c34a7815c f9fa2918348b315b033921e1eb0662b7918986ff refs/heads/7.5/scsi-queue
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsy29EACgkQ7ulgGnXF
-3j2W3hAAnpJyXstpwNQCtMh2eUH0iUG9OJddzzH96A795aj947RmD6SE4Q1ghyaP
-uZhuLk03msN3cpUXWBSc9fq0OlysoMxam9NXoGKGNY81dSw69a59EMApT+UAI5aj
-hTophUrV/S8r8lolSKwjryXgJIY8j3dG2G8+TTc/lWkvtRQWkGLhPHu5dHpjj4SM
-IBI/75RE429cVwScl4KnstNUikqYpIwSqvl5/ppf2NY2Nn899BTrqnzcP1mBmyqd
-bj2UccBwVML6XBLbwbN2Uo3XI5ukZjVBfGvL3t7BUMayJIA9wy0O8sAqphau49xu
-oY94Oi+3OQ+NxwrVFQfEQw0ckcG6KoMl50jP69BgGbz5SS/WfdkhWRRUuDjeBlxX
-X5vwVTYXwubT9VAaVYZ2+CnZ/v0KMsC0xeqz2MQH0gvgMLEOqjdbdWsthjzhk67w
-rmR5d/8auIRQ+MeAxKAYXK6OwMPVB/mM3/GntIMKv2iDWMZ4vHyUCp6GXUqIRTex
-9HjecEF0HCdXqaef6GWGxU9+IE5pD6uMnzWsRK4xyz/7QMRIFFPbnoGIJG3yH+Oa
-E3u7qyC9Oul+IOwWzmChgud6CwG1DWkCJIDFV7OJpEMDE1p7g5S5jM16Zs+mZNLU
-pieTBg/6W8+CrE5fN61dXPSQf083zDFNxXeXg2peNZMNLRke1is=
-=DAzj
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsy29UACgkQ7ulgGnXF
+3j25iA//Q8mvTGecslpM+FSVcbP5IX5uoJWqIzhTohR46zL6OVRd83IeLn0dDD19
+I3yQefFBfBl6fOdjowgAVLePlWn+UsXDdLkhgNKByObj0kx3w0pKPBbHXAa8P+KL
+rX/+qG8gsYE2Ahd880gu3LhYeFAPb/1wlQcTQhB6JSjWsFZKRD5LS5e99QnCWAYi
+QMCLKFKReWRtk0d/QFG8VmxoJoTyomeZx+Ea5cpSXyIk0yJGj84IlblZhVAXb9ae
+nE51bviceIcoWKsHn8Gk2HEL6wDNAVOXy0MUhpg6nAZRwUNLCmBfwF1OMNqifygY
+frhMG54qsPVMrcHLE8HKPG2G50z8HkxoHKO3fS8qR902WRL/4Nw5IMJ35rZeB/yX
+KNBx/L20sFpqUlExS97bo4hI6SrIa0hH8YFuV7u+E3Vk2EiJkBItW6TT+qTUoQYh
++BkeMcY/bXecFQTxy7/UwIm+9yvr2AwYzge9nlO8hLGVcnUMDYBlwQA7/ifrbLYZ
+HGlfLUBXkyFHL82LZCWtJX6+mlpQ5FC+XR/w6dB9iH/Vt6szw3VJfQqyXcVgFpUu
+MLW67mFI0IJQOjI9fdEPwADna/QK99O8xJuxO2QGNDCDcYelGtv65FgKjA2I4itf
+EichLGy8W4svXUy+4zNKhOBL+CZHLM2XUq7PPb2VotzwKEetBOE=
+=+iq9
 -----END PGP SIGNATURE-----
 
---===============2250673022835708381==--
+--===============0284608479366767408==--
