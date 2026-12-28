@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Mon, 28 Dec 2026 23:27:22 -0000
-Message-Id: <179850044233.3366516.6483443271996296142@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 23:28:03 -0000
+Message-Id: <179850048344.3366737.6354077970255037336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: d3e81d3d23ae41c9bd46a8f2ca836ddf81c0c609
-    new: 363daf2fa56997a67dd37718824d3e47da7b1031
+    old: 363daf2fa56997a67dd37718824d3e47da7b1031
+    new: 9cf9e56a1ec6242d4e2aa4d2f66cd054f4261f73
     log: |
-         363daf2fa56997a67dd37718824d3e47da7b1031 mptcp: use refcount_inc_not_zero_acquire() in token lookups
+         9cf9e56a1ec6242d4e2aa4d2f66cd054f4261f73 net: usb: cdc_ncm: ensure low-mem NTB size forces a short packet
          
