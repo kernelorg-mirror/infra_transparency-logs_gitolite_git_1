@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============6056912965886869873=="
+Content-Type: multipart/mixed; boundary="===============8901886780772820873=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 28 Dec 2026 22:42:13 -0000
-Message-Id: <179849773338.3342419.893798656227445014@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 22:42:16 -0000
+Message-Id: <179849773687.3342493.14306832633524364854@gitolite.kernel.org>
 
---===============6056912965886869873==
+--===============8901886780772820873==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,28 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-next
-    old: 031358e057dd750870a038b33d20284222085436
-    new: 4535c040ac4a3ca924846ae144bf874c01ad5321
-    log: revlist-031358e057dd-4535c040ac4a.txt
+  - ref: refs/heads/i2c/i2c-next-2
+    old: e316f8533b43971f8b5ff384feda3fa22dbb37df
+    new: e3734b0082afa21266698e9ce55f762af37f9ff4
+    log: revlist-e316f8533b43-e3734b0082af.txt
 
---===============6056912965886869873==
+--===============8901886780772820873==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-031358e057dd-4535c040ac4a.txt
+Content-Disposition: attachment; filename=revlist-e316f8533b43-e3734b0082af.txt
 
-c2df6d60f9b5a2588db423d3d9f2748a107fb9df Squashfs: sanity check fragment block location and range
-65e8320f76240d292bc3991fe0616a6bf7c7db84 Squashfs: sanity check block list sizes and range
-e00315d8ed4580f540e012bb1db13c88ed907af2 Squashfs: don't store large export table indexes in memory
-c505571721ad2b3e9ecbd208bb3930eead228f4d Squashfs: don't store large fragment table indexes in memory
-39421c976a81f60bfe5aa36a36dfc2eb63584739 Squashfs: don't store large xattr id table indexes in memory
-6139cca9ef9af02526077b9f418ac93737ee57b4 Squashfs: fix variables in directory code and add more sanity checks
-39206ed2d09b471c0c29f6175be7ecc58581d014 Squashfs: check index isn't greater than S64_MAX in squashfs_read_data()
-9eb3ad0247076126fc61609e3d5a14093abe39eb squashfs: identify device in mount errors
-19cef929a0de0bcde667925caa78366e5c197cf4 params: reject command-line values for parameters without a setter
-55402a87503433f8b49253655fb70828d5bf6938 mailmap: add entry for Tianyi Gao
-1e9d9ef34c2813feb9ea70911a8255e1d680c5bf Partially revert "hung_task: dump blocker task if it is not hung"
 4154a467b6cab96e9bcdcb2df59571e711369084 ocfs2: respect the destination layout when remapping inline data
 f0e4397a46159beee1c91efd89f3d97e58ba0437 ocfs2/cluster: clear a removed region's bit in the failed region bitmap
 cef2215d21c1341281e0a696be8ff501c7973bf9 ocfs2: check target superblock in ocfs2_reflink_ioctl()
@@ -1050,5 +1039,16 @@ f4926f2c984cb8a3c6c769eaefe443f1f144c3e0 Merge tag 'parisc-for-7.5-rc1' of git:/
 69f3c82228c459545d24bba5726f2c5f136a4857 Merge tag 'i2c-7.5-part2' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
 18b7b12fd1042dd3387ec5669df3b82932c1d586 i2c: mlxbf: Fix master GW corruption from unmasked SMBus flags
 4535c040ac4a3ca924846ae144bf874c01ad5321 i2c: rk3x: Only combine messages to the same address
+e4f05e699f1131085cd5f847665bd683f9a2ba30 dt-bindings: i2c: img,scb-i2c: Convert to DT schema
+3bf4b9257babeeda8a128cc4aea20b272250edb1 i2c: i2c-xiic: fix clearing of bnb irq
+45a9e581d36289c6b377908183a764a8d14b2a0b i2c: i2c-xiic: fix waiting/clearing while atomic
+4759cb173ba44ef56029c5efdfe8a6d60376a18d dt-bindings: i2c: i2c-cbus-gpio: Convert to DT schema
+c6d5f89e7cc87cb717f684abf5700c3b6ea37a1a i2c: hisi: Add I2C bus recovery support
+1e529a022af0bac7810cb78ac17498402143f963 i2c: mlxbf: Use GENMASK()/FIELD_PREP() for GW fields
+14a44546da38e0d52d2b43943db7bfce28575e2a i2c: mlxbf: Remove unused slave GW PEC handling
+4157b4df20813f36d47ae13589bbfe44cfc3925b i2c: designware: Add ACPI ID MSFT0006 for Microsoft Cobalt SoCs
+3772bb8ae85253c9ba1cafb98ce1ab5c9bfc5cb8 arm64: dts: amlogic: t7: Add i2c controller node
+28c071c6a20bbdaad2bb116ff084b42c23932588 arm64: dts: amlogic: t7: khadas-vim4: Add i2c MCU fan node
+e3734b0082afa21266698e9ce55f762af37f9ff4 Merge branch 'i2c/i2c-2' into i2c/i2c-next-2
 
---===============6056912965886869873==--
+--===============8901886780772820873==--
