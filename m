@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
-Date: Mon, 28 Dec 2026 11:51:26 -0000
-Message-Id: <179845868657.2989593.4839305919280806254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Mon, 28 Dec 2026 12:06:07 -0000
+Message-Id: <179845956732.2997522.18162062040641436318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/smb
-user: linkinjeon
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: xiang
 changes:
-  - ref: refs/heads/ksmbd-for-next
-    old: fad6ab85dd26b91cff702b9628341c393732ac98
-    new: fbf7248702dd159110d7f3f905787b5f5e7bcc75
+  - ref: refs/heads/experimental
+    old: 099d7165c027db201575c1518f5a4eaf947b5044
+    new: ae79443af39a737bbfe5b12060d189df60727b8c
     log: |
-         fbf7248702dd159110d7f3f905787b5f5e7bcc75 ksmbd: refuse guest sessions if encryption is mandatory
+         ae79443af39a737bbfe5b12060d189df60727b8c erofs-utils: lib: don't truncate the size in EROFS_INODE_XATTR_ICOUNT()
          
