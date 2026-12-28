@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0284608479366767408=="
+Content-Type: multipart/mixed; boundary="===============5511664624022958195=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Mon, 28 Dec 2026 21:59:50 -0000
-Message-Id: <179849519076.3318000.5268640873805532283@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 21:59:54 -0000
+Message-Id: <179849519442.3318087.12925533591877652313@gitolite.kernel.org>
 
---===============0284608479366767408==
+--===============5511664624022958195==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,7 +16,7 @@ repo: pub/scm/linux/kernel/git/mkp/scsi
 user: mkp
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/7.5/scsi-queue
+  - ref: refs/heads/queue
     old: e9eeb9739955a406775a13bea042ef1c34a7815c
     new: f9fa2918348b315b033921e1eb0662b7918986ff
     log: |
@@ -29,33 +29,33 @@ changes:
          f9fa2918348b315b033921e1eb0662b7918986ff scsi: lib: Make LIBMULTIPATH invisible
          
 
---===============0284608479366767408==
+--===============5511664624022958195==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 75C5DE3D 1798495189 -0500
+pusher 75C5DE3D 1798495192 -0500
 pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
-nonce 1798495188-535177d65a536b8fbb5391748d3817098b91f934
+nonce 1798495192-c8e1374a63370f476f88647c8aab917a395d4908
 
-e9eeb9739955a406775a13bea042ef1c34a7815c f9fa2918348b315b033921e1eb0662b7918986ff refs/heads/7.5/scsi-queue
+e9eeb9739955a406775a13bea042ef1c34a7815c f9fa2918348b315b033921e1eb0662b7918986ff refs/heads/queue
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsy29UACgkQ7ulgGnXF
-3j25iA//Q8mvTGecslpM+FSVcbP5IX5uoJWqIzhTohR46zL6OVRd83IeLn0dDD19
-I3yQefFBfBl6fOdjowgAVLePlWn+UsXDdLkhgNKByObj0kx3w0pKPBbHXAa8P+KL
-rX/+qG8gsYE2Ahd880gu3LhYeFAPb/1wlQcTQhB6JSjWsFZKRD5LS5e99QnCWAYi
-QMCLKFKReWRtk0d/QFG8VmxoJoTyomeZx+Ea5cpSXyIk0yJGj84IlblZhVAXb9ae
-nE51bviceIcoWKsHn8Gk2HEL6wDNAVOXy0MUhpg6nAZRwUNLCmBfwF1OMNqifygY
-frhMG54qsPVMrcHLE8HKPG2G50z8HkxoHKO3fS8qR902WRL/4Nw5IMJ35rZeB/yX
-KNBx/L20sFpqUlExS97bo4hI6SrIa0hH8YFuV7u+E3Vk2EiJkBItW6TT+qTUoQYh
-+BkeMcY/bXecFQTxy7/UwIm+9yvr2AwYzge9nlO8hLGVcnUMDYBlwQA7/ifrbLYZ
-HGlfLUBXkyFHL82LZCWtJX6+mlpQ5FC+XR/w6dB9iH/Vt6szw3VJfQqyXcVgFpUu
-MLW67mFI0IJQOjI9fdEPwADna/QK99O8xJuxO2QGNDCDcYelGtv65FgKjA2I4itf
-EichLGy8W4svXUy+4zNKhOBL+CZHLM2XUq7PPb2VotzwKEetBOE=
-=+iq9
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsy29gACgkQ7ulgGnXF
+3j1C1Q/8CvXmtb8ZcZJdVPYpS5L8TqInzh49KXrQncwtqZ8AIMIt2JoZ2INKcYnr
+AYIrlj5qI51gMvgKy6G1EOMUu6qTSfNBURMs2bX3XMwpOYaMGap9bJWX2CA4iHBd
+kNe/mkiJo4mKZw6uiK2If/xEV4WfghA8nC42qS79oek0hNDqZ3df5XDRPqHusr77
+bilxcKhw8mhhobOOzqwkyNtF0dZSeZ1fU4jivLjONHhIeQpE3KrqyO5YcRwdlr2m
+M9DEKqAfvdkIyXuRBnJ7SJopAZDEbcbyYiuZQykuOdJfDI/lFHGKV206b2OyVIUX
+ZKX5rguPIP2FuWvOPathVvdpxaWY1OUBYzFP3jvTvAtq/5gx5i1x1OPOuy101XeU
+folzHCZ4SPvzBowVR/u42/yZIJrs0fTVphSvKVQmxZHvEPv8nn9yIPf1lPAnvyS4
+Rb2e2gwtXR4o8Aah1qdGDr8IbiC40Eye4g9lBlp/i2v8+rdOjIPZ8Uy/XcTUMYrC
+Ml0lfUHW1QwWBWLqtUYEuCxR8y7npZoRoV3yRoOzKjPobWYPNpvg/Lcqb8/eXJO+
+cH1u4upj/poZo/gEM72TIuUOFcwhDPL0Oc2Ee6StC+CGssf7MmJGr+wWF3VPvpnd
+QlIj3Rr4nBw8r6ysX+jQE/dfZC3llERbg/3HH3iCYGwi4P2cc20=
+=lWtk
 -----END PGP SIGNATURE-----
 
---===============0284608479366767408==--
+--===============5511664624022958195==--
