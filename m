@@ -1,29 +1,30 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Mon, 28 Dec 2026 17:29:00 -0000
-Message-Id: <179847894051.3171661.6802138760264585274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
+Date: Mon, 28 Dec 2026 17:43:53 -0000
+Message-Id: <179847983373.3179659.7108347356394470588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/linux/kernel/git/axboe/linux
+user: axboe
 changes:
-  - ref: refs/heads/asoc-7.5
-    old: 0fcc51ec70657aee948379604c7bf80ed1fbbcf5
-    new: 0d79990ae89a82574a4065c9df22a1c106b1a7e7
+  - ref: refs/heads/block-7.5
+    old: 09c6a57ac580dd4af6bcfb46911f120db68167d3
+    new: b86f0e95a464256b19fb5616f5dd6957dad63420
     log: |
-         0349b9a26b7d1a552113d1e0c850d8f6d4e131d8 ASoC: codecs: wcd-mbhc-v2: Fix default button threshold unit
-         d7e940e9b248ad5b7e362408fe40a9c099ee926e ASoC: qcom: sdm845: Extract sdm845_jack_init() helper
-         aa54e372bf38b66d0c3a35506db312c4fbbc3082 ASoC: qcom: sdm845: Extract sdm845_slim_port_setup() helper
-         16875e99550cd23a23d996aa7a3b8397b1b4cf7d ASoC: qcom: sdm845: Only attach headset jack on RX DAI links
-         0d79990ae89a82574a4065c9df22a1c106b1a7e7 ASoC: qcom: Fix WCD MBHC false jack detection on jackless boards
+         ae90a09801ce7aadfdaed19c2bb1053faa708279 null_blk: reject invalid blocksize in configfs
+         03468d7012729846095142e52c48f5dfc36b7a81 block: release freeze lockdep maps before the freeze state can change
+         b86f0e95a464256b19fb5616f5dd6957dad63420 block: ia-ranges: annotate flexible array member with __counted_by()
          
-  - ref: refs/heads/spi-7.5
-    old: d134d81cf0fa17e78e471e65fe0a1900b3de24b7
-    new: c4eb0da931ce638125ea6181b4e2ca6c29f4ea98
+  - ref: refs/heads/for-next
+    old: 571defaebb22d0843c0ee98eb3080b10bf35d311
+    new: 8671fbc7b872f0f1c7d3c450b58a0fd61b6c427c
     log: |
-         c4eb0da931ce638125ea6181b4e2ca6c29f4ea98 spi: airoha-snfi: strip plane select bit from dirmap offs
+         ae90a09801ce7aadfdaed19c2bb1053faa708279 null_blk: reject invalid blocksize in configfs
+         03468d7012729846095142e52c48f5dfc36b7a81 block: release freeze lockdep maps before the freeze state can change
+         b86f0e95a464256b19fb5616f5dd6957dad63420 block: ia-ranges: annotate flexible array member with __counted_by()
+         8671fbc7b872f0f1c7d3c450b58a0fd61b6c427c Merge branch 'block-7.5' into for-next
          
