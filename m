@@ -1,55 +1,61 @@
-Content-Type: multipart/mixed; boundary="===============7167684932728851110=="
+Content-Type: multipart/mixed; boundary="===============2250673022835708381=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-next
-Date: Mon, 28 Dec 2026 21:51:26 -0000
-Message-Id: <179849468645.3314633.7903026560881188904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Mon, 28 Dec 2026 21:59:47 -0000
+Message-Id: <179849518706.3317911.1275790348467379588@gitolite.kernel.org>
 
---===============7167684932728851110==
+--===============2250673022835708381==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless-next
-user: jberg
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/mkp/scsi
+user: mkp
+git_push_cert_status: G
 changes:
-  - ref: refs/heads/main
-    old: f27e15ef7de51259b131156f808f8097d3bf2026
-    new: ce5f3ec3f7a011efd8c840e40d880b1cb47cda6a
+  - ref: refs/tags/mkp-scsi-queue
+    old: 8e1574c72f9404fdc90033c74db92c844175514b
+    new: 5fb2f78d269f5336fb5e04c2c0be7c4972de8840
     log: |
-         ce5f3ec3f7a011efd8c840e40d880b1cb47cda6a wifi: mac80211: apply ap_isolate to AP_VLAN stations
+         b0349a316f80145f1172cfd5c32a051553e028d7 scsi: ufs: qcom: Keep the PHY powered while the link is active
+         52ff14d9e527e9e0ee392b4ecc99181ed5f38e40 scsi: ufs: dt-bindings: qcom,sc7180-ufshc: Document the Camano UFS Controller
+         6e7dd6d56ec8e37617d8bddcf4ba4b23ea07a67a scsi: ufs: core: Clear clki->enabled on clock enable rollback
+         436b08c7148589873f173d2a4e754835c3297b83 scsi: sd: Drop signedness checks on freeing disk index
+         1eca160a79fa54a9abf90136cbe86b8aaf97d8af scsi: scsi_debug: Fix UAF in target fail_reset debugfs
+         a6eed14a1418b4cc07a6b1a3420d9d48d4ee2404 scsi: scsi_debug: Set .owner = THIS_MODULE on debugfs file_operations
+         f9fa2918348b315b033921e1eb0662b7918986ff scsi: lib: Make LIBMULTIPATH invisible
          
 
---===============7167684932728851110==
+--===============2250673022835708381==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher 7BF9099A 1798494634 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless-next.git
-nonce 1798494634-fcd52992dcbb712817655dd60dda338f1de9ba44
+pusher 75C5DE3D 1798495185 -0500
+pushee ra.kernel.org:/pub/scm/linux/kernel/git/mkp/scsi.git
+nonce 1798495185-7a009243893b3533a7a2a7390a3f3999529a404b
 
-f27e15ef7de51259b131156f808f8097d3bf2026 ce5f3ec3f7a011efd8c840e40d880b1cb47cda6a refs/heads/main
+8e1574c72f9404fdc90033c74db92c844175514b 5fb2f78d269f5336fb5e04c2c0be7c4972de8840 refs/tags/mkp-scsi-queue
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAmsy2aoACgkQ10qiO8sP
-aAA/kg//T2qNLm/bUn94t+/L7F/1Pa2vMpEt4ik3d2JCaH7Cuqs0WIAA0+7ny42d
-IHxHhkfCclwcqLbqIzTCNxFJMwcGMzxNnvjerjUJK72FdbdoPFw4I58B0i1DmOYN
-kSrAqkm8EFRHi2qUj/b6HiKFZjEv6B0W+KpBsSETor26jYwqVZMun7OoSjjOmvtB
-m1/QUjNaFGTKj2p3BHiqKO0+1o8/Ae0vRjo/iRJo8/0BnQX0/FAQS3buB4fVni91
-m0buzRKEOXg7DRub9qMuTd1vgt6ScNcJmfCUMkOYo5wJHD1jRvt9O7WAnOYZxNlW
-VhqQ3H5Ei2xcsL68QKJ2pboMNTNleGAA66p+lCVHBHlizXFnCg1mEmoUgyDPIwGS
-4xVdoIr6jfHgMPa2hPc7/ng651otFg4ktsHmZxryz1IBYKweJcdiaG/LGYEyDBLm
-MoTqtMiSaPLiZ40tnJTivDh+O3zgQjkGChGSqGaTLcvnQneH+6wvXhCkS/Zt7uzz
-H/QjMUXdi1iLNF9lAqc3btkjNEqFPtSfLq6i3vmdVZC8emldtzVroRUHv9Lf/dTr
-R9wgnuS2kXqayhHUC8E/E6adfYlpW+u8N0hO6ZEXoYpFwOgR0XklVLi96ThLSyiW
-/J3Y6ceJr5uI3NsZFpQlIFFBrJJ/88cwD5Na+nZ52CykJ/pxOSM=
-=FZqV
+iQIzBAABCAAdFiEEZOpW2gUwxXeCmhkh7ulgGnXF3j0FAmsy29EACgkQ7ulgGnXF
+3j2W3hAAnpJyXstpwNQCtMh2eUH0iUG9OJddzzH96A795aj947RmD6SE4Q1ghyaP
+uZhuLk03msN3cpUXWBSc9fq0OlysoMxam9NXoGKGNY81dSw69a59EMApT+UAI5aj
+hTophUrV/S8r8lolSKwjryXgJIY8j3dG2G8+TTc/lWkvtRQWkGLhPHu5dHpjj4SM
+IBI/75RE429cVwScl4KnstNUikqYpIwSqvl5/ppf2NY2Nn899BTrqnzcP1mBmyqd
+bj2UccBwVML6XBLbwbN2Uo3XI5ukZjVBfGvL3t7BUMayJIA9wy0O8sAqphau49xu
+oY94Oi+3OQ+NxwrVFQfEQw0ckcG6KoMl50jP69BgGbz5SS/WfdkhWRRUuDjeBlxX
+X5vwVTYXwubT9VAaVYZ2+CnZ/v0KMsC0xeqz2MQH0gvgMLEOqjdbdWsthjzhk67w
+rmR5d/8auIRQ+MeAxKAYXK6OwMPVB/mM3/GntIMKv2iDWMZ4vHyUCp6GXUqIRTex
+9HjecEF0HCdXqaef6GWGxU9+IE5pD6uMnzWsRK4xyz/7QMRIFFPbnoGIJG3yH+Oa
+E3u7qyC9Oul+IOwWzmChgud6CwG1DWkCJIDFV7OJpEMDE1p7g5S5jM16Zs+mZNLU
+pieTBg/6W8+CrE5fN61dXPSQf083zDFNxXeXg2peNZMNLRke1is=
+=DAzj
 -----END PGP SIGNATURE-----
 
---===============7167684932728851110==--
+--===============2250673022835708381==--
