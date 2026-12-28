@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4426358103516436337=="
+Content-Type: multipart/mixed; boundary="===============3754170650714924494=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 28 Dec 2026 22:42:01 -0000
-Message-Id: <179849772107.3341956.9371785577287769924@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 22:42:04 -0000
+Message-Id: <179849772414.3342102.15535549472027242247@gitolite.kernel.org>
 
---===============4426358103516436337==
+--===============3754170650714924494==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,27 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c
-    old: 111c5758f04db99006081b2d7401fc5278d7e0a1
-    new: 69f3c82228c459545d24bba5726f2c5f136a4857
-    log: revlist-111c5758f04d-69f3c82228c4.txt
+  - ref: refs/heads/i2c/i2c-2
+    old: 978fedb18d4433a15b445fce452118dd3988e868
+    new: 28c071c6a20bbdaad2bb116ff084b42c23932588
+    log: revlist-978fedb18d44-28c071c6a20b.txt
 
---===============4426358103516436337==
+--===============3754170650714924494==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-111c5758f04d-69f3c82228c4.txt
+Content-Disposition: attachment; filename=revlist-978fedb18d44-28c071c6a20b.txt
 
-c773f2c64f1ca56c9e8629552d85e05b36eaa5d8 Squashfs: very large files can exceed an int or size_t
-be59d1a97d0b058a5dc3d78e15b925d3cbf81497 Squashfs: add more sanity checking to squashfs_block_size()
-c2df6d60f9b5a2588db423d3d9f2748a107fb9df Squashfs: sanity check fragment block location and range
-65e8320f76240d292bc3991fe0616a6bf7c7db84 Squashfs: sanity check block list sizes and range
-e00315d8ed4580f540e012bb1db13c88ed907af2 Squashfs: don't store large export table indexes in memory
-c505571721ad2b3e9ecbd208bb3930eead228f4d Squashfs: don't store large fragment table indexes in memory
-39421c976a81f60bfe5aa36a36dfc2eb63584739 Squashfs: don't store large xattr id table indexes in memory
-6139cca9ef9af02526077b9f418ac93737ee57b4 Squashfs: fix variables in directory code and add more sanity checks
-39206ed2d09b471c0c29f6175be7ecc58581d014 Squashfs: check index isn't greater than S64_MAX in squashfs_read_data()
-9eb3ad0247076126fc61609e3d5a14093abe39eb squashfs: identify device in mount errors
 19cef929a0de0bcde667925caa78366e5c197cf4 params: reject command-line values for parameters without a setter
 55402a87503433f8b49253655fb70828d5bf6938 mailmap: add entry for Tianyi Gao
 1e9d9ef34c2813feb9ea70911a8255e1d680c5bf Partially revert "hung_task: dump blocker task if it is not hung"
@@ -1050,5 +1040,15 @@ f4926f2c984cb8a3c6c769eaefe443f1f144c3e0 Merge tag 'parisc-for-7.5-rc1' of git:/
 2e14f3d14478dd9bc4382b3721dbf23214f3e8d6 Merge tag 'loongarch-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson
 256ab066618e6a2d747aba4747cc0ab08d82668a Merge tag 'hyperv-next-signed-20261226' of git://git.kernel.org/pub/scm/linux/kernel/git/hyperv/linux
 69f3c82228c459545d24bba5726f2c5f136a4857 Merge tag 'i2c-7.5-part2' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
+e4f05e699f1131085cd5f847665bd683f9a2ba30 dt-bindings: i2c: img,scb-i2c: Convert to DT schema
+3bf4b9257babeeda8a128cc4aea20b272250edb1 i2c: i2c-xiic: fix clearing of bnb irq
+45a9e581d36289c6b377908183a764a8d14b2a0b i2c: i2c-xiic: fix waiting/clearing while atomic
+4759cb173ba44ef56029c5efdfe8a6d60376a18d dt-bindings: i2c: i2c-cbus-gpio: Convert to DT schema
+c6d5f89e7cc87cb717f684abf5700c3b6ea37a1a i2c: hisi: Add I2C bus recovery support
+1e529a022af0bac7810cb78ac17498402143f963 i2c: mlxbf: Use GENMASK()/FIELD_PREP() for GW fields
+14a44546da38e0d52d2b43943db7bfce28575e2a i2c: mlxbf: Remove unused slave GW PEC handling
+4157b4df20813f36d47ae13589bbfe44cfc3925b i2c: designware: Add ACPI ID MSFT0006 for Microsoft Cobalt SoCs
+3772bb8ae85253c9ba1cafb98ce1ab5c9bfc5cb8 arm64: dts: amlogic: t7: Add i2c controller node
+28c071c6a20bbdaad2bb116ff084b42c23932588 arm64: dts: amlogic: t7: khadas-vim4: Add i2c MCU fan node
 
---===============4426358103516436337==--
+--===============3754170650714924494==--
