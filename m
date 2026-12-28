@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2274878194744932463=="
+Content-Type: multipart/mixed; boundary="===============6056912965886869873=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andi.shyti/linux
-Date: Mon, 28 Dec 2026 22:42:10 -0000
-Message-Id: <179849773044.3342310.9428848033779312214@gitolite.kernel.org>
+Date: Mon, 28 Dec 2026 22:42:13 -0000
+Message-Id: <179849773338.3342419.893798656227445014@gitolite.kernel.org>
 
---===============2274878194744932463==
+--===============6056912965886869873==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,17 +15,56 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/andi.shyti/linux
 user: andi.shyti
 changes:
-  - ref: refs/heads/i2c/i2c-fixes-2
-    old: 10810086dca85c9193a4dd5465615f7c30eff784
-    new: 69f3c82228c459545d24bba5726f2c5f136a4857
-    log: revlist-10810086dca8-69f3c82228c4.txt
+  - ref: refs/heads/i2c/i2c-next
+    old: 031358e057dd750870a038b33d20284222085436
+    new: 4535c040ac4a3ca924846ae144bf874c01ad5321
+    log: revlist-031358e057dd-4535c040ac4a.txt
 
---===============2274878194744932463==
+--===============6056912965886869873==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-10810086dca8-69f3c82228c4.txt
+Content-Disposition: attachment; filename=revlist-031358e057dd-4535c040ac4a.txt
 
+c2df6d60f9b5a2588db423d3d9f2748a107fb9df Squashfs: sanity check fragment block location and range
+65e8320f76240d292bc3991fe0616a6bf7c7db84 Squashfs: sanity check block list sizes and range
+e00315d8ed4580f540e012bb1db13c88ed907af2 Squashfs: don't store large export table indexes in memory
+c505571721ad2b3e9ecbd208bb3930eead228f4d Squashfs: don't store large fragment table indexes in memory
+39421c976a81f60bfe5aa36a36dfc2eb63584739 Squashfs: don't store large xattr id table indexes in memory
+6139cca9ef9af02526077b9f418ac93737ee57b4 Squashfs: fix variables in directory code and add more sanity checks
+39206ed2d09b471c0c29f6175be7ecc58581d014 Squashfs: check index isn't greater than S64_MAX in squashfs_read_data()
+9eb3ad0247076126fc61609e3d5a14093abe39eb squashfs: identify device in mount errors
+19cef929a0de0bcde667925caa78366e5c197cf4 params: reject command-line values for parameters without a setter
+55402a87503433f8b49253655fb70828d5bf6938 mailmap: add entry for Tianyi Gao
+1e9d9ef34c2813feb9ea70911a8255e1d680c5bf Partially revert "hung_task: dump blocker task if it is not hung"
+4154a467b6cab96e9bcdcb2df59571e711369084 ocfs2: respect the destination layout when remapping inline data
+f0e4397a46159beee1c91efd89f3d97e58ba0437 ocfs2/cluster: clear a removed region's bit in the failed region bitmap
+cef2215d21c1341281e0a696be8ff501c7973bf9 ocfs2: check target superblock in ocfs2_reflink_ioctl()
+cc5d3c27e5af4a9d0931001c8eb6b6c5803e5038 relay: set buf->cpu before relay_open_buf() can fail
+8d95c0088511f5732e99e6bcc7b2454cacc7a02e ipc/shm: fix SHM_HUGETLB size overflow in newseg()
+e6352e85a6b95b8fd1a1841aae87c10ad8f4b0a9 ocfs2: validate the extent list of a refcount tree root
+131645769c8046f77ee4685edbd443b160cf11e9 printk.h: fix overzealous pr_fmt in pr_debug_ratelimited
+06092e723c365416694d9ad0e9653d9f1b3ae26a watchdog/softlockup: fix CPU utilization across counter wraparound
+f1f6e9b4846fbd02b64ab3fbdff0772dbbbdd25a list: make list_count_nodes() take a const head
+3a536b29a9fbb50298e41842912dfb95905c3fb3 list: document hlist_move_list() behavior for non-empty new
+8599ace5b8fe6607eb4ccad14ffa37260b3baf84 selftests/ipc: use IPC_STAT to get queue information
+c9182a0bfc1e0ae210703f017a884324366f6930 objpool: fix missing acquire when reading slot->last
+d038630d258008aeae4daa86e4b8cd0a929b5b22 objpool: keep objpool_push() correct when a push from NMI nests in it
+161883bbe334fdc6b146b7fa6d9edd44c4ed124c lib/tests: add KUnit test for nested objpool pushes
+a96e503e1ea8fb1f6cfce089fe1d4ea76dad4470 mailmap: add entry for Javier Carrasco
+ffaa603e82b25d02a76628b84d33cd588bde5b3f KVM: arm64: Trap guest MPAM accesses whenever MPAM is implemented
+26b03dc17fbf4c3e67089a1949439c7fbf7d49b4 KVM: arm64: Unconditionally top up the mmu memcache on user fault
+1de67ce192804f3b90fc593b6927ec86f30e1e9a KVM: arm64: gic-v5: Limit IRS_IDR2.ID_BITS to 16 bits
+33f28a6b28a7dde63b11c4c8ad482753d21135e6 KVM: arm64: Skip deferred TLB invalidation for empty unmaps
+d990c43d391189eec5141265e3feebb0e7a23ada KVM: arm64: Mandate CONFIG_ARM64_RAS_EXTN for KVM support
+b0f4f35a01528cee982e2a38e5404c128b9befc0 KVM: arm64: Clear the guest's view of DISR_EL1 when RAS is hidden
+8b3cb3da8c0890f32686fdb77a2b644700527be6 KVM: arm64: Only clamp MTE_frac when the VM has MTE
+53dedc90e1515fd025d9a8f63951d35d1e03c606 KVM: arm64: Kill the VM if a guest enters AArch32 when it isn't allowed
+a8cd5754a3cac9d8b1f3e6988e1d602a658d8b97 KVM: arm64: Remove AArch32 from the host's view of protected VMs
+2ae542c224d17cc5ec39ea5da6ecc605ad5aad76 KVM: arm64: Update the host's copy of a protected vCPU's mode on every exit
+e07fdc67cebadedd587e864117d9c5957020c686 KVM: arm64: Use the VM's ID_AA64PFR0_EL1 to check if AArch32 is allowed
+2938a4ce7d8908f00be484056e9783614de26fc1 Merge tag 'rxarray-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/da.gomez/linux into rust-next
+166f0d8e5fcb2372978a551b02b69e80de10f32c ALSA: timer: re-evaluate read unit size after sleeping
 243a6b62524d569ed134aee87afb8d25a66da042 ASoC: codecs: pm4125: use request_threaded_irq() for watchdog IRQs
 67f3abdc30ae90c48ffd68679a07c827b54b7a90 ASoC: ma5311: don't use snd_soc_dpcm_mutex_lock()
 c6b9536f4ad2a99b4ac30c5e05f816282dd893d7 ASoC: soc-component: add soc_component_{to/from}_member()
@@ -892,40 +931,7 @@ d544377548e72e2c9e3e1f30121799f77030d16b Merge tag 'mm-7.5-rc1' of git://git.ker
 453cf5ed1430f5943f319719d9e0136dddd0f75a Merge tag 'mm-nonmm-stable-2026-12-20-23-57' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm
 6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
 204d9a62039b78714199e4e77b03d07618af1f3e Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux
-2e9a2da430365b2445ac7b80647cbd49f633dfcc dt-bindings: i2c: ti,omap4-i2c: Add DMA properties
-40e643c4eeaffb365d0547f36fcb8bfbf41fa467 ARM: dts: am33xx-l4: Add missing DMAs for I2C controllers
-0a388c6b57094fafd4a9807878b874df37f848cf i2c: omap: add DMA support
-7faa2344b12f75776bc7f316a9752c9f2558a0ba i2c: muxes: pca954x: use sysfs_emit() in idle_state_show()
-44844d5e835dbced38e936ef0c1fef25ca3ef2ae i2c: muxes: pca954x: constify pca954x_irq_chip
-14c3a561e23e46fe80967515fdcb97db5ac71693 i2c: Convert to subsys_platform_driver()
-70afba7b9042eff1955e0b4118bb54eb6a74d7f2 i2c: pxa-pci: use platform_device_set_fwnode()
-24ffa01476c579fd4255d664e377970c88d24916 i2c: cadence: remove redundant pm_runtime_dont_use_autosuspend() call
-51aebc456ac527c74a5062b4bf2192ed040c8439 i2c: img-scb: remove redundant pm_runtime_dont_use_autosuspend() call
-cadafd33a0caf989da728782f5c1fa3158f65e64 i2c: imx: remove redundant pm_runtime_dont_use_autosuspend() calls
-cd7041444c60bc6ecf74653ff0b6cecaad869104 i2c: riic: remove redundant pm_runtime_dont_use_autosuspend() calls
-bbfa78ba7ccd0579f5ca5a2062d16c087f49687f i2c: stm32f7: remove redundant pm_runtime_dont_use_autosuspend() calls
-db044752d398a93195ebb67618524dc016ad305d i2c: xiic: remove redundant pm_runtime_dont_use_autosuspend() calls
-dec509de22e0d0e372345ed18ef38751a448882f i2c: add subsys_i2c_driver() macro
-990508b11548a9aacab1ea5d5b93f7a86abe1ec6 i2c: use dmaengine_get_dma_device() instead of chan->device->dev
-287c2557cdf3a59886c8c9e1790abca366c9096e i2c: tiny-usb: add Zephyr Project VID/PID pair
-af4ed13738d7a26821a3b3da66ce17da5672d4f8 i2c: tiny-usb: Add Better Internet SFPdebug
-a6d8a8dfd115df4d72e05cc5b55fda9d54560125 i2c: i801: Add support for Intel Lunar Lake-M
-796c5e6cdf2984f745bbabfdcf5dad18cffea1d3 i2c: acpi: Limit DLL0945 100 kHz quirk to Dell Precision 5560 and XPS 15 9510
-5c32446d9b66993b4c88f25cfb2d31d9b5d3938b dt-bindings: i2c: qcom-cci: Document SM8350 compatible
-5c04146157b23adeff3c961f98c44710ee192e9a dt-bindings: i2c: qcom-cci: Document SM8150 compatible
-36c1f76ba4adab658342074720fa683a0e7c3d0e dt-bindings: i2c: qcom,i2c-cci: Add Hawi compatible
-b3611a6a9bd3c72d2722e43fa58f6bef6926c0dc i2c: rcar: release DMA channels in probe cleanup
-0662b78f24f4917e5ee43cb7a8e976e92c3a686b dt-bindings: i2c: use inclusive language in macro name
 eecd158fbf8ab790be161d623c0f2a963171d62a ipmi: bt_sm: Replace deprecated strcpy with strscpy
-74dd20fa75fc6715d505d553df93cd3ac2d623c7 i2c: qcom-cci: Hold a runtime PM reference while halting in remove()
-c383f18e916e6f66a05263a24e8e93cf236bc806 i2c: qcom-cci: Free the interrupt before disabling the clocks on probe error
-7881fa443697da41b170aaa1e3c3948ef1f7f34e i2c: mlxbf: return error code from mlxbf_i2c_reg_slave()
-fcf6c995e6665c63a3ab4a1d857e2a21155398c3 i2c: imx: keep the error of a failed read
-c3feef74a4fda9a2db8fe5492ea80252fc0a51d7 i2c: imx: acknowledge the count byte of an atomic block read
-817e51ecd6e05351e0d667254eb587c48519eab5 i2c: imx: test the block read flag of the message that is read
-9de66aa574af8a2ae13e0045c57ad35f249da4fe i2c: designware: Release slave SCL hold in __i2c_dw_disable()
-94844cf82f8c8b03737a43b30883ea41d879f431 i2c: designware: preserve invalid SMBus block count
-d72f2068d52e58cb0f74326e53c05a5d2f1fa023 i2c: piix4: don't register SPDs on the AUX adapter
 dbfaf0f767ed91d17008a2abcb5d74c9d5640641 parisc: sba_iommu: clear undocumented ROPE_CFG bit 2 on Pluto
 b9918381b3d6c5d514627f8714c7cac9f7b5fe27 parisc: sba_iommu: fix mappings of more than BITS_PER_LONG IOVA pages
 f93ed72f2aa49c6f6fe68e294edf10d32565950b parisc: iommu-helpers: let iommu_coalesce_chunks() fail
@@ -967,8 +973,6 @@ ad1042f8fe42c16cc3370c9de3b45537abc243d3 Merge tag 'linux_kselftest-next-7.5-rc1
 c4a6ad67fcaf6744b69c18b4019d6e1a7a385308 Merge tag 'perf-tools-for-v7.5-2026-12-21' of git://git.kernel.org/pub/scm/linux/kernel/git/perf/perf-tools
 3106428b4bda8fbcca1a3aeea3e6a3ad3e98e392 Merge tag 'printk-for-7.5-without-vsprintf-kallsyms' of git://git.kernel.org/pub/scm/linux/kernel/git/printk/linux
 71fc8b5a3b016d96e0be8862c3c11ab6a3724e94 Merge tag 'kcsan-20261218-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/melver/linux
-27f2b31c7f35d3e93b786108f33e63b2ff4b55f2 rust: i2c: Remove use of bindings::i2c_match_id
-21a792f2689543ccf766a31c7396c721a99df3a3 rust: i2c: fix adapter refcounting during unregistration
 103daf9008a7d0305926ec546f75a40b5052378a Merge tag 'bitmap-for-v7.5-rc1' of https://github.com/norov/linux
 84690050fd08d3925db593260fb5fd8e954295d4 Merge tag 'modules-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/modules/linux
 00ce038e598d6dfe00c628624e40e251c7af17e8 Merge tag 'sysctl-7.05-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/sysctl/sysctl
@@ -1030,14 +1034,8 @@ d25b50cc223dd2bc63713c295c222f4812a86d1e fs/ntfs3: simplify ni_seek_data_or_hole
 788b4b4b7a4546f411b66beda9e594d7ffde0a02 fs/ntfs3: fix code formatting and comments
 45ebf3c460d9971a86acd23b220a239a7a214099 fs/ntfs3: account for delayed reservations in the cluster allocator
 3399c2334823973959d41809a8a1b1d467f75ff9 fs/ntfs3: handle zero-filled redo and undo data during log replay
-0c1a4bbbae06817596661c1f2197707f7180678d i2c: imx-lpi2c: fix SMBus block read with PEC
-34eb0d0236811322f3ad175a2dd19d6ac78af3d0 i2c: imx-lpi2c: don't treat a NACK in SMBus block read as an error
-6224f09f98faffe6427475a722218a0ebcc85685 i2c: ocores: delete adapter before disabling controller
-cf3cc1e3da3a03aed56b09fc91d9667aad103e89 Merge tag 'rust-i2c-for-7.5' of https://github.com/ikrtn/linux into i2c/i2c
 569b416e51045662d8990c9619fd7cc340ce06ce Revert "PCI/PME: Reject invalid PMCSR when checking PME status"
 a79543c10b2022bbe6bc557a4c2f945f3b959e9e Merge tag 'gfs2-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/gfs2/linux-gfs2
-98beb131354e47108c126b39ef1b29305a2523a3 i2c: xiic: don't fail a read whose data is already in the RX FIFO
-111c5758f04db99006081b2d7401fc5278d7e0a1 i2c: cadence: Fix unbalanced clock disable on removal
 b5bef1bd5ef1193537ad32ed14ed35229e07aa94 MAINTAINERS: Add more Hyper-V maintainers
 7e62987c04ef06047dc23e34dd9509667991967a scripts/coccinelle: add check for cpuhp state name suffixes
 ee804d9e57404733a2eaf579df3308726d519086 fs/ntfs3: decode resident data size as a 32-bit value
@@ -1050,5 +1048,7 @@ f4926f2c984cb8a3c6c769eaefe443f1f144c3e0 Merge tag 'parisc-for-7.5-rc1' of git:/
 2e14f3d14478dd9bc4382b3721dbf23214f3e8d6 Merge tag 'loongarch-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson
 256ab066618e6a2d747aba4747cc0ab08d82668a Merge tag 'hyperv-next-signed-20261226' of git://git.kernel.org/pub/scm/linux/kernel/git/hyperv/linux
 69f3c82228c459545d24bba5726f2c5f136a4857 Merge tag 'i2c-7.5-part2' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux
+18b7b12fd1042dd3387ec5669df3b82932c1d586 i2c: mlxbf: Fix master GW corruption from unmasked SMBus flags
+4535c040ac4a3ca924846ae144bf874c01ad5321 i2c: rk3x: Only combine messages to the same address
 
---===============2274878194744932463==--
+--===============6056912965886869873==--
