@@ -1,20 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 28 Dec 2026 19:29:35 -0000
-Message-Id: <179848617528.3236505.14835633283752394845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cel/linux
+Date: Mon, 28 Dec 2026 19:31:47 -0000
+Message-Id: <179848630731.3238733.9608722400855408271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
-user: linusw
+repo: pub/scm/linux/kernel/git/cel/linux
+user: cel
 changes:
-  - ref: refs/heads/b4/rtl8366rb-vlan-15plus-fix
-    old: 73b294e7a22d1933bc281811cc93755f8f4536f2
-    new: 40763795d6ccd88473544851f7dfcf0e8cef8c2b
+  - ref: refs/heads/nfsd-testing
+    old: 3680e91eef4d9990df3fa4c8eb2da1f8d0f16a9a
+    new: e6c387805d69fbaf0af7e9243900f8e16aa1e302
     log: |
-         62db62f3ebfc988817fb37f2fca5c7b8d0050946 accept an initial VID above 15
-         40763795d6ccd88473544851f7dfcf0e8cef8c2b net: dsa: realtek: rtl8366rb: accept the first VID above 15
+         88227718e4e939112ed7ab0d65aa3598f3d5d660 NFSD: Store spo_must_allow in the layout that test_bit() reads
+         f1dd934fed490c815a1832d4b9d7cb96f79c15e5 NFSD: Exempt a subseries from sec= only when every operation qualifies
+         e400071b8ca16ae17a71e5e66623768f906c8f2a NFSD: Remove unreachable fh_spo_allowed handling
+         e6c387805d69fbaf0af7e9243900f8e16aa1e302 NFSD: Clear the third word of the EXCHANGE_ID spo_must bitmaps
          
