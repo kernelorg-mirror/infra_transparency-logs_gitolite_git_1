@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============5219374071588206185=="
+Content-Type: multipart/mixed; boundary="===============3692426051536225494=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Tue, 29 Dec 2026 07:54:27 -0000
-Message-Id: <179853086764.3644779.4888267780503796411@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 07:58:01 -0000
+Message-Id: <179853108143.3669239.8393664270305190878@gitolite.kernel.org>
 
---===============5219374071588206185==
+--===============3692426051536225494==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,27 +15,17 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 user: uli
 changes:
-  - ref: refs/heads/linux-4.19.y-st
-    old: a6bb562ae602cbc05a5080e4bec0eaa601e3787f
-    new: 56fac3cfad63a3aab05a9542ecad48e6dfb20db5
-    log: revlist-a6bb562ae602-56fac3cfad63.txt
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 1bb512106982a56a0eb71afb604bb3afa03d1d46
+    new: 7795bc673e5d802f4eb57a38ec07fdd9f2833fa1
+    log: revlist-1bb512106982-7795bc673e5d.txt
 
---===============5219374071588206185==
+--===============3692426051536225494==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a6bb562ae602-56fac3cfad63.txt
+Content-Disposition: attachment; filename=revlist-1bb512106982-7795bc673e5d.txt
 
-d0b518b788330112b168ff81494418f30c78bed3 xen-netback: Fix UAF when reading statistics data
-abbe16050d31aff1de728feb17eb75ed99c0444d xen-netback: defer xenvif_mcast_addr_list_free()
-191e471a3191d9a0e2cb4edb3e806030f82e3117 xen-netback: Fix XenBus connection failure cleanup
-f8e26409fd2c7e1fe188ee26fe487280712738ee xen-netback: Zero out sring pointers on unmap
-600ce604d2bed4af9798af6468e22fffcc5771cc net/iucv: fix the recvmsg window update
-7bd39d02eaa6f428d2d93c80db4f21b47eda21ca wifi: mac80211: shut down RX BA session timer on teardown
-8165a0eca8699ad3e322abbef7f0b5c1245e0abf serial: tegra: Add missing clk_disable_unprepare() in tegra_uart_hw_init()
-3985020ef4f931c80cbdb989e3f1c8c8079b89e8 coredump: hold RCU while releasing parked threads
-847f878ca992892e1ba15ed3247d55cc36a00dd8 asymmetric_keys: reject trust keys without IDs
-0115ccd23a907a3340ab2f3528cbbac8459fe1c1 usb: typec: tcpm: bound altmode_desc[] per iteration in svdm_consume_modes()
 8c5442db65536cbfc3e985a18f68a78226a54171 drm/amdgpu/vce: Prevent partial address patches
 74885fabb788054a614d1421d2fc16069cc1f1fb bpf, arm64: Fix off-by-one in check_imm signed range check
 7da28b6e9d8d2df4598688085d0572f2725c6b0e drm/amdkfd: Check for null pointer after calling kmemdup
@@ -1050,5 +1040,15 @@ b1b2e23e3f049194203f66964031157b93a9b856 smb: client: fix create context out-of-
 dde512ef0d87d4b0fab76b93cf96a01e1e86cb21 sign-file,extract-cert: use pkcs11 provider for OPENSSL MAJOR >= 3
 ffbf3374712bf0afbf5ec7966f6ee567234fe96c extract-cert: Wrap key_pass with '#ifdef USE_PKCS11_ENGINE'
 56fac3cfad63a3aab05a9542ecad48e6dfb20db5 Update localversion-st, tree is up-to-date with 5.10.275.
+b8b13d1f33396e37e59dfd4e28956b84a0ea7784 Merge branch 'linux-4.19.y-st' into linux-4.19.y-cip
+2b7b677ed0de4624ad3a3a7d98b514910a0514cf mmc: core: add helper to see if a host is doing a retune
+55cfb65981b5dd6ce07b88a7f2aed025d430875e mmc: renesas_sdhi: skip SCC error check when retuning
+7f1c6659e61d717a27c524200283c3c603dc2c3c mmc: renesas_sdhi: add initial setting of interrupt mask register
+b23668dddf1036e15b013a3f6ab0bdd0ebe23caf mmc: renesas_sdhi: remove double clear of automatic correction
+73ba89dc38736e101acad236e38f866edabc6b4a mmc: renesas_sdhi: Add manual correction
+d5e2ba4c6a98730b70b210d2ac02d45d75fa788b mmc: renesas_sdhi: only check CMD status for HS400 manual correction
+4807a7fe7546ba96f9333a4f9a9164364654ca99 mmc: renesas_sdhi: enforce manual correction for Gen3
+be4a03d31501ee4107f47e944ee9d8995da97d48 mmc: renesas_sdhi: cleanup SCC defines
+7795bc673e5d802f4eb57a38ec07fdd9f2833fa1 CIP: Bump version suffix to -cip138 after merge from cip/linux-4.19.y-st tree
 
---===============5219374071588206185==--
+--===============3692426051536225494==--
