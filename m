@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Tue, 29 Dec 2026 08:01:35 -0000
-Message-Id: <179853129549.3695056.6480989183445631275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Tue, 29 Dec 2026 08:07:02 -0000
+Message-Id: <179853162295.3718827.6309975264256959088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/cip/linux-cip
-user: uli
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 6b66725b3764b19f60b949f0c79a42f391464fff
-    new: a4ddc069c8806774b8db97ced0ab444cc29b0926
+  - ref: refs/heads/ksmbd-for-next
+    old: 6433dec04f032ff84441aadc9fc98e89be042342
+    new: a8d18d75afe33bda21df80ce51ea953da882376f
     log: |
-         a4ddc069c8806774b8db97ced0ab444cc29b0926 Notes added by 'git notes add'
+         a8d18d75afe33bda21df80ce51ea953da882376f ksmbd: validate interface list at startup
          
