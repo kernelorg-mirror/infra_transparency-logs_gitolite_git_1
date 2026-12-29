@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4226596349575918608=="
+Content-Type: multipart/mixed; boundary="===============4487993433333716057=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 29 Dec 2026 09:48:19 -0000
-Message-Id: <179853769969.3774265.3442080215321963253@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 09:48:35 -0000
+Message-Id: <179853771587.3774366.13932810696049476996@gitolite.kernel.org>
 
---===============4226596349575918608==
+--===============4487993433333716057==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,16 +16,20 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
+    old: bdeed958baca69015f34fc8aa8092d3290f5e46c
+    new: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
+  - ref: refs/heads/tip/urgent
     old: a79543c10b2022bbe6bc557a4c2f945f3b959e9e
-    new: bdeed958baca69015f34fc8aa8092d3290f5e46c
-    log: revlist-a79543c10b20-bdeed958baca.txt
+    new: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
+    log: revlist-a79543c10b20-ec4bfec84a86.txt
 
---===============4226596349575918608==
+--===============4487993433333716057==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-a79543c10b20-bdeed958baca.txt
+Content-Disposition: attachment; filename=revlist-a79543c10b20-ec4bfec84a86.txt
 
+29bef51f3cf062a2e24cf65ba34c28856e37f64d usb: typec: tcpci: implement get_current_limit
 9d44cf247e7d8bc35fb9744175b61290cb4dfffe usb: typec: tcpci_maxim: implement get_current_limit
 f849c2900fa3f8dc65088290b817ba71d094f65e usb: typec: displayport: defer instead of failing when the port is not DFP
 ab878f1a9571a4066c7548dba164bc5eac15b196 usb: phy: don't overwrite a device_type the bus already set
@@ -1049,6 +1053,5 @@ b7d5acbd2ed2d948459701c0bb964db388121a71 Merge tag 'input-for-v7.5-rc0' of git:/
 8561eff870a7fdd00d8b29d410dcc2ec6ec08221 Merge tag 'usb-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb
 2f51b68ea3e150874379de6d0090944d35049613 Merge tag 'tty-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty
 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 Merge tag 'scsi-misc' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
-bdeed958baca69015f34fc8aa8092d3290f5e46c Merge branch 'linus'
 
---===============4226596349575918608==--
+--===============4487993433333716057==--
