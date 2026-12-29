@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Tue, 29 Dec 2026 22:52:05 -0000
-Message-Id: <179858472517.66866.15144636692261089337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 29 Dec 2026 22:53:12 -0000
+Message-Id: <179858479230.67200.2070072304818905115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/master
-    old: ccb6b52617a8d4921b59f4fd90cd61ba96da43cb
-    new: 67d12bb0dbf81ee2556fe9d98e54d22e2d164dd1
+  - ref: refs/heads/main
+    old: 0fb5685531a33886a75f48bc1248da629e47d745
+    new: c169d902877563dcee22f5edac96ede935c3175f
     log: |
-         67d12bb0dbf81ee2556fe9d98e54d22e2d164dd1 pam_cap: keep "autoauth" from accepting unknown users
+         a9187d012cab9e1db009bfa97d16e804f25b9266 netkit: limit IFLA_NETKIT_{HEAD,TAIL}ROOM in netlink policy
+         60622e426885a8381e204eeb8cdec0797f5dcbcd RDS: IB: fix missed wakeup in rds_ib_flush_mr_pool()
+         c169d902877563dcee22f5edac96ede935c3175f selftests: openvswitch: flush the upcall listener's first line
          
