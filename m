@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2014580488520898654=="
+Content-Type: multipart/mixed; boundary="===============7529476778585985141=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/security/vulns
-Date: Tue, 29 Dec 2026 11:48:37 -0000
-Message-Id: <179854491743.3839392.18117751396365881345@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 11:50:11 -0000
+Message-Id: <179854501192.3841535.14555825678482242759@gitolite.kernel.org>
 
---===============2014580488520898654==
+--===============7529476778585985141==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,40 +17,40 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 0d20bc993883c4166d3ee4ca8f674c0e72132c0c
-    new: d712dc4bf085604894d89d54c61268521b78e8f1
+    old: d712dc4bf085604894d89d54c61268521b78e8f1
+    new: a446aa7bcc749e5cf1dca381b1e587e788597efc
     log: |
-         d712dc4bf085604894d89d54c61268521b78e8f1 rename 7.3.11 review file from greg
+         a446aa7bcc749e5cf1dca381b1e587e788597efc reserve some more 2026 cve ids from cve.org
          
 
---===============2014580488520898654==
+--===============7529476778585985141==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798544952 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798545047 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1798544916-a3bfedf31792ff0933b9e7953c2f1bb9eac857e9
+nonce 1798545011-7ff493af4b68f6b5ac1cd7aac9eaee3a6553b79f
 
-0d20bc993883c4166d3ee4ca8f674c0e72132c0c d712dc4bf085604894d89d54c61268521b78e8f1 refs/heads/master
+d712dc4bf085604894d89d54c61268521b78e8f1 a446aa7bcc749e5cf1dca381b1e587e788597efc refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsznjgbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+yJIP/RZxEH/UiNr7rUGHi2Ht
-aYMnCzzi869ss8YpVqiLHdhm1Pl732STcWJHlSV3oim3xBmxflx/Txb47PaCyrCQ
-5Fx3EsOTQJ4fAxZ25/dNXUNSdh8yaWMN+yjtjo7rwSaNw2jNwjA5PE4OuEEH1u0Y
-KfKP3IO9uPhkXqD79FKAxShCxYn5DT+ezI9CSjp1PuaskFT5+/4qBTMsonFI4uma
-jVIsJSvW3VE9ydRBgRuDI4jst7DuKnAeUAdFq34LiUjyFJH2Y+zoBRcr1gZyYgrN
-7qN5TOfmWEdxplGvv1cYyCPzyfxfzT44Ni0U8HhCVh3QWLJE+0/Ke/0PockbbzpP
-uSA5eqPTAA0j+4ecAKEMhnKEgNSqQnB75d9lL0KM0RZlfU2Mgqy9KuNBBSZxPJ89
-dzrfOFbeUWtXKwa7uvDVv+b0gb5VQvRLvh+6qnQTVgmZn+vLwf/5l5eMm72Yw2UG
-SuBAgklpIgj8BEq/yZeDIlzflpz/q3Q/qwms3oxPLyXg9ZdYRb5x0Z55VMqbF1Pe
-1uZK4AYxNBaipvQB29BDrcts6ALtZqTyqXAQajyT31NQ8O5BNk2k+o2wj1rEQwkb
-Lsmfuu8e8sKjnxFxGUi4C4j1Mq4kUHtbns34GWbxhO6a5uW0SAmlpvC5HE0M7Wm8
-xm3dYN344aoGNi+68Gv4k76J
-=Dac3
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsznpcbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pBkP/19qHjr7bZGJkv7Un7We
+1vJ2DFDLy2S0gP24QL9NWWhc6JIA8nKqB8nSD4Yr14GhmmeS4KHYMIz+qTWN3Pp4
+ybmLGAPwImDUp8dqB7NbwQqFJCXcP7fU/QYeK1bL6HayDqIynDmTwxs54DgXXI9k
+5GNH1mBFWAD5G7xyLpNTcIrgY9bsukeHG2c1NGoT5Vb1ogHv0TO0kKsi1gRwk4mE
+JuNnCIev11B5sdk8azOgGduoF9Gd+qr+ekCv2K3sGeuczDfNrHC0WKu0H25OAZ4H
+8tNw+To3CrPttzjUrKNX64RnOIBS7z8VgNtZnJNCw6yXrpm8Lhk4UxWdMLu2cuN8
+OpX2eBOI+cmUDoP1/7zGue0py04PYgsX8vGy5gdo1gRKdNJZADt27jb9B6WcWqqv
+fnRYqYedNeklk3ZJhODxd0dy1Ae2tALuVZmGRfTBVfPyFkd5V1wefhcvbTpGnKnk
+mhhH217Z+NxKKP+u4Djeq4DymmpKNKASRmttlFTB+ipB8nKhydnA6cT7yIWYagat
+DAL89KCExH8yshPE/D9SGLOFiLwermRDXZydJtpXWsDese7cuq6ZZQ6Xi+UoRjS1
+Mo7IETQf1RwwvnUwpCiiqyx5OESJVJnuAYIpx/qxNvmNB+kUoRJPvrylPB0qv9BX
+EA8xyd90SKlMEd9DLZzuknQd
+=gcjv
 -----END PGP SIGNATURE-----
 
---===============2014580488520898654==--
+--===============7529476778585985141==--
