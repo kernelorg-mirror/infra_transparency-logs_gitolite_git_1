@@ -1,22 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 29 Dec 2026 07:07:01 -0000
-Message-Id: <179852802110.3620667.16481048847964068358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Tue, 29 Dec 2026 07:32:17 -0000
+Message-Id: <179852953738.3633851.13455864533366566134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-user: mkorenbl
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/next
-    old: fa705e6eb077b6fbf5158271f096a20015949580
-    new: 8872f939d959cba371d634e1e153f5f75bc48a25
+  - ref: refs/heads/ksmbd-for-next
+    old: 07903b99249a80f02d4d1c1dbe410569e1ee6d5a
+    new: 9dfa675672b5e054e41e7a2cb51161004aacd223
     log: |
-         da460ac96ff8b784091d69bc3beaea49426e8d4b wifi: iwlwifi: dbg: fix integer overflow in iwl_dump_ini_mon_smem_get_size()
-         5cefc0126b0ab4ba8beae5c5674ce7817dd08c87 wifi: iwlwifi: fw: validate PNVM TLV aligned and SEC_RT lengths
-         bad91b983dcbed3559bef36965c3fae2fc7264c5 wifi: iwlwifi: dbg-tlv: reject empty HWM configuration TLVs
-         8872f939d959cba371d634e1e153f5f75bc48a25 wifi: iwlwifi: mvm: validate DTS temperature response length
+         b90019778e83e959861150afb1dbe747911dabb2 ksmbd: check delete access to the target of ReplaceIfExists
+         99b6494d321f283f974ff4c7097b88c474c3621c ksmbd: stop deny ACEs from granting POSIX permissions
+         9dfa675672b5e054e41e7a2cb51161004aacd223 ksmbd: do not queue the reply of a failed tree connect twice
          
