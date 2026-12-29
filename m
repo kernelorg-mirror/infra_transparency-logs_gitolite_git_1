@@ -1,16 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
-Date: Tue, 29 Dec 2026 14:41:09 -0000
-Message-Id: <179855526988.3996457.15658860382764454672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+Date: Tue, 29 Dec 2026 14:42:37 -0000
+Message-Id: <179855535748.3996895.17003107939954072714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/danielt/linux
-user: danielt
+repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: jejb
 changes:
-  - ref: refs/tags/kgdb-7.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 67e9de55b70413d10950a843d192e1faa5a78d18
+  - ref: refs/heads/next
+    old: 54e73ef5bcbd1fcae1f6673316328f02ceba6887
+    new: 7593d82a873d8d2e4b2cbdd0e709db1fcb4f6249
+    log: |
+         6dfbdf8815a59bb0d5c798ca881697a2bae0c29c Version 4.4.4
+         3ddc912ef5767b69c70e6ea3dd4e87f775e0dc34 doc: clarify the exact format of CommandPolicy
+         7593d82a873d8d2e4b2cbdd0e709db1fcb4f6249 doc: update spec to be clearer
+         
