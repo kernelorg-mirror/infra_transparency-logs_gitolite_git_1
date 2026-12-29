@@ -1,49 +1,44 @@
-Content-Type: multipart/mixed; boundary="===============8269491474803814054=="
-MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Tue, 29 Dec 2026 06:06:06 -0000
-Message-Id: <179852436617.3588987.3332894284316961219@gitolite.kernel.org>
-
---===============8269491474803814054==
-Content-Type: text/plain; charset="us-ascii"
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 29 Dec 2026 06:15:49 -0000
+Message-Id: <179852494947.3594163.17614449714102760028@gitolite.kernel.org>
 MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
-user: westeri
+repo: pub/scm/linux/kernel/git/dtor/input
+user: dtor
 changes:
-  - ref: refs/heads/wip
-    old: 822c51bdaaa253625afa3e264505af6813df3ad3
-    new: 36e4fe4420200751e22dbebbe1ba6de785016ab5
-    log: revlist-822c51bdaaa2-36e4fe442020.txt
-
---===============8269491474803814054==
-Content-Type: text/plain; charset="us-ascii"
-MIME-Version: 1.0
-Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-822c51bdaaa2-36e4fe442020.txt
-
-c79ebca76224e0af6cc0febea0313ca182fb37a1 thunderbolt: Avoid busy-looping in sysfs attributes
-c52efec7ca69fe5890b6034ca40b21fe7a3418aa thunderbolt: debugfs: Fix deadlock when router is removed
-be573afa4a869d9339c859c8eff335a787581c30 thunderbolt: Fix deadlock when USB4 port is removed
-b812b19b649edb5196de30a2a2ac9f0366002488 thunderbolt: Do not write vendor defined bits of PCIe adapter
-8a25d56f63988fa97e5d92a5a9e3500c5c895c59 thunderbolt: Initialize metadata in usb4_switch_nvm_sector_size()
-396e5dc5ee53bd94badc0df0e79ff1f132c1dce3 thunderbolt: Expand tracing support for DMA rings
-c42d53490d2d935f1846d1ffc070c80904a92a2b thunderbolt: debugfs: Add managed attribute
-6faf4797be7447c8ca4fc9bdb26534500e8aa89f thunderbolt: Count total number of retimers on the USB4 link
-73ecb0949ec337008b68ce198d2d27c38ec8a8b9 thunderbolt: Add support for AUX-less Advanced Link Power Management
-cecccdd4a4b5f16d83fb66823f73210d2f50a646 thunderbolt: Add support for DPTX ranking
-5fb28b66302782af6382c873e78e002ae0e388fe thunderbolt: Resolve PM secondary after CL state support is confirmed
-8d220aace10d43035b473317759f0c89470b29ca thunderbolt: Enable CL-states for embedded USB4 link
-4e7aa95ef73f8f052b8f61733cb02a40fe2e8bf5 thunderbolt: Add support for BPF
-34b7d25239d950712eaf598b7501869c9374046a thunderbolt: Get rid of tb_port_is_enabled()
-e5f16545625d6b4b21cd62e6e12e042e0bb4b53d thunderbolt: Align USB3 naming with the latest USB4 spec changes
-eff9cebc0b0a6d422a20a65a503df368a325f865 thunderbolt: Add support for USB3 Gen T tunneling
-2cd1c3370a9a547ef2d32beac1749ff28fee628f thunderbolt: debugfs: Add USB3 Gen T adapter capability
-e4382a5680981356b06ab25de83521ac091e3fea thunderbolt: Add KUnit tests for USB3 Gen T tunneling
-36e4fe4420200751e22dbebbe1ba6de785016ab5 thunderbolt: Add support for Preferred Single Data Path DROM entry
-
---===============8269491474803814054==--
+  - ref: refs/heads/for-linus
+    old: 046d10ff7e3fb7ba190c4bd99e6af7b6c202b2b3
+    new: ab171dedfd72f3e855ccb42b8255e29d946fb9b1
+    log: |
+         3db10be61806c343832cba10f4555515135deec7 Input: guard against NULL absinfo in input_handle_abs_event()
+         6018036366855d86a02ac89b071249c54fc0f226 Input: synchronize bitmask setup in input_register_device()
+         c972c2f6b67b57c16f051d51c3015c8b3788a179 Input: xpad - add GameSir Tegenaria Lite support
+         b575a5991c210a0593906f73511688b1b57b5618 Input: xpad - stop output URB on probe error path
+         cee202c2e32a7a78f93bc67c201309d0a3eee26d Input: xpad - scale Xbox One rumble to the 0-100 GIP range
+         1363daa8a609d7217ce7f50ca39d943f5a4b74b6 Input: xpad - add Voyetra Turtle Beach PC Rematch Gamepad
+         d9b6b392b16ec662030b5983914bf0e53e61f992 Input: xpad - add support for generic clone X-Input gamepads
+         a070bbcafdc71d96f531015025c6b8a4b3079870 Input: xpad - add support for the ZD O+ Excellence controller
+         60b7778cbde744978979746db6aa459c04b75542 Input: hideep - fix sysfs attribute permissions
+         ab171dedfd72f3e855ccb42b8255e29d946fb9b1 Input: hideep - check the reported key index
+         
+  - ref: refs/heads/master
+    old: 26438f9d325ab6c71b192a52414b60a8127e0c85
+    new: 56ca10430403b6572a39949efc74d97dd14b8fe8
+    log: |
+         7dcab122790622be33edcd7af277f06d22de9a3d Input: xpad - drop truncated Xbox 360 input reports
+         71e8adcb036319bb476b891d2129dadfb63f1528 Input: xpad - remove unused xpad_init_output intf parameter
+         56ca10430403b6572a39949efc74d97dd14b8fe8 Input: atmel_mxt_ts - validate T37 V4L2 matrix size
+         
+  - ref: refs/heads/next
+    old: 26438f9d325ab6c71b192a52414b60a8127e0c85
+    new: 56ca10430403b6572a39949efc74d97dd14b8fe8
+    log: |
+         7dcab122790622be33edcd7af277f06d22de9a3d Input: xpad - drop truncated Xbox 360 input reports
+         71e8adcb036319bb476b891d2129dadfb63f1528 Input: xpad - remove unused xpad_init_output intf parameter
+         56ca10430403b6572a39949efc74d97dd14b8fe8 Input: atmel_mxt_ts - validate T37 V4L2 matrix size
+         
