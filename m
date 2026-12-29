@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 29 Dec 2026 06:48:58 -0000
-Message-Id: <179852693850.3610502.8430085539732828351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 29 Dec 2026 07:07:01 -0000
+Message-Id: <179852802110.3620667.16481048847964068358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/dtor/input
-user: dtor
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: mkorenbl
 changes:
-  - ref: refs/heads/for-linus
-    old: ab171dedfd72f3e855ccb42b8255e29d946fb9b1
-    new: 66636b9305904d97a0bb8ef9bbee2a8619f80947
+  - ref: refs/heads/next
+    old: fa705e6eb077b6fbf5158271f096a20015949580
+    new: 8872f939d959cba371d634e1e153f5f75bc48a25
     log: |
-         66636b9305904d97a0bb8ef9bbee2a8619f80947 Input: adc-joystick - invert using axis code, not channel index
+         da460ac96ff8b784091d69bc3beaea49426e8d4b wifi: iwlwifi: dbg: fix integer overflow in iwl_dump_ini_mon_smem_get_size()
+         5cefc0126b0ab4ba8beae5c5674ce7817dd08c87 wifi: iwlwifi: fw: validate PNVM TLV aligned and SEC_RT lengths
+         bad91b983dcbed3559bef36965c3fae2fc7264c5 wifi: iwlwifi: dbg-tlv: reject empty HWM configuration TLVs
+         8872f939d959cba371d634e1e153f5f75bc48a25 wifi: iwlwifi: mvm: validate DTS temperature response length
          
