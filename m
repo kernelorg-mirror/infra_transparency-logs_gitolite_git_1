@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Tue, 29 Dec 2026 22:40:31 -0000
-Message-Id: <179858403121.60799.13209133177397788148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 29 Dec 2026 22:43:47 -0000
+Message-Id: <179858422705.61454.15388221689076630721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
-user: xiang
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/experimental
-    old: e508b343b52031744380aeb8e35da4a7e54bf57d
-    new: 8198ba1f72c1485dac43ceb9001cf693ae96e74f
+  - ref: refs/heads/master
+    old: 8dd79bc2f77a38db2f6b4473e1cff8f038cda8a1
+    new: ccb6b52617a8d4921b59f4fd90cd61ba96da43cb
     log: |
-         8198ba1f72c1485dac43ceb9001cf693ae96e74f erofs-utils: lib: clear the inline tail size when compression falls back
+         ccb6b52617a8d4921b59f4fd90cd61ba96da43cb libcap: reject incomplete text in cap_iab_from_text()
          
