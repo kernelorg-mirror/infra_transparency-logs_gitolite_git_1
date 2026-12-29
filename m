@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Tue, 29 Dec 2026 03:59:58 -0000
-Message-Id: <179851679814.3521400.3598940173720789121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Tue, 29 Dec 2026 04:12:37 -0000
+Message-Id: <179851755784.3529187.9770052935374865731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: xiang
 changes:
-  - ref: refs/heads/master
-    old: 4023dac3219de0df12d0be71f2c289fcf585c4a2
-    new: 5f685ffb03655046de94447bb91356df14f610be
+  - ref: refs/heads/experimental
+    old: 3a167ffbf22b52f8bc8c6ddc0a03b9599efca8d6
+    new: 6548da9e6a71ca9de17374d3b5bf2a1d5d3ed81f
     log: |
-         5f685ffb03655046de94447bb91356df14f610be pam_cap: fail closed when applying capabilities fails
+         6548da9e6a71ca9de17374d3b5bf2a1d5d3ed81f erofs-utils: tar: preserve directory markers for legacy entries
          
