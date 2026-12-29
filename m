@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3112091170378390451=="
+Content-Type: multipart/mixed; boundary="===============4701182543812800545=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mptcp/linux
-Date: Tue, 29 Dec 2026 22:03:22 -0000
-Message-Id: <179858180231.39238.7633841209106384444@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 22:04:03 -0000
+Message-Id: <179858184302.39607.6218708764601099678@gitolite.kernel.org>
 
---===============3112091170378390451==
+--===============4701182543812800545==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mptcp/linux
 user: matttbe
 changes:
-  - ref: refs/heads/export
-    old: 1cb4e6d36d3629e28ced13a5e7069e36e44942d3
-    new: 116984e118caa3298f1fd8ee4bf114439bf56006
-    log: revlist-1cb4e6d36d36-116984e118ca.txt
+  - ref: refs/heads/export-net
+    old: a71a2ab6eefbd5808a19ca96dcacc727bec60e7c
+    new: b9bf12f58c31662c9744b4ac2daa15c8b524ed13
+    log: revlist-a71a2ab6eefb-b9bf12f58c31.txt
 
---===============3112091170378390451==
+--===============4701182543812800545==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-1cb4e6d36d36-116984e118ca.txt
+Content-Disposition: attachment; filename=revlist-a71a2ab6eefb-b9bf12f58c31.txt
 
 262a4ae7a98b2fc474c7dcdeb2df229ed9ae14b7 netdev: qstats: check netif_device_present()
 e69010107e68b8dc309f5699858c701fdf62e854 net-sysfs: check netif_device_present() in tx_maxrate_store()
@@ -82,48 +82,21 @@ ed1bbbcba2121140b4ce8494d2cb83659d8d895b udp: restore the network header before 
 6f426c7bb4992f8cdc77e990e6c919c563179a80 Merge branch 'udp-restore-the-network-header-before-the-encap-error-handlers'
 be197119dba74cff3fdd39c6325e0faaaf16c5bd net: fix KASAN out-of-bounds read of alloc_skb_for_msg() headers
 a786e9f71866ac875e994e166e555e1da57042c4 udp: avoid creating duplicate reuseport groups
-5764c651f245be8e3b0c22b8042cedc07b202ce1 DO-NOT-MERGE: git markup: net
-79c805e001a69ab0c7837df9848681ae7c0d216a DO-NOT-MERGE: git markup: fixes other trees
-56e14870278d23622107b10f87b4bfd2b9047f8c mptcp: no sf left: process pending MP_FASTCLOSE
-0f17bc30108dba3284e724b1d1d7cab671f24d96 mptcp: no sf left: process pending DATA_FIN
-220d211c9eb6c8cadb5ec14aeb06f9d53b01883a mptcp: process pending close events at accept()
-84ad50f8e34595cfb0a734400481d4558e3c459d mptcp: report errors received before accept()
-38d970b194d12eb57a5447371e77f56235b6b601 mptcp: report sf aborts during deferred connect
-224c654a8916ae5491ec7b45b94480ce8fe4e05d mptcp: pm: in-kernel: fullmesh: skip closed subflows
-5db8c2ab9f948ef33f198ad55da81ee83a896c23 selftests: mptcp: join: re-add the initial subflow endp with fullmesh
-0d20c704c6f0bc8df56dc407b447792fcd02307b mptcp: pm: ADD_ADDR rtx: always stop the timer before freeing
-34d276b16fcf7d0c1c9c89717cae3cc767095b6e DO-NOT-MERGE: git markup: fixes net
-8bf77242f8e7ce9666742b2b947a341bbd68906e DO-NOT-MERGE: mptcp: add CI support
-b87fa4998bce21caa1a5026231124d01ee639fa5 DO-NOT-MERGE: git markup: end common net net-next
-d9a8d2346b004427268522bedef6c69940d25ff5 TopGit-driven merge of branches:
-9b9ab67b5fa3841569da07e15e00564bef98caf0 DO-NOT-MERGE: git markup: net-next
-3137b710c02d9f0e378611f040a43d6a5be81e4d mptcp: fix 32-bit jiffies wraparound in mptcp_reset_tout_timer()
-6b17f8acd8f2fdb6accf23d7c80abe4c16f3be52 mptcp: reject negative MPTCP_INFO lengths
-a84c18e8cb2d258cc44695569ca125e83ed8fba4 mptcp: diag: fix listeners missing from the dump
-7b21562ded5c96fdec4afec2f367de2b5f39a7c1 DO-NOT-MERGE: git markup: fixes net-next
-a0601d7100a28249ef25bdd27bbd06da158de9b6 mptcp: pm: init and release mptcp_pm_ops
-1d69e872104a6ad8fc3f32990ab3a38208c1c161 mptcp: pm: add get_local_id() interface
-d57246d7bb57eae143012e35c9e38bdb529418e0 mptcp: pm: add get_priority() interface
-a979d99bcab5d10594230deaa2ed7c5fcac04470 mptcp: support MSG_ERRQUEUE on the parent socket
-8a4ef23bbdb016f7cb5af80a54dc0e6dedfcd40d mptcp: sockopt: factor inet_flags propagation into a mask
-acbc64166002f851c8c7268f6ff564920288d348 mptcp: propagate RECVERR sockopts to subflows
-1a8087a72ca08a9851e2d575661ce2ae8b2bb362 selftests: mptcp: cover IP_RECVERR sockopt propagation
-6181eb0ffafb877876be6564a5bb0301b5a80abf mailmap: add entry for Gang Yan
-5a07ab7347502b61a903f425a1891149e28424a2 DO-NOT-MERGE: git markup: features net-next
-b1543bdbd31da24bd6698c42ca8c0b74ac3e80c9 DO-NOT-MERGE: git markup: features net-next-next
-32e45d219289de69fd663ef25c57e4151a736f87 bpf: Add mptcp_subflow bpf_iter
-51b1595a340bc1d9bb9e039ecd4bb54936f5c37d selftests/bpf: More endpoints for endpoint_init
-e6dbd34b26d19c65257f05e615a60029aad694be selftests/bpf: Drop cgroup_fd of run_mptcpify
-875ec9b05b71cb066a6aafe46761cd7aa2c633f5 bpf: Add mptcp packet scheduler struct_ops
-ce06f3aec7a30a76185fb05b4a335e4b2ca56239 bpf: Export mptcp packet scheduler helpers
-530d73e778c4ef9212232d7d312830a19a5c79bf selftests/bpf: Add bpf scheduler test
-72b8b550906cd049cee451312537af1eb52a2b37 selftests/bpf: Add bpf_first scheduler & test
-0c124a037802adc8e4fa2c95f49f6241310a7a57 selftests/bpf: Add bpf_bkup scheduler & test
-8a522033575e2300dc71aa7565ee044849bf2ff6 selftests/bpf: Add bpf_rr scheduler & test
-49c22e5304902dcbf9ed5bfd33425cc2b79cd365 selftests/bpf: Add bpf_red scheduler & test
-2feec5ee2f6a3fca4a114c38280e7ad431ac4faa selftests/bpf: Add bpf_burst scheduler & test
-1241ae26040c85e038d9ea40fa86c8f412f697e3 DO-NOT-MERGE: git markup: features other trees
-3edcc6c47e60f6b0df0055adca67d71d851db864 DO-NOT-MERGE: mptcp: improve code coverage for CI
-116984e118caa3298f1fd8ee4bf114439bf56006 DO-NOT-MERGE: mptcp: enabled by default
+ce24af4a91ba731834be430b3de7d2a0ee3fbfe6 DO-NOT-MERGE: git markup: net
+6acbdd0bdc0e36b13ca303554e8c0f6c8ef41f78 DO-NOT-MERGE: git markup: fixes other trees
+7bed76694a5ddb63b7a4f17a4d8bdaf8e9c9827b mptcp: no sf left: process pending MP_FASTCLOSE
+a4afc72f50df2c402bfad95a84d31b0abc9db378 mptcp: no sf left: process pending DATA_FIN
+415cd1f5b8a3078fab9b651ed5586aa4ec8bfd18 mptcp: process pending close events at accept()
+f3738ac5b4f25f0bc43a5b13b53641a433dae79a mptcp: report errors received before accept()
+cb3a772aca92e83f551a1cc209aae64244e48fcf mptcp: report sf aborts during deferred connect
+74a4457332f4e41581e71d04b9af2d63f36ff36d mptcp: pm: in-kernel: fullmesh: skip closed subflows
+fcb54d73e484ca967e7b960821bcebb000d358e5 selftests: mptcp: join: re-add the initial subflow endp with fullmesh
+4920f6949b95a0939e0184b6abefa2cf7cb4fa0a mptcp: pm: ADD_ADDR rtx: always stop the timer before freeing
+89fca40438e13d2811179711fc216ea1f3e951d3 DO-NOT-MERGE: git markup: fixes net
+8ccecd0606f211ee31cd5e38db33c189a33c9ff4 DO-NOT-MERGE: mptcp: add CI support
+72517ed65372315fe58e455fd2c3105869842b90 DO-NOT-MERGE: git markup: end common net net-next
+20c5a51024098e3b2b40fab87b38712ab7a72679 DO-NOT-MERGE: git markup: fixes net only
+d3e9dd89a8434964c4e904fdd7e05570a89cc76e DO-NOT-MERGE: mptcp: improve code coverage for CI (net)
+b9bf12f58c31662c9744b4ac2daa15c8b524ed13 DO-NOT-MERGE: mptcp: enabled by default (net)
 
---===============3112091170378390451==--
+--===============4701182543812800545==--
