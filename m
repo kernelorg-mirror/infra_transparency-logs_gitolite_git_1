@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
-Date: Tue, 29 Dec 2026 07:35:22 -0000
-Message-Id: <179852972282.3636055.7068234537680317256@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 07:54:19 -0000
+Message-Id: <179853085915.3644673.2595991877208988151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/linux/kernel/git/linkinjeon/smb
 user: linkinjeon
 changes:
   - ref: refs/heads/ksmbd-for-next
-    old: 9dfa675672b5e054e41e7a2cb51161004aacd223
-    new: de60ff43b3f3f3420b392d2def3248b5d54ece5b
+    old: de60ff43b3f3f3420b392d2def3248b5d54ece5b
+    new: 6433dec04f032ff84441aadc9fc98e89be042342
     log: |
-         de60ff43b3f3f3420b392d2def3248b5d54ece5b ksmbd: do not queue the reply of a failed tree connect twice
+         6433dec04f032ff84441aadc9fc98e89be042342 ksmbd: restrict implicit READ_CONTROL to owner
          
