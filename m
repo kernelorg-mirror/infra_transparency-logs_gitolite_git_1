@@ -1,26 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Tue, 29 Dec 2026 22:14:45 -0000
-Message-Id: <179858248528.45408.5661354060913521106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 29 Dec 2026 22:20:43 -0000
+Message-Id: <179858284306.49997.3843043247041053725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/block-7.5
-    old: 158927c93eea98e604ffdccc5907b90f42b13f6d
-    new: fc44bb70e4e451383dff101a067f0f99eb10b4b5
+  - ref: refs/heads/master
+    old: 40b16e620d26e07f7aa82a9eb73878d510e46061
+    new: 8dd79bc2f77a38db2f6b4473e1cff8f038cda8a1
     log: |
-         fc44bb70e4e451383dff101a067f0f99eb10b4b5 block, bfq: unlink bfqq from old group position tree on move
-         
-  - ref: refs/heads/for-next
-    old: 9816fe99b0123f6d34e2c4cf6d57905a1c3a103a
-    new: 4710ccec7297d961c88f0cb55ed88faf4f606333
-    log: |
-         fc44bb70e4e451383dff101a067f0f99eb10b4b5 block, bfq: unlink bfqq from old group position tree on move
-         4710ccec7297d961c88f0cb55ed88faf4f606333 Merge branch 'block-7.5' into for-next
+         8dd79bc2f77a38db2f6b4473e1cff8f038cda8a1 cap: validate the pid and the parsed fields in IABGetPID
          
