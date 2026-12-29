@@ -1,47 +1,29 @@
-Content-Type: multipart/mixed; boundary="===============2981482007988319135=="
+Content-Type: multipart/mixed; boundary="===============3345574444633795153=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Tue, 29 Dec 2026 15:23:17 -0000
-Message-Id: <179855779749.4018475.12557613467625395816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Tue, 29 Dec 2026 15:23:29 -0000
+Message-Id: <179855780978.4018993.4626681191264305894@gitolite.kernel.org>
 
---===============2981482007988319135==
+--===============3345574444633795153==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/next/linux-next
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 user: broonie
 changes:
   - ref: refs/heads/master
     old: 742bc5bf1c12d4ca86de3d45fc3347781332dd54
     new: 7fb701e686ca2395cb196a473617499557d0e56c
     log: revlist-742bc5bf1c12-7fb701e686ca.txt
-  - ref: refs/tags/next-20260922
-    old: 1e9b8055458b92f9ebab6f39d97ade5265a0b012
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/next-20260923
-    old: 4d7e75152b01862a4ec598435d79a81c4b254dd6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/next-20260924
-    old: e9becc379ebcd539c08764436c8bab37cb51e849
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/next-20260925
-    old: 3cd2f33ac635d18dfe1b60b3d8f875f625e8fea6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/next-20260928
-    old: 97952267cf371f4f1be0457b59a3fc5fdf7d3142
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/next-20260929
-    old: 5d173c41a798290ea0c4ce336282635c93554a83
-    new: 0000000000000000000000000000000000000000
   - ref: refs/tags/next-20261229
     old: 0000000000000000000000000000000000000000
     new: 546307c6c6473bcfb27624f046b71dad4f017313
 
---===============2981482007988319135==
+--===============3345574444633795153==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1072,4 +1054,4 @@ c8545d45567854e715df9b3ee1c2a1b366b7d392 Merge branch 'agents' of ssh://git@gito
 debfa7a8dd7cfa3f5353edcf87581ad65b4b8d3a Merge branch 'headers' of git://git.infradead.org/users/willy/pagecache.git
 7fb701e686ca2395cb196a473617499557d0e56c Add linux-next specific files for 20261229
 
---===============2981482007988319135==--
+--===============3345574444633795153==--
