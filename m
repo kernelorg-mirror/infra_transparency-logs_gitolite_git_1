@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============4840626319192318503=="
+Content-Type: multipart/mixed; boundary="===============2626172327746983807=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 29 Dec 2026 11:29:45 -0000
-Message-Id: <179854378546.3828276.4075199244902652806@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 11:29:50 -0000
+Message-Id: <179854379030.3828358.5899126061599613862@gitolite.kernel.org>
 
---===============4840626319192318503==
+--===============2626172327746983807==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,46 +16,46 @@ repo: pub/scm/linux/kernel/git/gregkh/staging
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging-linus
-    old: fe6ff8d5d675c01793b9f051d16055dd4aa75244
+  - ref: refs/heads/staging-next
+    old: 56a798102047d888d67c291556c659daff140593
     new: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
-    log: revlist-fe6ff8d5d675-ec4bfec84a86.txt
+    log: revlist-56a798102047-ec4bfec84a86.txt
 
---===============4840626319192318503==
+--===============2626172327746983807==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798543819 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798543824 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1798543783-0bee15a4ccef9c95a726240bf4e1a44c3bcdecac
+nonce 1798543787-6ee4d5a45984b22a2ac4ed9cca760bf632a6ae8b
 
-fe6ff8d5d675c01793b9f051d16055dd4aa75244 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 refs/heads/staging-linus
+56a798102047d888d67c291556c659daff140593 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 refs/heads/staging-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmszmcsbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+mE8P/1SWJUQzk/FThjJ4PI9o
-DJw4A+4pI8hFnikUTL0rO6lvGvZveZhNjIODKAVZuzzFoyV7nLK9qTdF1nkfJYhq
-uKoPBdvuy1aWu9OOA0ZHWKk55dLooNiCv+1TQUBpVxRNYhOwXRR0ATMm+rvF8kHg
-OOn9x6A/czMYRt4GA+r11+FJTj22kZdT8fhgl+3EMumc00usfIIl7xnWIPBS4ESl
-/G6x6IcNSnOK5pqGpTrSbYDyUE3h3460gpZYMHRSidfOyoaEZ3njxTGv56qk1Gp7
-ePizX9pjPGxH0zefGAAPVNqOuQzvkQN0gswBAjkp0niDGy0SpYZsJF2Z+sc89fGd
-SCcp87NhdwgJ2ARlGcCBi3bSv5x369ghwjx43E3TsawzQqwCEZ2xmCAPZUdp1a57
-wmIPnPVk8X/mM52ZulOKqwRDMHehl/qZiJOOmiiwI/D39ZxAEeHut7ffSsI9klr+
-7AxqbPV+WrXezTKeGi89i8I2FOXbLC6cssmotXfh8RXjkGJ7OugLCENrNlkkzHMU
-nKx8DTV6QsyYz+eDEyz9o4VtUNJz6EdMwuw/vy0VIAR0LcUX3M2Wy7xs3yF/j2zn
-VNSkAzAnXMFYYipBCvRfcp/QkaWbnI60rTEDy8gi7XnE+bELlwOMIgaZICuhKCH0
-ntcHLRSj3fRxdomsdMBhiV1U
-=pvnf
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmszmdAbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+cdsQAKbKT6Eu2yuVTPG+jCl3
+QBcy225CCHEqo/40OAijFLKnnf8jDgvbl0uC7RCks2C/hgT3SmlS78wLkNILugDl
+tVqx0XZhD4gYlGpvCkKb/c1fEyly8+kagxkNR5eORwRSdFxhleTBfajSuLtqfY2c
+iLCSZhdIElGvOhE4voE4RlV5xT+6xRTnG5T6KLfUFC56cWEhdv8dEwD9w9RDpxhE
+zSTZDbzcMMSflz+DDyVTPPX/gvFeRaDm91lQvMOGC6hdAAHYyFi+U9zkKNyxmwCd
+a53ht3EU6nYk35hRqfAiT7Rri0A+bup6AeWTTxKGcIVAtWVerRFZtwm1Ek6P43oY
+AFT/0JmUKVpP0F10nSzp2ZqZhTdqSAEVP/tbN8/I3wQ3X0Y+d93HISURN5hegy5+
+ZMHfe5Y4daNGiVTAchnclkwUsLESV6ygbzbPZczt0M47bbh69BA6K1+AtcjH8HWk
+O752ng9k1w56rkfktYF8MbTDnfih6/k2pdHQ7OnSJZbJoRyMhk5vZLcJfjfeG6yV
+PgLKTChuUpSRzERSl99DM881iPSQitWDBiBOF45EIdfdBX4NnkEixePK8eND5LL9
+7Sv017XBKAENmPPjCv7aIfjycEzOgLU6l0ZcgJ4HMExvX9ly1mJsihelsQA0bV4K
+hzJT5sXgUfe7sNjzfPUBLmA6
+=jcvw
 -----END PGP SIGNATURE-----
 
---===============4840626319192318503==
+--===============2626172327746983807==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-fe6ff8d5d675-ec4bfec84a86.txt
+Content-Disposition: attachment; filename=revlist-56a798102047-ec4bfec84a86.txt
 
 1f462a8909ff9cc4edd21df97c2635884429862c Merge branch 'net-stmmac-dwmac-socfpga-route-the-auxiliary-snapshot-trigger-from-the-fpga'
 b70a1c40bd714180629697f6020e8af7ddbdd14e mptcp: pm: reset MPC endpoint ID after flush
@@ -1082,4 +1082,4 @@ b7d5acbd2ed2d948459701c0bb964db388121a71 Merge tag 'input-for-v7.5-rc0' of git:/
 2f51b68ea3e150874379de6d0090944d35049613 Merge tag 'tty-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty
 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 Merge tag 'scsi-misc' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
 
---===============4840626319192318503==--
+--===============2626172327746983807==--
