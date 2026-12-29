@@ -1,21 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Tue, 29 Dec 2026 14:42:37 -0000
-Message-Id: <179855535748.3996895.17003107939954072714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 29 Dec 2026 14:44:09 -0000
+Message-Id: <179855544995.3997261.3598843255338611620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-user: jejb
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/next
-    old: 54e73ef5bcbd1fcae1f6673316328f02ceba6887
-    new: 7593d82a873d8d2e4b2cbdd0e709db1fcb4f6249
+  - ref: refs/heads/master
+    old: 5f685ffb03655046de94447bb91356df14f610be
+    new: 7da806003bac770aca150d0e7ad773beb1a87b44
     log: |
-         6dfbdf8815a59bb0d5c798ca881697a2bae0c29c Version 4.4.4
-         3ddc912ef5767b69c70e6ea3dd4e87f775e0dc34 doc: clarify the exact format of CommandPolicy
-         7593d82a873d8d2e4b2cbdd0e709db1fcb4f6249 doc: update spec to be clearer
+         9aa3663bbdc5440fbdc4b1a3a7d87559603f72a5 libcap: report NOPRIV setup failures
+         7da806003bac770aca150d0e7ad773beb1a87b44 Correct the documented link order for -lpsx and -lcap together.
          
