@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2626172327746983807=="
+Content-Type: multipart/mixed; boundary="===============8745141004964579643=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 29 Dec 2026 11:29:50 -0000
-Message-Id: <179854379030.3828358.5899126061599613862@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 11:29:54 -0000
+Message-Id: <179854379495.3828446.15529026449669751660@gitolite.kernel.org>
 
---===============2626172327746983807==
+--===============8745141004964579643==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/staging
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging-next
+  - ref: refs/heads/staging-testing
     old: 56a798102047d888d67c291556c659daff140593
     new: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
     log: revlist-56a798102047-ec4bfec84a86.txt
 
---===============2626172327746983807==
+--===============8745141004964579643==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798543824 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798543829 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1798543787-6ee4d5a45984b22a2ac4ed9cca760bf632a6ae8b
+nonce 1798543792-03f2c2131707d9101e362d3576c777e5eccb481a
 
-56a798102047d888d67c291556c659daff140593 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 refs/heads/staging-next
+56a798102047d888d67c291556c659daff140593 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 refs/heads/staging-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmszmdAbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+cdsQAKbKT6Eu2yuVTPG+jCl3
-QBcy225CCHEqo/40OAijFLKnnf8jDgvbl0uC7RCks2C/hgT3SmlS78wLkNILugDl
-tVqx0XZhD4gYlGpvCkKb/c1fEyly8+kagxkNR5eORwRSdFxhleTBfajSuLtqfY2c
-iLCSZhdIElGvOhE4voE4RlV5xT+6xRTnG5T6KLfUFC56cWEhdv8dEwD9w9RDpxhE
-zSTZDbzcMMSflz+DDyVTPPX/gvFeRaDm91lQvMOGC6hdAAHYyFi+U9zkKNyxmwCd
-a53ht3EU6nYk35hRqfAiT7Rri0A+bup6AeWTTxKGcIVAtWVerRFZtwm1Ek6P43oY
-AFT/0JmUKVpP0F10nSzp2ZqZhTdqSAEVP/tbN8/I3wQ3X0Y+d93HISURN5hegy5+
-ZMHfe5Y4daNGiVTAchnclkwUsLESV6ygbzbPZczt0M47bbh69BA6K1+AtcjH8HWk
-O752ng9k1w56rkfktYF8MbTDnfih6/k2pdHQ7OnSJZbJoRyMhk5vZLcJfjfeG6yV
-PgLKTChuUpSRzERSl99DM881iPSQitWDBiBOF45EIdfdBX4NnkEixePK8eND5LL9
-7Sv017XBKAENmPPjCv7aIfjycEzOgLU6l0ZcgJ4HMExvX9ly1mJsihelsQA0bV4K
-hzJT5sXgUfe7sNjzfPUBLmA6
-=jcvw
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmszmdUbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0uEQAKqxbKtWT/K2gjZzB2XZ
+RLfvYOz1hWt1kIUQJz3G+KoIG0OCcI1JAc0w8oXD/1fCaSpvqfDRfVqv3qgMJpSf
+sdIGuHHZdEw0l8N6Hx6AG7bQAyPnMGX8K2LkjAhOv++vGsZotglnbwoM35k42Byc
+dfnPSvFh68zxHXPVc+zfNumromK6ESIgNs2xbklLNZ+O/yzm39Z3BRhiv7dd0GKL
+uxOesKeydOQOlirXlbw3WKMwhPx6gkBTbHBGTdbx3QGWDatkiK7RjPMqHnYO8zAM
+yqxWd6ysWbjUfT8igyDB+Ody7sS4+fSUml2WqT0OD2D7YWm4YpMFSmIXjS/27Shl
+SuDuC5OSKixmPw0ndssJ4uf1MdQcyMaPg9oyh3tBk76gS496tUtN5mP8vNM+++PS
+j998v3BuZlfwFs9FL+BMk+VMa+U+WkhvNzSMjEubSbw6vk1WdX7w4buZzTpcfbbW
+sB1XS5q/RKxwx8yxwlYbBDcd9919lmfr9akmXq6S+EMHyzpRcwBhlkiShkhpys7e
+SVvJBSDEx2FD690vmsiMO8SsJSzpCy+mQzs0OOsHvDT5p6vnwVkQjsyduHjHPfKI
+whPX+Vrvsf3xrcfbX0PoElIw6tdrg/0DAYXNoujEqatdCv6uDYDu9yo0NS8yjdpl
+kHx/Q9oJUi3fUwC/XyqUahIY
+=vrrh
 -----END PGP SIGNATURE-----
 
---===============2626172327746983807==
+--===============8745141004964579643==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -1082,4 +1082,4 @@ b7d5acbd2ed2d948459701c0bb964db388121a71 Merge tag 'input-for-v7.5-rc0' of git:/
 2f51b68ea3e150874379de6d0090944d35049613 Merge tag 'tty-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty
 ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 Merge tag 'scsi-misc' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi
 
---===============2626172327746983807==--
+--===============8745141004964579643==--
