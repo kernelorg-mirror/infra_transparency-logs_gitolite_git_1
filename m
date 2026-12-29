@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 29 Dec 2026 23:57:35 -0000
-Message-Id: <179858865594.106812.6741146190023957581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 29 Dec 2026 23:57:51 -0000
+Message-Id: <179858867191.106929.6475028520044797870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/main
-    old: ff95e1b363f3982e0c3234ef6f0d5f88a4eb987e
-    new: 9ccf17aca1b39bff4dde97cf3ccbf465963768f1
+  - ref: refs/heads/master
+    old: 7e433ddc2f5619118f57a550c64ea8c3aeedf0ee
+    new: 0134f106a129d554fbc9689df20221f87bb05c4f
     log: |
-         9ccf17aca1b39bff4dde97cf3ccbf465963768f1 net: ftgmac100: Use phy_get_pause() to resolve negotiated pause
+         c5aeb78ba99d9a872090ca31d455480f6d246d51 cap_proc: do not return an IAB still owned by the launcher
+         0134f106a129d554fbc9689df20221f87bb05c4f Document update in behavior for cap_launcher_set_iab().
          
