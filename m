@@ -1,20 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 29 Dec 2026 00:33:54 -0000
-Message-Id: <179850443447.3402370.2154983189929424128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 29 Dec 2026 00:46:23 -0000
+Message-Id: <179850518363.3409900.10195547094897799236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/abelloni/linux
-user: abelloni
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/rtc-next
-    old: 8f8b7027110ddbeba0677d2a9e7e25e7e258e07b
-    new: fb976c8471da72b80eded8c12be2724644954cb3
+  - ref: refs/heads/main
+    old: ad79671d21a84fd27629175d1b19eca6758363bb
+    new: 9cde7d8602e3f3e7c6af917e9c21cc6a6467d3e4
     log: |
-         c317323f498d2ee0aa0e74cf57974cad8e1d76e8 rtc: ds1305: Use %4ph to dump alarm registers
-         fb976c8471da72b80eded8c12be2724644954cb3 rtc: renesas-rtca3: Initialize the RTC before requesting interrupts
+         14ff4df73f235bbeecad20e0b0b76e3d49606241 net: reject oversized heads in alloc_skb_with_frags()
+         277d5a8c3fc3e4ef736442a67e738cc2f39162ef net/ncsi: validate table sizes in Get Parameters responses
+         96fb9a4825ce616fced4458fdecd966e089377fe net/ncsi: bound filter indices by the bitmap width
+         910e916545174d3d7bfb2dc4c7f6216261f685c8 Merge branch 'net-ncsi-bound-the-filter-counts-from-the-controller'
+         9cde7d8602e3f3e7c6af917e9c21cc6a6467d3e4 net/packet: clamp macoff to the frame size for TPACKET_V1/V2
          
