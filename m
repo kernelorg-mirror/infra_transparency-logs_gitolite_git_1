@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Tue, 29 Dec 2026 20:15:03 -0000
-Message-Id: <179857530349.4175178.3813882420658546134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
+Date: Tue, 29 Dec 2026 20:32:31 -0000
+Message-Id: <179857635114.4184703.16029035525954954695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/akpm/25-new
+user: akpm
 changes:
   - ref: refs/heads/master
-    old: d34e90fb9a042cd87bc7886e93d303cf6fc3b8f3
-    new: f4adb698b6a393920819684f7c5e1de5d266195e
+    old: c825bb1d99cad8aa255dc6e13713720c4968e656
+    new: bd4a65612e2af199105cd089fc99d98a3c736d50
     log: |
-         f4adb698b6a393920819684f7c5e1de5d266195e cap: start chrooted launches inside the chroot
+         bd4a65612e2af199105cd089fc99d98a3c736d50 respin 30
          
