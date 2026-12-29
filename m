@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============9004753729943682662=="
+Content-Type: multipart/mixed; boundary="===============5270732826205643039=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/security/vulns
-Date: Tue, 29 Dec 2026 15:33:11 -0000
-Message-Id: <179855839129.4024638.5202300921386438101@gitolite.kernel.org>
+Date: Tue, 29 Dec 2026 15:45:32 -0000
+Message-Id: <179855913242.4032313.3906765151943087026@gitolite.kernel.org>
 
---===============9004753729943682662==
+--===============5270732826205643039==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,44 +17,41 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: d3cdc6bc599aaf4995eebee144265bdb97e1cea6
-    new: dee67ab662d54e56ef873bc2d93f7e665ef7d053
+    old: dee67ab662d54e56ef873bc2d93f7e665ef7d053
+    new: 3542acb4697318354cbbe8575629fc0513dd05a0
     log: |
-         741dc2821f8e7de5aaa66a2c468bdf1f40fd9af7 update 7.3.7 review from greg
-         e49dabb45e75e2a984032f16ea32191958c6912b some final 7.3.7 cve ids assigned
-         a248cb26e1efd46916bb9b4f4713413446837afb mark 7.3.7 review as completed
-         2622a42d3e73328456f2edf8ca22b30c4bf94231 assign some more 7.3.10 cve ids
-         dee67ab662d54e56ef873bc2d93f7e665ef7d053 strip the new mbox files
+         27b8326d0f9db26a3bad31c268d4286c10eeb44e assign some final 7.3.8 cve ids
+         3542acb4697318354cbbe8575629fc0513dd05a0 mark 7.3.8 review as completed
          
 
---===============9004753729943682662==
+--===============5270732826205643039==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798558422 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798559164 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1798558387-8d8487ef6f2c156607a0958f3fe73dff8ed70272
+nonce 1798559129-0a1baa44f6124915f6e79f496cf3df80cbfd8862
 
-d3cdc6bc599aaf4995eebee144265bdb97e1cea6 dee67ab662d54e56ef873bc2d93f7e665ef7d053 refs/heads/master
+dee67ab662d54e56ef873bc2d93f7e665ef7d053 3542acb4697318354cbbe8575629fc0513dd05a0 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsz0tYbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+UdgP/An15vDD7DOXh6qBgBtr
-6O3USL2VmqyxvTrQwKzAOSYkl4KWyF8iy4LHu2KKnfLYTJIDdTbiALKRVuLYmoY1
-BhB8OLCSGSBqAotkHBRqsdznRY2Oq8I5dZJ009dnI0sUCzR4GW8CZfbN/l24Svry
-hNkEv3JX3nk+FAZ/mds05zVHiv2B5umNkpy7o2hKpHDds6CesKSxknxB7rJbQooE
-FWSLWi/LcvPpSg860MrrcTXJIQntllQylng4qDWaIR6tT84KoXejHVlyzp/6xQUJ
-Ak7miGSoHrov7pplj7xEPPFkrwPgf4TKOPAc4IKnP6leNYfhZBgMPmfhdjnLMtb9
-qum5OIwdxZ05DEh8J3Uxuq9i2YiaOfHMnTZo6px+B0UBdoq1PEybtiOHTW33t7Ma
-kzznzFoEqyaWqyEjtn8wZ4AAXx0OhLJXtrNcY+sdtyzkoFAIFZmFRp4FoDpYA52B
-uzoy4xrS2ZKIi709MyjRSZ0r9S8TkOJcAqfpJ5OlSGaM4ZxKrPCTyjedryQJb0Mt
-k90dg3N8x48aI2J+p5R5WD4qeZE4L+AxyYX3rDFStu7dSwkHM+k1S4n1izDtURAp
-V3OZm9WHW9IYx3N0RpWRJDUTDWQDfc4Fcr4H/x2y7oFHJuBcfMlmq0T6WbyCpulh
-FcQidfzkEiGVaYVqUigPT870
-=F0pu
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsz1bwbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+JG4P/1AVL4Fc/lPQIHzp5eYA
+hoToZtYrhCouRAm5JANY9kd8OFYyDZBV2eWVmLYAYrAOEPDMe0XQTBNpR3TzXdlT
+Uy3LXOwXhN7ConMEvH7PFqZcbQGBD+qm9ihqNENDLwrOB85Qd1r7m1dY7CKs6KnS
+b1289SiHL/gFWewgMzB4H04Jg4BrAf7XcJGNUiTbCljNfH7a8kH3J77GARWpNe6H
+C/bTWWQAKAAMDehRiGfjFFqbTwpVs/lOwdCSgPWQZJsWlHhZ19sJAjD9MjiR+tN/
+bpyNXLhqbP+8T5utxNqt0IRlffIOHHZrpXiEgO34Ipdwz31AapPxKt02LrCnsVn2
+Ccf/XkIO3DIJDKHqe7zkeyGRHz0pIXDxgncf91Dmg+om6GlY9723M1N4/jcMW8ik
+VJoVHrQGP/W5ZiGE9WcyRZemoO5jmy/A7MK+Mr17tsKFwlz5UoZGptjdIWG1JsQn
+D2AMHVoHamFQD6IUwYJcM6bV3Txr6nr8Vi2uANr5ThK9fdltEKocvc8MfaxR8zvV
+MdKcCsMYa+CNhY8sv4ouL/woXHiEJQyB3EAGlHl2ADimxvxUFGSaec6GqSDsUv61
+XK0e2VMu8rvQaCU8JYD0PHwnP7dwD4k+8+mLcAWfPQWxbRn0+HY0Xoaihk47+5m1
+3Qdy3uCYVYdoVrbacUiOERzR
+=Ds+v
 -----END PGP SIGNATURE-----
 
---===============9004753729943682662==--
+--===============5270732826205643039==--
