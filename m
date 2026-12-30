@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Wed, 30 Dec 2026 02:00:43 -0000
-Message-Id: <179859604317.184340.4419265382818479593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Wed, 30 Dec 2026 02:09:34 -0000
+Message-Id: <179859657491.187829.5584777046928888527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/libs/libcap/libcap
-user: morgan
+repo: pub/scm/linux/kernel/git/netdev/net
+user: kuba
 changes:
-  - ref: refs/heads/master
-    old: 6fd485379e7d89f21adb21f5a2b3c2120d1f078c
-    new: b8c61acf0e46850b888124aa04d58ef3d47809f6
+  - ref: refs/heads/main
+    old: b7c4466894b28fef1cff3c3330f0f21b0c6bb964
+    new: 2b6beeb67166daf936acb7d7b71a2953e6d642bf
     log: |
-         b8c61acf0e46850b888124aa04d58ef3d47809f6 pam_cap: log unused config rules with the "debug" argument
+         2b6beeb67166daf936acb7d7b71a2953e6d642bf net: wwan: t7xx: reject a link id that is already in use
          
