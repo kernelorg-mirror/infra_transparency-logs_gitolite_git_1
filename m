@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============0487807611259013008=="
+Content-Type: multipart/mixed; boundary="===============3537639848872443349=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 30 Dec 2026 15:24:49 -0000
-Message-Id: <179864428958.794656.3501523628912078053@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 15:24:51 -0000
+Message-Id: <179864429129.794732.6970878619175153158@gitolite.kernel.org>
 
---===============0487807611259013008==
+--===============3537639848872443349==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/damon-for-next-fixes-baseline
+  - ref: refs/heads/damon-for-next-fixes
     old: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
-    new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
-    log: revlist-0c2bc7e77f8a-87b69755cfd3.txt
+    new: 630143ae27a6277a2933394f30d055368a4c28e0
+    log: revlist-0c2bc7e77f8a-630143ae27a6.txt
 
---===============0487807611259013008==
+--===============3537639848872443349==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-0c2bc7e77f8a-87b69755cfd3.txt
+Content-Disposition: attachment; filename=revlist-0c2bc7e77f8a-630143ae27a6.txt
 
 9af12366007691bfd3d47c0f1db20a06bf984c78 mshv: Don't free overlay pages after a failed unmap
 a2288c27550f4e163ac34ea55c95709d97cb6f5f x86/hyperv: Set irq_retrigger for root partition PCI/MSI irqchip
@@ -490,5 +490,10 @@ b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git:/
 5c47761b404470f779cf524b06adf402d7754fe2 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/rmk/linux
 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
 87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
+b807d61a0a3d729e3b6b925bb9e528b3a631890f mm/damon/sysfs: skip registration if DAMON core init fails
+a3f2db8d51cf1e08841c7ba85cb35cd8531f96dd mm/damon/paddr: prevent address wrap in pageout walks
+63785bbd751a0308b7b4d16a33fbc3c2b6b1a21e mm/damon/paddr: prevent address wrap in LRU action walks
+08590c0b66066a86559f5b8c8322f7ee4ee503dc mm/damon/paddr: prevent address wrap in migration walks
+630143ae27a6277a2933394f30d055368a4c28e0 mm/damon/paddr: prevent address wrap in stat walks
 
---===============0487807611259013008==--
+--===============3537639848872443349==--
