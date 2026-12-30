@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3551398486717823796=="
+Content-Type: multipart/mixed; boundary="===============0042323774238949557=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Wed, 30 Dec 2026 01:03:43 -0000
-Message-Id: <179859262330.148888.6821714519376227950@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 01:03:45 -0000
+Message-Id: <179859262542.148969.5329769566060018987@gitolite.kernel.org>
 
---===============3551398486717823796==
+--===============0042323774238949557==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/mm-for-next-fixes
-    old: 32cf639f01a60ffe89814e56aa209a545a9fa24e
-    new: 5629a64cae933af6f106b472e693e1bd46fcdbb0
-    log: revlist-32cf639f01a6-5629a64cae93.txt
+  - ref: refs/heads/mm-for-next
+    old: 10c97d5cd031bf74e46879620f45d0c9090a2359
+    new: 0ebb48af3c84b0cdd0b50a1508c244716ec9b1b3
+    log: revlist-10c97d5cd031-0ebb48af3c84.txt
 
---===============3551398486717823796==
+--===============0042323774238949557==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-32cf639f01a6-5629a64cae93.txt
+Content-Disposition: attachment; filename=revlist-10c97d5cd031-0ebb48af3c84.txt
 
 5605201b968bfc6b8b59cee3c38032ba95c77d1a mm/damon/sysfs: skip registration if DAMON core init fails
 9b7b8539406e5a9391cabb295b304ca85681bd55 MAINTAINERS: add Harry as reviewer for the page allocator
@@ -45,5 +45,7 @@ e1d0f5fa4809c294a1e03261d51a7f58417098dd mm/cma_debug: use debugfs_create_u32() 
 2c13ea56b2d8505f89c7bf76c4126ade4bbb4dad Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
 5126fcd1063d04add0f8ba94ab793d3af1e9f6ab Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
 5629a64cae933af6f106b472e693e1bd46fcdbb0 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+2197b49d66c9f9492d633cfb0576bdc786ece6a9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
+0ebb48af3c84b0cdd0b50a1508c244716ec9b1b3 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next into for-next
 
---===============3551398486717823796==--
+--===============0042323774238949557==--
