@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 30 Dec 2026 19:23:42 -0000
-Message-Id: <179865862281.922270.11962313377518759349@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 19:29:44 -0000
+Message-Id: <179865898498.925091.3783657946561242518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: 891e3c66fca9816e4bb29d469a4e0601850ab8c2
-    new: 622dbaea866aefea2ce50aea084b3685379d2bb5
+    old: 622dbaea866aefea2ce50aea084b3685379d2bb5
+    new: 8d65f0e52a8f4d1101f9ce058e920565f314bc26
     log: |
-         622dbaea866aefea2ce50aea084b3685379d2bb5 sctp: wake all asoc waiters when the association is freed
+         8d65f0e52a8f4d1101f9ce058e920565f314bc26 net: ethernet: mtk_eth_soc: look up offloaded flows under RCU
          
