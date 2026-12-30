@@ -1,56 +1,57 @@
-Content-Type: multipart/mixed; boundary="===============9073597846582990177=="
+Content-Type: multipart/mixed; boundary="===============2708414458262806688=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Wed, 30 Dec 2026 13:06:51 -0000
-Message-Id: <179863601149.657730.10619816471397938544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 30 Dec 2026 13:10:59 -0000
+Message-Id: <179863625943.681748.18008961734911522154@gitolite.kernel.org>
 
---===============9073597846582990177==
+--===============2708414458262806688==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 77e034f1e9a6cb30f065ee3dbfbae74a6907f1ff
-    new: 4c778e80ff8228e3da3c4ded27347fd58099cb9b
+    old: eb6e32f88e8525374c6be0c55b3dd18b8543aef5
+    new: 4f632753c9272e4ce1bf92c34d5647af50f9ba49
     log: |
-         4c778e80ff8228e3da3c4ded27347fd58099cb9b updates based on latest stable kernel releases
+         a125747afa24f0e86d3247187c7500a12e5bc5cb move queues back
+         4f632753c9272e4ce1bf92c34d5647af50f9ba49 drop patches in 6.1 queue that were already applied
          
 
---===============9073597846582990177==
+--===============2708414458262806688==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798636045 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1798636010-85015ae59ac4bc3d7f2a21e23e821a2ee61f5daf
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798636292 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
+nonce 1798636257-8ab966570027fedeab488781480842f35515cf2e
 
-77e034f1e9a6cb30f065ee3dbfbae74a6907f1ff 4c778e80ff8228e3da3c4ded27347fd58099cb9b refs/heads/master
+eb6e32f88e8525374c6be0c55b3dd18b8543aef5 4f632753c9272e4ce1bf92c34d5647af50f9ba49 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms1Ag4bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+JkkQAKBlFSunRM6AUcbF9Ubt
-aavcjn5ZzrtqoGBCfi2mS1xN/4iZdmxZdK5/tPt2HvJQb31WzcZM28uB++vdJsie
-FidhmiI72jrywplZC6HTu1iQTWgJK/Gjex9kr3zIPvmqQOXHJB874JfP+qQ3Yxy0
-eocTT7UIJW1cPw0wCFMsqtbFlOZi38gdEaVLnqCygZd+p3VEd6RnXEkLCQxgbgxq
-E0q3KDXQzrkFHl8f+dzYxz/9QCGCrFp0cJgL7GW1TZTzLQOWXb7/aswZvKHsuzcD
-oxYrp/zYa5wcLVoElgKhMfJ+uln0/R7gCp1UrchGf4fva5jKbuhIcx6MD8K9U9Z+
-3W8mP9FU+nHxVhiB6F6YocAbyTnE4ztUwayb0ks1N87JOPRLBh8oZxLvh79vLbbF
-rx6Hw+MdYCaMOaDNYRcEIBR6NGjLuIKUS94nT6BmvYASYIPYrVl0GOeEQXQYCELp
-pWN2CPd6MtQTaJvSc/XNA2WuzfXaNR5kRYH3RfgwVaSbSDVWZ5+LjkMMoRQMWVdb
-f6eYi7QDH9BQxtw4b5E+iL3MyL5SzaUW56bMYXrMgpMxl2Hq10HfvnHCSbGC6aJY
-oPLk9x9ciTvtyJQ8rs7khkS7STQqbMZMME4o5jytM1ZEonPTNm04Jzmwk3pMbJ61
-4GORdlImD8afSarLpr+DXRHV
-=eCJk
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms1AwUbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+PV8P/3OaVNYtlEwT3FjRIjNT
+Mm5XWPIqhfASrM4nHaqBH/EVmhPOquq3EYbWdipOtXRnwvJzJgmp1q81qJgJqwt/
+S3xwVmDQiXFQbTbsi41/4JBh23xoKgkhM9qTSU82zqUiEBhoJk+bH5BOInL0MyO5
+wl2yNMjLBxrKsVfzJ0+e5Ad/YDtxpFTIS3oUAqazCQJlk/bKUO7h8vV2z5MzZZQH
+uvwU+k7ZOJ+ZrIZ86r51WAQR25adu2niDsHJPwjHhji0ruhAhYfkpBA9fH+N9LDN
+l8VczV379HHBNAtdkbeXAIm2nZVuVyDKuID96/P2pEZfuvNN3Y2dCdwnJoIqRT1+
+IcfgRkn4PrIabWqTeopuRQWHo56e9/+yJvE0ub9Riim8GEjcfuroRJ5BpYhblzuG
+jDkGS8wjJbLn3UymYki/8IoZfeyrH1W694c7ZDrEKfvdDR7BzYw/0xuvCxuiBi/F
+8rpydtAT994Sg5C2x0MA0A0x5emXbz3qIq2TmOqKo0pXuLAv6Or9C6HCRh4RK4Q3
+3lSRrgL4iD2tAjtbiUI+BmQQ7hQAPojLgqCUYfrrcfsd0TbeLtnLdP2VZ/H3oYoY
+eHGgUqGZqi47v/4UcBFf/dH9I9Y8kjDSLFi85pPXEAgOcVx+JdLxAqJ5aGVAZf4o
+GUuzP8QNOpdzCg+Knp3HPxvK
+=hi3t
 -----END PGP SIGNATURE-----
 
---===============9073597846582990177==--
+--===============2708414458262806688==--
