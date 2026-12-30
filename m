@@ -1,19 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 30 Dec 2026 02:56:52 -0000
-Message-Id: <179859941216.214419.9157422397605877254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 30 Dec 2026 03:25:27 -0000
+Message-Id: <179860112737.229813.4670888073683734475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/main
-    old: 583bc7fd5af4667f5234eb72a93191205917b1f1
-    new: a522a9955927556602df5ed2d8be68cd72531f16
+  - ref: refs/heads/master
+    old: b8c61acf0e46850b888124aa04d58ef3d47809f6
+    new: 2f69aeeca789d6a61340e346425cef297a9c06a3
     log: |
-         a522a9955927556602df5ed2d8be68cd72531f16 veth: check NETIF_F_GRO in dev->features instead of wanted_features
+         ec5e7abcdb6706c3fc41cb1b83b80f90be1c9a2a psx: don't use malloc() to grow the thread map
+         bc0350cd40f2b898afb4590c7ff1fb14e42c65a1 Refactor out the psx_tracker.map resizing code.
+         2f69aeeca789d6a61340e346425cef297a9c06a3 psx: restore signal handler and clear tracker state at cleanup
          
