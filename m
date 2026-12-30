@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7408291498391418515=="
+Content-Type: multipart/mixed; boundary="===============4168247900117276205=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Wed, 30 Dec 2026 15:25:41 -0000
-Message-Id: <179864434190.797154.9238965605198663611@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 15:25:43 -0000
+Message-Id: <179864434308.797224.17505997709737682046@gitolite.kernel.org>
 
---===============7408291498391418515==
+--===============4168247900117276205==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,12 +15,12 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/for-next-baseline
+  - ref: refs/heads/for-next
     old: 0c2bc7e77f8a46125d6da37a048612fe7dd4be24
     new: 87b69755cfd30f028f8f8822a7f1ea88036f7d88
     log: revlist-0c2bc7e77f8a-87b69755cfd3.txt
 
---===============7408291498391418515==
+--===============4168247900117276205==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -491,4 +491,4 @@ b40f3b02059978d0628f383f24ce8f74e74d3a2b Merge tag 'kbuild-fixes-7.4-4' of git:/
 4d1b0bfbc07e76df05cafc0b4b6480a8051a0024 Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
 87b69755cfd30f028f8f8822a7f1ea88036f7d88 Linux 7.4
 
---===============7408291498391418515==--
+--===============4168247900117276205==--
