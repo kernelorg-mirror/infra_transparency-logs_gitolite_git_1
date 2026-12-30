@@ -1,19 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/akpm/25-new
-Date: Wed, 30 Dec 2026 09:58:18 -0000
-Message-Id: <179862469827.435603.11215113245150310105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Wed, 30 Dec 2026 10:04:09 -0000
+Message-Id: <179862504950.438503.13093956355522832418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/akpm/25-new
-user: akpm
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/heads/master
-    old: 2ba557d8d15caf41bb59a26105ba3a5fc66e1357
-    new: 50b8d7b791a2fd4dc31c80e8edd7890e5d0cfdb4
+  - ref: refs/heads/ksmbd-for-next
+    old: 820e66be606cc8416c34a3a945315b27f2d06958
+    new: e09e10c6c4244eb4870ebf7dacf30766e0002ce6
     log: |
-         50b8d7b791a2fd4dc31c80e8edd7890e5d0cfdb4 foo
+         71d5781a7a0bfb8863da52fe712a4405b1d7792a ksmbd: check byte-range locks per open in zero data, trim and copychunk
+         e09e10c6c4244eb4870ebf7dacf30766e0002ce6 ksmbd: build a response when the connection state stops a request
          
