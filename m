@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============2775232512936592676=="
+Content-Type: multipart/mixed; boundary="===============2932755562718924159=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 30 Dec 2026 13:14:02 -0000
-Message-Id: <179863644268.721970.8742719350426525532@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 13:16:40 -0000
+Message-Id: <179863660079.724280.11044568834562977980@gitolite.kernel.org>
 
---===============2775232512936592676==
+--===============2932755562718924159==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -17,40 +17,40 @@ user: gregkh
 git_push_cert_status: G
 changes:
   - ref: refs/heads/master
-    old: 4f632753c9272e4ce1bf92c34d5647af50f9ba49
-    new: ee9477ff984e0b920bcb38c3ea79e08735e7f26d
+    old: ee9477ff984e0b920bcb38c3ea79e08735e7f26d
+    new: eab86ff4dcb229c22c47fbfaee6723fe24a588c3
     log: |
-         ee9477ff984e0b920bcb38c3ea79e08735e7f26d drop patches from 6.6 queue that were already applied
+         eab86ff4dcb229c22c47fbfaee6723fe24a588c3 drop some 6.12 patches that were already applied
          
 
---===============2775232512936592676==
+--===============2932755562718924159==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798636477 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798636635 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/stable/stable-queue.git
-nonce 1798636441-37ce2cbf8dfe8b28e156a2b81247b0bc729266eb
+nonce 1798636599-e92f2f6db152f1119a076bc3215860c4c89d0484
 
-4f632753c9272e4ce1bf92c34d5647af50f9ba49 ee9477ff984e0b920bcb38c3ea79e08735e7f26d refs/heads/master
+ee9477ff984e0b920bcb38c3ea79e08735e7f26d eab86ff4dcb229c22c47fbfaee6723fe24a588c3 refs/heads/master
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms1A70bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+3D0P/3FCM7+ci9Xv9x5iSv2Q
-BTEUbNg2EgMRIZ/LRd1Fghr9E7WCYPATOxl8IlRkcZBL92ssIZadBZzbkaVI56bj
-/1Q1zM04rijPLqOloUa9FnPGLmHRPdx8xTVdi+I5yWFBzfvewrLExUsbe2kNwqnQ
-hFCbT+LhPxOg98jzaCSZdAgPfpVPqapP37VPudSxPx08dNVC6PKj6ETzU6OBDvTV
-8GoplHhX6BZVb5RjbHePYRUImyfC8O7g51gCbRg4I8HIsTf+f0xuaAnFtOtvV4OF
-tyaxqteCITmEx1yQfPUuLJ6kaYmdRkMA/I8uLK/ZDP62vZWvSHk8RWJbqmzCeISM
-fPgMyahlbK75kq0bUA1ifDoNs6rfO7Dj59S0C3l1rEKTaamNhmQMp4VcO58guS+T
-V5jCp7sIdwFYkJWzd4rlOy1yIlfyHxIQKtzSCNWpSWY9sXgyhZMyfOVXv7PxSvjq
-bcavTv/kFN3WSFgWMXulcvxWAJpSlGGteNpbWgXsKr5ot0M4pTv2ql28XSCP+VoC
-vnbZKkJi+Wc9t/Wce5xTa/zVd0IpB50jK4BFILZkZUg+1jfgS0u4PMsL+Rv7CjJZ
-fQnVqVmcKJK+u51tKryD7781ui8E4JCMDBF+QpZ1hQo4qPVQ+Oa5Or5n9a0VssQR
-K2JX0QoVlzYCbx5tqfRVmXLQ
-=yeeC
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms1BFsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+zWgQAJ17n/yKeLOv/B3WRLf5
+DeuLdpoZbEQL85Qm3H728P60vF5q1xdjbVZ8+dOr01Yv8+d1OCUIgdv9Y+z6k4al
+bfDZeUOlm19jpD6nVXDxT2DIGIxLHoMANK4Dbfkda19upnF441g86ocJfsltjNK/
+6LjkfaM1j/eYuZasq/FAe3iz0fAUY4f78o+6tvzOyL3U5Njo2hrQSfoAmGHpJkx8
+fsPdyg+HQ7+/+bQ9PJdoAaDUrHJCp7nNiWczfGHimu0jhg5SmaVViqjZEQYzWT9Z
+k/2itPlhQcKX9YLVAUlTLV4esuP2OnAfMrTbT5rnS+YluaLEzXE5yfSx1DpQjctD
+VO5iq5PG8zI2J1QQ6siSapNs3gjOpXSMd9GLfMFRUlIDNj/8rw9htUwme0LKnne9
+C3NSQ6XOwgp+AxHZ+taQXE/yN5lGUP+SY5AOUbSd1nLxoT5o6KGxpcFKOhicKT85
+0EjqvcC9F6mk9tq1xbXudurdpnjF4PWj/LhZuVSchg2NHouJoWo6AVtXSdoT86fe
+7foOjHEiz86Ovzm0QFMIxoOwim3lmHK52d500Kz0p74nanJTDV/mbheWlz8DGq20
+wnoorkCR3eGDR+1Lv95k7PVmKII0P7AHKdT6+s3Y5Fdh2LZV66//PKf6SZ0wKWU6
+ErTgC6BCQsLTvEmeTADEmAZ/
+=2d2O
 -----END PGP SIGNATURE-----
 
---===============2775232512936592676==--
+--===============2932755562718924159==--
