@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3538827539331219250=="
+Content-Type: multipart/mixed; boundary="===============8343325993899580935=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 30 Dec 2026 09:07:49 -0000
-Message-Id: <179862166995.409026.14030560524034679635@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 09:08:16 -0000
+Message-Id: <179862169685.409249.15673166208683248204@gitolite.kernel.org>
 
---===============3538827539331219250==
+--===============8343325993899580935==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,18 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
+    old: 553b6598e0005fd0c471e0fcfeca583f9b65a82c
+    new: f69035c81d74357401522b7e4275fa6d7f482a85
+  - ref: refs/heads/tip/urgent
     old: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
-    new: 553b6598e0005fd0c471e0fcfeca583f9b65a82c
-    log: revlist-ec4bfec84a86-553b6598e000.txt
+    new: f69035c81d74357401522b7e4275fa6d7f482a85
+    log: revlist-ec4bfec84a86-f69035c81d74.txt
 
---===============3538827539331219250==
+--===============8343325993899580935==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-ec4bfec84a86-553b6598e000.txt
+Content-Disposition: attachment; filename=revlist-ec4bfec84a86-f69035c81d74.txt
 
 afd88e7ad78170040612f608203734156b8a9eb1 soundwire: stream: skip bps mismatch check for PDM streams
 b2e4aa5102fcb6c91b5b969dec83e548d53fb8ac phy: broadcom: ns2-usbdrd: cancel delayed work
@@ -319,6 +322,5 @@ a0bbc65addc2bb60ac75c5b179c638b60c026c43 Merge tag 'soundwire-7.5-rc1' of git://
 41fdcfc029eaeaee9e7ef2516544ad487110416e Merge tag 'dmaengine-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/vkoul/dmaengine
 e182ec0160947099e3c446eddca3776cc6583c79 Merge tag 'apparmor-pr-2026-12-28' of git://git.kernel.org/pub/scm/linux/kernel/git/jj/linux-apparmor
 f69035c81d74357401522b7e4275fa6d7f482a85 Merge tag 'kgdb-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/danielt/linux
-553b6598e0005fd0c471e0fcfeca583f9b65a82c Merge branch 'linus'
 
---===============3538827539331219250==--
+--===============8343325993899580935==--
