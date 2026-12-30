@@ -1,60 +1,52 @@
-Content-Type: multipart/mixed; boundary="===============4391876210800946922=="
+Content-Type: multipart/mixed; boundary="===============0294476788472660567=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Wed, 30 Dec 2026 13:49:46 -0000
-Message-Id: <179863858612.742053.15245605375572271882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless
+Date: Wed, 30 Dec 2026 13:56:30 -0000
+Message-Id: <179863899045.746694.12014327550787250724@gitolite.kernel.org>
 
---===============4391876210800946922==
+--===============0294476788472660567==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/wireless/wireless
+user: jberg
+git_push_cert_status: E
 changes:
-  - ref: refs/heads/sasha-cvss-important
-    old: d0f34cb94be59c10ed93fb714dc2d6767f13b8d0
-    new: d278298c40ceaae43a53adcea54f68979c571841
-    log: |
-         4c778e80ff8228e3da3c4ded27347fd58099cb9b updates based on latest stable kernel releases
-         4c6a2277d6a4598992eff4f91365805851178e60 assign a cve id on request
-         6f63dbf1993a08e9a036dd4dbdf4c8edc8831d99 strip the new mbox file
-         b190915b56c919550c175574f7164c8575f4e752 Merge branch 'sasha-cvss-important'
-         d278298c40ceaae43a53adcea54f68979c571841 updates based on cvss score additions
-         
+  - ref: refs/tags/wireless-2026-12-30
+    old: 0000000000000000000000000000000000000000
+    new: fbf73a5ce944effc0a1187741bc32f1fd9ebdfd6
 
---===============4391876210800946922==
+--===============0294476788472660567==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798638620 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1798638585-dab394a19a51796228203324fab23a1c3b2300e8
+pusher 7BF9099A 1798638946 +0100
+pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless.git
+nonce 1798638946-190ff94d866e545b596738c9cf1e8e968a57ef3c
 
-d0f34cb94be59c10ed93fb714dc2d6767f13b8d0 d278298c40ceaae43a53adcea54f68979c571841 refs/heads/sasha-cvss-important
+0000000000000000000000000000000000000000 fbf73a5ce944effc0a1187741bc32f1fd9ebdfd6 refs/tags/wireless-2026-12-30
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms1DBwbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+0rkQAIpxFfBfKmIyvtceMtiY
-z2vgpgp3bBjH2c8kMCWevWEMQy0T4NDysihN4hMrjVzKKu2rhshy91bAmNxvGOOh
-tE3ep4kx4ZlFkL225/qvC5Sgq59vX6sSJT3FO9GK6RNLt0aVdFo82TUXdlAPFBWm
-DV9W4PIhFQqCMLZebcz6iuCExf+PhToPR9aeoalHzMAJM4cXGxyrRz/ysfhnw1/G
-2vxVrR8d8V0yLEWQHePm78GIKEfQeBwsXtJkRP7vu8cuaJoiyjPICJj/0PYQ4SrB
-rqxSizymltX1tTNsMlCFunD0m1b9h3Sn3lonZK8DDf6qgqa+MDynk6jgBnXSBjBp
-xCet2monTLEiqFOa5iayewV9CeDCJmx6NTJOZu8sRQwDALzs6KvM0JYWnk7vTL9O
-jWla6Md51gS+mbR5c6H4bAHvHVCvNZSwIpZozZlqhJLVGPxk8wkpjeb8RksGVuOx
-Tn3/eaRL+M4m2pyJSAMyyuKiVIdqsUh1YRnoamiA0GlFslRPn00ApQi++TuJTwgc
-TxF88CGt7RgjGBpaL9AEsR+cj4iKS2tJBeLsz9T6VTnVSo5NjrU1U6I1EFh4P2hN
-Y7NHbbi1GZ13LUHCZBzbrtMpeLJ+VGngODZ9HBPEejP/+u6hMQlCEhppzs7trNQh
-CArxNwox/6Z0M+6lhpdNO3dj
-=9Ch9
+iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAms1DWIACgkQ10qiO8sP
+aAA/aQ//ZtvW34/qYE7JMb80LV/SEoPxgu2uEyN9CULzyJJVXdxXlJfo6aalMpZg
+sikSRMTBaC0E9ivmbq78OYbWTu9iFK2dZTGqsfPX1Rwf+1AtPsmDAvy3MMKioXbR
+DatoJ5UrI/JizJGKGzbyR1L1Efe55Kc+FpLB1eNVZd0w2H4kKrdP+duTZhmguWbj
+H01uuxU9dYvW1krlkYS6mRQCNk4j5JMG1o+amY4mZMsMyOXpsg2oXctjSkEbzUI1
+sEk+QAV4i6EaKPmHgMhtnSWkaVmmUG+FcArGZaD9QbaA0+igxG2TIxGzwE7aiwRx
+EqZsAQSnKOf8Gs4klOfDRlntRA12hEIY/JWJ3VLd3xzgQld80TnEMOoN7RfoZzSE
+dzIgq683THRdUfOS+fv09v91dqD8cuYL8+qA8PzjOZyMN+KBwxtAjKuu8gO0kma/
+neCS/zTr86cIeWFNgrLg/y9Y1Xw5SqDYV8j1SmPa+hqV+8NZrfynI6i+2y/3HRW6
+0GuzjYj742aDzZ6YvXqLr/k8lRzkft7Jfh48Ru4TlzFgUiicOf/0q0FMJNC+sTMs
+YSHcdfyLrR48/6S/cJuQ5DDjUS/w5a0PRqojV8jZchodSGvweRIJdqb8E7IFGAJB
+LfAgzne8wd6XA/gfXEcMwo3p2EGk1PyaPutgSrCKdiaIAYouT5w=
+=DcLL
 -----END PGP SIGNATURE-----
 
---===============4391876210800946922==--
+--===============0294476788472660567==--
