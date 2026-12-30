@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 30 Dec 2026 20:37:23 -0000
-Message-Id: <179866304333.962403.4253909742659838744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 30 Dec 2026 20:44:57 -0000
+Message-Id: <179866349711.965610.129899576806815662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
 changes:
-  - ref: refs/heads/main
-    old: 14fad56fae1997855d9dc227ba62e4c2a6b36416
-    new: a1a0a098836012cb2106a1ffaf0d49630beae4c5
+  - ref: refs/heads/master
+    old: eab86ff4dcb229c22c47fbfaee6723fe24a588c3
+    new: f7c7d333fced87c5a0c4d3adae8c66ee3a25e2f0
     log: |
-         a1a0a098836012cb2106a1ffaf0d49630beae4c5 net: dsa: mv88e6xxx: remove MDIO bus from list when unregistering
+         f7c7d333fced87c5a0c4d3adae8c66ee3a25e2f0 Fixes for all trees
          
