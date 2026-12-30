@@ -1,20 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 30 Dec 2026 01:54:59 -0000
-Message-Id: <179859569919.179737.3667585674990024186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 30 Dec 2026 02:00:43 -0000
+Message-Id: <179859604317.184340.4419265382818479593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
-user: kuba
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/main
-    old: 9cbb6ce8a9db39757aa582cf3cc0af4815753a02
-    new: b7c4466894b28fef1cff3c3330f0f21b0c6bb964
+  - ref: refs/heads/master
+    old: 6fd485379e7d89f21adb21f5a2b3c2120d1f078c
+    new: b8c61acf0e46850b888124aa04d58ef3d47809f6
     log: |
-         721db2d85572e3bd98eac27d1b7a04b03ff3dbdc forcedeth: call nv_disable_irq() outside np->lock in nv_set_loopback()
-         b7c4466894b28fef1cff3c3330f0f21b0c6bb964 net: stmmac: bound XDP TX buffers to the descriptor length limits
+         b8c61acf0e46850b888124aa04d58ef3d47809f6 pam_cap: log unused config rules with the "debug" argument
          
