@@ -1,52 +1,46 @@
-Content-Type: multipart/mixed; boundary="===============0294476788472660567=="
+Content-Type: multipart/mixed; boundary="===============8650271252269484476=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless
-Date: Wed, 30 Dec 2026 13:56:30 -0000
-Message-Id: <179863899045.746694.12014327550787250724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Wed, 30 Dec 2026 13:59:31 -0000
+Message-Id: <179863917140.747379.197298782118088152@gitolite.kernel.org>
 
---===============0294476788472660567==
+--===============8650271252269484476==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wireless/wireless
-user: jberg
-git_push_cert_status: E
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/tags/wireless-2026-12-30
-    old: 0000000000000000000000000000000000000000
-    new: fbf73a5ce944effc0a1187741bc32f1fd9ebdfd6
+  - ref: refs/heads/ksmbd-for-next
+    old: e09e10c6c4244eb4870ebf7dacf30766e0002ce6
+    new: e066ea5d2f8e7524609eee17973b988b63c7f485
+    log: revlist-e09e10c6c424-e066ea5d2f8e.txt
 
---===============0294476788472660567==
+--===============8650271252269484476==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-e09e10c6c424-e066ea5d2f8e.txt
 
-certificate version 0.1
-pusher 7BF9099A 1798638946 +0100
-pushee ssh+git://korg/pub/scm/linux/kernel/git/wireless/wireless.git
-nonce 1798638946-190ff94d866e545b596738c9cf1e8e968a57ef3c
+6001ae03bad4ea100339e7a8d51d1d62aacea388 ksmbd: check WRITE_DAC and DELETE against the DACL on open
+d82c9cd5029de78971eadd244dace37c7d440da7 ksmbd: check NT ACL on FILE_DELETE_ON_CLOSE opens
+42700163b6eff8862154e8758ae72a18280f8b75 smb: smbdirect: size send queues for RDMA I/O without MRs
+6421b46307d7cf310b747cf9dba720a105f120ba ksmbd: clear the cancel callback under request_lock
+a0023ad937870b4c5011dfff5848573a662ccee0 ksmbd: refuse guest sessions if encryption is mandatory
+28625e904c30cb3181ad04eff738a0712c67d262 ksmbd: always initialize struct msghdr completely
+be913a07e8902d6b5ed08aceeefc965e18f3dec4 ksmbd: check delete access to the target of ReplaceIfExists
+53c970daed7c9af7a56243174bfcc1bbdfef2b29 ksmbd: do not queue the reply of a failed tree connect twice
+6bb0847a5fc5aba98d5d65467d29777381aa30be ksmbd: restrict implicit READ_CONTROL to owner
+e4cb6c012d4e8f92a8043d2180a3f5fb4a282172 ksmbd: validate interface list at startup
+252217e40b8ecdf270d33266872bb4b68475864f ksmbd: accept POSIX negotiate contexts longer than 16 bytes
+505c94a94ba9f5e531f9ac2581cef56756220995 smb: smbdirect: don't post RDMA READs that siw can't start
+f5ab5d81525125595af47ceb5f5aabdbd28e2837 smb: smbdirect: drain the send queue if ib_post_send() fails
+921a3dc742b3d86049cdad4297cb96991a163e3f smb: smbdirect: arm the negotiate timer before the receive is posted
+5747f3ca82f9bb52533843566b0e94385aea3e90 ksmbd: check byte-range locks per open in zero data, trim and copychunk
+e066ea5d2f8e7524609eee17973b988b63c7f485 ksmbd: build a response when the connection state stops a request
 
-0000000000000000000000000000000000000000 fbf73a5ce944effc0a1187741bc32f1fd9ebdfd6 refs/tags/wireless-2026-12-30
------BEGIN PGP SIGNATURE-----
-
-iQIzBAABCgAdFiEEpeA8sTs3M8SN2hR410qiO8sPaAAFAms1DWIACgkQ10qiO8sP
-aAA/aQ//ZtvW34/qYE7JMb80LV/SEoPxgu2uEyN9CULzyJJVXdxXlJfo6aalMpZg
-sikSRMTBaC0E9ivmbq78OYbWTu9iFK2dZTGqsfPX1Rwf+1AtPsmDAvy3MMKioXbR
-DatoJ5UrI/JizJGKGzbyR1L1Efe55Kc+FpLB1eNVZd0w2H4kKrdP+duTZhmguWbj
-H01uuxU9dYvW1krlkYS6mRQCNk4j5JMG1o+amY4mZMsMyOXpsg2oXctjSkEbzUI1
-sEk+QAV4i6EaKPmHgMhtnSWkaVmmUG+FcArGZaD9QbaA0+igxG2TIxGzwE7aiwRx
-EqZsAQSnKOf8Gs4klOfDRlntRA12hEIY/JWJ3VLd3xzgQld80TnEMOoN7RfoZzSE
-dzIgq683THRdUfOS+fv09v91dqD8cuYL8+qA8PzjOZyMN+KBwxtAjKuu8gO0kma/
-neCS/zTr86cIeWFNgrLg/y9Y1Xw5SqDYV8j1SmPa+hqV+8NZrfynI6i+2y/3HRW6
-0GuzjYj742aDzZ6YvXqLr/k8lRzkft7Jfh48Ru4TlzFgUiicOf/0q0FMJNC+sTMs
-YSHcdfyLrR48/6S/cJuQ5DDjUS/w5a0PRqojV8jZchodSGvweRIJdqb8E7IFGAJB
-LfAgzne8wd6XA/gfXEcMwo3p2EGk1PyaPutgSrCKdiaIAYouT5w=
-=DcLL
------END PGP SIGNATURE-----
-
---===============0294476788472660567==--
+--===============8650271252269484476==--
