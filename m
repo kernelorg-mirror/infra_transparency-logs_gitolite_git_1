@@ -1,23 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 30 Dec 2026 21:34:10 -0000
-Message-Id: <179866645026.992873.14786939014365160784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/smb
+Date: Wed, 30 Dec 2026 22:25:14 -0000
+Message-Id: <179866951481.1021158.8725052208436920653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mst/vhost
-user: mst
+repo: pub/scm/linux/kernel/git/linkinjeon/smb
+user: linkinjeon
 changes:
-  - ref: refs/tags/for_linus
-    old: da0b82b66b3e353e58feb32f6803e6f1b449aab3
-    new: 9b3015666b9be69e7e8e4ee96ce0e2096ce0eb81
+  - ref: refs/heads/ksmbd-for-next
+    old: 34b91770e8859bfec71f2363fba7af4b71728a2f
+    new: a966d1f9bbf5c6bd12846ef05c2de157db24b6d9
     log: |
-         a54622d497ad2680d28034e8337da721c4890c88 vhost: account the per-device kernel allocations to memcg
-         505249b8a1d3d6ef242678dfdbf20567b778cdc6 virtio: console: fix use-after-free after failed restore
-         eb7aefd40a4e8cda61f8f7765e6d8779740489c2 vhost-net: free the zerocopy ubufs reference when a vq is reset
-         57a399254f090842e46d4c6927f5be588d19b30d vhost-net: return the descriptors of a failed TX batch
-         17761b73b318d3d4b512ec6bc22dd7199bdfe1f2 virtio_blk: validate zone append sector from device
+         4236cf4310a430f5c0013e3934acfbefd3de44f3 ksmbd: do not use the length of an xattr that was not read
+         fc10b6918ee9963a439a25582dc5400279fe4163 ksmbd: do not open a directory with O_PATH if the client can write
+         ea540221b2ff4390c39a750e4e7fe49d8b43374e ksmbd: fix the position after a read of a named stream
+         1ad0d1c1a34349138ed3fd0198f6dc9be6afc970 ksmbd: do not extend a named stream by a write of no data
+         a966d1f9bbf5c6bd12846ef05c2de157db24b6d9 ksmbd: report whether a named stream was created
          
