@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/liburing
-Date: Wed, 30 Dec 2026 14:07:13 -0000
-Message-Id: <179863963354.752328.13746817500138036333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 30 Dec 2026 14:08:33 -0000
+Message-Id: <179863971363.752674.11064938383569999606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/liburing
-user: axboe
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
   - ref: refs/heads/master
-    old: 3377713b363354e33266ff5b2ed42df4b1dc75d6
-    new: fc66887f457d5e531308a420e82d7b4bd46402bd
+    old: 251f8fa424fc33d512728ae48bdb2a76d974ba2b
+    new: b586ab4c7a7a82ce4e5a47b70fb5fab9d361dc72
     log: |
-         fc66887f457d5e531308a420e82d7b4bd46402bd Bump library version to 2.17
+         b586ab4c7a7a82ce4e5a47b70fb5fab9d361dc72 pam_cap: update the help texts for "debug"
          
