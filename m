@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 30 Dec 2026 00:03:00 -0000
-Message-Id: <179858898067.110047.135742315555332651@gitolite.kernel.org>
+Date: Wed, 30 Dec 2026 00:21:46 -0000
+Message-Id: <179859010655.120157.12364735210085717082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,9 +12,8 @@ repo: pub/scm/linux/kernel/git/netdev/net
 user: kuba
 changes:
   - ref: refs/heads/main
-    old: 9ccf17aca1b39bff4dde97cf3ccbf465963768f1
-    new: b1cf50935751fe432cbcc2e275180403b9848242
+    old: b1cf50935751fe432cbcc2e275180403b9848242
+    new: ab2887e0b85aaab2a704ee6075f180536f637e9c
     log: |
-         589cd1356f75bdd22f49dffbf65e212af48535ef tcp: fix UAF when listen() fails on a previously connected socket
-         b1cf50935751fe432cbcc2e275180403b9848242 vmxnet3: wake TX queues on link-up to reschedule the qdisc
+         ab2887e0b85aaab2a704ee6075f180536f637e9c udp: fix IPv4/IPv6 route type confusion in udp_sendmsg()
          
