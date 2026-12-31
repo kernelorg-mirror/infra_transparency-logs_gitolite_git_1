@@ -1,24 +1,23 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
-Date: Thu, 31 Dec 2026 01:28:21 -0000
-Message-Id: <179868050105.1125784.3309102469477049080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
+Date: Thu, 31 Dec 2026 01:29:07 -0000
+Message-Id: <179868054758.1126034.9759095414280255886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/damon-hack
+repo: pub/scm/linux/kernel/git/sj/linux
 user: sj
 changes:
-  - ref: refs/heads/master
-    old: e390393cb5d9054a4eb50a65db5638b7b47dcbc9
-    new: b3469c8553503a9d93d4533c7ce37bb3a412db41
+  - ref: refs/heads/damon-for-next-fixes
+    old: 630143ae27a6277a2933394f30d055368a4c28e0
+    new: d98975f67b4661f031b91ebe02d2256ad5e749d3
     log: |
-         364e968b4dafbf5530884b63594b46b2f37bb1c5 scripts/patches_backup_*: use 'git describe --long' for assembled tree
-         19fcb7263015e1e35a8e8c14e663372a9fee63d7 patches/hack: drop mistakenly added commit
-         5984cdeecd22f10f5704f41acac96568385c9692 patches/mm: update
-         aa91ff4c87fd56ba00160b177419ee2c7b0ec1b7 patches/hack: update mm squash-merge patches
-         51f4f2907d574a2ee6b97ed2f95fe9f376f8120c patches/hack: update tag orders for fixes
-         b3469c8553503a9d93d4533c7ce37bb3a412db41 patches/for-next-fixes: update
+         3bcff3c24afe8ecae2c463e2a132ac54fb9abac7 mm/damon/sysfs: skip registration if DAMON core init fails
+         1b7fed7a680930f27d8d186fc07af44335ad7f37 mm/damon/paddr: prevent address wrap in pageout walks
+         f3ea94b4c3158839e53018aff09570e8ff936f2c mm/damon/paddr: prevent address wrap in LRU action walks
+         b60c9bb18d3b20cacaa44e6455c48871d964acc0 mm/damon/paddr: prevent address wrap in migration walks
+         d98975f67b4661f031b91ebe02d2256ad5e749d3 mm/damon/paddr: prevent address wrap in stat walks
          
