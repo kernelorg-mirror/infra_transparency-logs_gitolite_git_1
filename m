@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Thu, 31 Dec 2026 10:21:39 -0000
-Message-Id: <179871249918.1406407.15245892211396913980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/liba2i/liba2i
+Date: Thu, 31 Dec 2026 10:43:56 -0000
+Message-Id: <179871383665.1417285.7053768021253899805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/xiang/erofs
-user: xiang
+repo: pub/scm/libs/liba2i/liba2i
+user: alx
 changes:
-  - ref: refs/heads/fixes
-    old: 9eb4c95495f4fec991edea7f0eac8b818f3bbe7c
-    new: d7037fc42ef0439d7ae793d756ddbb5b40262fb8
-    log: |
-         d7037fc42ef0439d7ae793d756ddbb5b40262fb8 erofs: tell 4-byte extent records by their size
-         
+  - ref: refs/tags/liba2i-1.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 47625ba0ffd627a70e92ad7b877de80df4050a6d
