@@ -1,57 +1,84 @@
-Content-Type: multipart/mixed; boundary="===============7430544649386808922=="
+Content-Type: multipart/mixed; boundary="===============3916761612581978941=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/security/vulns
-Date: Thu, 31 Dec 2026 09:05:58 -0000
-Message-Id: <179870795800.1367235.5927448682093105390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/linux
+Date: Thu, 31 Dec 2026 09:36:12 -0000
+Message-Id: <179870977231.1382941.13570006459996083474@gitolite.kernel.org>
 
---===============7430544649386808922==
+--===============3916761612581978941==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/security/vulns
-user: gregkh
-git_push_cert_status: G
+repo: pub/scm/linux/kernel/git/mm/linux
+user: david
 changes:
-  - ref: refs/heads/master
-    old: 1df3661948ce566a70b57be2824e4b97cb206241
-    new: 06c48c1eb05c79894b650fae7e0f450f20bf8fa3
-    log: |
-         d906cf1ee5c4a975614d1b9971c3da29c12095b3 reject CVE-2026-146176 as it was reverted
-         06c48c1eb05c79894b650fae7e0f450f20bf8fa3 fix up the id for CVE-2026-99877
-         
+  - ref: refs/heads/for-next
+    old: c8d05955ea63f3ef07e9c9287608286fb2b28f14
+    new: c2ddb4eed09ea5c7d8bc7790f6113a3a5a7e88b2
+    log: revlist-c8d05955ea63-c2ddb4eed09e.txt
+  - ref: refs/heads/for-next-fixes
+    old: 843103ae607c13eb06a7f24931416f36a153c19a
+    new: 807c76ddd91d171c7c730eebcffaf1ba9979da1b
+    log: revlist-843103ae607c-807c76ddd91d.txt
+  - ref: refs/heads/for-test
+    old: 07f8660e0dc2b27f59f575ded0ac494ddf79cfee
+    new: e7a34f03b0f9596fcc3b5676c60b2705a686c1a5
+    log: revlist-07f8660e0dc2-e7a34f03b0f9.txt
 
---===============7430544649386808922==
+--===============3916761612581978941==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=git-push-certificate.txt
+Content-Disposition: attachment; filename=revlist-c8d05955ea63-c2ddb4eed09e.txt
 
-certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798707952 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/security/vulns.git
-nonce 1798707953-9462941cfdc76904eb3e8d29ddf2b7bd8edc0ea0
+3bcff3c24afe8ecae2c463e2a132ac54fb9abac7 mm/damon/sysfs: skip registration if DAMON core init fails
+1b7fed7a680930f27d8d186fc07af44335ad7f37 mm/damon/paddr: prevent address wrap in pageout walks
+f3ea94b4c3158839e53018aff09570e8ff936f2c mm/damon/paddr: prevent address wrap in LRU action walks
+b60c9bb18d3b20cacaa44e6455c48871d964acc0 mm/damon/paddr: prevent address wrap in migration walks
+d98975f67b4661f031b91ebe02d2256ad5e749d3 mm/damon/paddr: prevent address wrap in stat walks
+0c211e8f86d05abbf953995914c5ae0a4b355989 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
+9533e011b02bd20aa30603e71090052738e682ce Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+dbf6aba1b31031e84278fcf57f423da26d8937a9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/damon.git for-next-fixes into for-next-fixes
+807c76ddd91d171c7c730eebcffaf1ba9979da1b Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+d9ab6818870de24eaf5a2bea37f9e3d9beba9eb6 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
+c2ddb4eed09ea5c7d8bc7790f6113a3a5a7e88b2 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next into for-next
 
-1df3661948ce566a70b57be2824e4b97cb206241 06c48c1eb05c79894b650fae7e0f450f20bf8fa3 refs/heads/master
------BEGIN PGP SIGNATURE-----
+--===============3916761612581978941==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-843103ae607c-807c76ddd91d.txt
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms2GvAbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+/RIP/2M9hTRkTVq25CJBYsyl
-ezzP3lOpKaCHPoeDnzoXt0zZwdk2h+A/3tkjH70Pj+tAtmD0toUssuDnt/OJgwe0
-z1kF1sG/VpSkRQeylrallFUqFZLuAhOw32UXst/kGcKZyyqUW8V7tdwas1iaJ7bk
-DNcmoef0FuMdsGRggBlWsxo5WkmT6iJASE7CqRaNNrxsDmpjBZF6quu1YWfWgkDs
-QU349aqMGsBFPFIq5QTtMBvlW3CgBqUn5hkRt9+Foaiu8o4c6SPoQ6V6Dm4vN73I
-M5L8DwL/zqEtlBrAA0DzGR+V222QvjvZ+ZtlmhVkaUzlxkig7EvgZGa0flCX8YMN
-5TVIpvvzALyh0PkEfIBrB7+fYfrODf9KXS490q/8xF3Y8tbFlykn8rWICYVMtLiX
-Me5HzsXCQHIohc4aWRGjKJCk+Lr0EaxwSijr3uK0G1ZT9+AUXzL70fqWF3gcF4OA
-gUct4qLycb1Sz32EM5QGaVgpH1b0JaXASJDDkjibHFbV7SeauZ7f4pT15Z41+i2v
-k+Vy7JQsfyDUxCWy+wLLFIsvrVrcGe7fcJqR8+70sTy7nRVkwb21yN30VVNhdpbA
-Oom1O5cQVfFJYQYhran+bfMZHYOAFDRcTy8pB+WaFzv8n2hcCFHYZc/sfujBEleW
-eKmgYrA6vWvXVnXjfCg58BlY
-=JiMk
------END PGP SIGNATURE-----
+3bcff3c24afe8ecae2c463e2a132ac54fb9abac7 mm/damon/sysfs: skip registration if DAMON core init fails
+1b7fed7a680930f27d8d186fc07af44335ad7f37 mm/damon/paddr: prevent address wrap in pageout walks
+f3ea94b4c3158839e53018aff09570e8ff936f2c mm/damon/paddr: prevent address wrap in LRU action walks
+b60c9bb18d3b20cacaa44e6455c48871d964acc0 mm/damon/paddr: prevent address wrap in migration walks
+d98975f67b4661f031b91ebe02d2256ad5e749d3 mm/damon/paddr: prevent address wrap in stat walks
+0c211e8f86d05abbf953995914c5ae0a4b355989 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
+9533e011b02bd20aa30603e71090052738e682ce Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+dbf6aba1b31031e84278fcf57f423da26d8937a9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/damon.git for-next-fixes into for-next-fixes
+807c76ddd91d171c7c730eebcffaf1ba9979da1b Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
 
---===============7430544649386808922==--
+--===============3916761612581978941==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=revlist-07f8660e0dc2-e7a34f03b0f9.txt
+
+3bcff3c24afe8ecae2c463e2a132ac54fb9abac7 mm/damon/sysfs: skip registration if DAMON core init fails
+1b7fed7a680930f27d8d186fc07af44335ad7f37 mm/damon/paddr: prevent address wrap in pageout walks
+f3ea94b4c3158839e53018aff09570e8ff936f2c mm/damon/paddr: prevent address wrap in LRU action walks
+b60c9bb18d3b20cacaa44e6455c48871d964acc0 mm/damon/paddr: prevent address wrap in migration walks
+d98975f67b4661f031b91ebe02d2256ad5e749d3 mm/damon/paddr: prevent address wrap in stat walks
+0c211e8f86d05abbf953995914c5ae0a4b355989 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/vma.git for-next-fixes into for-next-fixes
+9533e011b02bd20aa30603e71090052738e682ce Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next-fixes into for-next-fixes
+dbf6aba1b31031e84278fcf57f423da26d8937a9 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/damon.git for-next-fixes into for-next-fixes
+807c76ddd91d171c7c730eebcffaf1ba9979da1b Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-hotfixes-unstable into for-next-fixes
+d9ab6818870de24eaf5a2bea37f9e3d9beba9eb6 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/core.git for-next into for-next
+c2ddb4eed09ea5c7d8bc7790f6113a3a5a7e88b2 Merge https://git.kernel.org/pub/scm/linux/kernel/git/mm/memcg.git oom/for-next into for-next
+e7a34f03b0f9596fcc3b5676c60b2705a686c1a5 Merge https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git mm-new into for-test
+
+--===============3916761612581978941==--
