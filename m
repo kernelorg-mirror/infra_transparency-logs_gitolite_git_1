@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7094894883223936094=="
+Content-Type: multipart/mixed; boundary="===============4832272572109152577=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Thu, 31 Dec 2026 15:26:15 -0000
-Message-Id: <179873077520.1570800.12846807895881127180@gitolite.kernel.org>
+Date: Thu, 31 Dec 2026 15:26:28 -0000
+Message-Id: <179873078849.1570923.1123344037172292300@gitolite.kernel.org>
 
---===============7094894883223936094==
+--===============4832272572109152577==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/jejb/scsi
 user: jejb
 changes:
-  - ref: refs/heads/misc
-    old: 60a37fefc2cf68f68b03a02f3e49d0b4a08e5e8e
-    new: f9fa2918348b315b033921e1eb0662b7918986ff
-    log: revlist-60a37fefc2cf-f9fa2918348b.txt
+  - ref: refs/heads/for-next
+    old: ff77a945ae6002d024fdb5bd0d9f45dc2fc56f41
+    new: 643c0145c967bea0f29582e90d6d802a068daf4a
+    log: revlist-ff77a945ae60-643c0145c967.txt
 
---===============7094894883223936094==
+--===============4832272572109152577==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-60a37fefc2cf-f9fa2918348b.txt
+Content-Disposition: attachment; filename=revlist-ff77a945ae60-643c0145c967.txt
 
 7fc08654c45331ce49f2ab7338a72919dcd9dac8 scsi: ufs: core: Factor out TX EQTR FOM measurement helper
 fa21dd6d3ed137ef19a2845d3f8888e6dbc2f1ec scsi: ufs: core: Support multi-run FOM averaging during TX EQTR
@@ -55,5 +55,6 @@ b0349a316f80145f1172cfd5c32a051553e028d7 scsi: ufs: qcom: Keep the PHY powered w
 1eca160a79fa54a9abf90136cbe86b8aaf97d8af scsi: scsi_debug: Fix UAF in target fail_reset debugfs
 a6eed14a1418b4cc07a6b1a3420d9d48d4ee2404 scsi: scsi_debug: Set .owner = THIS_MODULE on debugfs file_operations
 f9fa2918348b315b033921e1eb0662b7918986ff scsi: lib: Make LIBMULTIPATH invisible
+643c0145c967bea0f29582e90d6d802a068daf4a Merge branch 'misc' into for-next
 
---===============7094894883223936094==--
+--===============4832272572109152577==--
