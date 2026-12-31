@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Thu, 31 Dec 2026 17:04:23 -0000
-Message-Id: <179873666337.1621796.2397684921734019602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/driver-core/driver-core
+Date: Thu, 31 Dec 2026 17:11:02 -0000
+Message-Id: <179873706288.1626533.16677708879209079613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/driver-core/driver-core
+user: dakr
 changes:
-  - ref: refs/heads/arm64-nospectre-v1
-    old: 0000000000000000000000000000000000000000
-    new: 36094c5b6385da3d2e08a1a1102498445102dd2d
+  - ref: refs/heads/driver-core-linus
+    old: c773cf0e4928efc7159f9986770b29047390fbe8
+    new: 99a26631de1ee98f575380ed7988759ee714b241
+    log: |
+         99a26631de1ee98f575380ed7988759ee714b241 rpmsg: char: Allow binding through driver_override
+         
