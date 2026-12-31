@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wens/wireless-regdb
-Date: Thu, 31 Dec 2026 15:14:28 -0000
-Message-Id: <179873006809.1562617.2552960827007945338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
+Date: Thu, 31 Dec 2026 15:14:35 -0000
+Message-Id: <179873007593.1562727.1235209275381832000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/wens/wireless-regdb
-user: wens
+repo: pub/scm/linux/kernel/git/sj/damon-hack
+user: sj
 changes:
   - ref: refs/heads/master
-    old: e195d59da2d7d359ae822b663eb7ce4ca8d167e0
-    new: 641ae17f90766428bd24d68959bc902ec684a090
+    old: 9e9078c8fc81fe8a2b26b1e6c9ee2ef9991b8fec
+    new: d185a2e0d9dbbda9dd008a63779d2f70482ffe4d
     log: |
-         641ae17f90766428bd24d68959bc902ec684a090 wireless-regdb: update regulatory database based on preceding changes
+         9590b722e3b0da586346502f844325611e5ba832 patches/mm: update
+         d185a2e0d9dbbda9dd008a63779d2f70482ffe4d patches/hack: update mm squash-merge patches
          
-  - ref: refs/tags/master-2026-12-31
-    old: 0000000000000000000000000000000000000000
-    new: 560e03af4afa6e96800e863526bf24c211fbee8e
