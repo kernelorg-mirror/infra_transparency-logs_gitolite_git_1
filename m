@@ -1,17 +1,17 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sj/linux
-Date: Thu, 31 Dec 2026 01:29:07 -0000
-Message-Id: <179868054758.1126034.9759095414280255886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
+Date: Thu, 31 Dec 2026 01:29:41 -0000
+Message-Id: <179868058171.1126205.7782746688718183628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/sj/linux
+repo: pub/scm/linux/kernel/git/mm/damon
 user: sj
 changes:
-  - ref: refs/heads/damon-for-next-fixes
+  - ref: refs/heads/for-next-fixes
     old: 630143ae27a6277a2933394f30d055368a4c28e0
     new: d98975f67b4661f031b91ebe02d2256ad5e749d3
     log: |
