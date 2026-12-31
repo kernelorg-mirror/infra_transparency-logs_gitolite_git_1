@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 31 Dec 2026 11:15:07 -0000
-Message-Id: <179871570796.1435089.6576269960179640877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 31 Dec 2026 11:18:42 -0000
+Message-Id: <179871592246.1435781.13302389107919807019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
-user: maz
+repo: pub/scm/linux/kernel/git/chao/linux
+user: chao
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-notify-fixes
+  - ref: refs/heads/bugfix/wip
     old: 0000000000000000000000000000000000000000
-    new: 87fb2bc153c7ec9d54f3732da58f9ca2752ff900
+    new: 3322f086b9ace84eb7adab6376de383ebcf77f26
