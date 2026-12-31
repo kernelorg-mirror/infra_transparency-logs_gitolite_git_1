@@ -1,23 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mm/damon
-Date: Thu, 31 Dec 2026 01:29:41 -0000
-Message-Id: <179868058171.1126205.7782746688718183628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sj/damon-hack
+Date: Thu, 31 Dec 2026 01:30:08 -0000
+Message-Id: <179868060805.1128121.4671678675297459204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/mm/damon
+repo: pub/scm/linux/kernel/git/sj/damon-hack
 user: sj
 changes:
-  - ref: refs/heads/for-next-fixes
-    old: 630143ae27a6277a2933394f30d055368a4c28e0
-    new: d98975f67b4661f031b91ebe02d2256ad5e749d3
+  - ref: refs/heads/master
+    old: b3469c8553503a9d93d4533c7ce37bb3a412db41
+    new: 9e9078c8fc81fe8a2b26b1e6c9ee2ef9991b8fec
     log: |
-         3bcff3c24afe8ecae2c463e2a132ac54fb9abac7 mm/damon/sysfs: skip registration if DAMON core init fails
-         1b7fed7a680930f27d8d186fc07af44335ad7f37 mm/damon/paddr: prevent address wrap in pageout walks
-         f3ea94b4c3158839e53018aff09570e8ff936f2c mm/damon/paddr: prevent address wrap in LRU action walks
-         b60c9bb18d3b20cacaa44e6455c48871d964acc0 mm/damon/paddr: prevent address wrap in migration walks
-         d98975f67b4661f031b91ebe02d2256ad5e749d3 mm/damon/paddr: prevent address wrap in stat walks
+         9e9078c8fc81fe8a2b26b1e6c9ee2ef9991b8fec scripts/push_branches: add an option for force-push
          
