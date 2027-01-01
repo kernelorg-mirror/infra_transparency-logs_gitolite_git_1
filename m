@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============1381178819799826784=="
+Content-Type: multipart/mixed; boundary="===============6411940902099718030=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 01 Jan 2027 07:12:18 -0000
-Message-Id: <179878753845.2136356.7034511150261109597@gitolite.kernel.org>
+Date: Fri, 01 Jan 2027 07:12:21 -0000
+Message-Id: <179878754180.2138008.13509999562437112550@gitolite.kernel.org>
 
---===============1381178819799826784==
+--===============6411940902099718030==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/usb
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/usb-linus
+  - ref: refs/heads/usb-next
     old: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
     new: 4282ca8931bb8199f569bb2bb46752b22b6b31f4
     log: revlist-ec4bfec84a86-4282ca8931bb.txt
 
---===============1381178819799826784==
+--===============6411940902099718030==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798787535 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798787538 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/usb.git
-nonce 1798787536-c8c2b1b6b56c41bf0ee40bea2fa6081d1919c6dd
+nonce 1798787540-6c660d02c1eb8c3dcf0fee1264b88568b58c2b36
 
-ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 4282ca8931bb8199f569bb2bb46752b22b6b31f4 refs/heads/usb-linus
+ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 4282ca8931bb8199f569bb2bb46752b22b6b31f4 refs/heads/usb-next
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms3Uc8bHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+h4AP/RYbq8AeUX7L5QmSxKYv
-+SRTNaYt9x5Lf09sgtDoXykCGKv3BkISjlw8zb0r1ZmrhLjjxfSYNgMjSCRJ10ra
-wQKVxooUcPlD246yMBEokKftFYxP7021Oz2k3tnAN/bcaLOjW61lT/VanCyGPNYH
-aQLqhboAo2wnwPJyQainkHw82tpeG8B68C0owXy0mvbMex4/TPPHyf6iw+nT7wOu
-gLxLqypqqiaoVTm1fJixXC/kDQQo+tBXCI2vZfwWA1vQRtYBDwaSw9avweVeih5O
-a1u9IWdIIsLMSLtIvdfs5biZ6x3lIEkJ5JtCbqPUGhvi0X/T7p1W1FGg0FqiGjjt
-SPp029pyvcSijhQGPuKNL2sUlOIdBrX3aUc8cjTRcLLrWeHdzaXYTCD4KX0eZjGR
-HHULRqjmnc+pyOeJO3EYOqlRu2+OXkNoiTI4EXkJ2xHz/F8uH4eaHxBoKcPlOSMT
-oFpdYhjhHgZdaR8zECBc6jY52J0ncYcJvu+kX9XEr72Lov3URn60aqlGFZBRQTbB
-eS0hmbHyD4wk+FDF07ZH5NTvMubfGziGwgnRqa3xtbz5H9y2pcH5VmdzWb/z0XKg
-xiaS7uIxjwLkppVsNnY6sCz5zlpM3fVbz7z0Deg4O8oPAJl6Km3buZWPAGbxgC3m
-0stwr9UG2XCyeq4n8+Xqp3IB
-=x7i1
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms3UdIbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+nloQANPvPPsimzXMNfc3si/g
+1Gtm0gTVDbrPPIMZIXYf+ThOo9xEgG/IUn0QwwZ7wce3Y0pHtg8DyDZXWypRAgMb
+cOyOzf8y5vBcOpykgZp3U/mcamXT1/MPOEQmAye5xKFj/VWzuXkHDRG9u4Osd0M4
+EhGd8TSREiJl9OSE/1K0vcj0UB29FIWwpBs7OdmwK01xgMZADeDhRH8cOrZ7Lyd5
+S3DXfEhwpaskawd5a2wASq0zpBsn4AF/zUfQmESvKeYbkkqZQF8K4wFoV57F8zLD
+RWlntXyu8MmmxwfPEJHM5nFaRMJCQnOmYKIDGfjZfy4HpWM4IPUnYVkW5z1JIcmw
+hd/QLCh/B0U9hxH1pWlGZE67zrLeV2a2Nh9fV/QDeIyLUYx0f9sC7C7Hi/PuByXt
+WHEpI0CYRE0TBT4xL2EfSGtOcQ+HBcGdlcKWAFnDt6slr63kNWJMki2Gy8kraOz/
+i0ThNaFO9TYcGJB+vYsDYBIfrfUfC3t2ddLwLcm3vsyLgmfBWSs1oZ4v1JvkQ/6Z
+oKeOoYUpSfLYgFuJBrgHjixegKo1gMt04eAcYmmzH1JSfixBvqXgATu8nBMVNltw
+YSyg2Swc+9aIWNlnM6LVrwxaLbNDgJxVHjSP0/xWDN2eGnXDAfiNm7EKw9KO5YHg
+GTQRq0/MOJu0i5Li338DIc+G
+=b81U
 -----END PGP SIGNATURE-----
 
---===============1381178819799826784==
+--===============6411940902099718030==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -889,4 +889,4 @@ ddc536f0e9f4a9b78cfebeeea3da90bc94282380 Merge tag 'drm-misc-next-fixes-2026-12-
 211c637f587463fc36ceef58dbb5f204ce0317f5 Merge tag 'drm-next-2027-01-01' of https://gitlab.freedesktop.org/drm/kernel
 4282ca8931bb8199f569bb2bb46752b22b6b31f4 Merge tag 'drm-fixes-2027-01-01-1' of https://gitlab.freedesktop.org/drm/kernel
 
---===============1381178819799826784==--
+--===============6411940902099718030==--
