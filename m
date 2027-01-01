@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============3398515023520076713=="
+Content-Type: multipart/mixed; boundary="===============2785432746459674186=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mptcp/linux
-Date: Fri, 01 Jan 2027 14:21:24 -0000
-Message-Id: <179881328480.2368249.3981618963340700013@gitolite.kernel.org>
+Date: Fri, 01 Jan 2027 14:22:37 -0000
+Message-Id: <179881335744.2368691.14181587650536283867@gitolite.kernel.org>
 
---===============3398515023520076713==
+--===============2785432746459674186==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -15,16 +15,16 @@ service: git-receive-pack
 repo: pub/scm/linux/kernel/git/mptcp/linux
 user: matttbe
 changes:
-  - ref: refs/heads/export
-    old: f381bffcd260f2f58c7631a7ae1f1f20e6b48f94
-    new: b5d30062041032a0d1a59a342d76feb994db4609
-    log: revlist-f381bffcd260-b5d300620410.txt
+  - ref: refs/heads/export-net
+    old: 18833ad14ab134dc8eb9f09a16018cbe440cc4e8
+    new: e1d6ed9ddcf18f05e645c0b15b485f9150957ff2
+    log: revlist-18833ad14ab1-e1d6ed9ddcf1.txt
 
---===============3398515023520076713==
+--===============2785432746459674186==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f381bffcd260-b5d300620410.txt
+Content-Disposition: attachment; filename=revlist-18833ad14ab1-e1d6ed9ddcf1.txt
 
 6907d4dfe5cb80b385a68849cab2b6279bd8af3e wifi: mwifiex: wait for rgpower host command responses
 617ea39bdad2fa733518fc99125dd566233b7e97 wifi: mwifiex: Fix skb leak for intra-BSS A-MSDU subframes in AP mode
@@ -102,71 +102,42 @@ a8817b06b348e582e6f575cdd950f377b5f52a70 net/smc: update link references in smc_
 73b746b4fce5720a60636463aed2fb04f17fae6d atm: copy device type name in __alloc_atm_dev()
 ed8cdad81d73b6427d25d37f04edfbb49965698a soreuseport: avoid reallocating skb->head in run_bpf_filter()
 32e1a480465c3651c2afcf064910df15726ba5c6 mlxsw: core_linecards: avoid deadlock cancelling status timeout work
-46dd77e9af56134befc34a3e6fb9dc4621917071 DO-NOT-MERGE: git markup: net
-63eab748f21e2e892b2ae6a34c36edc3fb6e1c19 DO-NOT-MERGE: git markup: fixes other trees
-8fef5b4acf51606c8142202bcf4324566b5fb881 mptcp: no sf left: process pending MP_FASTCLOSE
-c748f90904250c986250c9b09f55fa1e4f434667 mptcp: no sf left: process pending DATA_FIN
-025b3b4edcfc13a43457cd86c20ecff5a1ae5c74 mptcp: process pending close events at accept()
-55b98df03332e03e9606fab6037d55efb0f13360 mptcp: report errors received before accept()
-da4d4becf903d9f8d4c2a6713a870acc7767db45 mptcp: report sf aborts during deferred connect
-4c45c0af53df584e6cb446bae4805d2259b619fa mptcp: pm: in-kernel: fullmesh: skip closed subflows
-8c6a2fea2d2ced1f6dc008aad8b8e662f83280e5 selftests: mptcp: join: re-add the initial subflow endp with fullmesh
-b670d6ed2f82bdf1d71c466d0d46cc3a651e0e28 mptcp: pm: ADD_ADDR rtx: always stop the timer before freeing
-4b8791d3bd84a2a7fcff8df6ed06e6392592b0fa mptcp: don't release the listener's context twice
-232784da7467a12595dcfd5b4e1d972ce176082e tcp: ulp: fix torn ops when cloning a listener
-dfdc0aeab45e1343132def4e6abaa73dfa5e11bb tcp: ulp: deny espintcp on a former listener
-d0a8ea1210d8a0e090206b373ba3a7ca1fb7265c tcp: fix torn CC ops when cloning a listener
-a3b42743499aaecd9b84fef54f30795bdc950a3d mptcp: reset MP_JOIN subflows on simult connect
-e72e7f437bd8b0820c0bbd58f98cacf94d561d0f mptcp: fix MSG_PEEK after a partly peeked skb
-95cc6e2b5a3e236b1042c70687e909833ebc2ae0 mptcp: forbid fallback when queuing an MP_JOIN
-1cf214e3d60f5f854d0087f7b58ab1e02f1ebe67 mptcp: keep mapping when flushing the join list
-a3c30210e91d2a3485939487e4f970506e99a435 mptcp: close the subflows from the join list
-f251bd6bf69075a614501ddf86e181d10eb373f9 mptcp: close subflows closed while in the join list
-fe06fb1a6bb788261dd9717339eca6d820a16a58 mptcp: detach refused MP_JOIN subflows from the socket
-5ae1d659019a4058ca3b84ea0395fb95dc242809 mptcp: don't pass unmapped data before a reset
-55e506826a756a7db2de8ae7277f2f0c42d12171 mptcp: pm: userspace: don't set accept_subflow
-6d01e08253b887438cfd91c64ae302a5dcffe4b3 mptcp: pm: bound extra_subflows admission on userspace PM
-285f6a8b76fad143df28bac340b35fcbe6fa0729 mptcp: pm: tolerate extra_subflows reset on disconnect
-a3069c4e4a6f92c8aca351f68100431598479c15 mptcp: pm: userspace: cap extra_subflows on Netlink subflow creation
-ccb312ccf226635d47f11aca8fa1d0678aa6d01a mptcp: pm: reset MPC endpoint ID on disconnect
-902981e4fda86b17c57187bd6fe0e235a874127e mptcp: pm: kernel: laminar: count used endp once
-4372c3101066f9dab7e28a651c1d914bdec1ba0a mptcp: pm: kernel: laminar: set ID 0 if needed
-0131494af914afe91b7ac71f141b3084811e7be5 mptcp: apply cgroup sock_create settings to the first subflow
-44c7ef2cbcd422792d66efa8863aaafaf2436779 mptcp: use the MPTCP estimate for subflow rcvbuf growth
-683931eb9689de2a28bc06db997cc3f028eda505 DO-NOT-MERGE: git markup: fixes net
-da1cdb2a9658df86ce8d9a0bb5ad13cdc81e2a94 DO-NOT-MERGE: mptcp: add CI support
-df1e566252a07bbef8394a42d2ad1280bd938b7f DO-NOT-MERGE: git markup: end common net net-next
-e90697e00bf8afbeba8732f5ec8933f1d7765895 TopGit-driven merge of branches:
-af2e7ad8ad993b3d5b7816250b668adf6c4ea446 DO-NOT-MERGE: git markup: net-next
-b723253baaf3748913f5a7ab55335fc02b59bd68 mptcp: fix 32-bit jiffies wraparound in mptcp_reset_tout_timer()
-24fd8792d581cc74faba0d89ffa9f84083cbc950 mptcp: reject negative MPTCP_INFO lengths
-f590ae5fa24b55433e6063ca02fdb56f5a965e85 mptcp: diag: fix listeners missing from the dump
-9f7723ff5a217cda23e02414d7b2938e8a5ee790 selftests: mptcp: diag: Wait for all listeners
-934c80d8aaf0671536dca6229eaa36604217493c DO-NOT-MERGE: git markup: fixes net-next
-e07c52e9c3403c7cc8e95884f32ca842a8a65d52 mptcp: pm: init and release mptcp_pm_ops
-5343d8bfc76a823f2c5ad0e2d13680f08b47e822 mptcp: pm: add get_local_id() interface
-53572906f1644c03d5c19560896d33c76098a3c4 mptcp: pm: add get_priority() interface
-ea7548ef2ca32d2a6a270584185d8b24003aca0d mptcp: support MSG_ERRQUEUE on the parent socket
-c48a7299d9f54aa2c9d318bcc9f1dcda5eed0cc4 mptcp: sockopt: factor inet_flags propagation into a mask
-f85e3c03da9bfb4de4617c70672ec798b0263aab mptcp: propagate RECVERR sockopts to subflows
-6f26f160a8305bb0702e9a8799549dcd1a9ea0db selftests: mptcp: cover IP_RECVERR sockopt propagation
-b3f49acc69a52c0552f48977bde8367877ac9124 mailmap: add entry for Gang Yan
-f42fdd44b705dade00f44d849ae53d6d6bba2337 DO-NOT-MERGE: git markup: features net-next
-097f7b496b0c584dfabc0e5f9da86104139028f9 mptcp: reset the MSS when switching subflows
-b0fd18704b5bef8ad083dd6ea291bc64b0d0fba7 DO-NOT-MERGE: git markup: features net-next-next
-059652b04b8f91a9e24e3c1b3c0c3792b2d79826 bpf: Add mptcp_subflow bpf_iter
-071a91253edfc5a8d18f6b4b3d787210e8c0ff28 selftests/bpf: More endpoints for endpoint_init
-399715cc9965e148da447d00a6142f0550ad272d selftests/bpf: Drop cgroup_fd of run_mptcpify
-afc9e598d69cd6a49489e6b680a660172667a530 bpf: Add mptcp packet scheduler struct_ops
-b743f905e6813e32d4f42c0fc2e652ae06e193e0 bpf: Export mptcp packet scheduler helpers
-250859802840374e9c5b935b0901c49a5cb6a8bc selftests/bpf: Add bpf scheduler test
-ccfda4d3b12fa272e24a9db006175840389acc0e selftests/bpf: Add bpf_first scheduler & test
-828b2edb97864a6a8bc4ad5176fc71063914f5ab selftests/bpf: Add bpf_bkup scheduler & test
-78b1c929a7c6cd6c6827ed33175059575e6d5b2d selftests/bpf: Add bpf_rr scheduler & test
-532ce92a3035996c1798519452ccbbbc19b2aabc selftests/bpf: Add bpf_red scheduler & test
-aa0d7caad781a0cf381e63ded2a34509fa50e405 selftests/bpf: Add bpf_burst scheduler & test
-7f89829d412c68510afe30346efc88f4fa7883a3 DO-NOT-MERGE: git markup: features other trees
-e1fb8dfa3ef3340c43535b8a8ec06f6994a55329 DO-NOT-MERGE: mptcp: improve code coverage for CI
-b5d30062041032a0d1a59a342d76feb994db4609 DO-NOT-MERGE: mptcp: enabled by default
+1f51cb54648db2229d296384e64284afdd9dd5d2 DO-NOT-MERGE: git markup: net
+125b68c9f3edc9a5c4630c367cb8db573c543a1b DO-NOT-MERGE: git markup: fixes other trees
+8f451fa5af8b839b8f0fb59fcd970f43dac639da mptcp: no sf left: process pending MP_FASTCLOSE
+86234de2995066361ff4ddb11b9e90fdf2bdc54f mptcp: no sf left: process pending DATA_FIN
+f0d10e305af35b1b6d0be40e6036cef06845a0b4 mptcp: process pending close events at accept()
+d92a8a0aa3cacc845b48af062a917ce67d16a178 mptcp: report errors received before accept()
+061b71bf6d27f760cd284a95c0f3b006c8f0e6a2 mptcp: report sf aborts during deferred connect
+fd9ab69790079f13fb79ad4f01c4735382c1bd41 mptcp: pm: in-kernel: fullmesh: skip closed subflows
+95ea2d4b6538e7e8fe74e11a27a8e686b0449758 selftests: mptcp: join: re-add the initial subflow endp with fullmesh
+b85e79f5395cb6ad764d04b9593dc6d96446c9ee mptcp: pm: ADD_ADDR rtx: always stop the timer before freeing
+ac8d13c29564aeefed004d3c476ddd916fc69396 mptcp: don't release the listener's context twice
+cd7fcd400221373839dcea776529993da60d6b68 tcp: ulp: fix torn ops when cloning a listener
+01d4a4e10fb9ad6c1a3866ac9e378e1827463985 tcp: ulp: deny espintcp on a former listener
+be7c4e335547a709d18e1531164a5ce543fa449b tcp: fix torn CC ops when cloning a listener
+2805180eb7642d560c8891bb605ba44f802776e0 mptcp: reset MP_JOIN subflows on simult connect
+37298514f9b36c23b07f799e44ade0b19784cf75 mptcp: fix MSG_PEEK after a partly peeked skb
+01342cc8c181fb4ac8be0d4ceb4e2e204e83994f mptcp: forbid fallback when queuing an MP_JOIN
+87f3d0a1adceb31e593c0490ba0e52ead2abaa6d mptcp: keep mapping when flushing the join list
+0018e3b379ed8fcea85072dafd3accb263cf8157 mptcp: close the subflows from the join list
+e71b8799275d5e0d2295f41afa9309d7d1968467 mptcp: close subflows closed while in the join list
+fbd2437a0bc0ccd19e0210287667dfe800ce3abe mptcp: detach refused MP_JOIN subflows from the socket
+abfbf3afa20ed972831c292ddc82c97ddc2d52bb mptcp: don't pass unmapped data before a reset
+b6d842151db5d482f546c73bd2ce9a9bfea61dfe mptcp: pm: userspace: don't set accept_subflow
+e8b80c290d1f117bdec3605497668921ac6c6850 mptcp: pm: bound extra_subflows admission on userspace PM
+c56c466a742aaac3f719585403b620258b3e2f09 mptcp: pm: tolerate extra_subflows reset on disconnect
+dfe56cab1a3ca3d66628d66981b923881208fc7f mptcp: pm: userspace: cap extra_subflows on Netlink subflow creation
+a11c0ef81e058214cc5c8faac3a25d5cc692ba00 mptcp: pm: reset MPC endpoint ID on disconnect
+55713840d56cd59750a55030e2f5c90679650803 mptcp: pm: kernel: laminar: count used endp once
+33f69367e3f06ddbb86d818e1b902867c884dc78 mptcp: pm: kernel: laminar: set ID 0 if needed
+4ac50978d019cc90f9384700b1b2fa84bcb13657 mptcp: apply cgroup sock_create settings to the first subflow
+a6b2970060029b50f3b1eb4fc7b3569ffb2ea7e8 mptcp: use the MPTCP estimate for subflow rcvbuf growth
+916493a74b14c7efa69ea3ef6a8645ee1e69d58f DO-NOT-MERGE: git markup: fixes net
+25e468aefaef24c9f681414f1b1b5f7321321eef DO-NOT-MERGE: mptcp: add CI support
+633b825fe68a3e9a85ca2937b36602dd2b1e5b71 DO-NOT-MERGE: git markup: end common net net-next
+b2ebb0f1b0705fb1d92c046a4f0bb3f343548a28 DO-NOT-MERGE: git markup: fixes net only
+fc23d18f8cb4e3939eeafaae703a6f0195eca396 DO-NOT-MERGE: mptcp: improve code coverage for CI (net)
+e1d6ed9ddcf18f05e645c0b15b485f9150957ff2 DO-NOT-MERGE: mptcp: enabled by default (net)
 
---===============3398515023520076713==--
+--===============2785432746459674186==--
