@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Fri, 01 Jan 2027 00:57:06 -0000
-Message-Id: <179876502674.1874097.3459819895439485990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 01 Jan 2027 00:57:22 -0000
+Message-Id: <179876504256.1874289.4737335394058883749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/netdev/net
+repo: pub/scm/linux/kernel/git/netdev/net-next
 user: willemb
 changes:
   - ref: refs/heads/main
-    old: f3467996472cac58f37a8aaf1711dbfe2b5f59e0
-    new: a3aa9c4fb37098bc972a552399045aedb911300c
+    old: 60033c8dd82da88b3dc7bfdd0895dfcea7017078
+    new: 5bfc6aa65567b002c9671c48d4bf13b9e6497291
     log: |
-         a3aa9c4fb37098bc972a552399045aedb911300c tcp: leave the old reuseport group on listen() without SO_REUSEPORT
+         5bfc6aa65567b002c9671c48d4bf13b9e6497291 selftests: virtio_net: fail on MAC assignment type read errors
          
