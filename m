@@ -1,57 +1,57 @@
-Content-Type: multipart/mixed; boundary="===============2218576641312528110=="
+Content-Type: multipart/mixed; boundary="===============7926691975947831882=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 01 Jan 2027 07:14:05 -0000
-Message-Id: <179878764582.2140826.3817742426497280590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Fri, 01 Jan 2027 07:15:38 -0000
+Message-Id: <179878773831.2142783.3968764373583794277@gitolite.kernel.org>
 
---===============2218576641312528110==
+--===============7926691975947831882==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/gregkh/staging
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging-testing
+  - ref: refs/heads/main
     old: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
     new: 4282ca8931bb8199f569bb2bb46752b22b6b31f4
     log: revlist-ec4bfec84a86-4282ca8931bb.txt
 
---===============2218576641312528110==
+--===============7926691975947831882==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798787643 +0100
-pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1798787644-c1dc6856f3ebc626cef18951b5dd7636267b1e26
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798787735 +0100
+pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/spdx.git
+nonce 1798787737-253591632b380999ca539bae7ff8f998184c288c
 
-ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 4282ca8931bb8199f569bb2bb46752b22b6b31f4 refs/heads/staging-testing
+ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 4282ca8931bb8199f569bb2bb46752b22b6b31f4 refs/heads/main
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms3UjsbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pswQAKG091nB2Wc5SZWyQelQ
-heRiIdvtLVb5iD921WrBSA5plUkQcGAV1O9z/0kFe6b45cL88JmrSo5Ycf3BWc7X
-xlbbekBT2vzG9IoSipCwbAg9q3OxvTMDRMqJ3pA4IGshxOwij9gaS7dZOfr2B9Xp
-576bxJTRTy7EnGQPYUtHnyrsjCioiA5ul/fPweCjfibh4cqCFzjj2m3vbRQa8pdd
-TGh9B8oJhEMxq1jhnszLu1Sn9gaxClORmK4bqVPNCQjDCtCiB9RetDTVgsgYpPRw
-YkuAcz9PkXVqNajM6moyTFzGGwrmFwgiNPilaLWWj9JdJXq5iIZHTwIlkUWw3fFB
-Mqo4wvepon7OkabrhZ1E9K2U5JqhsrUfNc8omlf2luSC1upkmnV1AAzcvKQDIi5J
-2CLruJjppKCqPw9rxkNqcPkM1Lan0bM1vb5mXYAVS9/PLtgeojOVsfIHSzkjPFRz
-hugrEUABY02DUGzbtxzF1smjyD1jCiK0sP5cIfEPqDoclyF0kqFjsgTIsWKN30I/
-EqLOuKpUNc+y84LsqkL45j0d7y9JNlN67bOGcXLEzyRDAVFL3WG6owgSeVeRB/Z/
-I/29C+nHTINdfZ2NlEfYBCVfwrHhkq1MaSLQI5on8e+LAmFwNNQ5h80/NFRdRjAb
-bwtdh25ZFK2afD1WxHXdwWWW
-=upg2
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms3UpcbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+PFkP/isHCaCYkb7Hc85To1mI
+X5JkuE79k6d/Gyk06iNp/cUCx8xQ3OUlErj4rZoFkSn0bu+OeZpV4u4MTC3GIw0J
+A63dhF3Ccf6LfKpgAG9pQqQWYj0m343pxuNuNRxkqEaFw1loAvBSWOkwcGzcF781
+xT8nXV6t5xF6nzjDFxXbnOKeDQdfjn/LO+apQoW0T24eXciavaPAheVCvXDfFTDa
+TNlUbWnI8KI4My/rbsRGJTezMLWZLoR9mLKrnhcVpGyZuKh3qXbu54aqDRrsAmhD
+PGs764JrzE08M+WQmxQg9+mm1ViQ751SLY6+AcKfN4uHVeaaamsZBWoH7Gs/h3an
+lWUenRpb5MN3BG96NlsgOVkNlr7bT8ZqOfCOIzWA2cgrcBDz7lw19YM4n/k3+IpX
+pDai/fByR5euAciLbkixPc4WUVKCkgrt8S92cAK7JgoH4LFmPJf+5YNBGAT1JBbC
+sTnXCwjWtae5eGFT2llKhP+ImikpuDLoholc/XZWhlYxGAfXZYxfLkThWRY96LXc
+iGZfXwm4c+KIc80c+e76ubEOrstPnaORntL4xzx0mfPWjGP9dxoRGG7RnD9fwk94
+kIFfxbqHyJ+lehZgLeIfC8z8ZpPago/Ey/LeCsxgnPo+jt8oQ4uQ2nmBrW6JvSvj
+l1zFZt29obO81/PMDpMJOuGX
+=5cqS
 -----END PGP SIGNATURE-----
 
---===============2218576641312528110==
+--===============7926691975947831882==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -889,4 +889,4 @@ ddc536f0e9f4a9b78cfebeeea3da90bc94282380 Merge tag 'drm-misc-next-fixes-2026-12-
 211c637f587463fc36ceef58dbb5f204ce0317f5 Merge tag 'drm-next-2027-01-01' of https://gitlab.freedesktop.org/drm/kernel
 4282ca8931bb8199f569bb2bb46752b22b6b31f4 Merge tag 'drm-fixes-2027-01-01-1' of https://gitlab.freedesktop.org/drm/kernel
 
---===============2218576641312528110==--
+--===============7926691975947831882==--
