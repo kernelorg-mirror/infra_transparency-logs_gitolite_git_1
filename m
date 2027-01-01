@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============8872256988284171268=="
+Content-Type: multipart/mixed; boundary="===============5476428434371252740=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 01 Jan 2027 08:20:32 -0000
-Message-Id: <179879163218.2177036.1491934609855031192@gitolite.kernel.org>
+Date: Fri, 01 Jan 2027 08:20:46 -0000
+Message-Id: <179879164681.2177234.1209322122329740614@gitolite.kernel.org>
 
---===============8872256988284171268==
+--===============5476428434371252740==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,15 +16,18 @@ repo: pub/scm/linux/kernel/git/tip/tip
 user: mingo
 changes:
   - ref: refs/heads/master
+    old: 2172431c5a91f4cba340bfb9eb36112c6ec5b22b
+    new: 4282ca8931bb8199f569bb2bb46752b22b6b31f4
+  - ref: refs/heads/tip/urgent
     old: f69035c81d74357401522b7e4275fa6d7f482a85
-    new: 2172431c5a91f4cba340bfb9eb36112c6ec5b22b
-    log: revlist-f69035c81d74-2172431c5a91.txt
+    new: 4282ca8931bb8199f569bb2bb46752b22b6b31f4
+    log: revlist-f69035c81d74-4282ca8931bb.txt
 
---===============8872256988284171268==
+--===============5476428434371252740==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
-Content-Disposition: attachment; filename=revlist-f69035c81d74-2172431c5a91.txt
+Content-Disposition: attachment; filename=revlist-f69035c81d74-4282ca8931bb.txt
 
 ff03fa21205d416662d51a40252fcfde9ac11234 i3c: master: Fix i2c_dev_get_master_data() reference in kernel-doc
 fa9dd321636fda4fe098124a9b9720cd61992d6b i3c: dw: Prevent premature transfer completion on IBI
@@ -564,6 +567,5 @@ ddc536f0e9f4a9b78cfebeeea3da90bc94282380 Merge tag 'drm-misc-next-fixes-2026-12-
 37f23d0c103e4c7baf8f1667e5e66150bbad4e5f Merge tag 'drm-misc-fixes-2026-12-23' of https://gitlab.freedesktop.org/drm/misc/kernel into drm-fixes
 211c637f587463fc36ceef58dbb5f204ce0317f5 Merge tag 'drm-next-2027-01-01' of https://gitlab.freedesktop.org/drm/kernel
 4282ca8931bb8199f569bb2bb46752b22b6b31f4 Merge tag 'drm-fixes-2027-01-01-1' of https://gitlab.freedesktop.org/drm/kernel
-2172431c5a91f4cba340bfb9eb36112c6ec5b22b Merge branch 'linus'
 
---===============8872256988284171268==--
+--===============5476428434371252740==--
