@@ -1,11 +1,11 @@
-Content-Type: multipart/mixed; boundary="===============7081299271275662202=="
+Content-Type: multipart/mixed; boundary="===============2218576641312528110=="
 MIME-Version: 1.0
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 01 Jan 2027 07:14:03 -0000
-Message-Id: <179878764309.2140691.6706571946567331480@gitolite.kernel.org>
+Date: Fri, 01 Jan 2027 07:14:05 -0000
+Message-Id: <179878764582.2140826.3817742426497280590@gitolite.kernel.org>
 
---===============7081299271275662202==
+--===============2218576641312528110==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -16,42 +16,42 @@ repo: pub/scm/linux/kernel/git/gregkh/staging
 user: gregkh
 git_push_cert_status: G
 changes:
-  - ref: refs/heads/staging-next
+  - ref: refs/heads/staging-testing
     old: ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7
     new: 4282ca8931bb8199f569bb2bb46752b22b6b31f4
     log: revlist-ec4bfec84a86-4282ca8931bb.txt
 
---===============7081299271275662202==
+--===============2218576641312528110==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
 Content-Disposition: attachment; filename=git-push-certificate.txt
 
 certificate version 0.1
-pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798787640 +0100
+pusher Greg Kroah-Hartman <gregkh@linuxfoundation.org> 1798787643 +0100
 pushee gitolite.kernel.org:/pub/scm/linux/kernel/git/gregkh/staging.git
-nonce 1798787642-e07642d4b704cbc6a8ed4dd2befecb2611910139
+nonce 1798787644-c1dc6856f3ebc626cef18951b5dd7636267b1e26
 
-ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 4282ca8931bb8199f569bb2bb46752b22b6b31f4 refs/heads/staging-next
+ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7 4282ca8931bb8199f569bb2bb46752b22b6b31f4 refs/heads/staging-testing
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms3UjgbHGdyZWdraEBs
-aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+MEEP/RnVWyJUKWFT+caEsYcr
-aIUYL8GuKK9qk7Yd+MjQBZV6atSU6ZWTfVOIBdce5723xBuJibDVjRinDQWZTpzK
-Jucge+KM6nhbmII27G5eQ2aBtMZrlEw4GAs/4UsT4ko/vTelvnRG1MR0Fg+uw+y/
-LibOGvtTZItlvlI6Z4Ct7IVPCwCtIYLRgzyd0b4uaRvObh3NBlF4GCOrSnKcCMPG
-uUlX/9zC0409rKxExqSNH8k3s3Ww2tQ2fLTzZyc5RVqPcB4dYa7tYpz+BpydIjB6
-+X/3NSrutEZo7yHKCQPwrdunvm+qVq/aiJ5cofVI6S31CaRfoO5NammRMSBx6HrC
-T+a0XpknMEImw+4RKy4LRtrXQAEtJJM8p/Vlmx0DRi0S7RRDKtZBU3J0EsdXalk7
-19C3RmYHIhWqhbxhMy7Q9OB/uiiLsl2jz2oaIWnOvZCF8qI+GM4t+4VhIMf06bX9
-ZYncyO47rd3BWJFKoYgpDB2Gtb9ZZA5J7EQSOnEZS95GSOIVHyIQZRGEcsqqbIuB
-H5sWQqW9lfOobPqtFV/GqkzWTMyNDgaiathR4v/K3gzHOlv7b5wo5vKlErQ64cvW
-r9Bv/A6C7exF9IgDezGAh02GANL2g4c5xVVAgxHixRT2EZVAtvXMKJz5V8Cg7rUk
-GaXpiVm3whdw0YSdCajiy1pq
-=bDtc
+iQJPBAABCgA5FiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAms3UjsbHGdyZWdraEBs
+aW51eGZvdW5kYXRpb24ub3JnAAoJEDjbvchgkmk+pswQAKG091nB2Wc5SZWyQelQ
+heRiIdvtLVb5iD921WrBSA5plUkQcGAV1O9z/0kFe6b45cL88JmrSo5Ycf3BWc7X
+xlbbekBT2vzG9IoSipCwbAg9q3OxvTMDRMqJ3pA4IGshxOwij9gaS7dZOfr2B9Xp
+576bxJTRTy7EnGQPYUtHnyrsjCioiA5ul/fPweCjfibh4cqCFzjj2m3vbRQa8pdd
+TGh9B8oJhEMxq1jhnszLu1Sn9gaxClORmK4bqVPNCQjDCtCiB9RetDTVgsgYpPRw
+YkuAcz9PkXVqNajM6moyTFzGGwrmFwgiNPilaLWWj9JdJXq5iIZHTwIlkUWw3fFB
+Mqo4wvepon7OkabrhZ1E9K2U5JqhsrUfNc8omlf2luSC1upkmnV1AAzcvKQDIi5J
+2CLruJjppKCqPw9rxkNqcPkM1Lan0bM1vb5mXYAVS9/PLtgeojOVsfIHSzkjPFRz
+hugrEUABY02DUGzbtxzF1smjyD1jCiK0sP5cIfEPqDoclyF0kqFjsgTIsWKN30I/
+EqLOuKpUNc+y84LsqkL45j0d7y9JNlN67bOGcXLEzyRDAVFL3WG6owgSeVeRB/Z/
+I/29C+nHTINdfZ2NlEfYBCVfwrHhkq1MaSLQI5on8e+LAmFwNNQ5h80/NFRdRjAb
+bwtdh25ZFK2afD1WxHXdwWWW
+=upg2
 -----END PGP SIGNATURE-----
 
---===============7081299271275662202==
+--===============2218576641312528110==
 Content-Type: text/plain; charset="us-ascii"
 MIME-Version: 1.0
 Content-Transfer-Encoding: 7bit
@@ -889,4 +889,4 @@ ddc536f0e9f4a9b78cfebeeea3da90bc94282380 Merge tag 'drm-misc-next-fixes-2026-12-
 211c637f587463fc36ceef58dbb5f204ce0317f5 Merge tag 'drm-next-2027-01-01' of https://gitlab.freedesktop.org/drm/kernel
 4282ca8931bb8199f569bb2bb46752b22b6b31f4 Merge tag 'drm-fixes-2027-01-01-1' of https://gitlab.freedesktop.org/drm/kernel
 
---===============7081299271275662202==--
+--===============2218576641312528110==--
