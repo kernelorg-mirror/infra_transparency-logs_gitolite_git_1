@@ -1,23 +1,21 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 01 Jan 2027 23:32:12 -0000
-Message-Id: <179884633226.2663090.1544476106095393113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Fri, 01 Jan 2027 23:37:14 -0000
+Message-Id: <179884663462.2665723.17505998259904292692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/abelloni/linux
-user: abelloni
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/rtc-next
-    old: 84856983b9ecab992856c0c5d3d899742b9d629c
-    new: 4bc74972a98c627e5e1686158118fc5a82d6a9bc
+  - ref: refs/heads/master
+    old: 2b70d42a5d83924e468356fdb20c2451d177aa42
+    new: 59a25fbac49f7888480896ccb5247ebb91dd4665
     log: |
-         d7da201cdfdd37f79a3cd759d4346f0b5c99f5f5 rtc: mt6397: rename the write trigger register offset
-         bdb6c876064c91132270e26fad0c7ceb0c56d3bb rtc: mt6397: provide the 32 kHz output as a clock
-         7d8661bf8b8745c766f8b6ca8f5c739c38ab3fd6 rtc: meson-vrtc: keep the alarm across the hibernation snapshot
-         05c0e2cac0f3c83fdc8b7588f19b29b5b9190a4e rtc: sd2405al: Fix BCD encoding of the month
-         4bc74972a98c627e5e1686158118fc5a82d6a9bc rtc: sd3078: Fix BCD encoding of the month
+         83066f4c4cc2a6ddfa29f9fbd6365688c4af4862 cap_text: keep the capabilities listed before "all"
+         6cd15d95635ae4b6d21d9224384a16b5f01d41f0 cap: make FromText() agree with cap_from_text()
+         59a25fbac49f7888480896ccb5247ebb91dd4665 Make.Rules: detect when -latomic is needed
          
