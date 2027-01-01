@@ -1,20 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/ci
-Date: Fri, 01 Jan 2027 17:03:54 -0000
-Message-Id: <179882303486.2455367.5505722496579175853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/liba2i/liba2i
+Date: Fri, 01 Jan 2027 17:12:19 -0000
+Message-Id: <179882353912.2460451.2770670606694383649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/broonie/ci
-user: broonie
+repo: pub/scm/libs/liba2i/liba2i
+user: alx
 changes:
-  - ref: refs/heads/renegade-elite-usb-c
-    old: b00d448a1bb885f8646ad91978e55654ebffab04
-    new: 3102c62853f67f6be135a002b94c0235f220f58f
+  - ref: refs/heads/master
+    old: 7870fe9dcdf5e517725657820bc2eb786005bdc0
+    new: 66613444f78840c2c51de58c7626f1108532ac14
     log: |
-         e70db043c1073b849a423a5d1e3c7ba1eb084534 There is also a driver change needed to avoid a reset of the controller, I'll send that separately.
-         3102c62853f67f6be135a002b94c0235f220f58f arm64: dts: rockchip: Describe the USB-C power input on rk3399-roc-pc
+         bdf4e27441167ed49ed392b4c753c5940d6bbb90 man/man3/a2i.3: History: Add section
+         66613444f78840c2c51de58c7626f1108532ac14 man/man3/a2i.3: Caveats: Clarify that all the superseded functions have bugs
          
