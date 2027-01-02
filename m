@@ -1,22 +1,20 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/ntfs
-Date: Sat, 02 Jan 2027 02:03:03 -0000
-Message-Id: <179885538340.2743094.15956585220083567611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Sat, 02 Jan 2027 03:30:30 -0000
+Message-Id: <179886063017.2789782.17319267193430150817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/linkinjeon/ntfs
-user: linkinjeon
+repo: pub/scm/libs/libcap/libcap
+user: morgan
 changes:
-  - ref: refs/heads/ntfs-next
-    old: 9687ef0d60ef7dc9176f19de5d13b902f3aac3f4
-    new: 22555a08b7658197ef03882a1425aeb61142468b
+  - ref: refs/heads/master
+    old: 59a25fbac49f7888480896ccb5247ebb91dd4665
+    new: 553482ebe6d18dd82bd0b001c8b36f46316d1cbc
     log: |
-         eb18c8ac8fc8e194d82333841364cb5063b18f11 ntfs: keep metadata folio reads out of filesystem reclaim
-         705af5eb6c37b2c9e64502cc21d952f89ee1aa56 ntfs: keep attribute writes out of filesystem reclaim
-         898b1f30950120e936e287260035845c2edc7992 ntfs: keep readdir out of filesystem reclaim
-         22555a08b7658197ef03882a1425aeb61142468b ntfs: do not end readdir early when the next entry was deleted
+         5acb6d66b771fa5d6d392b25af81533f8884d92e cap_text: reject text without any clauses
+         553482ebe6d18dd82bd0b001c8b36f46316d1cbc Restore --caps="" interpretation as --caps="=".
          
