@@ -1,26 +1,33 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux
-Date: Sat, 02 Jan 2027 03:46:01 -0000
-Message-Id: <179886156195.2797930.354504070248532560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sat, 02 Jan 2027 06:44:54 -0000
+Message-Id: <179887229463.2898093.7104359857487225739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-repo: pub/scm/linux/kernel/git/axboe/linux
-user: axboe
+repo: pub/scm/linux/kernel/git/dtor/input
+user: dtor
 changes:
-  - ref: refs/heads/for-next
-    old: 672dbbe67349cdb18964e2eb7c93cefb237840ce
-    new: b5378f8ac8a62f63e57dc6f2edd8149c5534e3df
+  - ref: refs/heads/for-linus
+    old: 3930200861bae381e1435e18515fd43e7cf2d803
+    new: f1602dd9249ed89bb85264abd07dd4a8f50c6b4e
     log: |
-         95c364e7b3af0f83c375eaeeac039950e17f98dd io_uring/cancel: only cancel matching deferred requests
-         b5378f8ac8a62f63e57dc6f2edd8149c5534e3df Merge branch 'io_uring-7.5' into for-next
+         f1602dd9249ed89bb85264abd07dd4a8f50c6b4e Revert "Input: Fix spelling mistake in Kconfig "Modul" -> "Module""
          
-  - ref: refs/heads/io_uring-7.5
-    old: eae26529a6c2d16296a5d0f4c0a6214a57c3ce7a
-    new: 95c364e7b3af0f83c375eaeeac039950e17f98dd
+  - ref: refs/heads/master
+    old: 295899b6fd1b6aac9399e15c3b5d8265c9282389
+    new: b231f17d1ea3892e72f867ff3b25f87530d5c21f
     log: |
-         95c364e7b3af0f83c375eaeeac039950e17f98dd io_uring/cancel: only cancel matching deferred requests
+         756e787dcd6a4a5478eee0f453c5ec6e28528823 Input: stmpe-keypad - size the keymap for 12 rows
+         b231f17d1ea3892e72f867ff3b25f87530d5c21f Input: stmpe-keypad - ignore key data outside the keymap
+         
+  - ref: refs/heads/next
+    old: 295899b6fd1b6aac9399e15c3b5d8265c9282389
+    new: b231f17d1ea3892e72f867ff3b25f87530d5c21f
+    log: |
+         756e787dcd6a4a5478eee0f453c5ec6e28528823 Input: stmpe-keypad - size the keymap for 12 rows
+         b231f17d1ea3892e72f867ff3b25f87530d5c21f Input: stmpe-keypad - ignore key data outside the keymap
          
